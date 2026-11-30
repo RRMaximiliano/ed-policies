@@ -27,6 +27,15 @@
     },
     "error": "fetch failed"
   },
+  "https://coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_S247.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2014": true,
+      "S247": true
+    }
+  },
   "https://dgb.sep.gob.mx/storage/recursos/2024/01/OJmP75xHCN-Documento-Base-para-el-Servicio-Educativo-de-Telebachillerato-Comunitario-2024.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -49,6 +58,7 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2019": true,
       "Nueva Escuela Mexicana": true
     }
   },
@@ -65,7 +75,24 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2008": true
+      "2008": true,
+      "U040": true
+    }
+  },
+  "https://dgetaycm.sep.gob.mx/storage/recursos/2024/01/SxB3bWVUV7-Acuerdo%2009-08-2023%20(1).pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "al término del ciclo escolar 2024-2025, quedarán abrogados los acuerdos números: 442": true
+    }
+  },
+  "https://dgetaycm.sep.gob.mx/storage/recursos/2024/01/etypkADZhQ-%C3%81cuerdo%2002-02-22%20ED.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Se abroga el Acuerdo número 06/06/15": true
     }
   },
   "https://dof.gob.mx/index_113.php?year=1973&month=11&day=29": {
@@ -73,6 +100,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "1973": true,
       "Ley Federal de Educación": true
     }
   },
@@ -81,7 +109,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Modernización de la Educación Básica": true
+      "Modernización de la Educación Básica": true,
+      "19/05/1992": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=4683234&fecha=31/08/1981": {
@@ -89,7 +118,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Educación de los Adultos": true
+      "Instituto Nacional para la Educación de los Adultos": true,
+      "31/08/1981": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=4759065&fecha=13/07/1993": {
@@ -97,7 +127,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Ley Nacional de Educación para Adultos": true
+      "se abrogan la Ley Federal de Educación, publicada en el Diario Oficial de la Federación el 29 de noviembre de 1973": true,
+      "la Ley Nacional de Educación para Adultos, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1975": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=4770373&fecha=29/12/1978": {
@@ -105,7 +136,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Colegio Nacional de Educación Profesional Técnica": true
+      "Colegio Nacional de Educación Profesional Técnica": true,
+      "29/12/1978": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=4831681&fecha=31/12/1975": {
@@ -113,7 +145,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Educación para Adultos": true
+      "Ley Nacional de Educación para Adultos": true,
+      "31/12/1975": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=4945206&fecha=10/01/2007": {
@@ -130,7 +163,8 @@
     "fetchedAt": "2026-11-30",
     "checks": {
       "442": true,
-      "Sistema Nacional de Bachillerato": true
+      "Sistema Nacional de Bachillerato": true,
+      "26/09/2008": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5075848&fecha=26/12/2008": {
@@ -139,7 +173,7 @@
     "fetchedAt": "2026-11-30",
     "checks": {
       "2001": true,
-      "Becas": true
+      "PRONABES": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5173498&fecha=31/12/2010": {
@@ -147,8 +181,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2009": true,
-      "Habilidades Digitales para Todos": true
+      "Enciclomedia": true,
+      "antecedente": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5288951&fecha=26/02/2013": {
@@ -156,8 +190,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "675": true,
-      "Jornaleras Agrícolas Migrantes": true
+      "675": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5326568&fecha=13/12/2013": {
@@ -174,7 +207,7 @@
     "fetchedAt": "2026-11-30",
     "checks": {
       "712": true,
-      "Desarrollo Profesional Docente": true
+      "Programa para el Desarrollo Profesional Docente": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5328580&fecha=31/12/2013": {
@@ -182,8 +215,9 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "708": true,
-      "Programa Nacional de Becas": true
+      "Programa Nacional de Becas": true,
+      "quedan sin efectos los acuerdos": true,
+      "666 por el que se emiten las Reglas de Operación del Programa Nacional de Becas y Financiamiento (PRONABES)": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5342484&fecha=28/04/2014": {
@@ -191,7 +225,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Educación Intercultural 2014": true
+      "2014-2018": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5343089&fecha=30/04/2014": {
@@ -199,7 +233,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Desarrollo Integral Infantil 2014-2018": true
+      "2014-2018": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5343876&fecha=08/05/2014": {
@@ -207,7 +241,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "INEA": true
+      "2014-2018": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5343879&fecha=08/05/2014": {
@@ -215,7 +249,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Consejo Nacional de Fomento Educativo 2014-2018": true
+      "2014-2018": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5349156&fecha=18/06/2014": {
@@ -223,7 +257,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Escuelas de Excelencia para Abatir el Rezago Educativo": true
+      "Escuelas de Excelencia para Abatir el Rezago Educativo": true,
+      "18/06/2014": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5353459&fecha=23/07/2014": {
@@ -231,7 +266,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Tecnológico Nacional de México": true
+      "Tecnológico Nacional de México": true,
+      "23/07/2014": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5361362&fecha=24/09/2014": {
@@ -239,7 +275,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Prepa en Línea": true
+      "Prepa en Línea": true,
+      "24/09/2014": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5377499&fecha=27/12/2014": {
@@ -256,8 +293,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "06/06/15": true,
-      "formación dual": true
+      "ACUERDO número 06/06/15 por el que se establece la formación dual como una opción educativa del tipo medio superior": true,
+      "11/06/2015": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5421425&fecha=27/12/2015": {
@@ -265,8 +302,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2016": true,
-      "Programa Nacional de Inglés": true
+      "Programa Nacional de Inglés": true,
+      "20/12/15": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5421438&fecha=27/12/2015": {
@@ -274,7 +311,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2016": true
+      "Convivencia Escolar": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5468232&fecha=30/12/2016": {
@@ -290,8 +327,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "1959": true,
-      "Libros de Texto Gratuitos": true
+      "13 de febrero de 1959": true,
+      "abroga el decreto que creó a la Comisión Nacional de Libros de Texto Gratuitos": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5510587&fecha=15/01/2018": {
@@ -307,7 +344,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2015": true,
+      "2015-2018": true,
       "Escuelas al CIEN": true
     }
   },
@@ -316,7 +353,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Madres Trabajadoras": true
+      "Programa de Apoyo para el Bienestar de las Niñas y Niños, Hijos de Madres Trabajadoras": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5566761&fecha=30/07/2019": {
@@ -324,7 +361,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Universidades para el Bienestar": true
+      "Organismo Coordinador de las Universidades para el Bienestar Benito Juárez García": true,
+      "30/07/2019": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5583050&fecha=29/12/2019": {
@@ -348,8 +386,9 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "Política Nacional de Educación Inicial": true,
       "07/03/22": true,
-      "Política Nacional de Educación Inicial": true
+      "18/03/2022": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5676022&fecha=29/12/2022": {
@@ -373,7 +412,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Programa Nacional de Educación Superior 2023-2024": true
+      "2023-2024": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=5712747&fecha=28/12/2023": {
@@ -413,6 +452,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2026": true,
       "Programa Nacional de Inglés": true
     }
   },
@@ -421,7 +461,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Evaluación de la Educación": true
+      "Instituto Nacional para la Evaluación de la Educación": true,
+      "08/08/2002": true
     }
   },
   "https://dof.gob.mx/nota_detalle.php?codigo=766732&fecha=03/04/2001": {
@@ -429,7 +470,9 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Escuelas de Calidad": true
+      "Programa Escuelas de Calidad": true,
+      "en su fase inicial el programa": true,
+      "en el año 2001 el PEC atenderá": true
     }
   },
   "https://dof.gob.mx/nota_detalle_popup.php?codigo=5012007": {
@@ -437,7 +480,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "1981": true
+      "1981": true,
+      "2002": true
     }
   },
   "https://dof.gob.mx/nota_detalle_popup.php?codigo=5583054": {
@@ -448,12 +492,48 @@
       "Estudiantes con Discapacidad": true
     }
   },
+  "https://dof.gob.mx/nota_detalle_popup.php?codigo=5749672": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "2025": true,
+      "Educación Inicial y Básica Comunitaria": true
+    }
+  },
+  "https://dof.gob.mx/nota_detalle_popup.php?codigo=5777502": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "1981": true,
+      "2026": true,
+      "Instituto Nacional para la Educación de los Adultos": true
+    }
+  },
+  "https://dof.gob.mx/nota_detalle_popup.php?codigo=5799247": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Agenda Digital Educativa": true
+    }
+  },
   "https://educacionbasica.sep.gob.mx/wp-content/uploads/2022/06/Estrategia-Trayectorias-ejecutivo_final_1-1.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2022": true,
       "Trayectorias Educativas": true
+    }
+  },
+  "https://educacionbasica.sep.gob.mx/wp-content/uploads/2022/06/S295-PFSEE.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "25/12/19": true
     }
   },
   "https://educacionbasica.sep.gob.mx/wp-content/uploads/2023/08/13082023_CONAEDU-AGO-2023_Plantilla-Tenango_soloSEB-estrategias.pdf": {
@@ -463,6 +543,16 @@
     "checks": {
       "Estrategias Nacionales": true
     }
+  },
+  "https://educacionmediasuperior.sep.gob.mx/work/models/sems/Resource/12327/1/images/informe-final-evaluacion-diseno-s244.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "PRONIM": false,
+      "fusión": false
+    },
+    "error": "Command failed: curl -sSL --connect-timeout 20 --max-time 120 -A Mozilla/5.0 (compatible; ed-policies-catalog/1.0) -o /var/folders/v8/x9lzz55x4271yzgdzddkjxdm0000gn/T/siteal-wwNwj0/body -w %{http_code}\t%{content_type} https://educacionmediasuperior.sep.gob.mx/work/models/sems/Resource/12327/1/images/informe-final-evaluacion-diseno-s244.pdf"
   },
   "https://educacionsuperior.sep.gob.mx/programas/programa-de-apoyo-al-desarrollo-de-la-educacion-superior": {
     "status": 200,
@@ -485,7 +575,7 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2020": true
+      "2026": true
     }
   },
   "https://formacioncontinua.sep.gob.mx/estrategia_nacional": {
@@ -493,7 +583,10 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Estrategia Nacional": true
+      "2018": true,
+      "2024": true,
+      "2025": true,
+      "2026": true
     }
   },
   "https://gaceta.diputados.gob.mx/Gaceta/64/2019/nov/EduInclusiva.pdf": {
@@ -501,6 +594,7 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2019": true,
       "Educación Inclusiva": true
     }
   },
@@ -512,12 +606,166 @@
       "Agenda Digital Educativa": false
     }
   },
+  "https://plancolima.col.gob.mx/2022/pbrsedx/Evaluacion/Evaluacion2019/EPEEI_Final.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "U031": true
+    }
+  },
+  "https://sidof.segob.gob.mx/notas/5777728": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "2026": true,
+      "Planteles Públicos": true,
+      "34/12/25": true
+    }
+  },
+  "https://sidof.segob.gob.mx/notas/docFuente/5765758": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "442": false,
+      "abroga": true,
+      "01/01/18": true
+    }
+  },
+  "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10309.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "1579/OC-ME, 2005-2009": true,
+      "vigencia al año 2021": true
+    }
+  },
+  "https://www.asf.gob.mx/Trans/Informes/IR2017b/Documentos/Auditorias/2017_0140_a.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "En el año 2017, se incluyó en el Presupuesto de Egresos de la Federación el programa U031": true,
+      "denominado a partir del ejercicio 2018": true
+    }
+  },
+  "https://www.asf.gob.mx/Trans/Informes/IR2020b/Documentos/Auditorias/2020_0150_a.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "En 2014": true,
+      "un solo programa de becas denominado “Programa Nacional de Becas”": true,
+      "a inicios del 2019, el “Programa Nacional de Becas” se dio por concluido": true
+    }
+  },
+  "https://www.asf.gob.mx/Trans/Informes/IR2024b/Documentos/Auditorias/2024_0308_a.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "en 2020, la SEP creó el Pp S298": true,
+      "Atención de Planteles Públicos de Educación Media Superior con Estudiantes con Discapacidad": true
+    }
+  },
   "https://www.conalep.edu.mx/sites/default/files/2021-10/01-%20Decreto%20de%20Creaci%C3%B2n.pdf": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2011": false,
       "Colegio Nacional de Educación Profesional Técnica": false
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_E066.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2014": true,
+      "E066": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_S270.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2016": true,
+      "S270": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_S271.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2016": true,
+      "S271": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_U031.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2007": true,
+      "U031": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_U040.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2007": true,
+      "U040": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_U077.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2013": true,
+      "U077": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_U079.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2014": true,
+      "U079": true
+    }
+  },
+  "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_20_S174.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Año de inicio del programa: 2007": true,
+      "Estancias Infantiles": true
+    }
+  },
+  "https://www.coneval.org.mx/Informes/Evaluacion/Consistencia/2007_2008/SEP/Programa%20Escuelas%20de%20Calidad.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "inicia sus operaciones en el mes de abril del 2001": false
+    }
+  },
+  "https://www.cuentapublica.hacienda.gob.mx/work/models/PTP/Reingenieria_Gasto/imagenes/Ventanas/Ramo_11/11U082.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "S029 Programa Escuelas de Calidad serán fusionados en el Programa de la Reforma Educativa": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/abro/lces.htm": {
@@ -525,7 +773,8 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "20-04-2021": true
+      "2021": true,
+      "29-12-1978": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/abro/lge_1993.htm": {
@@ -533,6 +782,7 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "13-07-1993": true,
       "30-09-2019": true
     }
   },
@@ -557,7 +807,38 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "30-09-2019": false
+      "11-09-2013": true,
+      "15-05-2019": true
+    }
+  },
+  "https://www.diputados.gob.mx/LeyesBiblio/abro/linee/LINEE_orig_11sep13.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "tiene por objeto regular": true,
+      "pasan a formar parte del organismo público autónomo": true
+    }
+  },
+  "https://www.diputados.gob.mx/LeyesBiblio/index.htm": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Mejora Continua de la Educación": true
+    }
+  },
+  "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "autonomía": true,
+      "La educación inicial, preescolar, primaria y secundaria": true,
+      "media superior": true,
+      "obligatoria": true,
+      "Universidades y las demás instituciones de educación superior a las que la ley otorgue autonomía": true,
+      "Sistema Nacional de Mejora Continua de la Educación": false
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm": {
@@ -565,12 +846,13 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "13-12-1934": true,
+      "30-12-1946": true,
+      "09-06-1980": true,
       "05-03-1993": true,
       "12-11-2002": true,
       "09-02-2012": true,
-      "15-05-2019": true,
-      "09-06-1980": true,
-      "13-12-1934": true
+      "15-05-2019": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_020_13dic34_ima.pdf": {
@@ -618,8 +900,7 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "DOF 30-09-2019": true,
-      "Ley General de Educación": true
+      "30-09-2019": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/ref/lges.htm": {
@@ -627,7 +908,6 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Educación Superior": true,
       "20-04-2021": true
     }
   },
@@ -636,8 +916,7 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "DOF 24-10-2011": true,
-      "Desarrollo Integral Infantil": true
+      "24-10-2011": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/ref/lgscmm.htm": {
@@ -645,7 +924,6 @@
     "contentType": "text/html; charset=ISO-8859-1",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Carrera de las Maestras y los Maestros": true,
       "30-09-2019": true
     }
   },
@@ -655,7 +933,8 @@
     "fetchedAt": "2026-11-30",
     "checks": {
       "Mejora Continua": true,
-      "30-09-2019": true
+      "30-09-2019": true,
+      "Texto Vigente": true
     }
   },
   "https://www.dof.gob.mx/nota_detalle.php?codigo=5326568&fecha=13/12/2013": {
@@ -767,12 +1046,51 @@
     },
     "error": "fetch failed"
   },
+  "https://www.gob.mx/cms/uploads/attachment/file/261719/U079_Programa_de_expansio_n_de_la_Educacio_n_Media_Superior_y_Superior_-_Diagno_stico_2017.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "2014": true,
+      "U079": true
+    }
+  },
+  "https://www.gob.mx/cms/uploads/attachment/file/264157/Ana_lisis_de_las_Becas_contra_el_Abandono_Escolar.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "creó el Movimiento contra el Abandono Escolar": true,
+      "2013-2014": true
+    }
+  },
   "https://www.gob.mx/cms/uploads/attachment/file/283701/E_Equidad-e-inclusion_0717.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
+      "2017": true,
       "Equidad e inclusión": true
+    }
+  },
+  "https://www.gob.mx/cms/uploads/attachment/file/411237/Libro_blanco_CONAFE_MODELO_ABCD_gob.mx.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "1971": true,
+      "1973": false,
+      "Cursos Comunitarios": true
+    }
+  },
+  "https://www.gob.mx/cms/uploads/attachment/file/522497/DOF_-_ACUERDO_30.12.19_ROP_Elisa_Acu_a_EF_2020.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "30/12/19": true,
+      "Elisa Acuña": true,
+      "ejercicio fiscal 2020": true
     }
   },
   "https://www.gob.mx/cms/uploads/attachment/file/539066/ENAPI-DOF-02-03-20-.pdf": {
@@ -780,7 +1098,8 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2020": false
+      "2019": true,
+      "Estrategia Nacional de Atención a la Primera Infancia": true
     }
   },
   "https://www.gob.mx/sep/acciones-y-programas/programa-construye-t-4598": {
@@ -804,7 +1123,8 @@
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "2015": true
+      "2015": true,
+      "2019": false
     }
   },
   "https://www.gob.mx/sep/documentos/manuales-yo-no-abandono?state=published": {
@@ -824,12 +1144,61 @@
     },
     "error": "fetch failed"
   },
+  "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2024-2030/1er_informe_de_labores.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Primer Informe de Labores": true,
+      "Agosto de 2025": true,
+      "Fortalecimiento de los Servicios de Educacion Especial": true
+    }
+  },
+  "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2024-2030/2do_informe_de_labores.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Segundo Informe de Labores": true,
+      "Agosto de 2026": true,
+      "Tecnologico Nacional de Mexico": true,
+      "Estrategia Nacional de Atencion a la Primera Infancia": true,
+      "Colegio Nacional de Educacion Profesional Tecnica": true,
+      "Nueva Escuela Mexicana": true,
+      "Politica Nacional de Educacion Inicial": true,
+      "Programa para el Desarrollo Profesional Docente": true,
+      "Estrategia Nacional de Formacion Continua de Educacion Basica 2026": true,
+      "Telebachillerato Comunitario": true,
+      "Prepa en Linea": true,
+      "Programa Sectorial de Educacion 2025": false,
+      "Programa de Becas Elisa Acuna": true,
+      "Universidades para el Bienestar Benito Juarez Garcia": true,
+      "Expansion de la Educacion Media Superior y Superior": true,
+      "Expansion de la Educacion Inicial": true
+    }
+  },
+  "https://www.planeacion.sep.gob.mx/Doc/planeacion/matriz_indicadores/11_2020/U077.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "Inclusión Digital": false
+    }
+  },
+  "https://www.uv.mx/planeacioninstitucional/files/2013/02/LIN-PADES-2012.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-11-30",
+    "checks": {
+      "PADES": true
+    }
+  },
   "https://www3.diputados.gob.mx/camara/content/download/206336/504072/file/InformeEnciclomedia.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
-      "Enciclomedia": true
+      "agosto del año 2003": true
     }
   }
 }
