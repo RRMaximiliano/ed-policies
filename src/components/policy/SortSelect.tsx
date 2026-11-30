@@ -10,7 +10,7 @@ export function SortSelect({
   onSortChange: (sort: PolicySortState) => void;
 }) {
   return (
-    <label className="flex items-center gap-2 text-xs uppercase text-[#52525b]">
+    <label className="flex items-center gap-2 text-xs uppercase text-muted-foreground">
       Sort
       <select
         value={`${sort.key}:${sort.direction}`}
@@ -21,7 +21,7 @@ export function SortSelect({
           ];
           onSortChange({ key, direction });
         }}
-        className="h-9 border border-[#e4e4e7] bg-white px-2 text-sm normal-case text-[#18181b] outline-none focus:border-[#1e43c8] focus:ring-1 focus:ring-[#1e43c8]/20"
+        className="h-9 border border-border bg-white px-2 text-sm normal-case text-foreground outline-none focus:border-accent focus:ring-1 focus:ring-accent/20"
       >
         <option value="relevance:desc">Relevance</option>
         <option value="evidence:desc">Evidence strongest first</option>

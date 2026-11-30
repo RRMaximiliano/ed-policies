@@ -121,11 +121,11 @@ function PolicyBrowser() {
           evidenceCounts={filterOptions.evidenceCounts}
         />
 
-        <section className="border border-[#e4e4e7] bg-white">
-          <div className="flex flex-col gap-3 border-b border-[#e4e4e7] px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-[#52525b]">
-              Showing <span className="font-medium text-[#18181b]">{sortedPolicies.length}</span>{' '}
-              of <span className="font-medium text-[#18181b]">{totalCount}</span> policies
+        <section className="border border-border bg-white">
+          <div className="flex flex-col gap-3 border-b border-border px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-muted-foreground">
+              Showing <span className="font-medium text-foreground">{sortedPolicies.length}</span>{' '}
+              of <span className="font-medium text-foreground">{totalCount}</span> policies
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <ViewSwitcher view={view} onViewChange={setView} />
@@ -181,18 +181,18 @@ function PolicyBrowser() {
 function NoResults({ onClearFilters }: { onClearFilters: () => void }) {
   return (
     <div className="flex flex-col items-center justify-center px-4 py-20 text-center">
-      <div className="mb-6 flex h-16 w-16 items-center justify-center border border-[#e4e4e7] bg-[#fafafa]">
-        <FileSearch className="h-7 w-7 text-[#52525b]" />
+      <div className="mb-6 flex h-16 w-16 items-center justify-center border border-border bg-background">
+        <FileSearch className="h-7 w-7 text-muted-foreground" />
       </div>
-      <h3 className="mb-2 font-display text-xl text-[#18181b]">No policies found</h3>
-      <p className="mb-6 max-w-md text-[#52525b]">
+      <h3 className="mb-2 font-display text-xl text-foreground">No policies found</h3>
+      <p className="mb-6 max-w-md text-muted-foreground">
         No policies match your current query. Adjust the filters or clear everything to start
         over.
       </p>
       <button
         type="button"
         onClick={onClearFilters}
-        className="inline-flex items-center gap-2 border border-[#18181b] px-4 py-2 text-sm font-medium text-[#18181b] transition-colors hover:bg-[#18181b] hover:text-white"
+        className="inline-flex items-center gap-2 border border-foreground px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-foreground hover:text-white"
       >
         <RotateCcw className="h-4 w-4" />
         Clear all filters
@@ -216,34 +216,34 @@ function BrowseIndexes({
     .sort((a, b) => POLICY_TYPE_LABELS[a].localeCompare(POLICY_TYPE_LABELS[b]));
 
   return (
-    <div className="mt-10 grid gap-8 border-t border-[#e4e4e7] pt-6 lg:grid-cols-2">
+    <div className="mt-10 grid gap-8 border-t border-border pt-6 lg:grid-cols-2">
       <nav aria-label="Browse by topic">
-        <h2 className="mb-3 font-display text-lg text-[#18181b]">Browse by topic</h2>
+        <h2 className="mb-3 font-display text-lg text-foreground">Browse by topic</h2>
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {types.map((type) => (
             <li key={type}>
               <Link
                 href={`/topics/${type}`}
-                className="text-[#52525b] hover:text-[#18181b] hover:underline"
+                className="text-muted-foreground hover:text-foreground hover:underline"
               >
                 {POLICY_TYPE_LABELS[type]}
-                <span className="ml-1 text-xs text-[#52525b]/70">({typeCounts.get(type)})</span>
+                <span className="ml-1 text-xs text-muted-foreground/70">({typeCounts.get(type)})</span>
               </Link>
             </li>
           ))}
         </ul>
       </nav>
       <nav aria-label="Browse by country">
-        <h2 className="mb-3 font-display text-lg text-[#18181b]">Browse by country</h2>
+        <h2 className="mb-3 font-display text-lg text-foreground">Browse by country</h2>
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {countries.map((country) => (
             <li key={country}>
               <Link
                 href={`/countries/${country}`}
-                className="text-[#52525b] hover:text-[#18181b] hover:underline"
+                className="text-muted-foreground hover:text-foreground hover:underline"
               >
                 {COUNTRY_LABELS[country]}
-                <span className="ml-1 text-xs text-[#52525b]/70">
+                <span className="ml-1 text-xs text-muted-foreground/70">
                   ({countryCounts.get(country)})
                 </span>
               </Link>

@@ -29,20 +29,20 @@ export function CompareClient() {
     .filter((policy): policy is Policy => Boolean(policy));
 
   return (
-    <div className="min-h-screen bg-[#fafafa]">
-      <header className="border-b border-[#e4e4e7] bg-[#fafafa]">
+    <div className="min-h-screen bg-background">
+      <header className="border-b border-border bg-background">
         <div className="shell-wide py-8 md:py-10">
           <Link
             href="/"
-            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#18181b]"
+            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground"
           >
             <ArrowLeft className="h-4 w-4" />
             Back to browser
           </Link>
-          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#18181b] md:text-5xl">
+          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-5xl">
             Policy comparison
           </h1>
-          <p className="mt-4 max-w-prose text-[#52525b]">
+          <p className="mt-4 max-w-prose text-muted-foreground">
             {selectedPolicies.length > 0
               ? `Comparing ${selectedPolicies.length} ${selectedPolicies.length === 1 ? 'policy' : 'policies'} by implementation context, target population, evidence strength, outcomes, and sources.`
               : 'Compare policies by implementation context, target population, evidence strength, outcomes, and sources.'}
@@ -56,7 +56,7 @@ export function CompareClient() {
         ) : (
           <>
             {selectedPolicies.length === 1 && (
-              <div className="mb-6 border border-[#e4e4e7] bg-white p-4 text-sm text-[#52525b]">
+              <div className="mb-6 border border-border bg-white p-4 text-sm text-muted-foreground">
                 Select at least one more policy from the browser for a meaningful comparison.
               </div>
             )}
@@ -70,14 +70,14 @@ export function CompareClient() {
 
 function EmptyCompareState() {
   return (
-    <div className="border border-[#e4e4e7] bg-white p-8 text-center">
-      <h2 className="font-display text-2xl text-[#18181b]">No policies selected</h2>
-      <p className="mx-auto mt-3 max-w-xl text-[#52525b]">
+    <div className="border border-border bg-white p-8 text-center">
+      <h2 className="font-display text-2xl text-foreground">No policies selected</h2>
+      <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
         Go back to the policy browser, select 2-4 policies, and open the comparison from the tray.
       </p>
       <Link
         href="/"
-        className="mt-6 inline-flex h-10 items-center justify-center bg-[#18181b] px-4 text-sm font-medium text-white hover:bg-[#2f2f36]"
+        className="mt-6 inline-flex h-10 items-center justify-center bg-foreground px-4 text-sm font-medium text-white hover:bg-foreground/90"
       >
         Browse policies
       </Link>
@@ -87,23 +87,23 @@ function EmptyCompareState() {
 
 function CompareMatrix({ policies }: { policies: Policy[] }) {
   return (
-    <div className="overflow-x-auto border border-[#e4e4e7] bg-white">
+    <div className="overflow-x-auto border border-border bg-white">
       <table className="w-full min-w-[920px] border-collapse text-sm">
         <thead>
-          <tr className="border-b-2 border-[#18181b] bg-[#f4f4f5]">
-            <th className="sticky left-0 z-10 w-48 border-r border-[#e4e4e7] bg-[#f4f4f5] px-4 py-4 text-left text-xs uppercase font-medium text-[#52525b]">
+          <tr className="border-b-2 border-foreground bg-muted">
+            <th className="sticky left-0 z-10 w-48 border-r border-border bg-muted px-4 py-4 text-left text-xs uppercase font-medium text-muted-foreground">
               Field
             </th>
             {policies.map((policy) => (
               <th
                 key={policy.id}
-                className="min-w-[260px] border-r border-[#e4e4e7] px-4 py-4 text-left align-top last:border-r-0"
+                className="min-w-[260px] border-r border-border px-4 py-4 text-left align-top last:border-r-0"
               >
-                <div className="font-display text-xl leading-snug text-[#18181b]">
+                <div className="font-display text-xl leading-snug text-foreground">
                   {policy.name}
                 </div>
                 {policy.acronym && (
-                  <div className="mt-1 text-xs uppercase text-[#52525b]">{policy.acronym}</div>
+                  <div className="mt-1 text-xs uppercase text-muted-foreground">{policy.acronym}</div>
                 )}
               </th>
             ))}
@@ -139,9 +139,9 @@ function CompareMatrix({ policies }: { policies: Policy[] }) {
                   : [{ metric: 'Impact', effect: policy.impactSummary }]
                 ).map((outcome, index) => (
                   <li key={`${outcome.metric}-${index}`}>
-                    <span className="font-medium text-[#18181b]">{outcome.metric}: </span>
+                    <span className="font-medium text-foreground">{outcome.metric}: </span>
                     <span>{outcome.effect}</span>
-                    {outcome.source && <span className="text-[#52525b]/70"> ({outcome.source})</span>}
+                    {outcome.source && <span className="text-muted-foreground/70"> ({outcome.source})</span>}
                   </li>
                 ))}
               </ul>
@@ -175,12 +175,12 @@ function CompareRow({
   render: (policy: Policy) => ReactNode;
 }) {
   return (
-    <tr className="border-b border-[#e4e4e7] last:border-b-0">
-      <th className="sticky left-0 z-10 border-r border-[#e4e4e7] bg-[#f4f4f5] px-4 py-4 text-left align-top text-xs uppercase font-medium text-[#52525b]">
+    <tr className="border-b border-border last:border-b-0">
+      <th className="sticky left-0 z-10 border-r border-border bg-muted px-4 py-4 text-left align-top text-xs uppercase font-medium text-muted-foreground">
         {label}
       </th>
       {policies.map((policy) => (
-        <td key={policy.id} className="border-r border-[#e4e4e7] px-4 py-4 align-top text-[#52525b] last:border-r-0">
+        <td key={policy.id} className="border-r border-border px-4 py-4 align-top text-muted-foreground last:border-r-0">
           <div className="max-w-[52ch]">{render(policy)}</div>
         </td>
       ))}
@@ -207,8 +207,8 @@ function EvaluationList({ policy }: { policy: Policy }) {
     <ul className="space-y-4">
       {evaluations.map((study, index) => (
         <li key={`${study.title}-${index}`}>
-          <div className="font-medium text-[#18181b]">{study.title}</div>
-          <div className="mt-1 text-xs text-[#52525b]">
+          <div className="font-medium text-foreground">{study.title}</div>
+          <div className="mt-1 text-xs text-muted-foreground">
             {study.authors} ({study.year}) - {STUDY_METHODOLOGY_LABELS[study.methodology]}
           </div>
           <p className="mt-2">{study.keyFinding}</p>
@@ -217,7 +217,7 @@ function EvaluationList({ policy }: { policy: Policy }) {
               href={study.doi ? `https://doi.org/${study.doi}` : study.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-[#1e43c8] hover:underline"
+              className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-accent hover:underline"
             >
               Source
               <ExternalLink className="h-3 w-3" />
@@ -239,14 +239,14 @@ function ReferenceList({ policy }: { policy: Policy }) {
     <ul className="space-y-3">
       {references.slice(0, 3).map((reference, index) => (
         <li key={`${reference.title}-${index}`}>
-          <span className="font-medium text-[#18181b]">{reference.authors}</span> ({reference.year}).{' '}
+          <span className="font-medium text-foreground">{reference.authors}</span> ({reference.year}).{' '}
           <em>{reference.title}</em>. {reference.source}.
           {reference.url && (
             <a
               href={reference.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-1 inline-flex items-center gap-1 text-[#1e43c8] hover:underline"
+              className="ml-1 inline-flex items-center gap-1 text-accent hover:underline"
             >
               <ExternalLink className="h-3 w-3" />
             </a>

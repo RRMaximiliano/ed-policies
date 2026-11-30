@@ -20,14 +20,14 @@ export const metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-[#fafafa]">
+    <div className="min-h-screen bg-background">
       {/* Page header */}
-      <div className="border-b border-[#e4e4e7] bg-white">
+      <div className="border-b border-border bg-white">
         <div className="shell-article py-12 md:py-16">
-          <h1 className="font-display text-3xl md:text-5xl font-semibold leading-tight tracking-tight text-[#18181b] mb-5">
+          <h1 className="font-display text-3xl md:text-5xl font-semibold leading-tight tracking-tight text-foreground mb-5">
             About this database
           </h1>
-          <p className="text-lg text-[#52525b] leading-relaxed max-w-prose">
+          <p className="text-lg text-muted-foreground leading-relaxed max-w-prose">
             A searchable catalog of education policies implemented across {countryCount} countries
             in Latin America and the Caribbean, built for researchers, policymakers, and
             students.
@@ -39,29 +39,29 @@ export default function AboutPage() {
         {/* Who Is This For */}
         <section className="mb-16">
           <SectionHeader>Who Is This For?</SectionHeader>
-          <p className="max-w-prose text-[#52525b] leading-relaxed">
-            This database serves <strong className="text-[#18181b]">researchers</strong> studying education policy and development economics,
-            <strong className="text-[#18181b]"> policy evaluators</strong> designing impact studies and identifying evidence gaps,
-            and <strong className="text-[#18181b]">policymakers</strong> seeking evidence-based options for improving education outcomes across Latin America.
+          <p className="max-w-prose text-muted-foreground leading-relaxed">
+            This database serves <strong className="text-foreground">researchers</strong> studying education policy and development economics,
+            <strong className="text-foreground"> policy evaluators</strong> designing impact studies and identifying evidence gaps,
+            and <strong className="text-foreground">policymakers</strong> seeking evidence-based options for improving education outcomes across Latin America.
           </p>
         </section>
 
         {/* Evidence Quality Ratings */}
         <section className="mb-16">
           <SectionHeader>Evidence Quality Ratings</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
+          <p className="max-w-prose text-muted-foreground mb-8 leading-relaxed">
             We rate each policy&apos;s evidence base on a five-tier scale based on the rigor and
             consistency of available evaluations:
           </p>
 
-          <div className="border border-[#e4e4e7] bg-white">
+          <div className="border border-border bg-white">
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
               <div
                 key={quality}
-                className="grid gap-1 border-b border-[#e4e4e7] p-5 last:border-b-0 sm:grid-cols-[160px_1fr] sm:gap-4"
+                className="grid gap-1 border-b border-border p-5 last:border-b-0 sm:grid-cols-[160px_1fr] sm:gap-4"
               >
                 <EvidenceBadge quality={quality} />
-                <p className="text-sm text-[#52525b] leading-relaxed">
+                <p className="text-sm text-muted-foreground leading-relaxed">
                   {EVIDENCE_QUALITY_DESCRIPTIONS[quality]}
                 </p>
               </div>
@@ -72,7 +72,7 @@ export default function AboutPage() {
         {/* Study Methodologies */}
         <section className="mb-16">
           <SectionHeader>Study Methodologies</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
+          <p className="max-w-prose text-muted-foreground mb-8 leading-relaxed">
             We prioritize evaluations using rigorous methodologies that can establish causal impacts:
           </p>
 
@@ -103,7 +103,7 @@ export default function AboutPage() {
         {/* Policy Categories */}
         <section className="mb-16">
           <SectionHeader>Policy Categories</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
+          <p className="max-w-prose text-muted-foreground mb-8 leading-relaxed">
             Policies are categorized by intervention type. Many policies span multiple categories:
           </p>
 
@@ -120,9 +120,9 @@ export default function AboutPage() {
               { label: 'Indigenous Education', desc: 'Bilingual and intercultural programs' },
               { label: 'Tutoring', desc: 'One-on-one or small group instruction' },
             ].map((category) => (
-              <div key={category.label} className="p-4 bg-white border border-[#e4e4e7]">
-                <span className="font-medium text-[#18181b]">{category.label}</span>
-                <p className="text-sm text-[#52525b] mt-1">{category.desc}</p>
+              <div key={category.label} className="p-4 bg-white border border-border">
+                <span className="font-medium text-foreground">{category.label}</span>
+                <p className="text-sm text-muted-foreground mt-1">{category.desc}</p>
               </div>
             ))}
           </div>
@@ -131,7 +131,7 @@ export default function AboutPage() {
         {/* Data Sources */}
         <section className="mb-16">
           <SectionHeader>Data Sources</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
+          <p className="max-w-prose text-muted-foreground mb-8 leading-relaxed">
             Policy information and evaluation evidence is compiled from peer-reviewed research and
             official government documentation:
           </p>
@@ -150,12 +150,12 @@ export default function AboutPage() {
                 href={source.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 bg-white border border-[#e4e4e7] hover:border-[#1e43c8] hover:bg-[#1e43c8]/5 transition-all group"
+                className="flex items-center justify-between p-4 bg-white border border-border hover:border-accent hover:bg-accent/5 transition-all group"
               >
-                <span className="text-[#18181b] group-hover:text-[#1e43c8] transition-colors">
+                <span className="text-foreground group-hover:text-accent transition-colors">
                   {source.name}
                 </span>
-                <ArrowUpRight className="h-4 w-4 text-[#52525b] group-hover:text-[#1e43c8] transition-colors" />
+                <ArrowUpRight className="h-4 w-4 text-muted-foreground group-hover:text-accent transition-colors" />
               </a>
             ))}
           </div>
@@ -164,8 +164,8 @@ export default function AboutPage() {
         {/* Limitations */}
         <section className="mb-16">
           <SectionHeader>Limitations</SectionHeader>
-          <div className="bg-[#f4f4f5] border-l-4 border-[#1e43c8] p-6">
-            <p className="max-w-prose text-[#52525b] leading-relaxed">
+          <div className="bg-muted border-l-4 border-accent p-6">
+            <p className="max-w-prose text-muted-foreground leading-relaxed">
               This database aims to be comprehensive but has limitations. Not all policies have been
               rigorously evaluated, and we may not have captured all relevant studies. Evidence quality
               ratings are our assessment and may differ from others. Impact findings should be
@@ -182,8 +182,8 @@ export default function AboutPage() {
 function SectionHeader({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex items-center gap-4 mb-6">
-      <h2 className="font-display text-2xl text-[#18181b]">{children}</h2>
-      <div className="flex-1 h-[1px] bg-[#e4e4e7]" />
+      <h2 className="font-display text-2xl text-foreground">{children}</h2>
+      <div className="flex-1 h-[1px] bg-border" />
     </div>
   );
 }
@@ -198,14 +198,14 @@ function MethodCard({
   description: string;
 }) {
   return (
-    <div className="p-5 bg-white border border-[#e4e4e7] hover:shadow-md transition-shadow">
+    <div className="p-5 bg-white border border-border hover:shadow-md transition-shadow">
       <div className="flex items-baseline gap-2 mb-3">
-        <h3 className="font-medium text-[#18181b]">{title}</h3>
-        <span className="text-[10px] uppercase tracking-wide text-[#52525b] bg-[#f4f4f5] px-1.5 py-0.5">
+        <h3 className="font-medium text-foreground">{title}</h3>
+        <span className="text-[10px] uppercase tracking-wide text-muted-foreground bg-muted px-1.5 py-0.5">
           {acronym}
         </span>
       </div>
-      <p className="text-sm text-[#52525b] leading-relaxed">{description}</p>
+      <p className="text-sm text-muted-foreground leading-relaxed">{description}</p>
     </div>
   );
 }

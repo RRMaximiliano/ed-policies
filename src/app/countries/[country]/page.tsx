@@ -60,20 +60,20 @@ export default async function CountryPage({
     .sort((a, b) => b.yearStart - a.yearStart);
 
   return (
-    <div className="bg-[#fafafa]">
-      <header className="border-b border-[#e4e4e7] bg-[#fafafa]">
+    <div className="bg-background">
+      <header className="border-b border-border bg-background">
         <div className="shell-article py-8 md:py-10">
           <Link
             href="/"
-            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#18181b]"
+            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground"
           >
             <ArrowLeft className="h-4 w-4" />
             All policies
           </Link>
-          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#18181b] md:text-5xl">
+          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-5xl">
             {label}
           </h1>
-          <p className="mt-4 max-w-prose text-[#52525b]">
+          <p className="mt-4 max-w-prose text-muted-foreground">
             {policies.length} education {policies.length === 1 ? 'policy' : 'policies'} cataloged
             for {label}, from national programs to local pilots, whether or not they have been
             evaluated.
@@ -83,48 +83,48 @@ export default async function CountryPage({
 
       <main className="shell-article py-8">
         {policies.length === 0 ? (
-          <div className="border border-[#e4e4e7] bg-white px-4 py-16 text-center">
-            <h2 className="font-display text-2xl text-[#18181b]">No policies cataloged yet</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[#52525b]">
+          <div className="border border-border bg-white px-4 py-16 text-center">
+            <h2 className="font-display text-2xl text-foreground">No policies cataloged yet</h2>
+            <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
               We have not documented any education policies for {label} yet. Know one that
               belongs here? Help us complete the catalog.
             </p>
             <Link
               href="/contribute"
-              className="mt-6 inline-flex h-10 items-center justify-center bg-[#18181b] px-4 text-sm font-medium text-white hover:bg-[#2f2f36]"
+              className="mt-6 inline-flex h-10 items-center justify-center bg-foreground px-4 text-sm font-medium text-white hover:bg-foreground/90"
             >
               Contribute a policy
             </Link>
           </div>
         ) : (
-          <ul className="divide-y divide-[#e4e4e7] border border-[#e4e4e7] bg-white">
+          <ul className="divide-y divide-border border border-border bg-white">
             {policies.map((policy) => (
               <li key={policy.id}>
                 <Link
                   href={`/policies/${policy.id}`}
-                  className="group block px-5 py-5 transition-colors hover:bg-[#fafafa]"
+                  className="group block px-5 py-5 transition-colors hover:bg-background"
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div className="min-w-0">
-                      <h2 className="font-display text-lg leading-snug text-[#18181b] group-hover:underline">
+                      <h2 className="font-display text-lg leading-snug text-foreground group-hover:underline">
                         {policy.name}
                       </h2>
-                      <p className="mt-1 text-sm text-[#52525b]">
+                      <p className="mt-1 text-sm text-muted-foreground">
                         {policy.yearStart}
                         {policy.isActive ? '-Present' : policy.yearEnd ? `-${policy.yearEnd}` : ''}
                         {' · '}
                         {IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}
                       </p>
-                      <p className="mt-0.5 text-xs uppercase tracking-wide text-[#52525b]/80">
+                      <p className="mt-0.5 text-xs uppercase tracking-wide text-muted-foreground/80">
                         {policy.policyTypes.map((t) => POLICY_TYPE_LABELS[t]).join(', ')}
                       </p>
-                      <p className="mt-2 line-clamp-2 max-w-[65ch] text-sm leading-relaxed text-[#52525b]">
+                      <p className="mt-2 line-clamp-2 max-w-[65ch] text-sm leading-relaxed text-muted-foreground">
                         {policy.summaryShort}
                       </p>
                     </div>
                     <div className="flex shrink-0 flex-col items-end gap-2">
                       <EvidenceBadge quality={policy.evidenceQuality} />
-                      <ArrowUpRight className="h-4 w-4 text-[#52525b] opacity-0 transition-opacity group-hover:opacity-100" />
+                      <ArrowUpRight className="h-4 w-4 text-muted-foreground opacity-0 transition-opacity group-hover:opacity-100" />
                     </div>
                   </div>
                 </Link>
@@ -133,11 +133,11 @@ export default async function CountryPage({
           </ul>
         )}
 
-        <p className="mt-6 text-sm text-[#52525b]">
+        <p className="mt-6 text-sm text-muted-foreground">
           Want to filter by type, population, or evidence?{' '}
           <Link
             href={`/?countries=${slug}`}
-            className="font-medium text-[#1e43c8] hover:underline"
+            className="font-medium text-accent hover:underline"
           >
             Open {label} in the policy browser
           </Link>

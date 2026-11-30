@@ -18,14 +18,14 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-3xl max-h-[90vh] overflow-hidden border-[#e4e4e7] bg-[#fafafa] p-0">
+      <DialogContent className="max-w-3xl max-h-[90vh] overflow-hidden border-border bg-background p-0">
         <DialogTitle className="sr-only">{policy.name}</DialogTitle>
         <ScrollArea className="max-h-[90vh] overflow-x-hidden">
           <PolicyRecord policy={policy} headingLevel="h2" />
-          <div className="border-t border-[#e4e4e7] bg-white px-6 py-4">
+          <div className="border-t border-border bg-white px-6 py-4">
             <Link
               href={`/policies/${policy.id}`}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1e43c8] hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:underline"
             >
               Open full page for citing and sharing
               <ArrowUpRight className="h-3.5 w-3.5" />

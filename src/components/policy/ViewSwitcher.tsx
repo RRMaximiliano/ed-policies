@@ -18,7 +18,7 @@ export function ViewSwitcher({
   onViewChange: (view: BrowserView) => void;
 }) {
   return (
-    <div role="group" aria-label="Result view" className="inline-flex border border-[#e4e4e7]">
+    <div role="group" aria-label="Result view" className="inline-flex border border-border">
       {views.map((option) => {
         const isActive = view === option.key;
         return (
@@ -27,10 +27,10 @@ export function ViewSwitcher({
             type="button"
             aria-pressed={isActive}
             onClick={() => onViewChange(option.key)}
-            className={`inline-flex h-9 items-center gap-1.5 border-r border-[#e4e4e7] px-3 text-sm last:border-r-0 ${
+            className={`inline-flex h-9 items-center gap-1.5 border-r border-border px-3 text-sm last:border-r-0 ${
               isActive
-                ? 'bg-[#18181b] text-white'
-                : 'bg-white text-[#52525b] hover:bg-[#fafafa] hover:text-[#18181b]'
+                ? 'bg-foreground text-white'
+                : 'bg-white text-muted-foreground hover:bg-background hover:text-foreground'
             }`}
           >
             {option.icon}

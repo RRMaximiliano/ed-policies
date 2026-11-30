@@ -30,12 +30,12 @@ export function PolicyTimelineView({
   return (
     <div>
       {decades.map(([decade, group]) => (
-        <section key={decade} className="border-b border-[#e4e4e7] last:border-b-0">
+        <section key={decade} className="border-b border-border last:border-b-0">
           <div className="grid md:grid-cols-[140px_1fr]">
-            <div className="border-b border-[#e4e4e7] bg-[#f4f4f5] px-5 py-4 md:border-b-0 md:border-r">
+            <div className="border-b border-border bg-muted px-5 py-4 md:border-b-0 md:border-r">
               <div className="md:sticky md:top-20">
-                <span className="font-display text-2xl text-[#18181b]">{decade}s</span>
-                <p className="mt-1 text-xs text-[#52525b]">
+                <span className="font-display text-2xl text-foreground">{decade}s</span>
+                <p className="mt-1 text-xs text-muted-foreground">
                   {group.length} {group.length === 1 ? 'policy' : 'policies'}
                 </p>
               </div>
@@ -44,20 +44,20 @@ export function PolicyTimelineView({
               {group.map((policy) => (
                 <li
                   key={policy.id}
-                  className="border-b border-[#e4e4e7] last:border-b-0"
+                  className="border-b border-border last:border-b-0"
                 >
                   <button
                     type="button"
                     onClick={() => onPolicyClick(policy)}
-                    className="grid w-full grid-cols-[3.5rem_1fr] items-baseline gap-x-4 gap-y-1 px-5 py-3.5 text-left transition-colors hover:bg-[#fafafa] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1e43c8]/40"
+                    className="grid w-full grid-cols-[3.5rem_1fr] items-baseline gap-x-4 gap-y-1 px-5 py-3.5 text-left transition-colors hover:bg-background focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
                     aria-label={`Quick view of ${policy.name}`}
                   >
-                    <span className="font-display tabular-nums text-[#1e43c8]">
+                    <span className="font-display tabular-nums text-accent">
                       {policy.yearStart}
                     </span>
                     <span className="min-w-0">
-                      <span className="font-display text-[#18181b]">{policy.name}</span>
-                      <span className="block text-sm text-[#52525b]">
+                      <span className="font-display text-foreground">{policy.name}</span>
+                      <span className="block text-sm text-muted-foreground">
                         {COUNTRY_LABELS[policy.country]}
                         {' · '}
                         {policy.policyTypes

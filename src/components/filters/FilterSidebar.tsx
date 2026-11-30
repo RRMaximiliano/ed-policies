@@ -13,8 +13,7 @@ import {
 } from '@/types/policy';
 import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { Sheet, SheetContent, SheetTrigger, SheetTitle } from '@/components/ui/sheet';
-import { Filter, RotateCcw, ChevronDown } from 'lucide-react';
+import { RotateCcw, ChevronDown } from 'lucide-react';
 import { useState } from 'react';
 
 interface FilterSidebarProps {
@@ -51,11 +50,11 @@ export function FilterSidebar({
   return (
     <div className="w-full">
       {/* Header */}
-      <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#e4e4e7]">
+      <div className="flex items-center justify-between mb-6 pb-4 border-b border-border">
         <div className="flex items-center gap-2">
-          <span className="font-display text-lg text-[#18181b]">Filters</span>
+          <span className="font-display text-lg text-foreground">Filters</span>
           {filterCount > 0 && (
-            <span className="text-xs bg-[#1e43c8] text-white px-2 py-0.5 rounded-full">
+            <span className="text-xs bg-accent text-white px-2 py-0.5 rounded-full">
               {filterCount}
             </span>
           )}
@@ -63,7 +62,7 @@ export function FilterSidebar({
         {hasActiveFilters() && (
           <button
             onClick={clearFilters}
-            className="flex items-center gap-1.5 text-xs text-[#52525b] hover:text-[#1e43c8] transition-colors"
+            className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-accent transition-colors"
           >
             <RotateCcw className="h-3 w-3" />
             Clear
@@ -80,11 +79,11 @@ export function FilterSidebar({
                 id="active-only"
                 checked={activeOnly}
                 onCheckedChange={(checked) => setActiveOnly(checked as boolean)}
-                className="border-[#e4e4e7] data-[state=checked]:bg-[#18181b] data-[state=checked]:border-[#18181b]"
+                className="border-border data-[state=checked]:bg-foreground data-[state=checked]:border-foreground"
               />
               <label
                 htmlFor="active-only"
-                className="text-sm text-[#18181b] cursor-pointer select-none"
+                className="text-sm text-foreground cursor-pointer select-none"
               >
                 Active policies only
               </label>
@@ -168,16 +167,16 @@ function FilterSection({
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
   return (
-    <div className="border-b border-[#e4e4e7] pb-5">
+    <div className="border-b border-border pb-5">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center justify-between w-full text-left mb-3 group"
       >
-        <h3 className="text-xs uppercase tracking-[0.15em] font-medium text-[#52525b]">
+        <h3 className="text-xs uppercase tracking-[0.15em] font-medium text-muted-foreground">
           {title}
         </h3>
         <ChevronDown
-          className={`h-4 w-4 text-[#52525b] transition-transform ${isOpen ? 'rotate-180' : ''}`}
+          className={`h-4 w-4 text-muted-foreground transition-transform ${isOpen ? 'rotate-180' : ''}`}
         />
       </button>
       {isOpen && <div className="space-y-2.5">{children}</div>}
@@ -205,48 +204,18 @@ function FilterCheckbox({
           id={id}
           checked={checked}
           onCheckedChange={onChange}
-          className="border-[#e4e4e7] data-[state=checked]:bg-[#18181b] data-[state=checked]:border-[#18181b]"
+          className="border-border data-[state=checked]:bg-foreground data-[state=checked]:border-foreground"
         />
         <label
           htmlFor={id}
-          className="text-sm text-[#18181b] cursor-pointer select-none group-hover:text-[#1e43c8] transition-colors"
+          className="text-sm text-foreground cursor-pointer select-none group-hover:text-accent transition-colors"
         >
           {label}
         </label>
       </div>
       {count !== undefined && count > 0 && (
-        <span className="text-xs text-[#52525b] tabular-nums">{count}</span>
+        <span className="text-xs text-muted-foreground tabular-nums">{count}</span>
       )}
     </div>
-  );
-}
-
-// Mobile filter sheet wrapper
-export function MobileFilterSheet({
-  ...props
-}: FilterSidebarProps & { children?: React.ReactNode }) {
-  const { getActiveFilterCount } = useFilterStore();
-  const filterCount = getActiveFilterCount();
-
-  return (
-    <Sheet>
-      <SheetTrigger asChild>
-        <button className="lg:hidden inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-[#18181b] border border-[#e4e4e7] bg-white hover:border-[#1e43c8] transition-colors">
-          <Filter className="h-4 w-4" />
-          Filters
-          {filterCount > 0 && (
-            <span className="bg-[#1e43c8] text-white px-2 py-0.5 rounded-full text-xs">
-              {filterCount}
-            </span>
-          )}
-        </button>
-      </SheetTrigger>
-      <SheetContent side="left" className="w-[320px] sm:w-[380px] bg-[#fafafa] border-r border-[#e4e4e7] p-0">
-        <SheetTitle className="sr-only">Filter Policies</SheetTitle>
-        <div className="p-6">
-          <FilterSidebar {...props} />
-        </div>
-      </SheetContent>
-    </Sheet>
   );
 }

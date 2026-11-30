@@ -9,7 +9,8 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-policies.mjs",
-    "verify": "npm run validate && npm run typecheck && npm run lint"
+    "check-design": "node scripts/check-design.mjs",
+    "verify": "npm run validate && npm run check-design && npm run typecheck && npm run lint"
   },
   "dependencies": {
     "@radix-ui/react-checkbox": "^1.3.3",

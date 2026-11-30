@@ -64,23 +64,23 @@ export default async function TopicPage({
   const countries = new Set(policies.map((p) => p.country));
 
   return (
-    <div className="bg-[#fafafa]">
-      <header className="border-b border-[#e4e4e7] bg-[#fafafa]">
+    <div className="bg-background">
+      <header className="border-b border-border bg-background">
         <div className="shell-article py-8 md:py-10">
           <Link
             href="/"
-            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#18181b]"
+            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground"
           >
             <ArrowLeft className="h-4 w-4" />
             All policies
           </Link>
-          <h1 className="font-display text-3xl leading-tight text-[#18181b] md:text-5xl">
+          <h1 className="font-display text-3xl leading-tight text-foreground md:text-5xl">
             {label}
           </h1>
-          <p className="mt-4 max-w-prose leading-relaxed text-[#52525b]">
+          <p className="mt-4 max-w-prose leading-relaxed text-muted-foreground">
             {TOPIC_DESCRIPTIONS[slug]}
           </p>
-          <p className="mt-3 text-sm text-[#52525b]">
+          <p className="mt-3 text-sm text-muted-foreground">
             {policies.length} {policies.length === 1 ? 'policy' : 'policies'} in{' '}
             {countries.size} {countries.size === 1 ? 'country' : 'countries'}, listed oldest
             first.
@@ -90,47 +90,47 @@ export default async function TopicPage({
 
       <main className="shell-article py-8">
         {policies.length === 0 ? (
-          <div className="border border-[#e4e4e7] bg-white px-4 py-16 text-center">
-            <h2 className="font-display text-2xl text-[#18181b]">No policies cataloged yet</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[#52525b]">
+          <div className="border border-border bg-white px-4 py-16 text-center">
+            <h2 className="font-display text-2xl text-foreground">No policies cataloged yet</h2>
+            <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
               We have not documented any {label.toLowerCase()} policies yet. Know one that
               belongs here?
             </p>
             <Link
               href="/contribute"
-              className="mt-6 inline-flex h-10 items-center justify-center bg-[#18181b] px-4 text-sm font-medium text-white hover:bg-[#2f2f36]"
+              className="mt-6 inline-flex h-10 items-center justify-center bg-foreground px-4 text-sm font-medium text-white hover:bg-foreground/90"
             >
               Contribute a policy
             </Link>
           </div>
         ) : (
-          <ol className="divide-y divide-[#e4e4e7] border border-[#e4e4e7] bg-white">
+          <ol className="divide-y divide-border border border-border bg-white">
             {policies.map((policy) => (
               <li key={policy.id}>
                 <Link
                   href={`/policies/${policy.id}`}
-                  className="group block px-5 py-5 transition-colors hover:bg-[#fafafa]"
+                  className="group block px-5 py-5 transition-colors hover:bg-background"
                 >
                   <div className="flex items-start gap-5">
-                    <div className="w-14 shrink-0 pt-0.5 font-display text-lg tabular-nums text-[#1e43c8]">
+                    <div className="w-14 shrink-0 pt-0.5 font-display text-lg tabular-nums text-accent">
                       {policy.yearStart}
                     </div>
                     <div className="min-w-0 flex-1">
-                      <h2 className="font-display text-lg leading-snug text-[#18181b] group-hover:underline">
+                      <h2 className="font-display text-lg leading-snug text-foreground group-hover:underline">
                         {policy.name}
                       </h2>
-                      <p className="mt-1 text-sm text-[#52525b]">
+                      <p className="mt-1 text-sm text-muted-foreground">
                         {COUNTRY_LABELS[policy.country as Country]}
                         {' · '}
                         {IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}
                       </p>
-                      <p className="mt-2 line-clamp-2 max-w-[65ch] text-sm leading-relaxed text-[#52525b]">
+                      <p className="mt-2 line-clamp-2 max-w-[65ch] text-sm leading-relaxed text-muted-foreground">
                         {policy.summaryShort}
                       </p>
                     </div>
                     <div className="flex shrink-0 flex-col items-end gap-2">
                       <EvidenceBadge quality={policy.evidenceQuality} />
-                      <ArrowUpRight className="h-4 w-4 text-[#52525b] opacity-0 transition-opacity group-hover:opacity-100" />
+                      <ArrowUpRight className="h-4 w-4 text-muted-foreground opacity-0 transition-opacity group-hover:opacity-100" />
                     </div>
                   </div>
                 </Link>
@@ -139,11 +139,11 @@ export default async function TopicPage({
           </ol>
         )}
 
-        <p className="mt-6 text-sm text-[#52525b]">
+        <p className="mt-6 text-sm text-muted-foreground">
           Want to combine this with country or evidence filters?{' '}
           <Link
             href={`/?types=${slug}`}
-            className="font-medium text-[#1e43c8] hover:underline"
+            className="font-medium text-accent hover:underline"
           >
             Open {label.toLowerCase()} in the policy browser
           </Link>

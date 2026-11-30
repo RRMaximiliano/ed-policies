@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react';
 
 export function Footer() {
   return (
-    <footer className="border-t border-[#e4e4e7] bg-[#18181b] text-white">
+    <footer className="border-t border-border bg-foreground text-white">
       <div className="shell-wide py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8">
           {/* Brand column */}
@@ -57,7 +57,7 @@ export function Footer() {
               href="https://github.com/RRMaximiliano/ed-policies"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 border border-white/30 text-sm hover:bg-white hover:text-[#18181b] transition-colors"
+              className="inline-flex items-center gap-2 px-4 py-2 border border-white/30 text-sm hover:bg-white hover:text-foreground transition-colors"
             >
               View on GitHub
               <ArrowUpRight className="h-4 w-4" />
@@ -84,7 +84,7 @@ function FooterLink({ href, children }: { href: string; children: React.ReactNod
     <li>
       <Link
         href={href}
-        className="text-sm text-white/70 hover:text-[#1e43c8] transition-colors"
+        className="text-sm text-white/70 hover:text-accent transition-colors"
       >
         {children}
       </Link>
@@ -99,7 +99,7 @@ function FooterExternalLink({ href, children }: { href: string; children: React.
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-sm text-white/70 hover:text-[#1e43c8] transition-colors inline-flex items-center gap-1"
+        className="text-sm text-white/70 hover:text-accent transition-colors inline-flex items-center gap-1"
       >
         {children}
         <ArrowUpRight className="h-3 w-3 opacity-50" />
