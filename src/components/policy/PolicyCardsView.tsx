@@ -1,6 +1,7 @@
 'use client';
 
 import { COUNTRY_LABELS, Policy } from '@/types/policy';
+import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import { formatYears } from '@/lib/format';
 
@@ -24,7 +25,7 @@ export function PolicyCardsView({
             aria-label={`Quick view of ${policy.name}`}
           >
             <span className="font-display text-[1.375rem] leading-tight text-foreground transition-colors duration-150 ease-out group-hover:text-accent">
-              {policy.name}
+              <PolicyName name={policy.name} />
             </span>
             <span className="mt-2 line-clamp-2 text-[0.9375rem] text-muted-foreground">
               {policy.summaryShort}

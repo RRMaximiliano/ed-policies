@@ -9,6 +9,7 @@ import {
   IMPLEMENTATION_STATUS_LABELS,
   STUDY_METHODOLOGY_LABELS,
 } from '@/types/policy';
+import { PolicyName } from '@/components/policy/PolicyName';
 import { EVIDENCE_BADGE_CLASSES } from '@/lib/evidence';
 import { formatYears } from '@/lib/format';
 
@@ -62,7 +63,7 @@ export function PolicyRecord({
           )}
         </p>
         <Heading className="mt-4 pr-8 text-[2rem] leading-[1.05] tracking-[-0.02em] text-foreground [overflow-wrap:break-word] md:text-[2.5rem]">
-          {withSlashBreaks(policy.name)}
+          <PolicyName name={policy.name} />
           {policy.acronym && (
             <span className="ml-3 whitespace-nowrap text-muted-foreground">{policy.acronym}</span>
           )}
@@ -221,21 +222,6 @@ export function PolicyRecord({
         )}
     </div>
   );
-}
-
-// Names like "PROGRESA/Oportunidades/Prospera" have no spaces; allow a line
-// break after each slash instead of mid-word.
-function withSlashBreaks(name: string) {
-  return name.split('/').map((part, idx, parts) => (
-    <span key={idx}>
-      {part}
-      {idx < parts.length - 1 && (
-        <>
-          /<wbr />
-        </>
-      )}
-    </span>
-  ));
 }
 
 function FactRow({ label, children }: { label: string; children: React.ReactNode }) {

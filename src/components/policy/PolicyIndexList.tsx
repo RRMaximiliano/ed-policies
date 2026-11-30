@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { COUNTRY_LABELS, IMPLEMENTATION_STATUS_LABELS, Policy } from '@/types/policy';
+import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import { formatYears } from '@/lib/format';
 
@@ -26,7 +27,7 @@ export function PolicyIndexList({
           >
             <div className="min-w-0">
               <Heading className="text-[1.375rem] leading-tight text-foreground transition-colors duration-150 ease-out group-hover:text-accent">
-                {policy.name}
+                <PolicyName name={policy.name} />
                 {policy.acronym && (
                   <span className="meta ml-2 whitespace-nowrap align-middle text-muted-foreground">
                     {policy.acronym}

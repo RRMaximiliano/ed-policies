@@ -9,6 +9,7 @@ import {
   PolicySortKey,
   PolicySortState,
 } from '@/types/policy';
+import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import { formatYears, studyCountLabel } from '@/lib/format';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
@@ -112,7 +113,7 @@ export function PolicyResultsTable({
                     onClick={(event) => event.stopPropagation()}
                     className="font-display text-[1.25rem] leading-snug text-foreground transition-colors duration-150 ease-out [overflow-wrap:anywhere] group-hover:text-accent"
                   >
-                    {policy.name}
+                    <PolicyName name={policy.name} />
                   </Link>
                   {policy.acronym && (
                     <span className="meta ml-2 whitespace-nowrap text-muted-foreground">
@@ -162,7 +163,7 @@ export function PolicyResultsTable({
                 className="group min-w-0 flex-1 text-left"
               >
                 <span className="font-display text-[1.25rem] leading-snug text-foreground transition-colors duration-150 ease-out [overflow-wrap:anywhere] group-hover:text-accent">
-                  {policy.name}
+                  <PolicyName name={policy.name} />
                 </span>
                 {policy.acronym && (
                   <span className="meta ml-2 whitespace-nowrap text-muted-foreground">

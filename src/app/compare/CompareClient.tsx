@@ -11,6 +11,7 @@ import {
   STUDY_METHODOLOGY_LABELS,
   Policy,
 } from '@/types/policy';
+import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import policiesData from '@/data/policies.json';
 import { BackLink } from '@/components/layout/IndexHeader';
@@ -99,7 +100,7 @@ function CompareMatrix({ policies }: { policies: Policy[] }) {
                   href={`/policies/${policy.id}`}
                   className="font-display text-[1.375rem] leading-tight text-foreground transition-colors duration-150 ease-out hover:text-accent"
                 >
-                  {policy.name}
+                  <PolicyName name={policy.name} />
                 </Link>
                 {policy.acronym && (
                   <span className="meta mt-1 block text-muted-foreground">{policy.acronym}</span>
