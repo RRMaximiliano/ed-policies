@@ -20,7 +20,6 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'research/siteal');
 const API = 'https://siteal.iiep.unesco.org/api/v1/accion';
-const SITE = 'https://siteal.iiep.unesco.org';
 const USER_AGENT = 'ed-policies-catalog/1.0 (static education policy catalog)';
 const DELAY_MS = 800;
 const KEEP_BASE_TYPES = [1, 2, 27];
