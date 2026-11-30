@@ -11,8 +11,10 @@ import {
 } from '@/types/policy';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
+import { formatYears } from '@/lib/format';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { ArrowLeft, Scale } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 const allPolicies = policiesData as Policy[];
 
@@ -88,18 +90,18 @@ export default async function PolicyPage({
   };
 
   return (
-    <div className="bg-background">
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <div className="shell-wide py-8 xl:grid xl:grid-cols-[minmax(0,1fr)_320px] xl:gap-8">
+      <div className="shell-wide pt-8 md:pt-10 xl:grid xl:grid-cols-[minmax(0,1fr)_18rem] xl:gap-16">
         <div className="min-w-0">
-          <nav aria-label="Breadcrumb" className="mb-6 text-sm text-muted-foreground">
-            <ol className="flex flex-wrap items-center gap-2">
+          <nav aria-label="Breadcrumb" className="meta mb-10 text-muted-foreground">
+            <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <li>
-                <Link href="/" className="hover:text-foreground hover:underline">
+                <Link href="/" className="transition-colors duration-150 ease-out hover:text-foreground">
                   All policies
                 </Link>
               </li>
@@ -107,72 +109,35 @@ export default async function PolicyPage({
               <li>
                 <Link
                   href={`/countries/${policy.country}`}
-                  className="hover:text-foreground hover:underline"
+                  className="transition-colors duration-150 ease-out hover:text-foreground"
                 >
                   {COUNTRY_LABELS[policy.country]}
                 </Link>
               </li>
               <li aria-hidden>/</li>
               <li aria-current="page" className="text-foreground">
-                {policy.name}
+                {policy.acronym || policy.name}
               </li>
             </ol>
           </nav>
 
-          <article className="border border-border bg-white">
+          <article>
             <PolicyRecord policy={policy} headingLevel="h1" taxonomyClassName="xl:hidden" />
           </article>
 
-          <div className="mt-6 flex flex-wrap items-center gap-4 text-sm xl:hidden">
-            <Link
-              href={`/compare?policies=${policy.id}`}
-              className="inline-flex h-10 items-center gap-2 border border-foreground px-4 font-medium text-foreground transition-colors hover:bg-foreground hover:text-white"
-            >
-              <Scale className="h-4 w-4" />
-              Compare with other policies
-            </Link>
-            <Link
-              href={`/countries/${policy.country}`}
-              className="inline-flex h-10 items-center gap-2 px-2 font-medium text-muted-foreground hover:text-foreground"
-            >
-              <ArrowLeft className="h-4 w-4" />
-              All policies in {COUNTRY_LABELS[policy.country]}
-            </Link>
-          </div>
+          <PolicyActions policy={policy} className="mt-10 xl:hidden" />
 
-        {related.length > 0 && (
-          <section className="mt-10">
-            <h2 className="mb-4 font-display text-xl text-foreground">Related policies</h2>
-            <div className="grid gap-px border border-border bg-border sm:grid-cols-2">
-              {related.map((rel) => (
-                <Link
-                  key={rel.id}
-                  href={`/policies/${rel.id}`}
-                  className="group flex flex-col gap-2 bg-white p-5 transition-colors hover:bg-background"
-                >
-                  <div className="flex items-start justify-between gap-3">
-                    <h3 className="font-display leading-snug text-foreground group-hover:underline">
-                      {rel.name}
-                    </h3>
-                    <EvidenceBadge quality={rel.evidenceQuality} className="shrink-0" />
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    {COUNTRY_LABELS[rel.country]}, {rel.yearStart}
-                    {rel.isActive ? '-Present' : rel.yearEnd ? `-${rel.yearEnd}` : ''}
-                  </p>
-                  <p className="text-xs uppercase tracking-wide text-muted-foreground/80">
-                    {rel.policyTypes.map((t) => POLICY_TYPE_LABELS[t]).join(', ')}
-                  </p>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
+          {related.length > 0 && (
+            <section className="mt-20">
+              <h2 className="mb-6 text-[1.75rem] text-foreground">Related policies</h2>
+              <PolicyIndexList policies={related} headingLevel="h3" />
+            </section>
+          )}
 
-          <p className="mt-8 border-t border-border pt-4 text-xs leading-relaxed text-muted-foreground">
+          <p className="mt-10 max-w-[65ch] text-sm text-muted-foreground">
             Implementation status: {IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}.
             Spotted an error or have evaluation evidence to add? See the{' '}
-            <Link href="/contribute" className="text-accent hover:underline">
+            <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
               contribution guide
             </Link>
             .
@@ -181,14 +146,11 @@ export default async function PolicyPage({
 
         {/* Facts rail: xl only; below xl the same information lives inside the
             record header, the in-record taxonomy block, and the actions row. */}
-        <aside className="hidden xl:block">
-          <div className="sticky top-20 space-y-6">
-            <dl className="border border-border bg-white">
+        <aside className="hidden pt-14 xl:block">
+          <div className="sticky top-24">
+            <dl className="border-t border-border">
               <FactRow label="Country" value={COUNTRY_LABELS[policy.country]} />
-              <FactRow
-                label="Years"
-                value={`${policy.yearStart}${policy.isActive ? '-Present' : policy.yearEnd ? `-${policy.yearEnd}` : ''}`}
-              />
+              <FactRow label="Years" value={formatYears(policy)} />
               <FactRow
                 label="Status"
                 value={IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}
@@ -197,72 +159,63 @@ export default async function PolicyPage({
                 label="Evidence"
                 value={<EvidenceBadge quality={policy.evidenceQuality} />}
               />
-              {policy.coverage && <FactRow label="Coverage" value={policy.coverage} />}
+              <FactRow label="Studies" value={String(policy.evaluations?.length ?? 0)} />
             </dl>
 
-            <div>
-              <h2 className="mb-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                Categories
-              </h2>
-              <div className="flex flex-wrap gap-2">
-                {policy.policyTypes.map((type) => (
+            <h2 className="meta mt-8 text-muted-foreground">Categories</h2>
+            <p className="mt-2 text-sm">
+              {policy.policyTypes.map((type, idx) => (
+                <span key={type}>
+                  {idx > 0 && ', '}
                   <Link
-                    key={type}
                     href={`/topics/${type}`}
-                    className="border border-border bg-muted px-2.5 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground transition-colors hover:border-accent hover:text-foreground"
+                    className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
                   >
                     {POLICY_TYPE_LABELS[type]}
                   </Link>
-                ))}
-              </div>
-            </div>
+                </span>
+              ))}
+            </p>
 
-            <div>
-              <h2 className="mb-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                Target populations
-              </h2>
-              <div className="flex flex-wrap gap-2">
-                {policy.affectedPopulations.map((pop) => (
-                  <span
-                    key={pop}
-                    className="border border-border bg-white px-2.5 py-1.5 text-[10px] uppercase tracking-wide text-muted-foreground"
-                  >
-                    {AFFECTED_POPULATION_LABELS[pop]}
-                  </span>
-                ))}
-              </div>
-            </div>
+            <h2 className="meta mt-6 text-muted-foreground">Target populations</h2>
+            <p className="mt-2 text-sm text-foreground">
+              {policy.affectedPopulations.map((pop) => AFFECTED_POPULATION_LABELS[pop]).join(', ')}
+            </p>
 
-            <div className="space-y-3 border-t border-border pt-4 text-sm">
-              <Link
-                href={`/compare?policies=${policy.id}`}
-                className="inline-flex h-10 w-full items-center justify-center gap-2 border border-foreground px-4 font-medium text-foreground transition-colors hover:bg-foreground hover:text-white"
-              >
-                <Scale className="h-4 w-4" />
-                Compare with other policies
-              </Link>
-              <Link
-                href={`/countries/${policy.country}`}
-                className="inline-flex items-center gap-2 font-medium text-muted-foreground hover:text-foreground"
-              >
-                <ArrowLeft className="h-4 w-4" />
-                All policies in {COUNTRY_LABELS[policy.country]}
-              </Link>
-            </div>
+            <PolicyActions policy={policy} className="mt-8 border-t border-border pt-6" />
           </div>
         </aside>
       </div>
+    </>
+  );
+}
+
+function PolicyActions({ policy, className = '' }: { policy: Policy; className?: string }) {
+  return (
+    <div className={`flex flex-col items-start gap-3 text-sm ${className}`}>
+      <Link
+        href={`/compare?policies=${policy.id}`}
+        className="inline-flex items-center gap-1.5 font-medium text-accent underline-offset-4 hover:underline"
+      >
+        Compare with other policies
+        <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+      </Link>
+      <Link
+        href={`/countries/${policy.country}`}
+        className="inline-flex items-center gap-1.5 text-muted-foreground transition-colors duration-150 ease-out hover:text-foreground"
+      >
+        All policies in {COUNTRY_LABELS[policy.country]}
+        <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+      </Link>
     </div>
   );
 }
 
 function FactRow({ label, value }: { label: string; value: React.ReactNode }) {
   return (
-    <div className="flex items-baseline justify-between gap-3 border-b border-border px-4 py-3 last:border-b-0">
-      <dt className="shrink-0 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-        {label}
-      </dt>
-      <dd className="text-right text-sm text-foreground">{value}</dd>
+    <div className="flex items-baseline justify-between gap-4 border-b border-border py-2.5">
+      <dt className="meta text-muted-foreground">{label}</dt>
+      <dd className="meta text-right text-foreground">{value}</dd>
     </div>
   );
 }
