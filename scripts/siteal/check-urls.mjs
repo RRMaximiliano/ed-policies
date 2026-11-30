@@ -1,0 +1,110 @@
+#!/usr/bin/env node
+// Fetch URLs and record the result in the country's URL check log.
+//
+//   node scripts/siteal/check-urls.mjs --country mexico <requests.json>
+//
+// <requests.json> maps each URL to the strings expected on the page:
+//   { "https://dof.gob.mx/nota_detalle.php?...": ["Acuerdo 06/06/15", "2015"] }
+// Each URL is fetched with curl (one retry). The log entry records the HTTP status,
+// content type, date and, per expected string, whether it appeared. Matching
+// ignores case, accents and whitespace. PDF text comes from `pdftotext`.
+// Entries are merged into research/siteal/sources/<country>.json, sorted by URL;
+// rechecking a URL overwrites its entry.
+
+import { execFileSync } from 'node:child_process';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const USER_AGENT = 'Mozilla/5.0 (compatible; ed-policies-catalog/1.0)';
+
+const args = process.argv.slice(2);
+const country = args.includes('--country') ? args[args.indexOf('--country') + 1] : undefined;
+const requestsFile = args.find((a, j) => !a.startsWith('--') && args[j - 1] !== '--country');
+if (!country || !requestsFile) {
+  console.error('usage: check-urls.mjs --country <slug> <requests.json>');
+  process.exit(2);
+}
+
+const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').toLowerCase();
+const today = () => new Date().toISOString().slice(0, 10);
+
+// curl rather than fetch: several government hosts send incomplete certificate
+// chains that curl completes from the system store and Node rejects.
+function curl(url, file) {
+  const out = execFileSync('curl', ['-sSL', '--connect-timeout', '20', '--max-time', '600', '-A', USER_AGENT, '-o', file,
+    '-w', '%{http_code}\t%{content_type}', url]).toString();
+  const [status, contentType] = out.split('\t');
+  return { status: Number(status), contentType: contentType || null };
+}
+
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+
+// Visible text of an HTML page: charset from the header or meta tag, tags
+// dropped, entities decoded (&oacute; becomes ó through the NFD fold in norm).
+function htmlText(buf, contentType) {
+  const head = buf.subarray(0, 4096).toString('latin1');
+  const charset = (contentType?.match(/charset=([\w-]+)/i) ?? head.match(/charset=["']?([\w-]+)/i))?.[1];
+  let html;
+  try {
+    html = new TextDecoder(charset ?? 'utf-8').decode(buf);
+  } catch {
+    html = buf.toString('utf8');
+  }
+  return html
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&#(x?)([0-9a-f]+);/gi, (_, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10)))
+    .replace(/&([a-z]+);/gi, (m, name) => {
+      if (ENTITIES[name.toLowerCase()]) return ENTITIES[name.toLowerCase()];
+      const accent = name.match(/^([a-z])(acute|grave|tilde|uml|circ)$/i);
+      return accent ? accent[1] : m;
+    });
+}
+
+async function check(url, expected) {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'siteal-'));
+  const file = path.join(dir, 'body');
+  try {
+    let res;
+    try {
+      res = curl(url, file);
+    } catch {
+      res = curl(url, file); // one retry
+    }
+    const buf = await readFile(file).catch(() => Buffer.alloc(0));
+    const isPdf = res.contentType?.includes('pdf') || buf.subarray(0, 5).toString() === '%PDF-';
+    const text = isPdf ? execFileSync('pdftotext', [file, '-'], { maxBuffer: 1 << 28 }).toString('utf8') : htmlText(buf, res.contentType);
+    const body = norm(text);
+    return {
+      status: res.status,
+      contentType: res.contentType,
+      fetchedAt: today(),
+      checks: Object.fromEntries(expected.map((s) => [s, body.includes(norm(s))])),
+    };
+  } catch (err) {
+    return {
+      status: 0,
+      contentType: null,
+      fetchedAt: today(),
+      checks: Object.fromEntries(expected.map((s) => [s, false])),
+      error: err.message.split('\n')[0],
+    };
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
+const logFile = path.join(ROOT, 'research/siteal/sources', `${country}.json`);
+const log = JSON.parse(await readFile(logFile, 'utf8').catch(() => '{}'));
+const requests = JSON.parse(await readFile(requestsFile, 'utf8'));
+for (const [url, expected] of Object.entries(requests)) {
+  const r = await check(url, expected);
+  log[url] = r;
+  const failed = Object.entries(r.checks).filter(([, ok]) => !ok).map(([s]) => s);
+  console.log(`${r.status} ${url}${failed.length ? `  missing: ${failed.join(' | ')}` : ''}${r.error ? `  ${r.error}` : ''}`);
+}
+const sorted = Object.fromEntries(Object.keys(log).sort().map((k) => [k, log[k]]));
+await writeFile(logFile, JSON.stringify(sorted, null, 2) + '\n');
