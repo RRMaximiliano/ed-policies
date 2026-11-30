@@ -125,7 +125,7 @@ export function PolicyRecord({
           </Section>
           {taxonomy}
           {sources}
-          <p className="mt-12 max-w-[65ch] border-t border-border pt-6 text-muted-foreground">
+          <p className="mt-8 max-w-[65ch] text-muted-foreground">
             Know of an evaluation study of this policy?{' '}
             <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
               Add it to the catalog
