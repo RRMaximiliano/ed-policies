@@ -1,4 +1,5 @@
-import { FileJson, CheckSquare, ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
 
 export const metadata = {
   title: 'Contribute | Latin America Education Policy Database',
@@ -6,65 +7,58 @@ export const metadata = {
     'Learn how to contribute new policies, corrections, or evaluation evidence to the Latin America Education Policy Database.',
 };
 
+const CHECKLIST = [
+  'All required fields are filled out',
+  'Country code matches our standard list',
+  'Policy types and populations use valid values',
+  'Dates and numbers are accurate',
+  'Summaries are clear and factual',
+  'Evidence quality rating is justified',
+  'All evaluation studies have proper citations',
+  'DOIs or URLs provided where available',
+  'Key findings are supported by the cited sources',
+  'JSON is valid and properly formatted',
+];
+
 export default function ContributePage() {
   return (
-    <div className="min-h-screen bg-background">
-      {/* Page header */}
-      <div className="border-b border-border bg-white">
-        <div className="shell-article py-12 md:py-16">
-          <h1 className="font-display text-3xl md:text-5xl font-semibold leading-tight tracking-tight text-foreground mb-5">
-            Contribute to the database
-          </h1>
-          <p className="text-lg text-muted-foreground leading-relaxed max-w-prose">
-            This database is a community resource. We welcome contributions of new policies,
-            corrections to existing entries, and additional evaluation evidence.
+    <div className="shell-article">
+      <ReadingHeader
+        title="Contribute to the database"
+        lede="This database is a community resource. We welcome contributions of new policies, corrections to existing entries, and additional evaluation evidence."
+      />
+
+      <div className="space-y-16">
+        <ReadingSection title="How to Contribute">
+          <h3 className="font-sans text-base font-medium tracking-normal text-foreground">
+            Via GitHub <span className="meta ml-2 text-accent">Recommended</span>
+          </h3>
+          <p className="mt-2">
+            Fork the repository, add or edit entries in{' '}
+            <code className="font-mono text-[0.875em] text-foreground">policies.json</code>, and
+            submit a Pull Request with sources for all claims.
           </p>
-        </div>
-      </div>
-
-      <div className="shell-article py-12 md:py-16">
-        {/* How to Contribute */}
-        <section className="mb-16">
-          <SectionHeader>How to Contribute</SectionHeader>
-          <div className="max-w-prose space-y-6 text-muted-foreground leading-relaxed">
-            <div>
-              <h3 className="font-medium text-foreground mb-2">Via GitHub <span className="text-xs text-accent uppercase tracking-wide ml-2">Recommended</span></h3>
-              <p className="mb-3">
-                Fork the repository, add or edit entries in <code className="bg-muted px-1.5 py-0.5 text-foreground text-sm">policies.json</code>,
-                and submit a Pull Request with sources for all claims.
-              </p>
-              <a
-                href="https://github.com/RRMaximiliano/ed-policies"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm text-accent hover:underline"
-              >
-                View repository
-                <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-            </div>
-            <div>
-              <h3 className="font-medium text-foreground mb-2">Via Email</h3>
-              <p>
-                Send policy information or corrections directly to our team with relevant details and source citations.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Policy Entry Template */}
-        <section className="mb-16">
-          <SectionHeader>Policy Entry Template</SectionHeader>
-          <p className="max-w-prose text-muted-foreground mb-6 leading-relaxed">
-            Each policy entry should include the following information:
+          <a
+            href="https://github.com/RRMaximiliano/ed-policies"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2 inline-flex items-center gap-1 text-sm text-accent underline-offset-4 hover:underline"
+          >
+            View repository
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+          </a>
+          <h3 className="mt-8 font-sans text-base font-medium tracking-normal text-foreground">
+            Via Email
+          </h3>
+          <p className="mt-2">
+            Send policy information or corrections directly to our team with relevant details and
+            source citations.
           </p>
+        </ReadingSection>
 
-          <div className="bg-white border border-border overflow-hidden">
-            <div className="flex items-center gap-3 px-5 py-4 bg-muted border-b border-border">
-              <FileJson className="h-5 w-5 text-accent" />
-              <span className="font-medium text-foreground">Required Fields</span>
-            </div>
-            <pre className="p-5 overflow-x-auto text-xs text-muted-foreground leading-relaxed">
+        <ReadingSection title="Policy Entry Template">
+          <p>Each policy entry should include the following information:</p>
+          <pre className="mt-6 overflow-x-auto bg-muted p-5 font-mono text-xs leading-relaxed text-foreground">
 {`{
   "id": "unique-policy-slug",
   "name": "Full Policy Name",
@@ -110,44 +104,26 @@ export default function ContributePage() {
   ],
   "keyReferences": []
 }`}
-            </pre>
-          </div>
-        </section>
+          </pre>
+        </ReadingSection>
 
-        {/* Submission Checklist */}
-        <section className="mb-16">
-          <SectionHeader>Submission Checklist</SectionHeader>
-          <div className="bg-white border border-border">
-            <div className="flex items-center gap-3 px-5 py-4 bg-muted border-b border-border">
-              <CheckSquare className="h-5 w-5 text-accent" />
-              <span className="font-medium text-foreground">Before Submitting</span>
-            </div>
-            <ul className="p-5 space-y-3">
-              {[
-                'All required fields are filled out',
-                'Country code matches our standard list',
-                'Policy types and populations use valid values',
-                'Dates and numbers are accurate',
-                'Summaries are clear and factual',
-                'Evidence quality rating is justified',
-                'All evaluation studies have proper citations',
-                'DOIs or URLs provided where available',
-                'Key findings are supported by the cited sources',
-                'JSON is valid and properly formatted',
-              ].map((item, idx) => (
-                <li key={idx} className="flex items-start gap-3 text-sm text-muted-foreground">
-                  <CheckSquare className="h-4 w-4 text-evidence-high mt-0.5 shrink-0" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        <ReadingSection title="Submission Checklist">
+          <ol className="border-t border-border">
+            {CHECKLIST.map((item, idx) => (
+              <li
+                key={item}
+                className="grid grid-cols-[2.5rem_1fr] border-b border-border py-2.5 text-sm"
+              >
+                <span className="meta pt-0.5 text-muted-foreground">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                {item}
+              </li>
+            ))}
+          </ol>
+        </ReadingSection>
 
-        {/* Valid Field Values */}
-        <section className="mb-16">
-          <SectionHeader>Valid Field Values</SectionHeader>
-
+        <ReadingSection title="Valid Field Values">
           <div className="space-y-8">
             <FieldValueGroup
               title="Countries"
@@ -185,29 +161,16 @@ export default function ContributePage() {
               ]}
             />
           </div>
-        </section>
+        </ReadingSection>
 
-        {/* Questions */}
-        <section>
-          <SectionHeader>Questions?</SectionHeader>
-          <div className="bg-muted border-l-4 border-accent p-6">
-            <p className="max-w-prose text-muted-foreground leading-relaxed">
-              If you have questions about contributing or need help with the submission process, please
-              open an issue on GitHub or contact us directly. We appreciate your contributions to making
-              this resource more comprehensive and accurate.
-            </p>
-          </div>
-        </section>
+        <ReadingSection title="Questions?">
+          <p>
+            If you have questions about contributing or need help with the submission process,
+            please open an issue on GitHub or contact us directly. We appreciate your
+            contributions to making this resource more comprehensive and accurate.
+          </p>
+        </ReadingSection>
       </div>
-    </div>
-  );
-}
-
-function SectionHeader({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex items-center gap-4 mb-6">
-      <h2 className="font-display text-2xl text-foreground">{children}</h2>
-      <div className="flex-1 h-[1px] bg-border" />
     </div>
   );
 }
@@ -215,17 +178,10 @@ function SectionHeader({ children }: { children: React.ReactNode }) {
 function FieldValueGroup({ title, values }: { title: string; values: string[] }) {
   return (
     <div>
-      <h3 className="font-medium text-foreground mb-3">{title}</h3>
-      <div className="flex flex-wrap gap-2">
-        {values.map((value) => (
-          <span
-            key={value}
-            className="font-mono text-xs bg-white border border-border px-2.5 py-1.5 text-muted-foreground hover:border-accent/50 hover:text-foreground transition-colors"
-          >
-            {value}
-          </span>
-        ))}
-      </div>
+      <h3 className="meta tracking-[0.05em] text-muted-foreground">{title}</h3>
+      <p className="mt-2 font-mono text-[0.8125rem] leading-relaxed text-foreground">
+        {values.join(', ')}
+      </p>
     </div>
   );
 }

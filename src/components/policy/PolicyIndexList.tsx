@@ -37,7 +37,7 @@ export function PolicyIndexList({
                 {policy.summaryShort}
               </p>
             </div>
-            <p className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground md:justify-end md:pt-1.5 md:text-right">
+            <p className="meta flex flex-wrap content-start gap-x-3 gap-y-1 text-muted-foreground md:justify-end md:pt-1.5 md:text-right">
               {showCountry && (
                 <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
               )}
