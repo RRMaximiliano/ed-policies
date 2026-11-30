@@ -7,7 +7,16 @@ export function formatYears(policy: Pick<Policy, 'yearStart' | 'yearEnd' | 'isAc
   return String(policy.yearStart);
 }
 
-export function studyCountLabel(policy: Pick<Policy, 'evaluations'>) {
-  const count = policy.evaluations?.length ?? 0;
+// Null for a listed policy: nobody has looked for studies, so zero would be false.
+export function studyCount(policy: Policy): number | null {
+  return policy.entryType === 'documented' ? (policy.evaluations?.length ?? 0) : null;
+}
+
+export function studyCountLabel(count: number) {
   return `${count} ${count === 1 ? 'study' : 'studies'}`;
+}
+
+// "Brazil, Ceará" for a subnational policy, "Brazil" otherwise.
+export function formatPlace(country: string, jurisdiction?: string) {
+  return jurisdiction ? `${country}, ${jurisdiction}` : country;
 }

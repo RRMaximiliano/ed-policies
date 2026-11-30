@@ -2,12 +2,26 @@ import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import {
   FilterState,
-  DEFAULT_FILTERS,
   Country,
   PolicyType,
   AffectedPopulation,
   EvidenceQuality,
+  InstrumentType,
 } from '@/types/policy';
+import { EARLIEST_POLICY_YEAR } from '@/data/catalog';
+
+// "All years": the range opens at the oldest policy in the data, so no entry
+// is hidden by default however far back the catalog reaches.
+export const DEFAULT_FILTERS: FilterState = {
+  searchQuery: '',
+  countries: [],
+  policyTypes: [],
+  affectedPopulations: [],
+  evidenceQuality: [],
+  instrumentTypes: [],
+  activeOnly: false,
+  yearRange: [EARLIEST_POLICY_YEAR, new Date().getFullYear()],
+};
 
 interface FilterStore extends FilterState {
   // Actions
@@ -16,6 +30,7 @@ interface FilterStore extends FilterState {
   togglePolicyType: (type: PolicyType) => void;
   toggleAffectedPopulation: (population: AffectedPopulation) => void;
   toggleEvidenceQuality: (quality: EvidenceQuality) => void;
+  toggleInstrumentType: (type: InstrumentType) => void;
   setActiveOnly: (active: boolean) => void;
   setYearRange: (range: [number, number]) => void;
   clearFilters: () => void;
@@ -61,6 +76,13 @@ export const useFilterStore = create<FilterStore>()(
             : [...state.evidenceQuality, quality],
         })),
 
+      toggleInstrumentType: (type) =>
+        set((state) => ({
+          instrumentTypes: state.instrumentTypes.includes(type)
+            ? state.instrumentTypes.filter((t) => t !== type)
+            : [...state.instrumentTypes, type],
+        })),
+
       setActiveOnly: (active) => set({ activeOnly: active }),
 
       setYearRange: (range) => set({ yearRange: range }),
@@ -77,6 +99,7 @@ export const useFilterStore = create<FilterStore>()(
           state.policyTypes.length > 0 ||
           state.affectedPopulations.length > 0 ||
           state.evidenceQuality.length > 0 ||
+          state.instrumentTypes.length > 0 ||
           state.activeOnly ||
           state.yearRange[0] !== DEFAULT_FILTERS.yearRange[0] ||
           state.yearRange[1] !== DEFAULT_FILTERS.yearRange[1]
@@ -91,6 +114,7 @@ export const useFilterStore = create<FilterStore>()(
         count += state.policyTypes.length;
         count += state.affectedPopulations.length;
         count += state.evidenceQuality.length;
+        count += state.instrumentTypes.length;
         if (state.activeOnly) count++;
         if (
           state.yearRange[0] !== DEFAULT_FILTERS.yearRange[0] ||
@@ -108,6 +132,7 @@ export const useFilterStore = create<FilterStore>()(
         policyTypes: state.policyTypes,
         affectedPopulations: state.affectedPopulations,
         evidenceQuality: state.evidenceQuality,
+        instrumentTypes: state.instrumentTypes,
         activeOnly: state.activeOnly,
         yearRange: state.yearRange,
       }),

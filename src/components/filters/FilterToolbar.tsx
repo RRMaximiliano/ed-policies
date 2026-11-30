@@ -15,11 +15,13 @@ import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
   EVIDENCE_QUALITY_LABELS,
+  INSTRUMENT_TYPE_LABELS,
   POLICY_TYPE_LABELS,
   Country,
   EvidenceQuality,
   PolicyType,
 } from '@/types/policy';
+import { evidencePhrase } from '@/lib/evidence';
 import { ChevronDown, X } from 'lucide-react';
 
 interface FilterToolbarProps {
@@ -27,6 +29,7 @@ interface FilterToolbarProps {
   typeCounts?: Map<string, number>;
   populationCounts?: Map<string, number>;
   evidenceCounts?: Map<string, number>;
+  instrumentCounts?: Map<string, number>;
 }
 
 export function FilterToolbar({
@@ -34,6 +37,7 @@ export function FilterToolbar({
   typeCounts,
   populationCounts,
   evidenceCounts,
+  instrumentCounts,
 }: FilterToolbarProps) {
   const {
     searchQuery,
@@ -41,11 +45,13 @@ export function FilterToolbar({
     policyTypes,
     affectedPopulations,
     evidenceQuality,
+    instrumentTypes,
     activeOnly,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
     toggleEvidenceQuality,
+    toggleInstrumentType,
     setSearchQuery,
     setActiveOnly,
     clearFilters,
@@ -141,6 +147,7 @@ export function FilterToolbar({
                 typeCounts={typeCounts}
                 populationCounts={populationCounts}
                 evidenceCounts={evidenceCounts}
+                instrumentCounts={instrumentCounts}
               />
             </div>
           </SheetContent>
@@ -170,8 +177,15 @@ export function FilterToolbar({
           {evidenceQuality.map((quality) => (
             <FilterChip
               key={quality}
-              label={`${EVIDENCE_QUALITY_LABELS[quality]} evidence`}
+              label={evidencePhrase(quality)}
               onRemove={() => toggleEvidenceQuality(quality)}
+            />
+          ))}
+          {instrumentTypes.map((type) => (
+            <FilterChip
+              key={type}
+              label={INSTRUMENT_TYPE_LABELS[type]}
+              onRemove={() => toggleInstrumentType(type)}
             />
           ))}
           {affectedPopulations.map((population) => (

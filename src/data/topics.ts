@@ -27,5 +27,14 @@ export const TOPIC_DESCRIPTIONS: Record<PolicyType, string> = {
   infrastructure:
     'School construction and facility investment programs, including rural one-room schools and flagship campus networks.',
   governance:
-    'Reforms to who runs schools and how: decentralization, community management, accountability systems, and education financing rules.',
+    'Reforms to who runs schools and how: decentralization, community management, accountability systems, and the framework laws that organize the education system.',
+  tvet: 'Technical and vocational education and training: technical secondary schools, apprenticeships, and national training services that prepare students and workers for a trade.',
+  'inclusive-ed':
+    'Policies for students with disabilities and special educational needs, from special schools to the inclusion of every student in regular classrooms.',
+  assessment:
+    'National tests, evaluation institutes, and quality assurance agencies that measure what students learn and how schools and universities perform.',
+  'adult-ed':
+    'Literacy campaigns, second-chance schooling, and basic education programs for adults and young people who left school early.',
+  financing:
+    'Rules that decide how education is paid for: per-student formulas, transfers to schools and to subnational governments, and spending targets set in law.',
 };

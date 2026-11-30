@@ -1,17 +1,21 @@
 import Link from 'next/link';
 import {
   Policy,
+  DocumentedPolicy,
+  Source,
   COUNTRY_LABELS,
   POLICY_TYPE_LABELS,
   AFFECTED_POPULATION_LABELS,
   EVIDENCE_QUALITY_LABELS,
   EVIDENCE_QUALITY_DESCRIPTIONS,
   IMPLEMENTATION_STATUS_LABELS,
+  INSTRUMENT_TYPE_LABELS,
   STUDY_METHODOLOGY_LABELS,
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EVIDENCE_BADGE_CLASSES } from '@/lib/evidence';
+import { EVIDENCE_BADGE_CLASSES, evidencePhrase } from '@/lib/evidence';
 import { formatYears } from '@/lib/format';
+import { ArrowUpRight } from 'lucide-react';
 
 interface PolicyRecordProps {
   policy: Policy;
@@ -25,24 +29,41 @@ interface PolicyRecordProps {
   taxonomyClassName?: string;
 }
 
+type SectionHeadingTag = 'h2' | 'h3';
+
 export function PolicyRecord({
   policy,
   headingLevel = 'h2',
   taxonomyClassName = '',
 }: PolicyRecordProps) {
   const Heading = headingLevel;
-  const SectionHeading = headingLevel === 'h1' ? 'h2' : 'h3';
-  const evaluations = policy.evaluations ?? [];
-  const references = policy.keyReferences ?? [];
+  const sectionHeading: SectionHeadingTag = headingLevel === 'h1' ? 'h2' : 'h3';
 
-  const section = (title: string, children: React.ReactNode, aside?: React.ReactNode) => (
-    <section className="mt-12 border-t border-border pt-6">
-      <div className="mb-4 flex flex-wrap items-baseline gap-x-4 gap-y-1">
-        <SectionHeading className="text-[1.375rem] text-foreground">{title}</SectionHeading>
-        {aside}
-      </div>
-      {children}
-    </section>
+  const taxonomy = (
+    <dl className={`mt-12 border-t border-border ${taxonomyClassName}`}>
+      <FactRow label="Categories">
+        {policy.policyTypes.map((type, idx) => (
+          <span key={type}>
+            {idx > 0 && ', '}
+            <Link
+              href={`/topics/${type}`}
+              className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+            >
+              {POLICY_TYPE_LABELS[type]}
+            </Link>
+          </span>
+        ))}
+      </FactRow>
+      <FactRow label="Target populations">
+        {policy.affectedPopulations.map((pop) => AFFECTED_POPULATION_LABELS[pop]).join(', ')}
+      </FactRow>
+    </dl>
+  );
+
+  const sources = policy.sources && policy.sources.length > 0 && (
+    <Section title="Sources" as={sectionHeading}>
+      <SourceList sources={policy.sources} />
+    </Section>
   );
 
   return (
@@ -50,8 +71,7 @@ export function PolicyRecord({
       <header>
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
           <span className={EVIDENCE_BADGE_CLASSES[policy.evidenceQuality]}>
-            {EVIDENCE_QUALITY_LABELS[policy.evidenceQuality]}
-            {policy.evidenceQuality !== 'none' && ' evidence'}
+            {evidencePhrase(policy.evidenceQuality)}
           </span>
           <span aria-hidden>·</span>
           <span>{IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}</span>
@@ -71,25 +91,72 @@ export function PolicyRecord({
         {policy.nameLocal && (
           <p className="mt-2 italic text-muted-foreground">{policy.nameLocal}</p>
         )}
-        <p className="meta mt-5 text-muted-foreground">
+        <p className="meta mt-5 flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
           <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
-          <span aria-hidden className="mx-3">
-            ·
-          </span>
-          {formatYears(policy)}
+          {policy.jurisdiction && (
+            <>
+              <span aria-hidden>·</span>
+              <span className="text-foreground">{policy.jurisdiction}</span>
+            </>
+          )}
+          <span aria-hidden>·</span>
+          <span>{formatYears(policy)}</span>
         </p>
+        {policy.instrument && (
+          <p className="meta mt-1 text-muted-foreground">
+            {INSTRUMENT_TYPE_LABELS[policy.instrument.type]}
+            {policy.instrument.reference && <>, {policy.instrument.reference}</>}
+          </p>
+        )}
         {policy.coverage && (
           <p className="mt-2 max-w-[65ch] text-sm text-muted-foreground">{policy.coverage}</p>
         )}
       </header>
 
-      {section(
-        'Summary',
-        <p className="max-w-[65ch] text-foreground">{policy.summaryLong}</p>
+      {policy.entryType === 'documented' ? (
+        <>
+          <DocumentedBody policy={policy} as={sectionHeading} taxonomy={taxonomy} />
+          {sources}
+        </>
+      ) : (
+        <>
+          <Section title="Summary" as={sectionHeading}>
+            <p className="max-w-[65ch] text-foreground">{policy.summaryShort}</p>
+          </Section>
+          {taxonomy}
+          {sources}
+          <p className="mt-12 max-w-[65ch] border-t border-border pt-6 text-muted-foreground">
+            Know of an evaluation study of this policy?{' '}
+            <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
+              Add it to the catalog
+            </Link>
+            .
+          </p>
+        </>
       )}
+    </div>
+  );
+}
 
-      {section(
-        'Objectives',
+function DocumentedBody({
+  policy,
+  as,
+  taxonomy,
+}: {
+  policy: DocumentedPolicy;
+  as: SectionHeadingTag;
+  taxonomy: React.ReactNode;
+}) {
+  const evaluations = policy.evaluations ?? [];
+  const references = policy.keyReferences ?? [];
+
+  return (
+    <>
+      <Section title="Summary" as={as}>
+        <p className="max-w-[65ch] text-foreground">{policy.summaryLong}</p>
+      </Section>
+
+      <Section title="Objectives" as={as}>
         <ol className="max-w-[65ch] space-y-2">
           {policy.objectives.map((objective, idx) => (
             <li key={idx} className="grid grid-cols-[2rem_1fr]">
@@ -98,66 +165,50 @@ export function PolicyRecord({
             </li>
           ))}
         </ol>
-      )}
+      </Section>
 
-      {section('Mechanisms', <p className="max-w-[65ch]">{policy.mechanisms}</p>)}
+      <Section title="Mechanisms" as={as}>
+        <p className="max-w-[65ch]">{policy.mechanisms}</p>
+      </Section>
 
-      <dl className={`mt-12 border-t border-border ${taxonomyClassName}`}>
-        <FactRow label="Categories">
-          {policy.policyTypes.map((type, idx) => (
-            <span key={type}>
-              {idx > 0 && ', '}
-              <Link
-                href={`/topics/${type}`}
-                className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+      {taxonomy}
+
+      <Section
+        title="Evidence and impact"
+        as={as}
+        aside={
+          <span className={`meta ${EVIDENCE_BADGE_CLASSES[policy.evidenceQuality]}`}>
+            {EVIDENCE_QUALITY_LABELS[policy.evidenceQuality]}
+          </span>
+        }
+      >
+        <p className="max-w-[65ch] text-sm text-muted-foreground">
+          {EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}
+        </p>
+        <p className="mt-4 max-w-[65ch]">{policy.impactSummary}</p>
+
+        {policy.keyOutcomes.length > 0 && (
+          <dl className="mt-8 border-t border-border">
+            {policy.keyOutcomes.map((outcome, idx) => (
+              <div
+                key={idx}
+                className="grid gap-x-8 gap-y-1 border-b border-border py-3 sm:grid-cols-[minmax(0,13rem)_1fr]"
               >
-                {POLICY_TYPE_LABELS[type]}
-              </Link>
-            </span>
-          ))}
-        </FactRow>
-        <FactRow label="Target populations">
-          {policy.affectedPopulations.map((pop) => AFFECTED_POPULATION_LABELS[pop]).join(', ')}
-        </FactRow>
-      </dl>
+                <dt className="font-medium text-foreground">{outcome.metric}</dt>
+                <dd>
+                  {outcome.effect}
+                  {outcome.source && (
+                    <span className="meta mt-1 block text-muted-foreground">{outcome.source}</span>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
+      </Section>
 
-      {section(
-        'Evidence and impact',
-        <>
-          <p className="max-w-[65ch] text-sm text-muted-foreground">
-            {EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}
-          </p>
-          <p className="mt-4 max-w-[65ch]">{policy.impactSummary}</p>
-
-          {policy.keyOutcomes.length > 0 && (
-            <dl className="mt-8 border-t border-border">
-              {policy.keyOutcomes.map((outcome, idx) => (
-                <div
-                  key={idx}
-                  className="grid gap-x-8 gap-y-1 border-b border-border py-3 sm:grid-cols-[minmax(0,13rem)_1fr]"
-                >
-                  <dt className="font-medium text-foreground">{outcome.metric}</dt>
-                  <dd>
-                    {outcome.effect}
-                    {outcome.source && (
-                      <span className="meta mt-1 block text-muted-foreground">
-                        {outcome.source}
-                      </span>
-                    )}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          )}
-        </>,
-        <span className={`meta ${EVIDENCE_BADGE_CLASSES[policy.evidenceQuality]}`}>
-          {EVIDENCE_QUALITY_LABELS[policy.evidenceQuality]}
-        </span>
-      )}
-
-      {section(
-        'Evaluation studies',
-        evaluations.length > 0 ? (
+      <Section title="Evaluation studies" as={as}>
+        {evaluations.length > 0 ? (
           <ol className="space-y-8">
             {evaluations.map((study, idx) => (
               <li key={idx} className="grid grid-cols-[2rem_1fr]">
@@ -196,12 +247,11 @@ export function PolicyRecord({
               which also makes it a candidate for future research.
             </p>
           </div>
-        )
-      )}
+        )}
+      </Section>
 
-      {references.length > 0 &&
-        section(
-          'Key references',
+      {references.length > 0 && (
+        <Section title="Key references" as={as}>
           <ul className="max-w-[65ch] space-y-3">
             {references.map((ref, idx) => (
               <li key={idx} className="pl-6 -indent-6 text-sm text-muted-foreground">
@@ -219,8 +269,55 @@ export function PolicyRecord({
               </li>
             ))}
           </ul>
-        )}
-    </div>
+        </Section>
+      )}
+    </>
+  );
+}
+
+function Section({
+  title,
+  as: SectionHeading,
+  aside,
+  children,
+}: {
+  title: string;
+  as: SectionHeadingTag;
+  aside?: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  return (
+    <section className="mt-12 border-t border-border pt-6">
+      <div className="mb-4 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+        <SectionHeading className="text-[1.375rem] text-foreground">{title}</SectionHeading>
+        {aside}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+function SourceList({ sources }: { sources: Source[] }) {
+  return (
+    <ul className="max-w-[65ch] border-t border-border">
+      {sources.map((source) => (
+        <li
+          key={source.url}
+          className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-border py-3"
+        >
+          <a
+            href={source.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-baseline gap-1 text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+          >
+            {source.label}
+            <ArrowUpRight className="h-3.5 w-3.5 shrink-0 self-center text-muted-foreground" aria-hidden />
+          </a>
+          <span className="meta text-muted-foreground">Accessed {source.accessed}</span>
+        </li>
+      ))}
+    </ul>
   );
 }
 

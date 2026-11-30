@@ -4,15 +4,12 @@ import {
   EVIDENCE_QUALITY_DESCRIPTIONS,
   POLICY_TYPE_LABELS,
   EvidenceQuality,
-  Policy,
   PolicyType,
 } from '@/types/policy';
 import { ArrowUpRight } from 'lucide-react';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
-import policiesData from '@/data/policies.json';
-
-const allPolicies = policiesData as Policy[];
+import { allPolicies } from '@/data/catalog';
 const countryCount = new Set(allPolicies.map((policy) => policy.country)).size;
 
 export const metadata = {
@@ -60,6 +57,11 @@ const CATEGORY_GLOSSES: Record<PolicyType, string> = {
   curriculum: 'Curriculum reforms, literacy programs, and structured pedagogy',
   infrastructure: 'School construction and facilities',
   governance: 'Decentralization, school management, and accountability',
+  tvet: 'Technical schools, apprenticeships, and job training',
+  'inclusive-ed': 'Disability, special education, and inclusion',
+  assessment: 'National tests and quality agencies',
+  'adult-ed': 'Adult literacy and second-chance schooling',
+  financing: 'Funding formulas and transfers',
 };
 
 const SOURCES = [
@@ -90,8 +92,9 @@ export default function AboutPage() {
 
         <ReadingSection title="Evidence ratings">
           <p>
-            Each policy gets one of five ratings, based on how rigorous and consistent its
-            evaluation studies are.
+            Each documented policy gets one of five ratings, based on how rigorous and consistent
+            its evaluation studies are. A listed policy has its instrument, year, summary and
+            sources, and shows Not reviewed until someone searches for its evaluation studies.
           </p>
           <dl className="mt-6 border-t border-border">
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (

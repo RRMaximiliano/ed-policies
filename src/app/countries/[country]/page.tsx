@@ -1,17 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import policiesData from '@/data/policies.json';
-import {
-  COUNTRY_LABELS,
-  Country,
-  Policy,
-} from '@/types/policy';
+import { allPolicies } from '@/data/catalog';
+import { COUNTRY_LABELS, Country } from '@/types/policy';
+import { studyCount } from '@/lib/format';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
 import { BackLink, CountsLine } from '@/components/layout/IndexHeader';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
-const allPolicies = policiesData as Policy[];
 const countrySlugs = Object.keys(COUNTRY_LABELS) as Country[];
 
 export const dynamicParams = false;
@@ -57,7 +53,7 @@ export default async function CountryPage({
     .filter((p) => p.country === slug)
     .sort((a, b) => b.yearStart - a.yearStart);
 
-  const evaluatedCount = policies.filter((p) => (p.evaluations?.length ?? 0) > 0).length;
+  const evaluatedCount = policies.filter((p) => (studyCount(p) ?? 0) > 0).length;
   const activeCount = policies.filter((p) => p.isActive).length;
 
   return (

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { COUNTRY_LABELS, IMPLEMENTATION_STATUS_LABELS, Policy } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
-import { formatYears } from '@/lib/format';
+import { formatPlace, formatYears } from '@/lib/format';
 
 // Catalog rows for static pages (country, topic, related policies): name and
 // summary on the left, mono facts on the right, a hairline under each row.
@@ -40,7 +40,12 @@ export function PolicyIndexList({
             </div>
             <p className="meta flex flex-wrap content-start gap-x-3 gap-y-1 text-muted-foreground md:justify-end md:pt-1.5 md:text-right">
               {showCountry && (
-                <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
+                <span className="text-foreground">
+                  {formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+                </span>
+              )}
+              {!showCountry && policy.jurisdiction && (
+                <span className="text-foreground">{policy.jurisdiction}</span>
               )}
               <span>{formatYears(policy)}</span>
               <span>{IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}</span>

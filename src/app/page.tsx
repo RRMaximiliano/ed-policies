@@ -23,9 +23,9 @@ import {
   Policy,
   PolicySortState,
 } from '@/types/policy';
-import policiesData from '@/data/policies.json';
+import { allPolicies } from '@/data/catalog';
+import { studyCount } from '@/lib/format';
 
-const allPolicies = policiesData as Policy[];
 const compareLimit = 4;
 
 const evidenceRank: Record<EvidenceQuality, number> = {
@@ -34,6 +34,7 @@ const evidenceRank: Record<EvidenceQuality, number> = {
   emerging: 3,
   low: 2,
   none: 1,
+  'not-reviewed': 0,
 };
 
 function PolicyBrowser() {
@@ -118,6 +119,7 @@ function PolicyBrowser() {
           typeCounts={filterOptions.typeCounts}
           populationCounts={filterOptions.populationCounts}
           evidenceCounts={filterOptions.evidenceCounts}
+          instrumentCounts={filterOptions.instrumentCounts}
         />
 
         <section aria-labelledby="results-heading" className="mt-10">
@@ -279,7 +281,7 @@ function sortPolicies(policies: Policy[], sort: PolicySortState) {
       return evidenceTie;
     }
 
-    const studyTie = (b.evaluations?.length ?? 0) - (a.evaluations?.length ?? 0);
+    const studyTie = (studyCount(b) ?? -1) - (studyCount(a) ?? -1);
     if (studyTie !== 0) {
       return studyTie;
     }
@@ -299,7 +301,7 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
     case 'evidence':
       return evidenceRank[a.evidenceQuality] - evidenceRank[b.evidenceQuality];
     case 'studies':
-      return (a.evaluations?.length ?? 0) - (b.evaluations?.length ?? 0);
+      return (studyCount(a) ?? -1) - (studyCount(b) ?? -1);
     case 'relevance':
     default:
       return 0;

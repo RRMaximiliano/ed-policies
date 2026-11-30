@@ -3,6 +3,7 @@
 import { useMemo } from 'react';
 import { Policy, FilterState } from '@/types/policy';
 import { useSearch } from './useSearch';
+import { studyCount } from '@/lib/format';
 
 function filterPolicies(policies: Policy[], filters: FilterState): Policy[] {
   return policies.filter((policy) => {
@@ -35,6 +36,14 @@ function filterPolicies(policies: Policy[], filters: FilterState): Policy[] {
       return false;
     }
 
+    // Instrument type filter: a policy with no recorded instrument never matches
+    if (
+      filters.instrumentTypes.length > 0 &&
+      !(policy.instrument && filters.instrumentTypes.includes(policy.instrument.type))
+    ) {
+      return false;
+    }
+
     // Active only filter
     if (filters.activeOnly && !policy.isActive) {
       return false;
@@ -46,10 +55,6 @@ function filterPolicies(policies: Policy[], filters: FilterState): Policy[] {
     }
     if (policy.yearEnd && policy.yearEnd < filters.yearRange[0]) {
       return false;
-    }
-    if (!policy.yearEnd && policy.yearStart < filters.yearRange[0]) {
-      // For active policies without end date, check if they started before range
-      // We want to include them if they're still active
     }
 
     return true;
@@ -83,9 +88,8 @@ export function usePolicies(
   const stats = useMemo(() => {
     const countries = new Set(allPolicies.map((p) => p.country));
     const activeCount = allPolicies.filter((p) => p.isActive).length;
-    const evaluatedCount = allPolicies.filter(
-      (p) => (p.evaluations?.length ?? 0) > 0
-    ).length;
+    // Evaluated means a documented policy with at least one evaluation study.
+    const evaluatedCount = allPolicies.filter((p) => (studyCount(p) ?? 0) > 0).length;
     const highEvidenceCount = allPolicies.filter((p) => p.evidenceQuality === 'high').length;
 
     return {
@@ -111,6 +115,7 @@ export function useFilterOptions(policies: Policy[]) {
     const typeCounts = new Map<string, number>();
     const populationCounts = new Map<string, number>();
     const evidenceCounts = new Map<string, number>();
+    const instrumentCounts = new Map<string, number>();
 
     policies.forEach((policy) => {
       // Country
@@ -126,6 +131,11 @@ export function useFilterOptions(policies: Policy[]) {
         populationCounts.set(pop, (populationCounts.get(pop) || 0) + 1);
       });
 
+      if (policy.instrument) {
+        const type = policy.instrument.type;
+        instrumentCounts.set(type, (instrumentCounts.get(type) || 0) + 1);
+      }
+
       // Evidence quality
       evidenceCounts.set(
         policy.evidenceQuality,
@@ -138,6 +148,7 @@ export function useFilterOptions(policies: Policy[]) {
       typeCounts,
       populationCounts,
       evidenceCounts,
+      instrumentCounts,
     };
   }, [policies]);
 }

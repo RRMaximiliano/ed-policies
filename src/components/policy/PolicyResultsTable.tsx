@@ -11,7 +11,7 @@ import {
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
-import { formatYears, studyCountLabel } from '@/lib/format';
+import { formatPlace, formatYears, studyCount, studyCountLabel } from '@/lib/format';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 
 interface PolicyResultsTableProps {
@@ -121,14 +121,19 @@ export function PolicyResultsTable({
                     </span>
                   )}
                 </td>
-                <td className="meta px-3 py-4 text-foreground">{COUNTRY_LABELS[policy.country]}</td>
+                <td className="meta px-3 py-4 text-foreground">
+                  {COUNTRY_LABELS[policy.country]}
+                  {policy.jurisdiction && (
+                    <span className="block text-muted-foreground">{policy.jurisdiction}</span>
+                  )}
+                </td>
                 <td className="meta whitespace-nowrap px-3 py-4 text-muted-foreground">
                   {formatYears(policy)}
                 </td>
                 <td className="px-3 py-4">
                   <EvidenceBadge quality={policy.evidenceQuality} />
                 </td>
-                <td className="meta px-3 py-4 text-foreground">{policy.evaluations?.length ?? 0}</td>
+                <td className="meta px-3 py-4 text-foreground">{studyCount(policy) ?? '-'}</td>
                 <td className="px-3 py-4 text-sm text-muted-foreground">
                   {formatList(policy.policyTypes.map((type) => POLICY_TYPE_LABELS[type]))}
                 </td>
@@ -149,6 +154,7 @@ export function PolicyResultsTable({
         {policies.map((policy) => {
           const isSelected = selectedCompareIds.includes(policy.id);
           const isDisabled = !isSelected && selectedCompareIds.length >= compareLimit;
+          const studies = studyCount(policy);
 
           return (
             <li
@@ -171,13 +177,19 @@ export function PolicyResultsTable({
                   </span>
                 )}
                 <span className="meta mt-2 flex flex-wrap gap-x-2 gap-y-1 text-muted-foreground">
-                  <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
+                  <span className="text-foreground">
+                    {formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+                  </span>
                   <span aria-hidden>·</span>
                   <span>{formatYears(policy)}</span>
                   <span aria-hidden>·</span>
                   <EvidenceBadge quality={policy.evidenceQuality} />
-                  <span aria-hidden>·</span>
-                  <span>{studyCountLabel(policy)}</span>
+                  {studies !== null && (
+                    <>
+                      <span aria-hidden>·</span>
+                      <span>{studyCountLabel(studies)}</span>
+                    </>
+                  )}
                 </span>
                 <span className="mt-2 block text-sm text-muted-foreground">
                   {formatList(policy.policyTypes.map((type) => POLICY_TYPE_LABELS[type]))}

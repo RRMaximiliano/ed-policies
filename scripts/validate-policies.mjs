@@ -5,7 +5,7 @@
  * script must run without a TS toolchain). Any schema change there must be
  * mirrored here in the same commit.
  *
- * Usage: node scripts/validate-policies.mjs
+ * Usage: node scripts/validate-policies.mjs [path/to/policies.json]
  * Exit 0 on success, exit 1 with a per-entry error list on failure.
  */
 
@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const dataPath = join(root, 'src', 'data', 'policies.json');
+const dataPath = process.argv[2] ?? join(root, 'src', 'data', 'policies.json');
 
 const COUNTRIES = [
   'argentina', 'bolivia', 'brazil', 'chile', 'colombia', 'costa-rica', 'cuba',
@@ -26,7 +26,8 @@ const COUNTRIES = [
 const POLICY_TYPES = [
   'cct', 'school-feeding', 'digital-inclusion', 'teacher-reform', 'vouchers',
   'higher-ed-access', 'early-childhood', 'extended-day', 'indigenous-ed',
-  'tutoring', 'curriculum', 'infrastructure', 'governance',
+  'tutoring', 'curriculum', 'infrastructure', 'governance', 'tvet',
+  'inclusive-ed', 'assessment', 'adult-ed', 'financing',
 ];
 
 const AFFECTED_POPULATIONS = [
@@ -34,7 +35,20 @@ const AFFECTED_POPULATIONS = [
   'low-income', 'women-girls', 'teachers', 'all',
 ];
 
-const EVIDENCE_QUALITIES = ['high', 'moderate', 'emerging', 'low', 'none'];
+const ENTRY_TYPES = ['documented', 'listed'];
+
+const EVIDENCE_RATINGS = ['high', 'moderate', 'emerging', 'low', 'none'];
+
+const INSTRUMENT_TYPES = ['law', 'decree', 'program', 'plan'];
+
+// Fields only a documented entry carries. A listed entry that has them should
+// be promoted to documented instead.
+const DOCUMENTED_ONLY = [
+  'summaryLong', 'objectives', 'mechanisms', 'impactSummary', 'keyOutcomes',
+  'evaluations', 'keyReferences',
+];
+
+const LISTED_SUMMARY_MAX = 220;
 
 const IMPLEMENTATION_STATUSES = ['pilot', 'regional', 'national', 'scaled-down', 'ended'];
 
@@ -45,6 +59,7 @@ const METHODOLOGIES = [
 ];
 
 const CURRENT_YEAR = new Date().getFullYear();
+const EARLIEST_YEAR = 1800;
 
 function isNonEmptyString(v) {
   return typeof v === 'string' && v.trim().length > 0;
@@ -54,20 +69,67 @@ function isSafeUrl(v) {
   return typeof v === 'string' && (v.startsWith('https://') || v.startsWith('http://'));
 }
 
+function isIsoDate(v) {
+  if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+  const d = new Date(`${v}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === v;
+}
+
+function validateSources(sources, err) {
+  if (!Array.isArray(sources)) {
+    err('sources must be an array');
+    return;
+  }
+  sources.forEach((s, i) => {
+    const at = `sources[${i}]`;
+    if (!isSafeUrl(s?.url)) err(`${at}.url must start with http(s)://`);
+    if (!isNonEmptyString(s?.label)) err(`${at}.label must be a non-empty string`);
+    if (!isIsoDate(s?.accessed)) err(`${at}.accessed "${s?.accessed}" must be a YYYY-MM-DD date`);
+  });
+}
+
 function validatePolicy(p, errors) {
   const err = (msg) => errors.push(`[${p.id ?? '<no id>'}] ${msg}`);
 
   if (!isNonEmptyString(p.id)) err('id must be a non-empty string');
   else if (!/^[a-z0-9-]+$/.test(p.id)) err(`id "${p.id}" must be lowercase kebab-case`);
 
-  for (const field of ['name', 'summaryShort', 'summaryLong', 'mechanisms', 'impactSummary']) {
+  if (!ENTRY_TYPES.includes(p.entryType)) {
+    err(`entryType "${p.entryType}" must be one of: ${ENTRY_TYPES.join(', ')}`);
+    return;
+  }
+
+  for (const field of ['name', 'summaryShort']) {
     if (!isNonEmptyString(p[field])) err(`${field} must be a non-empty string`);
   }
 
   if (!COUNTRIES.includes(p.country)) err(`country "${p.country}" is not a known country slug`);
 
-  if (!Number.isInteger(p.yearStart) || p.yearStart < 1900 || p.yearStart > CURRENT_YEAR + 1) {
-    err(`yearStart "${p.yearStart}" must be an integer between 1900 and ${CURRENT_YEAR + 1}`);
+  if (p.jurisdiction !== undefined && !isNonEmptyString(p.jurisdiction)) {
+    err('jurisdiction must be a non-empty string when present (omit it for national policies)');
+  }
+
+  if (p.instrument !== undefined) {
+    if (!INSTRUMENT_TYPES.includes(p.instrument?.type)) {
+      err(`instrument.type "${p.instrument?.type}" must be one of: ${INSTRUMENT_TYPES.join(', ')}`);
+    }
+    if (p.instrument?.reference !== undefined && !isNonEmptyString(p.instrument.reference)) {
+      err('instrument.reference must be a non-empty string when present');
+    }
+  }
+
+  if (p.sources !== undefined) validateSources(p.sources, err);
+
+  if (p.provenance !== undefined) {
+    const nid = p.provenance?.siteal;
+    if (typeof p.provenance !== 'object' || p.provenance === null) err('provenance must be an object');
+    else if (nid !== undefined && (!Number.isInteger(nid) || nid <= 0)) {
+      err(`provenance.siteal "${nid}" must be a positive integer`);
+    }
+  }
+
+  if (!Number.isInteger(p.yearStart) || p.yearStart < EARLIEST_YEAR || p.yearStart > CURRENT_YEAR + 1) {
+    err(`yearStart "${p.yearStart}" must be an integer between ${EARLIEST_YEAR} and ${CURRENT_YEAR + 1}`);
   }
   if (p.yearEnd !== undefined && p.yearEnd !== null) {
     if (!Number.isInteger(p.yearEnd) || p.yearEnd < p.yearStart) {
@@ -101,8 +163,40 @@ function validatePolicy(p, errors) {
     }
   }
 
-  if (!EVIDENCE_QUALITIES.includes(p.evidenceQuality)) {
-    err(`evidenceQuality "${p.evidenceQuality}" must be one of: ${EVIDENCE_QUALITIES.join(', ')}`);
+  if (p.entryType === 'listed') validateListed(p, err);
+  else validateDocumented(p, err);
+}
+
+function validateListed(p, err) {
+  if (p.evidenceQuality !== 'not-reviewed') {
+    err(`evidenceQuality "${p.evidenceQuality}" must be "not-reviewed" on a listed entry`);
+  }
+  if (isNonEmptyString(p.summaryShort) && p.summaryShort.length > LISTED_SUMMARY_MAX) {
+    err(`summaryShort is ${p.summaryShort.length} characters; a listed entry allows ${LISTED_SUMMARY_MAX}`);
+  }
+  if (!Array.isArray(p.sources) || p.sources.length === 0) {
+    err('sources must have at least one entry on a listed entry');
+  }
+  if (Array.isArray(p.policyTypes) && p.policyTypes.length > 3) {
+    err('policyTypes may have at most 3 values on a listed entry');
+  }
+  if (isNonEmptyString(p.id) && Number.isInteger(p.yearStart)) {
+    if (!p.id.startsWith(`${p.country}-`) || !p.id.endsWith(`-${p.yearStart}`)) {
+      err(`id must follow <country>-<slug>-<yearStart>, e.g. "${p.country}-ley-general-de-educacion-${p.yearStart}"`);
+    }
+  }
+  for (const field of DOCUMENTED_ONLY) {
+    if (p[field] !== undefined) err(`${field} belongs on a documented entry; set entryType to "documented"`);
+  }
+}
+
+function validateDocumented(p, err) {
+  for (const field of ['summaryLong', 'mechanisms', 'impactSummary']) {
+    if (!isNonEmptyString(p[field])) err(`${field} must be a non-empty string`);
+  }
+
+  if (!EVIDENCE_RATINGS.includes(p.evidenceQuality)) {
+    err(`evidenceQuality "${p.evidenceQuality}" must be one of: ${EVIDENCE_RATINGS.join(', ')}`);
   }
 
   if (!Array.isArray(p.objectives) || p.objectives.length === 0 || !p.objectives.every(isNonEmptyString)) {
@@ -169,9 +263,16 @@ if (!Array.isArray(policies) || policies.length === 0) {
 
 const errors = [];
 const seenIds = new Set();
+const seenSiteal = new Map();
 for (const p of policies) {
   if (p.id && seenIds.has(p.id)) errors.push(`[${p.id}] duplicate id`);
   if (p.id) seenIds.add(p.id);
+  const nid = p.provenance?.siteal;
+  if (nid !== undefined && seenSiteal.has(nid)) {
+    errors.push(`[${p.id}] provenance.siteal ${nid} is already used by ${seenSiteal.get(nid)}`);
+  } else if (nid !== undefined) {
+    seenSiteal.set(nid, p.id);
+  }
   validatePolicy(p, errors);
 }
 
@@ -181,4 +282,7 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
-console.log(`OK: ${policies.length} policies validated`);
+const listedCount = policies.filter((p) => p.entryType === 'listed').length;
+console.log(
+  `OK: ${policies.length} policies validated (${policies.length - listedCount} documented, ${listedCount} listed)`
+);

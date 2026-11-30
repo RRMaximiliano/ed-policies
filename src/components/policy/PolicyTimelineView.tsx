@@ -3,6 +3,7 @@
 import { useMemo } from 'react';
 import { COUNTRY_LABELS, Policy } from '@/types/policy';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { formatPlace } from '@/lib/format';
 
 // Chronological view grouped by decade. Reads as a history of reform waves:
 // CCTs clustering in the early 2000s, digital programs around 2010, and so on.
@@ -57,7 +58,7 @@ export function PolicyTimelineView({
                       {policy.name}
                     </span>
                     <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">
-                      <span>{COUNTRY_LABELS[policy.country]}</span>
+                      <span>{formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}</span>
                       <span aria-hidden>·</span>
                       <EvidenceBadge quality={policy.evidenceQuality} />
                     </span>

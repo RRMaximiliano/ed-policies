@@ -1,14 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import policiesData from '@/data/policies.json';
-import { POLICY_TYPE_LABELS, Policy, PolicyType } from '@/types/policy';
+import { allPolicies } from '@/data/catalog';
+import { POLICY_TYPE_LABELS, PolicyType } from '@/types/policy';
 import { TOPIC_DESCRIPTIONS } from '@/data/topics';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
 import { BackLink, CountsLine } from '@/components/layout/IndexHeader';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
-const allPolicies = policiesData as Policy[];
 const typeSlugs = Object.keys(POLICY_TYPE_LABELS) as PolicyType[];
 
 export const dynamicParams = false;

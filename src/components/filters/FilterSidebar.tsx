@@ -6,10 +6,12 @@ import {
   POLICY_TYPE_LABELS,
   AFFECTED_POPULATION_LABELS,
   EVIDENCE_QUALITY_LABELS,
+  INSTRUMENT_TYPE_LABELS,
   Country,
   PolicyType,
   AffectedPopulation,
   EvidenceQuality,
+  InstrumentType,
 } from '@/types/policy';
 import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -21,6 +23,7 @@ interface FilterSidebarProps {
   typeCounts?: Map<string, number>;
   populationCounts?: Map<string, number>;
   evidenceCounts?: Map<string, number>;
+  instrumentCounts?: Map<string, number>;
 }
 
 export function FilterSidebar({
@@ -28,17 +31,20 @@ export function FilterSidebar({
   typeCounts,
   populationCounts,
   evidenceCounts,
+  instrumentCounts,
 }: FilterSidebarProps) {
   const {
     countries,
     policyTypes,
     affectedPopulations,
     evidenceQuality,
+    instrumentTypes,
     activeOnly,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
     toggleEvidenceQuality,
+    toggleInstrumentType,
     setActiveOnly,
     clearFilters,
     hasActiveFilters,
@@ -111,6 +117,20 @@ export function FilterSidebar({
                 checked={policyTypes.includes(type)}
                 count={typeCounts?.get(type)}
                 onChange={() => togglePolicyType(type)}
+              />
+            ))}
+          </FilterSection>
+
+          {/* Instrument types */}
+          <FilterSection title="Instrument">
+            {(Object.keys(INSTRUMENT_TYPE_LABELS) as InstrumentType[]).map((type) => (
+              <FilterCheckbox
+                key={type}
+                id={`instrument-${type}`}
+                label={INSTRUMENT_TYPE_LABELS[type]}
+                checked={instrumentTypes.includes(type)}
+                count={instrumentCounts?.get(type)}
+                onChange={() => toggleInstrumentType(type)}
               />
             ))}
           </FilterSection>

@@ -3,7 +3,7 @@
 import { COUNTRY_LABELS, Policy } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
-import { formatYears } from '@/lib/format';
+import { formatPlace, formatYears } from '@/lib/format';
 
 // Archive grid: a hairline above each item, the name, two lines of summary,
 // and one line of metadata. No borders, no icons.
@@ -31,7 +31,9 @@ export function PolicyCardsView({
               {policy.summaryShort}
             </span>
             <span className="meta mt-auto flex flex-wrap gap-x-2 pt-3 text-muted-foreground">
-              <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
+              <span className="text-foreground">
+                {formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+              </span>
               <span aria-hidden>·</span>
               <span>{formatYears(policy)}</span>
               <span aria-hidden>·</span>

@@ -1,22 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import policiesData from '@/data/policies.json';
+import { allPolicies } from '@/data/catalog';
 import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
   IMPLEMENTATION_STATUS_LABELS,
+  INSTRUMENT_TYPE_LABELS,
   POLICY_TYPE_LABELS,
   Policy,
 } from '@/types/policy';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
-import { formatYears } from '@/lib/format';
+import { formatPlace, formatYears, studyCount } from '@/lib/format';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { ArrowRight } from 'lucide-react';
-
-const allPolicies = policiesData as Policy[];
 
 export const dynamicParams = false;
 
@@ -33,7 +32,7 @@ export async function generateMetadata({
   const policy = allPolicies.find((p) => p.id === id);
   if (!policy) return {};
 
-  const title = `${policy.name} (${COUNTRY_LABELS[policy.country]})`;
+  const title = `${policy.name} (${formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)})`;
   return {
     title: `${title} | ${SITE_NAME}`,
     description: policy.summaryShort,
@@ -74,20 +73,35 @@ export default async function PolicyPage({
     .filter((p, i, arr) => arr.findIndex((q) => q.id === p.id) === i)
     .slice(0, 4);
 
-  const jsonLd = {
+  const studies = studyCount(policy);
+  const place = formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction);
+  const isLegislation = policy.instrument?.type === 'law' || policy.instrument?.type === 'decree';
+  const common = {
     '@context': 'https://schema.org',
-    '@type': 'GovernmentService',
     name: policy.name,
     alternateName: policy.nameLocal,
     description: policy.summaryShort,
-    serviceType: 'Education policy',
-    areaServed: COUNTRY_LABELS[policy.country],
-    provider: {
-      '@type': 'GovernmentOrganization',
-      name: `Government of ${COUNTRY_LABELS[policy.country]}`,
-    },
     url: `${SITE_URL}/policies/${policy.id}`,
+    isBasedOn: policy.sources?.map((source) => source.url),
   };
+  const jsonLd = isLegislation
+    ? {
+        ...common,
+        '@type': 'Legislation',
+        legislationIdentifier: policy.instrument?.reference,
+        legislationJurisdiction: place,
+        legislationType: policy.instrument && INSTRUMENT_TYPE_LABELS[policy.instrument.type],
+      }
+    : {
+        ...common,
+        '@type': 'GovernmentService',
+        serviceType: 'Education policy',
+        areaServed: place,
+        provider: {
+          '@type': 'GovernmentOrganization',
+          name: `Government of ${policy.jurisdiction ?? COUNTRY_LABELS[policy.country]}`,
+        },
+      };
 
   return (
     <>
@@ -134,13 +148,15 @@ export default async function PolicyPage({
             </section>
           )}
 
-          <p className="mt-10 max-w-[65ch] text-sm text-muted-foreground">
-            Found an error, or an evaluation study we missed? See the{' '}
-            <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
-              contribution guide
-            </Link>
-            .
-          </p>
+          {policy.entryType === 'documented' && (
+            <p className="mt-10 max-w-[65ch] text-sm text-muted-foreground">
+              Found an error, or an evaluation study we missed? See the{' '}
+              <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
+                contribution guide
+              </Link>
+              .
+            </p>
+          )}
         </div>
 
         {/* Facts rail: xl only; below xl the same information lives inside the
@@ -149,6 +165,12 @@ export default async function PolicyPage({
           <div className="sticky top-24">
             <dl className="border-t border-border">
               <FactRow label="Country" value={COUNTRY_LABELS[policy.country]} />
+              {policy.jurisdiction && (
+                <FactRow label="Jurisdiction" value={policy.jurisdiction} />
+              )}
+              {policy.instrument && (
+                <FactRow label="Instrument" value={INSTRUMENT_TYPE_LABELS[policy.instrument.type]} />
+              )}
               <FactRow label="Years" value={formatYears(policy)} />
               <FactRow
                 label="Status"
@@ -158,7 +180,7 @@ export default async function PolicyPage({
                 label="Evidence"
                 value={<EvidenceBadge quality={policy.evidenceQuality} />}
               />
-              <FactRow label="Studies" value={String(policy.evaluations?.length ?? 0)} />
+              {studies !== null && <FactRow label="Studies" value={String(studies)} />}
             </dl>
 
             <h2 className="meta mt-8 text-muted-foreground">Categories</h2>
