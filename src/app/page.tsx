@@ -27,6 +27,9 @@ import { allPolicies } from '@/data/catalog';
 import { studyCount } from '@/lib/format';
 
 const compareLimit = 4;
+// Rows the table and cards views mount at a time. At 1,500 entries mounting
+// every row costs about a second of main thread on a mid-range phone.
+const pageSize = 100;
 
 const evidenceRank: Record<EvidenceQuality, number> = {
   high: 5,
@@ -62,6 +65,14 @@ function PolicyBrowser() {
   const sortedPolicies = useMemo(
     () => sortPolicies(policies, effectiveSort),
     [policies, effectiveSort]
+  );
+
+  // The page limit resets whenever filters, search or sort produce a new list.
+  const [paging, setPaging] = useState({ list: sortedPolicies, limit: pageSize });
+  const limit = paging.list === sortedPolicies ? paging.limit : pageSize;
+  const visiblePolicies = useMemo(
+    () => sortedPolicies.slice(0, limit),
+    [sortedPolicies, limit]
   );
 
   const selectedComparePolicies = useMemo(
@@ -143,7 +154,7 @@ function PolicyBrowser() {
             <NoResults onClearFilters={handleClearFilters} />
           ) : view === 'table' ? (
             <PolicyResultsTable
-              policies={sortedPolicies}
+              policies={visiblePolicies}
               onPolicyClick={handlePolicyClick}
               sort={effectiveSort}
               onSortChange={handleSortChange}
@@ -152,9 +163,25 @@ function PolicyBrowser() {
               onToggleCompare={handleToggleCompare}
             />
           ) : view === 'cards' ? (
-            <PolicyCardsView policies={sortedPolicies} onPolicyClick={handlePolicyClick} />
+            <PolicyCardsView policies={visiblePolicies} onPolicyClick={handlePolicyClick} />
           ) : (
             <PolicyTimelineView policies={sortedPolicies} onPolicyClick={handlePolicyClick} />
+          )}
+
+          {view !== 'timeline' && visiblePolicies.length < sortedPolicies.length && (
+            <div className="meta flex flex-wrap items-baseline gap-x-6 gap-y-2 pt-6 text-muted-foreground">
+              <span>
+                <span className="text-foreground">{visiblePolicies.length}</span> of{' '}
+                <span className="text-foreground">{sortedPolicies.length}</span> shown
+              </span>
+              <button
+                type="button"
+                onClick={() => setPaging({ list: sortedPolicies, limit: limit + pageSize })}
+                className="text-accent underline-offset-4 hover:underline"
+              >
+                Show {Math.min(pageSize, sortedPolicies.length - visiblePolicies.length)} more
+              </button>
+            </div>
           )}
         </section>
 
