@@ -8,7 +8,7 @@ with no research is a first-class entry, never second-class.
 ## Commands
 
 - `npm run dev` - dev server (no basePath locally; prod serves under `/ed-policies`)
-- `npm run verify` - validate data + typecheck + lint (run before any commit; CI runs it)
+- `npm run verify` - validate data + check-design + typecheck + lint (run before any commit; CI runs it)
 - `npm run validate` - schema-check `src/data/policies.json` only
 - `npm run build` - static export to `out/` (94+ pages)
 
@@ -27,8 +27,10 @@ with no research is a first-class entry, never second-class.
   `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`).
 - **Search**: `src/hooks/useSearch.ts` (Fuse.js); command palette is Cmd/Ctrl+K.
 - **Shared UI**: `src/components/policy/PolicyRecord.tsx` renders a full policy record
-  (used by both the dialog and the static page). Evidence badge styling lives only in
-  `src/lib/evidence.ts`.
+  (used by both the dialog and the static page). `PolicyIndexList.tsx` renders catalog
+  rows on static pages (country, topic, related policies). `layout/ReadingSection.tsx`
+  is the heading-left, text-right section for About and Contribute. Evidence badge
+  styling lives only in `src/lib/evidence.ts`; `formatYears` lives in `src/lib/format.ts`.
 
 ## Hard conventions
 
@@ -40,11 +42,25 @@ with no research is a first-class entry, never second-class.
 - Static export (`output: 'export'`, basePath `/ed-policies` in prod). Use Next
   `<Link>` with relative hrefs; never hand-prefix the basePath. Absolute URLs for
   metadata/JSON-LD come from `SITE_URL` in `src/lib/site.ts`.
-- Design system: neutral paper (`#fafafa`), near-black ink (`#18181b`), one cobalt
-  accent (`#1e43c8`), Archivo (grotesque, via `.font-display`) for headings, Source
-  Sans 3 for text. Square corners. Evidence levels are text-only colored labels
-  (see `src/lib/evidence.ts`), never pastel chips. Avoid AI-default decoration:
-  no eyebrow labels, no icon-studded stat tiles, no decorative icons on bullets.
-  No em-dashes in UI copy; use hyphens.
+- Design system ("the index", an archive catalog, not a dashboard):
+  - Color: paper `#fafafa`, ink `#18181b`, muted `#52525b`, one cobalt accent
+    `#1e43c8`, one hairline color (`--border`, `#d4d4d8`). Use token utilities only
+    (`bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`,
+    `text-accent`, `text-evidence-*`), never `[#hex]` classes. Cobalt is a fill only
+    on the compare tray; elsewhere it marks links on hover, the active view or sort,
+    selected rows, and focus rings.
+  - Type: Piazzolla (`font-display`, weight 400-500, never bold) for headings and
+    policy names; Archivo for text and UI; IBM Plex Mono through the `meta` utility
+    for facts (country, years, status, evidence, counts, column headers, filter
+    labels), never for sentences. All three load with `next/font` in `layout.tsx`.
+  - Shape: content sits on the paper. Hairline rules separate rows and sections; no
+    boxed regions, no cards in cards, no shadows except dialog, sheet, popover and
+    the compare tray. Square corners. Evidence levels are mono colored text (see
+    `src/lib/evidence.ts`), never chips. No eyebrow labels, stat tiles, decorative
+    icons on bullets, or side-bar callouts.
+  - Copy: sentence case, plain verbs, "and" instead of "&" in prose, no em or en
+    dashes (use hyphens or periods). "Policy" and "evaluation study" are the names.
+  - `scripts/check-design.mjs` (part of `npm run verify`) fails on `[#` color classes
+    under `src/` and on em or en dashes in `.ts`/`.tsx` files.
 - Default sort is year desc (recency), NOT evidence: do not reintroduce
   evidence-first defaults; they bury unevaluated policies.
