@@ -255,7 +255,7 @@ function CompareControl({
       onClick={(event) => event.stopPropagation()}
       onChange={() => onToggleCompare(policy)}
       className={`h-4 w-4 cursor-pointer accent-accent transition-opacity duration-150 ease-out disabled:cursor-not-allowed ${
-        checked ? '' : 'opacity-60 group-hover:opacity-100 focus-visible:opacity-100 disabled:opacity-30'
+        checked ? '' : 'opacity-80 group-hover:opacity-100 focus-visible:opacity-100 disabled:opacity-30'
       }`}
       aria-label={`${checked ? 'Remove' : 'Add'} ${policy.name} ${checked ? 'from' : 'to'} comparison`}
     />

@@ -72,7 +72,7 @@ export function Header() {
             <Menu className="h-5 w-5" aria-hidden />
           </SheetTrigger>
           <SheetContent side="right" className="w-full max-w-sm gap-0 px-6">
-            <SheetTitle className="meta flex h-14 items-center border-b border-border text-muted-foreground">
+            <SheetTitle className="meta flex h-14 items-center border-b border-border font-normal text-muted-foreground">
               Menu
             </SheetTitle>
             <nav aria-label="Main" className="flex flex-col">
