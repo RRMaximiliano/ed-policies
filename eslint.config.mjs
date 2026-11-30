@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local iCloud-excluded install (node_modules is a symlink to it).
+    "node_modules.nosync/**",
   ]),
 ]);
 
