@@ -1,5 +1,3 @@
-'use client';
-
 interface HeroProps {
   totalPolicies: number;
   countryCount: number;
@@ -13,38 +11,35 @@ export function Hero({
   activeCount,
   evaluatedCount,
 }: HeroProps) {
-  return (
-    <section className="border-b border-border bg-white">
-      <div className="shell-wide py-10 md:py-14">
-        <div className="max-w-3xl">
-          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-5xl">
-            Education policies of Latin America
-          </h1>
-          <p className="mt-4 max-w-prose text-base leading-relaxed text-muted-foreground md:text-lg">
-            A catalog of {totalPolicies} policies across {countryCount} countries in Latin
-            America and the Caribbean. Every policy that happened belongs here, with evidence
-            ratings and evaluation studies where research exists.
-          </p>
-        </div>
+  const counts = [
+    { value: totalPolicies, label: 'Policies' },
+    { value: countryCount, label: 'Countries' },
+    { value: activeCount, label: 'Active' },
+    { value: evaluatedCount, label: 'Evaluated' },
+  ];
 
-        <dl className="mt-8 flex flex-wrap justify-between gap-x-12 gap-y-4 border-t border-border pt-6">
-          <Figure value={totalPolicies} label="Policies" />
-          <Figure value={countryCount} label="Countries" />
-          <Figure value={activeCount} label="Active today" />
-          <Figure value={evaluatedCount} label="With evaluations" />
-        </dl>
-      </div>
+  return (
+    <section className="shell-wide pb-12 pt-14 md:pb-16 md:pt-24">
+      <h1 className="max-w-[14ch] text-[clamp(2.75rem,7vw,4.5rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
+        Education policies of Latin America
+      </h1>
+      <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
+        A catalog of {totalPolicies} policies across {countryCount} countries in Latin America
+        and the Caribbean. Every policy that happened belongs here, with evidence ratings and
+        evaluation studies where research exists.
+      </p>
+      <p className="meta mt-8 flex flex-wrap gap-x-3 gap-y-1 text-[0.8125rem] text-muted-foreground">
+        {counts.map((count, index) => (
+          <span key={count.label} className="whitespace-nowrap">
+            {index > 0 && (
+              <span aria-hidden className="mr-3">
+                ·
+              </span>
+            )}
+            <span className="text-foreground">{count.value}</span> {count.label}
+          </span>
+        ))}
+      </p>
     </section>
-  );
-}
-
-function Figure({ value, label }: { value: number | string; label: string }) {
-  return (
-    <div>
-      <dd className="font-display text-3xl font-semibold tabular-nums text-foreground">
-        {value}
-      </dd>
-      <dt className="mt-0.5 text-sm text-muted-foreground">{label}</dt>
-    </div>
   );
 }
