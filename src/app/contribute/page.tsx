@@ -148,7 +148,7 @@ export default function ContributePage() {
                 'cct', 'school-feeding', 'digital-inclusion', 'teacher-reform', 'vouchers',
                 'higher-ed-access', 'early-childhood', 'extended-day', 'indigenous-ed',
                 'tutoring', 'curriculum', 'infrastructure', 'governance', 'tvet',
-                'inclusive-ed', 'assessment', 'adult-ed', 'financing',
+                'inclusive-ed', 'assessment', 'adult-ed', 'financing', 'access',
               ]}
             />
 

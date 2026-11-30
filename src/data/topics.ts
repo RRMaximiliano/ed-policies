@@ -37,4 +37,6 @@ export const TOPIC_DESCRIPTIONS: Record<PolicyType, string> = {
     'Literacy campaigns, second-chance schooling, and basic education programs for adults and young people who left school early.',
   financing:
     'Rules that decide how education is paid for: per-student formulas, transfers to schools and to subnational governments, and spending targets set in law.',
+  access:
+    'Policies that bring school to children who lacked it: new schools and places, community schools in remote towns, distance and televised schooling, and services for migrant families.',
 };

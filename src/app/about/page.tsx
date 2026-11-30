@@ -62,6 +62,7 @@ const CATEGORY_GLOSSES: Record<PolicyType, string> = {
   assessment: 'National tests and quality agencies',
   'adult-ed': 'Adult literacy and second-chance schooling',
   financing: 'Funding formulas and transfers',
+  access: 'New schools, community and distance services, and coverage expansion',
 };
 
 const SOURCES = [

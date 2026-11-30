@@ -27,7 +27,7 @@ const POLICY_TYPES = [
   'cct', 'school-feeding', 'digital-inclusion', 'teacher-reform', 'vouchers',
   'higher-ed-access', 'early-childhood', 'extended-day', 'indigenous-ed',
   'tutoring', 'curriculum', 'infrastructure', 'governance', 'tvet',
-  'inclusive-ed', 'assessment', 'adult-ed', 'financing',
+  'inclusive-ed', 'assessment', 'adult-ed', 'financing', 'access',
 ];
 
 const AFFECTED_POPULATIONS = [
@@ -181,6 +181,7 @@ function validateListed(p, err) {
     err('policyTypes may have at most 3 values on a listed entry');
   }
   if (isNonEmptyString(p.id) && Number.isInteger(p.yearStart)) {
+    if (p.id.length > 64) err(`id is ${p.id.length} characters; listed ids are capped at 64`);
     if (!p.id.startsWith(`${p.country}-`) || !p.id.endsWith(`-${p.yearStart}`)) {
       err(`id must follow <country>-<slug>-<yearStart>, e.g. "${p.country}-ley-general-de-educacion-${p.yearStart}"`);
     }

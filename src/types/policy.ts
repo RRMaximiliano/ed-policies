@@ -65,7 +65,8 @@ export type PolicyType =
   | 'inclusive-ed'
   | 'assessment'
   | 'adult-ed'
-  | 'financing';
+  | 'financing'
+  | 'access';
 
 export const POLICY_TYPE_LABELS: Record<PolicyType, string> = {
   cct: 'Conditional cash transfers',
@@ -86,6 +87,7 @@ export const POLICY_TYPE_LABELS: Record<PolicyType, string> = {
   assessment: 'Assessment and quality agencies',
   'adult-ed': 'Adult education and literacy',
   financing: 'Education financing',
+  access: 'Access and expansion',
 };
 
 // Affected populations
