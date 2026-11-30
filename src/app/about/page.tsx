@@ -1,8 +1,11 @@
+import Link from 'next/link';
 import {
   EVIDENCE_QUALITY_LABELS,
   EVIDENCE_QUALITY_DESCRIPTIONS,
+  POLICY_TYPE_LABELS,
   EvidenceQuality,
   Policy,
+  PolicyType,
 } from '@/types/policy';
 import { ArrowUpRight } from 'lucide-react';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
@@ -13,49 +16,51 @@ const allPolicies = policiesData as Policy[];
 const countryCount = new Set(allPolicies.map((policy) => policy.country)).size;
 
 export const metadata = {
-  title: 'About & Methodology | Latin America Education Policy Database',
+  title: 'About and methodology | Latin America Education Policy Database',
   description:
-    'Learn about our methodology for cataloging education policies, evidence quality ratings, and how to interpret policy impact findings.',
+    'How the catalog rates evidence, which study methods it weighs most, where the data comes from, and its limits.',
 };
 
 const METHODS = [
   {
-    title: 'Randomized Controlled Trials',
+    title: 'Randomized controlled trials',
     acronym: 'RCTs',
-    description:
-      'The gold standard for causal inference. Participants are randomly assigned to treatment or control groups.',
+    description: 'Participants are randomly assigned to treatment or control groups.',
   },
   {
-    title: 'Regression Discontinuity',
+    title: 'Regression discontinuity',
     acronym: 'RDD',
-    description:
-      'Exploits sharp eligibility thresholds to compare outcomes just above and below cutoffs.',
+    description: 'Compares outcomes just above and just below a sharp eligibility cutoff.',
   },
   {
-    title: 'Difference-in-Differences',
+    title: 'Difference-in-differences',
     acronym: 'DiD',
     description: 'Compares changes over time between treatment and comparison groups.',
   },
   {
-    title: 'Instrumental Variables',
+    title: 'Instrumental variables',
     acronym: 'IV',
-    description:
-      "Uses exogenous variation to isolate causal effects when randomization isn't possible.",
+    description: 'Uses exogenous variation to estimate causal effects when randomization is not possible.',
   },
 ];
 
-const CATEGORIES = [
-  { label: 'Conditional Cash Transfers', desc: 'Payments conditional on school attendance' },
-  { label: 'School Feeding', desc: 'Free meals or snacks at school' },
-  { label: 'Extended School Day', desc: 'Increased instructional time' },
-  { label: 'Digital Inclusion', desc: 'Technology and connectivity programs' },
-  { label: 'Teacher Reform', desc: 'Training, evaluation, and incentives' },
-  { label: 'Vouchers/School Choice', desc: 'Subsidies for private school attendance' },
-  { label: 'Higher Education Access', desc: 'Scholarships and affirmative action' },
-  { label: 'Early Childhood', desc: 'Programs for children 0-5' },
-  { label: 'Indigenous Education', desc: 'Bilingual and intercultural programs' },
-  { label: 'Tutoring', desc: 'One-on-one or small group instruction' },
-];
+// Short glosses for each intervention type. Labels come from POLICY_TYPE_LABELS
+// so the names match the rest of the site.
+const CATEGORY_GLOSSES: Record<PolicyType, string> = {
+  cct: 'Payments conditional on school attendance',
+  'school-feeding': 'Free meals or snacks at school',
+  'extended-day': 'Increased instructional time',
+  'digital-inclusion': 'Technology and connectivity programs',
+  'teacher-reform': 'Training, evaluation, and incentives',
+  vouchers: 'Subsidies for private school attendance',
+  'higher-ed-access': 'Scholarships and affirmative action',
+  'early-childhood': 'Programs for children 0-5',
+  'indigenous-ed': 'Bilingual and intercultural programs',
+  tutoring: 'One-on-one or small group instruction',
+  curriculum: 'Curriculum reforms, literacy programs, and structured pedagogy',
+  infrastructure: 'School construction and facilities',
+  governance: 'Decentralization, school management, and accountability',
+};
 
 const SOURCES = [
   { name: 'IADB Publications', url: 'https://publications.iadb.org/' },
@@ -71,23 +76,22 @@ export default function AboutPage() {
     <div className="shell-article">
       <ReadingHeader
         title="About this database"
-        lede={`A searchable catalog of education policies implemented across ${countryCount} countries in Latin America and the Caribbean, built for researchers, policymakers, and students.`}
+        lede={`A searchable catalog of education policies from ${countryCount} countries in Latin America and the Caribbean.`}
       />
 
       <div className="space-y-16">
-        <ReadingSection title="Who Is This For?">
+        <ReadingSection title="Who it is for">
           <p>
-            This database serves researchers studying education policy and development
-            economics, policy evaluators designing impact studies and identifying evidence gaps,
-            and policymakers seeking evidence-based options for improving education outcomes
-            across Latin America.
+            Researchers who study education policy and development economics. Evaluators who
+            design impact studies and look for evidence gaps. Policymakers who want to know what
+            has been tried in the region and what the evaluation studies found.
           </p>
         </ReadingSection>
 
-        <ReadingSection title="Evidence Quality Ratings">
+        <ReadingSection title="Evidence ratings">
           <p>
-            We rate each policy&apos;s evidence base on a five-tier scale based on the rigor and
-            consistency of available evaluations:
+            Each policy gets one of five ratings, based on how rigorous and consistent its
+            evaluation studies are.
           </p>
           <dl className="mt-6 border-t border-border">
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
@@ -106,10 +110,10 @@ export default function AboutPage() {
           </dl>
         </ReadingSection>
 
-        <ReadingSection title="Study Methodologies">
+        <ReadingSection title="Study methods">
           <p>
-            We prioritize evaluations using rigorous methodologies that can establish causal
-            impacts:
+            Ratings give the most weight to evaluation studies whose methods can identify causal
+            effects.
           </p>
           <dl className="mt-6 border-t border-border">
             {METHODS.map((method) => (
@@ -124,28 +128,34 @@ export default function AboutPage() {
           </dl>
         </ReadingSection>
 
-        <ReadingSection title="Policy Categories">
-          <p>
-            Policies are categorized by intervention type. Many policies span multiple
-            categories:
-          </p>
+        <ReadingSection title="Policy categories">
+          <p>Each policy is tagged with one or more intervention types.</p>
           <dl className="mt-6 border-t border-border">
-            {CATEGORIES.map((category) => (
+            {(Object.keys(CATEGORY_GLOSSES) as PolicyType[]).map((type) => (
               <div
-                key={category.label}
+                key={type}
                 className="grid gap-x-6 gap-y-0.5 border-b border-border py-2.5 sm:grid-cols-[14rem_1fr]"
               >
-                <dt className="text-foreground">{category.label}</dt>
-                <dd className="text-sm text-muted-foreground sm:pt-0.5">{category.desc}</dd>
+                <dt>
+                  <Link
+                    href={`/topics/${type}`}
+                    className="text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                  >
+                    {POLICY_TYPE_LABELS[type]}
+                  </Link>
+                </dt>
+                <dd className="text-sm text-muted-foreground sm:pt-0.5">
+                  {CATEGORY_GLOSSES[type]}
+                </dd>
               </div>
             ))}
           </dl>
         </ReadingSection>
 
-        <ReadingSection title="Data Sources">
+        <ReadingSection title="Data sources">
           <p>
-            Policy information and evaluation evidence is compiled from peer-reviewed research
-            and official government documentation:
+            Policy details and evaluation studies come from peer-reviewed research and official
+            government documents, found through these collections:
           </p>
           <ul className="mt-6 border-t border-border">
             {SOURCES.map((source) => (
@@ -166,11 +176,11 @@ export default function AboutPage() {
 
         <ReadingSection title="Limitations">
           <p>
-            This database aims to be comprehensive but has limitations. Not all policies have
-            been rigorously evaluated, and we may not have captured all relevant studies.
-            Evidence quality ratings are our assessment and may differ from others. Impact
-            findings should be interpreted in context: effects may vary by implementation
-            quality, target population, and local conditions.
+            The catalog aims to include every policy, but it has gaps. Many policies have no
+            rigorous evaluation, and we may have missed relevant studies. Evidence ratings are
+            our own judgment, and other reviewers could rate a policy differently. Read impact
+            findings in context. Effects depend on how well a policy was implemented, whom it
+            reached, and local conditions.
           </p>
         </ReadingSection>
       </div>

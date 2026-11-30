@@ -30,7 +30,7 @@ export async function generateMetadata({
   if (!label) return {};
 
   const count = allPolicies.filter((p) => p.country === country).length;
-  const description = `${count} education ${count === 1 ? 'policy' : 'policies'} from ${label}: programs, implementation details, and evaluation evidence where research exists.`;
+  const description = `${count} education ${count === 1 ? 'policy' : 'policies'} from ${label}, with implementation details and evaluation studies where research exists.`;
   return {
     title: `Education policies in ${label} | ${SITE_NAME}`,
     description,
@@ -67,9 +67,8 @@ export default async function CountryPage({
         {label}
       </h1>
       <p className="mt-5 max-w-[65ch] text-lg text-muted-foreground">
-        {policies.length} education {policies.length === 1 ? 'policy' : 'policies'} cataloged
-        for {label}, from national programs to local pilots, whether or not they have been
-        evaluated.
+        Education policies from {label}, national programs and local pilots alike, evaluated
+        or not.
       </p>
       <CountsLine
         items={[
@@ -84,8 +83,7 @@ export default async function CountryPage({
           <div className="border-t border-border pt-6">
             <h2 className="text-[1.75rem] text-foreground">No policies cataloged yet</h2>
             <p className="mt-2 max-w-[65ch] text-muted-foreground">
-              We have not documented any education policies for {label} yet. Know one that
-              belongs here? Help us complete the catalog.
+              The catalog has no policies from {label} yet. If you know one, add it.
             </p>
             <Link
               href="/contribute"
@@ -100,12 +98,12 @@ export default async function CountryPage({
       </div>
 
       <p className="mt-8 text-sm text-muted-foreground">
-        Want to filter by type, population, or evidence?{' '}
+        To filter by type, population, or evidence,{' '}
         <Link
           href={`/?countries=${slug}`}
           className="font-medium text-accent underline-offset-4 hover:underline"
         >
-          Open {label} in the policy browser
+          open {label} in the browser
         </Link>
         .
       </p>

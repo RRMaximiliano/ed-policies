@@ -183,10 +183,9 @@ function PolicyBrowser() {
 function NoResults({ onClearFilters }: { onClearFilters: () => void }) {
   return (
     <div className="py-16">
-      <p className="font-display text-[1.75rem] text-foreground">No policies found</p>
+      <p className="font-display text-[1.75rem] text-foreground">No matching policies</p>
       <p className="mt-2 max-w-[60ch] text-muted-foreground">
-        No policies match your current query. Adjust the filters or clear everything to start
-        over.
+        Remove a filter or clear them all.
       </p>
       <button
         type="button"

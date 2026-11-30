@@ -82,7 +82,7 @@ export function FilterSidebar({
                 htmlFor="active-only"
                 className="text-sm text-foreground cursor-pointer select-none"
               >
-                Active policies only
+                Active only
               </label>
             </div>
           </FilterSection>

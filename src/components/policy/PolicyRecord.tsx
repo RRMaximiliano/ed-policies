@@ -191,8 +191,8 @@ export function PolicyRecord({
           <div className="max-w-[65ch]">
             <p className="text-foreground">No evaluation studies yet.</p>
             <p className="mt-1 text-muted-foreground">
-              This policy has not been systematically evaluated. It is cataloged because it
-              happened, and that makes it a candidate for future research.
+              This policy has no systematic evaluation. The catalog lists it because it happened,
+              which also makes it a candidate for future research.
             </p>
           </div>
         )

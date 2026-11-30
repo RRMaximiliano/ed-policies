@@ -29,7 +29,7 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
               href={`/policies/${policy.id}`}
               className="inline-flex items-center gap-1.5 text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
-              Open full page for citing and sharing
+              Open the policy page
               <ArrowRight className="h-3.5 w-3.5" aria-hidden />
             </Link>
           </div>

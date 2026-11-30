@@ -63,19 +63,19 @@ export type PolicyType =
   | 'governance';
 
 export const POLICY_TYPE_LABELS: Record<PolicyType, string> = {
-  cct: 'Conditional Cash Transfers',
-  'school-feeding': 'School Feeding',
-  'digital-inclusion': 'Digital Inclusion',
-  'teacher-reform': 'Teacher Reform',
-  vouchers: 'Vouchers/School Choice',
-  'higher-ed-access': 'Higher Education Access',
-  'early-childhood': 'Early Childhood',
-  'extended-day': 'Extended School Day',
-  'indigenous-ed': 'Indigenous Education',
-  tutoring: 'Tutoring & Remediation',
-  curriculum: 'Curriculum Reform',
+  cct: 'Conditional cash transfers',
+  'school-feeding': 'School feeding',
+  'digital-inclusion': 'Digital inclusion',
+  'teacher-reform': 'Teacher reform',
+  vouchers: 'Vouchers and school choice',
+  'higher-ed-access': 'Higher education access',
+  'early-childhood': 'Early childhood',
+  'extended-day': 'Extended school day',
+  'indigenous-ed': 'Indigenous education',
+  tutoring: 'Tutoring and remediation',
+  curriculum: 'Curriculum reform',
   infrastructure: 'Infrastructure',
-  governance: 'Governance & Management',
+  governance: 'Governance and management',
 };
 
 // Affected populations
@@ -92,16 +92,16 @@ export type AffectedPopulation =
   | 'all';
 
 export const AFFECTED_POPULATION_LABELS: Record<AffectedPopulation, string> = {
-  'early-childhood': 'Early Childhood (0-5)',
-  primary: 'Primary School',
-  secondary: 'Secondary School',
-  tertiary: 'Higher Education',
-  indigenous: 'Indigenous Communities',
-  rural: 'Rural Areas',
-  'low-income': 'Low-Income Families',
-  'women-girls': 'Women & Girls',
+  'early-childhood': 'Early childhood (0-5)',
+  primary: 'Primary school',
+  secondary: 'Secondary school',
+  tertiary: 'Higher education',
+  indigenous: 'Indigenous communities',
+  rural: 'Rural areas',
+  'low-income': 'Low-income families',
+  'women-girls': 'Women and girls',
   teachers: 'Teachers',
-  all: 'General Population',
+  all: 'General population',
 };
 
 // Implementation status - how far the policy actually reached, independent of
@@ -138,7 +138,7 @@ export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
   moderate: 'At least one well-designed RCT or multiple high-quality quasi-experimental studies',
   emerging: 'Promising evidence from quasi-experimental studies or early-stage RCTs',
   low: 'Limited evidence, primarily descriptive or correlational studies',
-  none: 'No systematic evaluation evidence available yet. An open opportunity for researchers.',
+  none: 'No systematic evaluation yet',
 };
 
 // Key outcomes from evaluations
@@ -162,16 +162,16 @@ export type StudyMethodology =
   | 'meta-analysis';
 
 export const STUDY_METHODOLOGY_LABELS: Record<StudyMethodology, string> = {
-  rct: 'Randomized Controlled Trial',
-  'quasi-experimental': 'Quasi-Experimental',
-  'regression-discontinuity': 'Regression Discontinuity',
-  'difference-in-differences': 'Difference-in-Differences',
-  'instrumental-variables': 'Instrumental Variables',
-  'propensity-score': 'Propensity Score Matching',
+  rct: 'Randomized controlled trial',
+  'quasi-experimental': 'Quasi-experimental',
+  'regression-discontinuity': 'Regression discontinuity',
+  'difference-in-differences': 'Difference-in-differences',
+  'instrumental-variables': 'Instrumental variables',
+  'propensity-score': 'Propensity score matching',
   descriptive: 'Descriptive',
   qualitative: 'Qualitative',
-  'systematic-review': 'Systematic Review',
-  'meta-analysis': 'Meta-Analysis',
+  'systematic-review': 'Systematic review',
+  'meta-analysis': 'Meta-analysis',
 };
 
 // Evaluation study reference

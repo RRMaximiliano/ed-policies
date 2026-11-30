@@ -64,18 +64,23 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
     : policies.slice(0, 5);
 
   return (
-    <CommandDialog open={open} onOpenChange={setOpen}>
+    <CommandDialog
+      open={open}
+      onOpenChange={setOpen}
+      title="Search policies"
+      description="Find a policy by name, country, or acronym"
+    >
       <CommandInput
-        placeholder="Search policies by name, country, or acronym..."
+        placeholder="Search policies by name, country, or acronym"
         value={search}
         onValueChange={setSearch}
       />
       <CommandList>
-        <CommandEmpty>No policies found.</CommandEmpty>
+        <CommandEmpty>No matching policies</CommandEmpty>
 
         {search && (
           <>
-            <CommandGroup heading="Actions">
+            <CommandGroup heading="Search">
               <CommandItem onSelect={handleSearch}>
                 Search for &quot;{search}&quot; in all policies
               </CommandItem>
@@ -84,7 +89,7 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
           </>
         )}
 
-        <CommandGroup heading={search ? 'Matching Policies' : 'Recent Policies'}>
+        <CommandGroup heading={search ? 'Matching policies' : 'Policies'}>
           {filteredPolicies.map((policy) => (
             <CommandItem
               key={policy.id}
@@ -106,7 +111,7 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
 
         <CommandSeparator />
 
-        <CommandGroup heading="Quick Actions">
+        <CommandGroup heading="Actions">
           <CommandItem
             onSelect={() => {
               clearFilters();
@@ -121,7 +126,7 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
               setOpen(false);
             }}
           >
-            About & Methodology
+            About and methodology
           </CommandItem>
         </CommandGroup>
       </CommandList>

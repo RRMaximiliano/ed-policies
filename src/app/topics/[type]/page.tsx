@@ -27,7 +27,7 @@ export async function generateMetadata({
   if (!label) return {};
 
   const count = allPolicies.filter((p) => p.policyTypes.includes(type as PolicyType)).length;
-  const description = `${count} ${label.toLowerCase()} ${count === 1 ? 'policy' : 'policies'} across Latin America and the Caribbean, with evaluation evidence where research exists.`;
+  const description = `${count} ${label.toLowerCase()} ${count === 1 ? 'policy' : 'policies'} from Latin America and the Caribbean, with evaluation studies where research exists.`;
   return {
     title: `${label} policies in Latin America | ${SITE_NAME}`,
     description,
@@ -76,8 +76,7 @@ export default async function TopicPage({
           <div className="border-t border-border pt-6">
             <h2 className="text-[1.75rem] text-foreground">No policies cataloged yet</h2>
             <p className="mt-2 max-w-[65ch] text-muted-foreground">
-              We have not documented any {label.toLowerCase()} policies yet. Know one that
-              belongs here?
+              The catalog has no {label.toLowerCase()} policies yet. If you know one, add it.
             </p>
             <Link
               href="/contribute"
@@ -92,12 +91,12 @@ export default async function TopicPage({
       </div>
 
       <p className="mt-8 text-sm text-muted-foreground">
-        Want to combine this with country or evidence filters?{' '}
+        To combine this topic with country or evidence filters,{' '}
         <Link
           href={`/?types=${slug}`}
           className="font-medium text-accent underline-offset-4 hover:underline"
         >
-          Open {label.toLowerCase()} in the policy browser
+          open it in the browser
         </Link>
         .
       </p>

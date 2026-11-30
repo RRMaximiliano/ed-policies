@@ -4,20 +4,20 @@ import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSectio
 export const metadata = {
   title: 'Contribute | Latin America Education Policy Database',
   description:
-    'Learn how to contribute new policies, corrections, or evaluation evidence to the Latin America Education Policy Database.',
+    'How to add a policy, correct an entry, or add an evaluation study to the Latin America Education Policy Database.',
 };
 
 const CHECKLIST = [
   'All required fields are filled out',
-  'Country code matches our standard list',
-  'Policy types and populations use valid values',
+  'Country codes match the list below',
+  'Policy types and populations use the values listed below',
   'Dates and numbers are accurate',
   'Summaries are clear and factual',
-  'Evidence quality rating is justified',
-  'All evaluation studies have proper citations',
-  'DOIs or URLs provided where available',
+  'The evidence rating follows the scale on the About page',
+  'Every evaluation study has a full citation',
+  'DOIs or URLs are included where available',
   'Key findings are supported by the cited sources',
-  'JSON is valid and properly formatted',
+  'npm run validate passes',
 ];
 
 export default function ContributePage() {
@@ -25,18 +25,18 @@ export default function ContributePage() {
     <div className="shell-article">
       <ReadingHeader
         title="Contribute to the database"
-        lede="This database is a community resource. We welcome contributions of new policies, corrections to existing entries, and additional evaluation evidence."
+        lede="Anyone can add a policy, correct an entry, or add an evaluation study."
       />
 
       <div className="space-y-16">
-        <ReadingSection title="How to Contribute">
+        <ReadingSection title="How to contribute">
           <h3 className="font-sans text-base font-medium tracking-normal text-foreground">
-            Via GitHub <span className="meta ml-2 text-accent">Recommended</span>
+            On GitHub <span className="meta ml-2 text-accent">Recommended</span>
           </h3>
           <p className="mt-2">
             Fork the repository, add or edit entries in{' '}
             <code className="font-mono text-[0.875em] text-foreground">policies.json</code>, and
-            submit a Pull Request with sources for all claims.
+            open a pull request. Cite a source for every claim.
           </p>
           <a
             href="https://github.com/RRMaximiliano/ed-policies"
@@ -48,16 +48,15 @@ export default function ContributePage() {
             <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
           </a>
           <h3 className="mt-8 font-sans text-base font-medium tracking-normal text-foreground">
-            Via Email
+            By email
           </h3>
           <p className="mt-2">
-            Send policy information or corrections directly to our team with relevant details and
-            source citations.
+            Send the policy details or the correction to the team, with a source for each claim.
           </p>
         </ReadingSection>
 
-        <ReadingSection title="Policy Entry Template">
-          <p>Each policy entry should include the following information:</p>
+        <ReadingSection title="Entry template">
+          <p>Each entry in policies.json has these fields:</p>
           <pre className="mt-6 overflow-x-auto bg-muted p-5 font-mono text-xs leading-relaxed text-foreground">
 {`{
   "id": "unique-policy-slug",
@@ -107,7 +106,7 @@ export default function ContributePage() {
           </pre>
         </ReadingSection>
 
-        <ReadingSection title="Submission Checklist">
+        <ReadingSection title="Before you submit">
           <ol className="border-t border-border">
             {CHECKLIST.map((item, idx) => (
               <li
@@ -123,7 +122,7 @@ export default function ContributePage() {
           </ol>
         </ReadingSection>
 
-        <ReadingSection title="Valid Field Values">
+        <ReadingSection title="Valid field values">
           <div className="space-y-8">
             <FieldValueGroup
               title="Countries"
@@ -136,7 +135,7 @@ export default function ContributePage() {
             />
 
             <FieldValueGroup
-              title="Policy Types"
+              title="Policy types"
               values={[
                 'cct', 'school-feeding', 'digital-inclusion', 'teacher-reform', 'vouchers',
                 'higher-ed-access', 'early-childhood', 'extended-day', 'indigenous-ed',
@@ -145,7 +144,7 @@ export default function ContributePage() {
             />
 
             <FieldValueGroup
-              title="Affected Populations"
+              title="Affected populations"
               values={[
                 'early-childhood', 'primary', 'secondary', 'tertiary', 'indigenous',
                 'rural', 'low-income', 'women-girls', 'teachers', 'all',
@@ -153,7 +152,7 @@ export default function ContributePage() {
             />
 
             <FieldValueGroup
-              title="Study Methodologies"
+              title="Study methods"
               values={[
                 'rct', 'quasi-experimental', 'regression-discontinuity',
                 'difference-in-differences', 'instrumental-variables', 'propensity-score',
@@ -163,11 +162,10 @@ export default function ContributePage() {
           </div>
         </ReadingSection>
 
-        <ReadingSection title="Questions?">
+        <ReadingSection title="Questions">
           <p>
-            If you have questions about contributing or need help with the submission process,
-            please open an issue on GitHub or contact us directly. We appreciate your
-            contributions to making this resource more comprehensive and accurate.
+            Open an issue on GitHub with questions about contributing or for help with a
+            submission.
           </p>
         </ReadingSection>
       </div>

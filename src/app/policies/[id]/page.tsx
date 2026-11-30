@@ -135,8 +135,7 @@ export default async function PolicyPage({
           )}
 
           <p className="mt-10 max-w-[65ch] text-sm text-muted-foreground">
-            Implementation status: {IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}.
-            Spotted an error or have evaluation evidence to add? See the{' '}
+            Found an error, or an evaluation study we missed? See the{' '}
             <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
               contribution guide
             </Link>

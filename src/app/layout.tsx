@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
   title: 'Latin America Education Policy Database',
   description:
-    'A comprehensive, searchable catalog of education policies implemented across Latin America and the Caribbean, with evaluation evidence where research exists. Designed for PhD students, policy evaluators, and researchers.',
+    'A catalog of education policies implemented across Latin America and the Caribbean, evaluated or not, with evidence ratings and evaluation studies where research exists.',
   keywords: [
     'education policy',
     'Latin America',
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Latin America Education Policy Database',
     description:
-      'Explore evidence-based education policies across Latin America. Search by country, policy type, or evidence quality.',
+      'Education policies from Latin America and the Caribbean. Search by country, policy type, or evidence rating.',
     type: 'website',
     locale: 'en_US',
   },
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Latin America Education Policy Database',
     description:
-      'Explore evidence-based education policies across Latin America.',
+      'Education policies from Latin America and the Caribbean, with evidence ratings where research exists.',
   },
 };
 

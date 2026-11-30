@@ -48,7 +48,7 @@ export function CompareClient() {
           <>
             {selectedPolicies.length === 1 && (
               <p className="mb-6 text-sm text-muted-foreground">
-                Select at least one more policy from the browser for a meaningful comparison.
+                Add at least one more policy from the browser to compare.
               </p>
             )}
             <CompareMatrix policies={selectedPolicies} />
@@ -64,7 +64,8 @@ function EmptyCompareState() {
     <div className="border-t border-border pt-6">
       <h2 className="text-[1.75rem] text-foreground">No policies selected</h2>
       <p className="mt-2 max-w-[65ch] text-muted-foreground">
-        Go back to the policy browser, select 2-4 policies, and open the comparison from the tray.
+        In the browser, check two to four policies, then open the comparison from the tray at
+        the bottom of the page.
       </p>
       <Link
         href="/"

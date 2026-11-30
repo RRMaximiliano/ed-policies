@@ -24,9 +24,9 @@ export function Hero({
         Education policies of Latin America
       </h1>
       <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
-        A catalog of {totalPolicies} policies across {countryCount} countries in Latin America
-        and the Caribbean. Every policy that happened belongs here, with evidence ratings and
-        evaluation studies where research exists.
+        A catalog of {totalPolicies} education policies from {countryCount} countries in Latin
+        America and the Caribbean, evaluated or not. Where research exists, a policy has an
+        evidence rating and a list of evaluation studies.
       </p>
       <p className="meta mt-8 grid grid-cols-2 gap-y-1 text-[0.8125rem] text-muted-foreground sm:flex sm:flex-wrap sm:gap-x-3">
         {counts.map((count, index) => (
