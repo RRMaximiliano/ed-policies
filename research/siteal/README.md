@@ -14,19 +14,55 @@ expansion contract (operator decisions, inclusion rule, field rules).
 | `triage/<country>.json` | One row per candidate nid: `keep`, `drop` (with `category` and `reason`) or `duplicate` (with `duplicateOf`) | authoring script |
 | `entries/<country>.json` | One listed entry per kept nid, with `provenance.siteal` | authoring script |
 | `gaps/<country>.json` | National policies SITEAL lacks, as listed entries without `provenance.siteal` | authoring script |
-| `sources/<country>.json` | Every URL checked while enriching: HTTP status, content type, date, and whether expected strings appeared in the page | URL check log |
-| `authoring/<country>.mjs` | The hand-written table behind triage, entries and gaps. It computes ids, attaches access dates and refuses to cite a URL that did not return 200 | hand-written |
+| `held/<country>.json` | Kept rows that lack a year source or a status source: `{ nid or id, name, missing, note }` | authoring script |
+| `sources/<country>.json` | Every URL checked while enriching: HTTP status, content type, date, and whether expected strings appeared in the page | `scripts/siteal/check-urls.mjs` |
+| `authoring/<country>.mjs` | The hand-written table behind triage, entries, gaps and held. It passes its rows to `scripts/siteal/author.mjs` | hand-written |
 
 Fields that start with `_` in entries and gaps are research notes. `merge.mjs`
 strips them:
 
-- `_statusBasis`: where `isActive` and `implementationStatus` come from. `official`
-  means a cited official source states it (law listed as in force or abrogated, plan
-  period in its title, successor program). `siteal` means SITEAL's `active` flag and
-  "Vigente: No" field. `inferred` means my reasoning, written in `_note`.
-- `_note`: why a year or status was chosen when it is not obvious.
-- `_officialSourceMissing: true`: no official source could be fetched, so SITEAL is
-  the only source.
+- `_yearUrl`: the source that shows `yearStart`. It is also in `sources`.
+- `_statusUrl`: the source that shows `isActive` and `implementationStatus`. It is also
+  in `sources`.
+- `_note`: why a year, status or name was chosen when it is not obvious.
+
+## Method rules
+
+`scripts/siteal/author.mjs` checks that every row has both sources and that both were
+fetched. It cannot tell a creation instrument from an annual edition, so the author
+makes that call and records it in `_note`.
+
+- **Year comes from the creation instrument.** Every row carries `yearUrl`: the law,
+  decree, agreement or first operating rules that created the policy, or an official
+  history that states the year (a CONEVAL evaluation sheet, an audit by the federal
+  auditor, a budget diagnostic). An annual operating-rules edition is never the year
+  source, even when it has a history section. SITEAL's year is the year of the document
+  it holds, often a late edition of the rules. First operating rules count only when
+  they show they start the program, or an official source says so. For a program that
+  starts with operating rules, `yearStart` is the first fiscal year they govern, even
+  when they were published the December before.
+- **Status needs a source.** Every row carries `statusUrl`. An ended entry needs a
+  repeal, a replacement or a merger, or a fixed term stated in its own instrument that
+  has passed (a 2014-2018 sector plan). An active entry needs a current law text,
+  operating rules for 2025 or 2026, a current program page, or a mention in the
+  ministry's latest annual report. SITEAL's `active` flag and "Vigente" field are
+  hints only. Absence from a report does not prove that a program ended.
+- **Use the ministry's latest annual report to settle status.** For Mexico these are
+  the SEP Informes de Labores of August 2025 and August 2026. Search them for the
+  program's name before looking anywhere else.
+- **Program name and decree name.** When a decree creates a program with its own name,
+  `nameLocal` is the program name and `instrument.reference` names the decree. When the
+  instrument does not use the program name, the entry takes the instrument's title.
+- **Every URL is checked.** Both URLs must be in `sources/<country>.json` with status
+  200. The year source must have a passing expected string that contains `yearStart`,
+  and the status source must have at least one passing expected string. Otherwise the
+  authoring script stops.
+
+A row without `yearUrl` or `statusUrl` is held. It is not written to entries or gaps,
+and `held/<country>.json` records which source is missing and what was found. A held
+row waits for a source. When someone finds the missing source, they
+add it to the row and rerun the authoring script, and the row is published. `merge.mjs
+--refresh` removes held rows from `src/data/policies.json`.
 
 ## Rerun for another country
 
@@ -34,11 +70,15 @@ strips them:
 2. `node scripts/siteal/fetch.mjs --country <slug>` (about one request per second;
    Mexico's 90 records took 95 to 103 seconds). The slug is the repo `Country` value,
    for example `dominican-republic`.
-3. Triage and enrich: copy `authoring/mexico.mjs` to `authoring/<slug>.mjs`, replace
-   the `DUP`, `DROP`, `K` (kept records) and `G` (gaps) tables, and run it with the
-   repo root and the URL check log. It writes `triage`, `entries` and `gaps`.
-   Every official URL must first pass the URL check (status 200).
-4. Merge into a scratch copy and validate it with the schema branch's validator:
+3. Check every URL you will cite: write a JSON file that maps each URL to the strings
+   you expect on the page (the year, the program name, the repeal clause), then run
+   `node scripts/siteal/check-urls.mjs --country <slug> <file>`. It records the result
+   in `sources/<slug>.json`. Run it in the foreground: a large PDF can take minutes.
+4. Triage and enrich: copy `authoring/mexico.mjs` to `authoring/<slug>.mjs`, replace
+   the `label` function and the `DUP`, `DROP`, `K` (kept records) and `G` (gaps)
+   tables, and run `node research/siteal/authoring/<slug>.mjs`. It writes `triage`,
+   `entries`, `gaps` and `held`.
+5. Merge into a scratch copy and validate it with the schema branch's validator:
 
    ```sh
    cp src/data/policies.json /tmp/p.json
@@ -46,7 +86,7 @@ strips them:
    node scripts/validate-policies.mjs /tmp/p.json
    ```
 
-5. When the schema with `entryType` is on the base branch, run the merge without
+6. When the schema with `entryType` is on the base branch, run the merge without
    `--target`. It is idempotent: a second run changes nothing.
 
 ### How the merge behaves
@@ -56,24 +96,35 @@ strips them:
   row adds its nid as `provenance.siteal`.
 - An existing listed entry is kept as is. `--refresh` replaces it with the incoming
   version (its `id` can change if the start year changed).
+- With `--refresh`, the country's pipeline owns its listed entries: a listed entry of
+  that country with a SITEAL provenance or an id that starts with `<country>-` is
+  removed when it is no longer in entries or gaps. Add hand-found national policies
+  through `gaps/<country>.json`, or the next refresh removes them.
 - New entries go after the existing ones, sorted by `id`. Existing order is kept.
 - Output is 2-space JSON with a trailing newline, which today's file already uses.
 
 ## Mexico pilot
 
-- 90 candidates (base_type 1, 2 and 27): 52 kept, 6 duplicates, 32 dropped.
-- Drops: 23 where education is incidental, 6 that are not policy instruments
-  (reports, a curriculum document, an enrollment procedure, a conceptual document),
-  3 budget or fiscal laws.
+- 90 candidates (base_type 1, 2 and 27): 50 kept, 6 duplicates, 34 dropped.
+- Drops: 23 where education is incidental, 8 that are not policy instruments
+  (reports, curriculum documents, an enrollment procedure, a conceptual document),
+  3 budget or fiscal laws. Two of the curriculum drops came from the independent
+  check: Las 7 Estrategias Nacionales (a part of the 2022 basic education Plan de
+  Estudio) and the Programa Aula, Escuela y Comunidad (a part of the upper secondary
+  common curriculum framework).
 - Duplicates: 5 of the existing documented entries (2013 reform via the Professional
   Teaching Service law, Full-Time Schools, La Escuela es Nuestra, Prospera, Becas
   Benito Juárez) and 1 SITEAL record that duplicates another (Acuerdo 04/2019 and
   ENAPI).
-- 50 of 52 kept entries cite an official source; 2 cite SITEAL only (Agenda Digital
-  Educativa, Proyecto Estratégico de la SEP).
+- Of the 50 kept records, 33 are published and 17 are held. Of the 19 gaps, 14 are
+  published and 5 are held. 47 listed Mexico entries are in the catalog.
+- The 22 held rows: 9 lack a status source, 5 lack a year source and 8 lack both.
+- An independent check of the first 71 entries found 43 verified, 13 not verified and
+  15 inconclusive. The errors were start years taken from an annual rules edition and
+  statuses asserted without a source. The method rules above come from that check.
 - Gap check: of 30 well-known national policies checked, SITEAL had 7. Of the 23 it
   lacks, 3 are already documented entries (2013 reform, Telesecundaria, Carrera
-  Magisterial), 19 are in `gaps/mexico.json` with official sources, and 1 (ENLACE)
+  Magisterial), 19 are in `gaps/mexico.json` (14 published, 5 held), and 1 (ENLACE)
   had no official page that loaded.
 
 The 30 checked, chosen from the brief's examples, federal education history and
@@ -111,10 +162,11 @@ reuse terms.
 ## Known limits
 
 - SITEAL's year is the document's publication year, which for programs is often a
-  late set of operating rules. Start years were moved earlier only when a fetched
-  official source gave the launch year (see `_note`).
-- SITEAL's `active` flag disagrees with official sources for some programs. Where
-  neither source states the status, `_statusBasis` is `inferred`.
+  late set of operating rules. Official sources can disagree on a start year too: for
+  budget program U031, the federal auditor says 2017 and CONEVAL says 2007. Such rows
+  stay held until one source settles the year.
+- The status rule accepts a fixed term stated in a plan's own instrument as proof that
+  the plan ended. It does not accept SITEAL's end year or absence from a report.
 - Listed-entry ids follow `<country>-<slug(nameLocal)>-<yearStart>` and can run past
   100 characters for long Spanish names.
 - The SITEAL country map in `raw/accion.json` has 19 countries. Haiti and Jamaica are
