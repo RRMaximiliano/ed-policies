@@ -1,0 +1,156 @@
+// Shared authoring step for SITEAL-seeded listed entries. Each country table in
+// research/siteal/authoring/<country>.mjs calls author() with its hand-written
+// rows; author() writes triage, entries, gaps and held for that country.
+//
+// Row shape (kept SITEAL records in `kept`, national policies SITEAL lacks in `gaps`):
+//   { nid?, name, nameLocal, acronym?, instrument, yearStart, yearEnd?, active,
+//     types, pops, summary, urls?, yearUrl?, statusUrl?, note? }
+//
+// The two failure modes the Mexico check found are refused here:
+//   - yearUrl: a page that shows the creation or enactment year (the creation
+//     instrument or an official history, never an annual operating-rules edition).
+//     Its URL check must have a passing expected string that contains yearStart.
+//   - statusUrl: a page that shows the current status (a repeal or replacement for
+//     an ended entry; a current law text, 2025 or 2026 operating rules, a current
+//     program page or the ministry's latest annual report for an active one).
+//     Its URL check must have at least one passing expected string.
+// Every cited URL must be in the URL check log with status 200, or the script
+// throws. A row without yearUrl or statusUrl is not emitted: it goes to
+// held/<country>.json with the missing fields and its note.
+
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const BANNED = /(aims to|comprehensive|—|–|&)/i;
+const DROP_CATEGORIES = ['incidental', 'not-policy-instrument', 'budget-or-fiscal'];
+
+const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const capSlug = (s, max = 48) => (s.length <= max ? s : s.slice(0, max + 1).replace(/-[^-]*$/, ''));
+
+export async function author({ country, label, dup, drop, kept, gaps }) {
+  const research = (sub) => path.join(ROOT, 'research/siteal', sub, `${country}.json`);
+  const details = JSON.parse(await readFile(research('details'), 'utf8'));
+  const log = JSON.parse(await readFile(research('sources'), 'utf8'));
+  const byNid = new Map(details.records.map((r) => [r.nid, r]));
+  const idFor = (row) => `${country}-${capSlug(slug(row.nameLocal ?? row.name))}-${row.yearStart}`;
+
+  function checked(url) {
+    const r = log[url];
+    if (!r || r.status !== 200) throw new Error(`not verified: ${url}`);
+    return r;
+  }
+  const passing = (url) => Object.entries(checked(url).checks ?? {}).filter(([, ok]) => ok).map(([s]) => s);
+  const source = (url) => ({ url, label: label(url), accessed: checked(url).fetchedAt });
+  function sitealSource(nid) {
+    const r = byNid.get(nid);
+    if (!r) throw new Error(`no SITEAL detail for ${nid}`);
+    return { url: r.url, label: 'SITEAL (IIEP-UNESCO)', accessed: details.fetchedAt };
+  }
+
+  // A row is held when it lacks either URL; a URL that is present must pass.
+  function missingFor(row) {
+    const missing = [];
+    if (!row.yearUrl) missing.push('yearUrl');
+    else if (!passing(row.yearUrl).some((s) => s.includes(String(row.yearStart)))) {
+      throw new Error(`${row.name}: yearUrl has no passing check that contains ${row.yearStart}`);
+    }
+    if (!row.statusUrl) missing.push('statusUrl');
+    else if (passing(row.statusUrl).length === 0) throw new Error(`${row.name}: statusUrl has no passing check`);
+    return missing;
+  }
+
+  function build(row) {
+    if (row.summary.length > 220) throw new Error(`summary too long (${row.summary.length}): ${row.name}`);
+    if (BANNED.test(row.summary)) throw new Error(`banned phrase: ${row.name}`);
+    const urls = [...(row.urls ?? []), row.yearUrl, row.statusUrl];
+    const sources = [...(row.nid ? [sitealSource(row.nid)] : []), ...[...new Set(urls)].map(source)];
+    return {
+      id: idFor(row),
+      entryType: 'listed',
+      name: row.name,
+      nameLocal: row.nameLocal,
+      ...(row.acronym ? { acronym: row.acronym } : {}),
+      country,
+      instrument: row.instrument,
+      yearStart: row.yearStart,
+      ...(row.yearEnd ? { yearEnd: row.yearEnd } : {}),
+      isActive: row.active,
+      implementationStatus: row.active ? 'national' : 'ended',
+      policyTypes: row.types,
+      affectedPopulations: row.pops,
+      summaryShort: row.summary,
+      evidenceQuality: 'not-reviewed',
+      sources,
+      ...(row.nid ? { provenance: { siteal: row.nid } } : {}),
+      _yearUrl: row.yearUrl,
+      _statusUrl: row.statusUrl,
+      ...(row.note ? { _note: row.note } : {}),
+    };
+  }
+
+  const held = [];
+  function emit(rows) {
+    const out = [];
+    for (const row of rows) {
+      const missing = missingFor(row);
+      if (missing.length) held.push({ ...(row.nid ? { nid: row.nid } : { id: idFor(row) }), name: row.name, missing, note: row.note ?? '' });
+      else out.push(build(row));
+    }
+    return out;
+  }
+
+  const entries = emit(kept).sort((a, b) => a.provenance.siteal - b.provenance.siteal);
+  const gapEntries = emit(gaps).sort((a, b) => a.yearStart - b.yearStart || a.id.localeCompare(b.id));
+  held.sort((a, b) => (a.nid ?? Infinity) - (b.nid ?? Infinity) || (a.id ?? '').localeCompare(b.id ?? ''));
+
+  const keptByNid = new Map(kept.map((row) => [row.nid, row]));
+  const heldNids = new Map(held.filter((h) => h.nid).map((h) => [h.nid, h]));
+  const triage = details.records.map((r) => {
+    const base = { nid: r.nid, title: r.title };
+    const row = keptByNid.get(r.nid);
+    if (row) {
+      const h = heldNids.get(r.nid);
+      const reason = h
+        ? `Education ${row.instrument.type}; held (missing ${h.missing.join(' and ')}), see held/${country}.json.`
+        : `Education ${row.instrument.type}; listed as ${idFor(row)}.`;
+      return { ...base, decision: 'keep', reason };
+    }
+    if (dup[r.nid]) {
+      const [target, reason] = dup[r.nid];
+      // A number points at another kept SITEAL record (a duplicate inside SITEAL itself).
+      const duplicateOf = typeof target === 'number' ? idFor(keptByNid.get(target)) : target;
+      return { ...base, decision: 'duplicate', reason, duplicateOf };
+    }
+    if (drop[r.nid]) {
+      const [category, reason] = drop[r.nid];
+      if (!DROP_CATEGORIES.includes(category)) throw new Error(`nid ${r.nid}: unknown drop category ${category}`);
+      return { ...base, decision: 'drop', category, reason };
+    }
+    throw new Error(`untriaged nid ${r.nid}`);
+  });
+
+  const ids = [...kept, ...gaps].map(idFor);
+  if (new Set(ids).size !== ids.length) throw new Error('duplicate ids');
+
+  for (const [sub, data] of [['triage', triage], ['entries', entries], ['gaps', gapEntries], ['held', held]]) {
+    await mkdir(path.dirname(research(sub)), { recursive: true });
+    await writeFile(research(sub), JSON.stringify(data, null, 2) + '\n');
+  }
+  const count = (f) => triage.filter(f).length;
+  const heldBy = (field) => held.filter((h) => h.missing.includes(field)).length;
+  console.log({
+    candidates: triage.length,
+    keep: count((t) => t.decision === 'keep'),
+    duplicate: count((t) => t.decision === 'duplicate'),
+    drop: count((t) => t.decision === 'drop'),
+    dropByCategory: Object.fromEntries(DROP_CATEGORIES.map((c) => [c, count((t) => t.category === c)])),
+    entries: entries.length,
+    gaps: gapEntries.length,
+    held: held.length,
+    heldMissingYearUrl: heldBy('yearUrl'),
+    heldMissingStatusUrl: heldBy('statusUrl'),
+  });
+}
