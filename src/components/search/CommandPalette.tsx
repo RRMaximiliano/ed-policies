@@ -13,7 +13,6 @@ import {
 } from '@/components/ui/command';
 import { Policy, COUNTRY_LABELS } from '@/types/policy';
 import { useFilterStore } from '@/store/filterStore';
-import { MapPin, Calendar, FileText, Filter, RotateCcw } from 'lucide-react';
 
 interface CommandPaletteProps {
   policies: Policy[];
@@ -78,7 +77,6 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
           <>
             <CommandGroup heading="Actions">
               <CommandItem onSelect={handleSearch}>
-                <Filter className="mr-2 h-4 w-4" />
                 Search for &quot;{search}&quot; in all policies
               </CommandItem>
             </CommandGroup>
@@ -93,21 +91,14 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
               value={`${policy.name} ${policy.acronym || ''} ${COUNTRY_LABELS[policy.country]}`}
               onSelect={() => handleSelect(policy)}
             >
-              <FileText className="mr-2 h-4 w-4 shrink-0" />
-              <div className="flex flex-col flex-1 overflow-hidden">
-                <span className="truncate">{policy.name}</span>
-                <span className="text-xs text-muted-foreground flex items-center gap-2">
-                  <MapPin className="h-3 w-3" />
-                  {COUNTRY_LABELS[policy.country]}
-                  <span className="text-muted-foreground/50">|</span>
-                  <Calendar className="h-3 w-3" />
-                  {policy.yearStart}
+              <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+                <span className="truncate font-display text-base">{policy.name}</span>
+                <span className="meta text-muted-foreground">
+                  {COUNTRY_LABELS[policy.country]} · {policy.yearStart}
                 </span>
               </div>
               {policy.acronym && (
-                <span className="text-xs text-muted-foreground ml-2 shrink-0">
-                  {policy.acronym}
-                </span>
+                <span className="meta ml-2 shrink-0 text-muted-foreground">{policy.acronym}</span>
               )}
             </CommandItem>
           ))}
@@ -122,7 +113,6 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
               setOpen(false);
             }}
           >
-            <RotateCcw className="mr-2 h-4 w-4" />
             Clear all filters
           </CommandItem>
           <CommandItem
@@ -131,7 +121,6 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
               setOpen(false);
             }}
           >
-            <FileText className="mr-2 h-4 w-4" />
             About & Methodology
           </CommandItem>
         </CommandGroup>

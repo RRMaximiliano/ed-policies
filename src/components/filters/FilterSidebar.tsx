@@ -13,7 +13,7 @@ import {
 } from '@/types/policy';
 import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { RotateCcw, ChevronDown } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import { useState } from 'react';
 
 interface FilterSidebarProps {
@@ -50,22 +50,20 @@ export function FilterSidebar({
   return (
     <div className="w-full">
       {/* Header */}
-      <div className="flex items-center justify-between mb-6 pb-4 border-b border-border">
-        <div className="flex items-center gap-2">
-          <span className="font-display text-lg text-foreground">Filters</span>
+      <div className="mb-6 flex items-baseline justify-between border-b border-border pb-4 pr-8">
+        <p className="font-display text-2xl text-foreground">
+          Filters
           {filterCount > 0 && (
-            <span className="text-xs bg-accent text-white px-2 py-0.5 rounded-full">
-              {filterCount}
-            </span>
+            <span className="meta ml-2 align-middle text-accent">{filterCount}</span>
           )}
-        </div>
+        </p>
         {hasActiveFilters() && (
           <button
+            type="button"
             onClick={clearFilters}
-            className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-accent transition-colors"
+            className="meta text-accent underline-offset-4 hover:underline"
           >
-            <RotateCcw className="h-3 w-3" />
-            Clear
+            Clear all
           </button>
         )}
       </div>
@@ -78,8 +76,7 @@ export function FilterSidebar({
               <Checkbox
                 id="active-only"
                 checked={activeOnly}
-                onCheckedChange={(checked) => setActiveOnly(checked as boolean)}
-                className="border-border data-[state=checked]:bg-foreground data-[state=checked]:border-foreground"
+                onCheckedChange={(checked) => setActiveOnly(checked === true)}
               />
               <label
                 htmlFor="active-only"
@@ -91,7 +88,7 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Evidence Quality */}
-          <FilterSection title="Evidence Quality" defaultOpen>
+          <FilterSection title="Evidence quality" defaultOpen>
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
               <FilterCheckbox
                 key={quality}
@@ -105,7 +102,7 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Policy Types */}
-          <FilterSection title="Policy Type" defaultOpen>
+          <FilterSection title="Policy type" defaultOpen>
             {(Object.keys(POLICY_TYPE_LABELS) as PolicyType[]).map((type) => (
               <FilterCheckbox
                 key={type}
@@ -135,7 +132,7 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Affected Populations */}
-          <FilterSection title="Target Population">
+          <FilterSection title="Target population">
             {(Object.keys(AFFECTED_POPULATION_LABELS) as AffectedPopulation[]).map(
               (population) => (
                 <FilterCheckbox
@@ -169,14 +166,15 @@ function FilterSection({
   return (
     <div className="border-b border-border pb-5">
       <button
+        type="button"
+        aria-expanded={isOpen}
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center justify-between w-full text-left mb-3 group"
+        className="mb-3 flex w-full items-center justify-between text-left"
       >
-        <h3 className="text-xs uppercase tracking-[0.15em] font-medium text-muted-foreground">
-          {title}
-        </h3>
+        <span className="meta text-muted-foreground">{title}</span>
         <ChevronDown
-          className={`h-4 w-4 text-muted-foreground transition-transform ${isOpen ? 'rotate-180' : ''}`}
+          className={`h-4 w-4 text-muted-foreground ${isOpen ? 'rotate-180' : ''}`}
+          aria-hidden
         />
       </button>
       {isOpen && <div className="space-y-2.5">{children}</div>}
@@ -200,21 +198,16 @@ function FilterCheckbox({
   return (
     <div className="flex items-center justify-between group">
       <div className="flex items-center space-x-3">
-        <Checkbox
-          id={id}
-          checked={checked}
-          onCheckedChange={onChange}
-          className="border-border data-[state=checked]:bg-foreground data-[state=checked]:border-foreground"
-        />
+        <Checkbox id={id} checked={checked} onCheckedChange={onChange} />
         <label
           htmlFor={id}
-          className="text-sm text-foreground cursor-pointer select-none group-hover:text-accent transition-colors"
+          className="cursor-pointer select-none text-sm text-foreground transition-colors duration-150 ease-out group-hover:text-accent"
         >
           {label}
         </label>
       </div>
       {count !== undefined && count > 0 && (
-        <span className="text-xs text-muted-foreground tabular-nums">{count}</span>
+        <span className="meta text-muted-foreground">{count}</span>
       )}
     </div>
   );

@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo } from 'react';
-import { COUNTRY_LABELS, POLICY_TYPE_LABELS, Policy } from '@/types/policy';
+import { COUNTRY_LABELS, Policy } from '@/types/policy';
 import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
 
 // Chronological view grouped by decade. Reads as a history of reform waves:
@@ -30,51 +30,42 @@ export function PolicyTimelineView({
   return (
     <div>
       {decades.map(([decade, group]) => (
-        <section key={decade} className="border-b border-border last:border-b-0">
-          <div className="grid md:grid-cols-[140px_1fr]">
-            <div className="border-b border-border bg-muted px-5 py-4 md:border-b-0 md:border-r">
-              <div className="md:sticky md:top-20">
-                <span className="font-display text-2xl text-foreground">{decade}s</span>
-                <p className="mt-1 text-xs text-muted-foreground">
-                  {group.length} {group.length === 1 ? 'policy' : 'policies'}
-                </p>
-              </div>
+        <section
+          key={decade}
+          className="grid gap-x-8 border-b border-border py-8 md:grid-cols-[10rem_1fr]"
+        >
+          <div className="mb-4 md:mb-0">
+            <div className="md:sticky md:top-20">
+              <h3 className="text-[1.75rem] text-foreground">{decade}s</h3>
+              <p className="meta mt-1 text-muted-foreground">
+                {group.length} {group.length === 1 ? 'policy' : 'policies'}
+              </p>
             </div>
-            <ol>
-              {group.map((policy) => (
-                <li
-                  key={policy.id}
-                  className="border-b border-border last:border-b-0"
-                >
-                  <button
-                    type="button"
-                    onClick={() => onPolicyClick(policy)}
-                    className="grid w-full grid-cols-[3.5rem_1fr] items-baseline gap-x-4 gap-y-1 px-5 py-3.5 text-left transition-colors hover:bg-background focus:outline-none focus-visible:ring-2 focus-visible:ring-accent/40"
-                    aria-label={`Quick view of ${policy.name}`}
-                  >
-                    <span className="font-display tabular-nums text-accent">
-                      {policy.yearStart}
-                    </span>
-                    <span className="min-w-0">
-                      <span className="font-display text-foreground">{policy.name}</span>
-                      <span className="block text-sm text-muted-foreground">
-                        {COUNTRY_LABELS[policy.country]}
-                        {' · '}
-                        {policy.policyTypes
-                          .slice(0, 2)
-                          .map((t) => POLICY_TYPE_LABELS[t])
-                          .join(', ')}
-                        <EvidenceBadge
-                          quality={policy.evidenceQuality}
-                          className="ml-3 align-baseline"
-                        />
-                      </span>
-                    </span>
-                  </button>
-                </li>
-              ))}
-            </ol>
           </div>
+          <ol className="border-t border-border md:border-t-0">
+            {group.map((policy) => (
+              <li key={policy.id} className="border-b border-border last:border-b-0">
+                <button
+                  type="button"
+                  onClick={() => onPolicyClick(policy)}
+                  className="group grid w-full grid-cols-[3.5rem_1fr] items-baseline gap-x-4 py-3 text-left"
+                  aria-label={`Quick view of ${policy.name}`}
+                >
+                  <span className="meta text-muted-foreground">{policy.yearStart}</span>
+                  <span className="min-w-0">
+                    <span className="font-display text-[1.125rem] leading-snug text-foreground transition-colors duration-150 ease-out group-hover:text-accent">
+                      {policy.name}
+                    </span>
+                    <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">
+                      <span>{COUNTRY_LABELS[policy.country]}</span>
+                      <span aria-hidden>·</span>
+                      <EvidenceBadge quality={policy.evidenceQuality} />
+                    </span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ol>
         </section>
       ))}
     </div>

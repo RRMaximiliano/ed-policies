@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { Policy } from '@/types/policy';
-import { GitCompareArrows, X } from 'lucide-react';
+import { X } from 'lucide-react';
 
 interface CompareTrayProps {
   policies: Policy[];
@@ -11,6 +11,7 @@ interface CompareTrayProps {
   onClear: () => void;
 }
 
+// The one place cobalt is used as a fill.
 export function CompareTray({ policies, limit = 4, onRemove, onClear }: CompareTrayProps) {
   if (policies.length === 0) {
     return null;
@@ -20,56 +21,50 @@ export function CompareTray({ policies, limit = 4, onRemove, onClear }: CompareT
   const canCompare = policies.length >= 2;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 py-3 shadow-[0_-12px_30px_rgba(26,39,68,0.12)] backdrop-blur">
+    <div
+      role="region"
+      aria-label="Comparison"
+      className="fixed inset-x-0 bottom-0 z-40 bg-accent py-3 text-accent-foreground shadow-lg [--focus:var(--accent-foreground)]"
+    >
       <div className="shell-wide flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center">
-          <div className="flex shrink-0 items-center gap-2 text-sm font-medium text-foreground">
-            <GitCompareArrows className="h-4 w-4 text-accent" />
+        <div className="flex min-w-0 flex-1 flex-col gap-2 sm:flex-row sm:items-baseline sm:gap-5">
+          <p className="meta shrink-0">
             Compare {policies.length}/{limit}
-          </div>
-          <div className="flex min-w-0 flex-wrap gap-2">
+          </p>
+          <ul className="flex min-w-0 flex-wrap gap-x-5 gap-y-1 text-sm">
             {policies.map((policy) => (
-              <span
-                key={policy.id}
-                className="inline-flex max-w-[260px] items-center gap-2 border border-border bg-white px-2.5 py-1.5 text-xs text-foreground"
-              >
+              <li key={policy.id} className="inline-flex max-w-[260px] items-center gap-1">
                 <span className="truncate">{policy.acronym || policy.name}</span>
                 <button
                   type="button"
                   onClick={() => onRemove(policy.id)}
-                  className="text-muted-foreground hover:text-accent"
+                  className="p-0.5 opacity-80 transition-opacity duration-150 ease-out hover:opacity-100"
                   aria-label={`Remove ${policy.name} from comparison`}
                 >
-                  <X className="h-3.5 w-3.5" />
+                  <X className="h-3.5 w-3.5" aria-hidden />
                 </button>
-              </span>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-4">
           <button
             type="button"
             onClick={onClear}
-            className="h-10 px-3 text-sm font-medium text-muted-foreground hover:text-foreground"
+            className="meta underline-offset-4 hover:underline"
           >
             Clear
           </button>
           {canCompare ? (
             <Link
               href={compareHref}
-              className="inline-flex h-10 items-center justify-center bg-foreground px-4 text-sm font-medium text-white hover:bg-foreground/90"
+              className="inline-flex h-10 items-center justify-center bg-background px-4 text-sm font-medium text-accent transition-colors duration-150 ease-out hover:bg-muted"
             >
               Open comparison
             </Link>
           ) : (
-            <button
-              type="button"
-              disabled
-              className="inline-flex h-10 cursor-not-allowed items-center justify-center bg-border px-4 text-sm font-medium text-muted-foreground"
-            >
-              Select 2 to compare
-            </button>
+            <p className="meta">Select one more policy</p>
           )}
         </div>
       </div>

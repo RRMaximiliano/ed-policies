@@ -11,9 +11,7 @@ export function EvidenceBadge({
   className?: string;
 }) {
   return (
-    <span
-      className={`inline-flex items-center whitespace-nowrap text-[11px] font-semibold uppercase tracking-wide ${EVIDENCE_BADGE_CLASSES[quality]} ${className}`}
-    >
+    <span className={`meta whitespace-nowrap ${EVIDENCE_BADGE_CLASSES[quality]} ${className}`}>
       {EVIDENCE_QUALITY_LABELS[quality]}
       {suffix ? ` ${suffix}` : ''}
     </span>

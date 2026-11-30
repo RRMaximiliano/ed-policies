@@ -24,7 +24,6 @@ import {
   PolicySortState,
 } from '@/types/policy';
 import policiesData from '@/data/policies.json';
-import { FileSearch, RotateCcw } from 'lucide-react';
 
 const allPolicies = policiesData as Policy[];
 const compareLimit = 4;
@@ -113,7 +112,7 @@ function PolicyBrowser() {
         evaluatedCount={stats.evaluatedCount}
       />
 
-      <div className="shell-wide py-6 md:py-8">
+      <div className="shell-wide">
         <FilterToolbar
           countryCounts={filterOptions.countryCounts}
           typeCounts={filterOptions.typeCounts}
@@ -121,13 +120,16 @@ function PolicyBrowser() {
           evidenceCounts={filterOptions.evidenceCounts}
         />
 
-        <section className="border border-border bg-white">
-          <div className="flex flex-col gap-3 border-b border-border px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-muted-foreground">
-              Showing <span className="font-medium text-foreground">{sortedPolicies.length}</span>{' '}
-              of <span className="font-medium text-foreground">{totalCount}</span> policies
+        <section aria-labelledby="results-heading" className="mt-10">
+          <h2 id="results-heading" className="sr-only">
+            Policies
+          </h2>
+          <div className="flex flex-col gap-3 border-b border-foreground pb-3 sm:flex-row sm:items-center sm:justify-between">
+            <p className="meta text-muted-foreground" aria-live="polite">
+              Showing <span className="text-foreground">{sortedPolicies.length}</span> of{' '}
+              <span className="text-foreground">{totalCount}</span>
             </p>
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
               <ViewSwitcher view={view} onViewChange={setView} />
               {view !== 'timeline' && (
                 <SortSelect sort={effectiveSort} onSortChange={handleSortChange} />
@@ -180,21 +182,17 @@ function PolicyBrowser() {
 
 function NoResults({ onClearFilters }: { onClearFilters: () => void }) {
   return (
-    <div className="flex flex-col items-center justify-center px-4 py-20 text-center">
-      <div className="mb-6 flex h-16 w-16 items-center justify-center border border-border bg-background">
-        <FileSearch className="h-7 w-7 text-muted-foreground" />
-      </div>
-      <h3 className="mb-2 font-display text-xl text-foreground">No policies found</h3>
-      <p className="mb-6 max-w-md text-muted-foreground">
+    <div className="py-16">
+      <p className="font-display text-[1.75rem] text-foreground">No policies found</p>
+      <p className="mt-2 max-w-[60ch] text-muted-foreground">
         No policies match your current query. Adjust the filters or clear everything to start
         over.
       </p>
       <button
         type="button"
         onClick={onClearFilters}
-        className="inline-flex items-center gap-2 border border-foreground px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-foreground hover:text-white"
+        className="mt-6 text-sm font-medium text-accent underline-offset-4 hover:underline"
       >
-        <RotateCcw className="h-4 w-4" />
         Clear all filters
       </button>
     </div>
@@ -216,42 +214,51 @@ function BrowseIndexes({
     .sort((a, b) => POLICY_TYPE_LABELS[a].localeCompare(POLICY_TYPE_LABELS[b]));
 
   return (
-    <div className="mt-10 grid gap-8 border-t border-border pt-6 lg:grid-cols-2">
-      <nav aria-label="Browse by topic">
-        <h2 className="mb-3 font-display text-lg text-foreground">Browse by topic</h2>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          {types.map((type) => (
-            <li key={type}>
-              <Link
-                href={`/topics/${type}`}
-                className="text-muted-foreground hover:text-foreground hover:underline"
-              >
-                {POLICY_TYPE_LABELS[type]}
-                <span className="ml-1 text-xs text-muted-foreground/70">({typeCounts.get(type)})</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      <nav aria-label="Browse by country">
-        <h2 className="mb-3 font-display text-lg text-foreground">Browse by country</h2>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          {countries.map((country) => (
-            <li key={country}>
-              <Link
-                href={`/countries/${country}`}
-                className="text-muted-foreground hover:text-foreground hover:underline"
-              >
-                {COUNTRY_LABELS[country]}
-                <span className="ml-1 text-xs text-muted-foreground/70">
-                  ({countryCounts.get(country)})
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
+    <div className="mt-24 grid gap-12 lg:grid-cols-2">
+      <IndexList
+        title="Browse by topic"
+        items={types.map((type) => ({
+          href: `/topics/${type}`,
+          label: POLICY_TYPE_LABELS[type],
+          count: typeCounts.get(type) ?? 0,
+        }))}
+      />
+      <IndexList
+        title="Browse by country"
+        items={countries.map((country) => ({
+          href: `/countries/${country}`,
+          label: COUNTRY_LABELS[country],
+          count: countryCounts.get(country) ?? 0,
+        }))}
+      />
     </div>
+  );
+}
+
+function IndexList({
+  title,
+  items,
+}: {
+  title: string;
+  items: Array<{ href: string; label: string; count: number }>;
+}) {
+  return (
+    <nav aria-label={title}>
+      <h2 className="text-[1.75rem] text-foreground">{title}</h2>
+      <ul className="mt-4 border-t border-border sm:columns-2 sm:gap-x-8">
+        {items.map((item) => (
+          <li key={item.href} className="break-inside-avoid border-b border-border">
+            <Link
+              href={item.href}
+              className="group flex items-baseline justify-between gap-4 py-2.5 text-[0.9375rem] text-foreground transition-colors duration-150 ease-out hover:text-accent"
+            >
+              {item.label}
+              <span className="meta text-muted-foreground">{item.count}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }
 
@@ -302,7 +309,7 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
 
 export default function Home() {
   return (
-    <Suspense fallback={<div className="flex items-center justify-center min-h-screen">Loading...</div>}>
+    <Suspense fallback={<div className="meta shell-wide py-24 text-muted-foreground">Loading</div>}>
       <PolicyBrowser />
     </Suspense>
   );

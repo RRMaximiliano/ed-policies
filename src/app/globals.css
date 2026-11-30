@@ -151,8 +151,10 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Unlayered so no utility can hide it. Surfaces filled with cobalt set
+   --focus to paper. */
 *:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--focus, var(--accent));
   outline-offset: 2px;
 }
 

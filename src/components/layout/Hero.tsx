@@ -28,11 +28,11 @@ export function Hero({
         and the Caribbean. Every policy that happened belongs here, with evidence ratings and
         evaluation studies where research exists.
       </p>
-      <p className="meta mt-8 flex flex-wrap gap-x-3 gap-y-1 text-[0.8125rem] text-muted-foreground">
+      <p className="meta mt-8 grid grid-cols-2 gap-y-1 text-[0.8125rem] text-muted-foreground sm:flex sm:flex-wrap sm:gap-x-3">
         {counts.map((count, index) => (
           <span key={count.label} className="whitespace-nowrap">
             {index > 0 && (
-              <span aria-hidden className="mr-3">
+              <span aria-hidden className="mr-3 hidden sm:inline">
                 ·
               </span>
             )}
