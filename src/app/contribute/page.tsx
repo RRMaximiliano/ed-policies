@@ -56,10 +56,18 @@ export default function ContributePage() {
         </ReadingSection>
 
         <ReadingSection title="Entry template">
-          <p>Each entry in policies.json has these fields:</p>
+          <p>
+            An entry is documented or listed. A documented entry, below, has the full review. A
+            listed entry has the instrument, the year, one sentence on what the policy does, and
+            at least one source with the date you opened it. Its evidence is{' '}
+            <code className="font-mono text-[0.875em] text-foreground">not-reviewed</code> until
+            someone searches for evaluation studies. CONTRIBUTING.md in the repository has the
+            listed template and its rules.
+          </p>
           <pre className="mt-6 overflow-x-auto bg-muted p-5 font-mono text-xs leading-relaxed text-foreground">
 {`{
   "id": "unique-policy-slug",
+  "entryType": "documented",
   "name": "Full Policy Name",
   "nameLocal": "Name in Local Language (optional)",
   "acronym": "ACRONYM (optional)",
@@ -139,8 +147,14 @@ export default function ContributePage() {
               values={[
                 'cct', 'school-feeding', 'digital-inclusion', 'teacher-reform', 'vouchers',
                 'higher-ed-access', 'early-childhood', 'extended-day', 'indigenous-ed',
-                'tutoring', 'curriculum', 'infrastructure', 'governance',
+                'tutoring', 'curriculum', 'infrastructure', 'governance', 'tvet',
+                'inclusive-ed', 'assessment', 'adult-ed', 'financing',
               ]}
+            />
+
+            <FieldValueGroup
+              title="Instrument types"
+              values={['law', 'decree', 'program', 'plan']}
             />
 
             <FieldValueGroup

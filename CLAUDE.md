@@ -9,14 +9,23 @@ with no research is a first-class entry, never second-class.
 
 - `npm run dev` - dev server (no basePath locally; prod serves under `/ed-policies`)
 - `npm run verify` - validate data + check-design + typecheck + lint (run before any commit; CI runs it)
-- `npm run validate` - schema-check `src/data/policies.json` only
-- `npm run build` - static export to `out/` (94+ pages)
+- `npm run validate` - schema-check `src/data/policies.json` only (takes an optional path)
+- `npm run build` - static export to `out/` (one page per policy, country and topic)
 
 ## Architecture
 
-- **Data**: `src/data/policies.json` (single hand-curated array) typed by
-  `src/types/policy.ts` (enums + `Policy` interface). All label maps
-  (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, ...) live in the types file.
+- **Data**: `src/data/policies.json` (one array) typed by `src/types/policy.ts`.
+  `Policy` is a union on `entryType`: `DocumentedPolicy | ListedPolicy`. All label maps
+  (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, `INSTRUMENT_TYPE_LABELS`, ...) live in the
+  types file. Read the JSON through `src/data/catalog.ts` (`allPolicies`,
+  `EARLIEST_POLICY_YEAR`), never by importing `policies.json` directly.
+- **Listed vs documented**: a documented entry has the full review (summaryLong,
+  objectives, mechanisms, evidence rating, outcomes, studies). A listed entry has the
+  instrument, year, one sentence, and sources, and its evidence is `not-reviewed`
+  (nobody has looked), which differs from `none` (looked, found nothing). Narrow on
+  `entryType` before reading review fields; `studyCount()` in `src/lib/format.ts`
+  returns null for listed entries, and the table shows "-". `provenance.siteal` keys
+  entries merged from the SITEAL policy database.
 - **Validation**: `scripts/validate-policies.mjs` duplicates the enum lists on purpose
   (runs without TS). **Any schema change in `src/types/policy.ts` must update this
   script in the same commit.**
@@ -26,11 +35,14 @@ with no research is a first-class entry, never second-class.
 - **State**: `src/store/filterStore.ts` (Zustand, sessionStorage persist) +
   `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`).
 - **Search**: `src/hooks/useSearch.ts` (Fuse.js); command palette is Cmd/Ctrl+K.
+- **Paging**: the home table and cards views mount 100 rows and show a "Show 100 more"
+  control. The limit resets when the filtered list changes.
 - **Shared UI**: `src/components/policy/PolicyRecord.tsx` renders a full policy record
   (used by both the dialog and the static page). `PolicyIndexList.tsx` renders catalog
   rows on static pages (country, topic, related policies). `layout/ReadingSection.tsx`
   is the heading-left, text-right section for About and Contribute. Evidence badge
-  styling lives only in `src/lib/evidence.ts`; `formatYears` lives in `src/lib/format.ts`.
+  styling and `evidencePhrase` live only in `src/lib/evidence.ts`; `formatYears`,
+  `formatPlace` and `studyCount` live in `src/lib/format.ts`.
 
 ## Hard conventions
 
