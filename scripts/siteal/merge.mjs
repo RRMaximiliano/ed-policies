@@ -10,6 +10,9 @@
 //     when triage marked a SITEAL record as its duplicate,
 //   - keeps an existing listed entry as is, unless --refresh is passed, in which
 //     case it is replaced in place by the incoming version,
+//   - with --refresh, removes this country's listed entries (a SITEAL provenance or
+//     an id starting with "<country>-") that are no longer in entries or gaps, for
+//     example because they moved to held/<country>.json or their id changed,
 //   - appends new entries after the existing ones, sorted by id, so existing
 //     order is untouched,
 //   - writes 2-space JSON with a trailing newline.
@@ -59,7 +62,7 @@ policies.forEach((p, i) => {
   byId.set(p.id, i);
 });
 
-const stats = { added: 0, keptExisting: 0, refreshed: 0, provenanceAdded: 0, warnings: [] };
+const stats = { added: 0, keptExisting: 0, refreshed: 0, removed: 0, provenanceAdded: 0, warnings: [] };
 
 // 1. Duplicates: tag existing documented entries with their SITEAL nid.
 for (const row of triage) {
@@ -91,6 +94,7 @@ for (const row of triage) {
 
 // 2. Incoming listed entries.
 const added = [];
+const matched = new Set();
 for (const entry of incoming) {
   const nid = entry.provenance?.siteal;
   const i = nid != null && bySiteal.has(nid) ? bySiteal.get(nid) : byId.get(entry.id);
@@ -98,6 +102,7 @@ for (const entry of incoming) {
     added.push(entry);
     continue;
   }
+  matched.add(i);
   const existing = policies[i];
   if (refresh && !isDocumented(existing)) {
     if (JSON.stringify(existing) !== JSON.stringify(entry)) {
@@ -109,6 +114,15 @@ for (const entry of incoming) {
   } else {
     stats.keptExisting++;
   }
+}
+
+// 3. With --refresh, this country's pipeline owns its listed entries: drop the stale ones.
+const owned = (p) => !isDocumented(p) && p.country === country &&
+  (p.provenance?.siteal != null || p.id.startsWith(`${country}-`));
+if (refresh) {
+  const stale = new Set(policies.map((p, i) => (owned(p) && !matched.has(i) ? i : -1)).filter((i) => i >= 0));
+  stats.removed = stale.size;
+  for (let i = policies.length - 1; i >= 0; i--) if (stale.has(i)) policies.splice(i, 1);
 }
 
 const seen = new Set(policies.map((p) => p.id));
@@ -126,6 +140,7 @@ for (const entry of added) {
 await writeFile(target, JSON.stringify(policies, null, 2) + '\n');
 console.log(
   `${path.relative(process.cwd(), target)}: ${policies.length} entries; added ${stats.added}, ` +
-    `kept existing ${stats.keptExisting}, refreshed ${stats.refreshed}, provenance added ${stats.provenanceAdded}`,
+    `kept existing ${stats.keptExisting}, refreshed ${stats.refreshed}, removed ${stats.removed}, ` +
+    `provenance added ${stats.provenanceAdded}`,
 );
 for (const w of stats.warnings) console.warn(`warning: ${w}`);
