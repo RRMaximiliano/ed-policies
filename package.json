@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-policies.mjs",
     "check-design": "node scripts/check-design.mjs",
+    "recheck": "node scripts/recheck-sources.mjs",
     "verify": "npm run validate && npm run check-design && npm run typecheck && npm run lint"
   },
   "dependencies": {
