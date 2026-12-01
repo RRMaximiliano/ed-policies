@@ -1,0 +1,522 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "argentina-auh",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School attendance",
+              "effect": "+1.3 percentage points",
+              "source": "Edo & Marchionni 2019"
+            },
+            "correct": {
+              "metric": "Secondary school attendance at the start of the school year",
+              "effect": "The increase was concentrated among eligible boys of upper-secondary age",
+              "source": "Edo and Marchionni 2019"
+            },
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "The authors' summary reports subgroup estimates. It does not support the catalog's pooled 1.3-point figure."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Secondary enrollment",
+              "effect": "Positive effect, especially for poorest quintile",
+              "source": "Bustos & Villafañe 2011"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.academia.edu/6625456/Bustos_y_Villafa%C3%B1e_2011_Asignaci%C3%B3n_Universal_por_Hijo_Evaluaci%C3%B3n_del_impacto_en_los_ingresos_de_los_hogares_y_el_mercado_de_trabajo",
+            "note": "The authors' cited study examines household income and the labor market. Remove this enrollment claim unless supported by a different cited evaluation."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Child poverty reduction",
+              "effect": "Significant reduction in extreme poverty",
+              "source": "Gasparini & Cruces 2010"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "Gasparini and Cruces are absent from the record's references and evaluations. Replace or cite their work directly and identify the simulated result as such."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Studies show modest positive effects on school attendance and enrollment, particularly at the secondary level. The program reduced school dropout and improved attendance rates by approximately 1.3 percentage points.",
+            "correct": "Attendance at the beginning of the year rose chiefly among eligible upper-secondary-age boys. Intra-year dropout fell among eligible adolescent girls, and some groups saw better primary completion.",
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "The record cites one quasi-experimental evaluation. The separate attendance study cited by the authors is a candidate for addition, but it does not substantiate the catalog's figures as written."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of a Conditional Cash Transfer on Education: The Universal Child Allowance in Argentina",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "The impact of a conditional cash transfer programme on education outcomes beyond school attendance in Argentina",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2019.1666898",
+            "keyFinding": "Early-year attendance gains were concentrated among eligible boys of upper-secondary age. Intra-year dropout declined among eligible adolescent girls, and primary completion improved for some groups."
+          },
+          "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+          "note": "The CEDLAS working paper is a different version, issued in 2018. Keep the 2019 journal citation and distinguish attendance, dropout and primary completion."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Asignación Universal por Hijo - Informe de Gestión",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Informe de Estadísticas de la Seguridad Social 2021",
+            "url": "https://www.anses.gob.ar/sites/default/files/2022-08/Informe%20de%20Estad%C3%ADsticas%20de%20la%20Seguridad%20Social%202021.pdf#page=13"
+          },
+          "evidenceUrl": "https://www.anses.gob.ar/sites/default/files/2022-08/Informe%20de%20Estad%C3%ADsticas%20de%20la%20Seguridad%20Social%202021.pdf#page=13",
+          "note": "Exact management-report title was not located in the ANSES and government search. The agency's verified 2021 statistical report has an AUH section and is a suitable replacement."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The record cites one quasi-experimental evaluation. The separate attendance study cited by the authors is a candidate for addition, but it does not substantiate the catalog's figures as written. AUH began in 2009 and ANSES still publishes national benefit rates in November 2026. (https://www.anses.gob.ar/node/5735)"
+      }
+    },
+    {
+      "id": "argentina-conectar-igualdad",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2015,
+            "correct": 2018,
+            "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto-386-2018-309610/texto",
+            "note": "Keep the 2010 rollout as the historical entry to match the 2012 evaluation. The shift from device distribution to Plan Aprender Conectados occurred in 2018. Decree 11/2022 formally repealed the founding decree and created the successor, so a separate current entry is warranted."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Computer access",
+              "effect": "Significant increase, especially for low-income students",
+              "source": "Alderete & Formichella 2016"
+            },
+            "correct": null,
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+            "note": "Alderete and Formichella use computer participation to study achievement, and do not estimate increased computer access for low-income students. Use administrative coverage evidence if retaining an access outcome."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Learning outcomes",
+              "effect": "Limited evidence of effects on test scores",
+              "source": "Benítez Larghi et al. 2015"
+            },
+            "correct": {
+              "metric": "Academic achievement",
+              "effect": "Recipients had higher average PISA scores than matched comparison students in the 2012 data",
+              "source": "Alderete and Formichella 2016"
+            },
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+            "note": "Benítez Larghi et al. is not listed, and the cited evaluation reports a significant difference."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The program successfully increased access to technology and reduced the digital divide. However, evidence on effects on learning outcomes is limited. Integration of devices into classroom instruction was uneven, with many teachers struggling to effectively use the technology pedagogically.",
+            "correct": "Matching estimates from PISA 2012 show higher average achievement for recipients. The design compares students on observed characteristics, so unmeasured differences remain a possible explanation.",
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Efecto de las TIC en el rendimiento educativo",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Efecto de las TIC en el rendimiento educativo: el Programa Conectar Igualdad en la Argentina",
+            "methodology": "propensity-score",
+            "journal": "Revista de la CEPAL",
+            "doi": "10.18356/c7045fd1-es",
+            "keyFinding": "Argentine PISA 2012 participants who received a Conectar Igualdad computer had higher average academic achievement than comparable nonparticipants after propensity-score matching."
+          },
+          "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+          "note": "The achievement finding and method require correction. The 2012 PISA study is a matched observational comparison."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Estado del arte sobre la gestión de las políticas de integración de computadoras y dispositivos móviles en los sistemas educativos",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1745.pdf",
+          "note": "The UNICEF report exists and discusses the implementation and pedagogical challenges of technology integration."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "The one matched observational evaluation supports an emerging evidence rating. The 2010 program was redirected in 2018. In 2022 it was legally replaced by a program of the same name, which was transferred to Educ.ar in 2025. (https://www.argentina.gob.ar/normativa/nacional/decreto-289-2025-412080/texto)"
+      }
+    },
+    {
+      "id": "argentina-ley-financiamiento-educativo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Law 26.075, sanctioned in December 2005, established a binding schedule for increasing consolidated public investment in education, science and technology from roughly 4 percent of GDP to 6 percent by 2010, with intermediate targets of 4.7 percent in 2006, 5.0 percent in 2007, 5.3 percent in 2008 and 5.6 percent in 2009. It assigned 60 percent of the additional effort to the provinces and the City of Buenos Aires and 40 percent to the national government, and created a specific earmarked allocation within federal tax co-participation to fund the provincial share. The 2006 National Education Law (Ley 26.206) later consolidated the 6 percent floor for education. Monitoring by civil society organizations shows the targets were broadly met during 2006-2010 in a favorable macroeconomic context, but the 6 percent goal was first reached only in 2013 and spending has oscillated below the target in many subsequent years.",
+            "correct": "Describe the 2006–2010 schedule in Article 3. Distinguish financing that remains in effect under Article 7 from the separate education-only floor in Law 26.206, whose Article 9 was repealed starting in fiscal 2026.",
+            "evidenceUrl": "https://www.boletinoficial.gov.ar/detalleAviso/primera/337027/20260102",
+            "note": "Article 13 renews the earmark in Article 7 of Law 26.075. Article 30(a) repeals the budget floor in Law 26.206."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Consolidated education, science and technology spending as a share of GDP",
+              "effect": "Increased from roughly 4 percent in 2005 toward the 6 percent target, which was first met in 2013; spending later fell below target in several years",
+              "source": "Argentinos por la Educacion 2023"
+            },
+            "correct": {
+              "metric": "Consolidated public spending as a share of GDP",
+              "effect": "The 2023 report identifies 2013 as the year the 6% measure including science and technology was reached, and 2015 for education alone within its reported series.",
+              "source": "Narodowski, Catri and Nistal 2023"
+            },
+            "evidenceUrl": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/02/Lo-prometido-es-deuda-educativa.-La-impotencia-para-alcanzar-el-6-por-ciento-del-PBI-para-educacion..pdf",
+            "note": "The source changes the spending definition. Its 2015 result should not be read as another observation from the same series definition."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Lo prometido es deuda (educativa): la impotencia para alcanzar el 6 por ciento del PBI para educacion",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Mariano Narodowski, Gabriela Catri and Martín Nistal"
+          },
+          "evidenceUrl": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/02/Lo-prometido-es-deuda-educativa.-La-impotencia-para-alcanzar-el-6-por-ciento-del-PBI-para-educacion..pdf",
+          "note": "The technical report has named authors and reports historical spending trends."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Se cumplio la Ley de Financiamiento Educativo?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Pablo Bezem, Florencia Mezzadra and Axel Rivas",
+            "year": 2014,
+            "title": "¿Se cumplió la Ley de Financiamiento Educativo?",
+            "url": "https://www.cippec.org/wp-content/uploads/2017/03/1331.pdf"
+          },
+          "evidenceUrl": "https://www.cippec.org/wp-content/uploads/2017/03/1331.pdf",
+          "note": "June 2014 policy brief, distinct from CIPPEC's 2007–2012 monitoring project."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Ley 26.075 de Financiamiento Educativo",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-26075-112976/texto",
+          "note": "Official law supports the original financing design and date."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited work monitors spending and legal targets descriptively. Law 26.075 was enacted in 2005. Its spending schedule ended in 2010, but the 2026 budget explicitly continued Article 7, so the law remains partly operative nationally. (https://www.boletinoficial.gov.ar/detalleAviso/primera/337027/20260102)"
+      }
+    },
+    {
+      "id": "argentina-plan-fines",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Plan de Finalización de Estudios Primarios y Secundarios (Plan Fines): una aproximación a su evolución cuantitativa, 2008-2018",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.37177/UNICEN/EB32-337",
+            "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/espacios-en-blanco/article/view/1188"
+          },
+          "evidenceUrl": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/espacios-en-blanco/article/view/1188",
+          "note": "The paper reconstructs national administrative enrollment and completion records and discusses missing or inconsistent counts across years and modalities. Treat this as descriptive enrollment and graduation evidence."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Terminalidad extendida: la secundaria de jovenes y adultos",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Romina De Luca, Martín Nistal and Eugenia Orlicki",
+            "title": "Terminalidad extendida: Secundaria de Jóvenes y Adultos"
+          },
+          "evidenceUrl": "https://argentinosporlaeducacion.org/informe/terminalidad-extendida-secundaria-de-jovenes-y-adultos/",
+          "note": "The report covers secondary education for youth and adults. Cite its named authors."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Resolución CFE Nº 66/08, Plan FinEs",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Consejo Federal de Educación",
+            "url": "https://cfe.educacion.gob.ar/resoluciones/res08/66-08.pdf"
+          },
+          "evidenceUrl": "https://cfe.educacion.gob.ar/resoluciones/res08/66-08.pdf",
+          "note": "The resolution was issued by the Consejo Federal de Educación. It confirms the first-stage design."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The only listed evaluation is descriptive, and no causal estimate is claimed. The Federal Education Council approved the program in 2008. Argentina's national site lists FinEs for 2026. (https://www.argentina.gob.ar/node/189282)"
+      }
+    },
+    {
+      "id": "argentina-preschool-expansion",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effect of pre-primary education on primary school performance",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jpubeco.2008.09.002",
+          "note": "The published study supports the third-grade test result and the teacher-reported behavior measures. It uses rollout variation to instrument preschool attendance."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "The effect of a large expansion of pre-primary school facilities on preschool attendance and maternal employment",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.labeco.2007.01.003"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.labeco.2007.01.003",
+          "note": "The study uses cohort and geographic variation in classroom construction and reports gains in pre-primary attendance and maternal employment."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Long-run Effects of Universal Pre-Primary Education Expansion: Evidence from Argentina",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Samuel Berlinski, Guillermo Cruces, Sebastian Galiani, Paul Gertler and Fabian Enrique Gonzalez",
+            "doi": "10.3386/w34552"
+          },
+          "evidenceUrl": "https://www.nber.org/papers/w34552",
+          "note": "The NBER working paper uses census cohorts and a difference-in-differences design. Its abstract supports long-run education and labor market gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The effect of pre-primary education on primary school performance",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jpubeco.2008.09.002",
+          "note": "Duplicate of evaluation 0. The paper supports the school performance and behavior claims."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Several quasi-experimental studies of the same expansion report consistent benefits across cohorts and outcomes. The study documents the completed federal classroom-construction rollout from 1993 to 1999. (https://www.nber.org/papers/w34552)"
+      }
+    },
+    {
+      "id": "argentina-progresar",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0.source",
+            "current": "Ensayos de Economía 2019",
+            "correct": "Jiménez-Martínez and Jiménez-Martínez 2019",
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+            "note": "The estimate is for eligibility and formal wage employment, mainly for transitions from inactivity."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Women's formal employment",
+              "effect": "+6.2 percentage points",
+              "source": "Ensayos de Economía 2019"
+            },
+            "correct": {
+              "metric": "Women's transition to formal employment without other job-quality deficits",
+              "effect": "+6.2 percentage points",
+              "source": "Jiménez-Martínez and Jiménez-Martínez 2019"
+            },
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1"
+          },
+          {
+            "field": "coverage",
+            "current": "1.4 million vulnerable young people; 800,000+ accessed benefits in 2024",
+            "correct": "Date the World Bank's 1.4 million figure to its 2023 project announcement.",
+            "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo",
+            "note": "The cited figure refers to the population reached at the time of the announcement."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+            "note": "One quasi-experimental fixed-effects study estimates labor-market transitions. The record cites no randomized or independent corroborating evaluation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Effects of Argentine Students' Support Program on Labor Transitions and Job Quality",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Maribel Jiménez-Martínez and Mónica Jiménez-Martínez",
+            "title": "Effects of Argentine Students’ Support Program on Labor Transitions and Job Quality of Young People",
+            "doi": "10.15446/ede.v29n54.78313"
+          },
+          "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+          "note": "The panel fixed-effects paper supports the reported point estimates. Its comparisons are based on eligibility, and the women-specific outcome is formal employment without other deficits."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Argentina: Improving Inclusion in Secondary and Higher Education",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "World Bank Provides US$450 Million to Improve Education and Promote Inclusive, Sustainable Urban Development",
+            "url": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo"
+          },
+          "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo",
+          "note": "The project exists. The World Bank's 2023 announcement is the source that supports the stated coverage and educational attainment figures."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One quasi-experimental fixed-effects study estimates labor-market transitions. The record cites no randomized or independent corroborating evaluation. Progresar began under Decree 84/2014 and national enrollment for the scholarship continued in 2026. (https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-172-2026-424256/texto)"
+      }
+    },
+    {
+      "id": "argentina-salta-diagnostic-feedback-performance-management",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2018,
+            "correct": 2015,
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "Baseline testing occurred at the end of 2014. Reports were first delivered in 2015."
+          },
+          {
+            "field": "yearEnd",
+            "current": 2020,
+            "correct": 2016,
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "The last implementation year was 2016. Data through 2018 measure later outcomes."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "moderate",
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "The record includes a single well-designed randomized experiment with multiple arms. The compendium does not supply independent replications."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The impact of combining performance-management tools and training with diagnostic feedback in public schools: Experimental evidence from Argentina",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+          "note": "The randomized study supports both repetition contrasts, the overage increase under feedback alone and the qualification on the imprecise achievement results."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Operationalizing Impact: Education-Focused Impact Evaluations Funded by the World Bank",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.worldbank.org/en/topic/education/publication/impact-evaluations",
+          "note": "The World Bank compendium exists and is a guide to the supported evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The record includes a single well-designed randomized experiment with multiple arms. The compendium does not supply independent replications. The paper dates delivery of the completed experimental pilot to the 2015 and 2016 school years. (https://alejandroganimian.com/files/dehoyosetal2023.pdf)"
+      }
+    },
+    {
+      "id": "bolivia-asep-education-law",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley de la Educación No 070 Avelino Siñani-Elizardo Pérez",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/view/138872",
+          "note": "The official text supports the education rights, system structure and plurilingual mandate."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Bolivia: Education Law Avelino Siñani-Elizardo Pérez, issued in 2010",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Bolivia: Education Law ‘Avelino Siñani - Elizardo Pérez’",
+            "year": 2023,
+            "url": "https://www.uil.unesco.org/en/articles/bolivia-education-law-avelino-sinani-elizardo-perez"
+          },
+          "evidenceUrl": "https://www.uil.unesco.org/en/articles/bolivia-education-law-avelino-sinani-elizardo-perez",
+          "note": "2010 is the date of the law. The UNESCO UIL article was published in 2023 and updated in 2026."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Ley 70/2010. Ley de Educación Avelino Siñani-Elizardo Pérez",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2010
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/bdnp/92/ley-702010-ley-educacion-avelino-sinani-elizardo-perez",
+          "note": "The page dates the instrument to 2010 and does not substantiate a 2019 publication date for the database entry."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "The sources describe a legal framework. Targeted searches surfaced implementation discussions but no systematic evaluation of the overall 2010 reform. The Official Gazette dates Law 070 to 2010. Bolivia's language institute still lists it as an operative legal basis alongside its 2026 implementation instruments. (https://ipelc.gob.bo/index.php/normativa-externa/)"
+      }
+    }
+  ]
+}
