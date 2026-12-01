@@ -1,0 +1,1389 @@
+{
+  "base": "52e19492",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "colombia-modelos-educativos-flexibles-2006",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-modelos-educativos-flexibles-2006",
+        "entryType": "documented",
+        "name": "Flexible Education Models",
+        "nameLocal": "Modelos Educativos Flexibles",
+        "country": "colombia",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2006,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "Offers a portfolio of alternative school models, such as Escuela Nueva and accelerated learning, for students who are over age, out of school or in dispersed rural areas.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/695/modelos-educativos-flexibles",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/portal/micrositios-preescolar-basica-y-media/Modelos-Educativos-Flexibles/Acerca-de/357501:Historia",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            695
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/colombia-round2.json"
+        },
+        "summaryLong": "Flexible Education Models are school models that adapt time, materials and teaching to students the conventional school does not reach, most of them in rural areas: children who are over age, out of school or living in dispersed communities. Some of the models are about 40 years old; in 2006 the Ministry of National Education began running them as one strategy from its office for school retention. The portfolio includes Escuela Nueva, Aceleración del Aprendizaje, Postprimaria, Telesecundaria, rural upper secondary (Media Académica Rural) and later models such as Caminar en Secundaria.\n\nThe ministry sets guidelines for choosing and running each model, and certified territorial education secretariats adopt them in their schools with the ministry's materials, teacher training and support from operators. A 2014 evaluation for the National Planning Department reviewed ten models in use at the time.",
+        "objectives": [
+          "Give children and young people in vulnerable, mostly rural populations access to preschool, primary and secondary education",
+          "Keep over-age and out-of-school students in school and help them catch up to their grade",
+          "Offer school models whose pace, materials and teaching fit dispersed and diverse communities"
+        ],
+        "mechanisms": "The Ministry of National Education keeps a portfolio of flexible models and the criteria for choosing them. Certified territorial education secretariats choose models for their schools, which receive the model's self-study guides and kits, and teachers receive training in the model, often delivered by an operator. Schools are expected to fold the model into their institutional education project.",
+        "impactSummary": "The evidence is observational and mixed. A 2014 evaluation for the National Planning Department compared school sites using each model with traditional rural schools, with department and year fixed effects, and found more students promoted but more dropping out in most models; the authors could not say whether the losses came from schools or from family moves. A master's thesis using school panels from 2010 to 2015 found that a larger share of enrollment in the models went with lower dropout and repetition but no consistent change in test scores. A working paper on Postprimaria found higher attendance with instrumental variables and no effect with matching. None of the studies isolates the strategy from how schools and students were chosen.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade promotion and dropout, 2008 to 2011",
+            "effect": "Better promotion than traditional rural schools in nearly all levels except upper secondary, but higher dropout in most models (Aceleración del Aprendizaje and Grupos Juveniles were the exceptions)",
+            "source": "Unión Temporal Econometría-SEI 2014"
+          },
+          {
+            "metric": "Dropout and grade retention rates",
+            "effect": "Lower in rural schools with a larger share of enrollment in the models, strongest for retention; no consistent effect on average language and math scores",
+            "source": "Florez Bustamante 2017"
+          },
+          {
+            "metric": "Class attendance (Postprimaria)",
+            "effect": "Higher with instrumental variables; no significant difference with matching",
+            "source": "Higuera Pedraza and Mejía Ciro 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Unión Temporal Econometría-SEI",
+            "year": 2014,
+            "title": "Realizar una evaluación institucional y de resultados de la Estrategia Modelos Educativos Flexibles (MEF): informe final",
+            "methodology": "descriptive",
+            "journal": "Departamento Nacional de Planeación, Sinergia",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Informe_Final_Modelos_Educativos_Flexibles.pdf",
+            "keyFinding": "Comparing school sites that used ten flexible models with traditional rural schools from 2008 to 2011, in regressions with department and year fixed effects and municipal controls, the models promoted more students in nearly all levels but lost more to dropout, except Aceleración del Aprendizaje and Grupos Juveniles. In 2012 Saber tests, fifth graders in the models did better in language and similar in math, and ninth graders similar in language and worse in math."
+          },
+          {
+            "authors": "M. E. Florez Bustamante",
+            "year": 2017,
+            "title": "Flexible Education Models in Colombia: An Impact Evaluation of a Compensatory Program for Rural Schools",
+            "methodology": "descriptive",
+            "journal": "Erasmus University Rotterdam, master's thesis",
+            "url": "https://thesis.eur.nl/pub/39544",
+            "keyFinding": "Using school panels of rural secondary (2010 to 2015) and primary (2012 to 2015) schools with pooled OLS and fixed effects, a larger share of enrollment in the models went with lower dropout and grade retention rates, and no consistent positive effect on average language and math test results."
+          },
+          {
+            "authors": "Sebastián Higuera Pedraza and José Libardo Mejía Ciro",
+            "year": 2016,
+            "title": "Evaluación del modelo de educación flexible postprimaria en Colombia: análisis empírico a través de variables instrumentales y método de emparejamiento",
+            "methodology": "instrumental-variables",
+            "journal": "Universidad Nacional de Colombia, Econógrafos Escuela de Economía 91",
+            "url": "https://ideas.repec.org/p/col/000176/014448.html",
+            "keyFinding": "For rural students, an instrumental variables estimate found that Postprimaria raised class attendance compared with non-participants, while propensity score matching found no significant effect; the abstract reports no magnitudes."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-programa-jovenes-en-accion-2012",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-programa-jovenes-en-accion-2012",
+        "entryType": "documented",
+        "name": "Youth in Action",
+        "nameLocal": "Programa Jóvenes en Acción",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Resolución 01970 de 2012"
+        },
+        "yearStart": 2012,
+        "yearEnd": 2024,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct",
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Gave conditional cash transfers to young people in poverty enrolled in SENA technical training or higher education, until it became Renta Joven in 2024.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/677/programa-jovenes-accion",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=147717",
+            "label": "Secretaría Jurídica Distrital de Bogotá",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=224010",
+            "label": "Función Pública, Gestor Normativo",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            677
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/colombia-round2.json"
+        },
+        "summaryLong": "Jóvenes en Acción began in 2012, out of the redesign of Más Familias en Acción, as a conditional cash transfer for young people in poverty and vulnerability enrolled in technical and technological training at SENA or in university programs at higher education institutions. Eligible young people were secondary school graduates aged 16 to 24 with a SISBEN score under the cutoff for their area, or on the lists of displaced people, Red Unidos, indigenous censuses or ICBF adoption. The program also ran a life skills component.\n\nIn 2017 SENA trainees could receive up to 2.4 million pesos a year and university students up to 1.6 million, or 2 million with a performance bonus for grades above a set average. More than 420,000 young people took part in its first five years. From 1 January 2024 the program became Renta Joven.",
+        "objectives": [
+          "Encourage poor and vulnerable young people to enter technical, technological and university education",
+          "Keep participants in higher education until they finish",
+          "Strengthen participants' life skills to support their entry into work and society"
+        ],
+        "mechanisms": "Prosperidad Social's conditional transfer office registers eligible young people in targeted municipalities and pays them while they stay enrolled: SENA trainees receive 400,000 pesos every two months on their attendance report, and university students two payments a term tied to enrollment and continued study, with an extra payment for grades above the set average. SENA reserves 30 percent of places in oversubscribed courses for program applicants.",
+        "impactSummary": "The evidence comes from regression discontinuity around the SISBEN eligibility cutoff. The government's 2017 evaluation of participants from the second half of 2014 to the first half of 2015 found large gains in SENA enrollment and certification, a 33 percentage point drop in the chance of leaving university among students already enrolled when the program arrived, more formal employment among SENA participants, and no effect on grades or on income. A 2017 master's thesis using the same cutoffs found more entry to both SENA and universities and lower dropout only at universities. The two studies likely draw on the same cohorts, so they are best read as one body of evidence; the estimates are local to young people near the cutoff.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment at SENA",
+            "effect": "Probability of entering SENA 63 percentage points higher for participants near the eligibility cutoff",
+            "source": "Unión Temporal Econometría-SEI 2017"
+          },
+          {
+            "metric": "Dropout from universities",
+            "effect": "33 percentage points lower (a 40 percent drop) among students already enrolled when the program began",
+            "source": "Unión Temporal Econometría-SEI 2017"
+          },
+          {
+            "metric": "Formal employment of SENA participants",
+            "effect": "Probability of a formal job rose from 49 to 69 percent",
+            "source": "Unión Temporal Econometría-SEI 2017"
+          },
+          {
+            "metric": "Academic performance at universities",
+            "effect": "No significant effect, including from the performance bonus",
+            "source": "Unión Temporal Econometría-SEI 2017"
+          },
+          {
+            "metric": "Access and dropout",
+            "effect": "Higher entry to both SENA and universities; lower dropout at universities but not at SENA",
+            "source": "Gómez Gerena 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Unión Temporal Econometría-SEI",
+            "year": 2017,
+            "title": "Realizar el diseño y ejecución de la evaluación de impacto del Programa Jóvenes en Acción: informe de la evaluación de impacto, resumen ejecutivo",
+            "methodology": "regression-discontinuity",
+            "journal": "Departamento Administrativo para la Prosperidad Social, contrato 254 FIP-2016",
+            "url": "https://web.archive.org/web/20220810080857/https://dps2018.prosperidadsocial.gov.co/que/jov/Documentos%20compartidos/Evaluacio%CC%81n%20de%20Impacto%20del%20Programa%20Jo%CC%81venes%20en%20Accio%CC%81n-Resumen%20ejecutivo%20-%20Dic%202017.pdf",
+            "keyFinding": "Using a fuzzy regression discontinuity at the SISBEN cutoff, with SENA, university, SISBEN and social security records and 5,188 surveys, for a 2014 to 2015 universe of 163,479 participants in 97 municipalities: the program raised the probability of entering SENA by 63 percentage points, raised SENA certification, cut the probability of leaving university by 33 percentage points among students enrolled before the program, and raised formal employment of SENA participants from 49 to 69 percent; it had no effect on university grades, income or spending."
+          },
+          {
+            "authors": "María Fernanda Gómez Gerena",
+            "year": 2017,
+            "title": "El impacto del programa \"Jóvenes en Acción\" sobre el acceso y la deserción en educación superior",
+            "methodology": "regression-discontinuity",
+            "journal": "Universidad de los Andes, master's thesis in economics",
+            "url": "https://kujane.minciencias.gov.co/Record/UNIANDES2_8550403a426bc4cd99b560e39d0dfc7e/Description",
+            "keyFinding": "A fuzzy regression discontinuity at the area-specific SISBEN cutoffs found positive, robust effects on access to higher education, with similar increases in entry to SENA and to universities, and significant reductions in dropout for university students but not for SENA trainees; the abstract reports no magnitudes."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-proyecto-acceso-con-calidad-a-la-educacion-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-proyecto-acceso-con-calidad-a-la-educacion-2002",
+        "entryType": "documented",
+        "name": "Access with Quality to Higher Education (ACCES)",
+        "nameLocal": "Proyecto Acceso con Calidad a la Educación Superior",
+        "acronym": "ACCES",
+        "country": "colombia",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2002,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Financed long-term ICETEX student loans for low-income students with World Bank credit, with loan terms matched to students' repayment capacity.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://www.worldbank.org/en/news/feature/2024/03/01/investing-in-colombia-s-future-how-innovative-financing-unlocked-higher-education",
+            "label": "World Bank",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/767391567532030633/pdf/Colombia-Second-Phase-of-Access-with-Quality-to-Higher-Education-Project.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/colombia-round2.json"
+        },
+        "summaryLong": "ACCES was created in 2002 with a 200 million dollar World Bank loan and 87 million dollars of national funds to widen access to higher education for low and middle income students while keeping quality. It was run by ICETEX, the state student loan agency, which before ACCES financed only half of tuition, required repayment right after graduation and charged unsubsidized interest.\n\nUnder ACCES, students from the two poorest socioeconomic strata could borrow up to 75 percent of tuition at a zero real interest rate, with no collateral and a one year grace period after graduation. Students from stratum 3 could borrow up to 50 percent at zero real interest. A second World Bank phase continued the financing, and the project ended in 2019.",
+        "objectives": [
+          "Increase access to higher education for low income students",
+          "Reduce dropout among students who receive the loans",
+          "Expand student credit while keeping the quality of programs financed"
+        ],
+        "mechanisms": "Applicants register with ICETEX, which removes those whose guarantors do not meet requirements and then ranks applicants within each department by their Saber 11 exam results; since 2008 the departmental cutoff has been set around the 70th percentile of exam results, and funds go down the ranking. Loans cover a share of tuition that depends on the student's socioeconomic stratum, with subsidized interest and repayment that starts a year after graduation.",
+        "impactSummary": "A regression discontinuity study compared applicants just above and just below the departmental cutoffs and found that receiving a loan raised college enrollment by about 20 percentage points, more for the poorest applicants, lowered dropout by about 7 percent and improved academic performance among students at the margin. A second study modeled dropout and graduation over time with administrative data, accounting for selection and the timing of loan receipt, and found that the loan prevented dropout in the semesters of highest attrition and led to graduation with a relatively short delay. Both estimates apply to the loan program, not to the World Bank project's other components.",
+        "keyOutcomes": [
+          {
+            "metric": "College enrollment",
+            "effect": "About 20 percentage points higher for loan recipients at the cutoff, larger for the lowest strata",
+            "source": "Melguizo, Sánchez and Velasco 2016"
+          },
+          {
+            "metric": "Dropout",
+            "effect": "About 7 percent lower among beneficiaries at the margin",
+            "source": "Melguizo, Sánchez and Velasco 2016"
+          },
+          {
+            "metric": "Dropout and graduation over time",
+            "effect": "Lower dropout during peak attrition semesters and graduation with a relatively short delay",
+            "source": "Sarmiento-Espinel and Silva-Arias 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Tatiana Melguizo, Fabio Sánchez and Tatiana Velasco",
+            "year": 2016,
+            "title": "Credit for Low-Income Students and Access to and Academic Performance in Higher Education in Colombia: A Regression Discontinuity Approach",
+            "methodology": "regression-discontinuity",
+            "journal": "World Development",
+            "doi": "10.1016/j.worlddev.2015.11.018",
+            "url": "https://ideas.repec.org/a/eee/wdevel/v80y2016icp61-77.html",
+            "keyFinding": "Comparing low income applicants just above and below ICETEX's departmental Saber 11 cutoffs with national data, receiving an ACCES loan raised the probability of enrolling in college by about 20 percentage points, more for the poorest strata, and among beneficiaries lowered dropout by about 7 percent and raised academic performance, according to the CEDE working paper version."
+          },
+          {
+            "authors": "Jaime Andrés Sarmiento-Espinel and Adriana Carolina Silva-Arias",
+            "year": 2026,
+            "title": "A Dynamic Evaluation of a Subsidized Loan Policy on the Duration of Studies of Low Socioeconomic Undergraduate Students in Colombia",
+            "methodology": "quasi-experimental",
+            "journal": "Journal of Latinos and Education",
+            "doi": "10.1080/15348431.2025.2573428",
+            "keyFinding": "Using administrative data and accounting for selection and the timing of loan assignment, the study estimated that ACCES prevented dropout among socially vulnerable undergraduates during the peak attrition periods and promoted completion with a relatively short delay; the abstract reports no magnitudes."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "dominican-republic-programa-de-ingles-por-inmersion-para-la-2005",
+      "upgrade": true,
+      "entry": {
+        "id": "dominican-republic-programa-de-ingles-por-inmersion-para-la-2005",
+        "entryType": "documented",
+        "name": "English Immersion Program for Competitiveness",
+        "nameLocal": "Programa de Inglés por Inmersión para la Competitividad",
+        "country": "dominican-republic",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2005,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Offers young people a free intensive English course, run by the higher education ministry, to improve their job prospects.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://vicepresidencia.gob.do/raquel-pena-inaugura-centro-que-impartira-ingles-por-inmersion-en-santiago-continuando-con-la-meta-de-fortalecer-el-bilinguismo/",
+            "label": "Presidencia de la República",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://memorias.minpre.gob.do/api/documents/4334/download/",
+            "label": "MESCyT",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/dominican-republic-round2.json"
+        },
+        "summaryLong": "The Ministry of Higher Education, Science and Technology (MESCYT) launched the English Immersion Program for Competitiveness in 2005 to teach English with a communicative approach and improve young people's job prospects. The course is free and runs four hours a day, Monday to Friday, in morning, afternoon or evening shifts; it has grown from 600 to 830 hours and is taught in more than 120 universities and language institutes, public and private.\n\nApplicants must hold a Dominican identity card, be aged 18 to 35 and be secondary school graduates or university students or graduates. Demand far exceeds places: about 90,000 people apply each year and roughly one in four is admitted. About 178,000 students had taken part by 2024.",
+        "objectives": [
+          "Give young people free intensive English instruction",
+          "Improve participants' employability and professional standing",
+          "Raise the country's English proficiency for competitiveness"
+        ],
+        "mechanisms": "MESCYT opens an online call each October, selects applicants who meet the requirements up to the places available, and assigns them to a participating institution in the region they chose; classes usually start in January, and the course is free for students.",
+        "impactSummary": "One quasi-experimental study, an entry in the Central Bank's annual economics competition, linked 2017 to 2022 applicants to social security wage records. It compared participants with eligible applicants who were not admitted for lack of places, matched on observed traits, in an event study for staggered cohorts. Participants' real wages rose relative to the comparison group over time, reaching 15 percent higher 60 months after the course began, with larger gains for women and public sector employees. The wage results cover only applicants with formal jobs, and the paper has not been peer reviewed.",
+        "keyOutcomes": [
+          {
+            "metric": "Real wages in formal employment",
+            "effect": "Up to 15 percent higher than eligible non-admitted applicants, 60 months after the course began",
+            "source": "Cardoza Espinoza 2024"
+          },
+          {
+            "metric": "Wage gains by group",
+            "effect": "Larger for women and for public sector employees",
+            "source": "Cardoza Espinoza 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Marvin Antonio Cardoza Espinoza",
+            "year": 2024,
+            "title": "Do you speak English? Evaluación del impacto del programa 'Inglés de Inmersión para la Competitividad' de la República Dominicana",
+            "methodology": "difference-in-differences",
+            "journal": "Banco Central de la República Dominicana, Concurso Anual de Economía Biblioteca Juan Pablo Duarte",
+            "url": "https://cdn.bancentral.gov.do/documents/biblioteca/documents/2024-primero-completo.pdf",
+            "keyFinding": "Among 2017 to 2022 applicants, with 126,917 beneficiaries, a Sun and Abraham event study on monthly social security wage records compared participants with propensity-matched eligible applicants not admitted for lack of places; real wages of participants rose over time to 15 percent above the comparison group 60 months after the course began, with larger effects for women and public sector workers."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "dominican-republic-programa-juventud-y-empleo-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "dominican-republic-programa-juventud-y-empleo-2002",
+        "entryType": "documented",
+        "name": "Youth and Employment Program",
+        "nameLocal": "Programa Juventud y Empleo",
+        "country": "dominican-republic",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2002,
+        "yearEnd": 2014,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "low-income"
+        ],
+        "summaryShort": "Offered poor out-of-school youth short vocational training courses followed by internships in private firms.",
+        "evidenceQuality": "moderate",
+        "sources": [
+          {
+            "url": "https://www.oecd.org/content/dam/oecd/es/publications/reports/2022/12/multi-dimensional-review-of-the-dominican-republic_eef3788b/8044a9c9-es.pdf",
+            "label": "OECD",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/dominican-republic-round2.json"
+        },
+        "summaryLong": "Juventud y Empleo, run by the Ministry of Labor, offered young people at social risk a classroom course followed by an internship in a private firm. Private training centers authorized by INFOTEP, the national vocational training institute, delivered the courses and arranged the internships, mostly in commerce and services such as sales, waiting tables and beauty salon work. The program also paid transport, medical and accident insurance and a small stipend.\n\nIn the version evaluated in 2009 the course combined 150 hours of vocational training with 75 hours of life skills, followed by a 240-hour internship. Between 2002 and 2013 the program ran 3,627 courses and trained more than 72,500 young people, 57 percent of them women. Because applicants exceeded places, cohorts in 2004, 2008 and 2009 were selected by lottery for evaluation.",
+        "objectives": [
+          "Improve the employment prospects of poor young people who are out of school",
+          "Build vocational and life skills through classroom training",
+          "Give participants work experience through internships in private firms"
+        ],
+        "mechanisms": "Training centers recruited applicants aged 16 to 29 who were unemployed or underemployed, had not finished secondary school and lived in poor households (per capita income up to 120 dollars a month and priority areas of the SIUBEN poverty registry). The ministry's coordination unit checked eligibility, and eligible applicants were randomly offered places. Participants took the classroom course, then a 240-hour internship with a daily stipend of about 2 dollars and basic insurance.",
+        "impactSummary": "Four randomized evaluations across three cohorts find little effect on whether young people work, with some gains in job quality. For the 2004 cohort, applicants offered training showed little change in employment and modest earnings gains among those working, but assigned no-shows were left out of the follow-up. For the 2008 cohort, the program raised job formality for men by about 17 percent, raised earnings of the employed by 7 percent, cut teenage pregnancy and improved socioemotional skills; six years later it still raised formal employment, mainly for men, and earnings in Santo Domingo, with no overall employment effect. A trial on the 2009 cohort found better short-run labor outcomes and lasting gains in personal skills for women, but worse short-run outcomes for men.",
+        "keyOutcomes": [
+          {
+            "metric": "Employment 10 to 14 months after training (2004 cohort)",
+            "effect": "Little evidence of higher employment; modest earnings gains among those working",
+            "source": "Card et al. 2011"
+          },
+          {
+            "metric": "Job formality and earnings (2008 cohort)",
+            "effect": "Formality about 17 percent higher for men; monthly earnings of the employed 7 percent higher; no overall employment effect",
+            "source": "Ibarrarán et al. 2014"
+          },
+          {
+            "metric": "Teenage pregnancy (2008 cohort)",
+            "effect": "5 percentage points lower (about 45 percent)",
+            "source": "Ibarrarán et al. 2014"
+          },
+          {
+            "metric": "Formal employment six years after assignment",
+            "effect": "Higher, especially for men; earnings higher for men and women in Santo Domingo; no significant overall employment effect",
+            "source": "Ibarrarán et al. 2019"
+          },
+          {
+            "metric": "Labor outcomes by sex (2009 cohort)",
+            "effect": "Improved in the short run for women, worse in the short run for men",
+            "source": "Acevedo et al. 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "David Card, Pablo Ibarrarán, Ferdinando Regalia, David Rosas-Shady and Yuri Soares",
+            "year": 2011,
+            "title": "The Labor Market Impacts of Youth Training in the Dominican Republic",
+            "methodology": "rct",
+            "journal": "Journal of Labor Economics",
+            "doi": "10.1086/658090",
+            "keyFinding": "A random sample of applicants was selected for training and surveyed 10 to 14 months after graduation; assigned applicants who never showed up were not followed. The study found little indication of a positive effect on employment and some evidence of a modest effect on earnings among those working."
+          },
+          {
+            "authors": "Pablo Ibarrarán, Laura Ripani, Bibiana Taboada, Juan Miguel Villa and Brígida García",
+            "year": 2014,
+            "title": "Life skills, employability and training for disadvantaged youth: Evidence from a randomized evaluation design",
+            "methodology": "rct",
+            "journal": "IZA Journal of Labor and Development",
+            "doi": "10.1186/2193-9020-3-10",
+            "keyFinding": "For applicants to the revamped program, the experiment found job formality about 17 percent higher for men and monthly earnings 7 percent higher among the employed, no overall effect on employment, a 5 percentage point (about 45 percent) drop in teenage pregnancy, and non-cognitive skill scores 0.08 to 0.16 standard deviations higher."
+          },
+          {
+            "authors": "Pablo Ibarrarán, Jochen Kluve, Laura Ripani and David Rosas Shady",
+            "year": 2019,
+            "title": "Experimental Evidence on the Long-Term Effects of a Youth Training Program",
+            "methodology": "rct",
+            "journal": "ILR Review",
+            "doi": "10.1177/0019793918768260",
+            "keyFinding": "Six years after random assignment, in a representative sample of more than 3,200 youths, the program had significant effects on formal employment, particularly for men, and on earnings for men and women in Santo Domingo, and no significant effect on overall average employment."
+          },
+          {
+            "authors": "Paloma Acevedo, Guillermo Cruces, Paul Gertler and Sebastián Martínez",
+            "year": 2017,
+            "title": "Living Up to Expectations: How Job Training Made Women Better Off and Men Worse Off",
+            "methodology": "rct",
+            "journal": "NBER Working Paper 23264",
+            "doi": "10.3386/w23264",
+            "keyFinding": "Applicants in 2009 were randomized to vocational and soft skills training plus an internship, soft skills training plus an internship, or a control group. Women had better labor market outcomes in the short run and substantially higher personal skills, self-esteem and lower fertility in the long run; men had negative short-run labor market effects that faded later."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "el-salvador-plan-nacional-de-formacion-de-docentes-en-2015",
+      "upgrade": true,
+      "entry": {
+        "id": "el-salvador-plan-nacional-de-formacion-de-docentes-en-2015",
+        "entryType": "documented",
+        "name": "National In-Service Teacher Training Plan 2015-2019",
+        "nameLocal": "Plan Nacional de Formación de Docentes en Servicio en el Sector Público 2015-2019",
+        "country": "el-salvador",
+        "instrument": {
+          "type": "plan"
+        },
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Trained public school teachers in service through specialization courses by subject and level as a first step toward a national teacher training system.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/2784/plan-nacional-formacion-docentes-servicio-2014-2019",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://transparencia.mh.gob.sv/downloads/pdf/700-DGCG-IF-2017-0001.pdf",
+            "label": "Gobierno de El Salvador",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11._experiencia_plan_de_formacion_docente_el_salvador_2018.pdf",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2784
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/el-salvador-round2.json"
+        },
+        "summaryLong": "The National In-Service Teacher Training Plan 2015-2019 was the Education Ministry's first step toward a national teacher training system. Groups of subject experts designed programs in 13 areas of specialization, from early childhood and inclusive education to language, mathematics, social studies, the sciences and English. Selected teachers trained as specialists over two years in eight blended modules of 120 hours each, with a virtual platform for the distance work, and the certified specialists were then to train the teachers in their schools so the plan reached the whole public teaching force.\n\nA first phase introduced the ministry's pedagogical model to principals, teachers, students, parents and community leaders in school networks (Sistemas Integrados) of targeted municipalities, with separate modules for principals on management, planning and evaluation.",
+        "objectives": [
+          "Strengthen public school teachers' command of the subjects they teach",
+          "Improve teaching practice and, through it, student learning",
+          "Lay the ground for a national system of teacher training"
+        ],
+        "mechanisms": "Ministry expert groups wrote the specialization programs. Teachers selected to a set profile took eight semi-classroom modules in their subject and level and were certified as specialists, and the specialists were to train in-service teachers in their schools in a cascade. Principals and school networks in targeted municipalities received separate induction and management modules.",
+        "impactSummary": "The only study is a ministry research report on the Paracentral region (Cabañas, La Paz and San Vicente). It gave an exploratory 30-item curriculum test to certified specialist teachers and to a quota sample of five non-participating teachers per subject chosen by the departmental offices. Participants averaged 4.6 out of 10 and non-participants 3.9, with the lowest scores in mathematics and chemistry. The comparison group was small and not chosen at random, and there is no baseline, so the gap cannot be attributed to the plan.",
+        "keyOutcomes": [
+          {
+            "metric": "Curriculum knowledge test (1 to 10 scale)",
+            "effect": "4.6 for participating specialist teachers against 3.9 for non-participants",
+            "source": "Ayala Zepeda et al. 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Willian Edgardo Ayala Zepeda, Manuel de Jesús Laureano Alvarenga, Guillermo Antonio Morales Ayala, Ana Evelyn Espinoza and Mayra Lissette Rodríguez Ascencio",
+            "year": 2018,
+            "title": "El desempeño profesional de los participantes en el Plan Nacional de Formación Docente de la Región Paracentral de El Salvador, período 2015-2017",
+            "methodology": "descriptive",
+            "journal": "Ministerio de Educación de El Salvador, Dirección Nacional de Educación Media",
+            "url": "https://iensccsa.edu.sv/wp-content/uploads/2022/08/publicacion6-1.pdf",
+            "keyFinding": "In public schools of Cabañas, La Paz and San Vicente, certified lower and upper secondary specialist teachers scored 4.6 out of 10 on an exploratory curriculum test, against 3.9 for a non-random quota sample of five non-participating teachers per subject; mathematics and chemistry specialists scored lowest."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "el-salvador-proyecto-de-mejoramiento-de-los-aprendizajes-de-2015",
+      "upgrade": true,
+      "entry": {
+        "id": "el-salvador-proyecto-de-mejoramiento-de-los-aprendizajes-de-2015",
+        "entryType": "documented",
+        "name": "ESMATE Mathematics Learning Project",
+        "nameLocal": "Proyecto de Mejoramiento de los Aprendizajes de Matemática en Educación Básica y Educación Media",
+        "acronym": "ESMATE",
+        "country": "el-salvador",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2015,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Developed primary and secondary mathematics textbooks, workbooks and teaching guides with JICA technical support.",
+        "evidenceQuality": "moderate",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4519/proyecto-mejoramiento-aprendizajes-matematica-educacion-basica-media-esmate",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://openjicareport.jica.go.jp/pdf/1000054898.pdf",
+            "label": "Gobierno de El Salvador",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.jica.go.jp/spanish/overseas/elsalvador/activities/002.html",
+            "label": "Gobierno de El Salvador",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4519
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/el-salvador-round2.json"
+        },
+        "summaryLong": "ESMATE, the Project for the Improvement of Mathematics Teaching in Primary and Secondary Education, was run by the Ministry of Education with technical cooperation from the Japan International Cooperation Agency (JICA). It developed new mathematics textbooks, student workbooks and teacher guides for basic and upper secondary education, built on problem solving and on three competencies: communicating with mathematical language, applying mathematics to everyday settings and logical reasoning.\n\nThe materials came with teacher and principal training, peer review meetings among teachers and diagnostic tests, and the approach was added to initial and in-service teacher training. The ministry scaled the program nationwide, though for budget reasons it could not cover every part, such as student workbooks and tests, in all grades.",
+        "objectives": [
+          "Improve student learning in mathematics",
+          "Provide textbooks, workbooks and teacher guides built on problem solving",
+          "Bring the new approach into initial and in-service teacher training"
+        ],
+        "mechanisms": "Schools receive ESMATE textbooks and teacher guides; teachers and principals take introductory training and teachers meet to review their teaching. In the fuller package, students also receive workbooks, teachers prepare annual lesson plans, principals get on-site advice on lesson observation and teachers use diagnostic tests in their review meetings.",
+        "impactSummary": "Two school-randomized trials in four departments (Cabañas, La Unión, San Miguel and San Vicente) back the materials. In second grade, the full package raised math scores by 0.49 standard deviations after one year; when control schools received it in the second year, students with two years of exposure stayed 0.13 standard deviations ahead. In seventh grade, where all schools got the textbooks, adding workbooks, tests, lesson plans and on-site advice raised math scores by about 0.18 standard deviations in the first year, but the gain did not carry into the second year once both groups received the same support.",
+        "keyOutcomes": [
+          {
+            "metric": "Math scores in second grade",
+            "effect": "0.49 standard deviations higher after one year; 0.13 higher after two years of exposure than after one",
+            "source": "Maruyama and Kurosaki 2024"
+          },
+          {
+            "metric": "Math scores in seventh grade",
+            "effect": "About 0.18 standard deviations higher after one year from the additional components; near zero and not significant in the second year",
+            "source": "Maruyama 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Takao Maruyama and Takashi Kurosaki",
+            "year": 2024,
+            "title": "Developing Textbooks to Improve Math Learning in Primary Education: Empirical Evidence from El Salvador",
+            "methodology": "rct",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/721768",
+            "keyFinding": "A randomized trial of second graders, tracked for two years, found that the package of interventions including ESMATE textbooks raised math scores by 0.49 standard deviations after one year; after control schools also received the package, students with two years of exposure scored 0.13 standard deviations higher than those with one."
+          },
+          {
+            "authors": "Takao Maruyama",
+            "year": 2021,
+            "title": "Strengthening Teacher Support for Students to Improve Math Learning: Empirical Evidence on A Structured Pedagogy Program in El Salvador",
+            "methodology": "rct",
+            "journal": "JICA Ogata Research Institute Working Paper 222",
+            "url": "https://www.jica.go.jp/Resource/jica-ri/ja/publication/workingpaper/l75nbg000019ww3x-att/JICA_Ogata_Research_Institute_WP_No222.pdf",
+            "keyFinding": "In a randomized trial of public schools with seventh grade in four departments, where both groups received ESMATE textbooks and guides, the additional components (workbooks, diagnostic tests, annual teaching plans and on-site advice) raised math scores by about 0.18 standard deviations in 2018; the gain did not persist in 2019, when both groups received the same materials."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-acuerdo-nacional-para-la-modernizacion-de-la-1992",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-acuerdo-nacional-para-la-modernizacion-de-la-1992",
+        "entryType": "documented",
+        "name": "National Agreement for the Modernization of Basic Education",
+        "nameLocal": "Acuerdo Nacional para la Modernización de la Educación Básica",
+        "acronym": "ANMEB",
+        "country": "mexico",
+        "instrument": {
+          "type": "decree",
+          "reference": "DOF 19/05/1992"
+        },
+        "yearStart": 1992,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Transfers federal basic and teacher education services to the states and commits to new curricula and materials and to better teacher pay and status.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=4666809&fecha=19/05/1992",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.pef.hacienda.gob.mx/work/models/P3f26115/PEF2026/y6k1r4r1/docs/33/r33_ep.pdf",
+            "label": "SHCP",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/mexico-round2.json"
+        },
+        "summaryLong": "The National Agreement for the Modernization of Basic Education was signed in May 1992 by the federal government, the state governments and the national teachers' union (SNTE). It transferred to the states the schools, staff, property and budget the Secretariat of Public Education had used to run preschool, primary, secondary, indigenous, special and teacher education in each state. The federal government kept the national curricula, the authorization of materials, the free primary textbooks and the evaluation of the system.\n\nThe agreement also committed to reformulate curricula and educational materials and to raise the standing of teachers through training, updating, professional pay, housing and a new teacher career ladder (Carrera Magisterial). Before 1992 the share of students in state-run schools ranged from none in Hidalgo to over 40 percent in states such as the State of Mexico and Nuevo León.",
+        "objectives": [
+          "Reorganize the education system by transferring basic and teacher education services to the states",
+          "Reformulate curricula and educational materials",
+          "Raise the social and professional standing of teachers",
+          "Reduce regional disparities in basic education"
+        ],
+        "mechanisms": "The federal executive handed each state the schools and the technical and administrative resources, rights and obligations it had used to deliver basic and teacher education there, and states took over running them with federal transfers. Salary bargaining gained a second, state-level round between state governments and union sections. Teacher training institutions passed to state jurisdiction, and the federal government kept responsibility for national curricula, free primary textbooks and evaluation.",
+        "impactSummary": "One study tests the agreement's effect on state education indicators from 1976 to 2010 with a difference-in-differences design that treats states with little experience running schools before 1992 as more exposed. Dropout, survival, completion and enrollment indicators improved after 1992 in both groups, and most elementary gaps between states had begun to narrow in the mid-1980s; the author concludes the evidence is insufficient to attribute the improvement to the agreement. Because every state was treated at once, the comparison rests on a proxy for exposure.",
+        "keyOutcomes": [
+          {
+            "metric": "Elementary and middle school dropout, survival, completion and enrollment, 1976 to 2010",
+            "effect": "Improved after 1992 in both more and less exposed states; improvement not attributable to the agreement",
+            "source": "Gómez-Zaldívar 2014"
+          },
+          {
+            "metric": "Disparities between states",
+            "effect": "Most elementary gaps began narrowing in the mid-1980s, before the agreement",
+            "source": "Gómez-Zaldívar 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Manuel Gómez-Zaldívar",
+            "year": 2014,
+            "title": "Has the National Agreement for the Modernization of Basic Education contributed to improving levels of basic education and reducing disparities between the states?",
+            "methodology": "difference-in-differences",
+            "journal": "Latin American Journal of Economics",
+            "doi": "10.7764/LAJE.51.1.85",
+            "url": "https://www.scielo.cl/pdf/laje/v51n1/art03.pdf",
+            "keyFinding": "Grouping states by the share of students in state-run schools in 1991-92 (30 and 40 percent thresholds), all indicators improved significantly after 1992 in both treatment and control states, and most elementary disparities had started to shrink in the mid-1980s; the evidence is insufficient to affirm that the improvement was caused by the agreement."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-construye-t-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-construye-t-2008",
+        "entryType": "documented",
+        "name": "Construye T",
+        "nameLocal": "Programa Construye T",
+        "country": "mexico",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2008,
+        "yearEnd": 2021,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Trained upper secondary teachers and principals and gave schools materials to build students' socioemotional skills and improve school climate.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/357/programa-construye-t-2014-2018",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.gob.mx/sep/acciones-y-programas/programa-construye-t-4598",
+            "label": "SEP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://web.archive.org/web/20230417230812/https://info.undp.org/docs/pdc/Documents/MEX/00095479_Informe_Final_Construye_T.pdf",
+            "label": "UNDP (archived)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            357
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/mexico-round2.json"
+        },
+        "summaryLong": "Construye T was a program of the Undersecretariat of Upper Secondary Education (SEMS), designed and run with the United Nations Development Programme from 2008 through four phases until May 2021. It worked with public upper secondary schools to build students' socioemotional skills and improve school climate, by training and accompanying teachers and principals, producing teaching materials and promoting them online.\n\nIn 2015 and 2016 schools used activity cards outside regular classes and a school climate component. In 2017 the program moved to explicit teaching of six skills, one per semester, with 42 manuals and more than 430 lessons, and the approach entered the upper secondary curriculum framework. From 2019 schools could instead work through five components: civic practice, sexuality and gender education, sport, arts and health education.",
+        "objectives": [
+          "Develop upper secondary students' socioemotional skills",
+          "Improve the school climate in public upper secondary schools",
+          "Strengthen the capacity of teachers and principals to teach socioemotional skills"
+        ],
+        "mechanisms": "SEMS and UNDP trained principals, teachers and a school tutor for the program, mostly online with support from specialist civil society organizations, and supplied lessons and activity guides for teachers to use with students. State committees coordinated the subsystems that run upper secondary schools.",
+        "impactSummary": "A 2016 process and results evaluation surveyed a random sample of 47 participating and 21 comparison schools (1,270 teachers and 4,547 students) after about two years under the socioemotional skills model. Schools applied on average 58 percent of the recommended activities. Teachers in participating schools more often used the program's classroom practices, but there was no overall difference in students' socioemotional skills index or in the school climate index, apart from a few dimensions, and implementation intensity did not explain skill scores. The comparison is cross-sectional, so it cannot separate the program from differences between schools.",
+        "keyOutcomes": [
+          {
+            "metric": "Students' socioemotional skills index",
+            "effect": "No significant overall difference between participating and comparison schools; higher only in self-regulation",
+            "source": "PNUD México 2016"
+          },
+          {
+            "metric": "School climate index",
+            "effect": "No overall difference; students in participating schools scored higher on satisfaction and school conflict dimensions",
+            "source": "PNUD México 2016"
+          },
+          {
+            "metric": "Teaching practices",
+            "effect": "Teachers in participating schools more often asked students about their feelings and linked lessons to socioemotional skills",
+            "source": "PNUD México 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Programa de las Naciones Unidas para el Desarrollo México",
+            "year": 2016,
+            "title": "Evaluación de procesos y seguimiento a resultados del Programa Construye T: informe final de resultados",
+            "methodology": "descriptive",
+            "journal": "Programa Construye T, SEMS and PNUD México",
+            "url": "https://web.archive.org/web/20250531143206/https://info.undp.org/docs/pdc/Documents/MEX/Construye%20T_%20Reporte%20final%20260117.pdf",
+            "keyFinding": "Comparing 47 participating and 21 comparison upper secondary schools in six states, the evaluation found more use of the program's classroom practices among participating teachers, no significant overall difference in students' socioemotional skills or school climate indices, and no clear link between implementation intensity and student skills."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "PNUD México",
+            "year": 2021,
+            "title": "Informe final de proyecto: Programa Construye T, cuarta fase (00095479)",
+            "source": "Programa de las Naciones Unidas para el Desarrollo México",
+            "url": "https://web.archive.org/web/20230417230812/https://info.undp.org/docs/pdc/Documents/MEX/00095479_Informe_Final_Construye_T.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014",
+        "entryType": "documented",
+        "name": "Community Early Childhood and Basic Education Program (CONAFE)",
+        "nameLocal": "Programa Educación Inicial y Básica Comunitaria",
+        "country": "mexico",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2014,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "Provides early childhood and basic education through community education agents in small rural and marginalized localities that regular school systems do not reach.",
+        "evidenceQuality": "moderate",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4596/reglas-operacion-programa-educacion-inicial-basica-comunitaria",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5676178&fecha=30/12/2022",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.coneval.org.mx/coordinacion/Documents/monitoreo/informes/fichas_valoracion/sep12/SEPE066.pdf",
+            "label": "CONEVAL",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5749672",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4596
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/mexico-round2.json"
+        },
+        "summaryLong": "The Community Early Childhood and Basic Education Program is run by the National Council for Educational Development (CONAFE). It brings early childhood education, preschool, primary and lower secondary to rural localities of high marginalization and to other groups the state school systems do not serve, such as indigenous communities, farmworker camps, circuses and migrant shelters. The program took its current form in 2014, bringing together services CONAFE had run for decades.\n\nInstruction is given by community educators, young people selected by CONAFE or the community and trained in a tutoring model, who receive financial support in return for their social service. Community associations (Asociaciones Promotoras de Educación Comunitaria) help run the services. The early childhood component, Educación Inicial, holds group sessions for parents and caregivers of children under four, with direct stimulation of the children.",
+        "objectives": [
+          "Provide early childhood and basic education to children and young people in localities the regular school systems do not reach",
+          "Help children and young people in these communities finish and certify basic education",
+          "Involve community members in learning communities that support the services"
+        ],
+        "mechanisms": "CONAFE selects and trains community educators, who teach in or near the communities and receive economic support, with more experienced educators coordinating and supporting them. The program supplies teaching materials, school supplies and equipment, and supports community associations. In Educación Inicial, facilitators lead regular group sessions on parenting practices with parents of young children.",
+        "impactSummary": "Two randomized trials evaluate the early childhood component, not the basic schooling services. In rural communities of six states, Educación Inicial raised an index of observed parenting behaviors by 0.20 standard deviations in its first year despite low take-up, with no significant effect on a child development index, and both effects shrank and lost significance in the second year. In a trial within the Oportunidades cash transfer program, children aged 3 to 5 scored 0.26 to 0.29 standard deviations higher on cognitive, verbal and memory measures only when the cash transfer program actively promoted Educación Inicial; offering it alone had no significant effect. Both trials ran before the 2014 program structure.",
+        "keyOutcomes": [
+          {
+            "metric": "Observed parenting practices",
+            "effect": "0.20 standard deviations higher in the first year (0.32 for parents of children under 36 months); smaller and not significant in the second year",
+            "source": "Cárdenas, Evans and Holland 2024"
+          },
+          {
+            "metric": "Child development index",
+            "effect": "No statistically significant effect",
+            "source": "Cárdenas, Evans and Holland 2024"
+          },
+          {
+            "metric": "Cognitive, verbal and memory scores at ages 3 to 5",
+            "effect": "0.26 to 0.29 standard deviations higher when the cash transfer program promoted Educación Inicial; no significant effect when it was only available",
+            "source": "Fernald et al. 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Sergio Cárdenas, David K. Evans and Peter Holland",
+            "year": 2024,
+            "title": "Parent Training and Child Development at Low Cost? Evidence From a Randomized Field Experiment in Mexico",
+            "methodology": "rct",
+            "journal": "Journal of Research in Childhood Education",
+            "doi": "10.1080/02568543.2023.2281563",
+            "keyFinding": "In rural communities in six states, the group-based program of parent training and child stimulation raised an index of observed parenting behaviors by 0.20 standard deviations in the first year (0.32 for parents of children aged 0 to 35 months), with no statistically significant effect on a child development index; effects were smaller and not significant in the second year."
+          },
+          {
+            "authors": "Lia C. H. Fernald, Rose M. C. Kagawa, Heather A. Knauer, Lourdes Schnaas, Armando García Guerra and Lynnette M. Neufeld",
+            "year": 2017,
+            "title": "Promoting Child Development Through Group-Based Parent Support Within a Cash Transfer Program: Experimental Effects on Children's Outcomes",
+            "methodology": "rct",
+            "journal": "Developmental Psychology",
+            "doi": "10.1037/dev0000185",
+            "keyFinding": "In a cluster-randomized trial in 204 communities (1,113 children), adding Educación Inicial to the Oportunidades cash transfer and having the cash transfer program promote it raised the General Cognitive Index, verbal and memory scores by 0.26 to 0.29 standard deviations at ages 3 to 5; availability of Educación Inicial without promotion had no significant effect."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-habilidades-digitales-para-todos-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-habilidades-digitales-para-todos-2009",
+        "entryType": "documented",
+        "name": "Digital Skills for All",
+        "nameLocal": "Programa Habilidades Digitales para Todos",
+        "acronym": "HDT",
+        "country": "mexico",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2009,
+        "yearEnd": 2012,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Equipped public primary and secondary schools with technology and trained teachers and principals to use it in teaching.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173498&fecha=31/12/2010",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.asf.gob.mx/Trans/Informes/IR2012i/Documentos/Auditorias/2012_0383_a.pdf",
+            "label": "Auditoría Superior de la Federación",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.asf.gob.mx/trans/informes/ir2016ii/documentos/auditorias/2016_1782_a.pdf",
+            "label": "Auditoría Superior de la Federación",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/mexico-round2.json"
+        },
+        "summaryLong": "Habilidades Digitales para Todos (HDT), run by the Secretariat of Public Education's General Directorate of Educational Materials, followed Enciclomedia as Mexico's program to bring information and communication technology into public basic education. It sought to contribute to student learning and their entry into the knowledge society by fostering the use of technology in teaching.\n\nThe program equipped classrooms as telematic classrooms (Aulas Telemáticas) with connectivity, offered digital teaching materials tied to the 2009 curriculum reform, trained and certified teachers and principals in digital skills, and supported school management. States took part by presenting state programs that the federal government funded. A pilot phase in 2009 preceded wider rollout, and the program ended in 2012.",
+        "objectives": [
+          "Contribute to basic education students' learning and their entry into the knowledge society",
+          "Equip public primary and secondary schools with technology and connectivity",
+          "Train and certify teachers and principals in digital skills and the pedagogical use of technology"
+        ],
+        "mechanisms": "Under annual operating rules, states submitted programs and received federal funds to equip selected primary, secondary, technical secondary and telesecundaria schools with telematic classrooms and connectivity. The program supplied digital materials and portals, ran teacher and principal training with certification of digital skills, and asked schools to plan the use of the classrooms in their work plans.",
+        "impactSummary": "CONEVAL's 2010-2011 performance review states that the program had no impact evaluation. It reports that in the pilot phase, students in participating schools scored 495.5 in both Spanish and mathematics on the 2009 ENLACE test, against 485.5 in Spanish and 491.3 in mathematics for non-participants, while still at a basic level of achievement. These are unadjusted averages with no control for how pilot schools were chosen.",
+        "keyOutcomes": [
+          {
+            "metric": "ENLACE 2009 scores in the pilot",
+            "effect": "495.5 in Spanish and mathematics for participants against 485.5 in Spanish and 491.3 in mathematics for non-participants (unadjusted)",
+            "source": "CONEVAL 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Consejo Nacional de Evaluación de la Política de Desarrollo Social",
+            "year": 2011,
+            "title": "Habilidades Digitales para Todos: informe de la evaluación específica de desempeño 2010-2011",
+            "methodology": "descriptive",
+            "journal": "CONEVAL, executive summary",
+            "url": "https://www.coneval.org.mx/rw/resource/coneval/EVALUACIONES/EVALUACIONES_PROGRAMAS_POLITICAS_DS/EED_2010-2011/SEP/habilidades_digitales/ejecutivo.pdf",
+            "keyFinding": "Reports that in the pilot phase, participating students scored 495.5 in Spanish and in mathematics on the 2009 ENLACE test, against 485.5 and 491.3 for non-participants, and notes that the program had no impact evaluation; the comparison is unadjusted."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-nacional-de-becas-para-la-educacion-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-nacional-de-becas-para-la-educacion-2001",
+        "entryType": "documented",
+        "name": "National Higher Education Scholarship Program",
+        "nameLocal": "Programa Nacional de Becas para la Educación Superior",
+        "acronym": "PRONABES",
+        "country": "mexico",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2001,
+        "yearEnd": 2014,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Gave scholarships to students in adverse economic conditions so they could enter, continue and finish public higher education.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5075848&fecha=26/12/2008",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2000_2006/2do_informe_de_labores.pdf",
+            "label": "SEP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5328580",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/mexico-round2.json"
+        },
+        "summaryLong": "The National Higher Education Scholarship Program (PRONABES) began in the 2001-2002 school year to give scholarships to students in adverse economic conditions so they could start, continue and finish undergraduate or advanced technical studies at public higher education institutions. It was funded jointly by the federal government and the states.\n\nScholarships went to students from families with incomes of no more than three minimum wages, enrolled in programs of recognized quality, and were renewed each year subject to academic progress, with the amount rising with the year of study. In 2014 the federal higher education scholarships were merged into a single national scholarship program.",
+        "objectives": [
+          "Help students in adverse economic conditions continue into higher education",
+          "Widen access to and persistence in quality public higher education programs",
+          "Reduce dropout and promote timely completion of studies"
+        ],
+        "mechanisms": "Federal and state governments funded state committees that issued calls, selected applicants by family income and academic standing, and paid monthly scholarships through the school year. Students had to keep passing their courses and maintain a minimum average to renew the scholarship, which could be suspended for failing courses and later reactivated.",
+        "impactSummary": "One descriptive study at the Universidad Autónoma de Tamaulipas compared scholarship holders and non-holders from the 2001-02 and 2002-03 entry cohorts. Holders finished on time more often (32.97 against 27.72 percent), failed fewer courses (15.22 against 38.95 percent) and had higher final averages, but there was no significant difference in overall dropout. Holders had to keep up their grades to keep the scholarship and were selected on academic standing, so the gaps partly reflect who received it.",
+        "keyOutcomes": [
+          {
+            "metric": "On-time completion",
+            "effect": "32.97 percent for scholarship holders against 27.72 percent for non-holders",
+            "source": "Trigos Reynoso 2018"
+          },
+          {
+            "metric": "Course failure",
+            "effect": "15.22 percent of holders failed a course against 38.95 percent of non-holders",
+            "source": "Trigos Reynoso 2018"
+          },
+          {
+            "metric": "Dropout",
+            "effect": "No significant difference between holders and non-holders",
+            "source": "Trigos Reynoso 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gloria Esther Trigos Reynoso",
+            "year": 2018,
+            "title": "Los programas sociales: de su conocimiento a su evaluación y mejora continua. PRONABES-UAT México",
+            "methodology": "descriptive",
+            "journal": "Universidad Autónoma de Tamaulipas and Colofón",
+            "url": "https://libros.uat.edu.mx/index.php/librosuat/catalog/download/161/135/409?inline=1",
+            "keyFinding": "In the 2001-02 and 2002-03 cohorts at the Universidad Autónoma de Tamaulipas, half scholarship holders and half non-holders, holders finished on time more often (32.97 against 27.72 percent) and failed courses less often, with no significant overall difference in dropout."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "nicaragua-programa-de-alfabetizacion-y-educacion-basica-de-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "nicaragua-programa-de-alfabetizacion-y-educacion-basica-de-1998",
+        "entryType": "documented",
+        "name": "Adult Literacy and Basic Education Program (PAEBANIC)",
+        "nameLocal": "Programa de Alfabetización y Educación Básica de Adultos de Nicaragua",
+        "acronym": "PAEBANIC",
+        "country": "nicaragua",
+        "instrument": {
+          "type": "program",
+          "reference": "Decreto A.N. 1890, La Gaceta 02/04/1998"
+        },
+        "yearStart": 1998,
+        "yearEnd": 2003,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "adult-ed"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Ran a literacy and basic education program for young people and adults in the Education Ministry, funded mainly by Spain under a 1997 agreement, until 2003.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/7aef7e71ead9e04e062570a1005850e2?OpenDocument",
+            "label": "Asamblea Nacional de Nicaragua, Legislación",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Nicaragua.pdf",
+            "label": "MINED (report hosted by UNESCO)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/nicaragua-round2.json"
+        },
+        "summaryLong": "PAEBANIC was the Nicaraguan branch of the Ibero-American adult literacy and basic education programs (PAEBA), run in the Education Ministry with funding mainly from the Spanish Agency for International Cooperation and management by the Organization of Ibero-American States (OEI). It offered literacy and basic education to young people and adults aged 15 and over who had not completed primary school, in 14 departments, through three levels equivalent to first through sixth grade, with life skills modules and a pilot job training component.\n\nClasses ran in study circles of about 20 people led by local facilitators, many held in schools or private homes; between 1998 and 2003 the program organized 12,590 circles. Spanish funding ended in 2003, and in February 2004 the program was formally handed to the ministry, which continued it with an Inter-American Development Bank loan and the OEI as managing unit.",
+        "objectives": [
+          "Reduce illiteracy among people aged 15 to 59 in the departments served",
+          "Offer basic education equivalent to primary school to young people and adults",
+          "Strengthen the country's adult education structures"
+        ],
+        "mechanisms": "Municipal promoters assess local demand and organize study circles, recruit a facilitator from the community who receives a small stipend and regular training, and check that the curriculum is followed. Participants progress through three levels with a set curriculum, and life skills modules are taught at the second and third levels.",
+        "impactSummary": "The only effect study covers the program in 2005, after the ministry took it over with Inter-American Development Bank funding, not the 1998 to 2003 Spanish-funded phase. Participants tested in March and October gained in every subject and level except second level mathematics, with the largest gains at the first level (23 points in math and 29 in Spanish), but there is no comparison with non-participants. Propensity score matching that compared second and third level participants with first level participants found that longer participation went with more community engagement. The Spanish cooperation's 2005 evaluation reports how many people completed literacy, a count of outputs rather than an effect.",
+        "keyOutcomes": [
+          {
+            "metric": "Test score gains over the 2005 school year",
+            "effect": "23 percentage points in math and 29 in Spanish at the first level; gains at every level except second level math, which fell 6 points (no comparison group)",
+            "source": "Handa et al. 2009"
+          },
+          {
+            "metric": "Community participation",
+            "effect": "Higher among second and third level participants than among matched first level participants",
+            "source": "Handa et al. 2009"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Sudhanshu Handa, Heiling Pineda, Yannete Esquivel, Blancadilia Lopez, Nidia Veronica Gurdian and Ferdinando Regalia",
+            "year": 2009,
+            "title": "Non-formal basic education as a development priority: Evidence from Nicaragua",
+            "methodology": "propensity-score",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2009.01.001",
+            "url": "https://bpb-us-e2.wpmucdn.com/sites.middlebury.edu/dist/b/6007/files/2013/01/Non-formal-Baisc-Education-as-a-Development-Priority-Nicaragua-.pdf",
+            "keyFinding": "In a stratified random sample of the ministry's adult basic education classes in 2005, students gained significantly between March and October tests in each subject and level except second level mathematics (first level gains of 23 points in math and 29 in Spanish); matching second and third level students with first level students found more community engagement with longer participation."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Carlos Asenjo, Rafael Muñoz and Guzmán Alonso",
+            "year": 2005,
+            "title": "Evaluación del Programa de Alfabetización y Educación Básica de Adultos (PAEBA) en Honduras y Nicaragua",
+            "source": "Ministerio de Asuntos Exteriores y de Cooperación de España",
+            "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Documents/Cooperacion/Evaluacion/InformesEvaluacion/19-Eval-Programa-PAEBA-Honduras-Nicaragua.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "panama-programa-red-de-oportunidades-2006",
+      "upgrade": true,
+      "entry": {
+        "id": "panama-programa-red-de-oportunidades-2006",
+        "entryType": "documented",
+        "name": "Opportunities Network",
+        "nameLocal": "Programa Red de Oportunidades",
+        "country": "panama",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2006,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "low-income"
+        ],
+        "summaryShort": "Pays conditional cash transfers to poor households with at least one Panamanian member, tied to their use of health and education services.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3704/programa-red-oportunidades",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.inec.gob.pa/aplicaciones/Cetippat/informes/hojadruta.pdf",
+            "label": "Gobierno de Panamá",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mides.gob.pa/wp-content/uploads/2026/02/MEMORIA2025.pdf",
+            "label": "MIDES",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3704
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/panama-round2.json"
+        },
+        "summaryLong": "Red de Oportunidades began in 2006 as part of a national strategy to reduce extreme poverty, build human capital and reduce social exclusion. It is coordinated by the Ministry of Social Development (MIDES), with the health and education ministries providing the services to which the transfers are tied. Besides the cash transfer, it includes access to services, family support and local infrastructure.\n\nThe transfer was set to close 30 percent of the gap between poor households' consumption and the poverty line: 35 dollars a month per household, raised to 50 dollars in July 2008, paid every two months to the mother or responsible adult. It is conditioned on children aged 4 to 17 being enrolled in school and attending at least 80 percent of classes, on health visits for young children and pregnant women, and on training sessions for an adult in the household.",
+        "objectives": [
+          "Reduce extreme poverty and bring poor families into national development",
+          "Raise school enrollment and attendance of children in poor households",
+          "Increase poor households' use of health services"
+        ],
+        "mechanisms": "MIDES selected high-poverty corregimientos from poverty maps, surveyed households there and used a proxy means test with different thresholds for urban, rural and indigenous areas to choose eligible households. Eligible households receive a flat bimonthly transfer conditioned on school enrollment and attendance and on health visits, although in the first years compliance was mostly self-reported.",
+        "impactSummary": "Two matching studies use household surveys. With the 2008 Living Standards Measurement Survey and a propensity score that replicates the program's selection rules, the program raised middle school enrollment by 10.2 percentage points and elementary completion by 13.8 points in rural non-indigenous areas, raised elementary enrollment by 7.9 points in indigenous areas and cut child labor at ages 12 to 15 in both. A later matching study found that attendance among beneficiary children did not always catch up with that of non-beneficiaries, with gaps by age, sex and area. Neither study has data from before the program, and urban areas could not be assessed.",
+        "keyOutcomes": [
+          {
+            "metric": "Middle school enrollment, rural non-indigenous areas",
+            "effect": "10.2 percentage points higher; no effect on elementary or high school enrollment",
+            "source": "Arráiz and Rozo 2011"
+          },
+          {
+            "metric": "Elementary school enrollment, indigenous areas",
+            "effect": "7.9 percentage points higher",
+            "source": "Arráiz and Rozo 2011"
+          },
+          {
+            "metric": "Child labor, ages 12 to 15",
+            "effect": "10.1 percentage points lower in rural areas and 15.8 lower in indigenous areas",
+            "source": "Arráiz and Rozo 2011"
+          },
+          {
+            "metric": "School attendance",
+            "effect": "Beneficiary children did not always reach the attendance of non-beneficiaries; gaps remained by age, sex and area",
+            "source": "Corrales-Herrero et al. 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Irani Arráiz and Sandra Rozo",
+            "year": 2011,
+            "title": "Same Bureaucracy, Different Outcomes in Human Capital? How Indigenous and Rural Non-Indigenous Areas in Panama Responded to the CCT",
+            "methodology": "propensity-score",
+            "journal": "Inter-American Development Bank, Office of Evaluation and Oversight Working Paper OVE/WP-03/11",
+            "url": "https://econpapers.repec.org/paper/idbovewps/0311.htm",
+            "keyFinding": "Using the 2008 Living Standards Measurement Survey and propensity score matching that replicates the government's selection criteria, the program raised middle school enrollment by 10.2 percentage points and elementary completion by 13.8 points in rural areas, raised elementary enrollment by 7.9 points in indigenous areas, and reduced child labor at ages 12 to 15 by 10.1 and 15.8 points."
+          },
+          {
+            "authors": "Helena Corrales-Herrero, Martina Him Camaño, Belén Miranda-Escolar and Olga Ogando Canabal",
+            "year": 2021,
+            "title": "Anti-poverty transfers and school attendance: Panama's Red de Oportunidades",
+            "methodology": "propensity-score",
+            "journal": "International Journal of Social Economics",
+            "doi": "10.1108/IJSE-05-2020-0336",
+            "keyFinding": "Using propensity score matching to compare children in participating and non-participating households, the program did not always bring beneficiaries' school attendance in line with non-beneficiaries', and differences remained by age, sex and geographic area; the abstract reports no magnitudes."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "colombia-programa-de-articulacion-del-sena-con-la-2003",
+      "why": "Could not open the study: the only study, the 2023 Universidad de los Andes and Ipsos impact evaluation of Doble Titulación, sits on sena.edu.co behind a bot wall that returns a JavaScript challenge, with no archived or other copy found; recheck from a browser."
+    },
+    {
+      "id": "costa-rica-proyecto-de-apoyo-a-la-educacion-secundaria-para-2011",
+      "why": "Could not open the study: the foreign ministry bulletin (rree.go.cr) returns 403 and has no archived copy; as the search describes it, it reports a dropout fall from 14.5 to 9.5 percent in participating schools with no comparison, and the 2016 MEP audit (informe 08-16) that did open reviews planning and execution, not outcomes."
+    },
+    {
+      "id": "dominican-republic-programa-de-alimentacion-escolar-1996",
+      "why": "No effect estimate: Valenzuela Cabral's study of PAE REAL schools found the attendance registers mostly unfilled, so it could not tell a null effect from missing records, and its other evidence is principals' and teachers' opinions, with no comparison group."
+    },
+    {
+      "id": "guatemala-estrategia-de-mejoramiento-de-los-aprendizajes-2023",
+      "why": "No effect estimate: the BEQT report covers one partner's (Funcafé) tutoring adaptation in 12 municipalities, records each pupil's best reading score over about six sessions with no comparison group, and its headline gain is computed only for pupils who advanced a level."
+    },
+    {
+      "id": "honduras-plan-de-desarrollo-estrategico-del-sistema-de-2014",
+      "why": "No effect estimate: Chávez-Green 2025 is an implementation review (45.1 percent of actions completed, academic programs up from 403 to 744, the 30 percent enrollment target missed) that measures outputs against targets with no comparison."
+    },
+    {
+      "id": "mexico-programa-nacional-de-convivencia-escolar-2016",
+      "why": "No effect estimate: the IPLANEG 2020 monitoring evaluation in Guanajuato reports teachers' perceptions that school coexistence improved, comparing continuing schools with schools that joined in 2019, so both groups are participants."
+    },
+    {
+      "id": "nicaragua-programa-integral-de-nutricion-escolar-1994",
+      "why": "No effect estimate: the WFP 2024 final evaluation of the BOOST project tracks a logframe dropout rate for supported schools from 2019 to 2023 (7.0, 6.2, then 9 percent) with no comparison, relies on qualitative attribution, and evaluates a WFP project in six areas rather than PINE."
+    },
+    {
+      "id": "panama-ley-71-de-2017-organica-del-instituto-tecnico-2017",
+      "why": "Could not open the study: the CAF and ITSE 2025 first-cohort analysis on scioteca.caf.com still returns an empty page to automated access and no other copy was found; CAF's ex-post evaluation of the ITSE project, which did open, says graduate employment was not measured."
+    }
+  ]
+}
