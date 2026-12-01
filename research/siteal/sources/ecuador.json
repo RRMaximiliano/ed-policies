@@ -49,6 +49,97 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://educacion.gob.ec/wp-content/plugins/download-monitor/download.php?force=0&id=19983": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2023-00013-A": false,
+      "Aprobar el Plan Sectorial de Educación 2021-2025": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2022/03/MINEDUC-MINEDUC-2022-00013-A.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2022-00013-A": false,
+      "17 de marzo de 2022": false,
+      "Plan Estratégico Institucional 2021-2025": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20005 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2023/11/MINEDUC-MINEDUC-2023-00074-A.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2023-00074-A": false,
+      "Modelo Educativo Nacional": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2024/05/ACUERDO-INTERMINISTERIAL-Nro.MINEDUC-MDI-001-2024-A.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2023": false,
+      "Plan Nacional de Escuelas Seguras": false,
+      "Programa Comunidades Educativas Seguras y Protectoras": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20011 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2024/08/MINEDUC-MINEDUC-2024-00058-A.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Ley Orgánica de Alimentación Escolar": false,
+      "MINEDUC-MINEDUC-2024-00058-A": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20004 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2025/02/modelo-de-construccion-estandares.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2023-00074-A": false,
+      "Modelo Educativo Nacional": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20001 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2025/04/MINEDUC-MINEDUC-2025-00003-R.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2022-00019-A": false,
+      "MINEDUC-MINEDUC-2025-00003-R": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://educacion.gob.ec/wp-content/uploads/downloads/2026/03/SEDMQ-Informe.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "FUTURO FEMENINO": false,
+      "BECARIOS PAGADOS": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMDA4MzdlYzEtZDQ4MC00NjRhLWFlOWUtYTYzYmZlZDA0OTBiLnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2022-00019-A": true,
+      "MINEDUC-MINEDUC-2025-00003-R": true
+    }
+  },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMDQxMjdjNWUtNWRlNC00MmVhLTllZTctYWI2MjQxM2FlYzA4LnBkZiJ9": {
     "status": 200,
     "contentType": "application/pdf",
@@ -67,6 +158,17 @@
       "Quito, viernes 29 de mayo de 2026": true
     }
   },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMzU0NmM3OWQtY2YwZS00ODkwLWFmNGYtODg1ZGNiOTdhZjYwLnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MDI-2023-001 de 16 de febrero de 2023": true,
+      "Plan Nacional de Escuelas Seguras": true,
+      "Deróguese el Acuerdo Interinstitucional Nro. MINEDUC-MDI-2023-001": true,
+      "Programa Comunidades Educativas Seguras y Protectoras": true
+    }
+  },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiN2NhMzFmMDgtMjViMy00MDRjLWJmY2MtMzIyM2Y2OTJlMTMwLnBkZiJ9": {
     "status": 200,
     "contentType": "application/pdf",
@@ -77,6 +179,24 @@
       "MODALIDADES SEMIPRESENCIAL Y A DISTANCIA DE LA EDUCACIÓN FORMAL": true
     }
   },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiN2NjZjUwMjktNTYyNy00ZGYyLThjY2YtM2FmNjZhZDViZmQ5LnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2023-00013-A": true,
+      "PLAN SECTORIAL DE EDUCACIÓN 2021-2025": true
+    }
+  },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDdiMzk3ZDEtYjUxMi00YTA0LWI5YjAtNzUwMDE3NmRmZjJmLnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2023-00074-A": true,
+      "Modelo Educativo Nacional": true
+    }
+  },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzJmNGFjZDEtODNhYy00MWU5LWExZjItYTc0YWEyMjJkNzNhLnBkZiJ9": {
     "status": 200,
     "contentType": "application/pdf",
@@ -85,6 +205,15 @@
       "MINEDUC-MINEDUC-2025-00028-A Se expide la": true,
       "Lunes 25 de agosto de 2025": true,
       "Deróguese el Acuerdo Ministerial Nro. MINEDUC-MINEDUC-2021-00061-A": true
+    }
+  },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOGUzZTZmY2ItZWViZC00NjhlLWFmNGYtNDNkNmUyMzRjNjFmLnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Ley Orgánica de Alimentación Escolar": true,
+      "MINEDUC-MINEDUC-2024-00058-A": true
     }
   },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiY2EyZDJjZjEtZDM5Mi00MTQ0LTk5NGUtMDE2MjRlYTJiZjc5LnBkZiJ9": {
@@ -111,6 +240,16 @@
       "El presente instrumento legal entrará en vigencia a partir de su expedición": true
     }
   },
+  "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzc3ZGE4ZjMtODVkMy00OGFlLTgyYmItOGRkMGIxYzI1MTcyLnBkZiJ9": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2022-00013-A": true,
+      "Plan Estratégico Institucional PEI-Ministerio de Educación": true,
+      "Plan Estratégico Institucional PEI-Ministerio de Educación 2021 - 2025": true
+    }
+  },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZWY4MTRlZjctNTZkYS00OWYzLWI4NzYtZTQ4ZGZjZTE2YWY3LnBkZiJ9": {
     "status": 200,
     "contentType": "application/pdf",
@@ -119,6 +258,15 @@
       "Decreto Ejecutivo Nro. 100 de 15 de agosto de 2025": true,
       "Ministerio de Educación, Deporte y Cultura": true,
       "Viernes 3 de octubre de 2025": true
+    }
+  },
+  "https://esilecstorage.s3.amazonaws.com/biblioteca_silec/REGOFORIGINAL/2023/88D1CE2AB480D1034078BC6A8B3F5898AFAAEB0C.pdf": {
+    "status": 403,
+    "contentType": "application/xml",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Derogar el Acuerdo Ministerial MINEDUC-ME-2016-00046-A": false,
+      "MINEDUC-MINEDUC-2023-00010-A": false
     }
   },
   "https://faolex.fao.org/docs/pdf/ecu213672.pdf": {
@@ -617,6 +765,15 @@
       "a los diez días del mes de enero de dos mil veinte y cinco": true
     }
   },
+  "https://vlex.ec/vid/mineduc-mineduc-2023-00010-928491307": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Derogar el Acuerdo Ministerial MINEDUC-ME-2016-00046-A": false,
+      "MINEDUC-MINEDUC-2023-00010-A": true
+    }
+  },
   "https://web.archive.org/web/20211123035656/https://educacion.gob.ec/wp-content/uploads/downloads/2021/04/Caracterizacion-del-proyecto-EBJA-basica-superior-y-bachillerato-07-2018.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -724,6 +881,27 @@
     "checks": {
       "Se ha estimado su cierre para el año 2024": true,
       "31/12/2024": true
+    }
+  },
+  "https://www.registroficial.gob.ec/suplemento-al-registro-oficial-no-325/": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2023-00013-A": true,
+      "PLAN SECTORIAL DE EDUCACIÓN 2021-2025": true
+    }
+  },
+  "https://www.registroficial.gob.ec/suplemento-al-registro-oficial-no-35/": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "MINEDUC-MINEDUC-2022-00013-A": true,
+      "Plan Estratégico Institucional PEI-Ministerio de Educación": true,
+      "Plan Estratégico Institucional PEI-Ministerio de Educación 2021 - 2025": true
     }
   }
 }
