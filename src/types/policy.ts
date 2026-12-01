@@ -230,6 +230,14 @@ export const INSTRUMENT_TYPE_LABELS: Record<InstrumentType, string> = {
   plan: 'Plan or strategy',
 };
 
+/** When an entry was last read against its sources, and the log that records the check. */
+export interface LastChecked {
+  /** YYYY-MM-DD */
+  date: string;
+  /** Repository path of the check log, e.g. "research/documented/fixes-1.json". */
+  log: string;
+}
+
 export interface Source {
   url: string;
   label: string;
@@ -266,6 +274,7 @@ interface PolicyBase {
    * can have more than one SITEAL record (a law and its program record).
    */
   provenance?: { siteal?: number[] };
+  lastChecked: LastChecked;
 }
 
 export interface DocumentedPolicy extends PolicyBase {
@@ -298,6 +307,11 @@ export interface ListedPolicy extends PolicyBase {
   evidenceQuality: 'not-reviewed' | 'none';
   /** Present exactly when evidenceQuality is 'none'. */
   evidenceSearch?: EvidenceSearch;
+  /**
+   * Id of the documented entry that holds the evaluation evidence for this
+   * policy (for example the program a law governs). Evidence stays 'not-reviewed'.
+   */
+  relatedDocumented?: string;
   sources: Source[];
 }
 

@@ -15,6 +15,7 @@ import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
+import { policyById } from '@/data/catalog';
 import { ArrowUpRight } from 'lucide-react';
 
 interface PolicyRecordProps {
@@ -60,11 +61,29 @@ export function PolicyRecord({
     </dl>
   );
 
-  const sources = policy.sources && policy.sources.length > 0 && (
-    <Section title="Sources" as={sectionHeading}>
-      <SourceList sources={policy.sources} />
-    </Section>
+  const sources = (
+    <>
+      {policy.sources && policy.sources.length > 0 && (
+        <Section title="Sources" as={sectionHeading}>
+          <SourceList sources={policy.sources} />
+        </Section>
+      )}
+      <p className="mt-6 max-w-[65ch] text-sm text-muted-foreground">
+        Checked against its sources on {formatSearchDate(policy.lastChecked.date)} (
+        <a
+          href={`${REPO_URL}/blob/main/${policy.lastChecked.log}`}
+          className="text-accent underline-offset-4 hover:underline"
+        >
+          check log
+        </a>
+        ).
+      </p>
+    </>
   );
+
+  const related = policy.entryType === 'listed' && policy.relatedDocumented
+    ? policyById.get(policy.relatedDocumented)
+    : undefined;
 
   return (
     <div className="break-words">
@@ -136,7 +155,19 @@ export function PolicyRecord({
               ).
             </p>
           )}
-          <p className={`${policy.evidenceSearch ? 'mt-3' : 'mt-8'} max-w-[65ch] text-muted-foreground`}>
+          {related && (
+            <p className="mt-8 max-w-[65ch] text-muted-foreground">
+              Evaluation evidence for this policy is on{' '}
+              <Link
+                href={`/policies/${related.id}`}
+                className="text-accent underline-offset-4 hover:underline"
+              >
+                {related.name}
+              </Link>
+              .
+            </p>
+          )}
+          <p className={`${policy.evidenceSearch || related ? 'mt-3' : 'mt-8'} max-w-[65ch] text-muted-foreground`}>
             Know of an evaluation study of this policy?{' '}
             <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
               Add it to the catalog

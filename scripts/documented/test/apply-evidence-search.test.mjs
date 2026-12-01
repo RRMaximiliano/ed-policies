@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { markSearched } from '../apply-evidence-search.mjs';
+import { markDeclined, markSearched } from '../apply-evidence-search.mjs';
 
 const catalog = [
   { id: 'a', entryType: 'listed', evidenceQuality: 'not-reviewed' },
@@ -24,4 +24,45 @@ test('marks NONE_FOUND listed entries and leaves documented and FOUND ones alone
   assert.equal(policies[1].evidenceQuality, 'low');
   assert.equal(policies[2].evidenceQuality, 'not-reviewed');
   assert.deepEqual(markSearched(policies, file, 'research/evaluations/a.json').policies, policies);
+});
+
+test('links RELATED_DOCUMENTED listed entries and keeps them not-reviewed', () => {
+  const related = {
+    checkedAt: '2026-12-01',
+    results: [
+      { id: 'a', verdict: 'RELATED_DOCUMENTED', relatedId: 'b' },
+      { id: 'b', verdict: 'RELATED_DOCUMENTED', relatedId: 'x' },
+    ],
+  };
+  const { policies, report } = markSearched(catalog, related, 'research/evaluations/c.json');
+  assert.equal(report.linked, 1);
+  assert.equal(policies[0].relatedDocumented, 'b');
+  assert.equal(policies[0].evidenceQuality, 'not-reviewed');
+  assert.equal(policies[1].relatedDocumented, undefined);
+  assert.deepEqual(markSearched(policies, related, 'research/evaluations/c.json').policies, policies);
+});
+
+test('marks declined entries with outcome none from their evaluations file', () => {
+  const evaluations = {
+    'research/evaluations/d.json': {
+      checkedAt: '2026-12-01T10:00:00Z',
+      results: [
+        { id: 'a', verdict: 'FOUND', searched: ['q1', 'q2'] },
+        { id: 'c', verdict: 'FOUND' },
+      ],
+    },
+  };
+  const review = {
+    results: [
+      { id: 'a', outcome: 'none', evaluations: 'research/evaluations/d.json' },
+      { id: 'c', outcome: 'none', evaluations: 'research/evaluations/d.json' },
+      { id: 'b', outcome: 'not-reviewed', evaluations: 'research/evaluations/d.json' },
+    ],
+  };
+  const { policies, report } = markDeclined(catalog, review, evaluations);
+  assert.equal(report.marked, 1);
+  assert.deepEqual(policies[0].evidenceSearch, { searchedAt: '2026-12-01', searches: 2, log: 'research/evaluations/d.json' });
+  assert.equal(policies[0].evidenceQuality, 'none');
+  assert.deepEqual(report.skipped, ['c: no searches recorded']);
+  assert.equal(policies[2].evidenceQuality, 'not-reviewed');
 });

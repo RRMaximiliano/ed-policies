@@ -1,13 +1,21 @@
 #!/usr/bin/env node
 // Marks listed entries whose evaluation search found nothing.
 //
-//   node scripts/documented/apply-evidence-search.mjs research/evaluations/a.json [...more] [--dry-run]
+//   node scripts/documented/apply-evidence-search.mjs research/evaluations/a.json [...more]
+//     [--declined=research/documented/declined-review.json] [--dry-run]
 //
 // For each result with verdict NONE_FOUND whose catalog entry is still listed, sets
 // evidenceQuality to "none" and evidenceSearch to { searchedAt, searches, log }:
 // searchedAt is the file's checkedAt, searches the number of queries in the result's
 // `searched`, log the file's repository path. Entries that are documented by now (an
-// upgrade) are left alone. Rerunning gives the same result.
+// upgrade) are left alone.
+//
+// A RELATED_DOCUMENTED result sets relatedDocumented on a listed entry that is still
+// not-reviewed; its evidence stays not-reviewed.
+//
+// --declined names a review of entries whose upgrade was declined. Each result with
+// outcome "none" (the only study estimates no effect) is marked like a NONE_FOUND result,
+// from the evaluations file the review names. Rerunning gives the same result.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -15,34 +23,81 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
+function mark(next, i, r, file, log, report) {
+  if (next[i].entryType !== 'listed') report.skipped.push(`${r.id}: documented now`);
+  else if (!Array.isArray(r.searched) || r.searched.length === 0) report.skipped.push(`${r.id}: no searches recorded`);
+  else {
+    next[i] = { ...next[i], evidenceQuality: 'none', evidenceSearch: { searchedAt: file.checkedAt.slice(0, 10), searches: r.searched.length, log } };
+    report.marked += 1;
+  }
+}
+
 export function markSearched(policies, file, log) {
   const at = new Map(policies.map((p, i) => [p.id, i]));
   const next = policies.slice();
-  const report = { marked: 0, skipped: [] };
+  const report = { marked: 0, linked: 0, skipped: [] };
   for (const r of file.results) {
+    if (r.verdict === 'RELATED_DOCUMENTED') {
+      const i = at.get(r.id);
+      if (i === undefined) report.skipped.push(`${r.id}: not in the catalog`);
+      else if (next[i].entryType !== 'listed' || next[i].evidenceQuality !== 'not-reviewed') report.skipped.push(`${r.id}: not a not-reviewed listed entry`);
+      else if (!r.relatedId) report.skipped.push(`${r.id}: no relatedId`);
+      else {
+        next[i] = { ...next[i], relatedDocumented: r.relatedId };
+        report.linked += 1;
+      }
+      continue;
+    }
     if (r.verdict !== 'NONE_FOUND') continue;
     const i = at.get(r.id);
     if (i === undefined) report.skipped.push(`${r.id}: not in the catalog`);
-    else if (next[i].entryType !== 'listed') report.skipped.push(`${r.id}: documented now`);
-    else if (!Array.isArray(r.searched) || r.searched.length === 0) report.skipped.push(`${r.id}: no searches recorded`);
-    else {
-      next[i] = { ...next[i], evidenceQuality: 'none', evidenceSearch: { searchedAt: file.checkedAt, searches: r.searched.length, log } };
-      report.marked += 1;
-    }
+    else mark(next, i, r, file, log, report);
   }
   return { policies: next, report };
 }
 
+/** review: the declined review; files: evaluations files by repository path. */
+export function markDeclined(policies, review, files) {
+  const at = new Map(policies.map((p, i) => [p.id, i]));
+  const next = policies.slice();
+  const report = { marked: 0, linked: 0, skipped: [] };
+  for (const d of review.results) {
+    if (d.outcome !== 'none') continue;
+    const file = files[d.evaluations];
+    const r = file?.results.find((x) => x.id === d.id);
+    const i = at.get(d.id);
+    if (!r) report.skipped.push(`${d.id}: no result in ${d.evaluations}`);
+    else if (i === undefined) report.skipped.push(`${d.id}: not in the catalog`);
+    else mark(next, i, r, file, d.evaluations, report);
+  }
+  return { policies: next, report };
+}
+
+function print(label, report) {
+  console.log(`${label}: marked ${report.marked}, linked ${report.linked}${report.skipped.length ? `, skipped ${report.skipped.length}` : ''}`);
+  for (const s of report.skipped) console.log(`  ${s}`);
+}
+
 async function main(argv) {
   const files = argv.filter((a) => !a.startsWith('--'));
+  const declined = argv.find((a) => a.startsWith('--declined='))?.slice('--declined='.length);
   const catalog = path.join(ROOT, 'src/data/policies.json');
   let policies = JSON.parse(await readFile(catalog, 'utf8'));
   for (const f of files) {
     const log = path.relative(ROOT, path.resolve(f));
     const out = markSearched(policies, JSON.parse(await readFile(f, 'utf8')), log);
     policies = out.policies;
-    console.log(`${log}: marked ${out.report.marked}${out.report.skipped.length ? `, skipped ${out.report.skipped.length}` : ''}`);
-    for (const s of out.report.skipped) console.log(`  ${s}`);
+    print(log, out.report);
+  }
+  if (declined) {
+    const review = JSON.parse(await readFile(declined, 'utf8'));
+    const evaluations = {};
+    for (const p of new Set(review.results.map((d) => d.evaluations))) {
+      evaluations[p] = JSON.parse(await readFile(path.join(ROOT, p), 'utf8'));
+    }
+    const out = markDeclined(policies, review, evaluations);
+    policies = out.policies;
+    print(path.relative(ROOT, path.resolve(declined)), out.report);
   }
   if (!argv.includes('--dry-run')) await writeFile(catalog, JSON.stringify(policies, null, 2) + '\n');
 }

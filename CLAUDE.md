@@ -24,7 +24,12 @@ with no research is a first-class entry, never second-class.
   instrument, year, one sentence, and sources, and its evidence is `not-reviewed`
   (nobody has looked), which differs from `none` (looked, found nothing). A listed
   entry whose search found nothing is `none` and carries `evidenceSearch` (date, count,
-  repository path of the query log); the record page links the log. Narrow on
+  repository path of the query log); the record page links the log. A listed entry
+  whose evaluation evidence sits on a documented entry (a law governing a documented
+  program) stays `not-reviewed` and names it in `relatedDocumented`. Every entry
+  carries `lastChecked` (date and repository path of the log of the last check
+  against its sources), set by `scripts/documented/apply-last-checked.mjs` and shown
+  under the sources on the record page. Narrow on
   `entryType` before reading review fields; `studyCount()` in `src/lib/format.ts`
   returns null for listed entries, and the table shows "-". `provenance.siteal` keys
   entries merged from the SITEAL policy database.

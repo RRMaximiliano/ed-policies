@@ -17,6 +17,7 @@ const listed = (id, siteal, extra = {}) => ({
   id, entryType: 'listed', name: id, country: 'mexico', instrument: { type: 'law' }, yearStart: 2019,
   isActive: true, implementationStatus: 'national', policyTypes: ['governance'], affectedPopulations: ['all'],
   summaryShort: 'A law.', evidenceQuality: 'not-reviewed',
+  lastChecked: { date: '2026-12-01', log: 'research/siteal/summary-pass/mexico.json' },
   sources: [{ url: 'https://example.gob/ley', label: 'DOF', accessed: '2026-11-30' }],
   ...(siteal ? { provenance: { siteal } } : {}), ...extra,
 });

@@ -9,7 +9,7 @@
  * Exit 0 on success, exit 1 with a per-entry error list on failure.
  */
 
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -90,7 +90,7 @@ function validateSources(sources, err) {
   });
 }
 
-function validatePolicy(p, errors) {
+function validatePolicy(p, errors, byId) {
   const err = (msg) => errors.push(`[${p.id ?? '<no id>'}] ${msg}`);
 
   if (!isNonEmptyString(p.id)) err('id must be a non-empty string');
@@ -134,6 +134,14 @@ function validatePolicy(p, errors) {
     }
   }
 
+  const c = p.lastChecked;
+  if (!c || typeof c !== 'object') err('lastChecked { date, log } is required');
+  else {
+    if (!isIsoDate(c.date)) err(`lastChecked.date "${c.date}" must be a YYYY-MM-DD date`);
+    if (!isNonEmptyString(c.log) || !c.log.startsWith('research/')) err('lastChecked.log must be a path under research/');
+    else if (!existsSync(join(root, c.log))) err(`lastChecked.log "${c.log}" is not a file in the repository`);
+  }
+
   if (!Number.isInteger(p.yearStart) || p.yearStart < EARLIEST_YEAR || p.yearStart > CURRENT_YEAR + 1) {
     err(`yearStart "${p.yearStart}" must be an integer between ${EARLIEST_YEAR} and ${CURRENT_YEAR + 1}`);
   }
@@ -172,11 +180,11 @@ function validatePolicy(p, errors) {
     }
   }
 
-  if (p.entryType === 'listed') validateListed(p, err);
+  if (p.entryType === 'listed') validateListed(p, err, byId);
   else validateDocumented(p, err);
 }
 
-function validateListed(p, err) {
+function validateListed(p, err, byId) {
   if (p.evidenceQuality !== 'not-reviewed' && p.evidenceQuality !== 'none') {
     err(`evidenceQuality "${p.evidenceQuality}" must be "not-reviewed" or "none" on a listed entry`);
   }
@@ -190,6 +198,11 @@ function validateListed(p, err) {
     }
   } else if (s !== undefined) {
     err('evidenceSearch belongs only on a listed entry with evidenceQuality "none"');
+  }
+  if (p.relatedDocumented !== undefined) {
+    const target = byId.get(p.relatedDocumented);
+    if (!target) err(`relatedDocumented "${p.relatedDocumented}" is not an entry in the catalog`);
+    else if (target.entryType !== 'documented') err(`relatedDocumented "${p.relatedDocumented}" must name a documented entry`);
   }
   if (isNonEmptyString(p.nameLocal) && p.nameLocal.length > LISTED_NAME_LOCAL_MAX) {
     err(`nameLocal is ${p.nameLocal.length} characters; use the citation form (for example "Ley 715 de 2001"), at most ${LISTED_NAME_LOCAL_MAX}`);
@@ -215,6 +228,7 @@ function validateListed(p, err) {
 }
 
 function validateDocumented(p, err) {
+  if (p.relatedDocumented !== undefined) err('relatedDocumented belongs on a listed entry');
   if (p.evidenceSearch !== undefined) err('evidenceSearch belongs on a listed entry; a documented entry records its search in its evaluations');
   for (const field of ['summaryLong', 'mechanisms', 'impactSummary']) {
     if (!isNonEmptyString(p[field])) err(`${field} must be a non-empty string`);
@@ -287,6 +301,7 @@ if (!Array.isArray(policies) || policies.length === 0) {
 }
 
 const errors = [];
+const byId = new Map(policies.filter((p) => isNonEmptyString(p?.id)).map((p) => [p.id, p]));
 const seenIds = new Set();
 const seenSiteal = new Map();
 for (const p of policies) {
@@ -298,7 +313,7 @@ for (const p of policies) {
     if (seenSiteal.has(nid)) errors.push(`[${p.id}] provenance.siteal ${nid} is already used by ${seenSiteal.get(nid)}`);
     else seenSiteal.set(nid, p.id);
   }
-  validatePolicy(p, errors);
+  validatePolicy(p, errors, byId);
 }
 
 if (errors.length > 0) {
