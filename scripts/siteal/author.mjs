@@ -37,7 +37,10 @@ const capSlug = (s, max = 48) => (s.length <= max ? s : s.slice(0, max + 1).repl
 const DATE_WORDS = new Set(`enero febrero marzo abril mayo junio julio agosto septiembre setiembre octubre
   noviembre diciembre janeiro fevereiro marco maio junho julho setembro outubro novembro dezembro january
   february march april may june july august september october november december de del do da dos das el la
-  los las en em a al y e of in the ano anos year years ejercicio exercicio fiscal`.split(/\s+/));
+  los las en em a al y e of in the ano anos year years ejercicio exercicio fiscal
+  ene feb mar abr jun jul ago sep sept set oct nov dic jan fev apr aug out dez dec
+  lunes martes miercoles jueves viernes sabado domingo segunda terca quarta quinta sexta
+  feira monday tuesday wednesday thursday friday saturday sunday`.split(/\s+/));
 
 // True when a string names something (a name, an acronym, an instrument number)
 // rather than only a year, a year range or a date. A page that has the year proves

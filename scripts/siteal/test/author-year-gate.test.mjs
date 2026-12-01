@@ -47,3 +47,12 @@ test('namesDocument separates names from dates', () => {
     assert.equal(namesDocument(s), true, s);
   }
 });
+
+test('abbreviated months and weekday names only date a string', () => {
+  for (const s of ['28-mar-2007', 'lunes 3 de agosto de 2015', '12 dic. 2019', 'segunda-feira, 5 de maio de 2014', 'Tuesday, 4 Aug 2020']) {
+    assert.equal(namesDocument(s), false, s);
+  }
+  for (const s of ['Resolución CFE Nº 201/13', 'Decreto 24 de 2013', 'PIBID']) {
+    assert.equal(namesDocument(s), true, s);
+  }
+});
