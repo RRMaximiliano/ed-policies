@@ -4,19 +4,21 @@
 //
 // Row shape (kept SITEAL records in `kept`, national policies SITEAL lacks in `gaps`):
 //   { nid?, name, nameLocal, acronym?, instrument, yearStart, yearEnd?, active,
-//     types, pops, summary, urls?, yearUrl?, statusUrl?, note? }
+//     types, pops, summary, urls?, yearUrl?, yearExpect?, statusUrl?, statusExpect?,
+//     note? }
 //
 // The two failure modes the Mexico check found are refused here:
 //   - yearUrl: a page that shows the creation or enactment year (the creation
 //     instrument or an official history, never an annual operating-rules edition).
-//     Its URL check must have a passing expected string that contains yearStart.
 //   - statusUrl: a page that shows the current status (a repeal or replacement for
 //     an ended entry; a current law text, 2025 or 2026 operating rules, a current
 //     program page or the ministry's latest annual report for an active one).
-//     Its URL check must have at least one passing expected string.
-// Every cited URL must be in the URL check log with status 200 and not marked
-// `blocked` (a bot-check page), or the script throws. A row without yearUrl or statusUrl is not emitted: it goes to
-// held/<country>.json with the missing fields and its note.
+// yearExpect and statusExpect are this row's own strings on those pages, as sent
+// to check-urls.mjs; see gateRow for what they must show. Every cited URL must be
+// in the URL check log with status 200 and not marked `blocked` (a bot-check
+// page). The script collects every gate error across rows and then throws. A row
+// without yearUrl or statusUrl is not emitted: it goes to held/<country>.json with
+// the missing fields and its note.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -29,6 +31,46 @@ const DROP_CATEGORIES = ['incidental', 'not-policy-instrument', 'budget-or-fisca
 const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const capSlug = (s, max = 48) => (s.length <= max ? s : s.slice(0, max + 1).replace(/-[^-]*$/, ''));
+
+const who = (row) => (row.nid ? `nid ${row.nid} (${row.name})` : row.name);
+
+// The source gate for one row. A row without yearUrl or statusUrl is held (listed in
+// `missing`). A URL that is present must be verified (see below), and the row must
+// name its own proof on that page: yearExpect for yearUrl and statusExpect for
+// statusUrl, each string checked and passed in the log entry for that URL. Another
+// row's string on a shared page (an annual report, a constitution) does not count.
+// One yearExpect string must contain yearStart. Returns { missing, errors }.
+export function gateRow(row, log) {
+  const missing = [];
+  const errors = [];
+  for (const [urlField, expectField] of [['yearUrl', 'yearExpect'], ['statusUrl', 'statusExpect']]) {
+    const url = row[urlField];
+    if (!url) {
+      missing.push(urlField);
+      continue;
+    }
+    let entry;
+    try {
+      entry = verified(log, url);
+    } catch (err) {
+      errors.push(`${who(row)}: ${urlField} ${err.message}`);
+      continue;
+    }
+    const expect = row[expectField];
+    if (!Array.isArray(expect) || expect.length === 0 || !expect.every((s) => typeof s === 'string' && s)) {
+      errors.push(`${who(row)}: ${urlField} needs ${expectField}, the strings on that page that prove it for this row`);
+      continue;
+    }
+    const unchecked = expect.filter((s) => !(s in (entry.checks ?? {})));
+    const failed = expect.filter((s) => entry.checks?.[s] === false);
+    if (unchecked.length) errors.push(`${who(row)}: ${expectField} not checked on ${url} (add to check-urls and rerun): ${unchecked.map((s) => JSON.stringify(s)).join(', ')}`);
+    if (failed.length) errors.push(`${who(row)}: ${expectField} not found on ${url}: ${failed.map((s) => JSON.stringify(s)).join(', ')}`);
+    if (urlField === 'yearUrl' && !expect.some((s) => s.includes(String(row.yearStart)))) {
+      errors.push(`${who(row)}: no yearExpect string contains yearStart ${row.yearStart}`);
+    }
+  }
+  return { missing, errors };
+}
 
 // The URL check log entry for a cited URL. It must exist with status 200 and must
 // not be a bot-check page.
@@ -47,24 +89,11 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   const idFor = (row) => `${country}-${capSlug(slug(row.nameLocal ?? row.name))}-${row.yearStart}`;
 
   const checked = (url) => verified(log, url);
-  const passing = (url) => Object.entries(checked(url).checks ?? {}).filter(([, ok]) => ok).map(([s]) => s);
   const source = (url) => ({ url, label: label(url), accessed: checked(url).fetchedAt });
   function sitealSource(nid) {
     const r = byNid.get(nid);
     if (!r) throw new Error(`no SITEAL detail for ${nid}`);
     return { url: r.url, label: 'SITEAL (IIEP-UNESCO)', accessed: r.fetchedAt ?? details.fetchedAt };
-  }
-
-  // A row is held when it lacks either URL; a URL that is present must pass.
-  function missingFor(row) {
-    const missing = [];
-    if (!row.yearUrl) missing.push('yearUrl');
-    else if (!passing(row.yearUrl).some((s) => s.includes(String(row.yearStart)))) {
-      throw new Error(`${row.name}: yearUrl has no passing check that contains ${row.yearStart}`);
-    }
-    if (!row.statusUrl) missing.push('statusUrl');
-    else if (passing(row.statusUrl).length === 0) throw new Error(`${row.name}: statusUrl has no passing check`);
-    return missing;
   }
 
   function build(row) {
@@ -97,10 +126,13 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   }
 
   const held = [];
+  const gateErrors = [];
   function emit(rows) {
     const out = [];
     for (const row of rows) {
-      const missing = missingFor(row);
+      const { missing, errors } = gateRow(row, log);
+      gateErrors.push(...errors);
+      if (errors.length) continue;
       if (missing.length) held.push({ ...(row.nid ? { nid: row.nid } : { id: idFor(row) }), name: row.name, missing, note: row.note ?? '' });
       else out.push(build(row));
     }
@@ -109,6 +141,7 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
 
   const entries = emit(kept).sort((a, b) => a.provenance.siteal - b.provenance.siteal);
   const gapEntries = emit(gaps).sort((a, b) => a.yearStart - b.yearStart || a.id.localeCompare(b.id));
+  if (gateErrors.length) throw new Error(`${gateErrors.length} source gate error(s):\n  ${gateErrors.join('\n  ')}`);
   held.sort((a, b) => (a.nid ?? Infinity) - (b.nid ?? Infinity) || (a.id ?? '').localeCompare(b.id ?? ''));
 
   const keptByNid = new Map(kept.map((row) => [row.nid, row]));
