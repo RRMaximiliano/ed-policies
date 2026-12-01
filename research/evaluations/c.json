@@ -84,7 +84,7 @@
       ],
       "proposedEvidence": "emerging",
       "reason": "One propensity-score matching study estimates outcomes for recipients of the school meals program governed by Law 622, with identification depending on observed covariates.",
-      "note": "Estimates receipt of the meals governed by the law, rather than the effect of the law’s local procurement rules. The comparison uses pre-pandemic surveys.",
+      "note": "The study estimates the effect of receiving meals governed by Law 622 using pre-pandemic surveys. The estimates concern meal receipt.",
       "searched": [
         "Web search | Bolivia (\"Ley 622\" OR \"Alimentación Complementaria Escolar\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
         "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, minedu.gob.bo, udape.gob.bo, iisec.ucb.edu.bo) | Bolivia (\"Ley 622\" OR \"Alimentación Complementaria Escolar\") (impact OR effects OR evaluación OR resultados)",
@@ -220,6 +220,271 @@
         "Web search | Bolivia \"Bachillerato Técnico Humanístico\" evaluación titulados inserción laboral efectos graduados"
       ],
       "note": "The La Paz study by García Condori (2026) measures assessment practices and math performance within the BTH track. Its exposure is neither the 2023 regulation nor BTH participation."
+    },
+    {
+      "id": "bolivia-sistema-plurinacional-de-formacion-de-maestros-2009",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Bolivia (\"Sistema Plurinacional de Formación de Maestros\" OR \"Escuelas Superiores de Formación de Maestros\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, minedu.gob.bo, udape.gob.bo, iisec.ucb.edu.bo) | Bolivia (\"Sistema Plurinacional de Formación de Maestros\" OR \"Escuelas Superiores de Formación de Maestros\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Bolivia (\"Sistema Plurinacional de Formación de Maestros\" OR \"Plurinational Teacher Training System\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "bolivia-universidades-indigenas-bolivianas-comunitarias-2008",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Bolivia (\"Universidades Indígenas Bolivianas\" OR \"UNIBOL\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, minedu.gob.bo, udape.gob.bo, iisec.ucb.edu.bo) | Bolivia (\"Universidades Indígenas Bolivianas\" OR \"UNIBOL\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Bolivia (\"Universidades Indígenas Bolivianas\" OR \"Indigenous Community Intercultural Productive Universities\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Bolivia \"UNIBOL\" impacto egresados inserción laboral encuesta resultados universidades indígenas"
+      ],
+      "note": "Mandepora Chundary (2024) examines intercultural practice at UNIBOL Guaraní, with institutional processes as its focus."
+    },
+    {
+      "id": "colombia-colombia-programa-2023",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Colombia Programa\" OR \"British Council\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Colombia Programa\" OR \"British Council\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia \"British Council\" (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-computadores-para-educar-1999",
+      "verdict": "FOUND",
+      "studies": [
+        {
+          "authors": [
+            "Felipe Barrera-Osorio",
+            "Leigh L. Linden"
+          ],
+          "year": 2009,
+          "title": "The Use and Misuse of Computers in Education: Evidence from a Randomized Experiment in Colombia",
+          "journal": "World Bank Policy Research Working Paper 4836",
+          "url": "https://documents1.worldbank.org/curated/en/346301468022433230/pdf/wps4836.pdf",
+          "methodology": "rct",
+          "sampleSize": 5201,
+          "keyFinding": "A two-year randomized evaluation in 97 Colombian public schools with 5,201 children found little effect on test scores and other student outcomes.",
+          "evidenceQuote": "Overall, the program seems to have had little effect on students’ test scores and other outcomes."
+        },
+        {
+          "authors": [
+            "Catherine Rodríguez Orgales",
+            "Fabio Sánchez Torres",
+            "Juliana Márquez Zúñiga"
+          ],
+          "year": 2011,
+          "title": "Impacto del Programa Computadores para Educar en la deserción estudiantil, el logro escolar y el ingreso a la educación superior",
+          "journal": "Documentos CEDE, Universidad de los Andes",
+          "url": "https://ideas.repec.org/p/col/000089/008744.html",
+          "methodology": "instrumental-variables",
+          "keyFinding": "Among students in Colombian public schools, program exposure reduced dropout, increased Saber 11 scores and increased higher education entry, with larger estimates for longer exposure.",
+          "evidenceQuote": "aumenta la probabilidad de ingresar a la educación superior."
+        }
+      ],
+      "proposedEvidence": "moderate",
+      "reason": "A randomized trial supports the rating, and a separate administrative-data study finds gains over a wider set of outcomes.",
+      "searched": [
+        "Web search | Colombia (\"Computadores para Educar\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Computadores para Educar\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Computadores para Educar\" OR \"Computers for Education\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Computadores para Educar Barrera Linden experiment computers education Colombia World Bank RCT Fedesarrollo impacto 2018"
+      ]
+    },
+    {
+      "id": "colombia-decreto-1075-de-2015-2015",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 1075 de 2015\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 1075 de 2015\") (impact OR effects OR evaluación OR resultados)"
+      ],
+      "note": "Short search for outcomes of the instrument or strategy as a whole."
+    },
+    {
+      "id": "colombia-decreto-1290-de-2009-2009",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 1290\" OR \"Sistema Institucional de Evaluación\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 1290\" OR \"Sistema Institucional de Evaluación\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 1290\" OR \"Student assessment and promotion decree\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-1330-de-2019-2019",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 1330 de 2019\" OR \"registro calificado\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 1330 de 2019\" OR \"registro calificado\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 1330 de 2019\" OR \"Qualified registration conditions decree\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-1411-de-2022-2022",
+      "verdict": "RELATED_DOCUMENTED",
+      "relatedId": "colombia-de-cero-a-siempre",
+      "note": "Decree regulates early education under the documented Law 1804 policy."
+    },
+    {
+      "id": "colombia-decreto-1421-de-2017-2017",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 1421\" OR \"ajustes razonables\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 1421\" OR \"ajustes razonables\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 1421\" OR \"Inclusive education decree for students with disabilities\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Colombia \"Decreto 1421\" evaluación resultados inclusión matrícula estudiantes discapacidad cambios evidencia"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-2247-de-1997-1997",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 2247 de 1997\" OR \"preescolar\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 2247 de 1997\" OR \"preescolar\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 2247 de 1997\" OR \"Preschool education decree\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-2277-de-1979-1979",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 2277\" OR \"estatuto docente\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 2277\" OR \"estatuto docente\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia \"estatuto docente\" (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Colombia Decreto 2277 1278 teacher hiring reform public teachers student achievement old statute difference quasi effects"
+      ],
+      "note": "Brutti and Sánchez Torres (2017) use teachers under the old statute as a comparison group for the 2002 reform."
+    },
+    {
+      "id": "colombia-decreto-2383-de-2015-2015",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 2383 de 2015\" OR \"sistema de responsabilidad penal adolescentes\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 2383 de 2015\" OR \"sistema de responsabilidad penal adolescentes\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 2383 de 2015\" OR \"Education in the juvenile criminal justice system\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-2586-de-1950-1950",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 2586 de 1950\" OR \"ICETEX\" OR \"crédito exterior\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 2586 de 1950\" OR \"ICETEX\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 2586 de 1950\" OR \"ICETEX creation decree\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | ICETEX 1950 study abroad credit evaluación impacto crédito exterior estudiantes Colombia resultados"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-804-de-1995-1995",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Decreto 804 de 1995\" OR \"etnoeducación\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 804 de 1995\" OR \"etnoeducación\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 804 de 1995\" OR \"Ethnic education decree\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-decreto-ley-1278-de-2002-2002",
+      "verdict": "FOUND",
+      "studies": [
+        {
+          "authors": [
+            "Zelda Brutti",
+            "Fabio Sánchez Torres"
+          ],
+          "year": 2017,
+          "title": "Does Better Teacher Selection Lead to Better Students? Evidence from a Large Scale Reform in Colombia",
+          "journal": "Documentos CEDE 2017-11",
+          "url": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/8694/dcede2017-11.pdf?sequence=1",
+          "methodology": "quasi-experimental",
+          "keyFinding": "Across Colombian public high schools, a larger share of teachers subject to the 2002 regulation modestly increased student test performance, with weaker evidence for temporary hires.",
+          "evidenceQuote": "We pin down a positive and significant, although not very large, effect of New Regulation teachers on student performance."
+        }
+      ],
+      "proposedEvidence": "emerging",
+      "reason": "One school-year-subject analysis estimates the effect of exposure to teachers screened under the 2002 statute.",
+      "searched": [
+        "Web search | Colombia (\"Decreto 1278\" OR \"Nuevo Estatuto Docente\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Decreto 1278\" OR \"Nuevo Estatuto Docente\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Decreto 1278\" OR \"Teacher Professionalization Statute\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Colombia \"Decreto 1278\" impacto calidad estudiantes rendimiento estatuto docente 2002 teacher quality Colombia student achievement"
+      ]
+    },
+    {
+      "id": "colombia-ley-1002-de-2005-2005",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Ley 1002 de 2005\" OR \"ICETEX\" OR \"crédito educativo\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Ley 1002 de 2005\" OR \"ICETEX\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Ley 1002 de 2005\" OR \"ICETEX transformation law\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | ICETEX Ley 1002 2005 efectos impacto crédito educativo ACCES enrollment Melguizo Sanchez Velasco"
+      ],
+      "note": "The principal candidate measures access under the ACCES credit program, which began in 2002, before the financial restructuring in Law 1002."
+    },
+    {
+      "id": "colombia-ley-1064-de-2006-2006",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Ley 1064\" OR \"educación para el trabajo\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Ley 1064\" OR \"educación para el trabajo\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Ley 1064\" OR \"Education for Work and Human Development Law\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-ley-115-de-1994-1994",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Ley 115 de 1994\" OR \"General Education Law\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Ley 115 de 1994\" OR \"General Education Law\") (impact OR effects OR evaluación OR resultados)"
+      ],
+      "note": "Short search for outcomes of the instrument or strategy as a whole."
+    },
+    {
+      "id": "colombia-ley-1188-de-2008-2008",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia (\"Ley 1188 de 2008\" OR \"registro calificado\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Ley 1188 de 2008\" OR \"registro calificado\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Ley 1188 de 2008\" OR \"Qualified Registration Law\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)"
+      ],
+      "note": "Screened for outcome studies of the named intervention."
+    },
+    {
+      "id": "colombia-ley-119-de-1994-1994",
+      "verdict": "FOUND",
+      "studies": [
+        {
+          "authors": [
+            "Departamento Nacional de Planeación"
+          ],
+          "year": 2023,
+          "title": "Evaluación de impacto de la Formación Profesional Integral (FPI) ofertada por el SENA",
+          "journal": "Departamento Nacional de Planeación and UT Economía Urbana–SEI, informe de resultados",
+          "url": "https://www.camara.gov.co/wp-content/uploads/2025/10/control_politico/Publicaci%C3%B3n/6745/respuesta_dnp_anexo_3_evaluacion_de_impacto_de_la_formacion_profesi-0dee6739.pdf",
+          "methodology": "difference-in-differences",
+          "keyFinding": "The Colombian evaluation reports increased earnings among SENA training beneficiaries, alongside lower continuation to university studies.",
+          "evidenceQuote": "la participación en el programa permite un aumento del ingreso por parte de los beneficiarios."
+        }
+      ],
+      "proposedEvidence": "emerging",
+      "reason": "One national evaluation combines administrative-data difference-in-differences estimates with matched survey comparisons for SENA’s vocational training mandate.",
+      "note": "The study evaluates training delivered under SENA’s statutory mandate. Its estimates concern participation in training.",
+      "searched": [
+        "Web search | Colombia (\"Ley 119 de 1994\" OR \"SENA formación profesional\" OR \"Jóvenes en Acción SENA\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia (\"Ley 119 de 1994\" OR \"SENA formación profesional\") (impact OR effects OR evaluación OR resultados)",
+        "Web search | Colombia (\"Ley 119 de 1994\" OR \"SENA restructuring law\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
+        "Web search | Colombia Colombia SENA vocational training impact evaluation Formación Profesional Integral DNP resultados estimación outcomes"
+      ]
     }
   ]
 }
