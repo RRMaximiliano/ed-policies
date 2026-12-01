@@ -186,6 +186,23 @@ figure is indicative, not an estimate):
 - Missing, no official source confirmed (1): ENLACE national test.
 - Out of scope: Prepa Sí (Mexico City, subnational).
 
+## Checks behind the published entries
+
+Every country went through the same four checks before its entries were merged:
+
+1. A Claude agent checked a seeded sample of 15 entries against their sources
+   (`checks/<country>.json`). A country with 4 or more wrong entries got a full check
+   and fix of every entry (`checks/<country>-full.json`): Chile, Bolivia and Ecuador.
+2. A GPT agent checked every entry for whether the policy is real and its sources load
+   and are about it (`realness/<country>.json`). All 748 checked entries were real.
+3. A port step moved each country onto the hardened scripts and applied every finding,
+   one row per finding (`checks/<country>-port.json`).
+4. A GPT summary pass read each one-sentence summary against the source's operative
+   text (`summary-pass/<country>.json`); `scripts/siteal/apply-summaries.mjs` applied
+   the corrections.
+
+`decision-log.tsv` records each decision, its reason and its evidence, in order.
+
 ## Terms of use
 
 I could not find terms of use or a license for SITEAL's data. The site's footer has a
