@@ -220,7 +220,7 @@ const G = [
     active: true,
     types: ["governance", "access"],
     pops: ["all"],
-    summary: "Sets education priorities covering school governance, learning outcomes, learner support, vocational training and digital delivery.",
+    summary: "Sets eight goals, including amending the Education Act, staff development, equity in quality education, curriculum reform, reviving vocational training, digital transformation and student success.",
     yearUrl: "https://storage.moe.gov.tt/wpdevelopment/2023/09/Education-Policy-2023-2027.pdf",
     yearExpect: ["Education Policy 2023-2027", "supersedes the Education Policy Paper 2017-2022"],
     statusUrl: "https://storage.moe.gov.tt/wpdevelopment/2023/09/Education-Policy-2023-2027.pdf",
