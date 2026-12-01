@@ -1,0 +1,172 @@
+[
+  {
+    "id": "nicaragua-sistema-nacional-de-evaluacion-para-el-2022",
+    "source": "sample",
+    "field": "name",
+    "from": "National Learning Assessment System (2022)",
+    "to": "National System of Assessment for Learning",
+    "evidenceUrl": "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf",
+    "applied": true,
+    "why": "Also in the lead notes. Section 1.8 of the MINED chapter describes a formative approach, not large-scale testing."
+  },
+  {
+    "id": "nicaragua-plan-de-educacion-2020-2020",
+    "source": "sample",
+    "field": "yearEnd",
+    "from": 2020,
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/bdnp/2948/plan-educacion-2020",
+    "applied": false,
+    "why": "The plan title states its one-year term (the 2020 school cycle), so under the lead's titled-term rule it counts as ended in 2020, citing itself. No 2021 successor, repeal or extension was found; SITEAL's Año de baja 2021 is a hint only. The note now says so."
+  },
+  {
+    "id": "nicaragua-proyecto-de-apoyo-a-la-estrategia-del-sector-2013",
+    "source": "gpt",
+    "field": "_note",
+    "from": "World Bank P133557 (Global Partnership for Education grant): closed 15/11/2017.",
+    "to": "World Bank P133557: approved 19/04/2013, closed 15/11/2017. The project had a Global Partnership for Education grant and a European Union grant; Acuerdo Presidencial 201-2013 authorized the EU grant, TF015143-NI.",
+    "evidenceUrl": "https://documents1.worldbank.org/curated/en/757171553265438107/pdf/Nicaragua-Education-Sector-Strategy-Support.pdf",
+    "applied": true,
+    "why": "Also in the lead notes. The IEG ICR review names the EU Trust Fund TF015143 and a separate GPE grant."
+  },
+  {
+    "id": "nicaragua-proyecto-de-apoyo-a-la-estrategia-del-sector-2013",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": "Grant TF015143-NI, Acuerdo Presidencial 201-2013",
+    "to": "World Bank P133557; EU grant TF015143-NI, Acuerdo Presidencial 201-2013",
+    "evidenceUrl": "https://documents1.worldbank.org/curated/en/757171553265438107/pdf/Nicaragua-Education-Sector-Strategy-Support.pdf",
+    "applied": true,
+    "why": "The entry is the project, which had two grants; the reference now names the project and says which grant the acuerdo covers."
+  },
+  {
+    "id": "nicaragua-proyecto-de-apoyo-a-la-estrategia-del-sector-2013",
+    "source": "lead-rule",
+    "field": "_yearUrl",
+    "from": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/28c672e2ef52afdb06257bf0006f3650?OpenDocument",
+    "to": "https://documents1.worldbank.org/curated/en/757171553265438107/pdf/Nicaragua-Education-Sector-Strategy-Support.pdf",
+    "evidenceUrl": "https://documents1.worldbank.org/curated/en/757171553265438107/pdf/Nicaragua-Education-Sector-Strategy-Support.pdf",
+    "applied": true,
+    "why": "Fund projects take the approval date: approved 19/04/2013. yearStart stays 2013; the acuerdo page stays in sources."
+  },
+  {
+    "id": "nicaragua-plan-estrategico-de-educacion-2011-2015-2011",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_de_educacion_2011-2015.pdf",
+    "to": "https://www.unicef.org/nicaragua/informes/plan-de-educaci%C3%B3n-2017-2021",
+    "evidenceUrl": "https://www.unicef.org/nicaragua/informes/plan-de-educaci%C3%B3n-2017-2021",
+    "applied": true,
+    "why": "Lead note: cite the successor plan, Plan de Educación 2017-2021. yearEnd stays 2015, the end of its titled term."
+  },
+  {
+    "id": "nicaragua-plan-de-educacion-2017-2021-2017",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://www.unicef.org/nicaragua/informes/plan-de-educaci%C3%B3n-2017-2021",
+    "to": "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf",
+    "evidenceUrl": "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf",
+    "applied": true,
+    "why": "Lead note: cite the successor, Plan Nacional de Educación 2022-2026, named in the MINED chapter of the 2026-2029 budget framework."
+  },
+  {
+    "id": "nicaragua-plan-estrategico-de-la-educacion-superior-2012-2012",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_de_educacion_superior_2012-2021_0.pdf",
+    "to": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_nacional_eu_2023-2026_nicaragua.pdf",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_nacional_eu_2023-2026_nicaragua.pdf",
+    "applied": true,
+    "why": "Lead note: cite the successor, Marco Estratégico de la Educación Superior 2022-2030, which the PLAN-EU 2023-2026 PDF names."
+  },
+  {
+    "id": "nicaragua-plan-de-educacion-2017-2021-2017",
+    "source": "lead-rule",
+    "field": "successor gap",
+    "from": null,
+    "to": "nicaragua-plan-de-educacion-2022-2026-2022",
+    "evidenceUrl": "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf",
+    "applied": true,
+    "why": "Lead note: gap row for the Plan Nacional de Educación 2022-2026. Year: first year of its term (no approving instrument found). Status: active, the 2026 budget framework reports MINED working under it. nameLocal uses Plan de Educación 2022-2026, the form the MINED chapter uses twice."
+  },
+  {
+    "id": "nicaragua-marco-estrategico-de-la-educacion-superior-2022-2022",
+    "source": "lead-rule",
+    "field": "successor gap",
+    "from": null,
+    "to": "held",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_nacional_eu_2023-2026_nicaragua.pdf",
+    "applied": true,
+    "why": "Lead note: gap row for the Marco Estratégico 2022-2030. Year 2022 from the PLAN-EU bibliography (CNU 2022). No current status source: Ley 1252 dissolved the CNU in June 2025, and no later document cites the framework, so the row is held."
+  },
+  {
+    "id": "nicaragua-ley-de-autonomia-de-las-instituciones-de-1990",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "... a presidential Technical Secretariat that appoints their authorities, accredits them and approves programs.",
+    "to": "... a presidential Technical Secretariat that appoints state university authorities, accredits institutions and approves programs.",
+    "evidenceUrl": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/14875c4a8fe7d9e206258ca4006ab5fb?OpenDocument",
+    "applied": true,
+    "why": "Summary rule: never say more than the source. Article 59.6 of the text as reformed covers state, community and intercultural universities only."
+  },
+  {
+    "id": "nicaragua-ley-de-reformas-a-la-ley-n-89-ley-de-autonomia-2025",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "... a presidential Technical Secretariat that appoints university authorities, accredits institutions and approves programs.",
+    "to": "... a presidential Technical Secretariat that appoints state university authorities, accredits institutions and approves programs.",
+    "evidenceUrl": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/14875c4a8fe7d9e206258ca4006ab5fb?OpenDocument",
+    "applied": true,
+    "why": "Same article 59.6 scope."
+  },
+  {
+    "id": "nicaragua-ley-reguladora-del-instituto-nacional-2021",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Makes INATEC the sole governing body for technical education and vocational training, funds it with a 2% employer payroll contribution and folds INTECNA into it.",
+    "to": "Makes INATEC, under the Presidency since a 2022 reform, the sole governing body for technical education and vocational training, funds it with a 2% employer payroll contribution and folds INTECNA into it.",
+    "evidenceUrl": "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/389ad6f8212e8771062587e5006c64b9?OpenDocument",
+    "applied": true,
+    "why": "Summary rule: cover the current scope. Ley 1131 (2022) amends articles 1 and 2 and places INATEC under the sectoral rectorship of the Presidency."
+  },
+  {
+    "id": "nicaragua-educacion-secundaria-a-distancia-en-el-campo-2014",
+    "source": "full",
+    "field": "_note",
+    "from": "... reports 360 such schools in 2024.",
+    "to": "... reports that the vocational program reached 360 Secundaria a Distancia en el Campo schools in 2024.",
+    "evidenceUrl": "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf",
+    "applied": true,
+    "why": "The budget framework sentence counts schools reached by the Vocación Productiva program, not all distance secondary schools. The row stays held for its year."
+  },
+  {
+    "id": "siteal-3970",
+    "source": "lead-rule",
+    "field": "gap row",
+    "from": null,
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/tecnacional_modelo_nacional_de_educacion_tecnica_y_formacion_profesional.pdf",
+    "applied": false,
+    "why": "The record is INATEC's Modelo Nacional de Educación Técnica y Formación Profesional Basado en Competencias (2020, EU TECNICA program). It is the referent for planning and designing the TVET curriculum, a curriculum framework, which the contract excludes. INATEC itself is covered by the 1991, 1994 and 2021 rows."
+  },
+  {
+    "id": "nicaragua-ley-de-creacion-del-consejo-nacional-de-la-1980",
+    "source": "gpt",
+    "field": "instrument.reference",
+    "from": "Ley 325, La Gaceta 04/03/1980",
+    "to": "Ley 325, La Gaceta 04/03/1980",
+    "evidenceUrl": "https://sajurin.enriquebolanos.org/docs/G-1980-03-04.pdf#page=1",
+    "applied": false,
+    "why": "GPT verdict REAL_SOURCED; its note says La Gaceta prints Decreto No. 325. Kept the citation the Asamblea Nacional database uses, the official source the row cites."
+  },
+  {
+    "id": "nicaragua-ley-de-creacion-del-consejo-nacional-de-1987",
+    "source": "gpt",
+    "field": "instrument.reference",
+    "from": "Ley 255, La Gaceta 06/04/1987",
+    "to": "Ley 255, La Gaceta 06/04/1987",
+    "evidenceUrl": "https://sajurin.enriquebolanos.org/docs/G-1987-04-06.pdf#page=1",
+    "applied": false,
+    "why": "Same as Ley 325: GPT notes La Gaceta prints Decreto 255; the Asamblea database citation is kept."
+  }
+]
