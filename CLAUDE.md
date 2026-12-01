@@ -40,8 +40,9 @@ with no research is a first-class entry, never second-class.
 - **Shared UI**: `src/components/policy/PolicyRecord.tsx` renders a full policy record
   (used by both the dialog and the static page). `PolicyIndexList.tsx` renders catalog
   rows on static pages (country, topic, related policies). `layout/ReadingSection.tsx`
-  is the heading-left, text-right section for About and Contribute. Evidence badge
-  styling and `evidencePhrase` live only in `src/lib/evidence.ts`; `formatYears`,
+  is the heading-left, text-right section for About and Contribute. Evidence meter
+  styling (`EVIDENCE_METER`) and `evidencePhrase` live only in `src/lib/evidence.ts`,
+  drawn by `components/policy/EvidenceMeter.tsx`; `formatYears`,
   `formatPlace` and `studyCount` live in `src/lib/format.ts`.
 
 ## Hard conventions
@@ -63,12 +64,14 @@ with no research is a first-class entry, never second-class.
     selected rows, and focus rings.
   - Type: Piazzolla (`font-display`, weight 400-500, never bold) for headings and
     policy names; Archivo for text and UI; IBM Plex Mono through the `meta` utility
-    for facts (country, years, status, evidence, counts, column headers, filter
-    labels), never for sentences. All three load with `next/font` in `layout.tsx`.
+    for facts (country, years, status, counts, column headers, filter labels), never
+    for sentences. All three load with `next/font` in `layout.tsx`.
   - Shape: content sits on the paper. Hairline rules separate rows and sections; no
     boxed regions, no cards in cards, no shadows except dialog, sheet, popover and
-    the compare tray. Square corners. Evidence levels are mono colored text (see
-    `src/lib/evidence.ts`), never chips. No eyebrow labels, stat tiles, decorative
+    the compare tray. Square corners. An evidence level is a four-segment meter
+    (low, emerging, moderate, high) filled up to the level in its color, next to
+    the label in sentence case Archivo; `none` is four empty outlines and
+    `not-reviewed` four baseline ticks (`src/lib/evidence.ts`). Never chips. No eyebrow labels, stat tiles, decorative
     icons on bullets, or side-bar callouts.
   - Copy: sentence case, plain verbs, "and" instead of "&" in prose, no em or en
     dashes (use hyphens or periods). "Policy" and "evaluation study" are the names.

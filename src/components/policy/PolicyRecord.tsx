@@ -6,14 +6,13 @@ import {
   COUNTRY_LABELS,
   POLICY_TYPE_LABELS,
   AFFECTED_POPULATION_LABELS,
-  EVIDENCE_QUALITY_LABELS,
   EVIDENCE_QUALITY_DESCRIPTIONS,
   IMPLEMENTATION_STATUS_LABELS,
   INSTRUMENT_TYPE_LABELS,
   STUDY_METHODOLOGY_LABELS,
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EVIDENCE_BADGE_CLASSES, evidencePhrase } from '@/lib/evidence';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatYears } from '@/lib/format';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -70,9 +69,7 @@ export function PolicyRecord({
     <div className="break-words">
       <header>
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
-          <span className={EVIDENCE_BADGE_CLASSES[policy.evidenceQuality]}>
-            {evidencePhrase(policy.evidenceQuality)}
-          </span>
+          <EvidenceMeter quality={policy.evidenceQuality} phrase />
           <span aria-hidden>·</span>
           <span>{IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}</span>
           {policy.isActive && (
@@ -177,9 +174,7 @@ function DocumentedBody({
         title="Evidence and impact"
         as={as}
         aside={
-          <span className={`meta ${EVIDENCE_BADGE_CLASSES[policy.evidenceQuality]}`}>
-            {EVIDENCE_QUALITY_LABELS[policy.evidenceQuality]}
-          </span>
+          <EvidenceMeter quality={policy.evidenceQuality} />
         }
       >
         <p className="max-w-[65ch] text-sm text-muted-foreground">

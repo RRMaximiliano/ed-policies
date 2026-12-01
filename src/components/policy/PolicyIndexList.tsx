@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { COUNTRY_LABELS, IMPLEMENTATION_STATUS_LABELS, Policy } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace, formatYears } from '@/lib/format';
 
 // Catalog rows for static pages (country, topic, related policies): name and
@@ -49,7 +49,7 @@ export function PolicyIndexList({
               )}
               <span>{formatYears(policy)}</span>
               <span>{IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}</span>
-              <EvidenceBadge quality={policy.evidenceQuality} />
+              <EvidenceMeter quality={policy.evidenceQuality} />
             </p>
           </Link>
         </li>

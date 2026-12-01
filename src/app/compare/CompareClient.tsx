@@ -14,7 +14,7 @@ import {
   Policy,
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { allPolicies } from '@/data/catalog';
 import { BackLink } from '@/components/layout/IndexHeader';
 import { formatPlace, formatYears } from '@/lib/format';
@@ -281,7 +281,7 @@ function whenDocumented(policy: Policy, render: (policy: DocumentedPolicy) => Re
 function EvidenceBlock({ policy }: { policy: Policy }) {
   return (
     <div className="space-y-2">
-      <EvidenceBadge quality={policy.evidenceQuality} />
+      <EvidenceMeter quality={policy.evidenceQuality} />
       <p className="text-muted-foreground">{EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}</p>
     </div>
   );

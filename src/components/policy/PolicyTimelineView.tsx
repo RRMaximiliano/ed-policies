@@ -2,7 +2,7 @@
 
 import { useMemo } from 'react';
 import { COUNTRY_LABELS, Policy } from '@/types/policy';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace } from '@/lib/format';
 
 // Chronological view grouped by decade. Reads as a history of reform waves:
@@ -60,7 +60,7 @@ export function PolicyTimelineView({
                     <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">
                       <span>{formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}</span>
                       <span aria-hidden>·</span>
-                      <EvidenceBadge quality={policy.evidenceQuality} />
+                      <EvidenceMeter quality={policy.evidenceQuality} />
                     </span>
                   </span>
                 </button>

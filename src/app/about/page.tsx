@@ -7,7 +7,7 @@ import {
   PolicyType,
 } from '@/types/policy';
 import { ArrowUpRight } from 'lucide-react';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
 import { allPolicies } from '@/data/catalog';
 const countryCount = new Set(allPolicies.map((policy) => policy.country)).size;
@@ -104,7 +104,7 @@ export default function AboutPage() {
                 className="grid gap-x-6 gap-y-1 border-b border-border py-3 sm:grid-cols-[10rem_1fr]"
               >
                 <dt className="pt-0.5">
-                  <EvidenceBadge quality={quality} />
+                  <EvidenceMeter quality={quality} />
                 </dt>
                 <dd className="text-sm text-muted-foreground">
                   {EVIDENCE_QUALITY_DESCRIPTIONS[quality]}

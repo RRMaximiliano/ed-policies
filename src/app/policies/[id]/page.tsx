@@ -11,7 +11,7 @@ import {
   Policy,
 } from '@/types/policy';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
 import { formatPlace, formatYears, studyCount } from '@/lib/format';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
@@ -178,7 +178,7 @@ export default async function PolicyPage({
               />
               <FactRow
                 label="Evidence"
-                value={<EvidenceBadge quality={policy.evidenceQuality} />}
+                value={<EvidenceMeter quality={policy.evidenceQuality} />}
               />
               {studies !== null && <FactRow label="Studies" value={String(studies)} />}
             </dl>

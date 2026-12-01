@@ -34,7 +34,7 @@
   --color-evidence-moderate: var(--evidence-moderate);
   --color-evidence-emerging: var(--evidence-emerging);
   --color-evidence-low: var(--evidence-low);
-  --color-evidence-none: var(--evidence-none);
+  --color-meter-empty: var(--meter-empty);
   --color-map-1: var(--map-1);
   --color-map-2: var(--map-2);
   --color-map-3: var(--map-3);
@@ -72,12 +72,13 @@
   --input: #d4d4d8;
   --ring: #1e43c8;
 
-  /* Evidence labels are colored text only (src/lib/evidence.ts) */
+  /* Evidence meter fills and the empty segment outline (src/lib/evidence.ts).
+     The outline keeps 3.7:1 against paper. */
   --evidence-high: #166534;
   --evidence-moderate: #1e40af;
   --evidence-emerging: #854d0e;
   --evidence-low: #9a3412;
-  --evidence-none: #52525b;
+  --meter-empty: color-mix(in oklab, var(--muted-foreground) 70%, var(--background));
 
   /* Country map: five steps from light cobalt to cobalt, mixed from the
      tokens above (src/components/layout/CountryMap.tsx). The light end keeps

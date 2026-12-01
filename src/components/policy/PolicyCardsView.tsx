@@ -2,7 +2,7 @@
 
 import { COUNTRY_LABELS, Policy } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace, formatYears } from '@/lib/format';
 
 // Archive grid: a hairline above each item, the name, two lines of summary,
@@ -37,7 +37,7 @@ export function PolicyCardsView({
               <span aria-hidden>·</span>
               <span>{formatYears(policy)}</span>
               <span aria-hidden>·</span>
-              <EvidenceBadge quality={policy.evidenceQuality} />
+              <EvidenceMeter quality={policy.evidenceQuality} />
             </span>
           </button>
         </li>

@@ -10,7 +10,7 @@ import {
   PolicySortState,
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace, formatYears, studyCount, studyCountLabel } from '@/lib/format';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 
@@ -131,7 +131,7 @@ export function PolicyResultsTable({
                   {formatYears(policy)}
                 </td>
                 <td className="px-3 py-4">
-                  <EvidenceBadge quality={policy.evidenceQuality} />
+                  <EvidenceMeter quality={policy.evidenceQuality} />
                 </td>
                 <td className="meta px-3 py-4 text-foreground">{studyCount(policy) ?? '-'}</td>
                 <td className="px-3 py-4 text-sm text-muted-foreground">
@@ -183,7 +183,7 @@ export function PolicyResultsTable({
                   <span aria-hidden>·</span>
                   <span>{formatYears(policy)}</span>
                   <span aria-hidden>·</span>
-                  <EvidenceBadge quality={policy.evidenceQuality} />
+                  <EvidenceMeter quality={policy.evidenceQuality} />
                   {studies !== null && (
                     <>
                       <span aria-hidden>·</span>
