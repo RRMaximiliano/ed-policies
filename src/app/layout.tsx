@@ -3,6 +3,7 @@ import { Archivo, IBM_Plex_Mono, Piazzolla } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
+import { Analytics } from '@/components/layout/Analytics';
 import { SITE_NAME, SITE_ORIGIN, SITE_URL } from '@/lib/site';
 
 // Piazzolla (Huerta Tipografica, Argentina) for names and headings, Archivo
@@ -94,6 +95,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
