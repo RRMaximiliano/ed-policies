@@ -5,7 +5,9 @@
 //
 // Shapes come from Natural Earth 110m via world-atlas. Rerun after adding a
 // country to the Country type in src/types/policy.ts; the script fails if a
-// catalog country has no ISO code below.
+// catalog country has no ISO code below. A country too small to have a 110m
+// polygon (Barbados) is drawn as a circle at its centroid, listed in MARKERS,
+// so the map component treats it like any other shape.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -21,6 +23,9 @@ const outFile = new URL('src/data/lac-map.json', root);
 // ISO 3166-1 numeric codes, as world-atlas keys its features.
 const ISO_BY_SLUG = {
   argentina: '032',
+  bahamas: '044',
+  barbados: '052',
+  belize: '084',
   bolivia: '068',
   brazil: '076',
   chile: '152',
@@ -31,6 +36,7 @@ const ISO_BY_SLUG = {
   ecuador: '218',
   'el-salvador': '222',
   guatemala: '320',
+  guyana: '328',
   haiti: '332',
   honduras: '340',
   jamaica: '388',
@@ -39,13 +45,24 @@ const ISO_BY_SLUG = {
   panama: '591',
   paraguay: '600',
   peru: '604',
+  suriname: '740',
+  'trinidad-and-tobago': '780',
   uruguay: '858',
   venezuela: '862',
 };
 
-// Neighbors drawn as unlabeled context: the United States, Belize, the
-// Guianas (French Guiana is a France polygon), and the islands in between.
-const CONTEXT_ISO = ['840', '084', '328', '740', '250', '044', '630', '780', '238'];
+// Centroids, as [longitude, latitude], of catalog countries with no 110m
+// polygon in world-atlas.
+const MARKERS = {
+  barbados: [-59.56, 13.18],
+};
+
+// Marker radius in viewBox units, about the size of Trinidad at this scale.
+const MARKER_RADIUS = 2.5;
+
+// Neighbors drawn as unlabeled context: the United States, French Guiana (a
+// France polygon), Puerto Rico and the Falkland Islands.
+const CONTEXT_ISO = ['840', '250', '630', '238'];
 
 // Only polygons inside this box count as context, which drops mainland France.
 const CONTEXT_BOX = { west: -125, east: -25, south: -60, north: 35 };
@@ -64,8 +81,21 @@ const byId = new Map(features.map((f) => [f.id, f]));
 
 const countryFeatures = catalogCountries.map((slug) => {
   const f = byId.get(ISO_BY_SLUG[slug]);
-  if (!f) throw new Error(`world-atlas has no shape for ${slug} (${ISO_BY_SLUG[slug]})`);
-  return [slug, f];
+  if (f && MARKERS[slug]) throw new Error(`${slug} has a 110m shape; remove it from MARKERS`);
+  if (f) return [slug, f];
+  if (!MARKERS[slug]) {
+    throw new Error(
+      `world-atlas has no shape for ${slug} (${ISO_BY_SLUG[slug]}). Add its centroid to MARKERS.`
+    );
+  }
+  return [
+    slug,
+    {
+      type: 'Feature',
+      id: ISO_BY_SLUG[slug],
+      geometry: { type: 'Point', coordinates: MARKERS[slug] },
+    },
+  ];
 });
 
 const contextFeatures = CONTEXT_ISO.map((id) => byId.get(id))
@@ -96,7 +126,7 @@ const path = geoPath(projection).digits(1);
 
 const countries = Object.fromEntries(
   countryFeatures
-    .map(([slug, f]) => [slug, path(f)])
+    .map(([slug, f]) => [slug, f.geometry.type === 'Point' ? circle(f) : path(f)])
     .sort(([a], [b]) => a.localeCompare(b))
 );
 const context = contextFeatures.map((f) => path(f)).filter(Boolean).join('');
@@ -108,6 +138,13 @@ writeFileSync(
 console.log(
   `Wrote ${outFile.pathname}: ${Object.keys(countries).length} countries, viewBox 0 0 ${WIDTH} ${height}`
 );
+
+// A closed circle as path data, so a marker is a path like every country.
+function circle(f) {
+  const [x, y] = projection(f.geometry.coordinates).map((n) => Math.round(n * 10) / 10);
+  const r = MARKER_RADIUS;
+  return `M${x - r},${y}a${r},${r} 0 1,0 ${2 * r},0a${r},${r} 0 1,0 ${-2 * r},0Z`;
+}
 
 function readCatalogCountries() {
   const source = readFileSync(new URL('src/types/policy.ts', root), 'utf8');

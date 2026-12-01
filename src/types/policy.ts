@@ -1,6 +1,9 @@
-// Country type - countries represented in the current policy dataset
+// Country type - countries the catalog covers. A country can have no policies yet.
 export type Country =
   | 'argentina'
+  | 'bahamas'
+  | 'barbados'
+  | 'belize'
   | 'bolivia'
   | 'brazil'
   | 'chile'
@@ -11,19 +14,25 @@ export type Country =
   | 'ecuador'
   | 'el-salvador'
   | 'guatemala'
+  | 'guyana'
   | 'haiti'
   | 'honduras'
+  | 'jamaica'
   | 'mexico'
   | 'nicaragua'
   | 'panama'
   | 'paraguay'
   | 'peru'
+  | 'suriname'
+  | 'trinidad-and-tobago'
   | 'uruguay'
-  | 'venezuela'
-  | 'jamaica';
+  | 'venezuela';
 
 export const COUNTRY_LABELS: Record<Country, string> = {
   argentina: 'Argentina',
+  bahamas: 'The Bahamas',
+  barbados: 'Barbados',
+  belize: 'Belize',
   bolivia: 'Bolivia',
   brazil: 'Brazil',
   chile: 'Chile',
@@ -34,16 +43,19 @@ export const COUNTRY_LABELS: Record<Country, string> = {
   ecuador: 'Ecuador',
   'el-salvador': 'El Salvador',
   guatemala: 'Guatemala',
+  guyana: 'Guyana',
   haiti: 'Haiti',
   honduras: 'Honduras',
+  jamaica: 'Jamaica',
   mexico: 'Mexico',
   nicaragua: 'Nicaragua',
   panama: 'Panama',
   paraguay: 'Paraguay',
   peru: 'Peru',
+  suriname: 'Suriname',
+  'trinidad-and-tobago': 'Trinidad and Tobago',
   uruguay: 'Uruguay',
   venezuela: 'Venezuela',
-  jamaica: 'Jamaica',
 };
 
 // Policy type categories
