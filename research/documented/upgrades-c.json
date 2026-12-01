@@ -1451,7 +1451,224 @@
         "keyFinding rewritten from the abstract and results section"
       ],
       "skipped": []
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993",
+        "entryType": "documented",
+        "name": "Constitutional reform making secondary school compulsory (1993)",
+        "nameLocal": "Reforma al artículo 3o constitucional de 1993",
+        "country": "mexico",
+        "instrument": {
+          "type": "law",
+          "reference": "DOF 05/03/1993"
+        },
+        "yearStart": 1993,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Makes lower secondary school compulsory along with primary and states that every person has the right to receive education.",
+        "summaryLong": "The March 1993 amendment to Article 3 of the Mexican Constitution states that every person has the right to receive education and makes lower secondary school (grades 7 to 9) compulsory along with primary, raising compulsory schooling from six to nine years. The General Education Law of July 1993 implemented the mandate and obliged states to provide basic education, including secondary. The expansion was accompanied by more schools, including telesecundaria for rural areas.\n\nThe mandate applied to children younger than 12 at the start of the 1993 school year, which creates a birth-cohort cutoff that researchers use to estimate its effects.",
+        "objectives": [
+          "Recognize every person's right to receive education",
+          "Make lower secondary school compulsory along with primary",
+          "Raise educational attainment, especially where it was lowest"
+        ],
+        "mechanisms": "The state became obliged to provide nine years of basic education and parents to send their children, and federal and state governments expanded lower secondary supply. There are no penalties for parents whose children do not attend.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Two cohort regression discontinuity studies agree that the mandate raised schooling. Using the 2020 census, de la Fuente Stevens finds the largest gains among Indigenous and rural populations, where Indigenous literacy rose by 4.5 percentage points and lower secondary completion by 3.8, with downstream gains in employment, lower fertility and more schooling for the next generation. Using employment surveys for 2009 to 2017, León-Bravo finds only a marginal rise in schooling and no effect on earnings or type of employment. A third study uses the mandate as an instrument and finds that more schooling among adult children improved their older parents' cognition. The two labor market results differ in data, period and outcome.",
+        "keyOutcomes": [
+          {
+            "metric": "Indigenous literacy",
+            "effect": "+4.5 percentage points",
+            "source": "de la Fuente Stevens 2026"
+          },
+          {
+            "metric": "Indigenous lower secondary completion",
+            "effect": "+3.8 percentage points",
+            "source": "de la Fuente Stevens 2026"
+          },
+          {
+            "metric": "Earnings and type of employment",
+            "effect": "No detectable effect in 2009 to 2017",
+            "source": "León-Bravo 2022"
+          },
+          {
+            "metric": "Older parents' cognition",
+            "effect": "Higher with each extra year of their children's schooling (instrumented by the mandate)",
+            "source": "Ma et al. 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Diego de la Fuente Stevens",
+            "year": 2026,
+            "title": "Compulsory Education, Life Trajectories, and Intergenerational Mobility: Evidence from Mexico's 1993 Schooling Reform",
+            "methodology": "regression-discontinuity",
+            "journal": "IZA Discussion Paper 18864",
+            "url": "https://docs.iza.org/dp18864.pdf",
+            "keyFinding": "Using the 2020 census and the 1981 birth-cohort cutoff, the reform raised attainment in all groups, most among Indigenous and rural populations, where Indigenous literacy rose by 4.5 percentage points and lower secondary completion by 3.8, with lower fertility and higher employment."
+          },
+          {
+            "authors": "Erendira Leon-Bravo",
+            "year": 2022,
+            "title": "Does Compulsory Schooling Impact Labour Market Outcomes? Evidence from the 1993 Educational Reform in Mexico",
+            "methodology": "regression-discontinuity",
+            "journal": "Westminster Business School Working Paper Series 2022/002",
+            "url": "https://www.westminster.ac.uk/sites/default/public-files/general-documents/does-compulsory-schooling-impact-labour-market-outcomes-working-paper.pdf",
+            "keyFinding": "A fuzzy regression discontinuity on month of birth with 2009 to 2017 employment survey data finds that the mandate marginally raised schooling but had no effect on hourly earnings or on self-employment, formal or informal work."
+          },
+          {
+            "authors": "Mingming Ma, Jenjira Yahirun, Joseph Saenz and Connor Sheehan",
+            "year": 2021,
+            "title": "Offspring Educational Attainment and Older Parents' Cognition in Mexico",
+            "methodology": "instrumental-variables",
+            "journal": "Demography",
+            "doi": "10.1215/00703370-8931725",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894606/",
+            "keyFinding": "Using the 1993 compulsory schooling change as an instrument for adult children's schooling, each extra year of offspring schooling raised older parents' overall cognition, mainly verbal learning, verbal fluency and orientation."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_124_05mar93_ima.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "attributed de la Fuente Stevens 2026 here and not to the 1993 General Education Law: the study estimates the compulsory lower secondary mandate, which this amendment enacted",
+        "keyFindings rewritten from the papers"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-2002-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-reforma-al-articulo-3o-constitucional-de-2002-2002",
+        "entryType": "documented",
+        "name": "Constitutional reform making preschool compulsory (2002)",
+        "nameLocal": "Reforma al artículo 3o constitucional de 2002",
+        "country": "mexico",
+        "instrument": {
+          "type": "law",
+          "reference": "DOF 12/11/2002"
+        },
+        "yearStart": 2002,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Makes preschool part of compulsory basic education alongside primary and lower secondary school.",
+        "summaryLong": "The November 2002 amendment to Article 3 of the Mexican Constitution made preschool part of compulsory basic education, alongside primary and lower secondary school, so that basic education became preschool, primary and secondary.",
+        "objectives": [
+          "Make preschool compulsory as part of basic education",
+          "Expand access to preschool for all children"
+        ],
+        "mechanisms": "The state became obliged to provide preschool as part of basic education, and parents to enroll their children.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One local difference-in-differences study separates the effect of the 2002 mandate from school-entry age effects. The mandate raised cognitive test scores, most among better-off households outside Prospera, the cash transfer program for the poor, but did most to improve grade progression for disadvantaged children: boys in Prospera households had the largest fall in grade failure. Boys outside Prospera gained in noncognitive skills, with no similar gains for girls. The paper is a short conference paper.",
+        "keyOutcomes": [
+          {
+            "metric": "Cognitive test scores",
+            "effect": "Increased, especially in non-Prospera households",
+            "source": "Behrman et al. 2026"
+          },
+          {
+            "metric": "Grade failure",
+            "effect": "Largest reduction for boys in Prospera households",
+            "source": "Behrman et al. 2026"
+          },
+          {
+            "metric": "Noncognitive skills",
+            "effect": "Improved for boys in non-Prospera households; no comparable gain for girls",
+            "source": "Behrman et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Jere R. Behrman, Susan W. Parker, Petra E. Todd and Weilong Zhang",
+            "year": 2026,
+            "title": "How Universal Preschool Shapes Boys' and Girls' Outcomes in Poor and Better-Off Households: Evidence from Mexico",
+            "methodology": "difference-in-differences",
+            "journal": "AEA Papers and Proceedings",
+            "doi": "10.1257/pandp.20261113",
+            "url": "https://www.repository.cam.ac.uk/items/57eae018-0d6c-4c0b-a972-095a3db9cbc4",
+            "keyFinding": "A local difference-in-differences design finds that the 2002 preschool mandate raised cognitive test scores, most in non-Prospera households, and reduced grade failure most for boys in Prospera households."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_153_12nov02_ima.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFinding rewritten from the abstract"
+      ],
+      "skipped": []
     }
   ],
-  "declined": []
+  "declined": [
+    {
+      "id": "dominican-republic-ley-que-crea-el-instituto-nacional-de-1980",
+      "why": "The only study, INFOTEP's 2025 graduate follow-up, is a cross-sectional survey of its own graduates with frequency tables (36 percent job entry, 57 percent employability) and no comparison group, so it does not estimate an effect of the training."
+    },
+    {
+      "id": "dominican-republic-programa-nacional-de-induccion-2022",
+      "why": "Neither study estimates an effect. Tavarez Santana and Herrera León 2025 is a non-experimental survey of teachers' retrospective self-ratings in one district, with tables of 51 respondents against a stated sample of 346, and it calls the program by another name. Mata de Salcedo and Román Santana 2024 (IDEICE congress) is a cross-sectional convenience survey of 481 teachers' self-assessed competencies after training, with no comparison group."
+    },
+    {
+      "id": "mexico-acuerdo-numero-06-06-15-por-el-que-se-establece-2015",
+      "why": "Espinal Betanzo 2024 is mainly qualitative: 27 interviews in Guanajuato and a 200-person survey whose only reported figure is apprentices' self-rating of their training. It does not estimate an effect of dual training."
+    },
+    {
+      "id": "mexico-ley-general-de-educacion-1993",
+      "why": "The only study (de la Fuente Stevens 2026) estimates the compulsory lower secondary mandate, which the March 1993 Article 3 amendment enacted; it is attributed to that entry and not counted twice. No study evaluates the law's other provisions.",
+      "relatedId": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993"
+    },
+    {
+      "id": "mexico-programa-para-el-desarrollo-profesional-docente-2014",
+      "why": "Negrete Urbano et al. 2021 is a case study of one university (UABC) based on 20 in-depth interviews and institutional indicators over time, with no comparison group, and it covers the program since its 1996 predecessor (PROMEP). It does not estimate an effect of PRODEP."
+    }
+  ]
 }
