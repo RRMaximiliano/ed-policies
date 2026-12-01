@@ -1,0 +1,663 @@
+{
+  "base": "ef6f9f42",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "mexico-telesecundaria",
+      "entry": {
+        "id": "mexico-telesecundaria",
+        "entryType": "documented",
+        "name": "Telesecundaria Televised Lower Secondary Schools",
+        "nameLocal": "Telesecundaria",
+        "country": "mexico",
+        "yearStart": 1968,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "rural",
+          "low-income"
+        ],
+        "summaryShort": "A nationwide system of lower secondary schools, created in 1968, in which lessons are delivered through televised broadcasts supported by a single classroom teacher, allowing junior secondary education to reach small rural communities.",
+        "summaryLong": "Telesecundaria was created by the Mexican government in 1968 to expand access to lower secondary education in rural communities that could not attract subject-specialist teachers. In a telesecundaria, students in each grade receive lessons across all subjects through televised programs produced centrally, while one generalist teacher per grade facilitates learning, with the same instructional hours (30 per week, 200 days per year) as conventional schools. The model expanded massively from the 1990s with satellite delivery and remains a core part of the Mexican system, serving about 1.5 million students, roughly a fifth of total lower secondary enrollment. It is one of the world's largest and longest-running distance education programs and has inspired similar models in Central America.",
+        "objectives": [
+          "Expand access to lower secondary education in small rural localities",
+          "Overcome the shortage of subject-specialist teachers outside cities",
+          "Reduce urban-rural gaps in educational attainment",
+          "Deliver a standardized national curriculum at low cost through television"
+        ],
+        "mechanisms": "Centrally produced televised lessons, originally broadcast live and later distributed by satellite (EDUSAT) and digital media, cover the full lower secondary curriculum. Each school operates with one teacher per grade who guides students through the televised segments, accompanying workbooks, and assessments. Because a telesecundaria requires fewer specialized staff, schools can operate in localities too small for conventional secondary schools.",
+        "coverage": "About 1.5 million students, roughly 20 percent of Mexico's lower secondary enrollment, across more than 18,000 schools concentrated in rural areas (late 2010s and early 2020s).",
+        "evidenceQuality": "high",
+        "impactSummary": "Three evaluation studies find positive effects on access and learning. The staggered expansion of telesecundarias increased junior secondary enrollment and years of schooling, and one study finds that the induced schooling raised adult incomes and moved workers out of agriculture and informality, while another finds no conclusive labor market gains from a 1993 expansion. A marginal treatment effects study finds that the average student gains in math and Spanish after one year relative to traditional secondary schools, and that the existing system reduces educational inequality.",
+        "keyOutcomes": [
+          {
+            "metric": "Junior secondary enrollment",
+            "effect": "For every additional telesecundaria per 50 children, about ten more students enrolled in junior secondary education",
+            "source": "Navarro-Sola 2021"
+          },
+          {
+            "metric": "Adult income",
+            "effect": "Each additional year of schooling induced by the rollout increased long-run income by 12.5 to 13.9 percent",
+            "source": "Navarro-Sola 2021"
+          },
+          {
+            "metric": "Educational attainment and fertility",
+            "effect": "An additional telesecundaria per 1,000 adolescents increased education by about 0.2 years for men and women and reduced fertility among women",
+            "source": "Fabregas 2019"
+          },
+          {
+            "metric": "Math and Spanish learning",
+            "effect": "The average student improves significantly in math and Spanish after one year of attendance relative to traditional secondary schools",
+            "source": "Borghesan and Vasey 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Borghesan, E. and Vasey, G.",
+            "year": 2024,
+            "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+            "methodology": "instrumental-variables",
+            "journal": "American Economic Journal: Applied Economics",
+            "doi": "10.1257/app.20220065",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/app.20220065",
+            "keyFinding": "Using a marginal treatment effects framework, the average student gains significantly in math and Spanish after one year in a telesecundaria, and expanding telesecundarias to currently unserved areas would generate further learning gains."
+          },
+          {
+            "authors": "Navarro-Sola, L.",
+            "year": 2021,
+            "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+            "methodology": "instrumental-variables",
+            "journal": "HCEO Working Paper 2021-053",
+            "url": "https://ideas.repec.org/p/hka/wpaper/2021-053.html",
+            "keyFinding": "Using the staggered 1968 to 2000 rollout as an instrument in a difference-in-differences design, the paper finds that each additional telesecundaria per 50 children led ten more students to enroll in junior secondary education, and that an additional year of schooling raised long-run income by 12.5 to 13.9 percent, partly through higher labor force participation and a shift away from agriculture and the informal sector."
+          },
+          {
+            "authors": "Fabregas, R.",
+            "year": 2019,
+            "title": "Broadcasting Education: The Long-Term Effects of Mexico's Telesecundarias",
+            "methodology": "difference-in-differences",
+            "url": "https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf",
+            "keyFinding": "Exploiting geographic differences in the intensity of a 1993 expansion and cohort exposure, an additional telesecundaria per 1,000 adolescents raised average schooling by about 0.2 years for men and women and lowered women's fertility. The paper finds no conclusive evidence of gains in long-term labor market outcomes."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Borghesan, E. and Vasey, G.",
+            "year": 2024,
+            "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+            "source": "American Economic Journal: Applied Economics",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/app.20220065"
+          },
+          {
+            "authors": "Navarro-Sola, L.",
+            "year": 2021,
+            "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+            "source": "HCEO Working Paper Series, University of Chicago",
+            "url": "https://ideas.repec.org/p/hka/wpaper/2021-053.html"
+          }
+        ]
+      },
+      "applied": [
+        "keyOutcomes[0].effect: dropped the unsupported 'two continue further'; kept ten junior secondary enrollments per additional school per 50 children (Navarro-Sola 2021 abstract, Dec 2021 version)",
+        "keyOutcomes[1].effect: income return corrected from 17.6 percent to 12.5 to 13.9 percent (Navarro-Sola 2021 abstract)",
+        "keyOutcomes[2].source: Fabregas 2020 to Fabregas 2019 (linked draft dated March 2019)",
+        "evaluations[1] Navarro-Sola: methodology quasi-experimental to instrumental-variables (instrumented difference-in-differences, section 3); keyFinding rewritten from the abstract",
+        "evaluations[2] Fabregas: year 2020 to 2019; keyFinding adds the abstract's null on long-term labor market outcomes",
+        "impactSummary: removed the 17.6 percent figure and the unsupported 'strongest in remote areas' claim; added Fabregas's labor market null and Borghesan and Vasey's inequality finding",
+        "evidenceQuality: kept high (three causal designs, consistent on access and learning)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "nicaragua-red-proteccion-social",
+      "entry": {
+        "id": "nicaragua-red-proteccion-social",
+        "entryType": "documented",
+        "name": "Social Protection Network",
+        "nameLocal": "Red de Protección Social",
+        "acronym": "RPS",
+        "country": "nicaragua",
+        "yearStart": 2000,
+        "yearEnd": 2006,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural",
+          "low-income",
+          "early-childhood"
+        ],
+        "summaryShort": "Nicaragua's PROGRESA-style conditional cash transfer (2000-2006), randomized at the community level, paid poor rural households cash conditional on primary school enrollment and health checkups. One of the most rigorously evaluated CCTs in the world, it ended in 2006 despite strong results.",
+        "summaryLong": "Launched in 2000 with Inter-American Development Bank financing and modeled on Mexico's PROGRESA, the Red de Protección Social gave poor rural households bimonthly cash transfers conditional on enrolling children aged 7 to 13 who had not completed fourth grade in primary school, maintaining attendance, and taking young children to preventive health appointments. A pilot phase (2000-2002) covered around 10,000 households and a second phase (2002-2006) covered about 30,000 households.\n\nBecause the pilot was randomized across 42 rural comarcas, RPS produced some of the strongest evidence in the CCT literature. IFPRI's evaluation found large gains in enrollment, attendance, and grade progression, concentrated among the poorest households, alongside improved child nutrition. A follow-up a decade later found lasting gains in schooling, learning, and earnings for boys who were exposed at ages when they were likely to drop out of primary school. Despite this record, the program was discontinued in 2006 amid weak domestic political support, making RPS a frequently cited case of an effective but short-lived program.",
+        "objectives": [
+          "Increase primary school enrollment, attendance, and grade progression among poor rural children",
+          "Reduce child labor among school-age children",
+          "Improve health and nutrition of children under five",
+          "Supplement income of extremely poor rural households to reduce current and future poverty"
+        ],
+        "mechanisms": "Eligible households in targeted poor rural communities received a food security transfer plus a school attendance transfer and a per-child school supplies transfer, paid every two months to the female caregiver. Education transfers were conditional on enrollment and regular attendance of children aged 7 to 13 who had not completed fourth grade; health transfers were conditional on preventive checkups for young children. Noncompliance led to suspension of payments.",
+        "coverage": "About 10,000 households in the randomized pilot phase (2000-2002) and roughly 30,000 households in the expanded second phase (2002-2006) in poor rural areas of central and northern Nicaragua (CEPAL program database; Moore 2009).",
+        "evidenceQuality": "high",
+        "impactSummary": "The randomized IFPRI evaluation found large positive double-difference effects on school enrollment, attendance, and grade advancement, with the biggest gains among the extremely poor, plus reductions in child labor and improvements in child nutrition. A ten-year follow-up that uses the same randomized phase-in compares boys aged 9 to 12 at baseline in early- and late-treatment communities. The early-treatment boys had nearly 0.3 more grades attained, learning gains of nearly 0.2 standard deviations, and higher earnings as young men, so the gains outlasted the three years of transfers.",
+        "keyOutcomes": [
+          {
+            "metric": "Primary school enrollment",
+            "effect": "Large positive double-difference effects among targeted children, with strongest gains for the extremely poor",
+            "source": "Maluccio and Flores 2005"
+          },
+          {
+            "metric": "Completed schooling and learning after 10 years",
+            "effect": "Boys aged 9 to 12 at baseline in early-treatment communities had nearly 0.3 more grades attained ten years later than boys in late-treatment communities, with learning gains of nearly 0.2 standard deviations and higher earnings",
+            "source": "Barham, Macours and Maluccio 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "John A. Maluccio and Rafael Flores",
+            "year": 2005,
+            "title": "Impact Evaluation of a Conditional Cash Transfer Program: The Nicaraguan Red de Protección Social",
+            "methodology": "rct",
+            "journal": "IFPRI Research Report 141",
+            "url": "https://ebrary.ifpri.org/digital/collection/p15738coll2/id/47924",
+            "keyFinding": "The randomized community-level evaluation found positive and significant effects on school enrollment, attendance, grade advancement, child nutrition, and household expenditure, largest among the poorest households.",
+            "doi": "10.2499/0896291464rr141"
+          },
+          {
+            "authors": "Tania Barham, Karen Macours and John A. Maluccio",
+            "year": 2017,
+            "title": "Are Conditional Cash Transfers Fulfilling Their Promise? Schooling, Learning, and Earnings After 10 Years",
+            "methodology": "rct",
+            "journal": "CEPR Discussion Paper No. 11937",
+            "url": "https://ideas.repec.org/p/cpr/ceprdp/11937.html",
+            "keyFinding": "Using the randomized early versus late phase-in, boys aged 9 to 12 at baseline in early-treatment communities had nearly 0.3 more grades attained after ten years, learning gains of nearly 0.2 standard deviations, more off-farm and wage work, and higher earnings."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Charity Moore",
+            "year": 2009,
+            "title": "Nicaragua's Red de Protección Social: An Exemplary but Short-Lived Conditional Cash Transfer Programme",
+            "source": "International Policy Centre for Inclusive Growth (IPC-IG)",
+            "url": "https://ideas.repec.org/p/ipc/cstudy/17.html"
+          },
+          {
+            "authors": "CEPAL",
+            "year": 2019,
+            "title": "Red de Protección Social (2000-2006), Nicaragua: Conditional Cash Transfer Programmes database",
+            "source": "CEPAL",
+            "url": "https://dds.cepal.org/bpsnc/programme?id=23"
+          }
+        ]
+      },
+      "applied": [
+        "keyOutcomes[1].effect: half a grade corrected to nearly 0.3 grades for boys aged 9 to 12 at baseline, early versus late treatment (Barham, Macours and Maluccio, March 2017 draft, Table 2 discussion); added the 0.2 SD learning figure from the introduction",
+        "impactSummary: names the randomized early versus late contrast and the 9 to 12 cohort; 0.3 grades replaces half a grade; 'follow-up studies' made singular since one follow-up is cited",
+        "summaryLong: 'follow-up studies' made singular and 'at the right ages' made specific",
+        "evaluations[0]: added DOI 10.2499/0896291464rr141 (resolves at Crossref to the IFPRI report)",
+        "evaluations[1]: journal set to CEPR Discussion Paper No. 11937; url set to the IDEAS record for DP 11937 (cepr.org returned 403 to my fetch); keyFinding gives the 0.3 grade and 0.2 SD figures",
+        "evidenceQuality: kept high (two randomized analyses of the same phase-in, short and long run)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "nicaragua-school-autonomy",
+      "entry": {
+        "id": "nicaragua-school-autonomy",
+        "entryType": "documented",
+        "name": "School Autonomy Reform (Autonomous Schools Program)",
+        "nameLocal": "Régimen de Autonomía Escolar",
+        "country": "nicaragua",
+        "yearStart": 1993,
+        "yearEnd": 2007,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "all"
+        ],
+        "summaryShort": "One of the most radical school-based management experiments in the world: from 1993 Nicaragua transferred budget and personnel decisions to school councils with parent majorities, partly financed by fees charged to families. The model was abolished in January 2007 when the incoming government decreed education free.",
+        "summaryLong": "Beginning in 1993, Nicaragua's Ministry of Education converted public schools into autonomous schools governed by local school councils (consejos directivos) in which parents held a voting majority. Councils could hire and dismiss directors and teachers, manage budgets based on per-student transfers, and raise additional revenue, in part through fees charged to parents. The reform expanded quickly: within three years about 100 secondary schools and more than 200 primary schools had entered the regime, and the model continued to spread through the late 1990s and early 2000s with support from the World Bank and other donors, becoming the country's dominant school governance model.\n\nThe reform was studied intensively by World Bank researchers, who distinguished between de jure autonomy (formal status) and de facto autonomy (actual local decision-making). The fee component proved controversial because it shifted costs to poor families. In January 2007, immediately after taking office, the Ortega government declared public education free again and abolished the autonomy regime, recentralizing school management.",
+        "objectives": [
+          "Decentralize school management decisions to councils dominated by parents",
+          "Increase school-level accountability for personnel and budget decisions",
+          "Mobilize local resources for schools through per-student transfers and fees",
+          "Improve learning outcomes through local decision-making"
+        ],
+        "mechanisms": "Participating schools signed contracts with the Ministry of Education creating directive councils with parent majorities. Councils received monthly per-student fiscal transfers, controlled school budgets, could hire and fire the school director and teachers, and could charge and retain fees from families. The ministry retained curriculum and standards while shifting operational authority to schools.",
+        "coverage": "About 100 secondary schools and more than 200 primary schools entered the regime within the first three years (King et al. 1996); the model continued expanding through the late 1990s and early 2000s to cover a large share of public schools before being abolished in January 2007.",
+        "evidenceQuality": "low",
+        "impactSummary": "World Bank analysis by King and Ozler found that autonomous schools made more decisions locally, and that the degree of decision-making actually exercised, especially over teacher staffing and monitoring, was positively associated with student test scores, while formal autonomous status alone showed no clear effect. This is an observational association. The first World Bank report found systematic differences in how autonomous and other schools made decisions but had no achievement data. Later case study work documented wide variation in how councils functioned and raised equity concerns about fees. No experimental or quasi-experimental evidence exists, and the reform was abolished for political and equity reasons rather than on the basis of evaluation results.",
+        "keyOutcomes": [
+          {
+            "metric": "Student achievement",
+            "effect": "Schools that actually exercised more decision-making authority, especially over teacher staffing and monitoring of teachers, had higher student achievement; formal autonomous status alone showed no clear effect. The association is observational",
+            "source": "King and Ozler 1998"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Elizabeth M. King and Berk Ozler",
+            "year": 1998,
+            "title": "What's Decentralization Got To Do with Learning? The Case of Nicaragua's School Autonomy Reform",
+            "methodology": "descriptive",
+            "journal": "World Bank, Working Paper Series on Impact Evaluation of Education Reforms, No. 9",
+            "keyFinding": "Autonomous schools made more decisions than traditional schools, especially on personnel and the school plan and budget. The degree of decision-making actually exercised, strongest for teacher staffing and monitoring, had a positive and statistically significant relationship with student achievement, while formal autonomous status alone did not. The authority measure is potentially endogenous, so the result is an association."
+          },
+          {
+            "authors": "Elizabeth King, Laura Rawlings, Berk Ozler, Patricia Callejas, Nora Gordon and Nora Mayorga",
+            "year": 1996,
+            "title": "Nicaragua's School Autonomy Reform: A First Look",
+            "methodology": "descriptive",
+            "journal": "World Bank, Working Paper Series on Impact Evaluation of Education Reforms, No. 1",
+            "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/617741492717110648/nicaraguas-school-autonomy-reform-a-first-look",
+            "keyFinding": "A December 1995 school and household survey found systematic differences in the decision-making environment between autonomous public, non-autonomous public and private schools. Test score data were not yet available, and the authors caution that the differences cannot yet be read as the impact of the reform."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Alec Ian Gershberg",
+            "year": 2002,
+            "title": "Empowering Parents While Making Them Pay: Autonomous Schools and Education Reform Processes in Nicaragua",
+            "source": "Woodrow Wilson International Center for Scholars",
+            "url": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/Gershberg_Paper.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations[0] King and Ozler 1998: methodology quasi-experimental to descriptive (production-function association with a potentially endogenous authority measure); added paper number 9 from the World Bank 1998 bibliography; keyFinding rewritten from the World Bank overview's summary of the paper (teacher staffing and monitoring strongest)",
+        "keyOutcomes[0].effect: names staffing and monitoring and labels the result observational",
+        "evaluations[1] King et al. 1996: full author list and Working Paper No. 1 from the World Bank bibliography; keyFinding rewritten from the World Bank abstract (systematic differences in decision-making, no test scores yet); dropped the unverified 'rapid early expansion' claim",
+        "impactSummary: describes the result as an association and adds what the 1996 report found",
+        "evidenceQuality: moderate to low (no causal design remains; one correlational and one descriptive study)"
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0].effect and evaluations[0].keyFinding",
+          "why": "The audit limits the positive association to primary-school pupils, citing a ResearchGate abstract that returned 403 to me and that I could not find elsewhere. The World Bank overview I read does not mention the primary restriction, so I did not add it."
+        }
+      ]
+    },
+    {
+      "id": "nicaragua-yo-si-puedo",
+      "entry": {
+        "id": "nicaragua-yo-si-puedo",
+        "entryType": "documented",
+        "name": "Yo, Sí Puedo Literacy Campaign",
+        "nameLocal": "Campaña de Alfabetización Yo, Sí Puedo",
+        "country": "nicaragua",
+        "yearStart": 2007,
+        "yearEnd": 2009,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "National adult literacy campaign (2007 to 2009) that used the Cuban 'Yo, sí puedo' method, building on Nicaragua's 1980 Literacy Crusade.",
+        "summaryLong": "In 2007, after Daniel Ortega's return to the presidency, Nicaragua launched a national literacy campaign, called \"De Martí a Fidel\" by the Ministry of Education, based on Cuba's 'Yo, sí puedo' (Yes, I can) audiovisual method, which the country had first used in 2005. In August 2009 the government declared Nicaragua free of illiteracy and reported that illiteracy had fallen from 23 percent to 4.7 percent. These are government-reported figures, not evaluation results. From 2010 the ministry continued adult literacy through permanent programs and flexible primary and secondary education for youth and adults, and since 2023 through the separate Luz y Verdad program.\n\nThe campaign builds on the 1980 National Literacy Crusade, which the ministry reports cut illiteracy from 50.3 percent to 12.9 percent in five months and which received UNESCO's Nadezhda Krupskaya prize in 1981. The ministry reports that illiteracy had risen back to 23 percent by 2006. A 1994 follow-up of several hundred women who completed the 1980 crusade found that a decade later a significant share could no longer read or write, and that many who could had attended formal school as children.",
+        "objectives": [
+          "Eliminate remaining adult illiteracy",
+          "Build on legacy of 1980 Literacy Crusade",
+          "Reach rural and marginalized populations"
+        ],
+        "mechanisms": "Cuban 'Yo, sí puedo' audiovisual literacy method. Community-based instruction. Historical context: 1980 campaign used 60,000 youth volunteers trained in two-week courses for five-month campaign.",
+        "coverage": "Nationwide adult literacy effort",
+        "evidenceQuality": "none",
+        "impactSummary": "No systematic evaluation of the 2007 to 2009 campaign was found. The government reports that illiteracy fell from 23 percent to 4.7 percent by 2009, but no independent study has checked this figure. For the 1980 crusade, a 1994 follow-up of women graduates found substantial loss of literacy a decade later, and estimated that about 9 percent of the population became literate solely because of the adult education efforts of the 1980s.",
+        "keyOutcomes": [],
+        "evaluations": [],
+        "keyReferences": [
+          {
+            "authors": "Peter Sandiford, Colin Lankshear, María Martha Montenegro, Germana Sánchez and Jeffrey Cassel",
+            "year": 1994,
+            "title": "The Nicaraguan Literacy Crusade: How Lasting Were Its Benefits?",
+            "source": "Development in Practice 4(1): 35-49",
+            "doi": "10.1080/096145249100077481",
+            "url": "https://developmentinpractice.org/abstracts/vol04/v4n1a04.htm"
+          },
+          {
+            "authors": "Ministerio de Educación de Nicaragua",
+            "year": 2025,
+            "title": "45 Aniversario Gran Cruzada Nacional de Alfabetización 1980",
+            "source": "MINED press note",
+            "url": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf"
+          },
+          {
+            "authors": "UNESCO",
+            "year": 2006,
+            "title": "Nicaragua's Literacy Campaign",
+            "source": "UNESCO Education Sector"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            986,
+            4831
+          ]
+        }
+      },
+      "applied": [
+        "yearEnd null to 2009, isActive true to false, implementationStatus national to ended: MINED dates the national campaign 2007 to August 2009, when it declared the country free of illiteracy. I treated the entry as the named 2007 campaign; later adult literacy work (2010 onward, Luz y Verdad from 2023) is described in summaryLong as the successor",
+        "keyOutcomes: removed both outcomes; they describe the 1980 crusade, not this policy, and the 50 to 23 percent figure was wrong (MINED: 50.3 to 12.9 percent in 1980; 23 percent by 2006)",
+        "evaluations[0]: the 1994 follow-up evaluates the 1980 crusade, so it moved to keyReferences with the correct authors, title and DOI 10.1080/096145249100077481 (checked at Crossref and the journal abstract page)",
+        "summaryShort and summaryLong: corrected the 1980 figures, added the campaign's ministry name, the 2009 end, government-reported 23 to 4.7 percent labeled as such, and the successor programs",
+        "impactSummary: rewritten; no evaluation of the 2007 campaign",
+        "evidenceQuality: low to none (no evaluation of this campaign remains)",
+        "keyReferences: added the MINED press note used for the dates"
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences (UNESCO 2006) title and url",
+          "why": "The UNESCO media server returned 429 on two tries, so I could not open the Memory of the World document to confirm the new title and url. Left the reference as it was."
+        }
+      ]
+    },
+    {
+      "id": "panama-beca-universal",
+      "entry": {
+        "id": "panama-beca-universal",
+        "entryType": "documented",
+        "name": "Beca Universal",
+        "nameLocal": "Programa Beca Universal",
+        "country": "panama",
+        "yearStart": 2010,
+        "yearEnd": 2020,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Panama's universal scholarship that paid primary and secondary students each year, conditional on passing and attendance, until Ley 148 de 2020 replaced it with PASE-U.",
+        "summaryLong": "Beca Universal was Panama's scholarship program providing financial support to students in primary, premedia, and media (secondary) education. Managed by IFARHU (Institute for Training and Development of Human Resources), the program provided between B/.270 and B/.450 annually to cover expenses like uniforms, books, school supplies, and transportation. Benefits were conditional on passing studies and maintaining adequate attendance and conduct. Ley 148 de 2020 (Gaceta Oficial 29007, 21 April 2020), article 16, repealed Ley 40 de 2010 and created the Programa de Asistencia Social Educativa Universal (PASE-U), which continues the scholarship under the same popular name.",
+        "objectives": [
+          "Reduce economic barriers to education",
+          "Improve school attendance and retention",
+          "Support families with education-related expenses",
+          "Encourage academic performance"
+        ],
+        "mechanisms": "Annual cash transfers paid in three installments, varying by education level: elementary students receive $270/year, middle school $360/year, high school $450/year. Payments conditional on passing grades and attendance. Recent reforms (2024) include digital payment via Clave Social card.",
+        "coverage": "Approximately 813,000 students",
+        "evidenceQuality": "none",
+        "impactSummary": "No rigorous impact evaluation identified. Program has broad coverage but lacks evidence on effects on attendance, retention, or learning outcomes. Represents significant research opportunity given scale and universal nature of the intervention.",
+        "keyOutcomes": [],
+        "evaluations": [],
+        "keyReferences": [
+          {
+            "authors": "Government of Panama",
+            "year": 2024,
+            "title": "Reform to Beca Universal Program",
+            "source": "Presidencia de Panamá"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2020/2020/LEY/Administrador%20Legispan_29007_2020_4_21_ASAMBLEA%20NACIONAL_148.pdf",
+            "label": "Asamblea Nacional (Legispan)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3059
+          ]
+        }
+      },
+      "applied": [],
+      "skipped": [
+        {
+          "field": "keyReferences[0] title and url",
+          "why": "presidencia.gob.pa sits behind an Imperva bot wall and has no Wayback snapshot, so I could not open the August 2024 announcement to confirm its title. Entry left unchanged."
+        }
+      ]
+    },
+    {
+      "id": "panama-bilingue",
+      "entry": {
+        "id": "panama-bilingue",
+        "entryType": "documented",
+        "name": "Bilingual Panama Program",
+        "nameLocal": "Programa Panamá Bilingüe",
+        "country": "panama",
+        "yearStart": 2014,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Panama's national English teaching initiative, launched in 2014 and made law in 2017, that trains public school English teachers, including immersion stays abroad, and expands English instruction for primary and secondary students in official schools.",
+        "summaryLong": "Panamá Bilingüe was launched in 2014 by the incoming Varela administration as an emergency effort to improve English teaching in public schools, motivated by Panama's weak English proficiency rankings despite its service-oriented economy. The program, run centrally by the Ministry of Education (MEDUCA), combines in-country teacher training, immersion scholarships that send public school teachers to universities in the United States, the United Kingdom and other English-speaking countries (with an initial goal of about 500 teachers per year), and expanded English instruction for primary (Kids) and secondary (After School) students. Government targets called for reaching about 285,000 students and training 25,000 teachers, at a pace of roughly 2,000 teachers per year.\n\nLaw 18 of 10 May 2017 gave the program permanent legal status and created the National Directorate of Foreign Language Teaching within MEDUCA to plan, coordinate, and evaluate bilingual education nationwide. The program has continued under subsequent administrations as the basis of Panama's state English policy. No rigorous impact evaluation of its effects on student learning has been published; available studies are qualitative analyses of the teacher training components.",
+        "objectives": [
+          "Improve English proficiency of students in official public schools",
+          "Train and certify Panamanian English teachers, including through immersion programs abroad",
+          "Institutionalize English as a second language teaching in the public system through a permanent national directorate",
+          "Strengthen graduates' competitiveness and labor market insertion in Panama's service economy"
+        ],
+        "mechanisms": "MEDUCA selects in-service and pre-service English teachers for training, including eight-week or longer immersion stays at partner universities abroad and in-country professional development, and deploys expanded English instruction blocks for primary students (Kids component) and secondary students (After School component). Law 18 of 2017 created the National Directorate of Foreign Language Teaching to coordinate, supervise, and evaluate the program and required teacher certification.",
+        "coverage": "Design targets of about 285,000 students reached and 25,000 teachers trained over five years, with roughly 2,000 teachers trained per year and about 500 teachers per year sent abroad during the initial phase (MEDUCA and partner university reports).",
+        "evidenceQuality": "low",
+        "impactSummary": "The program has not been rigorously evaluated. No experimental or quasi-experimental study of its effects on student English proficiency or other learning outcomes has been published. Available evidence consists of qualitative studies of the study-abroad teacher training component, which report that teachers valued immersion and learned new techniques but found the training imperfectly matched to Panamanian classroom conditions, where low primary teacher proficiency and inadequate facilities remain obstacles.",
+        "keyOutcomes": [],
+        "evaluations": [
+          {
+            "authors": "Dalys Vargas",
+            "year": 2017,
+            "title": "Bilingual Panama: EFL Teacher Perceptions, Study Abroad in an Immersion Environment",
+            "methodology": "qualitative",
+            "journal": "Journal of Language Teaching and Research",
+            "url": "https://www.academypublication.com/issues2/jltr/vol08/04/05.pdf",
+            "keyFinding": "Teachers who studied abroad under the program valued immersion and new techniques but felt the ESL approach of host universities did not match Panamanian public school conditions.",
+            "doi": "10.17507/jltr.0804.05"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Asamblea Nacional de Panamá",
+            "year": 2017,
+            "title": "Ley 18 de 10 de mayo de 2017, que crea el programa Panamá Bilingüe y dicta otra disposición",
+            "source": "Gaceta Oficial de Panamá",
+            "url": "https://www.gacetaoficial.gob.pa/pdfTemp/28275_B/GacetaNo_28275b_20170510.pdf"
+          },
+          {
+            "authors": "SITEAL / IIEP UNESCO",
+            "year": 2017,
+            "title": "Programa Panamá Bilingüe (Ley 18/2017)",
+            "source": "UNESCO SITEAL policy database",
+            "url": "https://siteal.iiep.unesco.org/node/3447"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3447
+          ]
+        }
+      },
+      "applied": [
+        "evaluations[0] Vargas 2017: added DOI 10.17507/jltr.0804.05 (Crossref matches title, author, journal and 2017)",
+        "keyReferences[1] SITEAL: year 2019 to 2017 and url to node/3447 (the page lists 'Año de publicación 2017')",
+        "evidenceQuality: kept low (one qualitative study)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "paraguay-bilingual-education",
+      "entry": {
+        "id": "paraguay-bilingual-education",
+        "entryType": "documented",
+        "name": "Guarani-Spanish Bilingual Education Policy",
+        "nameLocal": "Educación Bilingüe Guaraní-Castellano de la Reforma Educativa",
+        "country": "paraguay",
+        "yearStart": 1994,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "indigenous-ed"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "The bilingual education component of Paraguay's 1994 education reform, grounded in the 1992 Constitution and Law 28/92, which made teaching in and of both official languages, Guarani and Spanish, mandatory throughout the school system in one of the region's few society-wide bilingual policies.",
+        "summaryLong": "Paraguay's 1992 Constitution declared Guarani and Spanish co-official languages, and Law 28/92 made the teaching of both national languages compulsory in primary, secondary and university education. The Reforma Educativa launched in 1994 operationalized this mandate with a maintenance bilingual education program that respected children's mother tongue while gradually introducing the second language, beginning with about 118 pilot schools in 1994 and later extending bilingual curriculum and materials across basic education. The policy is distinctive because a majority of Paraguayans, especially in rural areas, speak Guarani or are bilingual; a 1994 urban household survey found only about a third of 6 year olds were monolingual Spanish speakers. Implementation has faced persistent challenges in teacher preparation, materials and the standardization of written Guarani, and the policy was later complemented by the 2010 Law of Languages and a national intercultural bilingual education plan.",
+        "objectives": [
+          "Guarantee schooling in both official languages, Guarani and Spanish, across the education system",
+          "Teach initial literacy in the child's mother tongue with gradual incorporation of the second language",
+          "Improve learning and reduce school failure among Guarani-speaking children, who historically faced Spanish-only instruction",
+          "Strengthen the status and standardization of Guarani as a language of instruction"
+        ],
+        "mechanisms": "The reform curriculum for basic education incorporated both languages as subjects of study and as media of instruction, with modality choices depending on students' predominant home language. Schools applying the Guarani-mother-tongue modality teach initial literacy in Guarani while progressively introducing Spanish, and vice versa for Spanish-dominant schools. The Ministry of Education developed bilingual textbooks and teacher training, starting from a 1994 pilot in around 118 schools, and subsequent plans extended intercultural bilingual approaches to indigenous communities speaking other languages.",
+        "coverage": "Nationwide mandate covering all basic and secondary education; began with about 118 pilot schools implementing the Guarani-medium modality in 1994 before generalization of bilingual curriculum across the system.",
+        "evidenceQuality": "none",
+        "impactSummary": "No evaluation study of the bilingual education policy was found. The literature cited here is descriptive and documents implementation difficulties such as shortages of trained bilingual teachers, contested choices about the variety of Guarani used in textbooks, and uneven application of the mother-tongue modality, alongside the policy's recognized role in raising the status of Guarani and in regional debates on bilingual schooling.",
+        "keyOutcomes": [],
+        "keyReferences": [
+          {
+            "authors": "Domingo M. Rivarola",
+            "year": 2000,
+            "title": "La reforma educativa en el Paraguay",
+            "source": "CEPAL, Serie Politicas Sociales No. 40",
+            "url": "https://www.cepal.org/es/publicaciones/5972-la-reforma-educativa-paraguay"
+          },
+          {
+            "authors": "Congreso de la Nacion Paraguaya",
+            "year": 1992,
+            "title": "Ley N.º 28/92 de obligatoriedad de la enseñanza de los idiomas nacionales: español y guaraní, en el currículum educativo",
+            "source": "Justia Paraguay",
+            "url": "https://www.unida.edu.py/calidad/autoevaluacion/normativas%20nacionales%20-%20LEGAL/LEY%20Nro%2028-92%20Obligatoriedad%20Ensenhanza%20Guarani.pdf"
+          },
+          {
+            "authors": "Ministerio de Educacion y Ciencias",
+            "year": 2017,
+            "title": "Plan Nacional de Educacion Intercultural Bilingue",
+            "source": "Gobierno de Paraguay",
+            "url": "https://informacionpublica.paraguay.gov.py/public/466432-PNEIBeditrevisadoultimo12033doc-PNEIBeditrevisadoultimo12033.doc"
+          }
+        ]
+      },
+      "applied": [
+        "keyReferences[1] Ley 28/92: title corrected to the statute's own heading and url set to the full text (opened; it is the 1992 law requiring Spanish and Guarani at primary, secondary and university levels)",
+        "keyReferences[2] PNEIB: year 2010 to 2017 (approved by MEC Resolution 11643/17 per Paraguay's third-cycle UPR national report, paragraph 145)",
+        "evidenceQuality: low to none. The entry has no evaluation studies, only descriptive references, and the brief sets none when no evaluation remains. impactSummary reworded to say no evaluation study was found"
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences[2].url",
+          "why": "The audit replaces the plan's url with the UPR report because it could not open the original. The original .doc opens and is the plan itself, so I kept it."
+        },
+        {
+          "field": "evidenceQuality",
+          "why": "The audit says the descriptive literature supports low. I set none because the entry has no evaluation studies and the brief says to use none when no evaluation remains; the operator may prefer low."
+        }
+      ]
+    },
+    {
+      "id": "paraguay-escuela-viva",
+      "entry": {
+        "id": "paraguay-escuela-viva",
+        "entryType": "documented",
+        "name": "Living School Program",
+        "nameLocal": "Programa Escuela Viva Hekokatúva",
+        "country": "paraguay",
+        "yearStart": 2001,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum",
+          "teacher-reform",
+          "indigenous-ed",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural",
+          "indigenous",
+          "low-income"
+        ],
+        "summaryShort": "An IDB-financed program (2001-2018, in two phases) that carried Paraguay's education reform into the most vulnerable rural, urban-fringe and indigenous schools through teacher training, community participation, learning materials and school improvement projects.",
+        "summaryLong": "Escuela Viva Hekokatuva began in 2001 as the Programa de Fortalecimiento de la Reforma Educativa en la Educacion Escolar Basica, financed by the Inter-American Development Bank. Its first phase (2001-2007) worked with about 1,000 of the most vulnerable basic education schools, focusing on rural areas, urban-fringe neighborhoods and indigenous communities, and was followed by Escuela Viva II, whose 45 million dollar IDB loan was approved in July 2007 and which was carried out mainly in 2011-2018, that expanded coverage to roughly 3,000 mostly rural schools. The program combined in-service teacher training and pedagogical support circuits, parent and community participation in school management, provision of learning materials, and small infrastructure investments, with a specific line of work for indigenous schools.",
+        "objectives": [
+          "Reduce gaps in access, retention and completion of basic education for the most vulnerable populations",
+          "Improve teaching quality in rural, urban-fringe and indigenous schools through training and pedagogical support",
+          "Strengthen community and parent participation in school management",
+          "Improve basic learning conditions through materials and infrastructure"
+        ],
+        "mechanisms": "Schools were grouped into local networks or circuits that received itinerant pedagogical support, in-service training for teachers and school directors, didactic materials, and funds for small school improvement projects co-managed with parent associations. Differentiated strategies were applied in three settings, rural schools, urban-fringe schools and indigenous schools, the latter with bilingual and culturally adapted approaches. The IDB financed and supervised the program through results frameworks tracking access, retention and completion.",
+        "coverage": "Phase I covered about 1,000 vulnerable schools (2001-2007); phase II benefited more than 675,000 students in grades 1 to 9 between 2011 and 2018 across roughly 2,700 rural schools, 260 urban-fringe schools and nearly 300 indigenous educational institutions.",
+        "evidenceQuality": "none",
+        "impactSummary": "No evaluation study was found. IDB project monitoring reports improvements in access, years of schooling and completion in participating schools, including rising sixth grade completion in all three school settings by the close of phase II, with the urban-fringe completion rate reaching about 80 percent. These figures come from administrative monitoring without a comparison group, and Paraguayan education observers have questioned how much the program changed system-level outcomes.",
+        "keyOutcomes": [],
+        "keyReferences": [
+          {
+            "authors": "Inter-American Development Bank",
+            "year": 2007,
+            "title": "IDB approves 45 million dollar loan to Paraguay for second stage of the Escuela Viva program",
+            "source": "IADB",
+            "url": "https://www.iadb.org/en/news/idb-approves-45-million-loan-paraguay-second-stage-escuela-viva-program"
+          },
+          {
+            "authors": "Inter-American Development Bank",
+            "year": 2020,
+            "title": "Closing Learning Gaps in Paraguay (Escuela Viva II results story)",
+            "source": "IADB Corporate Results Framework",
+            "url": "https://crf.iadb.org/en/2020-2023/stories/closing-learning-gaps-paraguay"
+          },
+          {
+            "authors": "Inter-American Development Bank",
+            "year": 2007,
+            "title": "Escuela Viva Program II (PR-L1017), project page",
+            "source": "IADB",
+            "url": "https://www.iadb.org/en/project/PR-L1017"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3520
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong: the phase II loan approval moved from 2008 to July 2007, separate from the 2011-2018 implementation (IDB project page PR-L1017, approval date July 11, 2007, read through the Wayback Machine because iadb.org returns 403)",
+        "keyReferences[2] PR-L1017 project page: year 2011 to 2007 (approval date)",
+        "keyReferences[0] IDB loan announcement: year 2008 to 2007 (the archived news page is dated July 11, 2007; not in the audit)",
+        "evidenceQuality: low to none, and keyOutcomes[0] removed. The entry has no evaluation studies; its only outcome came from the IDB Corporate Results Framework monitoring story, which is not an evaluation study, so it cannot be traced to one. The monitoring figures stay in impactSummary, labeled as monitoring"
+      ],
+      "skipped": [
+        {
+          "field": "evidenceQuality",
+          "why": "The audit says monitoring data support low. I set none because no evaluation study is in the entry and the brief says to use none when no evaluation remains; the operator may prefer low."
+        }
+      ]
+    }
+  ]
+}
