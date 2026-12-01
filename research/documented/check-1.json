@@ -530,10 +530,31 @@
             "evidenceUrl": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/281359"
           },
           {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "Increase of roughly 1 percentage point in the likelihood of enrollment",
+              "source": "Canelas and Niño-Zarazúa 2019"
+            },
+            "correct": {
+              "metric": "Grade-nine school enrollment",
+              "effect": "An additional 5.2 percentage points in the national analysis sample.",
+              "source": "Canelas and Niño-Zarazúa 2019, Table 5"
+            },
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
+            "note": "The published table estimates a difference-in-differences coefficient of 0.052 using kernel propensity score matching in the national sample of 2,472 observations."
+          },
+          {
+            "field": "impactSummary",
+            "current": "A peer reviewed quasi-experimental study found that the transfer raises the probability of school enrollment by about one percentage point on average but has no sizeable effect on child labor, which the authors attribute to the small size of the transfer relative to the opportunity cost of older children's time. Other analyses associate the program with small reductions in extreme poverty and inequality. There is no experimental evaluation.",
+            "correct": "The study estimates a positive grade-nine enrollment effect, concentrated among rural children and girls, with no sizeable effect on child labor.",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12"
+          },
+          {
             "field": "evidenceQuality",
             "current": "moderate",
             "correct": "emerging",
-            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/padr.12270",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
             "note": "Only one quasi-experimental evaluation is listed. Its working-paper version and the payment decree do not add independent evidence."
           }
         ]
@@ -543,9 +564,13 @@
           "index": 0,
           "kind": "evaluation",
           "title": "Schooling and Labor Market Impacts of Bolivia's Bono Juancito Pinto Program",
-          "verdict": "VERIFIED",
-          "evidenceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/padr.12270",
-          "note": "The authors exploit staggered eligibility expansion, find increased enrollment and find no sizeable effect on child labor."
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "difference-in-differences",
+            "keyFinding": "The program raised grade-nine enrollment by about 5 percentage points in the national analysis sample and did not yield a sizeable change in child labor."
+          },
+          "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
+          "note": "The published enrollment table reports 0.052 for the national sample, with 2,472 observations. The authors combine matching with differences-in-differences."
         },
         {
           "index": 0,
@@ -915,7 +940,7 @@
             "correct": {
               "metric": "Adequate reading performance",
               "effect": "PAIC increased the share of pupils achieving an adequate reading level, with larger gains in more disadvantaged contexts.",
-              "source": "O Paic e a equidade nas escolas de ensino fundamental cearenses"
+              "source": "Kasmirski, Gusmão and Ribeiro 2017"
             },
             "evidenceUrl": "https://publicacoes.fcc.org.br/eae/article/view/3761",
             "note": "Add the verified evaluation and use its inequality measure. The catalog does not cite the Cruz and Loureiro work it attributes this claim to."
@@ -1139,9 +1164,13 @@
           "index": 2,
           "kind": "reference",
           "title": "A Emenda Constitucional 108/2020, Fundeb Permanente",
-          "verdict": "VERIFIED",
-          "evidenceUrl": "https://www2.camara.leg.br/atividade-legislativa/estudos-e-notas-tecnicas/publicacoes-da-consultoria-legislativa/arquivos-pdf/infografico-fundeb-permanente-emenda-constitucional-no-108-2020",
-          "note": "The Chamber's legislative consultancy material describes the permanent reform and federal complement."
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2022,
+            "url": "https://bd.camara.leg.br/bd/items/d71a879a-6e27-46eb-946d-764661c4854a"
+          },
+          "evidenceUrl": "https://bd.camara.leg.br/bd/items/d71a879a-6e27-46eb-946d-764661c4854a",
+          "note": "The Chamber library dates this infographic to April 2022. The constitutional amendment itself is from 2020."
         }
       ],
       "evidence": {
@@ -1261,7 +1290,7 @@
             "url": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
           },
           "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content",
-          "note": "The likely source is Juliana Gandra's UFV thesis, also presented at ABEP. A transliterated title in the catalog conflates this thesis with the separate Oliveira and Terra IPEA working paper. The thesis uses matching and differences-in-differences. Its results are predominantly negative."
+          "note": "The likely source is Juliana Gandra's UFV thesis, also presented at ABEP. A translated title in the catalog conflates this thesis with the separate Oliveira and Terra IPEA working paper. The thesis uses matching and differences-in-differences. Its results are predominantly negative."
         },
         {
           "index": 0,
@@ -1386,7 +1415,7 @@
             "current": "Early Ministry of Education data (2024) indicates 15% reduction in dropout rates in served regions and 25% increase in attendance in some schools, particularly in the Northeast. Enem participation increased 18%. Program too new for rigorous evaluation. Significant research opportunity for PhD students.",
             "correct": "Report school-abandonment trends as descriptive changes. Published ex-ante projections and later descriptive analyses should be attributed and distinguished from observed causal effects.",
             "evidenceUrl": "https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/2261/2026/Plen%C3%A1rio",
-            "note": "The 18% Enem figure also has no traceable source in the entry."
+            "note": "The 18% Enem figure also has no traceable source in the entry. A relevant 2026 projection is Abreu, Barros, Machado and Franco, Bolsas de estudo e evasão (https://repositorio-api.insper.edu.br/server/api/core/bitstreams/0900b226-d6b2-48b9-b26c-b4f1a2168838/content)."
           },
           {
             "field": "summaryLong",
@@ -1429,7 +1458,14 @@
             "current": 2016,
             "correct": 2015,
             "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
-            "note": "The paper distinguishes 2014 launch and 2015 delivery. Use implementation year consistently with the corresponding records. The randomized cohort began delivery in 2016."
+            "note": "The paper distinguishes 2014 launch and 2015 delivery. Use the first year of school delivery. The randomized cohort began delivery in 2016."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "pilot",
+            "correct": "ended",
+            "evidenceUrl": "https://www.governocidadao.rn.gov.br/smiv3/site/documentos/arquivo/1c9b858c4c26c45fce8a5ff22911d990.pdf",
+            "note": "The region-wide record covers all editions. The randomized trial evaluated a single cohort. The state report gives the funding period but does not identify the exact date of the last school activity."
           },
           {
             "field": "keyOutcomes.2",
@@ -1476,7 +1512,7 @@
       "evidence": {
         "current": "high",
         "proposed": "moderate",
-        "reason": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation. The state launched PIP in 2014, with first school delivery in 2015. The trial studies the 2016 cohort of the completed regional initiative. (https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf)"
+        "reason": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation. The state launched PIP in 2014, with first school delivery in 2015. The trial studies the 2016 cohort. The state closeout describes three completed editions and reports funding during 2014–2019. (https://www.governocidadao.rn.gov.br/smiv3/site/documentos/arquivo/1c9b858c4c26c45fce8a5ff22911d990.pdf)"
       }
     },
     {
@@ -1493,7 +1529,7 @@
             },
             "correct": {
               "metric": "Administrative coverage",
-              "effect": "Approximately 40 million students supported nationally in the period covered by the 2024 TCU audit.",
+              "effect": "The national audit release reports that the program serves approximately 40 million students annually.",
               "source": "Tribunal de Contas da União 2025 audit release"
             },
             "evidenceUrl": "https://portal.tcu.gov.br/imprensa/noticias/programa-nacional-de-alimentacao-escolar-precisa-melhorar-controle-interno-de-recursos",
@@ -1706,7 +1742,7 @@
           "title": "The Impact of Chile Crece Contigo (ChCC) on Child Development and Daycare Choices",
           "verdict": "NOT_FOUND",
           "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
-          "note": "Exact-title, RePEc, Behrman and University of Chile searches did not locate a 2013 paper with this title. The related published public-childcare centers study by Noboa-Hidalgo and Urzúa is a different treatment and has no Behrman authorship."
+          "note": "Exact-title, RePEc, Behrman publication and University of Chile searches did not locate a 2013 paper with this title. The related published public-childcare centers study by Noboa-Hidalgo and Urzúa is a different treatment and has no Behrman authorship."
         },
         {
           "index": 0,
@@ -1727,6 +1763,87 @@
         "current": "high",
         "proposed": "emerging",
         "reason": "The lone listed evaluation is unverifiable. Clarke et al. provide quasi-experimental evidence for prenatal outcomes. Add that evaluation and keep the rating scoped to the verified outcomes. Chile began implementation in 2007 and institutionalized the system in 2009. The active national successor brand is Chile Crece Más. (https://www.chileatiende.gob.cl/fichas/2161-chile-crece-mas-ex-chile-crece-contigo)"
+      }
+    },
+    {
+      "id": "chile-gratuidad",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Overall enrollment",
+              "effect": "No significant increase",
+              "source": "Bucarey et al. 2020"
+            },
+            "correct": {
+              "metric": "Enrollment responses across expansions",
+              "effect": "A study found no significant enrollment response to initial 2016 eligibility in most institutions, with an exception for traditional private universities. Later expansions showed gains in affected groups.",
+              "source": "Canals, Carvajal and Mizala 2024"
+            },
+            "evidenceUrl": "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/6/ID92_informe_final_v1.pdf",
+            "note": "Add the verified report. It distinguishes cohorts and reforms rather than generalizing the initial estimate to the entire policy."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Enrollment in quality institutions",
+              "effect": "Some positive reallocation",
+              "source": "MINEDUC 2020"
+            },
+            "correct": {
+              "metric": "Enrollment in higher-quality programs among top-ranked students",
+              "effect": "Positive reallocation among high-achieving students from low-income households.",
+              "source": "Martin and Puentes 2022"
+            },
+            "evidenceUrl": "https://bidat.gob.cl/contenido-web/recurso/solicitudes-de-colaboracion/ID14_informe_final.pdf/si",
+            "note": "Add the verified study. Its quality result is for a subgroup and does not come from the ministry's 2020 administrative balance."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Student debt",
+              "effect": "Reduced for covered students",
+              "source": "MINEDUC 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://portal.beneficiosestudiantiles.cl/gratuidad",
+            "note": "The benefit covers tuition and enrollment fees during the nominal program duration. The ministry's administrative balance does not estimate the amount of student debt avoided."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evidence suggests the policy has not significantly increased overall enrollment but has shifted enrollment patterns toward higher-quality institutions. The policy may have benefited students who would have enrolled anyway by reducing their debt burden rather than expanding access to new students.",
+            "correct": "Enrollment findings vary by expansion and subgroup. One study found few enrollment gains under the 2016 rules and increases for some groups under later expansions. Another study documents changes in program choice among high-achieving students.",
+            "evidenceUrl": "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/6/ID92_informe_final_v1.pdf"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of Free Tuition on College Enrollment and Completion",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://dspace.mit.edu/entities/publication/6bdad174-0396-444b-aaec-7da265c3d02e",
+          "note": "Exact-title, MIT, journal and RePEc searches did not identify the cited Bucarey et al. working paper. Bucarey's 2018 MIT thesis predicts effects of free college using regression discontinuity and a structural model for earlier aid. The cited title resembles a Kalamazoo scholarship study. Chile-specific alternatives are the 2024 Canals, Carvajal and Mizala and 2022 Martin and Puentes reports."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Balance de Gratuidad en Educación Superior",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Balance Mineduc 2020",
+            "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2021/01/BalanceMineduc2020.pdf#page=45"
+          },
+          "evidenceUrl": "https://www.mineduc.cl/wp-content/uploads/sites/19/2021/01/BalanceMineduc2020.pdf#page=45",
+          "note": "The official 2020 ministry balance contains a higher-education student-benefits section. It reports administrative coverage and does not estimate institutional quality shifts or debt effects."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Verified Chile-specific quasi-experimental work supports an emerging rating when cited directly. The currently listed evaluation could not be verified. Chile introduced the benefit in 2016. Mineduc publishes eligibility and participating institutions for the active nationwide 2026 benefit. (https://portal.beneficiosestudiantiles.cl/gratuidad)"
       }
     }
   ]
