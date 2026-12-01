@@ -84,7 +84,7 @@
       ],
       "proposedEvidence": "emerging",
       "reason": "One propensity-score matching study estimates outcomes for recipients of the school meals program governed by Law 622, with identification depending on observed covariates.",
-      "note": "The study estimates the effect of receiving meals governed by Law 622 using pre-pandemic surveys. The estimates concern meal receipt.",
+      "note": "The study uses pre-pandemic surveys to estimate the effect of receiving school meals under Law 622. The law’s procurement provisions are outside the estimand.",
       "searched": [
         "Web search | Bolivia (\"Ley 622\" OR \"Alimentación Complementaria Escolar\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
         "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, minedu.gob.bo, udape.gob.bo, iisec.ucb.edu.bo) | Bolivia (\"Ley 622\" OR \"Alimentación Complementaria Escolar\") (impact OR effects OR evaluación OR resultados)",
@@ -277,9 +277,9 @@
             "Juliana Márquez Zúñiga"
           ],
           "year": 2011,
-          "title": "Impacto del Programa Computadores para Educar en la deserción estudiantil, el logro escolar y el ingreso a la educación superior",
+          "title": "Impacto del Programa “Computadores para Educar” en la deserción estudiantil, el logro escolar y el ingreso a la educación superior",
           "journal": "Documentos CEDE, Universidad de los Andes",
-          "url": "https://ideas.repec.org/p/col/000089/008744.html",
+          "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/3234.pdf",
           "methodology": "instrumental-variables",
           "keyFinding": "Among students in Colombian public schools, program exposure reduced dropout, increased Saber 11 scores and increased higher education entry, with larger estimates for longer exposure.",
           "evidenceQuote": "aumenta la probabilidad de ingresar a la educación superior."
@@ -325,9 +325,12 @@
     },
     {
       "id": "colombia-decreto-1411-de-2022-2022",
-      "verdict": "RELATED_DOCUMENTED",
-      "relatedId": "colombia-de-cero-a-siempre",
-      "note": "Decree regulates early education under the documented Law 1804 policy."
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Colombia \"Decreto 1411 de 2022\" early education preschool regulation \"evaluación de impacto\" efectos matrícula calidad",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, dnp.gov.co, mineducacion.gov.co, icfes.gov.co, prosperidadsocial.gov.co) | Colombia \"Decreto 1411 de 2022\" early education preschool regulation \"evaluación de impacto\" efectos matrícula calidad"
+      ],
+      "note": "The decree regulates early education providers in the framework of De Cero a Siempre, which has a documented entry. The search did not identify an outcome estimate for the 2022 provider rules."
     },
     {
       "id": "colombia-decreto-1421-de-2017-2017",
@@ -1314,9 +1317,13 @@
     },
     {
       "id": "guatemala-acuerdo-gubernativo-526-2003-creacion-del-2003",
-      "verdict": "RELATED_DOCUMENTED",
-      "relatedId": "guatemala-bilingual-intercultural",
-      "note": "The agreement creates the vice ministry overseeing the documented bilingual intercultural policy."
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | Guatemala \"Viceministerio de Educación Bilingüe e Intercultural\" acuerdo 526-2003 impacto evaluación resultados",
+        "Web search | Guatemala \"Acuerdo Gubernativo 526-2003\" \"Viceministerio de Educación Bilingüe e Intercultural\" outcomes impact evaluación resultados",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, mineduc.gob.gt, segeplan.gob.gt, mides.gob.gt, ine.gob.gt) | Guatemala \"Acuerdo Gubernativo 526-2003\" \"Viceministerio de Educación Bilingüe e Intercultural\" outcomes impact evaluación resultados"
+      ],
+      "note": "The bilingual education program is documented separately. The agreement establishes the vice ministry responsible for oversight."
     },
     {
       "id": "guatemala-acuerdo-nacional-de-educacion-2024-2035-2024",
@@ -1836,13 +1843,29 @@
     },
     {
       "id": "mexico-ley-general-de-educacion-1993",
-      "verdict": "NONE_FOUND",
+      "verdict": "FOUND",
+      "studies": [
+        {
+          "authors": [
+            "Diego de la Fuente Stevens"
+          ],
+          "year": 2026,
+          "title": "Compulsory Education, Life Trajectories, and Intergenerational Mobility: Evidence from Mexico’s 1993 Schooling Reform",
+          "journal": "IZA Discussion Paper 18864",
+          "url": "https://www.iza.org/publications/dp/18864/compulsory-education-life-trajectories-and-intergenerational-mobility-evidence-from-mexicos-1993-schooling-reform",
+          "methodology": "regression-discontinuity",
+          "keyFinding": "In birth cohorts analyzed using Mexico’s 2020 census, the reform increased literacy by 4.5 percentage points and lower-secondary completion by 3.8 percentage points among Indigenous people near the cohort threshold.",
+          "evidenceQuote": "Indigenous literacy rose by 4.5 percentage points"
+        }
+      ],
+      "proposedEvidence": "emerging",
+      "reason": "One regression-discontinuity study evaluates the compulsory lower-secondary schooling provision enacted in the 1993 reform.",
+      "note": "This is also listed under the 1993 constitutional amendment. The estimate covers the compulsory schooling provision.",
       "searched": [
         "Web search | México (\"Ley General de Educación de 1993\" OR \"descentralización\" OR \"ANMEB\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
         "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, coneval.org.mx, gob.mx, sep.gob.mx, inee.edu.mx, mejoredu.gob.mx) | México (\"Ley General de Educación de 1993\" OR \"descentralización\") (impact OR effects OR evaluación OR resultados)",
         "Web search | Mexico education decentralization 1992 ANMEB 1993 General Education Law effect school enroll Mexico empirical learning achievement effects Galiani"
-      ],
-      "note": "The 1993 constitutional requirement for lower-secondary schooling has an evaluation under its own catalog entry. Other studies group the 1992 decentralization agreement with the general law."
+      ]
     },
     {
       "id": "mexico-ley-general-de-educacion-2019",
@@ -2119,9 +2142,13 @@
     },
     {
       "id": "mexico-programa-especial-de-educacion-intercultural-2014",
-      "verdict": "RELATED_DOCUMENTED",
-      "relatedId": "mexico-intercultural-bilingual",
-      "note": "The special program implements and extends the intercultural education policy covered by the documented entry."
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web search | \"Programa Especial de Educación Intercultural\" 2014-2018 impacto evaluación resultados México",
+        "Web search | México \"Programa Especial de Educación Intercultural\" 2014-2018 efecto resultados evaluación impacto learning access outcomes",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, coneval.org.mx, gob.mx, sep.gob.mx, inee.edu.mx, mejoredu.gob.mx) | México \"Programa Especial de Educación Intercultural\" 2014-2018 efecto resultados evaluación impacto learning access outcomes"
+      ],
+      "note": "The documented bilingual education policy focuses on Indigenous-language instruction. This special program sets wider cross-sector and intercultural strategies for 2014–2018."
     },
     {
       "id": "mexico-programa-institucional-del-consejo-nacional-de-2014",
@@ -2245,14 +2272,34 @@
     },
     {
       "id": "mexico-reforma-a-los-articulos-3o-y-31-constitucionales-2012",
-      "verdict": "NONE_FOUND",
+      "verdict": "FOUND",
+      "studies": [
+        {
+          "authors": [
+            "Lucas N. Garcez",
+            "Cecilia Peluffo",
+            "María Padilla-Romo",
+            "Mayra Pineda-Torres"
+          ],
+          "year": 2024,
+          "title": "Improvements in Schooling Opportunities and Teen Births",
+          "journal": "IZA Discussion Paper 16791",
+          "url": "https://docs.iza.org/dp16791.pdf#page=3",
+          "methodology": "difference-in-differences",
+          "sampleSize": 2456,
+          "keyFinding": "After Mexico’s 2012 upper-secondary mandate, the number of students increased by 7.5% and teenage first births declined by 2.8% in municipalities with larger school expansions relative to those with smaller expansions.",
+          "evidenceQuote": "teenage first births in high-exposure municipalities decreased by 2.8 percent after the reform"
+        }
+      ],
+      "proposedEvidence": "emerging",
+      "reason": "One difference-in-differences study links the reform-driven expansion of high school capacity to enrollment and teen births.",
+      "note": "The sample size counts municipalities, including 511 with higher exposure and 1,945 with lower exposure.",
       "searched": [
         "Web search | México (\"obligatoriedad de la educación media superior\" OR \"2012\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
         "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, coneval.org.mx, gob.mx, sep.gob.mx, inee.edu.mx, mejoredu.gob.mx) | México (\"obligatoriedad de la educación media superior\" OR \"2012\") (impact OR effects OR evaluación OR resultados)",
         "Web search | México (\"obligatoriedad de la educación media superior\" OR \"Constitutional reform making upper secondary school compulsory\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
         "Web search | Mexico compulsory upper secondary education 2012 constitutional reform effect upper secondary schooling graduation exogenous evaluation compulsory"
-      ],
-      "note": "Screened for outcome studies of the named intervention."
+      ]
     },
     {
       "id": "mexico-reforma-al-articulo-3o-constitucional-de-1934-1934",
@@ -2290,15 +2337,46 @@
           "methodology": "regression-discontinuity",
           "keyFinding": "Among Mexican birth cohorts near the 1993 reform cutoff, the mandate raised average schooling but produced no detectable effect on earnings or employment choices in the 2009–2017 analysis.",
           "evidenceQuote": "average school attendance, was an insufficient policy to exert impacts on labour market earnings in Mexico during the period analysed."
+        },
+        {
+          "authors": [
+            "Diego de la Fuente Stevens"
+          ],
+          "year": 2026,
+          "title": "Compulsory Education, Life Trajectories, and Intergenerational Mobility: Evidence from Mexico’s 1993 Schooling Reform",
+          "journal": "IZA Discussion Paper 18864",
+          "url": "https://www.iza.org/publications/dp/18864/compulsory-education-life-trajectories-and-intergenerational-mobility-evidence-from-mexicos-1993-schooling-reform",
+          "methodology": "regression-discontinuity",
+          "keyFinding": "In birth cohorts analyzed using Mexico’s 2020 census, the reform increased literacy by 4.5 percentage points and lower-secondary completion by 3.8 percentage points among Indigenous people near the cohort threshold.",
+          "evidenceQuote": "Indigenous literacy rose by 4.5 percentage points"
+        },
+        {
+          "authors": [
+            "Mingming Ma",
+            "Jenjira Yahirun",
+            "Joseph Saenz",
+            "Connor Sheehan"
+          ],
+          "year": 2021,
+          "title": "Offspring Educational Attainment and Older Parents’ Cognition in Mexico",
+          "journal": "Demography",
+          "doi": "10.1215/00703370-8931725",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894606/",
+          "methodology": "instrumental-variables",
+          "sampleSize": 8968,
+          "keyFinding": "Among 8,968 Mexican parents age 50 or older interviewed in 2012, additional schooling of adult children instrumented with the 1993 mandate increased parents’ overall cognition, particularly in verbal learning, fluency and orientation.",
+          "evidenceQuote": "each year of offspring schooling was associated with higher overall cognition among parents"
         }
       ],
-      "proposedEvidence": "emerging",
-      "reason": "A fuzzy regression-discontinuity analysis identifies schooling gains for cohorts around the compulsory-attendance threshold.",
+      "proposedEvidence": "moderate",
+      "reason": "Two cohort-discontinuity studies estimate gains in schooling, and a further instrumental-variable analysis estimates effects on parental cognition.",
       "searched": [
         "Web search | México (\"obligatoriedad de la secundaria\" OR \"1993\") (\"evaluación de impacto\" OR efectos OR resultados OR \"impact evaluation\" OR estimación OR estudio)",
         "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, coneval.org.mx, gob.mx, sep.gob.mx, inee.edu.mx, mejoredu.gob.mx) | México (\"obligatoriedad de la secundaria\" OR \"1993\") (impact OR effects OR evaluación OR resultados)",
         "Web search | México (\"obligatoriedad de la secundaria\" OR \"Constitutional reform making secondary school compulsory\") (\"impact evaluation\" OR \"difference in differences\" OR \"regression discontinuity\" OR efectos OR resultados)",
-        "Web search | Mexico 1993 compulsory lower secondary schooling reform compulsory schooling causal effects 1993 education Mexico difference in differences"
+        "Web search | Mexico 1993 compulsory lower secondary schooling reform compulsory schooling causal effects 1993 education Mexico difference in differences",
+        "Web search | \"Offspring Educational Attainment and Older Parents’ Cognition in Mexico\" \"1993\" sample 1993 compulsory law Ma Yahirun Saenz",
+        "Domain-filtered web search (scholar.google.com, developmentevidence.3ieimpact.org, 3ieimpact.org, povertyactionlab.org, publications.iadb.org, openknowledge.worldbank.org, nber.org, ideas.repec.org, scielo.org, scielo.org.mx, scielo.org.co, scielo.org.bo, scielo.org.do, scielo.org.gt, coneval.org.mx, gob.mx, sep.gob.mx, inee.edu.mx, mejoredu.gob.mx) | \"Offspring Educational Attainment and Older Parents’ Cognition in Mexico\" \"1993\" sample 1993 compulsory law Ma Yahirun Saenz"
       ]
     },
     {
