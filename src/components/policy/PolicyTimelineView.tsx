@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo } from 'react';
-import { COUNTRY_LABELS, Policy } from '@/types/policy';
+import { COUNTRY_LABELS, PolicyIndexEntry } from '@/types/policy';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace } from '@/lib/format';
 
@@ -11,14 +11,14 @@ export function PolicyTimelineView({
   policies,
   onPolicyClick,
 }: {
-  policies: Policy[];
-  onPolicyClick: (policy: Policy) => void;
+  policies: PolicyIndexEntry[];
+  onPolicyClick: (policy: PolicyIndexEntry) => void;
 }) {
   const decades = useMemo(() => {
     const sorted = [...policies].sort(
       (a, b) => a.yearStart - b.yearStart || a.name.localeCompare(b.name)
     );
-    const groups = new Map<number, Policy[]>();
+    const groups = new Map<number, PolicyIndexEntry[]>();
     for (const policy of sorted) {
       const decade = Math.floor(policy.yearStart / 10) * 10;
       const bucket = groups.get(decade) ?? [];

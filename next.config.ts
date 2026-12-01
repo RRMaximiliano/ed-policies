@@ -7,8 +7,9 @@ const nextConfig: NextConfig = {
   output: 'export',
   basePath,
   assetPrefix: isProd ? '/ed-policies/' : '',
-  // Exposed for plain <a> links to files in public/ (the data downloads), which
-  // next/link does not prefix. Read it through BASE_PATH in src/lib/site.ts.
+  // Next adds the basePath to links and assets but not to fetch() or to plain <a>
+  // links to files in public/. Client fetches (src/lib/data.ts) and the data
+  // download links (BASE_PATH in src/lib/site.ts) read it from here.
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
   },

@@ -15,11 +15,16 @@ import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
-import { policyById } from '@/data/catalog';
 import { ArrowUpRight } from 'lucide-react';
 
 interface PolicyRecordProps {
   policy: Policy;
+  /**
+   * Name of the documented entry a listed entry points to (relatedDocumented).
+   * The caller resolves it, so this component never imports the full catalog:
+   * the home dialog uses the light index, static pages the catalog.
+   */
+  relatedName?: string;
   /** 'h1' on standalone pages, 'h2' inside the dialog (which carries its own sr-only DialogTitle). */
   headingLevel?: 'h1' | 'h2';
   /**
@@ -34,6 +39,7 @@ type SectionHeadingTag = 'h2' | 'h3';
 
 export function PolicyRecord({
   policy,
+  relatedName,
   headingLevel = 'h2',
   taxonomyClassName = '',
 }: PolicyRecordProps) {
@@ -82,7 +88,7 @@ export function PolicyRecord({
   );
 
   const related = policy.entryType === 'listed' && policy.relatedDocumented
-    ? policyById.get(policy.relatedDocumented)
+    ? { id: policy.relatedDocumented, name: relatedName ?? policy.relatedDocumented }
     : undefined;
 
   return (

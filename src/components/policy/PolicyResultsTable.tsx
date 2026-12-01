@@ -5,23 +5,23 @@ import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
   POLICY_TYPE_LABELS,
-  Policy,
+  PolicyIndexEntry,
   PolicySortKey,
   PolicySortState,
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { formatPlace, formatYears, studyCount, studyCountLabel } from '@/lib/format';
+import { formatPlace, formatYears, studyCountLabel } from '@/lib/format';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 
 interface PolicyResultsTableProps {
-  policies: Policy[];
+  policies: PolicyIndexEntry[];
   sort: PolicySortState;
   onSortChange: (sort: PolicySortState) => void;
-  onPolicyClick: (policy: Policy) => void;
+  onPolicyClick: (policy: PolicyIndexEntry) => void;
   selectedCompareIds: string[];
   compareLimit?: number;
-  onToggleCompare: (policy: Policy) => void;
+  onToggleCompare: (policy: PolicyIndexEntry) => void;
 }
 
 const sortableColumns: Array<{
@@ -133,7 +133,7 @@ export function PolicyResultsTable({
                 <td className="px-3 py-4">
                   <EvidenceMeter quality={policy.evidenceQuality} />
                 </td>
-                <td className="meta px-3 py-4 text-foreground">{studyCount(policy) ?? '-'}</td>
+                <td className="meta px-3 py-4 text-foreground">{policy.studyCount ?? '-'}</td>
                 <td className="px-3 py-4 text-sm text-muted-foreground">
                   {formatList(policy.policyTypes.map((type) => POLICY_TYPE_LABELS[type]))}
                 </td>
@@ -154,7 +154,7 @@ export function PolicyResultsTable({
         {policies.map((policy) => {
           const isSelected = selectedCompareIds.includes(policy.id);
           const isDisabled = !isSelected && selectedCompareIds.length >= compareLimit;
-          const studies = studyCount(policy);
+          const studies = policy.studyCount;
 
           return (
             <li
@@ -253,10 +253,10 @@ function CompareControl({
   disabled,
   onToggleCompare,
 }: {
-  policy: Policy;
+  policy: PolicyIndexEntry;
   checked: boolean;
   disabled: boolean;
-  onToggleCompare: (policy: Policy) => void;
+  onToggleCompare: (policy: PolicyIndexEntry) => void;
 }) {
   // Quiet until the row is hovered, focused, or checked.
   return (

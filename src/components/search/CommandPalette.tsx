@@ -11,11 +11,11 @@ import {
   CommandList,
   CommandSeparator,
 } from '@/components/ui/command';
-import { Policy, COUNTRY_LABELS } from '@/types/policy';
+import { PolicyIndexEntry, COUNTRY_LABELS } from '@/types/policy';
 import { useFilterStore } from '@/store/filterStore';
 
 interface CommandPaletteProps {
-  policies: Policy[];
+  policies: PolicyIndexEntry[];
 }
 
 export function CommandPalette({ policies }: CommandPaletteProps) {
@@ -37,7 +37,7 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
   }, []);
 
   const handleSelect = useCallback(
-    (policy: Policy) => {
+    (policy: PolicyIndexEntry) => {
       setOpen(false);
       setSearch('');
       router.push(`/policies/${policy.id}`);

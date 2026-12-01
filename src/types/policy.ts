@@ -317,6 +317,35 @@ export interface ListedPolicy extends PolicyBase {
 
 export type Policy = DocumentedPolicy | ListedPolicy;
 
+/**
+ * The fields the home page browser needs, built from policies.json by
+ * scripts/build-policy-index.mjs (keep its INDEX_FIELDS in step). studyCount is
+ * null for a listed policy, as studyCount() in src/lib/format.ts.
+ */
+export type PolicyIndexEntry = Pick<
+  Policy,
+  | 'id'
+  | 'name'
+  | 'nameLocal'
+  | 'acronym'
+  | 'country'
+  | 'jurisdiction'
+  | 'instrument'
+  | 'yearStart'
+  | 'yearEnd'
+  | 'isActive'
+  | 'policyTypes'
+  | 'affectedPopulations'
+  | 'summaryShort'
+  | 'entryType'
+  | 'evidenceQuality'
+> & { studyCount: number | null };
+
+/** Long text the home page search reads, fetched once the first query is typed. */
+export type PolicySearchText = Partial<
+  Pick<DocumentedPolicy, 'summaryLong' | 'objectives' | 'impactSummary'>
+>;
+
 // Filter state interface
 export interface FilterState {
   searchQuery: string;
