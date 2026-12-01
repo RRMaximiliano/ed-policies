@@ -1,4 +1,21 @@
 {
+  "https://ambiente.gob.do/educacion-ambiental/capacitaciones-y-labor-social/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "30 horas de labor social ambiental contempladas en la Ley 179-03": true
+    }
+  },
+  "https://becas.gob.do/sobre-el-sistema": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Sistema Nacional de Becas y Crédito de Apoyo Educativo": true,
+      "Decreto No. 549-21": true
+    }
+  },
   "https://biblioteca.enj.org/bitstream/handle/123456789/124884/LE342-2022.pdf?sequence=5": {
     "status": 500,
     "contentType": "text/html; charset=iso-8859-1",
@@ -6,6 +23,22 @@
     "checks": {
       "Deroga el Dec. Num 102-13, del 12 de abril de 2013": false,
       "G. O. No. 11076 del 29 de julio de 2022": false
+    }
+  },
+  "https://ideice.gob.do/descargas.php?descarga=Resoluci%C3%B3n+IDEICE+N%C3%BAm.+03-2026&nombre=MjAyNjA0MjkxMzEyMTUucGRm&return=20260429131215&ruta=cGRmL2xlZ2FsLw%3D%3D": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "en uso de las atribuciones que le confiere la Ordenanza No. 03-2008": true
+    }
+  },
+  "https://ideice.gob.do/terminos-de-uso": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "creado y puesto en vigencia mediante la Ordenanza 03-2008": true
     }
   },
   "https://inabie.gob.do/files/138/Planificacion-Estrategica-Institucional/460/Plan-estrategico-Inabie-2014-2018pdf.pdf": {
@@ -17,6 +50,15 @@
       "26 de mayo de 2014": true
     }
   },
+  "https://inabie.gob.do/files/138/Planificacion-Estrategica-Institucional/461/PLAN-ESTRATEGICO-2019-2020.pdf": {
+    "status": 200,
+    "contentType": "application/octet-stream",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "PLAN ESTRATÉGICO 2019-2020": false,
+      "16 de diciembre del 2018": false
+    }
+  },
   "https://inabie.gob.do/files/138/Planificacion-Estrategica-Institucional/464/Plan-Estrategico-Institucional-2021-2024.pdf": {
     "status": 200,
     "contentType": "application/octet-stream",
@@ -25,6 +67,24 @@
       "Republica Dominicana, Junio 2021": true,
       "ESTRATEGICO INSTITUCIONAL 2021-2024": true,
       "INABIE": true
+    }
+  },
+  "https://inafocam.gob.do/transparencia/storage/uploads/estructura-organica/01M0B6X4T0YR7EZGPQC734RR4P.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Ordenanza núm. 25-2017 que establece el Reglamento del Inafocam": true,
+      "Resolución núm. 004-2025": true
+    }
+  },
+  "https://inafocam.gob.do/wp-content/uploads/2026/11/Resolucion-Num.-003-2026-que-aprueba-el-Manual-de-Cargos-Comunes-y-Tipicos-del-Inafocam.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Ordenanza núm. 25-2017, que modifica la Ordenanza núm. 5-2004": false,
+      "facultades para dirigir y administrar los recursos humanos": false
     }
   },
   "https://inaipi.gob.do/transparencia/seccion/base-legal/leyes/": {
@@ -55,6 +115,16 @@
       "Programa de Atencion Integral de Base Familiar y Comunitaria": true,
       "Centros de Atencion Integral a la Primera Infancia (CAIPI)": true,
       "Segun lo establecido en el articulo 41 de la ley 342 -22": true
+    }
+  },
+  "https://map.gob.do/COEDOM/Home/Details/25143?Ruta=1": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "456-23": true,
+      "28 de septiembre del 2023": true,
+      "el CAID es transferido al Ministerio de Educación": true
     }
   },
   "https://map.gob.do/COEDOM/Home/Details/98?Ruta=2": {
@@ -100,6 +170,24 @@
       "fue creado despues de este largo proceso, mediante la Ley No. 33 -98 del 16 de enero": true
     }
   },
+  "https://mescyt.gob.do/noticias/santos-badia-anuncia-transformacion-integral-del-sistema-educativo-dominicano/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Ley núm. 5778, del año 1961": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mescyt.gob.do'"
+  },
+  "https://mescyt.gob.do/programas/ingles-de-inmersion/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Inglés de Inmersión para la Competitividad inició en el año 2005": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mescyt.gob.do'"
+  },
   "https://mescyt.gob.do/wp-content/uploads/2022/02/LEY-139-01-DE-EDUCACION-SUPERIOR-CIENCIA-Y-TECNOLOGIA.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -107,6 +195,24 @@
     "checks": {
       "2001": true,
       "139-01": true
+    }
+  },
+  "https://ministeriodeeducacion.gob.do/comunicaciones/noticias/ministerio-de-educacion-presenta-el-servicio-permanente-de-alfabetizacion-que-impactara-a-mas-de-32-mil-jovenes-y-adultos-este-ano": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "El Decreto 341-23 transfiere al Minerd la gestión del Plan Quisqueya Aprende Contigo": true,
+      "Servicio Permanente de Alfabetización": true
+    }
+  },
+  "https://ministeriodeeducacion.gob.do/comunicaciones/noticias/ministerio-de-educacion-tiene-acuerdos-con-119-colegios-para-recibir-a-estudiantes-sin-cupo-en-las-escuelas-publicas": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Orden Departamental No. 25-2024": true,
+      "da continuidad al Programa de Atención a la Sobrepoblación Escolar (PASE)": true
     }
   },
   "https://ministeriodeeducacion.gob.do/media/banners/23a9fd900516836c8a18b67b5d6b6897137c83c9orden-departamental-16-2024pdf.pdf": {
@@ -134,6 +240,17 @@
     "checks": {
       "Ordenanza 04-2018 que norma los servicios y estrategias para los estudiantes con necesidades especificas de apoyo educativo": true,
       "Ordenanza No. 24-2017 que reglamenta el Sistema Competitivo de seleccion de Directores Regionales y Distritales, de fecha 22 de noviembre de 2017": true
+    }
+  },
+  "https://ministeriodeeducacion.gob.do/transparencia/file/descarga?category=compras-y-contrataciones-publicas&fileExt=pdf&fileName=lcZ-pprovedores-noviembre-2025pdf.pdf&fileNombre=P.PROVEDORES+NOVIEMBRE+2025.pdf&subcategory=relacion-de-estado-de-cuentas-de-suplidores": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "PROGRAMA DE ATENCION A LA SOBREPOBLACION ESCOLAR (PASE) 2024-2025": false,
+      "SOBREPOBLACION ESCOLAR (PASE)": false,
+      "2024-2025": true,
+      "DRACEP-346-2025": false
     }
   },
   "https://ministeriodeeducacion.gob.do/transparencia/media/base-legal-de-la-institucion/decretos/2Kc-decreto-que-declara-de-alta-prioridad-nacional-el-proceso-de-reforma-y-modernizacion-del-sector-educativo-de-nivel-preuniversitario-no-365-23-de-fecha-15-de-agosto-de-2023pdf.pdf": {
@@ -467,6 +584,15 @@
       "26 de Julio 2023": true
     }
   },
+  "https://pubdocs.worldbank.org/en/477701525361926625/6-Cluster-Empleo-PJE-Paloma-120425-video.pdf": {
+    "status": 404,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Programa Juventud y Empleo": false,
+      "En 2002 el Ministerio de Trabajo de Republica Dominicana puso": false
+    }
+  },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/1.-politica-de-formacion-docente-integral-de-calidad-y-equidad.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -599,6 +725,54 @@
       "G. O. No. 11037 del 15 de septiembre de 2021": true
     }
   },
+  "https://transparencia.uasd.edu.do/wp-content/uploads/2025/02/06_ley_no._5778-61_ley_de_autonomia_de_la_uasd.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1961": true,
+      "LEY 5778 DE AUTONOMÍA DE LA UASD": true
+    }
+  },
+  "https://vicepresidencia.gob.do/raquel-pena-inaugura-centro-que-impartira-ingles-por-inmersion-en-santiago-continuando-con-la-meta-de-fortalecer-el-bilinguismo/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "desde su etapa piloto": true,
+      "en el año 2005": true,
+      "Inglés de Inmersión": true
+    }
+  },
+  "https://www.fao.org/4/ai642s/ai642s.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1996": true,
+      "Programa de Alimentación Escolar": true,
+      "Año en que se inició": true
+    }
+  },
+  "https://www.inabie.gob.do/transparencia/plan-estrategico-institucional/planificacion-estrategica-institucional": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "PLAN ESTRATEGICO 2019-2020": true,
+      "PLAN ESTRATEGICO INABIE 2020-2021": true,
+      "PLAN ESTRATEGICO INSTITUCIONAL 2021-2024": true
+    }
+  },
+  "https://www.minerd.gob.do/docs/direccion-de-educacion-especial/BPjy-manual-aeiepdf.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "en conformidad con la Ordenanza 04/2018": false
+    },
+    "error": "curl: (28) SSL connection timeout"
+  },
   "https://www.minerd.gob.do/transparencia/media/plan-estrategico-institucional-pei/memorias-institucionales/1AO-memoria-institucional-minerd-2024-v20pdf.pdf": {
     "status": 0,
     "contentType": null,
@@ -645,6 +819,52 @@
       "Prepara para el ano escolar": false
     },
     "error": "Command failed: curl -sSL --connect-timeout 20 --max-time 600 -A Mozilla/5.0 (compatible; ed-policies-catalog/1.0) -o /var/folders/v8/x9lzz55x4271yzgdzddkjxdm0000gn/T/siteal-RScJ6c/body -w %{http_code}\t%{content_type} https://www.minerd.gob.do/transparencia/media/plan-estrategico-institucional-pei/memorias-institucionales/zyv-memoria-institucional-2025-version-002-00pdf.pdf"
+  },
+  "https://www.ministeriodeeducacion.gob.do/docs/direccion-de-educacion-especial/BPjy-manual-aeiepdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "en conformidad con la Ordenanza 04/2018": true
+    }
+  },
+  "https://www.oecd.org/content/dam/oecd/es/publications/reports/2022/12/multi-dimensional-review-of-the-dominican-republic_eef3788b/8044a9c9-es.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "El programa Juventud y Empleo, ahora interrumpido": true,
+      "La primera fase se implementó entre 2002 y 2006": true,
+      "entre 2012 y 2014": true
+    }
+  },
+  "https://www.oecd.org/es/publications/estudio-multidimensional-de-la-republica-dominicana_8044a9c9-es/full-report/component-9.html": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "El programa Juventud y Empleo, ahora interrumpido": false,
+      "entre 2002 y 2014": false
+    }
+  },
+  "https://www.presidencia.gob.do/noticias/mescyt-fortalece-dialogo-con-sectores-universitarios-para-impulsar-transformacion": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "vigencia de la Ley 5778": true
+    }
+  },
+  "https://www.presidencia.gob.do/noticias/presidente-abinader-emite-el-decreto-309-26-que-crea-comision-ejecutiva-para-la": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "creada mediante el Decreto 173-16, del 24 de junio de 2016": false,
+      "la Comisión Ejecutiva coordinará sus trabajos con la Comisión Nacional": true,
+      "Decreto 173-16": true,
+      "24 de junio de 2016": true
+    }
   },
   "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/637885545869108970-RESOLUCION-APROBATORIA-Y-MOyF-ISFODOSU.pdf": {
     "status": 200,
