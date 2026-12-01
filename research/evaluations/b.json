@@ -1429,14 +1429,23 @@
     },
     {
       "id": "brazil-programa-nacional-de-integracao-da-educacao-2005",
-      "verdict": "NONE_FOUND",
-      "searched": [
-        "Web index: Brasil \"PROEJA\" PROEJA (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
-        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
-        "Web index: Brasil (\"PROEJA\" OR \"PROEJA\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
-        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
-        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
-        "Web index: PROEJA impacto egressos emprego renda concluintes institutos federais estudo outcomes"
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "A case study surveys graduates of one federal institute course, with self-reported outcomes and no comparison group.",
+      "studies": [
+        {
+          "authors": [
+            "Mauro de Lima Souza"
+          ],
+          "year": 2023,
+          "title": "O impacto do curso PROEJA técnico em edificações no desenvolvimento de seus egressos",
+          "journal": "Instituto Federal de Brasília, undergraduate thesis",
+          "url": "https://repositorio.ifb.edu.br/items/baa4e7f1-7ded-4f89-af57-77bc6ae5e6b9",
+          "methodology": "descriptive",
+          "sampleSize": 24,
+          "keyFinding": "All 24 responding graduates of the PROEJA building-technology course at Instituto Federal de Brasília reported that the training helped them enter the labor market.",
+          "evidenceQuote": "a formação potencializou a entrada no mercado de trabalho"
+        }
       ]
     },
     {
@@ -1685,6 +1694,272 @@
         "Web index: Uruguay \"Beca Docente Acreditado\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
         "Web index: Uruguay (\"Beca Docente Acreditado\" OR \"Docente Acreditado Scholarship\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
         "Web index: Uruguay (\"Beca Docente Acreditado\" OR \"Docente Acreditado Scholarship\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-becas-butia-de-educacion-media-publica-1986",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Becas Butiá\" Becas de Apoyo Económico Butiá (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Becas Butiá\" OR \"Butiá Scholarships\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"Becas Butiá\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"Becas Butiá\" OR \"Butiá Scholarships\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"Becas Butiá\" OR \"Butiá Scholarships\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Uruguay becas apoyo económico educación media beca butiá evaluación impacto educativa becas enseñanza media asistencia deserción becarios"
+      ],
+      "note": "Public sources show scholarship awards, participation and administrative changes. The related report on affirmative action estimates the change in access to these scholarships after a quota reform."
+    },
+    {
+      "id": "uruguay-centros-maria-espinola-2020",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "INEEd compares changes in measured outcomes with a group of similar centers and reports considerable variation in implementation.",
+      "studies": [
+        {
+          "authors": [
+            "Fedora Carbajal",
+            "Meliza González",
+            "Carmen Haretche",
+            "Sofía Mannise",
+            "Ivana Pequeño"
+          ],
+          "year": 2026,
+          "title": "Evaluación de los centros María Espínola",
+          "journal": "Instituto Nacional de Evaluación Educativa",
+          "url": "https://www.ineed.edu.uy/images/publicaciones/informes/Evaluacion-centros-Maria-Espinola.pdf",
+          "methodology": "difference-in-differences",
+          "keyFinding": "Across Uruguayan lower-secondary centers studied from 2022 to 2025, INEEd found no meaningful difference in changes in Aristas reading or mathematics performance between María Espínola centers and comparison centers.",
+          "evidenceQuote": "Los logros en lectura y matemática en Aristas son algo menores que en 2022 en ambos grupos de instituciones"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-compromiso-de-politica-educativa-nacional-2025-2025",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Compromiso de Política Educativa Nacional 2025-2030\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Compromiso de Política Educativa Nacional 2025-2030\" OR \"National Education Policy Commitment 2025-2030\") 2025 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-decreto-104-014-de-reglamentacion-del-sistema-de-2014",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Decreto 104/014 de reglamentación del sistema de enseñanza terciaria privada\" 104/014 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Decreto 104/014 de reglamentación del sistema de enseñanza terciaria privada\" OR \"Private tertiary education regulation (2014)\") 104/014 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-decreto-125-026-de-reglamentacion-del-sistema-de-2026",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Decreto 125/026 de reglamentación del sistema de enseñanza terciaria privada\" 125/026 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Decreto 125/026 de reglamentación del sistema de enseñanza terciaria privada\" OR \"Private tertiary education regulation (2026)\") 125/026 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-decreto-308-995-de-reglamentacion-del-sistema-de-1995",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Decreto 308/995 de reglamentación del sistema de enseñanza terciaria privada\" 308/995 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Decreto 308/995 de reglamentación del sistema de enseñanza terciaria privada\" OR \"Private tertiary education regulation (1995)\") 308/995 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-decreto-ley-de-creacion-de-la-universidad-del-1942",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Decreto-Ley de creación de la Universidad del Trabajo del Uruguay\" UTU 10.225 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Decreto-Ley de creación de la Universidad del Trabajo del Uruguay\" OR \"Decree-Law creating the Labor University of Uruguay\") 10.225 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-decreto-ley-sobre-titulos-profesionales-de-1984",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Decreto-Ley sobre títulos profesionales de universidades privadas\" 15.661 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Decreto-Ley sobre títulos profesionales de universidades privadas\" OR \"Decree-Law on private university degrees\") 15.661 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-formacion-profesional-basica-2007",
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "The evaluation uses administrative outcomes to compare students in vocational and conventional lower-secondary routes, with differences in their starting profiles.",
+      "studies": [
+        {
+          "authors": [
+            "Instituto Nacional de Evaluación Educativa"
+          ],
+          "year": 2021,
+          "title": "Evaluación del Plan Formación Profesional Básica (2007)",
+          "journal": "Instituto Nacional de Evaluación Educativa",
+          "url": "https://www.ineed.edu.uy/images/publicaciones/fpb/2021/Evaluacion-FPB-Objetivo-5.pdf",
+          "methodology": "descriptive",
+          "keyFinding": "Among older lower-secondary students in 2019, the promotion rate was 61% in Formación Profesional Básica versus 54% in Ciclo Básico Tecnológico, with repetition rates of 19% and 27%, respectively.",
+          "evidenceQuote": "la aprobación fue de 61% en formación profesional básica y de 54% en ciclo básico tecnológico"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-acciones-afirmativas-para-2013",
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "The ministry compares administrative award shares before and after the quota without an untreated comparison.",
+      "studies": [
+        {
+          "authors": [
+            "Ministerio de Desarrollo Social de Uruguay"
+          ],
+          "year": 2019,
+          "title": "Evaluación de la Ley 19.122. Afrodescendientes, normas para favorecer su participación en las áreas educativa y laboral",
+          "journal": "Ministerio de Desarrollo Social",
+          "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1710.pdf",
+          "methodology": "descriptive",
+          "keyFinding": "The share of Uruguay’s education-ministry BAE awards going to Afro-descendant students rose from 1% in 2012 to 21% in 2018 after the quota law (Table 1).",
+          "evidenceQuote": "Datos sobre cumplimiento del Art. 6 de la Ley 19.122 relativo a los cupos para estudiantes Afrodescendientes"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-creacion-de-la-universidad-tecnologica-2012",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Ley de creación de la Universidad Tecnológica\" UTEC (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Ley de creación de la Universidad Tecnológica\" OR \"Technological University Law\") UTEC (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay (\"Ley de creación de la Universidad Tecnológica\" OR \"UTEC\") (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"Ley de creación de la Universidad Tecnológica\" OR \"Technological University Law\") UTEC (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"Ley de creación de la Universidad Tecnológica\" OR \"Technological University Law\") UTEC (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Uruguay UTEC evaluación impacto inserción laboral egresados encuesta Universidad Tecnológica 19043"
+      ],
+      "note": "UTEC graduate follow-up reports describe employment among alumni. The search did not find a comparison tying an employment or education change to the university’s creation."
+    },
+    {
+      "id": "uruguay-ley-de-educacion-fisica-obligatoria-en-las-2007",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"educación física obligatoria\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"educación física obligatoria\" OR \"Compulsory Physical Education Law\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"educación física obligatoria\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"educación física obligatoria\" OR \"Compulsory Physical Education Law\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"educación física obligatoria\" OR \"Compulsory Physical Education Law\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Uruguay 18213 educación física obligatoria evaluación impacto desempeño actividad física escuelas 2009"
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-educacion-inicial-1998",
+      "verdict": "FOUND",
+      "proposedEvidence": "moderate",
+      "reason": "Two studies exploit variation in the early-childhood expansion associated with the law and examine different educational and household outcomes.",
+      "studies": [
+        {
+          "authors": [
+            "Samuel Berlinski",
+            "Sebastian Galiani",
+            "Marco Manacorda"
+          ],
+          "year": 2008,
+          "title": "Giving children a better start: Preschool attendance and school-age profiles",
+          "journal": "Journal of Public Economics",
+          "url": "https://personal.lse.ac.uk/manacorm/preschool.pdf",
+          "methodology": "instrumental-variables",
+          "keyFinding": "In the sibling comparison, Uruguayan children who attended preschool had accumulated 0.8 more years of education and were 27 percentage points more likely to be enrolled at age 15, with similar results in the instrumental-variables analysis.",
+          "evidenceQuote": "treated children have accumulated 0.8 extra years of education and are 27 percentage points more likely to be in school"
+        },
+        {
+          "authors": [
+            "Natalia Nollenberger",
+            "Ivone Perazzo"
+          ],
+          "year": 2016,
+          "title": "Efectos de la provisión universal de educación pre-escolar sobre la asistencia y la participación laboral femenina. Evidencia para el caso uruguayo",
+          "journal": "Instituto de Economía, Universidad de la República, DT 04/2016",
+          "url": "https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/19012/1/dt-04-16.pdf",
+          "methodology": "quasi-experimental",
+          "keyFinding": "The expansion increased preschool attendance among Uruguayan four- and five-year-olds, with no detected increase in employment among their mothers.",
+          "evidenceQuote": "nuestros resultados indican que no hubo efectos sobre el empleo de las madres."
+        }
+      ],
+      "note": "Both studies evaluate the expansion begun in 1995 and continued under the 1998 law. Their designs use differences in preschool access or attendance."
+    },
+    {
+      "id": "uruguay-ley-de-emergencia-para-la-ensenanza-1985",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Ley de Emergencia para la Enseñanza\" 15.739 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Ley de Emergencia para la Enseñanza\" OR \"Education Emergency Law (1985)\") 15.739 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-ensenanza-publica-normal-secundaria-e-1973",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Ley de Enseñanza Pública, Normal, Secundaria e Industrial\" 14.101 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Ley de Enseñanza Pública, Normal, Secundaria e Industrial\" OR \"Education Law of 1973\") 14.101 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-obligatoriedad-de-la-educacion-inicial-2007",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"obligatoriedad de la educación inicial\" preescolar secundaria obligatoriedad (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"obligatoriedad de la educación inicial\" OR \"Compulsory Education Law (2007)\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"obligatoriedad de la educación inicial\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"obligatoriedad de la educación inicial\" OR \"Compulsory Education Law (2007)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"obligatoriedad de la educación inicial\" OR \"Compulsory Education Law (2007)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Uruguay compulsory schooling age 4 2007 Ley 18154 efecto educación inicial obligatoria evaluación regresión efecto matrícula"
+      ],
+      "note": "Studies of Uruguay’s pre-primary expansion examine the roll-out begun in 1995, before this law changed compulsory schooling in 2007."
+    },
+    {
+      "id": "uruguay-ley-de-prevencion-deteccion-e-intervencion-2013",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"maltrato en los centros educativos\" 19.098 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"maltrato en los centros educativos\" OR \"Law on preventing abuse in schools\") 19.098 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-proteccion-de-la-salud-de-la-poblacion-2013",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"hábitos alimenticios saludables\" cantinas saludables Montevideo (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"hábitos alimenticios saludables\" OR \"Healthy Eating in Schools Law\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"hábitos alimenticios saludables\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"hábitos alimenticios saludables\" OR \"Healthy Eating in Schools Law\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"hábitos alimenticios saludables\" OR \"Healthy Eating in Schools Law\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Uruguay ley 19140 cantinas saludables evaluación impacto escuelas resultados política antes después 2013 alimentos"
+      ],
+      "note": "The university study and official inspections analyze implementation and food offered. A comparison of students’ dietary or health outcomes under the law was not located."
+    },
+    {
+      "id": "uruguay-ley-de-urgente-consideracion-2020",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Ley de Urgente Consideración\" LUC 19.889 (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Ley de Urgente Consideración\" OR \"Urgent Consideration Law (education provisions)\") 19.889 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ],
+      "note": "Evaluations of particular school models and curriculum reforms address different exposures from the administrative reorganization under the LUC."
+    },
+    {
+      "id": "uruguay-ley-del-fondo-de-solidaridad-1994",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "The analysis uses matching to compare scholarship recipients and nonrecipients with similar observed characteristics.",
+      "studies": [
+        {
+          "authors": [
+            "Joaquín Bertinat",
+            "Micaela Suárez"
+          ],
+          "year": 2015,
+          "title": "Evaluación de Impacto de la política de becas del Fondo de Solidaridad en Uruguay",
+          "journal": "Jornadas Anuales de Economía, Banco Central del Uruguay",
+          "url": "https://bvrie.bcu.gub.uy/local/File/JAE/2015/bertinat_suarez.pdf",
+          "methodology": "matching",
+          "keyFinding": "Among economics and administration students at Uruguay’s Universidad de la República, the estimated average effect of a Fondo de Solidaridad scholarship was 0.75 to 0.80 more subjects passed per year, depending on the matching approach.",
+          "evidenceQuote": "las becas inciden en que los estudiantes aprueben aproximadamente una materia más al año"
+        }
       ]
     }
   ]
