@@ -1,0 +1,78 @@
+{
+  "commit": "c0a68a6f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01T19:58:49Z",
+  "results": [
+    {
+      "id": "argentina-congreso-pedagogico-nacional-1984",
+      "verdict": "OVERSTATES",
+      "current": "Orders the executive to organize a national congress of teachers, families and society to debate the future of the education system.",
+      "proposedSummary": "Convened a national pedagogical congress of teachers, students, parents, unions and political and social organizations to debate the problems of the education system and advise the government.",
+      "evidenceUrl": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/27028/norma.htm",
+      "evidenceQuote": "Convócase a un Congreso Pedagógico, que efectuará con la más amplia participación de todos los niveles de enseñanza, estudiantes, padres, cooperadoras escolares, gremialistas, docentes",
+      "note": "The entry is ended, so the summary takes the past tense. Article 1 convenes the congress itself; a commission chaired by the education minister ran it and the executive funded it. Promulgated 23 October 1984 (the yearExpect date 30-sep-1984 is the sanction date; the year is the same)."
+    },
+    {
+      "id": "argentina-paideia-programa-argentino-de-innovacion-de-la-2025",
+      "verdict": "OK",
+      "current": "Guides schools on teaching computational thinking and using artificial intelligence tools, trains teachers and reviews AI tools for school use.",
+      "note": "The 2025 Memoria del Estado records a national AI guide, training for more than 6,400 teachers and review of 40 educational tools."
+    },
+    {
+      "id": "argentina-plan-nacional-de-formacion-docente-2016-2021-2016",
+      "verdict": "OVERSTATES",
+      "current": "Sets national goals for 2016-2021 to improve initial teacher training, plan the supply of teachers and strengthen in-service training.",
+      "proposedSummary": "Set national goals for 2016-2021 to improve initial teacher training, ensure enough qualified teachers and strengthen the practice of working teachers and principals.",
+      "evidenceUrl": "https://www.argentina.gob.ar/sites/default/files/plan_nacional_de_formacion_docente1_1.pdf",
+      "evidenceQuote": "1) Mejorar la calidad de la formación docente inicial; 2) Garantizar la cantidad nece-",
+      "note": "The entry is ended, so the summary takes the past tense. The plan's third objective covers practicing teachers and principals (\"docentes y directores en ejercicio\")."
+    },
+    {
+      "id": "argentina-programa-nacional-aprender-mas-2023",
+      "verdict": "OVERSTATES",
+      "current": "Funds provinces for extra teaching time, cultural activities and close follow-up of students at risk of interrupting their schooling.",
+      "proposedSummary": "Funds provinces to give extra pedagogical support and cultural activities to primary and secondary students who need them and to bring back students whose schooling was interrupted.",
+      "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/programa_nacional_aprender_mas.pdf",
+      "evidenceQuote": "continuar las acciones de acompañamiento pedagógico a estudiantes del nivel primario y secundario que lo requieran, como así también implementar acciones para revincular",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://www.argentina.gob.ar/sites/default/files/ministerio-de-capitalhumano-tomoii-2024.pdf",
+          "correct": "https://www.argentina.gob.ar/sites/default/files/ministerio-de-capitalhumano-tomoii-2025.pdf",
+          "evidenceUrl": "https://www.argentina.gob.ar/sites/default/files/ministerio-de-capitalhumano-tomoii-2025.pdf",
+          "note": "The 2025 accounts are newer status evidence: \"Durante 2025 se alcanzó una ejecución global del 99,9% ... iniciativas Aprender Más (ex - Volve a la Escuela)\". Status stays active."
+        }
+      ],
+      "note": "Neither the resolution nor the national accounts mention extra teaching time. The 2025 national accounts (Cuenta de Inversión 2025) still fund the program and report 198,907 students reconnected."
+    },
+    {
+      "id": "argentina-programa-nacional-de-alfabetizacion-financiera-2025",
+      "verdict": "OK",
+      "current": "Brings financial education into primary and secondary schools through teaching materials, teacher courses and partnerships with banks.",
+      "note": "The 2025 Memoria del Estado describes two self-paced teacher courses, materials, a teacher manual and a working group with public and private banks. The current programs page names it Programa Nacional de Educación Financiera, and SITEAL now uses that title."
+    },
+    {
+      "id": "argentina-programa-nacional-de-habilidades-2025",
+      "verdict": "OK",
+      "current": "Supports teaching of socio-emotional skills in schools to improve student well-being, peaceful coexistence and readiness to learn."
+    },
+    {
+      "id": "argentina-programa-nacional-de-orquestas-y-coros-2022",
+      "verdict": "UNDERSTATES",
+      "current": "Creates school-based orchestras and choirs where children and young people learn music collectively to strengthen their attachment to school.",
+      "proposedSummary": "Funds orchestras, choirs and bands in schools where children and young people learn music together; since 2024 it has kept existing groups running without adding new ones.",
+      "evidenceUrl": "https://www.argentina.gob.ar/sites/default/files/ministerio-de-capitalhumano-tomoii-2024.pdf",
+      "evidenceQuote": "las acciones se centraron en sostener las formaciones musicales ya existentes, sin posibilidad de ampliarlas",
+      "note": "The 2024 national accounts say the program is being redefined, with 119 groups active in 18 jurisdictions and 0 of 91 planned new groups created. The Salta December 2025 report keeps status active."
+    },
+    {
+      "id": "argentina-programa-volve-a-la-escuela-2021",
+      "verdict": "OVERSTATES",
+      "current": "Funds provinces to find students who lost contact with school during the pandemic and bring them back to class.",
+      "proposedSummary": "Funded provinces to find and bring back students whose contact with school was interrupted during the COVID-19 pandemic and to strengthen their learning.",
+      "evidenceUrl": "https://desafiospublicos.argentina.gob.ar/sites/default/files/2022/05/res_me_3027-21_creacion_programa_volve_a_la_escuela.pdf",
+      "evidenceQuote": "con el objetivo de recuperar la vinculación de las niñas, niños, jóvenes y adultos de escuelas públicas del sistema educativo, que hayan visto interrumpido el vínculo",
+      "note": "The entry is ended, so the summary takes the past tense. Article 1 also covers strengthening teaching and learning."
+    }
+  ]
+}
