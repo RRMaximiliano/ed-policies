@@ -1,0 +1,759 @@
+{
+  "base": "3ad02492",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+      "upgrade": true,
+      "entry": {
+        "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+        "entryType": "documented",
+        "name": "School Feeding Law",
+        "nameLocal": "Ley de Alimentación Escolar en el marco de la Soberanía Alimentaria y la Economía Plural",
+        "country": "bolivia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 622 de 29 de diciembre de 2014"
+        },
+        "yearStart": 2014,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Sets school meal duties across levels of government, prioritizes local food and permits municipalities in two population categories to buy directly from eligible local suppliers.",
+        "summaryLong": "Law 622 of 2014 regulates Complementary School Feeding (Alimentación Complementaria Escolar), the breakfast or snack served to students in public and publicly subsidized (convenio) schools of the Plurinational Education System. It assigns school meal duties to the central, departmental and municipal governments, with municipalities in charge of delivery, and asks that meals use locally produced food. It also lets municipalities in two population categories buy directly from eligible local suppliers, so that school meal purchases support small producers and the community economy.\n\nSchool feeding in Bolivia predates the law. It began in industrial, railway and mining schools in 1951 and became a municipal responsibility in the 1990s. Law 622 gave it a single legal framework and tied it to food sovereignty and local production.",
+        "objectives": [
+          "Progressively guarantee complementary school feeding in the schools of the Plurinational Education System",
+          "Use locally produced food in school meals",
+          "Promote the social community economy by buying from local suppliers",
+          "Contribute to school performance and to students staying in school"
+        ],
+        "mechanisms": "Municipal governments plan, buy and deliver the school breakfast or snack to students in public and convenio schools, within duties the law splits across levels of government. Menus are to favor local food. Municipalities in two population categories may contract eligible local producers directly instead of running a standard tender.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study estimates what receiving the school meal is worth to households, using propensity score matching on the 2017 to 2019 household surveys in Beni, Cochabamba, La Paz and Santa Cruz. Households whose children received the meal spent less on food (7.6 percent less in the simple matched comparison, with magnitudes that vary by estimator) and were less likely to report food insecurity. Health results were inconclusive in urban areas. The comparison rests on observed characteristics only, and the study measures receipt of the meal, not the law's procurement rules.",
+        "keyOutcomes": [
+          {
+            "metric": "Household food spending",
+            "effect": "Lower among households whose children receive the school meal (7.6 percent in the simple matched comparison; size varies by estimator)",
+            "source": "Aguilar and Chirino 2021"
+          },
+          {
+            "metric": "Household food insecurity",
+            "effect": "Lower probability of reported food insecurity among recipients",
+            "source": "Aguilar and Chirino 2021"
+          },
+          {
+            "metric": "Child health problems",
+            "effect": "Inconclusive in urban areas",
+            "source": "Aguilar and Chirino 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lucila Aguilar and Álvaro Chirino",
+            "year": 2021,
+            "title": "Consecuencias de la ausencia del desayuno/merienda escolar: una evaluación de impacto",
+            "methodology": "propensity-score",
+            "journal": "Revista Latinoamericana de Desarrollo Económico",
+            "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000100004&script=sci_arttext",
+            "keyFinding": "Using matched households from the 2017 to 2019 household surveys in four departments, receiving the school breakfast or snack was associated with lower household food spending and a lower probability of reported food insecurity; health effects were inconclusive in urban areas."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3408/ley-6622014-alimentacion-escolar-marco-soberania-alimentaria-economia-plural",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/152913",
+            "label": "Gaceta Oficial del Estado Plurinacional de Bolivia",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/busqueda?n=622",
+            "label": "Gaceta Oficial del Estado Plurinacional de Bolivia",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.minedu.gob.bo/files/documentos-normativos/resoluciones-ministeriales/0001_Educacion_Alternativa_y_Especial.pdf",
+            "label": "Ministerio de Educación",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            619,
+            3408
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "wrote summaryLong, objectives, mechanisms, impactSummary and keyOutcomes from the law's SITEAL record and the study",
+        "evidenceQuality low: one matching study on cross-sectional survey data (search proposed emerging)",
+        "methodology matching mapped to propensity-score; keyFinding rewritten from the paper"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-computadores-para-educar-1999",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-computadores-para-educar-1999",
+        "entryType": "documented",
+        "name": "Computers for Education",
+        "nameLocal": "Computadores para Educar",
+        "acronym": "CPE",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Documento CONPES 3063 de 1999"
+        },
+        "yearStart": 1999,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Delivers donated and new computers to public schools and trains teachers to use them; the program now operates as Tecnologías para Aprender.",
+        "summaryLong": "Computers for Education (Computadores para Educar) was created by CONPES document 3063 of 1999 as part of Colombia's national connectivity agenda. Public bodies and private firms donate computers, which the program refurbishes and installs in public schools, and it trains teachers to use them in teaching. In the version evaluated by the 2009 experiment, a training model run by the Universidad de Antioquia focused on using computers to teach Spanish reading and writing.\n\nThe program has run nationally for more than two decades and now operates as Tecnologías para Aprender.",
+        "objectives": [
+          "Give public schools computers through mass donation by public bodies and private firms",
+          "Support school management and teaching from a pedagogical perspective",
+          "Train teachers to integrate computers into classroom teaching"
+        ],
+        "mechanisms": "Donated computers are refurbished and delivered to public schools that apply, usually through the school director. Teachers receive training on teaching methods that use the computers. The program is run jointly by national ministries and SENA.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A two-year randomized evaluation in 97 schools with 5,201 children found that the program added about 15 computers per school but had little effect on math or Spanish test scores and other outcomes, because teachers did not bring the computers into their lessons. A larger study using administrative data on students in public schools from 2005 to 2008, with school fixed effects and instrumental variables, found lower dropout, higher Saber 11 scores and more entry to higher education, with gains that grew with years of exposure and appeared in language and philosophy but not in the sciences. The two studies cover different periods and horizons, so the short-run null and the longer-run gains are not directly comparable.",
+        "keyOutcomes": [
+          {
+            "metric": "Math and Spanish test scores (two years)",
+            "effect": "Little effect in a randomized trial",
+            "source": "Barrera-Osorio and Linden 2009"
+          },
+          {
+            "metric": "Computers per school",
+            "effect": "About 15 more computers in treatment schools",
+            "source": "Barrera-Osorio and Linden 2009"
+          },
+          {
+            "metric": "Dropout",
+            "effect": "5.9 percentage points lower after three years of exposure",
+            "source": "Rodríguez et al. 2011"
+          },
+          {
+            "metric": "Saber 11 scores",
+            "effect": "Positive and growing with years in the program; significant from the fourth year against similar schools",
+            "source": "Rodríguez et al. 2011"
+          },
+          {
+            "metric": "Entry to higher education",
+            "effect": "12.6 percent higher after four years of school exposure and 21.4 percent after eight",
+            "source": "Rodríguez et al. 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Felipe Barrera-Osorio and Leigh L. Linden",
+            "year": 2009,
+            "title": "The Use and Misuse of Computers in Education: Evidence from a Randomized Experiment in Colombia",
+            "methodology": "rct",
+            "journal": "World Bank Policy Research Working Paper 4836",
+            "url": "https://documents1.worldbank.org/curated/en/346301468022433230/pdf/wps4836.pdf",
+            "keyFinding": "In a two-year randomized evaluation in 97 schools with 5,201 children, the program increased computers in schools but had little effect on test scores and other student outcomes, because teachers did not incorporate the computers into the curriculum."
+          },
+          {
+            "authors": "Catherine Rodríguez Orgales, Fabio Sánchez Torres and Juliana Márquez Zúñiga",
+            "year": 2011,
+            "title": "Impacto del Programa “Computadores para Educar” en la deserción estudiantil, el logro escolar y el ingreso a la educación superior",
+            "methodology": "quasi-experimental",
+            "journal": "Documentos CEDE 2011-15, Universidad de los Andes",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/3234.pdf",
+            "keyFinding": "Using student records from public schools for 2005 to 2008, school fixed effects and instrumental variables, the program reduced dropout, raised Saber 11 scores and increased entry to higher education, with larger effects for longer exposure."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/708/programa-donacion-masiva-computadores-colegios-publicos-computadores-educar-documento",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3063.pdf",
+            "label": "Departamento Nacional de Planeación (CONPES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://mintic.gov.co/micrositios/empalme-gobierno/2026/918/articles-439421_empalme_0001.pdf",
+            "label": "Ministerio TIC",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            708
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFindings rewritten from the papers",
+        "Rodríguez et al. methodology set to quasi-experimental: the main design is school fixed effects with exposure years, instrumental variables are a robustness check (search said instrumental-variables)",
+        "evidenceQuality moderate: one randomized trial plus one quasi-experimental study"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-decreto-ley-1278-de-2002-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-decreto-ley-1278-de-2002-2002",
+        "entryType": "documented",
+        "name": "Teacher Professionalization Statute",
+        "nameLocal": "Decreto Ley 1278 de 2002",
+        "country": "colombia",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto Ley 1278 de 2002"
+        },
+        "yearStart": 2002,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Sets merit entry, probation, evaluation and promotion for public teachers under the general career statute, with separate rules for schools serving designated ethnic communities.",
+        "summaryLong": "Decree-Law 1278 of 2002 is the Teacher Professionalization Statute. It governs public teachers and school directors hired from 2002 onward in preschool, primary, secondary and upper secondary schools. Entry is through a public merit competition that includes a standardized examination, followed by a probation period. Tenure, promotion and pay steps then depend on performance and competency evaluations. Teachers hired before 2002 stayed under the older 1979 statute (Decree 2277), so the two regimes have run side by side for two decades.\n\nThe statute has separate rules for schools serving designated ethnic communities.",
+        "objectives": [
+          "Ensure that public teaching is done by qualified educators",
+          "Base entry, tenure, promotion and exit on training, experience, performance and competencies",
+          "Improve the quality of education and the professional growth of teachers"
+        ],
+        "mechanisms": "Candidates sit a national merit competition with a standardized exam, interviews and credential review, and winners fill vacancies on probation. Teachers who pass the probation evaluation gain tenure and move up a salary scale through competency evaluations. In practice many vacancies were filled by temporary teachers who had not passed the entry exam.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two studies reach different conclusions. Comparing subjects taught by new-statute and old-statute teachers within the same secondary school and year, Brutti and Sánchez Torres find that screened teachers raise student achievement by about 7 percent of a standard deviation, and that entry exam scores predict performance on the job. Comparing public and private school students before and after merit hiring began in 2005, Busso and coauthors find that the reform replaced many experienced contract teachers with novices and lowered public school exit exam scores by about 8 percent of a standard deviation, with lower college enrollment and graduation. The first measures the quality of screened teachers relative to their colleagues; the second measures the system-wide effect, including the loss of experience.",
+        "keyOutcomes": [
+          {
+            "metric": "Student achievement (within school, year and subject)",
+            "effect": "About 7 percent of a standard deviation higher with new-statute teachers",
+            "source": "Brutti and Sánchez Torres 2022"
+          },
+          {
+            "metric": "Public school exit exam scores (system wide)",
+            "effect": "About 8 percent of a standard deviation lower after merit hiring began",
+            "source": "Busso et al. 2024"
+          },
+          {
+            "metric": "College enrollment and graduation",
+            "effect": "Down by more than 10 percent",
+            "source": "Busso et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Zelda Brutti and Fabio Sánchez Torres",
+            "year": 2022,
+            "title": "Turning around teacher quality in Latin America: Renewed confidence and lessons from Colombia",
+            "methodology": "quasi-experimental",
+            "journal": "Economic Analysis and Policy",
+            "doi": "10.1016/j.eap.2021.10.008",
+            "url": "https://repositori.upf.edu/server/api/core/bitstreams/28b4ab50-6b7a-4e6a-b5bf-3e0a2ed80641/content",
+            "keyFinding": "Using variation across subjects within the same secondary school and year, teachers hired under the 2002 statute improve student achievement by about 7 percent of a standard deviation relative to teachers under the old regulation, and entry exam scores predict on-the-job performance."
+          },
+          {
+            "authors": "Matias Busso, Sebastián Montaño, Juan Muñoz-Morales and Nolan Pope",
+            "year": 2024,
+            "title": "The Unintended Consequences of Merit-Based Teacher Selection: Evidence from a Large-Scale Reform in Colombia",
+            "methodology": "difference-in-differences",
+            "journal": "IZA Discussion Paper 17294",
+            "url": "https://docs.iza.org/dp17294.pdf",
+            "keyFinding": "Comparing public and private school students over two decades, merit-based hiring from 2005 replaced experienced contract teachers with novices and lowered public students' exit exam scores by about 8 percent of a standard deviation and their college enrollment and graduation by more than 10 percent."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3157/decreto-12782002-estatuto-profesionalizacion-docente",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1278_2002.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3157
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "replaced the 2017 CEDE working paper (its Uniandes PDF is behind a bot wall) with the published 2022 version of the same paper, which I opened",
+        "added Busso et al. 2024 (not in the search results), a difference-in-differences evaluation of the same statute with the opposite sign",
+        "evidenceQuality emerging: two quasi-experimental studies with conflicting results"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-ley-119-de-1994-1994",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-119-de-1994-1994",
+        "entryType": "documented",
+        "name": "SENA restructuring law",
+        "nameLocal": "Ley 119 de 1994",
+        "acronym": "SENA",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 119 de 1994"
+        },
+        "yearStart": 1994,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Restructures the National Learning Service (SENA), the public body that provides free vocational training, and sets its governance, functions and funding.",
+        "summaryLong": "Law 119 of 1994 restructured the National Learning Service (SENA), a national public body with its own budget and administrative autonomy, attached to the Ministry of Labor. SENA carries out the state's duty to invest in the social and technical development of Colombian workers by offering free integral vocational training (Formación Profesional Integral). The law sets SENA's governance, functions and funding, including employer contributions calculated on payrolls.\n\nSENA training has two tracks: titled programs (operator, assistant and labor technician levels, plus tertiary technologist programs) and short complementary courses. It also runs apprenticeship contracts with firms.",
+        "objectives": [
+          "Invest in the social and technical development of Colombian workers",
+          "Offer free integral vocational training for productive work",
+          "Contribute to the country's social, economic and technological development"
+        ],
+        "mechanisms": "SENA runs training centers across the country that deliver titled programs and short complementary courses in person, virtually or at a distance, free to students. Its main revenue is a monthly contribution on payrolls paid by employers, including the nation and territorial governments, and it is directed by a National Board chaired by the Minister of Labor and a Director General.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "An evaluation commissioned by the National Planning Department compared SENA graduates from 2016 to 2022 with applicants who were not admitted or withdrew, using social security records and a dynamic difference-in-differences design, plus a matched survey. Graduates of titled programs, complementary courses and both had higher contribution-based earnings and more stable formal employment, and the report finds that benefits exceed costs overall, except for the group combining both tracks. The evaluation measures SENA's current training, not the 1994 restructuring itself.",
+        "keyOutcomes": [
+          {
+            "metric": "Formal earnings (social security contribution base)",
+            "effect": "Higher for graduates of titled programs, complementary courses and both",
+            "source": "DNP 2023"
+          },
+          {
+            "metric": "Employment stability",
+            "effect": "More stable formal employment among graduates",
+            "source": "DNP 2023"
+          },
+          {
+            "metric": "Social return",
+            "effect": "Positive net present value overall at a 9 percent discount rate; negative for graduates who combined both tracks",
+            "source": "DNP 2023"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Departamento Nacional de Planeación and UT Economía Urbana-SEI",
+            "year": 2023,
+            "title": "Evaluación de impacto de la Formación Profesional Integral (FPI) ofertada por el SENA",
+            "methodology": "difference-in-differences",
+            "journal": "Departamento Nacional de Planeación, results report (Product 4)",
+            "url": "https://www.camara.gov.co/wp-content/uploads/2025/10/control_politico/Publicaci%C3%B3n/6745/respuesta_dnp_anexo_3_evaluacion_de_impacto_de_la_formacion_profesi-0dee6739.pdf",
+            "keyFinding": "Comparing 2016 to 2022 graduates with applicants who were not admitted or withdrew, using social security records and a dynamic difference-in-differences design, SENA training raised formal earnings and employment stability, and its social benefits exceeded its costs overall."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3161/ley-1191994-servicio-nacional-aprendizaje-sena",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0119_1994.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3161
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFinding rewritten: the search's claim of lower continuation to university is not in the report's findings, so it is dropped",
+        "evidenceQuality emerging: one administrative-data difference-in-differences evaluation"
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes",
+          "why": "the report's peso earnings effects do not state the period they cover, so no peso figure is given"
+        }
+      ]
+    },
+    {
+      "id": "colombia-ley-60-de-1993-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-60-de-1993-1993",
+        "entryType": "documented",
+        "name": "Law on competencies and resources (1993)",
+        "nameLocal": "Ley 60 de 1993",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 60 de 1993"
+        },
+        "yearStart": 1993,
+        "yearEnd": 2001,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "financing",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Decentralized education and health by assigning responsibilities to departments and municipalities and sharing national revenue with them, until Ley 715 de 2001 replaced it.",
+        "summaryLong": "Law 60 of 1993 put into effect the decentralization of education and health set out in the 1991 Constitution. It assigned responsibilities to the nation, departments and municipalities and set how national revenue would be shared with them. Departments received the situado fiscal, a share of national current revenue that rose to 24.5 percent, mostly earmarked for education and health, and municipalities received their own transfers distributed largely by unmet basic needs. Departments administered teachers and education funds; the nation kept policy, curriculum standards and the information system.\n\nLaw 715 of 2001 replaced it with the General System of Transfers.",
+        "objectives": [
+          "Assign education and health responsibilities to the nation, departments and municipalities",
+          "Share national revenue with departments and municipalities to finance those services",
+          "Strengthen decentralized management of public education"
+        ],
+        "mechanisms": "The nation transferred the situado fiscal to departments and a share of revenue to municipalities by formula, with fixed portions to be spent on education. Departments managed teacher payrolls and school funding; municipalities handled infrastructure and some services. The law set no link between transfers and student results.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study estimates cost and production frontiers for public education in 24 departments, comparing 1987 to 1993 with 1994 to 1999, the period when Law 60 and the 1994 General Education Law applied. It finds high inefficiency across departments, higher spending per student after 1993, wider coverage and lower student achievement on state exams in the later period. The design compares periods and cannot separate Law 60 from other changes of the time, including Law 115.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment coverage",
+            "effect": "Higher in the period the law applied",
+            "source": "Melo 2005"
+          },
+          {
+            "metric": "Student achievement on state exams",
+            "effect": "Lower in the period the law applied",
+            "source": "Melo 2005"
+          },
+          {
+            "metric": "Spending per student",
+            "effect": "Higher after 1993, with large inefficiency across departments",
+            "source": "Melo 2005"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ligia Melo Becerra",
+            "year": 2005,
+            "title": "Impacto de la Descentralización Fiscal sobre la Educación Pública Colombiana",
+            "methodology": "descriptive",
+            "journal": "Borradores de Economía 350, Banco de la República",
+            "url": "https://www.banrep.gov.co/sites/default/files/publicaciones/pdfs/borra350.pdf",
+            "keyFinding": "Frontier cost and production models for 24 departments show that the 1994 to 1999 period of Laws 60 and 115 brought higher spending per student and coverage but lower student achievement than 1987 to 1993."
+          }
+        ],
+        "sources": [
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0060_1993.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "impactSummary states that the period comparison also captures Law 115 of 1994"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-ley-715-de-2001-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-715-de-2001-2001",
+        "entryType": "documented",
+        "name": "General System of Transfers Law (education and health)",
+        "nameLocal": "Ley 715 de 2001",
+        "acronym": "SGP",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 715 de 2001"
+        },
+        "yearStart": 2001,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "financing",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Sets how national transfers for education and health are distributed to departments and municipalities and divides responsibility for schools and teachers among levels of government.",
+        "summaryLong": "Law 715 of 2001 sets the organic rules for the General System of Transfers (Sistema General de Participaciones), the resources the nation transfers to departments, districts and municipalities to finance education, health and other services. It replaced Law 60 of 1993 and drew a clear line of responsibility for public schools: municipalities with 100,000 or more inhabitants in 2002 were certified to run their own education system, including teachers and schools, while departments ran education for smaller municipalities and could certify those that met the law's requirements.\n\nEducation transfers are distributed mainly by the student population served, multiplied by a per student allocation that the nation sets each year by level and urban or rural zone.",
+        "objectives": [
+          "Set the rules for national transfers that finance education and health in territorial entities",
+          "Assign responsibility for public schools and teachers among levels of government",
+          "Organize the delivery of education and health services"
+        ],
+        "mechanisms": "The nation transfers education funds to certified entities by formula, mainly per student served. Certified municipalities and departments manage teacher payrolls, staff allocation and school administration. Certification was automatic above the 100,000 inhabitant threshold.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Using the 100,000 inhabitant certification threshold in a regression discontinuity design, one study finds that the effect of municipal autonomy on Saber 11 scores depends on local development. In the decade after the reform, certified municipalities in the most developed quartile gained about 2 points (0.2 student standard deviations) and those in the least developed quartile lost about 1.5 points (0.15 standard deviations), a gap that widened over time. More developed cities added their own funds to the transfers. The estimate applies to municipalities near the threshold.",
+        "keyOutcomes": [
+          {
+            "metric": "Saber 11 scores, most developed certified municipalities",
+            "effect": "About +0.2 student standard deviations",
+            "source": "Brutti 2016"
+          },
+          {
+            "metric": "Saber 11 scores, least developed certified municipalities",
+            "effect": "About -0.15 student standard deviations",
+            "source": "Brutti 2016"
+          },
+          {
+            "metric": "Education spending",
+            "effect": "More developed certified cities supplemented transfers with own resources",
+            "source": "Brutti 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Zelda Brutti",
+            "year": 2016,
+            "title": "Cities Drifting Apart: Heterogeneous Outcomes of Decentralizing Public Education",
+            "methodology": "regression-discontinuity",
+            "journal": "IEB Working Paper 2016/26",
+            "url": "https://diposit.ub.edu/server/api/core/bitstreams/141b8815-989d-4a5f-8eca-5c8fa4a6a9ef/content",
+            "keyFinding": "At the 100,000 inhabitant certification threshold, autonomous school management raised Saber 11 scores by about 0.2 standard deviations in the most developed municipalities and lowered them by about 0.15 in the least developed, a gap that grew over time."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/681/ley-7152001-sistema-general-participaciones-sgp",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0715_2001.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            681
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "cited the 2016 IEB working paper version, which I opened; the 2015 IZA conference copy in the search would not load",
+        "evidenceQuality emerging: one regression discontinuity study"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "an IDB study on the same threshold (Elacqua and coauthors 2019) was not added because its PDF would not open"
+        }
+      ]
+    },
+    {
+      "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+        "entryType": "documented",
+        "name": "National Reading and Writing Plan",
+        "nameLocal": "Plan Nacional de Lectura y Escritura",
+        "acronym": "PNLE",
+        "country": "colombia",
+        "instrument": {
+          "type": "plan"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Supports school book collections and educator training to strengthen reading and writing, with its current phase also covering oral skills and school libraries.",
+        "summaryLong": "The National Reading and Writing Plan (Plan Nacional de Lectura y Escritura, \"Leer es mi Cuento\") seeks to improve the reading and writing of students from early childhood through upper secondary school by strengthening the role of schools and families in forming readers and writers. It was designed in 2010 with an education component run by the Ministry of Education and a culture component that strengthens public libraries.\n\nIn schools, the plan delivers book collections such as the Leer es mi Cuento series, trains teachers and runs the \"¡Pásate a la Biblioteca Escolar!\" pilot to institutionalize school libraries, alongside reading marathons and a national story contest. Its current phase also covers oral skills.",
+        "objectives": [
+          "Develop students' language skills by improving reading behavior, reading comprehension and text production",
+          "Strengthen the role of schools and families in forming readers and writers",
+          "Strengthen school libraries and the use of book collections across subjects"
+        ],
+        "mechanisms": "The Ministry of Education sends book collections to public schools, trains teachers and school library teams, and in pilot schools supports a library coordinator and a school library committee. Schools take part in reading marathons and the national story contest.",
+        "evidenceQuality": "low",
+        "impactSummary": "An evaluation for the National Planning Department surveyed 596 participating schools and modeled Saber 11 critical reading results. Having a person in charge of the school library and building the plan's collections into the curriculum were associated with higher reading scores, more than receiving the collections alone. These are associations from an explanatory model without a comparison group, and the authors note they mainly capture schools' own commitment to reading.",
+        "keyOutcomes": [
+          {
+            "metric": "Saber 11 critical reading",
+            "effect": "Higher where schools had a library coordinator and used the collections in the curriculum (association)",
+            "source": "UT Econometría-SEI 2018"
+          },
+          {
+            "metric": "School library operation",
+            "effect": "About a third of pilot schools ran the library with the promoted model",
+            "source": "UT Econometría-SEI 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "UT Econometría-SEI",
+            "year": 2018,
+            "title": "Evaluación de impacto y resultados del Plan Nacional de Lectura y Escritura “Leer es mi Cuento”",
+            "methodology": "descriptive",
+            "journal": "Departamento Nacional de Planeación, executive summary",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Plan_Nacional_Lectura_Escritura_Resumen_Ejecutivo.pdf",
+            "keyFinding": "In schools reached by the plan, having a library coordinator and using the collections in the curriculum were associated with higher Saber 11 critical reading scores, more so than receiving the collections alone."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3033/plan-nacional-lectura-escritura-educacion-inicial-preescolar-basica-media",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4068.pdf",
+            "label": "Departamento Nacional de Planeación (CONPES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3033
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "impactSummary covers only the school component; the report's public library estimates concern the culture sector plan"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "dominican-republic-programa-construyendo-la-base-de-los-2022",
+      "upgrade": true,
+      "entry": {
+        "id": "dominican-republic-programa-construyendo-la-base-de-los-2022",
+        "entryType": "documented",
+        "name": "Building the Foundations of Learning (CON BASE)",
+        "nameLocal": "Programa Construyendo la Base de los Aprendizajes",
+        "acronym": "CON BASE",
+        "country": "dominican-republic",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2022,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "teachers"
+        ],
+        "summaryShort": "Trains teachers and supports classroom practice in the first three grades of primary school so that students build a solid base in early reading, writing and mathematics.",
+        "summaryLong": "Building the Foundations of Learning (Construyendo la Base de los Aprendizajes, CON BASE) is a Ministry of Education program for the first three grades of public primary school. It seeks to improve teaching in those grades so that students build a solid base in early literacy and mathematics that carries them through school, and to replace copying and memorization with student-centered teaching.\n\nThe program gives teachers didactic guides with lesson sequences, training workshops and in-school coaching. Its first year of implementation was the 2022-2023 school year.",
+        "objectives": [
+          "Improve teaching in the first three grades of primary school",
+          "Help students build a solid base in early reading, writing and mathematics",
+          "Shift classroom practice from copying and memorization toward student-centered teaching"
+        ],
+        "mechanisms": "First to third grade teachers in participating public schools receive didactic guides with lesson sequences, attend training workshops and get classroom coaching from pedagogical coordinators and technical staff of the ministry.",
+        "evidenceQuality": "low",
+        "impactSummary": "A first-year study by FLACSO, IDEICE and the ministry compared 302 participating schools with 77 similar schools that had not started the program. Second and third graders in CON BASE schools more often reached satisfactory levels in Spanish and mathematics; for example, 40.3 percent of second graders in CON BASE schools were at the insufficient level in reading comprehension and writing, against 45.6 percent in comparison schools. The comparison is a single cross-section tested with chi-square tests, without baseline scores or controls, so differences between the school groups may explain part of the gap.",
+        "keyOutcomes": [
+          {
+            "metric": "Second grade reading comprehension and writing, insufficient level",
+            "effect": "40.3 percent in CON BASE schools against 45.6 percent in comparison schools",
+            "source": "Roncagliolo et al. 2024"
+          },
+          {
+            "metric": "Second grade mathematics",
+            "effect": "Larger share at satisfactory levels in CON BASE schools in all three processes tested",
+            "source": "Roncagliolo et al. 2024"
+          },
+          {
+            "metric": "Third grade diagnostic test",
+            "effect": "Significantly higher average levels in Spanish and mathematics in CON BASE schools",
+            "source": "Roncagliolo et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Renzo Roncagliolo, Joel Zapata Valerio and Patricia Rebagliatti",
+            "year": 2024,
+            "title": "Programa Construyendo la Base de los Aprendizajes, CON BASE. Resumen del estudio sobre el primer año (2022-2023) de su implementación en la República Dominicana",
+            "methodology": "descriptive",
+            "journal": "FLACSO República Dominicana, IDEICE and MINERD",
+            "url": "https://flacso.edu.do/wp-content/uploads/2024/09/FLACSO-Resumen-CON-BASE-2.pdf",
+            "keyFinding": "Comparing 302 participating and 77 non-participating public schools after the first year, students in CON BASE schools more often reached satisfactory levels in Spanish and mathematics in second and third grade, with no difference in some second grade language skills."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5168/programa-construyendo-base-aprendizajes-base",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://presidencia.gob.do/noticias/minerd-destaca-avances-en-materia-de-alfabetizacion-que-impulsan-educacion-inclusiva",
+            "label": "Presidencia de la República",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://ministeriodeeducacion.gob.do/transparencia/media/plan-estrategico-institucional-pei/memorias-institucionales/zyv-memoria-institucional-2025-version-002-00pdf.pdf",
+            "label": "MINERD",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5168
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "keyFinding rewritten from the summary report; school counts read from its sample table"
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": []
+}
