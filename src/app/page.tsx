@@ -24,6 +24,7 @@ import {
   PolicySortState,
 } from '@/types/policy';
 import { policyIndex } from '@/data/policyIndex';
+import { formatCount } from '@/lib/format';
 
 const compareLimit = 4;
 // Rows the table and cards views mount at a time. At 1,500 entries mounting
@@ -148,8 +149,8 @@ function PolicyBrowser() {
           </h2>
           <div className="flex flex-col gap-3 border-b border-foreground pb-3 sm:flex-row sm:items-center sm:justify-between">
             <p className="meta text-muted-foreground" aria-live="polite">
-              Showing <span className="text-foreground">{sortedPolicies.length}</span> of{' '}
-              <span className="text-foreground">{totalCount}</span>
+              Showing <span className="text-foreground">{formatCount(sortedPolicies.length)}</span> of{' '}
+              <span className="text-foreground">{formatCount(totalCount)}</span>
             </p>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
               <ViewSwitcher view={view} onViewChange={setView} />

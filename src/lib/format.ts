@@ -20,3 +20,10 @@ export function studyCountLabel(count: number) {
 export function formatPlace(country: string, jurisdiction?: string) {
   return jurisdiction ? `${country}, ${jurisdiction}` : country;
 }
+
+const countFormat = new Intl.NumberFormat('en-US');
+
+/** A count for display: 1098 becomes "1,098". */
+export function formatCount(n: number) {
+  return countFormat.format(n);
+}
