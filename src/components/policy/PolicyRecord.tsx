@@ -14,6 +14,7 @@ import {
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatYears } from '@/lib/format';
+import { REPO_URL } from '@/lib/site';
 import { ArrowUpRight } from 'lucide-react';
 
 interface PolicyRecordProps {
@@ -122,7 +123,20 @@ export function PolicyRecord({
           </Section>
           {taxonomy}
           {sources}
-          <p className="mt-8 max-w-[65ch] text-muted-foreground">
+          {policy.evidenceSearch && (
+            <p className="mt-8 max-w-[65ch] text-muted-foreground">
+              Searched for evaluation studies on {formatSearchDate(policy.evidenceSearch.searchedAt)}{' '}
+              and found none ({policy.evidenceSearch.searches} searches,{' '}
+              <a
+                href={`${REPO_URL}/blob/main/${policy.evidenceSearch.log}`}
+                className="text-accent underline-offset-4 hover:underline"
+              >
+                search log
+              </a>
+              ).
+            </p>
+          )}
+          <p className={`${policy.evidenceSearch ? 'mt-3' : 'mt-8'} max-w-[65ch] text-muted-foreground`}>
             Know of an evaluation study of this policy?{' '}
             <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
               Add it to the catalog
@@ -290,6 +304,15 @@ function Section({
       {children}
     </section>
   );
+}
+
+function formatSearchDate(iso: string) {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
 }
 
 function SourceList({ sources }: { sources: Source[] }) {

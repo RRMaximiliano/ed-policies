@@ -14,8 +14,8 @@ Thank you for your interest in contributing! This database is a community resour
 
 > **Policies without research are welcome.** A policy that was implemented but never
 > evaluated belongs in this catalog. Add it as a listed entry (below). If you searched
-> for evaluation studies and found none, write a documented entry with
-> `"evidenceQuality": "none"`.
+> for evaluation studies and found none, set the listed entry's evidence to `"none"`
+> and record the search (see `evidenceSearch` below).
 
 ### Via Issue
 
@@ -29,8 +29,8 @@ Every entry has `"entryType"` set to `"documented"` or `"listed"`.
   objectives, mechanisms, evidence rating, outcomes and evaluation studies.
 - A **listed** entry records that the policy exists. It has the instrument, the year,
   one sentence on what the policy does, and its sources. Its evidence is
-  `"not-reviewed"`, which means nobody has searched for evaluation studies yet. That
-  differs from `"none"`, which means someone searched and found no evaluation.
+  `"not-reviewed"`, which means nobody has searched for evaluation studies yet, or
+  `"none"`, which means someone searched and found no evaluation.
 
 The site shows both kinds in the same table with the same weight. A listed entry
 becomes documented when someone writes the review.
@@ -78,7 +78,14 @@ Rules for a listed entry:
 - Set `jurisdiction` only for a state, province or city policy, for example
   `"Ceará"`. Leave it out for a national policy.
 - `implementationStatus` is `national` while the policy runs and `ended` once it was
-  repealed or closed. Use `pilot` or `regional` only when a source says so.
+  repealed or closed. Use `pilot` or `regional` only when a source says so, and
+  `approved` for a policy signed or enacted but not yet running (a loan not yet
+  effective, a law not yet in force), with `isActive` false.
+- `evidenceQuality` is `"not-reviewed"` until someone searches for evaluation studies.
+  After a search that finds none, set it to `"none"` and add
+  `"evidenceSearch": { "searchedAt": "YYYY-MM-DD", "searches": 12, "log": "research/evaluations/a.json" }`,
+  where `log` is the file in this repository that lists every query. A search that finds
+  studies turns the entry into a documented one.
 - `policyTypes` has one to three values.
 - Leave out the documented fields (`summaryLong`, `objectives`, `mechanisms`,
   `impactSummary`, `keyOutcomes`, `evaluations`, `keyReferences`). The validator rejects
@@ -179,6 +186,7 @@ How far the policy actually reached, independent of whether it was evaluated:
 
 | Status | Definition |
 |--------|------------|
+| `approved` | Signed or enacted but not yet running (`isActive` false) |
 | `pilot` | Small-scale trial or research experiment, never scaled |
 | `regional` | Operating in a subset of states, provinces, or districts |
 | `national` | Operating countrywide |
@@ -195,6 +203,9 @@ How far the policy actually reached, independent of whether it was evaluated:
 | `low` | Limited evidence, primarily descriptive or correlational studies |
 | `none` | Not yet evaluated. Someone searched and found no systematic evaluation |
 | `not-reviewed` | Listed entries only. Nobody has searched for evaluation studies yet |
+
+A listed entry can be `none` (with `evidenceSearch`) or `not-reviewed`; a documented
+entry carries one of the five ratings.
 
 ### Study Methodologies
 

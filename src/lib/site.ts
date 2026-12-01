@@ -4,3 +4,4 @@
 export const SITE_ORIGIN = 'https://www.rrmaximiliano.com';
 export const SITE_URL = `${SITE_ORIGIN}/ed-policies`;
 export const SITE_NAME = 'Latin America Education Policy Database';
+export const REPO_URL = 'https://github.com/RRMaximiliano/ed-policies';

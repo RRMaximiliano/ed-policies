@@ -22,7 +22,9 @@ with no research is a first-class entry, never second-class.
 - **Listed vs documented**: a documented entry has the full review (summaryLong,
   objectives, mechanisms, evidence rating, outcomes, studies). A listed entry has the
   instrument, year, one sentence, and sources, and its evidence is `not-reviewed`
-  (nobody has looked), which differs from `none` (looked, found nothing). Narrow on
+  (nobody has looked), which differs from `none` (looked, found nothing). A listed
+  entry whose search found nothing is `none` and carries `evidenceSearch` (date, count,
+  repository path of the query log); the record page links the log. Narrow on
   `entryType` before reading review fields; `studyCount()` in `src/lib/format.ts`
   returns null for listed entries, and the table shows "-". `provenance.siteal` keys
   entries merged from the SITEAL policy database.

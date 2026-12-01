@@ -52,7 +52,7 @@ const LISTED_SUMMARY_MAX = 220;
 // Long epigraphs ("Ley N de AAAA por la cual ...") go in the summary; the name is the citation form.
 const LISTED_NAME_LOCAL_MAX = 150;
 
-const IMPLEMENTATION_STATUSES = ['pilot', 'regional', 'national', 'scaled-down', 'ended'];
+const IMPLEMENTATION_STATUSES = ['approved', 'pilot', 'regional', 'national', 'scaled-down', 'ended'];
 
 const METHODOLOGIES = [
   'rct', 'quasi-experimental', 'regression-discontinuity',
@@ -152,6 +152,9 @@ function validatePolicy(p, errors) {
   if (!IMPLEMENTATION_STATUSES.includes(p.implementationStatus)) {
     err(`implementationStatus "${p.implementationStatus}" must be one of: ${IMPLEMENTATION_STATUSES.join(', ')}`);
   }
+  if (p.implementationStatus === 'approved' && p.isActive !== false) {
+    err('implementationStatus "approved" (not yet running) needs isActive false');
+  }
 
   if (!Array.isArray(p.policyTypes) || p.policyTypes.length === 0) {
     err('policyTypes must be a non-empty array');
@@ -174,8 +177,19 @@ function validatePolicy(p, errors) {
 }
 
 function validateListed(p, err) {
-  if (p.evidenceQuality !== 'not-reviewed') {
-    err(`evidenceQuality "${p.evidenceQuality}" must be "not-reviewed" on a listed entry`);
+  if (p.evidenceQuality !== 'not-reviewed' && p.evidenceQuality !== 'none') {
+    err(`evidenceQuality "${p.evidenceQuality}" must be "not-reviewed" or "none" on a listed entry`);
+  }
+  const s = p.evidenceSearch;
+  if (p.evidenceQuality === 'none') {
+    if (!s || typeof s !== 'object') err('evidenceSearch is required when a listed entry has evidenceQuality "none"');
+    else {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(s.searchedAt ?? '')) err('evidenceSearch.searchedAt must be YYYY-MM-DD');
+      if (!Number.isInteger(s.searches) || s.searches < 1) err('evidenceSearch.searches must be a positive integer');
+      if (!isNonEmptyString(s.log) || !s.log.startsWith('research/')) err('evidenceSearch.log must be a path under research/');
+    }
+  } else if (s !== undefined) {
+    err('evidenceSearch belongs only on a listed entry with evidenceQuality "none"');
   }
   if (isNonEmptyString(p.nameLocal) && p.nameLocal.length > LISTED_NAME_LOCAL_MAX) {
     err(`nameLocal is ${p.nameLocal.length} characters; use the citation form (for example "Ley 715 de 2001"), at most ${LISTED_NAME_LOCAL_MAX}`);
@@ -201,6 +215,7 @@ function validateListed(p, err) {
 }
 
 function validateDocumented(p, err) {
+  if (p.evidenceSearch !== undefined) err('evidenceSearch belongs on a listed entry; a documented entry records its search in its evaluations');
   for (const field of ['summaryLong', 'mechanisms', 'impactSummary']) {
     if (!isNonEmptyString(p[field])) err(`${field} must be a non-empty string`);
   }

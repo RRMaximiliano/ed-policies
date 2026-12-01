@@ -118,8 +118,10 @@ export const AFFECTED_POPULATION_LABELS: Record<AffectedPopulation, string> = {
 
 // Implementation status - how far the policy actually reached, independent of
 // whether it was ever evaluated. This is what makes unevaluated policies
-// first-class catalog entries.
+// first-class catalog entries. 'approved' is signed or enacted but not yet
+// running (a loan not yet effective, a law not yet in force); isActive is false.
 export type ImplementationStatus =
+  | 'approved'
   | 'pilot'
   | 'regional'
   | 'national'
@@ -127,6 +129,7 @@ export type ImplementationStatus =
   | 'ended';
 
 export const IMPLEMENTATION_STATUS_LABELS: Record<ImplementationStatus, string> = {
+  approved: 'Approved, not started',
   pilot: 'Pilot',
   regional: 'Regional',
   national: 'National',
@@ -135,7 +138,8 @@ export const IMPLEMENTATION_STATUS_LABELS: Record<ImplementationStatus, string> 
 };
 
 // Evidence quality ratings. 'none' means someone looked and found no
-// evaluation; 'not-reviewed' means nobody has looked yet (listed entries).
+// evaluation; 'not-reviewed' means nobody has looked yet. A listed entry is
+// 'not-reviewed' or, after a search found nothing, 'none' with an evidenceSearch.
 export type EvidenceRating = 'high' | 'moderate' | 'emerging' | 'low' | 'none';
 export type EvidenceQuality = EvidenceRating | 'not-reviewed';
 
@@ -279,9 +283,21 @@ export interface DocumentedPolicy extends PolicyBase {
   keyReferences?: Reference[];
 }
 
+/** A search for evaluation studies that found none. */
+export interface EvidenceSearch {
+  /** YYYY-MM-DD */
+  searchedAt: string;
+  /** Number of searches run. */
+  searches: number;
+  /** Repository path of the search log with every query, e.g. "research/evaluations/a.json". */
+  log: string;
+}
+
 export interface ListedPolicy extends PolicyBase {
   entryType: 'listed';
-  evidenceQuality: 'not-reviewed';
+  evidenceQuality: 'not-reviewed' | 'none';
+  /** Present exactly when evidenceQuality is 'none'. */
+  evidenceSearch?: EvidenceSearch;
   sources: Source[];
 }
 

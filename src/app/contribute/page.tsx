@@ -61,8 +61,10 @@ export default function ContributePage() {
             listed entry has the instrument, the year, one sentence on what the policy does, and
             at least one source with the date you opened it. Its evidence is{' '}
             <code className="font-mono text-[0.875em] text-foreground">not-reviewed</code> until
-            someone searches for evaluation studies. CONTRIBUTING.md in the repository has the
-            listed template and its rules.
+            someone searches for evaluation studies. A search that finds none makes it{' '}
+            <code className="font-mono text-[0.875em] text-foreground">none</code>, with the date
+            and the search log; one that finds studies makes it a documented entry.
+            CONTRIBUTING.md in the repository has the listed template and its rules.
           </p>
           <pre className="mt-6 overflow-x-auto bg-muted p-5 font-mono text-xs leading-relaxed text-foreground">
 {`{
