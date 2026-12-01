@@ -106,6 +106,15 @@
       "20 Jun 2014": true
     }
   },
+  "https://migracion.becal.gov.py/v2/informacion-legal/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "3726": false,
+      "Decreto": false
+    }
+  },
   "https://search.worldbank.org/api/v2/projects?id=P007923&format=json&fl=id,project_name,boardapprovaldate,closingdate,status": {
     "status": 200,
     "contentType": "text/plain; charset=utf-8",
@@ -483,6 +492,16 @@
       "Expansión de la atención educativa oportuna para el desarrollo": true
     }
   },
+  "https://www.contrataciones.gov.py/api/convocatorias/1f08f381-9070-615c-a92c-c99b41ac2243/files/44b2df63-e340-4e1c-8f9b-6caabf595a33/download": {
+    "status": 200,
+    "contentType": "application/octet-stream",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "RESOLUCIÓN UEPP N° 400/2025": true,
+      "15 de setiembre de 2025": true,
+      "NIÑOS DESDE LA GESTACIÓN HASTA LOS 5 AÑOS A NIVEL NACIONAL: ALCANCE AMPLIADO": true
+    }
+  },
   "https://www.ip.gov.py/ip/2021/09/14/becal-6-anos-generando-capital-humano-avanzado-para-el-paraguay/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -541,6 +560,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "En la convocatoria 2024, el Gobierno del Paraguay ofrece un total de 5.000 becas a través del Programa Nacional de Becas": true
+    }
+  },
+  "https://www.mef.gov.py/sites/default/files/2025-08/Ley%205.210-2014%20De%20alimentaci%C3%B3n%20escolar%20y%20control%20sanitario.pdf": {
+    "status": 523,
+    "contentType": "text/plain; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2014": false,
+      "5210": false
     }
   },
   "https://www.mef.gov.py/sites/default/files/2026-09/Proyecto_PGN_2027.pdf": {
