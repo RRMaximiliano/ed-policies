@@ -11,6 +11,7 @@ function label(url) {
   if (host === "iadb.org" || host.endsWith(".iadb.org")) return "Inter-American Development Bank";
   if (host === "drive.google.com" || host.endsWith(".drive.google.com")) return "Ministry of Education, Culture, Science and Technology";
   if (host === "un.org" || host.endsWith(".un.org")) return "Government of Belize (report to the United Nations)";
+  if (host === "uwispace.sta.uwi.edu") return "University of the West Indies repository (Ministry of Education copy)";
   if (host === "s3.us-east-2.amazonaws.com" || host.endsWith(".s3.us-east-2.amazonaws.com")) return "Laws of Belize (Mira que te miro copy)";
   throw new Error(`Unknown source host: ${host}`);
 }
@@ -111,8 +112,8 @@ const G = [
     note: "Section 106 of the Education Act 2026 repeals this act at commencement. The 2026 act specifies no deferred date, so section 41 of the Interpretation Act fixes commencement at assent.",
   },
   {
-    name: "Education Sector Strategy 2013-2016",
-    nameLocal: "Education Sector Strategy 2013-2016",
+    name: "Education Sector Strategy 2011-2016",
+    nameLocal: "Education Sector Strategy 2011-2016",
     instrument: { type: "plan" },
     yearStart: 2011,
     yearEnd: 2016,
@@ -121,10 +122,11 @@ const G = [
     pops: ["all"],
     summary: "Set priorities for access and equity, education quality and governance across the education system.",
     yearUrl: "https://digitallibrary.un.org/nanna/record/4025121/files/CEDAW_C_BLZ_5-6-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
-    yearExpect: ["In 2011, the Ministry of Education, Science and Technology", "adopted the Education Sector Strategy 2013"],
+    yearExpect: ["In 2011, the Ministry of Education, Science and Technology", "The Education Sector Strategy 2011-2016 noted unequal access to education"],
     statusUrl: "https://digitallibrary.un.org/nanna/record/4025121/files/CEDAW_C_BLZ_5-6-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0",
-    statusExpect: ["adopted the Education Sector Strategy 2013", "2016 and more recently, the Belize Education Sector Plan"],
-    note: "The government’s treaty report dates adoption to 2011 and names the 2013-2016 term. The report also uses 2011-2016 elsewhere when describing the earlier strategy.",
+    statusExpect: ["2016 and more recently, the Belize Education Sector Plan"],
+    urls: ["https://uwispace.sta.uwi.edu/bitstreams/3a58a3dc-aedf-4ff2-abbf-9c89e8a9e1c4/download"],
+    note: "The document is titled Education Sector Strategy 2011-2016 (cover dated March 2012). The government’s treaty report dates adoption to 2011; one paragraph of that report misprints the term as 2013-2016. The titled term ended in 2016 and the Belize Education Sector Plan 2021-2025 followed.",
   },
   {
     name: "Education Quality Improvement Program",
@@ -181,7 +183,7 @@ const G = [
     active: false,
     types: ["governance", "access", "teacher-reform"],
     pops: ["all"],
-    summary: "Set priorities for school access, teaching quality, student support and education management across the sector.",
+    summary: "Organized sector priorities in four domains: reforming the education system, transforming teaching and learning, prioritizing underserved sectors and maximizing human capital.",
     yearUrl: "https://www.moecst.gov.bz/wp-content/uploads/2022/02/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
     yearExpect: ["GOVERNMENT OF BELIZE 2021", "Belize Education Sector Plan 2021-2025"],
     statusUrl: "https://drive.google.com/uc?export=download&id=1RddIj6r3rvy-Yp0aZkoi47UbxrSx-sLX",
@@ -287,7 +289,7 @@ const G = [
     active: true,
     types: ["governance", "teacher-reform", "assessment"],
     pops: ["all"],
-    summary: "Replaces the Education and Training Act, requires free education at government schools, and revises teacher licensing and national student assessment.",
+    summary: "Replaces the Education and Training Act, entitles citizens and permanent residents to tuition-free places at government schools, and revises teacher licensing and national student assessment.",
     yearUrl: "https://agm.gov.bz/uploads/laws/6aac67cb5669b_Act_No._18_of_2026_Education_Act__2026.pdf",
     yearExpect: ["EDUCATION ACT, 2026", "16th September, 2026"],
     statusUrl: "https://agm.gov.bz/uploads/laws/6aac67cb5669b_Act_No._18_of_2026_Education_Act__2026.pdf",
