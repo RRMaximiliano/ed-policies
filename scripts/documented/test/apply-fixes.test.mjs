@@ -28,3 +28,11 @@ test('refuses unknown, listed, renamed and duplicate results', () => {
   assert.equal(replaced, 0);
   assert.equal(errors.length, 4);
 });
+
+test('upgrade turns a listed entry into a documented one, and only a listed one', () => {
+  const ok = applyFixes(catalog, [{ id: 'b', upgrade: true, entry: { id: 'b', entryType: 'documented', evidenceQuality: 'low' } }]);
+  assert.deepEqual(ok.errors, []);
+  assert.equal(ok.policies[1].entryType, 'documented');
+  const bad = applyFixes(catalog, [{ id: 'a', upgrade: true, entry: { id: 'a', entryType: 'documented' } }]);
+  assert.equal(bad.errors.length, 1);
+});

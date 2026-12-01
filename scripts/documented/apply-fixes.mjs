@@ -5,9 +5,12 @@
 //
 // Each fixes file is { results: [{ id, entry, applied, skipped }] }, where `entry` is the
 // full corrected DocumentedPolicy. An entry replaces the one with the same id, in place,
-// so the array order and every other entry stay as they were. The script refuses a
-// result whose id is missing from the catalog, is not documented, or changes the id or
-// entryType, and an id that appears in two results. Run `npm run validate` afterwards.
+// so the array order and every other entry stay as they were. A result with
+// `upgrade: true` turns a listed entry into a documented one (the evaluation search
+// found studies); without it, the catalog entry must already be documented. The script
+// refuses a result whose id is missing from the catalog, whose catalog entry has the
+// wrong type, or whose entry changes the id or is not documented, and an id that
+// appears in two results. Run `npm run validate` afterwards.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -25,7 +28,8 @@ export function applyFixes(policies, results) {
     seen.add(r.id);
     const i = at.get(r.id);
     if (i === undefined) errors.push(`${r.id}: not in the catalog`);
-    else if (policies[i].entryType !== 'documented') errors.push(`${r.id}: not a documented entry`);
+    else if (r.upgrade && policies[i].entryType !== 'listed') errors.push(`${r.id}: upgrade, but the catalog entry is not listed`);
+    else if (!r.upgrade && policies[i].entryType !== 'documented') errors.push(`${r.id}: not a documented entry`);
     else if (!r.entry || r.entry.id !== r.id) errors.push(`${r.id}: entry.id differs from the result id`);
     else if (r.entry.entryType !== 'documented') errors.push(`${r.id}: entry is not documented`);
     else next[i] = r.entry;
