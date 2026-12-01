@@ -1437,6 +1437,635 @@
           "why": "No national count of beneficiary schools was taken from the sources opened"
         }
       ]
+    },
+    {
+      "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2007",
+        "entryType": "documented",
+        "name": "Institutional Teaching Initiation Scholarship Program (2007)",
+        "nameLocal": "Programa Institucional de Bolsa de Iniciação à Docência",
+        "acronym": "PIBID",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Decreto 7.219/2010"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "tertiary"
+        ],
+        "summaryShort": "Pays scholarships to teaching-degree students who work in public schools under the supervision of school and university teachers.",
+        "summaryLong": "The Institutional Teaching Initiation Scholarship Program (PIBID) was created by Ministry of Education Portaria 38 of 2007 and is regulated by Decree 7.219 of 2010. Run by CAPES, it pays scholarships to students in teaching-degree (licenciatura) courses who carry out teaching activities in public basic education schools, and to the university and school teachers who coordinate and supervise them. Higher education institutions take part by submitting an institutional project to CAPES that states its goals, strategies, selection criteria and how activities will be monitored and evaluated. According to Araujo, Andriola and Coelho, the program grew from about 3,000 scholarship holders in 2007 to nearly 30,000 in 2011 and more than 90,000 by the time of their study.",
+        "objectives": [
+          "Encourage the higher-education training of teachers for basic education",
+          "Contribute to valuing the teaching profession",
+          "Raise the quality of initial teacher training by linking higher education with basic education",
+          "Place teaching students in the daily life of public schools, with practical and innovative teaching experiences"
+        ],
+        "mechanisms": "CAPES grants four kinds of scholarship: for teaching-degree students, for the institutional coordinator who answers to CAPES for the project, for area coordinators who plan the activities and guide and evaluate the students, and for supervising teachers at the public schools who accompany the students day to day. Scholarship students must devote at least thirty hours a month to the program.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study compares 2,193 teaching-degree graduates of the Federal University of Ceará from 2009 to 2015 and finds that former PIBID scholarship holders had higher academic performance index averages than other graduates in every course-quality and shift group. The comparison is a t-test of raw means with no adjustment for who was selected into the scholarship, so it cannot separate a program effect from selection, and the group sizes the paper reports (209 and 1,924) do not add up to its total.",
+        "keyOutcomes": [
+          {
+            "metric": "Academic performance index (0 to 10) at graduation",
+            "effect": "Former scholarship holders averaged 0.4 to 0.9 points more than other graduates across course-quality groups, in raw comparisons",
+            "source": "Araujo, Andriola and Coelho 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Adriana Castro Araujo, Wagner Bandeira Andriola and Afrânio de Araújo Coelho",
+            "year": 2018,
+            "title": "Programa Institucional de Bolsa de Iniciação à Docência (PIBID): desempenho de bolsistas versus não bolsistas",
+            "methodology": "descriptive",
+            "journal": "Educação em Revista",
+            "doi": "10.1590/0102-4698172839",
+            "url": "https://educa.fcc.org.br/scielo.php?lng=en&nrm=iso&pid=S0102-46982017000100150&script=sci_arttext&tlng=pt",
+            "keyFinding": "Among 2,193 teaching-degree graduates of the Federal University of Ceará (2009 to 2015), former PIBID scholarship holders had higher mean academic performance index scores than non-holders in every course-quality and shift group, in t-tests without controls."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2010,
+            "title": "Decreto nº 7.219, de 24 de junho de 2010",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7219.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7219.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/capes/en/access-to-information/actions-and-programs/basic-education-teaching-qualification/pibid/history",
+            "label": "CAPES",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/29052024_Edital_2386922_SEI_2386489_Edital_10_2024.pdf/@@download/file",
+            "label": "CAPES",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed Araujo, Andriola and Coelho from the SciELO full text; dated 2018 (volume 34, published January 2018 per Crossref) rather than the search's 2017",
+        "Kept as descriptive: raw t-tests of means, no adjustment for selection",
+        "Wrote summaryLong, objectives and mechanisms from Decree 7.219 and the study's program history",
+        "Rated low: one descriptive study at one university"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "Only the scholarship counts quoted in the study were found; no current national figure was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
+        "entryType": "documented",
+        "name": "National Civic-Military Schools Program",
+        "nameLocal": "Programa Nacional das Escolas Cívico-Militares",
+        "acronym": "Pecim",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 10.004/2019"
+        },
+        "yearStart": 2019,
+        "yearEnd": 2023,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Funded states and municipalities to adopt a school management model in which military personnel support discipline and administration in public schools.",
+        "summaryLong": "Decree 10.004 of 2019 created the National Civic-Military Schools Program (Pecim), run by the Ministry of Education with support from the Ministry of Defense and carried out with states, municipalities and the Federal District. It gave technical and financial support to public schools that adopted the civic-military school (Ecim) model, a management model based on the teaching practices and standards of army, military police and military fire brigade schools, and helped schools that already used civil-military management to standardize on that model. Schools in situations of social vulnerability had preference. The federal program ended in 2023; some states, such as Santa Catarina, kept their civic-military schools with their own funds.",
+        "objectives": [
+          "Promote and strengthen the schools that join the program",
+          "Improve the quality of basic education, with emphasis on access, retention, learning and equity",
+          "Contribute to reducing violence in public schools",
+          "Contribute to the civic and human formation of students"
+        ],
+        "mechanisms": "The Ministry of Education set participation criteria, trained staff, defined the profile of the military personnel and gave technical and financial support. The Ministry of Defense funded the hiring of retired members of the armed forces as temporary staff in the schools, and state military police and fire brigade members could also serve through partnerships with public security departments. Military staff supported discipline and school administration.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One difference-in-differences study of Santa Catarina compares schools converted to the civic-military model with similar schools that were not, using school Ideb data before and after conversion. It finds no significant effect in either stage of elementary school and an upper-secondary Ideb 6.3 percent lower than in comparison schools. It covers one state, which took over the schools after the federal program ended, and only Ideb outcomes.",
+        "keyOutcomes": [
+          {
+            "metric": "Ideb, elementary school (early and final years)",
+            "effect": "No statistically significant effect",
+            "source": "Heinen, Mattei and Mullinari 2025"
+          },
+          {
+            "metric": "Ideb, upper secondary",
+            "effect": "6.3 percent lower than in similar schools that were not converted",
+            "source": "Heinen, Mattei and Mullinari 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Vicente Loeblein Heinen, Lauro Mattei and Mauricio Mullinari",
+            "year": 2025,
+            "title": "A militarização das escolas melhora o desempenho escolar? Evidências a partir da implantação das escolas cívico-militares no estado de Santa Catarina",
+            "methodology": "difference-in-differences",
+            "journal": "Revista NECAT",
+            "url": "https://ojs.sites.ufsc.br/index.php/revistanecat/article/view/9459",
+            "keyFinding": "In Santa Catarina, conversion to civic-military management had no significant effect on elementary-school Ideb and was associated with an upper-secondary Ideb 6.3 percent lower than in similar unconverted schools."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2019,
+            "title": "Decreto nº 10.004, de 5 de setembro de 2019",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D10004.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3548/ordenanza-20152019-programa-nacional-escuelas-civico-militares",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D10004.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3548
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Heinen, Mattei and Mullinari 2025 from the article abstract on the Revista NECAT page",
+        "Dropped Rocha, Mendonça, Reis and Soares 2024 (Cedeplar seminar paper): the server timed out on every attempt and no other copy was found",
+        "Wrote summaryLong, objectives and mechanisms from Decree 10.004",
+        "Rated emerging: one quasi-experimental study in one state"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of participating schools was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-acesso-ao-ensino-tecnico-e-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-de-acesso-ao-ensino-tecnico-e-2011",
+        "entryType": "documented",
+        "name": "National Program for Access to Technical Education and Employment",
+        "nameLocal": "Programa Nacional de Acesso ao Ensino Técnico e Emprego",
+        "acronym": "Pronatec",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 12.513/2011"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "all"
+        ],
+        "summaryShort": "Expands technical and vocational training through federal institutes, apprenticeship services and free course places, prioritizing groups including public secondary students, workers and cash transfer recipients.",
+        "summaryLong": "Law 12.513 of 2011 created the National Program for Access to Technical Education and Employment (Pronatec) to expand vocational and technological education through federal technical and financial support. The federal government runs it with states, municipalities, the national apprenticeship services and public and private education institutions. Its actions include more places and campuses in the federal network, support for state networks and apprenticeship services, Bolsa-Formação student and worker scholarships that pay for technical and short qualification courses, financing for vocational education, and distance technical secondary courses. O'Connell and coauthors report that it had enrolled more than eight million people by late 2015; a demand-driven track run with the Ministry of Development, Industry and Trade (Pronatec-MDIC) let firms request courses from 2013 to 2015.",
+        "objectives": [
+          "Expand, decentralize and democratize technical secondary courses and initial and continuing vocational training",
+          "Support the expansion of the physical network of vocational and technological education",
+          "Improve public secondary education through links with vocational education",
+          "Widen workers' educational opportunities through training and qualification"
+        ],
+        "mechanisms": "Bolsa-Formação Estudante pays for technical secondary courses and Bolsa-Formação Trabalhador for initial and continuing training courses offered by federal institutes, state networks, the national apprenticeship services and accredited private institutions. Priority goes to public secondary students including youth and adult education, workers, recipients of federal cash transfers, graduates of public secondary schools or full scholarship holders at private schools, and, since 2022, women victims of domestic violence. The program also links training to the national employment system.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One World Bank working paper uses course capacity limits as an instrument for course completion. In the demand-driven Pronatec-MDIC track, completing a course after receiving an offer raised employment in the following year by 8.6 percentage points, driven by unemployment insurance registrants (14.6 points). Applying the same method to the broader Pronatec courses held in 2014 and 2015 gives a negligible overall effect: employment rose about 8 percent among unemployment insurance registrants and fell nearly 10 percent among other registrants. The study covers only courses in 2014 and 2015.",
+        "keyOutcomes": [
+          {
+            "metric": "Employment in the year after the course (Pronatec-MDIC)",
+            "effect": "8.6 percentage points higher for completers induced by a course offer",
+            "source": "O'Connell et al. 2017"
+          },
+          {
+            "metric": "Employment, unemployment insurance registrants (Pronatec-MDIC)",
+            "effect": "14.6 percentage points higher",
+            "source": "O'Connell et al. 2017"
+          },
+          {
+            "metric": "Employment (broader Pronatec, 2014 and 2015 courses)",
+            "effect": "Negligible overall; about 8 percent higher for unemployment insurance registrants and nearly 10 percent lower for other registrants",
+            "source": "O'Connell et al. 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Stephen D. O'Connell, Lucas Ferreira Mation, João Beviláqua Teixeira Basto and Mark Andrew Dutz",
+            "year": 2017,
+            "title": "Can Business Input Improve the Effectiveness of Worker Training? Evidence from Brazil's Pronatec-MDIC",
+            "methodology": "instrumental-variables",
+            "journal": "World Bank Policy Research Working Paper 8155",
+            "doi": "10.1596/1813-9450-8155",
+            "url": "https://documents.worldbank.org/curated/en/444871501522977352/pdf/WPS8155.pdf",
+            "keyFinding": "Using course capacity limits as an instrument, completing a firm-requested Pronatec-MDIC course raised employment over the following year by 8.6 percentage points, while the same estimate for the broader Pronatec program was negligible overall."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2011,
+            "title": "Lei nº 12.513, de 26 de outubro de 2011",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12513.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/946/programa-nacional-acceso-educacion-tecnica-al-empleo-pronatec",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12513.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/mec/pt-br/pronatec",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            905,
+            946
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed O'Connell et al. from the full working paper (World Bank documents site) and its abstract on IDEAS",
+        "Added the paper's estimate for the broader Pronatec program (Section 5.7), which the search left out",
+        "Wrote summaryLong, objectives and mechanisms from Law 12.513 as amended",
+        "Rated emerging: one quasi-experimental study"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "Left unset; the only enrollment figure (more than eight million by late 2015) is reported in summaryLong"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-apoio-ao-transporte-do-2004",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-de-apoio-ao-transporte-do-2004",
+        "entryType": "documented",
+        "name": "National School Transport Support Program",
+        "nameLocal": "Programa Nacional de Apoio ao Transporte do Escolar",
+        "acronym": "PNATE",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 10.880/2004"
+        },
+        "yearStart": 2004,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "Transfers federal money to states and municipalities for rural public school transport and adds an annual transfer to federal schools starting in 2026.",
+        "summaryLong": "Law 10.880 of 2004 created the National School Transport Support Program (PNATE), executed by the National Education Development Fund (FNDE). It transfers federal money automatically, without agreements, to states, the Federal District and municipalities to supplement what they spend transporting public school students who live in rural areas. It first covered only primary (ensino fundamental) students; Law 11.947 of 2009 extended it to all of basic education, including preschool and secondary. Law 15.255 of 2025 added a single annual transfer to federal schools for their rural basic education students.",
+        "objectives": [
+          "Offer school transport to public basic education students who live in rural areas",
+          "Support students' access to and permanence in school",
+          "Supplement state and municipal spending on student transport"
+        ],
+        "mechanisms": "Each government's amount is calculated from the previous year's school census count of rural students who use the transport it provides, and FNDE's board sets the formula, values and schedule each year within the budget. The money may be used only for student transport. A municipality that transports students of state schools can receive the corresponding share directly from FNDE by agreement with the state. Unspent balances carry over, but any balance above 30 percent of the year's transfer is deducted from it.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One staggered difference-in-differences study uses the timing of PNATE transfers for early childhood students after the 2009 extension and school census data from 2007 to 2015. Municipalities that received this funding had fewer early childhood education establishments, mainly rural ones, and the reduction in the Northeast was about twice the national estimate. The authors read this as transport replacing local rural centers but note that rural depopulation may also play a part. The study covers one component and one outcome, and does not measure attendance or learning.",
+        "keyOutcomes": [
+          {
+            "metric": "Early childhood education establishments",
+            "effect": "Fewer establishments in municipalities receiving PNATE funds for early childhood students, significant for total and rural establishments",
+            "source": "Sampaio, Sampaio and Araujo 2024"
+          },
+          {
+            "metric": "Early childhood establishments, Northeast",
+            "effect": "Reduction about twice the national estimate",
+            "source": "Sampaio, Sampaio and Araujo 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Maria Analice dos Santos Sampaio, Maria Odalice dos Santos Sampaio and Jair Andrade Araujo",
+            "year": 2024,
+            "title": "Efeitos do Programa Nacional de Apoio ao Transporte Escolar sobre os estabelecimentos rurais de educação infantil",
+            "methodology": "difference-in-differences",
+            "journal": "Revista de Economia e Sociologia Rural",
+            "doi": "10.1590/1806-9479.2023.278422",
+            "url": "https://new.scielo.br/j/resr/a/SLSYfYr45W7gpm8fbh5Qh5s/?ilang=pt_BR&lang=pt",
+            "keyFinding": "Using staggered adoption from 2009 to 2014 and census data for 2007 to 2015, municipalities receiving PNATE funds for early childhood students had fewer early childhood establishments, especially rural ones, with a Northeast effect about twice the national one."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2004,
+            "title": "Lei nº 10.880, de 9 de junho de 2004",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.880.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/918/programa-nacional-apoyo-al-transporte-escolar-programa-apoyo-sistemas-educativos-apoyar",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/prestacao-de-contas-anual/2025/relatorio-de-gestao-integrado-2025-versao-anual.pdf/@@download/file",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.880.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            918
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Sampaio, Sampaio and Araujo 2024 from the SciELO full text; the coefficient tables are images, so no point estimate is quoted",
+        "Limited in impactSummary to the early childhood component and one outcome",
+        "Wrote summaryLong, objectives and mechanisms from Law 10.880 as amended",
+        "Rated emerging: one quasi-experimental study"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No current count of students or municipalities served was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-assistencia-estudantil-2010",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-de-assistencia-estudantil-2010",
+        "entryType": "documented",
+        "name": "National Student Assistance Program (2010)",
+        "nameLocal": "Programa Nacional de Assistência Estudantil",
+        "acronym": "PNAES",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 7.234/2010"
+        },
+        "yearStart": 2010,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Funds housing, food, transport, health care and other support for federal undergraduates, with priority for public-school graduates or students from low-income households.",
+        "summaryLong": "Decree 7.234 of 2010 set up the National Student Assistance Program (PNAES) to widen the conditions for young people to stay in federal public higher education. The Ministry of Education transfers funds to federal universities and federal institutes, which run student assistance for undergraduates in in-person courses in housing, food, transport, health care, digital inclusion, culture, sport, child care, academic support, and access for students with disabilities. Each institution sets its own selection criteria and must set up ways to monitor and evaluate the program.",
+        "objectives": [
+          "Democratize the conditions for staying in federal public higher education",
+          "Reduce the effect of social and regional inequalities on staying in and completing higher education",
+          "Reduce retention and dropout",
+          "Contribute to social inclusion through education"
+        ],
+        "mechanisms": "Funds come from the Ministry of Education budget and go to each federal institution, which decides which forms of support to offer and how to select recipients. Priority goes to students from public basic education or with per capita family income up to one and a half minimum wages, and institutions may add requirements. Support takes the form of cash aid or services such as student housing, meals and transport.",
+        "evidenceQuality": "low",
+        "impactSummary": "The evidence comes from single universities. Matching studies at the Federal University of Rio Grande (students entering in 2011 and 2012) and the Federal University of Espírito Santo (2019 to 2023) find that aid recipients had higher grade averages, lower dropout and higher graduation than similar non-recipients. A descriptive study at the Federal University of Paraíba finds that 3 percent of quota students with aid had suspended or canceled enrollment, against 21 percent of quota students without aid. All three compare recipients with non-recipients on observed traits only, and institutions choose recipients by their own criteria, so selection may explain part of the gaps.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade average (Federal University of Rio Grande)",
+            "effect": "0.28 to 0.83 points higher, depending on the benefit; largest for housing aid and smallest for the permanence stipend",
+            "source": "Machado, Oliveira and Freitas 2020"
+          },
+          {
+            "metric": "Dropout (Federal University of Espírito Santo)",
+            "effect": "About 5.3 percentage points lower for recipients of cash aid",
+            "source": "Moura et al. 2025"
+          },
+          {
+            "metric": "Graduation within five years (Federal University of Espírito Santo)",
+            "effect": "About 8.3 percentage points higher",
+            "source": "Moura et al. 2025"
+          },
+          {
+            "metric": "Suspended or canceled enrollment, quota students (Federal University of Paraíba)",
+            "effect": "3 percent of aid recipients versus 21 percent of non-recipients",
+            "source": "Macedo and Soares 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gabriel Costeira Machado, Cristiano Aguiar de Oliveira and Tiaraju Alves de Freitas",
+            "year": 2020,
+            "title": "Avaliação do impacto dos benefícios de assistência estudantil sobre o desempenho acadêmico: o caso da Universidade Federal do Rio Grande",
+            "methodology": "propensity-score",
+            "journal": "Planejamento e Políticas Públicas",
+            "doi": "10.38116/ppp55art2",
+            "url": "https://ipea.gov.br/ppp/index.php/PPP/article/view/1091",
+            "keyFinding": "Matching students on ENEM questionnaire characteristics, recipients of housing, transport, food and permanence aid had grade averages 0.28 to 0.83 points higher than comparable non-recipients, depending on the benefit."
+          },
+          {
+            "authors": "Davi Barcelos de Aquino Moura, Josué Souza Magalhães, Ana Carolina Giuberti and Renato Nunes de Lima Seixas",
+            "year": 2025,
+            "title": "Impacto do Programa Nacional de Assistência Estudantil (PNAES) na Permanência e no Desempenho Acadêmico dos Estudantes da UFES",
+            "methodology": "propensity-score",
+            "journal": "Encontro de Economia da Região Sul, ANPEC Sul",
+            "url": "https://www.anpec.org.br/sul/2025/submissao/files_I/i2-c41c0eacd3b86762207177a1acef7ced.pdf",
+            "keyFinding": "Using UFES administrative data for 2019 to 2023 and matching, cash aid recipients had about a 5.3 percentage point lower probability of dropout and an 8.3 point higher probability of graduating."
+          },
+          {
+            "authors": "Geórgia Dantas Macedo and Swamy de Paula Lima Soares",
+            "year": 2020,
+            "title": "Avaliação da eficácia do Programa Nacional de Assistência Estudantil para permanência de cotistas na Universidade Federal da Paraíba",
+            "methodology": "descriptive",
+            "journal": "Avaliação: Revista da Avaliação da Educação Superior (Campinas)",
+            "doi": "10.1590/S1414-4077/S1414-40772020000200011",
+            "url": "https://doi.org/10.1590/S1414-4077/S1414-40772020000200011",
+            "keyFinding": "Among quota students at the Federal University of Paraíba (2012 to 2016), 3 percent of aid recipients had suspended or canceled enrollment, compared with 21 percent of a sample of 211 quota students without aid."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2010,
+            "title": "Decreto nº 7.234, de 19 de julho de 2010",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7234.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7234.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed all three studies from full text (SciELO, IPEA PDF, ANPEC Sul PDF)",
+        "Corrected the UFES paper's venue: it was presented at the ANPEC Sul regional meeting, not the national Encontro",
+        "Rated low rather than the search's emerging: two single-university matching studies on observables and one descriptive comparison",
+        "Wrote summaryLong, objectives and mechanisms from Decree 7.234"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No national count of aid recipients was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-renda-minima-vinculada-a-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-de-renda-minima-vinculada-a-2001",
+        "entryType": "documented",
+        "name": "Bolsa Escola (National Minimum Income Program Linked to Education)",
+        "nameLocal": "Programa Nacional de Renda Mínima vinculada à Educação - Bolsa Escola",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 10.219/2001"
+        },
+        "yearStart": 2001,
+        "yearEnd": 2004,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Paid monthly cash benefits to poor families with children aged 6 to 15 on condition that the children were enrolled in and attended school.",
+        "summaryLong": "Law 10.219 of 2001 created the National Minimum Income Program linked to Education, Bolsa Escola, as the federal government's financial share in municipal minimum income programs tied to socio-educational actions. Municipalities joined through their own law and a membership agreement, registered poor families, and selected beneficiaries within a quota of stipends set by formula. The federal government paid families directly through Caixa Econômica Federal, conditional on their children's school attendance. Bolsa Escola was folded into Bolsa Família in 2004 (Law 10.836).",
+        "objectives": [
+          "Support municipal minimum income programs linked to socio-educational actions",
+          "Keep children from poor families enrolled and attending school",
+          "Supplement the income of poor families with school-age children"
+        ],
+        "mechanisms": "Families with per capita income below a nationally set threshold received R$15 a month for each child aged 6 to 15 enrolled in primary school (ensino fundamental) with attendance of at least 85 percent, up to three children per family, paid to the mother. Municipalities identified eligible households, chose beneficiaries within their quota, offered complementary activities such as homework support, meals, sport and culture outside class hours, and enforced the attendance condition from reports compiled by teachers every three months. A local social control council oversaw the program.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "De Janvry, Finan and Sadoulet use school records for children in 261 randomly selected municipalities in four Northeast states (Ceará, Pernambuco, Paraíba and Rio Grande do Norte) over 2001 to 2003, with child fixed effects, and find that the program reduced within-year dropout by about 8 percentage points. The effect was 36 percent larger where mayors could run for reelection than where they were term-limited. The study covers one region and one outcome, and does not measure learning or later schooling.",
+        "keyOutcomes": [
+          {
+            "metric": "Within-year school dropout",
+            "effect": "About 8 percentage points lower among beneficiary children",
+            "source": "de Janvry, Finan and Sadoulet 2012"
+          },
+          {
+            "metric": "Program performance by mayor's term",
+            "effect": "Effect 36 percent larger in municipalities whose mayors could seek reelection",
+            "source": "de Janvry, Finan and Sadoulet 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Alain de Janvry, Frederico Finan and Elisabeth Sadoulet",
+            "year": 2012,
+            "title": "Local Electoral Incentives and Decentralized Program Performance",
+            "methodology": "difference-in-differences",
+            "journal": "Review of Economics and Statistics",
+            "doi": "10.1162/REST_a_00182",
+            "url": "https://www.econstor.eu/bitstream/10419/52031/1/670110418.pdf",
+            "keyFinding": "Using individual enrollment histories in 261 Northeast municipalities from 2001 to 2003, the federal Bolsa Escola program reduced within-year dropout by about 8 percentage points, with a 36 percent larger effect where mayors faced reelection."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2001,
+            "title": "Lei nº 10.219, de 11 de abril de 2001",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10219.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/919/programa-nacional-ingreso-minimo-vinculado-educacion-bolsa-escola-ley-102192001",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10219.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            919
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed de Janvry, Finan and Sadoulet from the IZA working paper version (EconStor) and the journal abstract on IDEAS",
+        "Not a duplicate of bolsa-familia: that entry covers the 2003 unified program that later absorbed Bolsa Escola",
+        "Wrote summaryLong, objectives and mechanisms from Law 10.219 and the paper's program description",
+        "Rated emerging: one strong quasi-experimental study in one region"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No national count of beneficiary families was taken from the sources opened"
+        }
+      ]
     }
   ],
   "declined": [
@@ -1447,6 +2076,14 @@
     {
       "id": "brazil-emenda-constitucional-n-59-2009",
       "why": "The only study (Suzart 2015, Revista de Administração Pública) tracks federal education spending against constitutional floors under revenue de-earmarking (DRU) from 1994 to 2012; it notes that Amendment 59 ended DRU's effect on the education floor from 2011 but estimates no effect of the amendment, and nothing on its main provision, compulsory schooling from 4 to 17."
+    },
+    {
+      "id": "brazil-programa-nacional-de-integracao-da-educacao-2005",
+      "why": "The only study (Souza 2023, Instituto Federal de Brasília undergraduate thesis) is an open-ended questionnaire of 24 graduates of one PROEJA building-technology course about how they perceive the course; it has no comparison group and estimates no effect."
+    },
+    {
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "why": "The only study (Silveira, Souza and Teixeira 2025, Revista Brasileira de Pós-Graduação) tabulates national secondary textbook spending, copies and students served for 2005 to 2021 and sets them beside national Ideb; it fits no model and has no comparison, so it estimates no effect of the program."
     }
   ]
 }
