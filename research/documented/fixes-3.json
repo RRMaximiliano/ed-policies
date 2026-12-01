@@ -1,0 +1,796 @@
+{
+  "base": "ef6f9f42",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "ecuador-bilingual-education",
+      "entry": {
+        "id": "ecuador-bilingual-education",
+        "entryType": "documented",
+        "name": "Bilingual Education System",
+        "nameLocal": "Sistema de Educación Intercultural Bilingüe",
+        "acronym": "SEIB",
+        "country": "ecuador",
+        "yearStart": 1988,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "indigenous-ed"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "indigenous"
+        ],
+        "summaryShort": "Ecuador's separate educational track providing instruction in indigenous languages for Kichwa, Shuar, and other indigenous nationalities.",
+        "summaryLong": "Ecuador established a parallel intercultural bilingual education system (SEIB) in 1988, providing a separate administrative structure for indigenous education. The system serves primarily Kichwa and Shuar-speaking communities but includes instruction in other indigenous languages. The SEIB has its own curriculum, teacher training, and governance structures, though coordination with the mainstream system has varied over time. Its schools follow the Model of the Intercultural Bilingual Education System (MOSEIB), which teaches in the languages of each people and nationality alongside Spanish. The Secretariat of Intercultural Bilingual Education and Ethnoeducation reported 141,121 students, 1,736 schools and 9,651 teachers in the system in 2024.",
+        "objectives": [
+          "Provide education in indigenous languages",
+          "Maintain separate indigenous education governance",
+          "Preserve indigenous cultures through education",
+          "Achieve educational quality for indigenous students"
+        ],
+        "mechanisms": "Separate administrative structure for indigenous education. Curriculum in indigenous languages (primarily Kichwa, Shuar). Teacher training specific to intercultural bilingual education. Community participation in school governance.",
+        "coverage": "141,121 students of Indigenous peoples and nationalities in 1,736 schools with 9,651 teachers (2024)",
+        "evidenceQuality": "low",
+        "impactSummary": "Evidence on learning in the system is descriptive. An INEVAL case study of three intercultural bilingual schools found that students answered 26 percent of mathematics items and 32 percent of language and literature items correctly. The study has no comparison group, so it does not measure a gap with the mainstream system or a trend over time. Debates continue about the benefits and drawbacks of a separate track versus integration.",
+        "keyOutcomes": [
+          {
+            "metric": "Learning outcomes",
+            "effect": "26 percent of items correct in mathematics and 32 percent in language and literature in three bilingual schools, with no comparison group",
+            "source": "INEVAL 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "INEVAL",
+            "year": 2025,
+            "title": "El logro de los aprendizajes en la educación intercultural",
+            "methodology": "descriptive",
+            "journal": "INEVAL research report",
+            "url": "https://evaluaciones.evaluacion.gob.ec/BI/aprendizajes-educacion-intercultural/",
+            "keyFinding": "A mixed-methods case study gave the Ser Estudiante mathematics and language tests to students in three intercultural bilingual schools in Sucumbíos, Cotopaxi and Tungurahua. Students answered 26 percent of mathematics items and 32 percent of language and literature items correctly. The study has no comparison group."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "UNICEF",
+            "year": 2019,
+            "title": "La educación intercultural bilingüe en Ecuador",
+            "source": "UNICEF América Latina y el Caribe",
+            "url": "https://www.unicef.org/lac/la-educacion-intercultural-bilingue-eib-en-ecuador"
+          },
+          {
+            "authors": "Secretaría de Educación Intercultural Bilingüe y la Etnoeducación",
+            "year": 2025,
+            "title": "Informe narrativo de rendición de cuentas 2024",
+            "source": "SEIBE",
+            "url": "https://educacionbilingue.gob.ec/wp-content/uploads/2026/02/Informe-Rendicion-de-Cuentas_2024SEIBE-signed-signed-signed-signed-signed.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Removed evaluation INEVAL 2018 (NOT_FOUND).",
+        "Added evaluation INEVAL 2025, the three-school descriptive study the audit pointed to; opened its page and wrote the finding from its abstract (26 and 32 percent correct, no comparison group).",
+        "keyOutcomes.0 coverage: dropped as an outcome (not from an evaluation study); the SEIBE 2024 count of 141,121 students, confirmed in section 2.8.3 of the accountability report, now sits in coverage and summaryLong, and the report is a reference.",
+        "keyOutcomes.1 language preservation: dropped; instruction in Indigenous languages is described as a design feature in summaryLong, citing the UNICEF page.",
+        "keyOutcomes.2 learning outcomes: replaced with the INEVAL 2025 three-school result and its limited scope.",
+        "keyReferences.0: authors UNESCO to UNICEF, source and url corrected to the UNICEF LAC page.",
+        "evidenceQuality emerging to low: the only remaining evaluation is descriptive.",
+        "impactSummary rewritten to state only the descriptive finding."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences.0.year",
+          "why": "The UNICEF page shows no publication date; 2019 left as it was, unverified."
+        }
+      ]
+    },
+    {
+      "id": "ecuador-bono-desarrollo-humano",
+      "entry": {
+        "id": "ecuador-bono-desarrollo-humano",
+        "entryType": "documented",
+        "name": "Bono de Desarrollo Humano",
+        "acronym": "BDH",
+        "country": "ecuador",
+        "yearStart": 2003,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Ecuador's cash transfer to poor families, which raised school enrollment in a randomized evaluation and had modest effects on the development of the poorest young children.",
+        "summaryLong": "The Bono de Desarrollo Humano was created in 2003 as the successor to the Bono Solidario, an unconditional transfer that began in 1998. The program provides monthly payments to poor families, conditional on children's school enrollment and health check-ups, although ECLAC notes that the conditions have not been monitored. Randomized evaluations found that transfers raised school enrollment and had modest positive effects on the development of the poorest young children. A regression discontinuity study found no effect on second-grade test scores.",
+        "objectives": [
+          "Reduce poverty and extreme poverty",
+          "Increase human capital investment",
+          "Improve child development outcomes",
+          "Ensure basic consumption levels"
+        ],
+        "mechanisms": "Monthly cash transfers to eligible households. Conditionalities include school enrollment and health visits. Targeting through proxy means testing. Benefits adjusted periodically for inflation.",
+        "coverage": "Over 1.2 million households",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A lottery-based evaluation found that the transfers raised school enrollment by 3.2 to 4.0 percentage points, and by about 10 percentage points among households that received them. A parish-level randomized evaluation in rural Ecuador found modest positive effects on the physical, cognitive and socioemotional development of the poorest young children. A regression discontinuity study found no effect on second-grade test scores.",
+        "keyOutcomes": [
+          {
+            "metric": "Child development",
+            "effect": "Modest positive effects on physical, cognitive and socioemotional development, concentrated among the poorest young children in the rural experiment",
+            "source": "Paxson & Schady 2010"
+          },
+          {
+            "metric": "School enrollment",
+            "effect": "3.2 to 4.0 percentage points higher among lottery winners; about 10 percentage points among households that received transfers",
+            "source": "Schady & Araujo 2008"
+          },
+          {
+            "metric": "Test scores",
+            "effect": "No effect on second-grade test scores",
+            "source": "Ponce & Bedi 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Paxson, Christina & Schady, Norbert",
+            "year": 2010,
+            "title": "Does Money Matter? The Effects of Cash Transfers on Child Development in Rural Ecuador",
+            "methodology": "rct",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/655458",
+            "keyFinding": "Random assignment of parishes in rural Ecuador found that the transfers had positive but modest effects on the physical, cognitive and socioemotional development of young children, concentrated among the poorest children in the sample."
+          },
+          {
+            "authors": "Schady, Norbert & Araujo, María Caridad",
+            "year": 2008,
+            "title": "Cash Transfers, Conditions, and School Enrollment in Ecuador",
+            "methodology": "rct",
+            "journal": "Economía",
+            "doi": "10.1353/eco.0.0004",
+            "url": "https://economia.lse.ac.uk/articles/10.1353/eco.0.0004",
+            "keyFinding": "In a lottery-based evaluation during an expansion of the program, enrollment at follow-up was 3.2 to 4.0 percentage points higher among lottery winners, and instrumental variable estimates put the effect at about 10 percentage points among households that received transfers. Effects were significant only in households that believed enrollment was required, a comparison that is not experimental."
+          },
+          {
+            "authors": "Ponce, Juan & Bedi, Arjun S.",
+            "year": 2010,
+            "title": "The impact of a cash transfer program on cognitive achievement: The Bono de Desarrollo Humano of Ecuador",
+            "methodology": "regression-discontinuity",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2009.07.005",
+            "url": "https://docs.iza.org/dp3658.pdf",
+            "keyFinding": "A regression discontinuity design around the eligibility score found no effect of the program on second-grade test scores in any specification or sample."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "CEPAL",
+            "year": 2003,
+            "title": "Bono de Desarrollo Humano (2003-)",
+            "source": "Base de datos de programas de protección social no contributiva en América Latina y el Caribe",
+            "url": "https://dds.cepal.org/bpsnc/programa?id=15"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4027
+          ]
+        }
+      },
+      "applied": [
+        "yearStart 1998 to 2003: ECLAC lists the program as 2003 onward and as successor to the Bono Solidario; summaryLong now names the 1998 predecessor. The program is still active (ECLAC lists no end).",
+        "evaluations.0 Paxson and Schady 2010: keyFinding rewritten from the journal abstract; removed the 0.18 SD vocabulary claim, which is not an average program effect.",
+        "Added Schady and Araujo 2008 (doi 10.1353/eco.0.0004) as an evaluation, opened on the LSE Economía site; finding from the paper text (3.2 to 4.0 points ITT, about 10 points among recipients).",
+        "Added Ponce and Bedi 2010 (published version of IZA DP 3658, doi confirmed on Crossref) as an evaluation: the RD study finds no test score effect.",
+        "keyOutcomes.0 rewritten to the abstract wording (poorest young children, no quintile claim).",
+        "keyOutcomes.1 enrollment now traces to Schady and Araujo 2008 with its numbers.",
+        "keyOutcomes.2 consumption removed: Ponce and Bedi estimate test scores, not consumption; replaced with their test score result.",
+        "keyReferences.0 MIES annual report removed (NOT_FOUND); added the ECLAC program record that supports the 2003 start.",
+        "impactSummary, summaryShort and summaryLong rewritten to state only what the three evaluations show; dropped the unsupported poverty and consumption claims.",
+        "evidenceQuality stays moderate: two randomized evaluations and one RD study."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "ecuador-teacher-reform",
+      "entry": {
+        "id": "ecuador-teacher-reform",
+        "entryType": "documented",
+        "name": "Teacher Reform Law",
+        "nameLocal": "Ley Orgánica de Educación Intercultural",
+        "country": "ecuador",
+        "yearStart": 2011,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Ecuador's teacher reform, begun in 2009 and written into the 2011 Ley Orgánica de Educación Intercultural, that reformed teacher careers, introduced mandatory evaluations and changed the teaching workforce.",
+        "summaryLong": "Ecuador's teacher reform began in 2009 with teacher evaluations and merit-based hiring, and the Ley Orgánica de Educación Intercultural (LOEI), published in Registro Oficial 417 on 31 March 2011, wrote it into law. The law remains in force as amended. The reform established mandatory teacher evaluations, a new career structure and merit-based hiring through competitive examinations. Alongside it, a public-sector program paid compensation to staff who left service, many of them teachers of retirement age: the Ministry of Education counted 21,851 education-sector separations from 2011 to 2014. Monthly teacher pay rose from 290 dollars in 2006 to 1,055 dollars in 2014.",
+        "objectives": [
+          "Improve teacher quality through evaluation",
+          "Restructure teacher careers and compensation",
+          "Modernize teacher training and certification",
+          "Strengthen education system governance"
+        ],
+        "mechanisms": "Mandatory teacher evaluations with consequences. New career ladder structure. Changes to retirement benefits triggering early retirements. Updated teacher certification requirements. Salary adjustments linked to performance.",
+        "coverage": "All public school teachers (approximately 150,000)",
+        "evidenceQuality": "low",
+        "impactSummary": "Evidence is descriptive. A Ministry of Education study linked teacher records to the 2016 Ser Bachiller results and found that students of newly hired teachers who won the merit competition scored higher than students of teachers in the retirement process, especially in mathematics, with no difference in language. The ministry states that the comparison is not causal. No study isolates the reform's effect on teaching quality or student learning.",
+        "keyOutcomes": [
+          {
+            "metric": "Staff separations",
+            "effect": "21,851 education-sector separations from 2011 to 2014 under the public-sector retirement and separation program",
+            "source": "Ministerio de Educación 2019"
+          },
+          {
+            "metric": "Student test scores",
+            "effect": "Students of merit-hired new teachers averaged 752.6 Ser Bachiller points versus 742.5 for students of retiring teachers in 2016; not causal",
+            "source": "Ministerio de Educación 2019"
+          },
+          {
+            "metric": "Teacher salaries",
+            "effect": "Monthly pay rose from 290 dollars in 2006 to 1,055 dollars in 2014, a before-after change that does not isolate the reform",
+            "source": "Ministerio de Educación 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ministerio de Educación del Ecuador",
+            "year": 2019,
+            "title": "Resultados del Programa de Jubilaciones del Ministerio de Educación",
+            "methodology": "descriptive",
+            "journal": "Documento de política, Ministerio de Educación",
+            "url": "https://educacion.gob.ec/wp-content/uploads/downloads/2019/02/resultados-programa-de-jubilados-mineduc.pdf",
+            "keyFinding": "Linking teacher records to 2016 Ser Bachiller results, students of teachers hired through the merit competition scored higher on average than students of teachers in the retirement process (752.6 versus 742.5 points), especially in mathematics, with no difference in language. The ministry states the comparison is not causal."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Asamblea Nacional del Ecuador",
+            "year": 2011,
+            "title": "Ley Orgánica de Educación Intercultural",
+            "source": "Registro Oficial Suplemento 417, 31 March 2011",
+            "url": "https://www.gob.ec/sites/default/files/regulations/2023-07/Documento_Ley-Organica-Educacion-Intercultural.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            266
+          ]
+        }
+      },
+      "applied": [
+        "yearStart 2009 to 2011: the LOEI text shows publication in Registro Oficial Suplemento 417 on 2011-03-31 and status \"Reformado\" (in force as amended). The 2009 start of evaluations stays in summaryLong as history.",
+        "Removed evaluation Luna and Martinez 2021 (NOT_FOUND).",
+        "Added the Ministry of Education 2019 retirement-program study the audit pointed to, read in full through the Wayback capture of 2024-05-12 because educacion.gob.ec did not respond; methodology descriptive.",
+        "keyOutcomes.0: removed the 40,000 retirements count; replaced with the 21,851 education-sector separations in 2011 to 2014 (Table 2 of the ministry study).",
+        "keyOutcomes.1: removed the experience share (no verifiable source); replaced with the ministry study test score comparison, marked not causal.",
+        "keyOutcomes.2: salary claim rewritten as the dated before-after change in the ministry study (290 to 1,055 dollars), noting it does not isolate the reform.",
+        "keyReferences.0 Carrera Educativa en Ecuador removed (NOT_FOUND); LOEI added as the reference.",
+        "summaryLong and impactSummary rewritten to drop the 40,000 and 50 percent claims and to state only the descriptive findings.",
+        "evidenceQuality moderate to low: the only evaluation is descriptive."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "ecuador-unidades-milenio",
+      "entry": {
+        "id": "ecuador-unidades-milenio",
+        "entryType": "documented",
+        "name": "Millennium Schools",
+        "nameLocal": "Unidades Educativas del Milenio",
+        "acronym": "UEM",
+        "country": "ecuador",
+        "yearStart": 2008,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "scaled-down",
+        "policyTypes": [
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural",
+          "low-income",
+          "indigenous"
+        ],
+        "summaryShort": "A flagship school infrastructure program of the Correa government that built large, fully equipped public schools in poor and rural areas of Ecuador from 2008; construction was halted after 2017 but existing schools continue to operate.",
+        "summaryLong": "The Unidades Educativas del Milenio were conceived in 2007 and inaugurated from 2008 as model public schools with laboratories, computer and language facilities, libraries and modern buildings, intended to bring high quality educational services to historically underserved areas. Spatial analyses found that the large majority of UEMs were located in areas of extreme poverty. By 2017 around 100 to 117 UEMs had been built at a reported cost of roughly 800 million dollars, serving over 83,000 students, while the policy was accompanied by the closure or consolidation of many small rural schools. A 2015 contract with a Chinese company to add 200 prefabricated UEMs was terminated by the Moreno government in 2018, and new construction stopped, although the existing schools remain part of the public system.",
+        "objectives": [
+          "Improve the quality of public education infrastructure in poor and rural areas",
+          "Expand access to complete basic and secondary education with laboratories and technology",
+          "Serve historically excluded populations, including indigenous communities",
+          "Act as reference schools for surrounding educational institutions"
+        ],
+        "mechanisms": "The Ministry of Education selected sites prioritizing poverty and unmet demand, built large standardized campuses with classrooms, science and computer laboratories and other facilities, and staffed and equipped them as regular public schools, often replacing or consolidating dispersed small rural schools whose students were transferred to the new units. Each UEM was expected to anchor a network of nearby schools.",
+        "coverage": "Around 117 schools built by 2017 serving 83,425 students, with an investment estimated at about 803 million dollars.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A Ministry of Education evaluation by Ponce and Drouet combined matching with difference-in-differences and found a positive effect on 2016 mathematics scores of about 0.5 standard deviations, with no significant effect on language, on 2015 scores or on enrollment. A second design that compared early schools with schools still on the waiting list found no significant effect on achievement or enrollment, although with 45 schools it could detect only effects of 0.43 standard deviations or more. Critics and qualitative studies argue the schools were costly, displaced community and intercultural bilingual schools, and increased travel distances for some rural students.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics achievement, final year of secondary",
+            "effect": "About 0.5 standard deviations higher in 2016 in the matched difference-in-differences design; not significant in 2015 or in the wait-list comparison",
+            "source": "Ponce & Drouet 2017"
+          },
+          {
+            "metric": "Language achievement",
+            "effect": "No significant effect in either design",
+            "source": "Ponce & Drouet 2017"
+          },
+          {
+            "metric": "School enrollment",
+            "effect": "No significant effect on promotion-based enrollment in basic or secondary education in either design",
+            "source": "Ponce & Drouet 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ponce, Juan & Drouet, Marcelo",
+            "year": 2017,
+            "title": "Evaluación de Impacto del Programa de Escuelas del Milenio",
+            "methodology": "difference-in-differences",
+            "journal": "Ministerio de Educación del Ecuador, Documento de Política No. 01-2017",
+            "url": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf",
+            "keyFinding": "Matching combined with difference-in-differences, using 17 Millennium Schools built from 2014, found a positive effect on 2016 Ser Bachiller mathematics scores of about 0.5 standard deviations, and no significant effect on language, on 2015 scores or on enrollment. A smaller wait-list comparison of 45 schools found no significant effect on achievement or enrollment."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Drouet Arias, Marcelo Sebastián",
+            "year": 2019,
+            "title": "Evaluación de Impacto sobre logro y matrícula del programa: Unidades Educativas del Milenio",
+            "source": "Master's thesis, FLACSO Ecuador",
+            "url": "https://repositorio.flacsoandes.edu.ec/bitstream/10469/15903/8/TFLACSO-2019MSDA.pdf"
+          },
+          {
+            "authors": "Rosa María Torres",
+            "year": 2020,
+            "title": "Ecuador: Cronología de las escuelas del milenio (2007-2025)",
+            "source": "OTRA EDUCACION blog",
+            "url": "https://otra-educacion.blogspot.com/2020/01/cronologia-de-las-escuelas-del-milenio.html"
+          },
+          {
+            "authors": "Ministry of Education of Ecuador",
+            "year": 2023,
+            "title": "Unidades Educativas del Milenio, institutional page",
+            "source": "Ministry of Education of Ecuador",
+            "url": "https://educacion.gob.ec/unidades-educativas-del-milenio-pag/"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4024
+          ]
+        }
+      },
+      "applied": [
+        "evaluations.0: authors Juan Ponce (FLACSO Ecuador) 2019 to Ponce and Drouet 2017, Ministry of Education Documento de Política No. 01-2017, url to the 2017 document (read through the Wayback capture; educacion.gob.ec did not respond). Methodology quasi-experimental to difference-in-differences.",
+        "evaluations.0 keyFinding rewritten from the document: 2016 math effect of about 0.5 SD in the matched DiD (Table 8 coefficients 0.545 to 0.648), nothing significant in 2015, language or enrollment, and no significant effect in the 45-school wait-list design.",
+        "keyOutcomes 0 to 2 rewritten to report the specification and year dependence and now cite Ponce and Drouet 2017.",
+        "keyReferences.0: authors FLACSO Ecuador 2018 to Drouet Arias 2019, master's thesis, url to the repository PDF (title page confirms author, advisor Juan Ponce and June 2019).",
+        "impactSummary rewritten; dropped the IDB-financed FLACSO attribution.",
+        "evidenceQuality moderate to emerging: one quasi-experimental evaluation whose main result does not hold in the wait-list design."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "el-salvador-comunidades-solidarias",
+      "entry": {
+        "id": "el-salvador-comunidades-solidarias",
+        "entryType": "documented",
+        "name": "Comunidades Solidarias",
+        "country": "el-salvador",
+        "yearStart": 2005,
+        "yearEnd": 2016,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "El Salvador's conditional cash transfer for education and health in its poorest municipalities, which raised preschool attendance among children exposed to it since birth.",
+        "summaryLong": "Comunidades Solidarias (known until 2009 as Red Solidaria) was El Salvador's conditional cash transfer program for extremely poor households, created in 2005 in the poorest rural municipalities and piloted in urban settlements from 2009. It provided cash transfers conditional on children's school attendance and regular health check-ups. ECLAC records the program from 2005 to 2016, with families moving from 2017 into the Familias SosteniblES poverty eradication strategy. The Social Investment Fund for Local Development (FISDL), which ran the transfers, closed in January 2022 without a formal announcement that the program had ended. Regression discontinuity studies found that children exposed to the program since birth were more likely to attend preschool at age five, and that mothers were more likely to give birth with skilled attendance in a health facility.",
+        "objectives": [
+          "Reduce extreme poverty",
+          "Increase school enrollment and attendance",
+          "Improve health and nutrition outcomes",
+          "Break the intergenerational poverty cycle"
+        ],
+        "mechanisms": "Monthly cash transfers to eligible households. Conditionalities include school attendance and health visits. Geographic targeting of poorest communities. Both rural and urban components.",
+        "coverage": "Approximately 150,000 households",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A regression discontinuity study found that five-year-olds exposed to the program since birth were about 12 percentage points more likely to attend school, a 30 percent increase, and about 9 percentage points more likely to have completed a year of schooling, with smaller effects at age six. A second regression discontinuity study found effects on skilled attendance at birth and birth in a health facility, but none on prenatal or postnatal care.",
+        "keyOutcomes": [
+          {
+            "metric": "School attendance at age five (exposed since birth)",
+            "effect": "About 12 percentage points higher, a 30 percent increase; smaller effects at age six",
+            "source": "Sánchez Chico et al. 2020"
+          },
+          {
+            "metric": "Completed a year of schooling, including preschool, at age five",
+            "effect": "About 9 percentage points higher",
+            "source": "Sánchez Chico et al. 2020"
+          },
+          {
+            "metric": "Skilled attendance at birth and birth in a health facility",
+            "effect": "Increased; no effect on prenatal or postnatal care",
+            "source": "de Brauw & Peterman 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Sánchez Chico, Ana; Macours, Karen; Maluccio, John A. & Stampini, Marco",
+            "year": 2020,
+            "title": "Impacts on school entry of exposure since birth to a conditional cash transfer programme in El Salvador",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2020.1773900",
+            "url": "https://doi.org/10.1080/19439342.2020.1773900",
+            "keyFinding": "Near the eligibility cutoff of the program rollout, five-year-olds exposed since birth were about 12 percentage points more likely to attend school (a 30 percent increase over 42 percent) and about 9 percentage points more likely to have completed a year of schooling, including preschool. Effects for six-year-olds were smaller."
+          },
+          {
+            "authors": "de Brauw, Alan & Peterman, Amber",
+            "year": 2011,
+            "title": "Can conditional cash transfers improve maternal health and birth outcomes? Evidence from El Salvador's Comunidades Solidarias Rurales",
+            "methodology": "regression-discontinuity",
+            "journal": "IFPRI Discussion Paper 1080",
+            "url": "https://hdl.handle.net/10568/153347",
+            "keyFinding": "Using an implicit eligibility threshold and data from women who entered the program in 2006 and 2007, the program increased skilled attendance at birth and birth in a health facility, with no effect on prenatal or postnatal care."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "CEPAL",
+            "year": 2016,
+            "title": "Programa de Apoyo a Comunidades Solidarias en El Salvador (ex Comunidades Solidarias Rurales o Red Solidaria) (2005-2016)",
+            "source": "Base de datos de programas de protección social no contributiva en América Latina y el Caribe",
+            "url": "https://dds.cepal.org/bpsnc/programa?id=16"
+          },
+          {
+            "authors": "OECD",
+            "year": 2022,
+            "title": "Estudio multidimensional de El Salvador",
+            "source": "OECD Publishing",
+            "url": "https://www.oecd.org/es/publications/estudio-multidimensional-de-el-salvador_926438d3-es/full-report/component-15.html"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            739
+          ]
+        }
+      },
+      "applied": [
+        "Status: yearEnd null to 2016, isActive true to false, implementationStatus national to ended. The entry is about the named program; ECLAC records Comunidades Solidarias as 2005-2016 with transition to Familias SosteniblES from 2017, and the OECD (read through Wayback, the live page returned 403) reports FISDL closed in January 2022 with no formal closure announcement. Successor and agency closure are written into summaryLong.",
+        "Removed evaluation Barham et al. 2018 (NOT_FOUND).",
+        "Added Sánchez Chico et al. 2020 (doi 10.1080/19439342.2020.1773900), the replacement the audit named; confirmed the abstract on OpenAlex and read the effect sizes (12.3 and 8.7 points) in the 2018 IDB working paper version of the same study.",
+        "Added de Brauw and Peterman 2011 (IFPRI DP 1080), opened on CGSpace, as the RD study behind the maternal health outcome.",
+        "keyOutcomes.0 replaced with the age-five attendance and attainment results; keyOutcomes.1 replaced with skilled birth attendance and facility delivery; keyOutcomes.2 nutrition removed (the maternal study does not measure diet).",
+        "keyReferences.0 FISDL 2019 report removed (NOT_FOUND); added the ECLAC program record and the OECD review.",
+        "summaryShort, summaryLong and impactSummary rewritten to the two remaining studies; dropped the +8 point claim and the nutrition claim.",
+        "evidenceQuality stays moderate: two regression discontinuity evaluations of different outcomes. Methodology no longer labelled rct."
+      ],
+      "skipped": [
+        {
+          "field": "yearEnd",
+          "why": "The date of the last disbursements under the program name after 2016 is unverified; 2016 follows the ECLAC series definition, as the audit suggested."
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-educo",
+      "entry": {
+        "id": "el-salvador-educo",
+        "entryType": "documented",
+        "name": "Education with Community Participation",
+        "nameLocal": "Programa de Educación con Participación de la Comunidad",
+        "acronym": "EDUCO",
+        "country": "el-salvador",
+        "yearStart": 1991,
+        "yearEnd": 2011,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "rural",
+          "low-income"
+        ],
+        "summaryShort": "A post civil war program that expanded preschool and basic education in rural El Salvador by transferring school management, including teacher hiring and firing, to elected parent associations (ACEs). It became one of the most internationally cited community-managed schooling models before being phased out after 2009.",
+        "summaryLong": "EDUCO was launched in 1991, as El Salvador emerged from civil war, with World Bank support, to rapidly expand education in poor rural areas where the state had little presence. Communities formed legally recognized Community Education Associations (Asociaciones Comunales para la Educación, ACEs), groups of five volunteer parents with legal status and financial authority, which signed agreements with the Ministry of Education, received public funds, and hired, paid, and could dismiss teachers on annual contracts. Initially limited to preschool and grades 1 to 3, the program was extended to grade 6 in 1994 and to grade 9 in 1997.\n\nBy 2010, around 55 percent of rural public schools, equivalent to roughly a third of all schools in El Salvador, operated under EDUCO. The program attracted intense international attention as a model of school-based management, but it was also criticized for relying on precarious teacher contracts. After the FMLN government took office in 2009 the program was wound down, and in 2011 some 8,472 EDUCO teachers were absorbed into regular Ministry of Education positions.",
+        "objectives": [
+          "Rapidly expand access to preschool and basic education in poor rural communities after the civil war",
+          "Decentralize school management to parent associations to increase accountability of teachers to communities",
+          "Reduce student absenteeism and teacher absenteeism through local monitoring",
+          "Strengthen community participation in public service delivery"
+        ],
+        "mechanisms": "The Ministry of Education transferred public funds directly to elected, legally constituted parent associations (ACEs) in each community. The ACE hired teachers on renewable one-year contracts, paid salaries, purchased materials, and monitored attendance, while the ministry set the curriculum, provided training, and supervised the agreements. Teacher accountability to parents, rather than to the central ministry, was the core incentive mechanism.",
+        "coverage": "By 2010 about 55 percent of rural public schools (roughly one third of all schools in El Salvador) operated under EDUCO; 8,472 EDUCO teachers were transferred to ministry payroll positions in 2011 when the program closed.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "The main evaluation, by Jimenez and Sawada (1999), used instrumental variables on standardized test and attendance data and found that EDUCO students had better language scores and fewer absences than students in traditional schools. The authors attribute this to community and parental involvement, but the design does not separately identify that mechanism. It is a single observational study, so the evidence is promising rather than established.",
+        "keyOutcomes": [
+          {
+            "metric": "Standardized language test scores",
+            "effect": "Higher in EDUCO schools than in comparable traditional schools after controlling for student, school, and classroom characteristics and selection",
+            "source": "Jimenez and Sawada 1999"
+          },
+          {
+            "metric": "Student absences",
+            "effect": "Fewer absences in EDUCO schools in the instrumental variable comparison; the authors attribute this to community and parental involvement",
+            "source": "Jimenez and Sawada 1999"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emmanuel Jimenez and Yasuyuki Sawada",
+            "year": 1999,
+            "title": "Do Community-Managed Schools Work? An Evaluation of El Salvador's EDUCO Program",
+            "methodology": "instrumental-variables",
+            "journal": "The World Bank Economic Review",
+            "url": "https://academic.oup.com/wber/article-abstract/13/3/415/1664645",
+            "keyFinding": "Comparing students in EDUCO and traditional schools, with the municipal shares of EDUCO and traditional schools as instruments and controls for student, school and classroom characteristics, EDUCO schools had better language scores and fewer student absences. The authors attribute the gains to community and parental involvement.",
+            "doi": "10.1093/wber/13.3.415"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Darlyn Meza, José L. Guzmán and Lorena De Varela",
+            "year": 2004,
+            "title": "EDUCO: A Community-Managed Education Program in Rural El Salvador (1991-2003)",
+            "source": "World Bank",
+            "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/152771468746340775/educo-a-community-managed-education-program-in-rural-el-salvador-1991-2003",
+            "doi": "10.1596/10355"
+          },
+          {
+            "authors": "Emanuela Di Gropello",
+            "year": 2006,
+            "title": "A Comparative Analysis of School-Based Management in Central America",
+            "source": "World Bank",
+            "url": "https://ideas.repec.org/b/wbk/wbpubs/6978.html",
+            "doi": "10.1596/978-0-8213-6525-0"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations.0: added doi 10.1093/wber/13.3.415; methodology quasi-experimental to instrumental-variables (the abstract names municipal school shares as instruments).",
+        "evaluations.0 keyFinding and keyOutcomes.1 now describe parental involvement as the authors' interpretation, not an identified mechanism.",
+        "keyReferences.0: authors World Bank to Meza, Guzmán and De Varela, doi 10.1596/10355 (authors confirmed on Crossref and the en breve PDF).",
+        "keyReferences.1: added doi 10.1596/978-0-8213-6525-0 (confirmed on Crossref).",
+        "impactSummary: dropped the uncited later panel work and uncited critiques; now states only the Jimenez and Sawada finding.",
+        "evidenceQuality moderate to emerging: one observational IV evaluation."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "el-salvador-remote-tutoring",
+      "entry": {
+        "id": "el-salvador-remote-tutoring",
+        "entryType": "documented",
+        "name": "Remote Tutoring Program",
+        "country": "el-salvador",
+        "yearStart": 2021,
+        "yearEnd": 2022,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "tutoring",
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "A low-tech remote math tutoring pilot by text message and phone call for children aged 9 to 14, which raised math scores in a randomized evaluation.",
+        "summaryLong": "After the COVID-19 school closures, with schools in El Salvador only partially reopened, an IDB-supported pilot offered remote math tutoring to children aged 9 to 14 in grades 4 to 9 in the departments of Chalatenango, Cabañas and Morazán. Tutors sent personalized text messages and made eight weekly 20-minute phone calls, matched to each child's math level. Baseline data were collected in October and November 2021 and follow-up from January to June 2022. A randomized evaluation found gains in math learning at a cost of 38 dollars per student for the eight sessions.",
+        "objectives": [
+          "Mitigate learning loss during school closures",
+          "Provide accessible remote support for disadvantaged students",
+          "Test cost-effective tutoring delivery models",
+          "Support continued learning without internet access"
+        ],
+        "mechanisms": "Personalized text messages with math problems and eight weekly 20-minute phone calls from trained tutors, tailored to each child's baseline math level. Low-tech approach requiring only basic phone access.",
+        "coverage": "Randomized evaluation sample of 3,440 children at baseline and 2,636 at follow-up in three departments",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A randomized evaluation found that tutoring raised math learning by 0.24 standard deviations among children who took it. Only about half of the children assigned to tutoring took at least one session, so the effect of being offered tutoring was about half as large. The program cost 38 dollars per student for eight sessions. It had no significant effect on student anxiety.",
+        "keyOutcomes": [
+          {
+            "metric": "Math learning",
+            "effect": "+0.24 standard deviations among children who took tutoring; the effect of assignment was about half that size",
+            "source": "Zoido et al. 2024"
+          },
+          {
+            "metric": "Cost",
+            "effect": "38 dollars per student for eight 20-minute sessions",
+            "source": "Zoido et al. 2024"
+          },
+          {
+            "metric": "Take-up",
+            "effect": "700 of the 1,353 children assigned to tutoring and found at follow-up (51.7 percent) took at least one session",
+            "source": "Zoido et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Zoido, Pablo; Flores-Ceceña, Iván; Székely, Miguel; Hevia, Felipe J. & Castro, Eleno",
+            "year": 2024,
+            "title": "Remote tutoring with low-tech means to accelerate learning: Evidence for El Salvador",
+            "methodology": "rct",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2023.102506",
+            "url": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "keyFinding": "In a randomized evaluation following 2,636 children aged 9 to 14 in three departments, tutoring raised math learning by 0.24 standard deviations among children who took it, with no significant effect on anxiety. About half of the assigned children took at least one session, and the working paper version puts the effect of assignment at 0.11 standard deviations. Eight sessions cost 38 dollars per student."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2021,
+            "title": "Acting Now to Protect the Human Capital of Our Children: The Costs of and Response to COVID-19 Pandemic's Impact on the Education Sector in Latin America and the Caribbean",
+            "source": "World Bank COVID-19 Response",
+            "doi": "10.1596/35276"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart 2020 to 2021 and yearEnd 2021 to 2022: the IDB remote tutoring report (2024-04-05 Wayback capture; the live PDF returned 403) dates the Salvadoran baseline to October and November 2021 and follow-up to January to June 2022.",
+        "evaluations.0: replaced the mis-attributed Angrist et al. NBER paper (it covers five other countries) with Zoido et al. 2024, Economics of Education Review, doi 10.1016/j.econedurev.2023.102506, as the audit corrected. Abstract read on RePEc; ITT, take-up and cost read in the IDB working paper IDB-WP-01427.",
+        "keyOutcomes.0: 0.24 SD kept and labelled as the effect among children who took tutoring, with the assignment effect stated separately; source Zoido et al. 2024.",
+        "keyOutcomes.1: cost changed from 10 to 20 dollars to 38 dollars per student for eight sessions.",
+        "keyOutcomes.2: replaced \"high participation\" with observed take-up, 700 of 1,353 (51.7 percent).",
+        "summaryLong rewritten: eight-week pilot with text messages and 20-minute calls while schools were partially open; summaryShort, mechanisms and coverage aligned.",
+        "impactSummary rewritten; dropped the uncited claim about larger effects for low achievers.",
+        "keyReferences.0: full title and doi 10.1596/35276 added (confirmed on Crossref).",
+        "evidenceQuality stays moderate: one randomized evaluation."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations.0.keyFinding (ITT 0.12)",
+          "why": "Could not open the journal Table 2; the working paper I read reports ITT 0.11 and TOT 0.22, while the journal abstract reports 0.24. Kept 0.24 from the journal abstract and cited the working paper ITT of 0.11 rather than the audit's 0.12."
+        }
+      ]
+    },
+    {
+      "id": "familias-en-accion",
+      "entry": {
+        "id": "familias-en-accion",
+        "entryType": "documented",
+        "name": "Familias en Acción",
+        "acronym": "FA",
+        "country": "colombia",
+        "yearStart": 2001,
+        "yearEnd": 2023,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "Colombia's main conditional cash transfer from 2001 to 2023, which gave poor families education and nutrition subsidies and was replaced by Renta Ciudadana.",
+        "summaryLong": "Familias en Acción was Colombia's largest social program, launched in 2001 as part of the country's response to the economic crisis. It gave cash transfers to poor families conditional on children's school attendance and regular health check-ups, with education grants for children ages 7 to 17 and nutrition grants for children under 7. It began in rural municipalities and later expanded to urban areas. Article 2 of Decree 1960 of 2023 ended the program, and Renta Ciudadana, run by the Department for Social Prosperity, replaced it from 2024.",
+        "objectives": [
+          "Protect and promote human capital formation among poor children",
+          "Increase school enrollment and attendance",
+          "Improve nutrition and health outcomes",
+          "Reduce child labor"
+        ],
+        "mechanisms": "Bi-monthly cash transfers to mothers in eligible households. Education subsidies conditional on 80% school attendance. Separate nutrition grants for young children conditional on health check-ups. Transfer amounts vary by age and education level.",
+        "coverage": "2.7 million families",
+        "evidenceQuality": "high",
+        "impactSummary": "A difference-in-differences evaluation in rural areas found that the program raised school participation of 14 to 17 year olds by 5 to 7 percentage points and of younger children by 1 to 3 points. It reduced domestic work in the more urbanized parts of rural areas, with no detectable effect on income-generating work. A second evaluation found large increases in household consumption, mainly food. A regression discontinuity study of the urban program in Medellín found lower high school dropout and higher college enrollment for men, and lower arrest and teenage pregnancy rates.",
+        "keyOutcomes": [
+          {
+            "metric": "School participation, ages 14 to 17",
+            "effect": "+5 to 7 percentage points; +1 to 3 points for younger children",
+            "source": "Attanasio et al. 2010"
+          },
+          {
+            "metric": "Child domestic work",
+            "effect": "Fell by about 13 percentage points for younger and 10 points for older children in the more urbanized parts of rural areas; no effect on income-generating work",
+            "source": "Attanasio et al. 2010"
+          },
+          {
+            "metric": "Household consumption",
+            "effect": "Large increase in total consumption, mainly food, including more protein-rich foods",
+            "source": "Attanasio & Mesnard 2006"
+          },
+          {
+            "metric": "High school dropout and college enrollment (urban, Medellín)",
+            "effect": "Dropout down 5.8 percentage points and college enrollment up 1.7 points for men",
+            "source": "Attanasio et al. 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Attanasio, Orazio; Fitzsimons, Emla; Gomez, Ana; Gutiérrez, Martha Isabel; Meghir, Costas & Mesnard, Alice",
+            "year": 2010,
+            "title": "Children's Schooling and Work in the Presence of a Conditional Cash Transfer Program in Rural Colombia",
+            "methodology": "difference-in-differences",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/648188",
+            "keyFinding": "School participation rose by 5 to 7 percentage points for 14 to 17 year olds and by 1 to 3 points for younger children. Domestic work fell mainly in the more urbanized parts of rural areas, and income-generating work was largely unaffected."
+          },
+          {
+            "authors": "Attanasio, Orazio & Mesnard, Alice",
+            "year": 2006,
+            "title": "The Impact of a Conditional Cash Transfer Programme on Consumption in Colombia",
+            "methodology": "difference-in-differences",
+            "journal": "Fiscal Studies",
+            "doi": "10.1111/j.1475-5890.2006.00041.x",
+            "keyFinding": "Comparing treated and control areas with differences-in-differences, the program greatly increased total household consumption and food consumption in rural and urban areas, improved food quality, and raised spending on education and children's clothing, with no significant effect on adult goods."
+          },
+          {
+            "authors": "Attanasio, Orazio; Cardona Sosa, Lina; Medina, Carlos; Meghir, Costas & Posso-Suárez, Christian Manuel",
+            "year": 2021,
+            "title": "Long Term Effects of Cash Transfer Programs in Colombia",
+            "methodology": "regression-discontinuity",
+            "journal": "NBER Working Paper 29056",
+            "doi": "10.3386/w29056",
+            "url": "https://www.nber.org/papers/w29056",
+            "keyFinding": "A regression discontinuity design on administrative data for the urban program in Medellín found intention-to-treat reductions of 5.8 percentage points in high school dropout and increases of 1.7 points in college enrollment for men, a 2.7 point fall in male arrests and a 2.3 point fall in teenage pregnancy."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Arteaga, Natalia Ximena; Trujillo, Clara Lorena & Gómez, Lucas Sebastián",
+            "year": 2019,
+            "title": "Evaluación de impacto Familias en Acción",
+            "source": "Departamento Nacional de Planeación",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf"
+          },
+          {
+            "authors": "Corte Constitucional de Colombia",
+            "year": 2025,
+            "title": "Auto 419 de 2025",
+            "source": "Corte Constitucional",
+            "url": "https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1050
+          ]
+        }
+      },
+      "applied": [
+        "Status: yearEnd null to 2023, isActive to false, implementationStatus national to ended. Constitutional Court Auto 419 of 2025 records that the program disappeared under article 2 of Decree 1960 of 2023 and treats Renta Ciudadana as the 2024 program. The entry is about the named program; Renta Ciudadana is named as successor in summaryLong.",
+        "summaryLong and summaryShort rewritten in past tense with the successor.",
+        "evaluations.0: title corrected to the journal version, doi 10.1086/648188 (was 10.1086/652462), methodology rct to difference-in-differences; keyFinding from the abstract.",
+        "keyOutcomes.0: now school participation of 14 to 17 year olds (+5 to 7 points), not secondary attendance.",
+        "keyOutcomes.1: corrected the geography (more urbanized parts of rural areas) and named domestic work; no effect on income-generating work.",
+        "keyOutcomes.2: removed the +15 percent food figure (not in the abstract); now total consumption, mainly food; added Attanasio and Mesnard 2006 to evaluations.",
+        "Added Attanasio et al. 2021 (NBER w29056, Medellín RD), the study the audit recommended; opened the NBER page and took the numbers from its abstract; added an outcome for it.",
+        "keyReferences.0: corrected to Arteaga, Trujillo and Gómez, DNP, October 2019, with url (opened the PDF title page). Added the Court order as a reference for the status change.",
+        "impactSummary rewritten to the three evaluations; dropped the uncited nutrition claim.",
+        "evidenceQuality stays high: two difference-in-differences evaluations of the rural program and an RD evaluation of the urban program, with consistent schooling gains."
+      ],
+      "skipped": []
+    }
+  ]
+}
