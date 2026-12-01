@@ -216,7 +216,7 @@ export const G = [
   { name: 'HEART/NSTA Trust TVET Tertiary Scholarship Programme', nameLocal: 'Technical and Vocational Education and Training (TVET) Tertiary Scholarship Programme', yearStart: 2022, active: true,
     instrument: { type: 'program', reference: 'HEART/NSTA Trust TVET Tertiary Scholarship Programme' },
     types: ['higher-ed-access', 'tvet', 'financing'], pops: ['tertiary'],
-    summary: 'Funds eligible first-year tertiary students pursuing technical or vocational studies at accredited Jamaican institutions.',
+    summary: 'Covers 80 percent of tuition for up to four years of an accredited undergraduate programme for first-year TVET students at local institutions who show financial need.',
     yearUrl: `${JIS}features/175-students-benefit-from-heart-nsta-tvet-tertiary-scholarship-programme/`, yearExpect: ['TVET Tertiary Scholarship Programme', 'launched in 2022'],
     statusUrl: `${JIS}features/175-students-benefit-from-heart-nsta-tvet-tertiary-scholarship-programme/`, statusExpect: ['TVET Tertiary Scholarship Programme', '2025/26'],
   },
