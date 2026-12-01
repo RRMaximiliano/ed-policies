@@ -1120,6 +1120,461 @@
         "proposed": "low",
         "reason": "The cited paper and related World Bank assessment offer observational achievement decompositions and implementation comparisons. They do not provide the trial or multiple independent strong quasi-experiments required for moderate."
       }
+    },
+    {
+      "id": "jamaica-path",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2001,
+            "correct": 2002,
+            "evidenceUrl": "https://japarliament.gov.jm/attachments/article/1810/2017%20Miinistry%20Paper%2049.pdf#page=2",
+            "note": "Parliament dates implementation of PATH to 2002. The broader reform was initiated earlier."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluation of Jamaica's PATH conditional cash transfer programme",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "regression-discontinuity",
+            "keyFinding": "Near the eligibility threshold, PATH increased school attendance and preventive health visits for children aged 0–6."
+          },
+          "evidenceUrl": "https://scholar.harvard.edu/files/danlevy/files/evaluation_of_jamaica_s_path_conditional_cash_transfer_programme.pdf",
+          "note": "Levy and Ohls use a regression discontinuity design comparing households near the proxy-means-test eligibility threshold. The attendance and preventive visit results match the paper. Policy status: The ministry's current national program page and parliamentary record confirm operation and a 2002 implementation date. Earlier safety-net reform began in 2001. https://www.mlss.gov.jm/departments/path/"
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "One threshold-based quasi-experiment is cited. It supports promising evidence for near-cutoff households without multiple qualifying studies."
+      }
+    },
+    {
+      "id": "mexico-2013-education-reform",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Teacher value added of exam-hired vs discretionary hires",
+              "effect": "Teachers hired at the union's discretion performed considerably worse in value added to student achievement than rule-based hires selected through the competitive exam",
+              "source": "Estrada 2019"
+            },
+            "correct": "Label Estrada (2019) as pre-2013 evidence. Use Bedoya et al. for direct reform outcomes and distinguish the 2023 working paper from the 2026 article.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099354508072332378/pdf/IDU00398a50408dcd04a9b0a76a09eb52058468f.pdf",
+            "note": "The comparison featured in the record precedes the mandate. The working paper and journal version report different outcome sets."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Rules versus Discretion in Public Service: Teacher Hiring in Mexico",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1086/700192",
+            "keyFinding": "In pre-reform data, teachers hired through the competitive examination produced greater student learning gains than discretionary union hires."
+          },
+          "evidenceUrl": "https://doi.org/10.1086/700192",
+          "note": "The study compares exam and union hires before the 2013 mandate. Its school fixed effects difference-in-differences design supports the value-added comparison as antecedent evidence. Policy status: The September 2013 statute was repealed on May 15, 2019. The subsequent Carrera de las Maestras y los Maestros is governed separately. https://normatecainterna.sep.gob.mx/storage/recursos/2025/07/ngUyKirX5Q-abrogada_15_05_2019_ley_general_del_servicio_profesional_docente.pdf"
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Rule-Based Civil Service: Evidence from a Nationwide Teacher Reform in Mexico",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "doi": "10.1596/1813-9450-10540",
+            "keyFinding": "New hires after the reform had higher prior academic test scores, driven mainly by gains at the lower end of their own skills distribution."
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099354508072332378/pdf/IDU00398a50408dcd04a9b0a76a09eb52058468f.pdf",
+          "note": "The 2023 version's outcome is newly hired teachers' own prior test scores. The subsequent 2026 journal version adds a distinct student math achievement estimate. See https://doi.org/10.1016/j.econedurev.2026.102771"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Rules versus Discretion in Public Service: Teacher Hiring in Mexico",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1086/700192"
+          },
+          "evidenceUrl": "https://doi.org/10.1086/700192",
+          "note": "Publisher confirms the citation and DOI. The paper evaluates the earlier rule-based recruitment setting."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Rule-Based Civil Service: Evidence from a Nationwide Teacher Reform in Mexico",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/1813-9450-10540"
+          },
+          "evidenceUrl": "https://doi.org/10.1596/1813-9450-10540",
+          "note": "World Bank working paper 10540 has a DOI. The later journal article extends its analysis."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "The 2026 publication provides a direct reform evaluation with a student mathematics result. Consider the pre-reform value-added comparison as corroborating evidence about hiring mechanisms, with explicit date and scope. https://doi.org/10.1016/j.econedurev.2026.102771"
+      }
+    },
+    {
+      "id": "mexico-becas-benito-juarez",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Primary education coverage",
+              "effect": "9.2 million beneficiaries (2021)",
+              "source": "CEPAL 2021"
+            },
+            "correct": "Use a dated count of primary recipients with its unit of observation. CONEVAL reports elementary school awards for 2022.",
+            "evidenceUrl": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2024/Comunicado_08_Evaluacion_Impacto_PBBJ.pdf",
+            "note": "The cited ECLAC profile does not substantiate the claimed 2021 primary count."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Secondary education coverage",
+              "effect": "3.6 million beneficiaries (2021)",
+              "source": "CEPAL 2021"
+            },
+            "correct": "Distinguish lower secondary from upper secondary. Source each count by period and program branch.",
+            "evidenceUrl": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2024/Comunicado_08_Evaluacion_Impacto_PBBJ.pdf",
+            "note": "CONEVAL's 2022 basic program data count primary and lower secondary separately. The catalog does not define secondary."
+          },
+          {
+            "field": "summaryLong",
+            "current": "The Benito Juárez Scholarships for Well-being replaced the educational components of the PROSPERA program in 2019. The program has three components: Primary Education Scholarships (9.2M beneficiaries), Universal Secondary Education Scholarships (3.6M beneficiaries), and Youth Writing the Future for higher education (380K beneficiaries). Unlike Prospera, payments are per family rather than per student, and health/nutrition conditionalities were removed.",
+            "correct": "Describe the current family of scholarships and the basic-education transition to Rita Cetina.",
+            "evidenceUrl": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/inicia-primer-ciclo-escolar-con-cobertura-universal-de-becas-bienestar/",
+            "note": "The government now reports separate Rita Cetina basic and Benito Juárez upper-secondary branches."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación de Diseño con Trabajo de Campo del Programa Becas Benito Juárez",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Evaluación de Diseño con Trabajo de Campo del Programa de Becas de Educación Básica para el Bienestar Benito Juárez 2019-2020",
+            "methodology": "qualitative",
+            "url": "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/ED_TC_19_20/11.PBEBBBJ.zip",
+            "keyFinding": "The design evaluation identified shortcomings in monitoring school enrollment and attendance and flagged possible sibling effects for further study based on other programs."
+          },
+          "evidenceUrl": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2020/Comunicado_12_BECAS_PARA_EL_BIENESTAR_EDUCACION_BASICA.pdf",
+          "note": "The 2020 release confirms qualitative design fieldwork. Its warning about sibling attendance comes from similar programs in the literature and is not a result measured for this program. Policy status: The federal scholarship family began in 2019 and remains active. The official current report distinguishes Rita Cetina basic education from Benito Juárez upper secondary. https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/inicia-primer-ciclo-escolar-con-cobertura-universal-de-becas-bienestar/"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Benito Juárez Scholarships Program Profile",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Becas para el Bienestar Benito Juárez (México): Ejemplo de programas de transferencias condicionadas (PTC)",
+            "url": "https://igualdad.cepal.org/es/repository-of-policies-and-strategies/becas-para-el-bienestar-benito-juarez-mexico-ejemplo-de"
+          },
+          "evidenceUrl": "https://igualdad.cepal.org/es/repository-of-policies-and-strategies/becas-para-el-bienestar-benito-juarez-mexico-ejemplo-de",
+          "note": "ECLAC's matching profile is in its equality policy toolkit. The page documents the program's 2019 origin and does not supply the catalog's 2021 level-specific counts."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Retain emerging for the program family if the separate 2024 CONEVAL impact study of the basic program is cited and scoped to its actual outcomes. The 2020 design assessment alone supports limited implementation evidence. https://www.coneval.org.mx/InformesPublicaciones/Paginas/Mosaicos/Evaluacion_PBBBJ.aspx"
+      }
+    },
+    {
+      "id": "mexico-carrera-magisterial",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Student test scores",
+              "effect": "No significant effect",
+              "source": "Santibañez et al. 2007"
+            },
+            "correct": "Qualify the null result as a result for classroom scores near promotion thresholds.",
+            "evidenceUrl": "https://www.rand.org/pubs/technical_reports/TR458.html",
+            "note": "The test does not identify average effects of participation."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Teacher certification",
+              "effect": "Increased credential accumulation",
+              "source": "Vegas & Umansky 2005"
+            },
+            "correct": "Describe credentials as a factor in the award formula. Remove the claim about increased accumulation until linked to a direct estimate.",
+            "evidenceUrl": "https://doi.org/10.1596/8694",
+            "note": "The overview documents incentive rules and does not establish the stated effect."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Teacher sorting",
+              "effect": "Some evidence of negative sorting to disadvantaged schools",
+              "source": "Luschei et al. 2013"
+            },
+            "correct": "If retained as context, cite the teacher-distribution study and distinguish descriptive sorting from a program effect.",
+            "evidenceUrl": "https://doi.org/10.1086/661508",
+            "note": "The Carrera Magisterial data source does not establish that the incentive caused sorting. The two-state study linked here is Luschei (2012)."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Breaking Ground: Analysis of the Assessment System and Impact of Mexico's Carrera Magisterial Program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Breaking Ground: Analysis of the Assessment System and Impact of Mexico's Teacher Incentive Program \"Carrera Magisterial\"",
+            "journal": "RAND Corporation Technical Report TR-458-SEP",
+            "doi": "10.7249/TR458",
+            "methodology": "regression-discontinuity",
+            "keyFinding": "Regression discontinuity estimates around promotion thresholds found little evidence that the monetary incentives improved classroom test scores."
+          },
+          "evidenceUrl": "https://www.rand.org/pubs/technical_reports/TR458.html",
+          "note": "RAND identifies the publication as a technical report, TR-458-SEP. It uses regression discontinuity at promotion thresholds and finds little evidence of achievement impacts. The report does not identify the effect of opting into Carrera Magisterial overall. Policy status: SEP records the 1992 start. The June 2015 operating rules for the successor promotion-incentive program superseded Carrera Magisterial. https://www.dof.gob.mx/nota_detalle.php?codigo=5396954&fecha=17/06/2015"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Improving Teaching and Learning through Effective Incentives",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Improving Teaching and Learning through Effective Incentives: What Can We Learn from Education Reforms in Latin America?",
+            "doi": "10.1596/8694"
+          },
+          "evidenceUrl": "https://doi.org/10.1596/8694",
+          "note": "Vegas and Umansky wrote the overview chapter within the volume edited by Emiliana Vegas. The DOI is for the deposited book-level item."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One quasi-experimental assessment provides a locally scoped null result. The program and reference overview do not establish multiple high-quality estimates for moderate."
+      }
+    },
+    {
+      "id": "mexico-escuelas-tiempo-completo",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Full-time schools and educational trajectories: Evidence from high-stakes exams",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.econedurev.2023.102443"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102443",
+          "note": "The journal version reports a positive admission-test effect and larger results for female students. The earlier IZA abstract states a slightly different effect. Use the journal version for the catalog outcome. Policy status: Government sources date the extended-day program to 2007. It lost standalone resources in 2021 and its extended-hours and meals provisions were omitted from 2022 La Escuela es Nuestra rules after a temporary transition. The standalone program is closed. https://cdhcm.org.mx/2022/03/ante-la-eliminacion-de-la-jornada-escolar-ampliada-y-de-los-servicios-de-alimentacion-en-el-programa-nacional-la-escuela-es-nuestra-la-fmopdh-urge-al-estado-mexicano-a-planear-alternativas/"
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Easing the Constraints of Motherhood: The Effects of All-Day Schools on Mothers' Labor Supply",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1111/ecin.12740"
+          },
+          "evidenceUrl": "https://doi.org/10.1111/ecin.12740",
+          "note": "The article verifies the labor-force participation and weekly-hours estimates. Its long-difference models exploit within-individual changes in full-time-school access."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "School attendance and child labor: Evidence from Mexico's Full-Time School program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Mireille Kozhaya and Fernanda Martínez Flores",
+            "doi": "10.1016/j.econedurev.2022.102294",
+            "keyFinding": "Full-time schools increased time devoted to schooling and reduced child labor. School enrollment did not detectably change."
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2022.102294",
+          "note": "Publisher metadata show two different authors. Staggered adoption estimates find no enrollment effect, more hours in schooling activities and less child labor."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Full-time schools and educational trajectories: Evidence from high-stakes exams",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.econedurev.2023.102443"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102443",
+          "note": "The journal publication and evaluations entry refer to the same article."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Easing the Constraints of Motherhood: The Effects of All-Day Schools on Mothers' Labor Supply",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1111/ecin.12740"
+          },
+          "evidenceUrl": "https://doi.org/10.1111/ecin.12740",
+          "note": "Publisher confirms the 2019 issue and DOI for the same evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Several strong quasi-experiments address student and household outcomes. Keep the distinct outcomes explicit, especially time spent in schooling versus enrollment."
+      }
+    },
+    {
+      "id": "mexico-intercultural-bilingual",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 1992,
+            "correct": 1997,
+            "evidenceUrl": "https://normatecainterna.sep.gob.mx/work/models/normateca/Resource/272/2/images/coordinacion_general_educacion_intercultural_bilingue.pdf#page=9",
+            "note": "Use SEP's 1997 date for the renamed Indigenous primary education modality, or use 2001 if the record is scoped to the CGEIB federal coordination instrument. The 1992 constitutional recognition is background."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Language preservation",
+              "effect": "Varied by region and language",
+              "source": "Hamel 2008"
+            },
+            "correct": "Use a full Hamel (2008) chapter citation and describe the qualitative variation in Indigenous-language use.",
+            "evidenceUrl": "https://www.hamel.com.mx/Archivos-Publicaciones/2008e%20Plurilingual%20Latin%20America.pdf",
+            "note": "The author documents local examples and variation. The bare author-year reference has no corresponding study or reference in this record."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Educational attainment",
+              "effect": "Gap with non-indigenous students persists",
+              "source": "INEE 2018"
+            },
+            "correct": "Link the 2018 INEE cited report directly and keep the contrast descriptive.",
+            "evidenceUrl": "https://gaceta.diputados.gob.mx/Gaceta/63/2018/abr/Inee_2018.pdf",
+            "note": "INEE documents Indigenous education gaps. It does not identify the policy's causal effect."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Learning outcomes",
+              "effect": "Improved when well-implemented",
+              "source": "Patrinos & Velez 2009"
+            },
+            "correct": "Replace the Guatemala result with Mexico-specific descriptive findings on teacher assignment and the Indigenous achievement gap.",
+            "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2015.11.015",
+            "note": "The catalog uses another country's study to support a Mexican effect."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Indigenous Peoples, Poverty, and Human Development in Latin America",
+          "verdict": "NOT_FOUND",
+          "corrected": {
+            "url": "https://doi.org/10.1016/j.ijedudev.2015.11.015"
+          },
+          "evidenceUrl": "https://doi.org/10.1057/9780230377226",
+          "note": "Searched the exact author–title pairing, the Palgrave book and the journal record. Hall and Patrinos edited the 2006 book. Patrinos and Velez (2009) study Guatemala. A direct Mexico analysis uses Chiapas assessment data and achievement decompositions. Policy status: SEP maintains the active federal Indigenous, intercultural and bilingual education directorate. Its historical manual identifies multiple milestones in the policy's institutional evolution. https://dgeiib.basica.sep.gob.mx/"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La Educación Obligatoria en México: Informe 2018",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://gaceta.diputados.gob.mx/Gaceta/63/2018/abr/Inee_2018.pdf",
+          "note": "The 2018 INEE report appears in the Chamber of Deputies archive. It documents descriptive differences and educational inequalities affecting Indigenous students."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The Mexico-specific evidence found is observational and qualitative. The listed evaluation conflates a regional book with a study from Guatemala."
+      }
+    },
+    {
+      "id": "mexico-la-escuela-es-nuestra",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Diagnostico del Programa La Escuela Es Nuestra",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://laescuelaesnuestra.sep.gob.mx/storage/recursos/NORMATIVIDAD/MIR/6A1Vdpn9h0-Diagn%C3%B3stico%20PLEEN_2023-2024.pdf",
+          "note": "The official August 2023 diagnosis exists and describes rationale, scope and indicators. Policy status: The official normativity page lists the 2019 launch rules and 2026 operating rules. SEP continues to report national operation. https://laescuelaesnuestra.sep.gob.mx/normatividad"
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Sheinbaum pledges 350 billion pesos for school construction by 2030",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://mexiconewsdaily.com/news/sheinbaum-education-infrastructure/",
+          "note": "The April 2026 source exists and describes the national infrastructure pledge. The pledge covers education infrastructure across levels, including but broader than La Escuela es Nuestra."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The SEP diagnosis and outcomes monitoring support limited descriptive evidence. No direct impact evaluation was identified in the CONEVAL and SEP search. https://www.coneval.org.mx/EvaluacionDS/PP/DOF/Documents/DOF_2023.pdf"
+      }
+    },
+    {
+      "id": "mexico-poder-dropout-prevention",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Addressing High School Dropouts with a Scalable Intervention: The Case of PODER",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/1813-9450-9085",
+            "journal": "World Bank Policy Research Working Paper 9085",
+            "url": "https://documents.worldbank.org/curated/en/563321576595684947/pdf/Addressing-High-School-Dropouts-with-a-Scalable-Intervention-The-Case-of-PODER.pdf"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/curated/en/563321576595684947/pdf/Addressing-High-School-Dropouts-with-a-Scalable-Intervention-The-Case-of-PODER.pdf",
+          "note": "The December 2019 paper and its abstract confirm randomized assignment, some socio-emotional improvement and no ITT evidence of math or subsequent attendance gains. Dose-based subgroup associations rely on additional assumptions. Policy status: The original Mexico City pilot ran in school year 2016–17. J-PAL distinguishes the later Nuevo León adaptation from the original pilot. https://documents.worldbank.org/curated/en/563321576595684947/pdf/Addressing-High-School-Dropouts-with-a-Scalable-Intervention-The-Case-of-PODER.pdf"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Impact of School-based Cognitive Behavioral Therapy on High School Dropout Rates in Mexico",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.povertyactionlab.org/evaluation/impact-school-based-cognitive-behavioral-therapy-high-school-dropout-rates-mexico",
+          "note": "The study-team summary exists and corroborates dates, implementation and the study. Its higher-dose dropout result is not the ITT effect."
+        }
+      ],
+      "evidence": {
+        "current": "moderate"
+      }
     }
   ]
 }
