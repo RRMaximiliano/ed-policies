@@ -643,6 +643,483 @@
         "current": "high",
         "reason": "The cited RCT is a difference-in-differences evaluation. Additional direct evidence from separate studies spans quasi-experimental designs, including the DNP evaluation and regression discontinuity research. Establish the rating with the relevant studies listed."
       }
+    },
+    {
+      "id": "guatemala-alimentacion-escolar",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 1985,
+            "correct": 2017,
+            "evidenceUrl": "https://www.congreso.gob.gt/noticias_congreso/15039/2025/",
+            "note": "Congress dates the named PAE to Law 16-2017. Earlier feeding efforts should be described as predecessors if that historical scope is intended."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Reaches majority of public primary schools",
+              "source": "School Meals Coalition 2023"
+            },
+            "correct": "Use current national coverage and identify the school levels and reporting year.",
+            "evidenceUrl": "https://www.schoolmealscoalition.org/member/guatemala",
+            "note": "The 2026 profile covers early childhood through secondary education. It reports beneficiaries, rather than a share of primary schools."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "All Children Learn in Guatemala",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.unicef.org/lac/en/all-children-learn-guatemala",
+          "note": "This UNICEF page exists and gives education-sector context. It does not measure school meal coverage. Policy status: The social information system lists the active statutory program under Law 16-2017 as amended. The School Meals Coalition country page documents national delivery in 2026. https://snis.mides.gob.gt/alimentacion-escolar-de-primaria/"
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Guatemala Country Profile",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Guatemala",
+            "url": "https://www.schoolmealscoalition.org/member/guatemala"
+          },
+          "evidenceUrl": "https://www.schoolmealscoalition.org/member/guatemala",
+          "note": "The live country page includes 2026 program data. Cite it as a current profile with an access date rather than attributing its contents to 2023."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "WFP's randomized evaluation tested a procurement app within the program, not school meals versus no meals. WFP and IDB also provide nutrition-cost modeling. These support limited evidence for the core program. https://www.wfp.org/publications/guatemala-home-grown-school-feeding-programme-pilot-impact-evaluation"
+      }
+    },
+    {
+      "id": "guatemala-bilingual-intercultural",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Costs and benefits of bilingual education in Guatemala: A partial analysis",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.ijedudev.2009.02.001"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2009.02.001",
+          "note": "The journal article and its earlier World Bank version report observed attendance, promotion, repetition and dropout differences and simulate savings from reduced repetition. Policy status: The 1984 PRONEBI start is documented in the ministry history. DIGEBI is the active national successor office. https://infopublica.mineduc.gob.gt/mineduc/images/a/a6/DISERSA_DIGEBI_INCISO3A_VERSION1_2026.pdf"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Costs and Benefits of Bilingual Education in Guatemala: A Partial Analysis (Human Capital Development Working Paper)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Harry Anthony Patrinos and Eduardo Velez",
+            "title": "Costs and Benefits of Bilingual Education in Guatemala: A Partial Analysis"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/963701468771062355/pdf/multi-page.pdf",
+          "note": "The working paper cover identifies the authors as Harry Anthony Patrinos and Eduardo Velez. The 2009 journal version is the same line of work."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The evidence is descriptive and the cost savings are simulated. The ministry's PRONEBI history is at https://www.mineduc.gob.gt/portal/documents/INFORME_FINAL_DEL_CONVERSATORIO_NACIONAL_2017.pdf#page=30"
+      }
+    },
+    {
+      "id": "guatemala-digital-transformation",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Digital Transformation Policy Launch",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Presentan Política de Transformación Digital del Sistema Educativo",
+            "url": "https://prensa.gob.gt/comunicado/presentan-politica-de-transformacion-digital-del-sistema-educativo"
+          },
+          "evidenceUrl": "https://prensa.gob.gt/comunicado/presentan-politica-de-transformacion-digital-del-sistema-educativo",
+          "note": "The government press office carried the June 2025 launch. Cite the published Spanish title. Policy status: The national initiative was presented in June 2025, then formally approved under ministerial agreement 1493-2026. The ministry currently maintains the initiative's site. https://digikal.mineduc.edu.gt/"
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "The ministry launch, agreement and project site document adoption and implementation. The search found no systematic evaluation of Digikal."
+      }
+    },
+    {
+      "id": "guatemala-pronade",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 1996,
+            "correct": 1992,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/185601468038061963/pdf/ICR4780P0486521C0disclosed081181091.pdf#page=23",
+            "note": "1996 is the scale-up milestone. The World Bank completion report and en breve note date the program's first operation to 1992."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Primary enrollment growth 1996-2000",
+              "effect": "Approximately half of the 26 percent national increase in primary enrollment was attributable to PRONADE enrollment",
+              "source": "EPDC case study, citing World Bank and MINEDUC"
+            },
+            "correct": "State PRONADE enrollment's accounting contribution to national primary enrollment growth and cite Moore (2007).",
+            "evidenceUrl": "https://www.epdc.org/sites/default/files/documents/Guatemala%20PRONADE.pdf",
+            "note": "Page 1 compares enrollment counts. It does not estimate how many children would have enrolled without PRONADE."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "A Comparative Analysis of School-Based Management in Central America",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/978-0-8213-6525-0"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/661231468011105602",
+          "note": "The 2006 World Bank report describes governance, expanded access and lower teacher experience. Its cross-program comparisons do not establish causal enrollment effects. Policy status: The World Bank distinguishes the 1992 pilot, broad rollout from 1996 and absorption by the regular school system in 2008. https://documents1.worldbank.org/curated/en/185601468038061963/pdf/ICR4780P0486521C0disclosed081181091.pdf#page=23"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Meeting EFA: Guatemala PRONADE",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Audrey-marie Schuh Moore",
+            "year": 2007
+          },
+          "evidenceUrl": "https://www.epdc.org/sites/default/files/documents/Guatemala%20PRONADE.pdf",
+          "note": "The case study names its author and year in the final-page credit. The enrollment comparison appears on the first page."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Descentralización de la educación en Guatemala: gestión escolar comunitaria",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2006,
+            "url": "https://documents1.worldbank.org/curated/en/334761468046776826/pdf/356590En0breve1EDGuatemala01PUBLIC1.pdf"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/334761468046776826/pdf/356590En0breve1EDGuatemala01PUBLIC1.pdf",
+          "note": "The PDF dates World Bank en breve No. 85 to February 2006."
+        }
+      ],
+      "evidence": {
+        "current": "low"
+      }
+    },
+    {
+      "id": "haiti-psugo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Coverage at peak",
+              "effect": ">60% of primary students",
+              "source": "World Bank 2019"
+            },
+            "correct": "Qualify the peak share as combined coverage of PSUGO and the Education for All tuition waiver.",
+            "evidenceUrl": "https://documents.worldbank.org/curated/en/984991478263758814/pdf/1478263764434-000A10458-PAD-10282016.pdf#page=14",
+            "note": "The World Bank's coverage statement combines two programs."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Students at risk after discontinuation",
+              "effect": "Nearly 700,000 students",
+              "source": "World Bank 2017"
+            },
+            "correct": "Qualify this as the estimated number at risk after both programs phased out. Cite the World Bank's project appraisal, paragraph 29.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/273291631544796429/pdf/Haiti-Promoting-an-Efficient-Education-System-in-Haiti-Project.pdf#page=17",
+            "note": "The estimate combines PSUGO and Education for All II."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Investigation of PSUGO Implementation",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Ayiti Kale Je (Haiti Grassroots Watch)",
+            "year": 2014,
+            "title": "Le Psugo, une menace à l’enseignement en Haïti ? Un processus d’affaiblissement du système éducatif",
+            "url": "https://www.collectif-haiti.fr/le-psugo-une-menace-a-lenseignement-en-haiti/"
+          },
+          "evidenceUrl": "https://www.collectif-haiti.fr/le-psugo-une-menace-a-lenseignement-en-haiti/",
+          "note": "The matching Ayiti Kale Je investigation was republished by Collectif Haïti France and identifies irregular enrollment claims, delays and missing promised assistance. The piece is investigative reporting. Policy status: The original reporting dates launch to October 2011. The World Bank states that PSUGO and Education for All II stopped in 2017. https://documents1.worldbank.org/curated/en/273291631544796429/pdf/Haiti-Promoting-an-Efficient-Education-System-in-Haiti-Project.pdf#page=17"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Education for All in Haiti",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/387631644213926534/pdf/2019-Results-in-the-Latin-America-and-Caribbean-Region.pdf#page=79",
+          "note": "The title is a section in the World Bank's 2019 regional results report. It covers the Bank-supported Education for All tuition waiver, which operated alongside PSUGO."
+        }
+      ],
+      "evidence": {
+        "current": "low"
+      }
+    },
+    {
+      "id": "honduras-bono-10000",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": "Use 2022–23 as the successor transition. Fix the exact terminal year after establishing whether the record covers the branded program or continuing transfers.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf#page=8",
+            "note": "The World Bank records SEDIS closure and reorganization under Red Solidaria."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": "If the record is limited to Bono 10,000/Bono Vida Mejor, mark it inactive and link the successor program.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf#page=8",
+            "note": "The old brand and institutional arrangements changed. The transfer policy continues under a revised program."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "If the record is limited to the named program, use ended and link Red Solidaria.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf#page=8",
+            "note": "National is appropriate only if the article also covers the successor."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "+12%",
+              "source": "Galiani & McEwan 2013"
+            },
+            "correct": "Use the enrollment estimates from Benedetti et al. (2016) for Bono 10,000 and give the sample or subgroup.",
+            "evidenceUrl": "https://doi.org/10.1086/686583",
+            "note": "The current estimate is for PRAF-II."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Child labor",
+              "effect": "-30%",
+              "source": "Galiani & McEwan 2013"
+            },
+            "correct": "Use the child labor estimates from Benedetti et al. (2016) for Bono 10,000 and give the subgroup.",
+            "evidenceUrl": "https://doi.org/10.1086/686583",
+            "note": "The current estimate is for PRAF-II."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School attendance",
+              "effect": "Significant improvement",
+              "source": "World Bank 2015"
+            },
+            "correct": "Identify the attendance study and table, or use the enrollment endpoint from the randomized evaluation.",
+            "evidenceUrl": "https://doi.org/10.1086/686583",
+            "note": "The vague World Bank attribution does not trace to an attendance estimate in the record."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The heterogeneous impact of conditional cash transfers",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Fiorella Benedetti, Pablo Ibarrarán and Patrick J. McEwan",
+            "year": 2016,
+            "title": "Do Education and Health Conditions Matter in a Large Cash Transfer? Evidence from a Honduran Experiment",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/686583",
+            "url": "https://doi.org/10.1086/686583",
+            "keyFinding": "Bono 10,000 had smaller average short-run effects than the earlier PRAF-II experiment. Enrollment gains and child labor reductions were concentrated among children with an applicable education condition."
+          },
+          "evidenceUrl": "https://doi.org/10.1086/686583",
+          "note": "Galiani and McEwan study the earlier PRAF-II experiment. Their DOI is 10.1016/j.jpubeco.2013.04.004, and their 12 percent is relative, not percentage points. Replace with the randomized evaluation of Bono 10,000 across 300 poor villages. Policy status: The original named program began in 2010. SEDIS closed and the CCT was reformed under Red Solidaria in 2022–23. The World Bank treats the broader CCT as continuing through the institutional change. https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf#page=8"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Bono Vida Mejor - Informe de Gestión",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.tsc.gob.hn/wp-content/uploads/Informe-Consolidaddo-RC-2019.pdf#page=214",
+          "note": "Searched exact title, SEDIS accountability reports, Honduras's transparency portal and Tribunal Superior de Cuentas. The 2019 audit includes a Bono Vida Mejor section, without an independently identified report matching the catalog citation."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "The actual Bono 10,000 experiment is an appropriate basis for moderate evidence. The PRAF-II study does not contribute to this rating."
+      }
+    },
+    {
+      "id": "honduras-praf",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2010,
+            "correct": 2009,
+            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa?id=18",
+            "note": "ECLAC dates the original family allowance program through 2009. Its PRAF-II pilot series ends earlier."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Primary school enrollment",
+              "effect": "About 7 percentage points higher in CCT municipalities in 2001",
+              "source": "Glewwe and Olinto 2004"
+            },
+            "correct": "Specify the unadjusted follow-up difference for retrospectively reported 2001 enrollment. Note that the study's adjusted enrollment estimate was smaller.",
+            "evidenceUrl": "https://www.academia.edu/10714318/The_heterogeneous_impact_of_conditional_cash_transfers",
+            "note": "See section 5.1 and footnote 14 in the primary study's published discussion of the report."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluating the Impact of Conditional Cash Transfers on Schooling: An Experimental Analysis of Honduras' PRAF Program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "keyFinding": "The trial's follow-up survey showed higher attendance and a positive unadjusted enrollment difference for the 2001 school year. The adjusted enrollment comparison was smaller."
+          },
+          "evidenceUrl": "https://www.academia.edu/10714318/The_heterogeneous_impact_of_conditional_cash_transfers",
+          "note": "The 2004 report is cited and its results are discussed in Galiani and McEwan, section 5.1 and footnote 14. The downloadable FGV paper is the three-author 2003 draft. The 7-point difference is the unadjusted follow-up estimate for retrospectively reported 2001 enrollment, with smaller difference-in-differences estimates. Earlier draft: https://epge.fgv.br/files/1124.pdf Policy status: The original PRAF series is 1990–2009, running in parallel with the distinct experimental PRAF/BID II phase. ECLAC records Bono 10,000 from 2010. https://dds.cepal.org/bpsnc/programa?id=18"
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "The heterogeneous impact of conditional cash transfers",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.jpubeco.2013.04.004"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jpubeco.2013.04.004",
+          "note": "This is the PRAF-II experiment. The paper reports higher enrollment and less work outside the home, with larger effects in the poorest municipalities."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "The Long-Term Impacts of Honduras' CCT Program: Higher Education and International Migration",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Teresa Molina Millán, Karen Macours, John A. Maluccio and Luis Tejerina",
+            "year": 2019,
+            "doi": "10.18235/0001670"
+          },
+          "evidenceUrl": "https://doi.org/10.18235/0001670",
+          "note": "The working paper is dated February 2019 and lists Luis Tejerina as fourth author. The 2020 journal version uses a different title and DOI 10.1016/j.jdeveco.2019.102385. Longer-run grade and tertiary gains mostly apply to non-Indigenous cohorts, with higher international migration among young men."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Conditional Cash Transfers in Honduras",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "The Long-Term Impacts of Conditional Cash Transfers in Honduras",
+            "url": "https://www.povertyactionlab.org/evaluation/long-term-impacts-conditional-cash-transfers-honduras-0?lang=en"
+          },
+          "evidenceUrl": "https://www.povertyactionlab.org/evaluation/long-term-impacts-conditional-cash-transfers-honduras-0?lang=en",
+          "note": "The listed short-term summary URL could not be verified as an active J-PAL page. J-PAL publishes this study-team summary of the same experimental phase, including dates, design and long-term results."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The cited analyses reuse a single PRAF-II randomized assignment. They substantiate rigorous evidence for PRAF-II specifically, which operated alongside the umbrella program. https://dds.cepal.org/bpsnc/programa?id=19"
+      }
+    },
+    {
+      "id": "honduras-proheco",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Science test scores",
+              "effect": "Positive and significant relative to comparable traditional rural schools",
+              "source": "Di Gropello and Marshall 2011"
+            },
+            "correct": "Describe the conditional science-score difference in the study's rural observational sample.",
+            "evidenceUrl": "https://doi.org/10.1080/09645290902992816",
+            "note": "The science comparison depends on model controls. The paper does not randomize schools."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Math and language test scores",
+              "effect": "No significant differences relative to traditional rural schools",
+              "source": "Di Gropello and Marshall 2011"
+            },
+            "correct": "State that the paper found no significant conditional math or language difference in the rural comparison.",
+            "evidenceUrl": "https://doi.org/10.1080/09645290902992816",
+            "note": "Scope the null finding to the reported observational comparison."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Decentralization and educational performance: evidence from the PROHECO Community School Program in rural Honduras",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "descriptive",
+            "keyFinding": "Achievement decompositions linked higher teacher effort and stronger parent involvement in PROHECO schools to higher achievement. Lower teacher experience and training, lower parental education and small classes partly offset those associations."
+          },
+          "evidenceUrl": "https://doi.org/10.1080/09645290902992816",
+          "note": "The paper's abstract identifies an observational achievement decomposition using 120 rural schools. It presents effort and parent involvement as plausible mechanisms. The broad quasi-experimental catalog label overstates how the paper identifies the mechanism. Policy status: The current ministry profile confirms national operation and a 1999 start. More recent PROHECO procurement and staffing records confirm institutional continuation. https://www.se.gob.hn/proheco-perfil/"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa Hondureño de Educación Comunitaria (PROHECO): Perfil",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.se.gob.hn/proheco-perfil/",
+          "note": "The official profile exists and includes a data section labeled 2022. The page itself is a live institutional profile."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "A Comparative Analysis of School-Based Management in Central America",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/978-0-8213-6525-0"
+          },
+          "evidenceUrl": "https://doi.org/10.1596/978-0-8213-6525-0",
+          "note": "The World Bank working paper compares the PROHECO governance model with related Central American programs."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The cited paper and related World Bank assessment offer observational achievement decompositions and implementation comparisons. They do not provide the trial or multiple independent strong quasi-experiments required for moderate."
+      }
     }
   ]
 }
