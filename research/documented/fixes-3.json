@@ -791,6 +791,762 @@
         "evidenceQuality stays high: two difference-in-differences evaluations of the rural program and an RD evaluation of the urban program, with consistent schooling gains."
       ],
       "skipped": []
+    },
+    {
+      "id": "guatemala-alimentacion-escolar",
+      "entry": {
+        "id": "guatemala-alimentacion-escolar",
+        "entryType": "documented",
+        "name": "Programa de Alimentación Escolar",
+        "nameLocal": "Programa de Alimentación Escolar",
+        "country": "guatemala",
+        "yearStart": 2017,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income",
+          "rural",
+          "indigenous"
+        ],
+        "summaryShort": "Guatemala's national school feeding program providing meals based on the human right to food, with cultural and ethnic relevance.",
+        "summaryLong": "Guatemala's school feeding program provides nutritious meals to students in public schools, with emphasis on cultural, social, and ethnic relevance. School snacks existed earlier without a legal basis; the School Feeding Law (Decree 16-2017, amended by Decree 12-2021) created the statutory program and requires that 70 percent of food purchases come from local family farming. The country has among the highest malnutrition rates in Latin America, with 74.5% literacy rate (lowest in Central America) and up to 60% illiteracy in indigenous populations. By 2026 the program covered early childhood, pre-primary, primary and secondary education, and it is part of the School Meals Coalition, sharing best practices internationally.",
+        "objectives": [
+          "Improve nutrition and health of schoolchildren",
+          "Increase school enrollment and attendance",
+          "Reduce dropout rates, especially among girls",
+          "Support local agricultural economies"
+        ],
+        "mechanisms": "Daily meals provided at public schools with emphasis on locally-sourced, culturally appropriate foods. Program linked to human right to food framework.",
+        "coverage": "2.6 million students in 26,469 schools in 2021; more than 3 million children and adolescents across all levels of public education in 2026",
+        "evidenceQuality": "low",
+        "impactSummary": "No study has measured the effect of the meals on students' learning, attendance or nutrition. A WFP and World Bank randomized pilot tested a smartphone app to help schools buy from local suppliers within the program. Few schools or suppliers used it, and it did not change procurement. International evidence suggests school meals can improve attendance and short-term cognitive outcomes, but Guatemala-specific impact studies are scarce.",
+        "keyOutcomes": [
+          {
+            "metric": "Local procurement app",
+            "effect": "Only 12 percent of schools posted a purchase order and 7 percent completed a purchase; no change in suppliers, transactions or the share bought from family farmers",
+            "source": "De Gouvea Scot et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "De Gouvea Scot, T.; Heirman, J.; Horner-Ibler, D.; Jeong, D.; Khincha, R.; Kondylis, F.; La, M. P.; Lombardini, S. & Subirana Bofill, A.",
+            "year": 2024,
+            "title": "Pilot Impact Evaluation of the Home-grown School Feeding Programme in Guatemala",
+            "methodology": "rct",
+            "journal": "World Food Programme, Office of Evaluation (OEV/2022/028)",
+            "url": "https://www.wfp.org/publications/guatemala-home-grown-school-feeding-programme-pilot-impact-evaluation",
+            "keyFinding": "A randomized pilot of a smartphone app linking schools to local suppliers found low use: 12 percent of schools posted a purchase order and 7 percent completed a purchase. The app did not change the number of suppliers, transactions, procurement value or the share bought from family farmers. The study did not test the effect of the meals themselves."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "UNICEF",
+            "year": 2023,
+            "title": "All Children Learn in Guatemala",
+            "source": "UNICEF LAC",
+            "url": "https://www.unicef.org/lac/en/all-children-learn-guatemala"
+          },
+          {
+            "authors": "School Meals Coalition",
+            "year": 2026,
+            "title": "Guatemala",
+            "source": "School Meals Coalition member profile (accessed 2026-12-01)",
+            "url": "https://www.schoolmealscoalition.org/member/guatemala"
+          },
+          {
+            "authors": "Congreso de la República de Guatemala",
+            "year": 2017,
+            "title": "Decreto Número 16-2017, Ley de Alimentación Escolar",
+            "source": "FAOLEX",
+            "url": "https://faolex.fao.org/fr/documents/LEX-FAOC172363/decreto-numero-16-2017-ley-de-alimentacion-escolar-gtm-2017"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3416
+          ]
+        }
+      },
+      "applied": [
+        "yearStart 1985 to 2017: no source supports 1985. FAOLEX dates Decree 16-2017 (School Feeding Law) to 2017-09-26, MIDES lists it as the legal basis of the active program, and the WFP evaluation states the ministry created the PAE to implement the law. Earlier school snacks are described as a predecessor without legal basis. The Congress page in the audit was blocked by a bot wall.",
+        "keyOutcomes.0 coverage removed as an outcome (not from an evaluation); coverage field now gives 2.6 million students in 26,469 schools (2021, WFP report) and more than 3 million across all levels in 2026 (School Meals Coalition).",
+        "Added the WFP and World Bank randomized pilot impact evaluation (2024 report, published May 2025) that the audit cited as the only randomized study; its outcome is the procurement app, scoped as such.",
+        "keyReferences.1: title to \"Guatemala\", year 2026 with access date, url to the live profile. Added url to the UNICEF reference and the decree as a reference.",
+        "impactSummary rewritten to say that no study measures the meals' effect on students.",
+        "evidenceQuality stays low: the only evaluation tests an add-on, not the meals."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "guatemala-bilingual-intercultural",
+      "entry": {
+        "id": "guatemala-bilingual-intercultural",
+        "entryType": "documented",
+        "name": "National Bilingual Education Program (now Bilingual Intercultural Education)",
+        "nameLocal": "Programa Nacional de Educación Bilingüe",
+        "acronym": "PRONEBI",
+        "country": "guatemala",
+        "yearStart": 1984,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "indigenous-ed",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "early-childhood",
+          "indigenous",
+          "rural"
+        ],
+        "summaryShort": "Guatemala's flagship Mayan-Spanish bilingual education policy, created as PRONEBI in 1984 and later institutionalized in the Ministry of Education as the Directorate General of Bilingual Intercultural Education (DIGEBI), delivering early primary instruction in Mayan languages alongside Spanish.",
+        "summaryLong": "PRONEBI was established by Government Accord No. 1093-84 in 1984, building on a 1980-1984 USAID-supported pilot project, to provide bilingual preschool and early primary education to rural indigenous children. Its first five years were financed by a USAID loan of 10.2 million dollars and a 3.3 million dollar grant plus 25 million dollars from the Guatemalan government. The program initially targeted 800 schools, 400 complete schools offering a preschool through fourth grade bilingual curriculum and 400 incomplete schools offering bilingual preschool, in the four largest Mayan language communities: K'iche', Kaqchikel, Q'eqchi' and Mam.\n\nIn the mid 1990s the program was institutionalized inside the Ministry of Education as the Directorate General of Bilingual Intercultural Education (DIGEBI), and after the 1996 Peace Accords bilingual intercultural education became a formal state commitment. By 2005 bilingual programs had expanded to cover 12 language communities, including Garifuna and Xinka. Coverage and quality remain uneven relative to the size of Guatemala's indigenous school-age population, and the policy has been analyzed mainly through non-experimental studies.",
+        "objectives": [
+          "Provide initial literacy and early primary instruction in children's Mayan mother tongue alongside Spanish",
+          "Reduce grade repetition and dropout among rural indigenous students",
+          "Improve learning outcomes including Spanish acquisition",
+          "Preserve and promote Mayan languages and cultures within the public school system"
+        ],
+        "mechanisms": "The ministry develops bilingual curricula and teaching materials in Mayan languages, recruits and trains bilingual indigenous teachers, and designates bilingual schools in indigenous municipalities. Instruction begins in the mother tongue in preschool and early grades with Spanish introduced progressively, transitioning toward bilingual instruction by the end of early primary. Since the mid 1990s DIGEBI administers the model nationally.",
+        "coverage": "Initial target of 800 rural schools in the four major Mayan language groups (K'iche', Kaqchikel, Q'eqchi', Mam) in the 1980s; expanded to programs in 12 language communities by 2005 under DIGEBI.",
+        "evidenceQuality": "low",
+        "impactSummary": "Non-experimental analyses using 1986-1991 program data found that students in PRONEBI bilingual schools had higher attendance and promotion rates, lower repetition and dropout, and higher test scores across subjects including Spanish, and World Bank simulations suggested the program could pay for itself through reduced repetition costs. However, the evidence base rests on descriptive comparisons rather than rigorous causal designs, and no experimental evaluation of the policy exists.",
+        "keyOutcomes": [
+          {
+            "metric": "Repetition and dropout",
+            "effect": "Bilingual school students showed lower grade repetition and dropout rates than comparable indigenous students in Spanish-only schools, with simulated cost savings from reduced repetition",
+            "source": "Patrinos and Velez 2009"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Harry Anthony Patrinos and Eduardo Velez",
+            "year": 2009,
+            "title": "Costs and benefits of bilingual education in Guatemala: A partial analysis",
+            "methodology": "descriptive",
+            "journal": "International Journal of Educational Development",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0738059309000182",
+            "keyFinding": "Students in bilingual schools had higher attendance and promotion and lower repetition and dropout, and projected savings from reduced repetition exceeded program costs.",
+            "doi": "10.1016/j.ijedudev.2009.02.001"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Harry Anthony Patrinos and Eduardo Velez",
+            "year": 1996,
+            "title": "Costs and Benefits of Bilingual Education in Guatemala: A Partial Analysis",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/963701468771062355/pdf/multi-page.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations.0: added doi 10.1016/j.ijedudev.2009.02.001 (confirmed on Crossref).",
+        "keyReferences.0: authors World Bank (Patrinos and Velez) to Harry Anthony Patrinos and Eduardo Velez; dropped the series note from the title.",
+        "Record OK; evidenceQuality stays low."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "guatemala-digital-transformation",
+      "entry": {
+        "id": "guatemala-digital-transformation",
+        "entryType": "documented",
+        "name": "Digital Transformation Policy",
+        "nameLocal": "Política de Transformación Digital Educativa",
+        "country": "guatemala",
+        "yearStart": 2025,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Guatemala's 2025-2035 strategic roadmap to modernize public education through connectivity, devices, and digital skills training.",
+        "summaryLong": "Launched in June 2025, Guatemala's Digital Transformation Policy aims to modernize the public education system serving 3.5 million students across 36,000 schools. The roadmap focuses on improving connectivity, distributing devices, upgrading technological infrastructure, and strengthening digital skills for teachers and students. By 2027, the government targets 80% coverage in secondary schools with connectivity and device provision.",
+        "objectives": [
+          "Bridge the digital divide in education by 2035",
+          "Achieve 80% connectivity in secondary schools by 2027",
+          "Strengthen digital skills for teachers and students",
+          "Modernize technological infrastructure in schools"
+        ],
+        "mechanisms": "Multi-year implementation of connectivity infrastructure, device distribution to students and teachers, digital literacy training programs, and technology integration in curriculum.",
+        "coverage": "3.5 million students, 36,000+ schools targeted",
+        "evidenceQuality": "none",
+        "impactSummary": "Program recently launched in 2025. No evaluation evidence yet available. Represents significant research opportunity to assess digital inclusion interventions in a high-poverty, multilingual context with large indigenous population.",
+        "keyOutcomes": [],
+        "evaluations": [],
+        "keyReferences": [
+          {
+            "authors": "Agencia Guatemalteca de Noticias (AGN)",
+            "year": 2025,
+            "title": "Presentan Política de Transformación Digital para reducir brechas en el sistema educativo",
+            "source": "AGN, 12 June 2025",
+            "url": "https://agn.gt/presentan-politica-de-transformacion-digital-para-reducir-brechas-en-el-sistema-educativo/"
+          }
+        ]
+      },
+      "applied": [
+        "keyReferences.0: replaced the untitled MINEDUC launch reference with the government news agency report of the June 2025 launch, which I opened; it confirms the ministry and the National Education Council launched the policy on 10 June 2025.",
+        "Record OK; evidenceQuality stays none."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences.0 (prensa.gob.gt url and title)",
+          "why": "The prensa.gob.gt release returned 403 and has no archive copy, so I could not open it; cited the AGN report of the same launch instead."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-pronade",
+      "entry": {
+        "id": "guatemala-pronade",
+        "entryType": "documented",
+        "name": "National Program of Self-Management for Educational Development",
+        "nameLocal": "Programa Nacional de Autogestión para el Desarrollo Educativo",
+        "acronym": "PRONADE",
+        "country": "guatemala",
+        "yearStart": 1992,
+        "yearEnd": 2008,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "rural",
+          "indigenous",
+          "low-income"
+        ],
+        "summaryShort": "Guatemala's community-managed schools program, formalized in 1996 after the Peace Accords, funded parent committees (COEDUCAs) to run schools in remote, mostly indigenous communities. It grew to more than 4,600 schools and over 445,000 children before being dismantled from 2008.",
+        "summaryLong": "PRONADE began in 1992 as a pilot in 19 rural communities and was formally established by Governmental Agreement 457-96 in 1996, the year Guatemala signed its Peace Accords, which committed the state to expanding rural education. Communities at least three kilometers from the nearest government school, with at least 25 primary-age children and no teachers already on the public payroll, formed Education Committees (Comités Educativos, COEDUCAs) that received funds directly from the Ministry of Education to hire, pay, and dismiss teachers, set the school calendar, and buy materials and school snacks. Contracted NGOs (ISEs) supported and monitored the committees instead of the regular ministry bureaucracy.\n\nThe program expanded from 19 pilot communities in Chimaltenango to more than 4,631 schools serving over 445,000 pre-primary and primary children, concentrated in rural indigenous areas. Primary enrollment in Guatemala rose about 26 percent between 1996 and 2000, and enrollment in PRONADE schools accounted for roughly half of that increase, an accounting comparison rather than an estimate of how many children would not otherwise have enrolled. The model was praised for expanding access cheaply but criticized by teacher unions over precarious contracts and by researchers over quality. Following a campaign promise by President Álvaro Colom, the government decided in 2008 to absorb PRONADE schools into the regular system, and its teachers were transferred during 2008 and 2009.",
+        "objectives": [
+          "Expand education coverage in remote rural and indigenous communities not reached by the traditional system",
+          "Transfer school management and teacher hiring to organized parent committees",
+          "Increase enrollment quickly and at low cost in line with the 1996 Peace Accords",
+          "Foster community participation and local accountability in education"
+        ],
+        "mechanisms": "The Ministry of Education transferred public funds directly to legally constituted community education committees (COEDUCAs), which hired and paid teachers, set calendars, and purchased materials and school snacks. Contracted NGOs, called Instituciones de Servicios Educativos, organized and trained the committees and handled administration. Eligibility rules targeted communities far from existing schools, ensuring the program reached previously unserved populations.",
+        "coverage": "More than 4,631 community schools and over 445,000 pre-primary and primary students by the mid 2000s; enrollment in PRONADE schools accounted for about half of Guatemala's 26 percent primary enrollment increase between 1996 and 2000.",
+        "evidenceQuality": "low",
+        "impactSummary": "PRONADE expanded access in hard-to-reach communities: enrollment in its schools accounted for about half of the growth in national primary enrollment between 1996 and 2000, although that comparison does not show how many children would have enrolled without it. World Bank comparative work on Central American school-based management found its schools maximized community participation while operating with less experienced teachers and fewer inputs. The program never received an experimental or strong quasi-experimental evaluation of learning outcomes, so evidence on quality effects is limited to descriptive and comparative studies.",
+        "keyOutcomes": [
+          {
+            "metric": "Primary enrollment growth 1996-2000",
+            "effect": "Enrollment in PRONADE schools accounted for about half of the 26 percent national increase in primary enrollment; an accounting comparison, not a causal estimate",
+            "source": "Moore 2007"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emanuela Di Gropello",
+            "year": 2006,
+            "title": "A Comparative Analysis of School-Based Management in Central America",
+            "methodology": "descriptive",
+            "journal": "World Bank Working Paper No. 72",
+            "url": "https://ideas.repec.org/b/wbk/wbpubs/6978.html",
+            "keyFinding": "PRONADE was among the most administratively and financially decentralized school-based management programs in Latin America, expanding access in isolated communities while relying on less experienced teachers and modest inputs.",
+            "doi": "10.1596/978-0-8213-6525-0"
+          },
+          {
+            "authors": "Audrey-marie Schuh Moore",
+            "year": 2007,
+            "title": "Meeting EFA: Guatemala PRONADE",
+            "methodology": "descriptive",
+            "journal": "EQUIP2 case study, FHI 360",
+            "url": "https://www.epdc.org/sites/default/files/documents/Guatemala%20PRONADE.pdf",
+            "keyFinding": "Primary enrollment rose about 26 percent between 1996 and 2000, and enrollment in PRONADE schools accounted for half of the increase. The case study compares enrollment counts and does not estimate enrollment without the program."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2006,
+            "title": "Descentralización de la educación en Guatemala: gestión escolar comunitaria",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/334761468046776826/pdf/356590En0breve1EDGuatemala01PUBLIC1.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart 1996 to 1992: the World Bank completion report and en breve No. 85 both say PRONADE was created in 1992 as a pilot in 19 rural communities; 1996 stays in summaryLong as the formal establishment and scale-up.",
+        "summaryLong end of program reworded to the completion report: the 2008 government decided to absorb PRONADE, and teachers were transferred during 2008 and 2009.",
+        "keyOutcomes.0: restated as an accounting contribution and cited to Moore 2007. Moved the EPDC case study (author and year from its final-page credit) from keyReferences into evaluations as a descriptive study so the outcome traces to an evaluation.",
+        "evaluations.0 Di Gropello 2006: added doi 10.1596/978-0-8213-6525-0.",
+        "keyReferences World Bank en breve: year 2005 to 2006 (dated February 2006, No. 85) and url to the PDF.",
+        "impactSummary and coverage reworded so the enrollment share is not read as a causal effect.",
+        "evidenceQuality stays low."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "haiti-psugo",
+      "entry": {
+        "id": "haiti-psugo",
+        "entryType": "documented",
+        "name": "PSUGO",
+        "nameLocal": "Programme de Scolarisation Universelle Gratuite et Obligatoire",
+        "acronym": "PSUGO",
+        "country": "haiti",
+        "yearStart": 2011,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "vouchers",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "Haiti's universal free education program (2011-2017), which paid school fees for primary students in public and private schools before it was discontinued.",
+        "summaryLong": "PSUGO was Haiti's program to provide universal, free, and compulsory education following the 2010 earthquake, launched in October 2011. At their combined peak between 2011 and 2014, PSUGO and the World Bank-supported Education for All tuition waiver financed school fees for over 60 percent of all primary students, with PSUGO taking about 20 percent of domestic public spending on education. Investigative reporting documented ghost schools, inflated enrollment claims, late payments and diverted funds. PSUGO stopped financing non-public schools in the 2016-17 school year, and when PSUGO and Education for All phase II stopped in 2017 the World Bank estimated that nearly 700,000 students were at risk of losing access to school.",
+        "objectives": [
+          "Provide universal free primary education",
+          "Increase enrollment after earthquake devastation",
+          "Reduce barriers to school access"
+        ],
+        "mechanisms": "Government payments to schools (both public and private) to waive student fees. Private schools received six times the amount paid to public schools. Funded through National Education Fund (FNE).",
+        "coverage": "Over 60 percent of primary students at the 2011-2014 peak, combined with the Education for All tuition waiver",
+        "evidenceQuality": "low",
+        "impactSummary": "No impact evaluation of PSUGO exists. An Ayiti Kale Je investigation in 2014 documented ghost schools, inflated enrollment claims, delayed and insufficient payments to schools and diverted funds, and reported more than 60 arrests after anti-corruption investigations. The World Bank links the rise in net primary enrollment to the combined tuition waiver programs but does not isolate PSUGO's effect. More than 80 percent of Haiti's schools are private and charge fees.",
+        "keyOutcomes": [
+          {
+            "metric": "Implementation irregularities",
+            "effect": "Ghost schools, inflated enrollment claims, late payments and diversion of 10 million gourdes; more than 60 arrests after anti-corruption investigations",
+            "source": "Ayiti Kale Je 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ayiti Kale Je (Haiti Grassroots Watch)",
+            "year": 2014,
+            "title": "Le Psugo, une menace à l'enseignement en Haïti ? Un processus d'affaiblissement du système éducatif",
+            "methodology": "qualitative",
+            "journal": "Investigative report, republished by Collectif Haïti France",
+            "url": "https://www.collectif-haiti.fr/le-psugo-une-menace-a-lenseignement-en-haiti/",
+            "keyFinding": "A two-month investigation based on documents and dozens of interviews found ghost schools created to claim subsidies, inflated enrollment claims, late and insufficient payments to schools, and diverted funds, with more than 60 arrests after anti-corruption investigations."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2019,
+            "title": "Education for All in Haiti",
+            "source": "World Bank Results Brief",
+            "url": "https://documents1.worldbank.org/curated/en/387631644213926534/pdf/2019-Results-in-the-Latin-America-and-Caribbean-Region.pdf"
+          },
+          {
+            "authors": "World Bank",
+            "year": 2016,
+            "title": "Project Appraisal Document for a Providing an Education of Quality in Haiti Project (PEQH)",
+            "source": "World Bank",
+            "url": "https://documents.worldbank.org/curated/en/984991478263758814/pdf/1478263764434-000A10458-PAD-10282016.pdf"
+          },
+          {
+            "authors": "World Bank",
+            "year": 2021,
+            "title": "Project Appraisal Document for a Promoting an Efficient Education System in Haiti Project",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/273291631544796429/pdf/Haiti-Promoting-an-Efficient-Education-System-in-Haiti-Project.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations.0: authors to Ayiti Kale Je (Haiti Grassroots Watch), year 2013 to 2014, title and url to the investigation republished by Collectif Haïti France (opened; dated 16 July 2014). keyFinding rewritten from it.",
+        "keyOutcomes.0 (peak coverage) and keyOutcomes.1 (700,000 at risk): qualified as the audit asked (combined PSUGO and Education for All coverage; at-risk estimate after both programs stopped, paragraph 29 note of the 2021 appraisal), but moved from keyOutcomes into coverage and summaryLong, because they come from World Bank appraisal documents rather than an evaluation study. Both appraisal documents added as references.",
+        "keyOutcomes now holds one outcome traced to Ayiti Kale Je 2014.",
+        "summaryLong: launch dated October 2011; the 2016-17 stop for non-public schools and the 2017 end of both programs from the World Bank documents.",
+        "keyReferences.0 verified by the audit; added its url.",
+        "evidenceQuality stays low."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "honduras-bono-10000",
+      "entry": {
+        "id": "honduras-bono-10000",
+        "entryType": "documented",
+        "name": "Bono 10,000 / Bono Vida Mejor",
+        "country": "honduras",
+        "yearStart": 2010,
+        "yearEnd": 2022,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "Honduras's conditional cash transfer (2010-2022) that paid extremely poor families 10,000 lempiras a year conditional on school attendance and health check-ups, later renamed Bono Vida Mejor.",
+        "summaryLong": "Bono 10,000 was launched in 2010 as Honduras's flagship conditional cash transfer, replacing PRAF, and was later renamed Bono Vida Mejor. It paid extremely poor households 10,000 lempiras a year in education or combined health and nutrition transfers, conditional on children's school attendance (minimum 80%) and regular health check-ups. ECLAC records the program from 2010 to 2021. In 2022 the new government closed the Secretariat for Development and Social Inclusion (SEDIS), which ran the program, and the conditional cash transfer passed to the Programa Red Solidaria, created that year. A randomized evaluation in 300 poor villages found smaller average effects on enrollment than the earlier PRAF-II experiment, concentrated in households where the education condition applied to every eligible child.",
+        "objectives": [
+          "Reduce extreme poverty in rural areas",
+          "Increase school enrollment and attendance",
+          "Reduce child labor",
+          "Improve health outcomes"
+        ],
+        "mechanisms": "Annual transfer of 10,000 Lempiras (approximately $400) paid in installments. Conditionalities include 80% school attendance and health check-ups. Targeting extremely poor households in rural areas through proxy means testing.",
+        "coverage": "Approximately 350,000 households",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A randomized evaluation across 300 villages found that Bono 10,000 raised enrollment among children eligible for the education transfer by about 4 percentage points, smaller than the earlier PRAF-II experiment despite larger transfers. The effect on child labor was small and not statistically significant on average. Effects were concentrated among only children, whose enrollment rose by 8.3 points, because the education condition applied to one child per household. Health service use rose only among children and mothers in households without a school-age child.",
+        "keyOutcomes": [
+          {
+            "metric": "School enrollment",
+            "effect": "+3.8 percentage points (about 6 percent) among children eligible for the education transfer; +8.3 points among only children",
+            "source": "Benedetti et al. 2016"
+          },
+          {
+            "metric": "Child labor",
+            "effect": "-1.2 percentage points on average, not statistically significant; reductions offset enrollment gains in households with one eligible child",
+            "source": "Benedetti et al. 2016"
+          },
+          {
+            "metric": "Health service use",
+            "effect": "Increased only among children and mothers in households without a school-age child",
+            "source": "Benedetti et al. 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Benedetti, Fiorella; Ibarrarán, Pablo & McEwan, Patrick J.",
+            "year": 2016,
+            "title": "Do Education and Health Conditions Matter in a Large Cash Transfer? Evidence from a Honduran Experiment",
+            "methodology": "rct",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/686583",
+            "url": "https://doi.org/10.1086/686583",
+            "keyFinding": "In an experiment in which 150 of 300 poor villages were treated, Bono 10,000 had smaller short-run effects than the earlier PRAF-II experiment despite larger transfers: enrollment rose about 4 percentage points among eligible children (IDB working paper version). Gains in enrollment and offsetting falls in child labor were concentrated in households with one eligible child, the only case in which the education condition covered every school-age child."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "CEPAL",
+            "year": 2021,
+            "title": "Bono Vida Mejor (ex Bono 10.000 Educación, Salud y Nutrición)",
+            "source": "Base de datos de programas de protección social no contributiva en América Latina y el Caribe",
+            "url": "https://dds.cepal.org/bpsnc/programa?id=37"
+          },
+          {
+            "authors": "World Bank",
+            "year": 2023,
+            "title": "Social Protection Integration (P152057): Implementation Status and Results Report, Seq. 10",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1233
+          ]
+        }
+      },
+      "applied": [
+        "Status: yearEnd null to 2022, isActive to false, implementationStatus national to ended. The entry is about the named program (Bono 10,000 / Bono Vida Mejor). ECLAC records it as 2010-2021; the World Bank ISR (December 2023) reports that SEDIS was closed in the 2022 reforms and the CCT moved to Programa Red Solidaria, created in 2022, with no project payments in 2022. I used 2022, the year of replacement; the successor is named in summaryLong.",
+        "evaluations.0: replaced Galiani and McEwan 2013 (a PRAF-II study) with Benedetti, Ibarrarán and McEwan 2016, doi 10.1086/686583, as the audit corrected. Abstract read on OpenAlex; numbers read in IDB-WP-577 (Wayback capture of 2024-06-09).",
+        "keyOutcomes.0 enrollment: +3.8 points for eligible children and +8.3 for only children, from Benedetti et al.",
+        "keyOutcomes.1 child labor: -1.2 points, not significant, from Benedetti et al.",
+        "keyOutcomes.2: replaced the untraceable World Bank 2015 attendance claim with the health service result from Benedetti et al.",
+        "summaryLong rewritten to describe the Bono 10,000 and Bono Vida Mejor phases and the 2022 reorganization under Red Solidaria; dropped the unverified 400 dollar figure. summaryShort and impactSummary rewritten.",
+        "keyReferences.0 SEDIS 2019 report removed (NOT_FOUND); added the ECLAC record and the World Bank ISR.",
+        "evidenceQuality stays moderate: one randomized evaluation of this program."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "honduras-praf",
+      "entry": {
+        "id": "honduras-praf",
+        "entryType": "documented",
+        "name": "Family Allowance Program",
+        "nameLocal": "Programa de Asignación Familiar",
+        "acronym": "PRAF",
+        "country": "honduras",
+        "yearStart": 1990,
+        "yearEnd": 2009,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural",
+          "low-income",
+          "early-childhood"
+        ],
+        "summaryShort": "Honduras' first large cash transfer program (1990) whose second phase, PRAF-II (2000-2005), gave education and health vouchers to poor rural households conditional on primary enrollment and health visits, evaluated through a municipality-level randomized experiment. PRAF ran until 2009 and was succeeded by Bono 10,000 in 2010.",
+        "summaryLong": "PRAF was created in 1990 as a compensatory social program. Its internationally known phase, PRAF-II, ran from 2000 to 2005 with Inter-American Development Bank support and delivered two kinds of transfers in poor rural municipalities: demand-side cash vouchers to households, conditional on enrolling children aged 6 to 12 who had not completed fourth grade and on regular health center visits for young children, and supply-side transfers to parent associations and local health teams to strengthen schools and clinics.\n\nIn October 1999, before rollout, researchers randomly assigned 70 of the poorest municipalities, ranked by child height-for-age, into demand-side, supply-side, combined, and control groups, with 40 municipalities receiving the household transfers. This design made PRAF one of the few CCTs in the world evaluated through a true randomized experiment at scale. Analyses of this experiment found enrollment gains and reductions in child work, concentrated in the poorest municipalities, though transfer values were small relative to other CCTs. ECLAC dates the PRAF program to 1990-2009; its transfers were replaced in 2010 by the larger Bono 10,000 program.",
+        "objectives": [
+          "Increase primary school enrollment and attendance among poor rural children aged 6 to 12",
+          "Reduce child labor",
+          "Increase use of preventive maternal and child health services",
+          "Strengthen local school and health service supply through transfers to parent associations and health teams"
+        ],
+        "mechanisms": "Eligible households in randomly selected poor municipalities received education vouchers for each child aged 6 to 12 who had not completed fourth grade, conditional on enrollment and attendance, plus health vouchers conditional on health center visits for young children and pregnant women. A parallel supply-side arm transferred resources to parent associations and primary health teams. Payments were modest and delivered semiannually.",
+        "coverage": "PRAF-II operated in 50 of the 70 poorest municipalities of western Honduras under the experimental design (40 with household transfers), reaching tens of thousands of poor rural households between 2000 and 2005.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Analyses of the PRAF-II randomized experiment found that the demand-side transfers increased primary school enrollment. In the official follow-up survey, retrospectively reported 2001 enrollment was 7 percentage points higher in treated municipalities as an unadjusted difference, with smaller difference-in-differences estimates (Glewwe and Olinto 2004). Using census data, Galiani and McEwan (2013) found enrollment 8 percentage points (12 percent) higher and work outside the home 3 points (30 percent) lower among eligible children, with effects concentrated in the two poorest strata. Long-term follow-up 13 years after the program began found higher grade attainment, secondary completion and university entry for non-indigenous cohorts, more limited gains for indigenous children, and higher international migration among young men. Supply-side transfers showed no effect, partly due to implementation problems. All of these studies use the same randomized assignment.",
+        "keyOutcomes": [
+          {
+            "metric": "Primary school enrollment",
+            "effect": "Retrospectively reported 2001 enrollment about 7 percentage points higher in CCT municipalities as an unadjusted follow-up difference; adjusted difference-in-differences estimates were smaller",
+            "source": "Glewwe and Olinto 2004"
+          },
+          {
+            "metric": "Enrollment and child labor among eligible children",
+            "effect": "Enrollment 8 percentage points (12 percent) higher; work outside the home 3 points (about 30 percent) lower, with effects concentrated in the two poorest strata",
+            "source": "Galiani and McEwan 2013"
+          },
+          {
+            "metric": "Long-term attainment and migration",
+            "effect": "Higher grade attainment, secondary completion and university entry for non-indigenous cohorts; international migration of young men rose from 3 to 7 percentage points",
+            "source": "Molina Millán et al. 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Paul Glewwe and Pedro Olinto",
+            "year": 2004,
+            "title": "Evaluating the Impact of Conditional Cash Transfers on Schooling: An Experimental Analysis of Honduras' PRAF Program",
+            "methodology": "rct",
+            "journal": "Final report for USAID, IFPRI",
+            "keyFinding": "The trial's follow-up survey in 2002 showed retrospectively reported 2001 enrollment 7 percentage points higher in municipalities with demand-side transfers as an unadjusted difference. Difference-in-differences estimates were smaller, which the authors attribute to staggered baseline survey timing. Supply-side transfers showed no effect."
+          },
+          {
+            "authors": "Sebastian Galiani and Patrick J. McEwan",
+            "year": 2013,
+            "title": "The heterogeneous impact of conditional cash transfers",
+            "methodology": "rct",
+            "journal": "Journal of Public Economics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047272713000789",
+            "keyFinding": "Using census data from the PRAF-II experiment, eligible children were 8 percentage points (12 percent) more likely to enroll and 3 points (30 percent) less likely to work outside the home. Effects were much larger in the two poorest strata and insignificant in the other three.",
+            "doi": "10.1016/j.jpubeco.2013.04.004"
+          },
+          {
+            "authors": "Teresa Molina Millán, Karen Macours, John A. Maluccio and Luis Tejerina",
+            "year": 2019,
+            "title": "The Long-Term Impacts of Honduras' CCT Program: Higher Education and International Migration",
+            "methodology": "rct",
+            "journal": "Inter-American Development Bank Working Paper",
+            "url": "https://publications.iadb.org/publications/english/document/The_long-term_impacts_of_Honduras%E2%80%99_CCT_program_higher_education_and_international_migration_en_en.pdf",
+            "keyFinding": "Using census data 13 years after the program began, exposure raised grade attainment, secondary completion and the probability of reaching university for non-indigenous girls and boys, with much more limited gains for indigenous children. It more than doubled international migration among young men, from 3 to 7 percentage points.",
+            "doi": "10.18235/0001670"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Abdul Latif Jameel Poverty Action Lab (J-PAL)",
+            "year": 2013,
+            "title": "The Long-Term Impacts of Conditional Cash Transfers in Honduras",
+            "source": "J-PAL evaluation summary",
+            "url": "https://www.povertyactionlab.org/evaluation/long-term-impacts-conditional-cash-transfers-honduras-0?lang=en"
+          }
+        ]
+      },
+      "applied": [
+        "yearEnd 2010 to 2009: ECLAC records PRAF as 1990-2009, with Bono 10,000 from 2010. summaryShort and summaryLong note both dates.",
+        "keyOutcomes.0 and evaluations.0 (Glewwe and Olinto 2004): restated as the unadjusted follow-up difference for retrospectively reported 2001 enrollment (7.0 points, SE 2.3), with smaller difference-in-differences estimates. Confirmed in Galiani and McEwan section 5 and footnotes 13 and 14 (CEDLAS WP 149 version); the 2004 report itself was not available.",
+        "evaluations.1: doi 10.1016/j.jpubeco.2013.04.004 added; keyFinding now gives the 8 point and 3 point estimates and the concentration in the poorest strata (abstract and introduction of the CEDLAS version). keyOutcomes.1 states that 12 and 30 percent are relative changes.",
+        "evaluations.2: authors to Molina Millán, Macours, Maluccio and Tejerina, year 2020 to 2019, doi 10.18235/0001670, journal IDB Working Paper; keyFinding from the abstract (gains mostly for non-indigenous cohorts, migration of young men 3 to 7 points). Added an outcome for it.",
+        "keyReferences.0: J-PAL title and url corrected to the long-term impacts page (opened).",
+        "impactSummary rewritten to the studies as corrected and to say they share one randomized assignment.",
+        "evidenceQuality high to moderate: all three studies analyze the same PRAF-II randomized assignment, which meets \"at least one well-designed RCT\" but not \"multiple RCTs\"."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "honduras-proheco",
+      "entry": {
+        "id": "honduras-proheco",
+        "entryType": "documented",
+        "name": "Honduran Community Education Program",
+        "nameLocal": "Programa Hondureño de Educación Comunitaria",
+        "acronym": "PROHECO",
+        "country": "honduras",
+        "yearStart": 1999,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "rural",
+          "indigenous",
+          "low-income"
+        ],
+        "summaryShort": "Community-managed schools program created in 1999 after Hurricane Mitch to bring pre-basic and basic education to isolated rural Honduran communities, with parent associations hiring and supervising teachers. It still operates under the Secretariat of Education.",
+        "summaryLong": "PROHECO was created in 1999, in the aftermath of Hurricane Mitch, to expand schooling in isolated rural areas where roughly a quarter of rural school-age children lacked access to primary education in the late 1990s. Modeled on El Salvador's EDUCO, it channels public funds to community education associations (AECOs) made up of parents, which hire, pay, and monitor teachers and manage day-to-day school operations, while the Secretariat of Education provides curriculum, training, and oversight.\n\nBy the mid 2000s the program had created more than 3,000 schools accounting for roughly 8 percent of total primary enrollment. PROHECO teachers work on community contracts outside the teacher unions, which insulated the schools from strikes but also drew criticism over job security and teacher qualifications. The program continues to operate as the Secretariat of Education's alternative delivery model for remote communities, including indigenous and Afro-Honduran populations.",
+        "objectives": [
+          "Expand access to pre-basic and basic education in isolated rural communities",
+          "Involve parents directly in school management and teacher supervision",
+          "Rebuild and extend education services in areas affected by Hurricane Mitch",
+          "Reach indigenous and Afro-Honduran communities underserved by the traditional system"
+        ],
+        "mechanisms": "Communities form legally recognized parent associations (AECOs) that receive government transfers to hire and pay teachers on annual contracts, manage small budgets, and oversee attendance and school upkeep. The Secretariat of Education sets the curriculum, trains teachers and associations, and supervises through departmental promoters. Teacher accountability to the local association, rather than to the central ministry or unions, is the core design feature.",
+        "coverage": "More than 3,000 community schools and roughly 8 percent of total primary enrollment by the mid 2000s; the program continues to operate nationally in rural areas (Secretariat of Education).",
+        "evidenceQuality": "low",
+        "impactSummary": "Evidence is observational. Di Gropello and Marshall used standardized tests and school data from 120 rural schools and achievement decompositions, finding that PROHECO schools had higher teacher effort and parental involvement, which were associated with higher achievement, partly offset by less experienced and less trained teachers, lower parental education and smaller classes. In the World Bank companion analysis of the same data, PROHECO students scored 0.29 to 0.44 standard deviations higher in science than students in comparable rural schools with student, community and school controls, an advantage that shrank and lost significance once teacher effort was added; Spanish differences were not significant and math differences were significant only in some specifications. There is no experimental evidence, and effects on enrollment have not been isolated.",
+        "keyOutcomes": [
+          {
+            "metric": "Science test scores",
+            "effect": "0.29 to 0.44 standard deviations higher than comparable rural schools in conditional regressions on an observational sample; not significant once teacher effort is controlled",
+            "source": "Di Gropello 2006"
+          },
+          {
+            "metric": "Math and Spanish test scores",
+            "effect": "No significant Spanish difference in any specification; math difference significant only with school and teacher controls",
+            "source": "Di Gropello 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emanuela Di Gropello and Jeffery H. Marshall",
+            "year": 2011,
+            "title": "Decentralization and educational performance: evidence from the PROHECO Community School Program in rural Honduras",
+            "methodology": "descriptive",
+            "journal": "Education Economics",
+            "doi": "10.1080/09645290902992816",
+            "url": "https://www.tandfonline.com/doi/abs/10.1080/09645290902992816",
+            "keyFinding": "Achievement decompositions on 120 rural schools linked higher teacher effort and stronger parent involvement in PROHECO schools to higher achievement. Lower teacher experience and training, lower parental education and smaller classes partly offset those associations. Schools were not randomly assigned."
+          },
+          {
+            "authors": "Emanuela Di Gropello",
+            "year": 2006,
+            "title": "A Comparative Analysis of School-Based Management in Central America",
+            "methodology": "descriptive",
+            "journal": "World Bank Working Paper No. 72",
+            "doi": "10.1596/978-0-8213-6525-0",
+            "url": "https://documents1.worldbank.org/curated/en/661231468011105602/pdf/350360A0Compar1chool01OFFICIAL0USE1.pdf",
+            "keyFinding": "Regression comparisons of third and fourth graders found PROHECO students scored 0.29 to 0.44 standard deviations higher in science than students in comparable rural schools with student, community and school controls, falling to an insignificant 0.16 when teacher effort was added. Spanish differences were not significant, and math differences were significant only in some specifications."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Secretaría de Educación de Honduras",
+            "year": 2022,
+            "title": "Programa Hondureño de Educación Comunitaria (PROHECO): Perfil",
+            "source": "Secretaría de Educación de Honduras",
+            "url": "https://www.se.gob.hn/proheco-perfil/"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4100
+          ]
+        }
+      },
+      "applied": [
+        "evaluations.0 Di Gropello and Marshall 2011: methodology quasi-experimental to descriptive; keyFinding rewritten from the abstract (observational achievement decompositions on 120 rural schools). Crossref confirms 2011 print year.",
+        "keyOutcomes 0 and 1: scoped to conditional differences in the observational rural sample. The abstract does not report subject results, so I took them from Table 15 of the World Bank companion report (Di Gropello 2006), which the audit cited. To keep outcomes traceable to an evaluation, moved that report from keyReferences into evaluations (descriptive) with doi 10.1596/978-0-8213-6525-0.",
+        "keyOutcomes.1 corrected: math was significant in one specification (0.44 SD with school and teacher controls), so \"no significant math difference\" was not accurate for all models.",
+        "impactSummary rewritten to the observational findings.",
+        "evidenceQuality moderate to low: both studies are observational comparisons."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "jamaica-path",
+      "entry": {
+        "id": "jamaica-path",
+        "entryType": "documented",
+        "name": "Programme of Advancement Through Health and Education",
+        "acronym": "PATH",
+        "country": "jamaica",
+        "yearStart": 2002,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Jamaica's conditional cash transfer program providing benefits to poor households contingent on children's school attendance and health check-ups.",
+        "summaryLong": "PATH is Jamaica's flagship social protection program, implemented in 2002 after a social safety net reform begun in 2001 to consolidate several existing welfare programs. The program provides cash transfers to poor households conditional on children attending school regularly (at least 85% attendance) and obtaining preventive health care. PATH targets the poorest 15% of the population using a proxy means test. It was evaluated with a regression discontinuity design that compared households just above and below the eligibility threshold.",
+        "objectives": [
+          "Reduce poverty among vulnerable populations",
+          "Increase school attendance and enrollment",
+          "Improve health outcomes through preventive care",
+          "Break the intergenerational transmission of poverty"
+        ],
+        "mechanisms": "Bi-monthly cash transfers to eligible households, conditional on children ages 6-17 maintaining at least 85% school attendance and children ages 0-6 receiving scheduled health check-ups. Benefits vary by age and education level. A proxy means test is used to identify eligible households.",
+        "coverage": "365,000 beneficiaries (2017)",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A regression discontinuity evaluation comparing households near the eligibility threshold found that PATH raised school attendance by 0.50 to 0.55 days in a 20-day period, about 3 percent, and increased preventive health care visits for children. It found no evidence of effects on marks, grade progression or health status, and no effect on health care use among the elderly.",
+        "keyOutcomes": [
+          {
+            "metric": "School attendance",
+            "effect": "+0.50 to 0.55 days in a 20-day period (about 3 percent) for households near the eligibility threshold",
+            "source": "Levy & Ohls 2010"
+          },
+          {
+            "metric": "Preventive health visits (ages 0-6)",
+            "effect": "Positive and statistically significant increase for children; no effect for the elderly",
+            "source": "Levy & Ohls 2010"
+          },
+          {
+            "metric": "Marks, grade progression and health status",
+            "effect": "No evidence of an effect",
+            "source": "Levy & Ohls 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Levy, Dan & Ohls, Jim",
+            "year": 2010,
+            "title": "Evaluation of Jamaica's PATH conditional cash transfer programme",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2010.519783",
+            "keyFinding": "Near the proxy means test eligibility threshold, PATH raised school attendance by 0.50 to 0.55 days in a 20-day period and increased preventive health visits for children aged 0 to 6. There was no evidence of effects on marks, grade progression or health status.",
+            "url": "https://scholar.harvard.edu/files/danlevy/files/evaluation_of_jamaica_s_path_conditional_cash_transfer_programme.pdf"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Government of Jamaica",
+            "year": 2017,
+            "title": "Ministry Paper No. 49 of 2017",
+            "source": "Houses of Parliament of Jamaica",
+            "url": "https://japarliament.gov.jm/attachments/article/1810/2017%20Miinistry%20Paper%2049.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart 2001 to 2002: Ministry Paper 49 of 2017 (page 2, read as an image) says PATH \"was implemented in 2002\" and had 365,000 beneficiaries; summaryLong keeps 2001 as the start of the wider reform. Added the paper as a reference and updated coverage to its 365,000 count.",
+        "evaluations.0: methodology rct to regression-discontinuity (the paper describes a quasi-experimental regression discontinuity design); added the url; keyFinding gives the 0.50 to 0.55 day attendance effect and the null results on marks, grades and health status.",
+        "keyOutcomes rewritten to the RD estimates; added the null longer-term outcomes from the abstract.",
+        "summaryLong: replaced \"rigorous randomized controlled trial\" with the regression discontinuity design.",
+        "impactSummary: dropped the unverified claim that effects concentrated among children with low baseline attendance.",
+        "evidenceQuality high to emerging: one quasi-experimental study near the eligibility cutoff."
+      ],
+      "skipped": []
     }
   ]
 }
