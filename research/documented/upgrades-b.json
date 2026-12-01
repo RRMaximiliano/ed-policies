@@ -735,12 +735,718 @@
           "why": "No count of transferred schools was found in the sources opened"
         }
       ]
+    },
+    {
+      "id": "brazil-exame-nacional-do-ensino-medio-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-exame-nacional-do-ensino-medio-1998",
+        "entryType": "documented",
+        "name": "National Secondary Education Exam",
+        "nameLocal": "Exame Nacional do Ensino Médio",
+        "acronym": "Enem",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Portaria MEC 438/1998"
+        },
+        "yearStart": 1998,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "assessment",
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary"
+        ],
+        "summaryShort": "Assesses secondary-level skills for national school evaluation, supports higher education admissions and lets eligible participants use their scores to certify secondary completion.",
+        "summaryLong": "The National Secondary Education Exam (Enem) was created in 1998 to assess students' performance at the end of basic education. INEP, the federal education statistics and assessment agency, runs it. Starting with the 2005 exam, the Ministry of Education published the average Enem score of every school with ten or more test takers. In 2009 the exam was redesigned and became the main route into higher education: its scores are used for admission through the Unified Selection System (Sisu), for ProUni scholarships and for FIES student loans, and some Portuguese universities accept them. In 2025 Enem again allowed eligible participants to certify completion of secondary school, and from 2026 it is part of the Basic Education Assessment System (Saeb), used to evaluate the quality of secondary education.",
+        "objectives": [
+          "Assess student performance at the end of basic education",
+          "Serve as a selection mechanism for access to higher education and federal student aid",
+          "Certify completion of secondary education for participants who meet age and score requirements",
+          "Provide data to evaluate the quality of secondary education and inform policy"
+        ],
+        "mechanisms": "People who have finished or are finishing secondary school take the exam over two days: 180 multiple-choice questions in four areas (languages, human sciences, natural sciences and mathematics) and an essay. Students who have not yet finished can take it for self-assessment only. Scores feed Sisu, ProUni and FIES selection, and certification of secondary completion. From 2026, public-school seniors are registered automatically from school network data.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study evaluates one feature of Enem: the public release of school average scores. Camargo, Camelo, Firpo and Ponczek (2018) compare schools in the São Paulo metropolitan area just above and below the ten-taker threshold for disclosure of 2005 scores. Disclosure raised 2007 scores in private schools by 0.2 to 0.7 standard deviations and had no significant effect in public schools, with no changes in student composition or observable school inputs. The estimate is local to small schools near the threshold in one metropolitan area, and no study found evaluates Enem's role in admissions or certification.",
+        "keyOutcomes": [
+          {
+            "metric": "Enem scores in private schools after score disclosure",
+            "effect": "Increased by 0.2 to 0.7 standard deviations of the private-school score distribution two years after disclosure",
+            "source": "Camargo, Camelo, Firpo and Ponczek 2018"
+          },
+          {
+            "metric": "Enem scores in public schools after score disclosure",
+            "effect": "No statistically significant effect (estimates from -0.05 to 0.29 standard deviations)",
+            "source": "Camargo, Camelo, Firpo and Ponczek 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Braz Camargo, Rafael Camelo, Sergio Firpo and Vladimir Ponczek",
+            "year": 2018,
+            "title": "Information, Market Incentives, and Student Performance: Evidence from a Regression Discontinuity Design in Brazil",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Human Resources",
+            "doi": "10.3368/jhr.53.2.0115-6868R1",
+            "url": "https://docs.iza.org/dp7941.pdf",
+            "keyFinding": "Using the ten-taker cutoff for publishing 2005 school averages in the São Paulo metropolitan area, disclosure raised private schools' 2007 Enem scores by 0.2 to 0.7 standard deviations and had no significant effect in public schools."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "INEP",
+            "year": 2026,
+            "title": "Exame Nacional do Ensino Médio (Enem)",
+            "source": "Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira",
+            "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+            "label": "INEP",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed Camargo et al. from the IZA discussion paper (DP 7941) and the journal record (Journal of Human Resources 53(2)); limited in impactSummary to the score-disclosure rule",
+        "Wrote summaryLong, objectives and mechanisms from INEP's Enem page",
+        "Rated emerging: one regression-discontinuity study of one component"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No participant count was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-fundo-de-financiamento-estudantil-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-fundo-de-financiamento-estudantil-2001",
+        "entryType": "documented",
+        "name": "Student Financing Fund",
+        "nameLocal": "Fundo de Financiamento Estudantil",
+        "acronym": "FIES",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 10.260/2001"
+        },
+        "yearStart": 2001,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Offers tuition loans for participating private higher education courses to applicants who meet income and ENEM score requirements, with repayment after the course ends.",
+        "summaryLong": "The Student Financing Fund (FIES) replaced the older Educational Credit Program (Creduc) in 1999 and was set in law by Law 10.260 of 2001. It is an accounting fund linked to the Ministry of Education that lends to students in fee-charging higher education courses with a positive rating in the ministry's evaluations. The program changed several times. In 2010 and 2011 it eased its terms, lowering interest and creating a guarantee fund so that students no longer needed a guarantor, and new loans grew from about 76,000 in 2010 to about 733,000 in 2014. Rising defaults and fiscal costs led the government to cap the number of loans and reform the program in 2017 (Law 13.530), effective in 2018, with a mandatory guarantee fund in which institutions share the risk and repayment starting the month after the course ends.",
+        "objectives": [
+          "Finance students enrolled in fee-charging higher education courses with a positive evaluation",
+          "Expand access to higher education for students who cannot pay tuition",
+          "Target financing by family income per capita and course cost"
+        ],
+        "mechanisms": "Students apply with their Enem score and family income, and the share of tuition financed depends on family income per capita and the course price. A federal public bank acts as operating and financial agent and manages the FIES Guarantee Fund (FG-Fies). For contracts from 2018, a steering committee (CG-Fies) sets terms, the National Monetary Council sets interest, the guarantee fund covers students, participating institutions share default risk in proportion to their contributions, and repayment begins the month after graduation without a grace period.",
+        "coverage": "New loans rose from about 76,000 in 2010 to about 733,000 in 2014; FIES-financed students went from 5 percent of on-campus private higher education enrollment in 2009 to 39 percent in 2015 before the program was cut back.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two quasi-experimental studies find effects on enrollment and completion that vary with student and institution type. Ávila and Terra (2023) use regional loan quotas set by discontinuous Human Development Index weights and find that each additional loan adds about 0.43 enrolled students and 0.17 graduates within six years, concentrated in evening programs, non-profit institutions and public high school graduates, while for-profit institutions cut their own grants. Becker and Mendonça (2021) match FIES borrowers to similar non-borrowers in Enade data and estimate that FIES lengthened time to completion by about four months, noting that unobserved differences may inflate the estimate. One is a conference paper, and neither covers the post-2018 design.",
+        "keyOutcomes": [
+          {
+            "metric": "College enrollment and graduation",
+            "effect": "Each additional loan led to about 0.43 more enrolled students and 0.17 more graduates within six years of admission",
+            "source": "Ávila and Terra 2023"
+          },
+          {
+            "metric": "Institutional grants",
+            "effect": "For-profit institutions reduced their own grants when FIES funding rose; non-profit institutions did not",
+            "source": "Ávila and Terra 2023"
+          },
+          {
+            "metric": "Time to degree completion",
+            "effect": "Borrowers took about four months longer to complete their courses than matched non-borrowers",
+            "source": "Becker and Mendonça 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Jorge Ávila and Rafael Terra",
+            "year": 2023,
+            "title": "The heterogeneous effects of student loans on college enrollment and degree attainment",
+            "methodology": "instrumental-variables",
+            "journal": "Encontro Brasileiro de Economia, Sociedade Brasileira de Econometria",
+            "url": "https://www.sbe.org.br/anais/45EBE/microeconomia/45_EBE_paper_36.pdf",
+            "keyFinding": "Using regional loan quotas assigned discontinuously by HDI ranges, each additional loan raised enrollment by about 0.43 students and graduates by about 0.17 within six years, with effects concentrated in evening programs, non-profit institutions and public high school graduates."
+          },
+          {
+            "authors": "Kalinca Léia Becker and Mário Jorge Cardoso de Mendonça",
+            "year": 2021,
+            "title": "Políticas de financiamento estudantil: análise de impacto do Fies no tempo de conclusão do ensino superior",
+            "methodology": "propensity-score",
+            "journal": "Economia e Sociedade",
+            "doi": "10.1590/1982-3533.2021v30n2art11",
+            "url": "https://www.scielo.br/j/ecos/a/5NKNCs9YbL48y3gM5SSM7bt/",
+            "keyFinding": "Propensity score matching on Enade data for 2007 to 2017 finds FIES increased total time to completion by about four months; Lewbel instrument estimates suggest matching overstates the effect."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2001,
+            "title": "Lei nº 10.260, de 12 de julho de 2001 (Fundo de Financiamento ao Estudante do Ensino Superior)",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10260.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/908/ordenanza-normativa-12010-preve-fondo-financiamiento-estudiantes-educacion-superior-fies",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/fundo-de-financiamento-estudantil-fies",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10260.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            908,
+            3554
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Ávila and Terra 2023 (full text) and Becker and Mendonça 2021 (SciELO full text)",
+        "Dropped Bertotto 2026 (USP thesis): the repository timed out and Crossref holds no abstract, so it could not be opened",
+        "Rated emerging rather than the search's moderate: two quasi-experimental studies, one a conference paper, one relying on matching",
+        "Wrote summaryLong, mechanisms and coverage from Law 10.260 as amended and the program history in Ávila and Terra",
+        "Not a duplicate of brazil-fundef-fundeb (basic education financing funds) or brazil-prouni (scholarships)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "brazil-lei-do-piso-salarial-profissional-nacional-do-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-lei-do-piso-salarial-profissional-nacional-do-2008",
+        "entryType": "documented",
+        "name": "National Teacher Salary Floor Law",
+        "nameLocal": "Lei do Piso Salarial Profissional Nacional do Magistério Público da Educação Básica",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 11.738/2008"
+        },
+        "yearStart": 2008,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Sets an annually updated salary floor for public basic education teachers and teaching support staff, including temporary hires, and caps time with students at two-thirds of working hours.",
+        "summaryLong": "Law 11.738 of 2008 created a national salary floor (PSPN) for public basic education teachers. The federal government, states, the Federal District and municipalities may not set the starting salary of a teaching career below the floor for a working week of up to 40 hours, with proportional minimums for shorter schedules. The floor is defined for teachers trained at the secondary-level teaching (normal) track and covers teachers and pedagogical support staff in schools, including preschool teachers and temporary hires. At most two thirds of working hours may be spent with students, and governments had to adapt their career plans by the end of 2009. The floor is updated every January; Law 15.437 of 2026 set it at R$5,130.63 a month and tied updates to inflation plus half the recent real growth of state and municipal contributions to Fundeb.",
+        "objectives": [
+          "Guarantee a national minimum starting salary for public basic education teachers",
+          "Reserve at least one third of teachers' working hours for activities outside the classroom",
+          "Make all public teaching careers in the country comply with the floor"
+        ],
+        "mechanisms": "The floor binds every level of government that employs public basic education teachers. Its value is updated annually by an act of the Minister of Education published by the end of January, with the calculation made public. Since 2026 the update equals the previous year's INPC inflation plus 50 percent of the five-year average real growth of state and municipal contributions to Fundeb, bounded below by inflation and above by nominal Fundeb revenue growth. Fundeb resources are the main source of financing.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One working paper uses difference-in-differences on municipal employment and finance records for 2004 to 2018. It finds that the floor raised pay most for teachers with only secondary-level qualifications, by 6 to 9 percent more than for teachers with a university degree, narrowing the pay gap between them. Municipalities with more teachers paid near the floor spent about 7 percent more on personnel because of the law, and floor increases also passed through to spending on non-education staff. The study covers municipal teachers only, compares groups more and less exposed to the floor rather than an untreated group, and is a conference paper.",
+        "keyOutcomes": [
+          {
+            "metric": "Teacher pay by qualification",
+            "effect": "Pay of municipal teachers with secondary-level qualifications rose 6 to 9 percent more than that of teachers with a university degree",
+            "source": "Martins, Santos and Machado 2020"
+          },
+          {
+            "metric": "Municipal personnel spending",
+            "effect": "Municipalities with more teachers paid near the floor spent about 7 percent more on personnel because of the law; a 1 percent rise in the floor raised education personnel spending about 0.5 percent and non-education personnel spending about 0.4 percent",
+            "source": "Martins, Santos and Machado 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Felipe dos Santos Martins, Claudio Hamilton Matos dos Santos and Danielle Carusi Machado",
+            "year": 2020,
+            "title": "O impacto da Lei do Piso sobre os vencimentos dos professores da educação básica municipal e sobre a despesa com pessoal dos municípios brasileiros",
+            "methodology": "difference-in-differences",
+            "journal": "Encontro Nacional de Economia, ANPEC",
+            "url": "https://www.anpec.org.br/encontro/2020/submissao/files_I/i5-fabef5beec3d2362f8e5dbdf6c8d0ab8.pdf",
+            "keyFinding": "Using RAIS, FINBRA and SIOPE data for 2004 to 2018, the floor raised pay of secondary-qualified municipal teachers 6 to 9 percent more than that of university-qualified teachers and raised personnel spending about 7 percent in municipalities with many teachers near the floor."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2008,
+            "title": "Lei nº 11.738, de 16 de julho de 2008 (piso salarial profissional nacional do magistério público da educação básica)",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11738.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11738.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed Martins, Santos and Machado 2020 (ANPEC) from the full text",
+        "Wrote summaryLong, objectives and mechanisms from Law 11.738 as amended by Law 15.437 of 2026",
+        "Rated emerging: one quasi-experimental working paper"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of teachers covered was found in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-politica-nacional-de-formacao-de-profissionais-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-politica-nacional-de-formacao-de-profissionais-2009",
+        "entryType": "documented",
+        "name": "National Policy for Training Basic Education Teachers (2009)",
+        "nameLocal": "Política Nacional de Formação de Profissionais do Magistério da Educação Básica",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 6.755/2009"
+        },
+        "yearStart": 2009,
+        "yearEnd": 2016,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Organized federal, state and municipal cooperation on initial and continuing training for public basic education teachers, with support for participating higher education institutions.",
+        "summaryLong": "Decree 6.755 of January 2009 created the National Policy for Training Basic Education Teachers to organize initial and continuing training for public school teachers through cooperation among the federal government, states, the Federal District and municipalities. Permanent state forums, with the state education secretary, the Ministry of Education, municipal secretaries and public universities, drew up strategic training plans based on each network's needs. The policy was carried out through federal programs run by CAPES, chief among them the National Plan for Training Basic Education Teachers (Parfor), which offered emergency degree courses to teachers already working without the required qualification, in person or at a distance through the Open University of Brazil. Parfor enrolled more than 400,000 teachers between 2009 and 2014. Decree 8.752 of 2016 replaced the policy.",
+        "objectives": [
+          "Improve the quality of public basic education",
+          "Support public higher education institutions to offer and expand initial and continuing teacher training",
+          "Identify and meet public school networks' needs for teacher training",
+          "Increase the number of public school teachers with degrees from public institutions, preferably in person"
+        ],
+        "mechanisms": "State forums set training plans, and the Ministry of Education and CAPES financed them with scholarships for teachers and trainers and grants to states, municipalities and public higher education institutions. CAPES funded emergency degree courses for teachers with at least three years in public schools who lacked a teaching degree, held a degree in another field or had only secondary-level teacher training, as well as curricula for rural, indigenous and quilombola education. Parfor ran these courses in person (first degree, second degree and pedagogical training) and at a distance.",
+        "coverage": "More than 400,000 teacher enrollments in Parfor courses between 2009 and 2014, about 80 percent of them at a distance.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study evaluates the pedagogy degree courses of Parfor, the policy's main program, comparing public primary schools whose teachers took them with other schools between 2009 and 2015. Participating schools ended up with about one more qualified pedagogy graduate than they would have had otherwise, closing most of their gap with other schools. There was no detectable effect on the schools' Ideb scores. The study covers one course type and early primary grades only, and many Parfor students did not appear as teachers in the 2015 school census.",
+        "keyOutcomes": [
+          {
+            "metric": "Qualified pedagogy graduates per school",
+            "effect": "Participating schools had about one more teacher with a pedagogy degree than they would have had without Parfor (2009 versus 2015)",
+            "source": "Souza 2021"
+          },
+          {
+            "metric": "School Ideb score, early primary grades",
+            "effect": "No statistically significant effect (point estimate of -0.05 points)",
+            "source": "Souza 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Valdinei Costa Souza",
+            "year": 2021,
+            "title": "Impacto do Parfor nas Escolas Públicas do Ensino Fundamental",
+            "methodology": "difference-in-differences",
+            "journal": "Educação & Realidade",
+            "doi": "10.1590/2175-6236106417",
+            "url": "https://new.scielo.br/j/edreal/a/KXDkJsW6w4FpgDqsWNMsmFm/?ilang=pt_BR&lang=pt",
+            "keyFinding": "Schools whose teachers took Parfor pedagogy degrees gained about one more pedagogy graduate between 2009 and 2015 relative to other public schools, with no significant effect on their Ideb scores."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2009,
+            "title": "Decreto nº 6.755, de 29 de janeiro de 2009 (Política Nacional de Formação de Profissionais do Magistério da Educação Básica)",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6755.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6755.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed Souza 2021 (Educação & Realidade) from the SciELO full text; it evaluates the Parfor pedagogy courses created under the decree, noted in impactSummary",
+        "Wrote summaryLong, objectives, mechanisms and coverage from Decree 6.755 and the study's description of Parfor",
+        "Rated emerging: one quasi-experimental study of one component"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "brazil-programa-caminho-da-escola-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-caminho-da-escola-2007",
+        "entryType": "documented",
+        "name": "Way to School Program",
+        "nameLocal": "Programa Caminho da Escola",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 11.162/2022"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "Supports states and municipalities in obtaining standardized school buses, boats and bicycles, prioritizing rural students through national purchasing agreements or direct federal procurement.",
+        "summaryLong": "Caminho da Escola was created by a resolution of the board of the National Education Development Fund (FNDE) in March 2007 and regulated by Decree 6.768 of 2009; Decree 11.162 of 2022 now governs it. It helps states, the Federal District and municipalities buy school buses, boats and bicycles built to standard specifications for rural roads and rivers, so that students, mainly in rural and riverside areas, can get to school safely every day. FNDE runs national electronic price-registration auctions for the vehicles, with specifications set with the national metrology institute (Inmetro), and governments buy through those agreements. Its stated goals are to renew and standardize the school transport fleet, make transport safer and reduce dropout by improving access to school. About 20 percent of municipalities joined in 2008, and in 2012, the peak year, 59 percent bought vehicles through the program.",
+        "objectives": [
+          "Renew and standardize the fleet of vehicles used for school transport",
+          "Make school transport safer and of better quality",
+          "Improve access to and retention in school for rural public school students and reduce dropout",
+          "Lower vehicle prices and make purchases more transparent"
+        ],
+        "mechanisms": "FNDE holds electronic auctions that register prices for standardized buses, boats and bicycles. States, the Federal District and municipalities can then buy vehicles in three ways: with FNDE grants allocated through their Articulated Action Plans (PAR), with their own funds by adhering to the price registration, or with a BNDES credit line. Vehicles serve mainly rural public basic education students, and can also carry urban or higher education students and students on school activities with authorization.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A national evaluation commissioned by FNDE and carried out by the Federal University of Goiás compares municipalities that joined the program with those that did not, before (2007) and after (2008 to 2014). It estimates that participation lowered the school dropout rate by about 0.3 percentage points, or 0.5 points with controls, with similar effects in every region except the Northeast, where no effect was found. Participation was voluntary and the design uses a single pre-program year, so differences between joining and non-joining municipalities may bias the estimates.",
+        "keyOutcomes": [
+          {
+            "metric": "School dropout rate",
+            "effect": "Fell by about 0.29 percentage points in participating municipalities relative to others, or 0.49 points with controls, from a 2007 national average of 5.1 percent",
+            "source": "CECATE-UFG and FNDE 2018"
+          },
+          {
+            "metric": "Dropout by region",
+            "effect": "Reductions of 0.4 to 0.7 percentage points in the North, Southeast, South and Center-West; no effect detected in the Northeast",
+            "source": "CECATE-UFG and FNDE 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Centro Colaborador de Apoio ao Transporte Escolar da Universidade Federal de Goiás and Fundo Nacional de Desenvolvimento da Educação",
+            "year": 2018,
+            "title": "Avaliação Nacional do Programa Caminho da Escola, Volume II",
+            "methodology": "difference-in-differences",
+            "journal": "Universidade Federal de Goiás and FNDE",
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/caminho-da-escola/media/cecates/Avaliao_Nacional_do_Programa_Caminho_da_Escola__Volume_II.pdf",
+            "keyFinding": "A municipal difference-in-differences comparing participants and non-participants over 2007 to 2014 finds the program lowered dropout by about 0.3 to 0.5 percentage points, with no effect in the Northeast."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2009,
+            "title": "Decreto nº 6.768, de 10 de fevereiro de 2009 (Programa Caminho da Escola)",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6768.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/prestacao-de-contas-anual/2025/relatorio-de-gestao-integrado-2025-versao-anual.pdf/@@download/file",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6768.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/caminho-da-escola/manuais-e-cartilhas-1/GuiaPrticoProgramasdemanutenoescolar.pdf/@@download/file",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11162.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed the 2018 CECATE-UFG and FNDE national evaluation, Volume II; it uses a two-group difference-in-differences with a single base year, not staggered adoption as the search described",
+        "Wrote summaryLong, objectives and mechanisms from the evaluation's program chapter",
+        "Rated emerging: one quasi-experimental evaluation with self-selected participation"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "Only annual adhesion shares were found; no count of vehicles delivered was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-crianca-feliz-2016",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-crianca-feliz-2016",
+        "entryType": "documented",
+        "name": "Happy Child Program",
+        "nameLocal": "Programa Criança Feliz",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 8.869/2016, consolidated into Decreto 9.579/2018"
+        },
+        "yearStart": 2016,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Provides home visits for pregnant women and families with young children and is transitioning in 2026 to a permanent home-based social assistance service.",
+        "summaryLong": "Criança Feliz was created by Decree 8.869 of October 2016, later consolidated into Decree 9.579 of 2018, as an intersectoral program to promote the integral development of children in early childhood, considering their family and living context, in line with the 2016 Early Childhood Legal Framework (Law 13.257). It serves pregnant women and children up to age six and their families, giving priority to pregnant women and children under three in Bolsa Família families, children under six receiving the Continuous Cash Benefit (BPC) for disability, and children under six placed outside their families by protective order. Its core is periodic home visits by trained visitors who support parents in caring for and stimulating their children, run by municipal social assistance services. The program reached about 1.4 million children under three, and in 2026 it is becoming a permanent home-based social assistance service.",
+        "objectives": [
+          "Promote child development by supporting and monitoring integral development in early childhood",
+          "Support pregnant women and families in preparing for birth and in perinatal care",
+          "Strengthen parenting and family bonds for the care, protection and education of children up to age six",
+          "Connect pregnant women, young children and their families with the public services they need"
+        ],
+        "mechanisms": "Trained home visitors make periodic visits to enrolled families and carry out complementary activities that support caregivers and children's development. Municipal social assistance reference centers (CRAS) implement the program with supervisors and visitors, while the federal ministry responsible for social development coordinates it with the health, education, culture and human rights ministries through a steering committee, trains staff, produces materials and supports states and municipalities.",
+        "coverage": "About 1.4 million children under three reached with home visits, according to the 2022 evaluation.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A randomized trial in 30 municipalities assigned 3,242 children to the program or a control group and followed 80 percent of them from late 2018 to late 2021. At endline, development scores (ASQ-3) were 203.3 in the intervention group and 201.3 in the control group, with no effect on stimulation, responsive interactions or children's psychological attributes. The trial tested the program under routine conditions: only 31 percent of intervention children had been visited in the previous month, some control children were enrolled, visits were replaced by virtual contacts for about a year during COVID-19, and visit quality was low in many municipalities.",
+        "keyOutcomes": [
+          {
+            "metric": "Child development (ASQ-3 score)",
+            "effect": "No significant effect: mean 203.3 in the intervention group versus 201.3 in the control group at endline (intent to treat)",
+            "source": "Santos et al. 2022"
+          },
+          {
+            "metric": "Stimulation and responsive caregiving",
+            "effect": "No impact on home stimulation, responsive interactions or child psychological attributes",
+            "source": "Santos et al. 2022"
+          },
+          {
+            "metric": "Program take-up",
+            "effect": "Only 31.3 percent of intervention-group children were visited in the month before an interim survey (mean age 18.6 months); 12.9 percent of control children had been enrolled",
+            "source": "Santos et al. 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Iná S. Santos, Tiago N. Munhoz, Raquel Siqueira Barcelos and others",
+            "year": 2022,
+            "title": "Avaliação do Programa Criança Feliz: um estudo randomizado em 30 municípios brasileiros",
+            "methodology": "rct",
+            "journal": "Ciência & Saúde Coletiva",
+            "doi": "10.1590/1413-812320222712.13472022",
+            "url": "https://www.scielo.br/j/csc/a/h7WtvjjnNzxbDssY6hQ4j6C/?lang=pt",
+            "keyFinding": "In a randomized trial with 3,242 children in 30 municipalities, the program had no effect on child development (ASQ-3 means 203.3 versus 201.3) or on stimulation, amid low coverage, control-group contamination, COVID-19 interruptions and low visit quality."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2016,
+            "title": "Decreto nº 8.869, de 5 de outubro de 2016 (Programa Criança Feliz)",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/D8869.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/907/programa-crianza-feliz",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/D8869.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9579.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            907
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Santos et al. 2022 (Ciência & Saúde Coletiva) from the SciELO full text",
+        "Wrote summaryLong, objectives and mechanisms from Decree 8.869 and the trial's description of implementation",
+        "Rated moderate: one large, well-designed randomized trial; the null result reflects the program as implemented"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "brazil-programa-dinheiro-direto-na-escola-1995",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-dinheiro-direto-na-escola-1995",
+        "entryType": "documented",
+        "name": "Direct Money to School Program",
+        "nameLocal": "Programa Dinheiro Direto na Escola",
+        "acronym": "PDDE",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 11.947/2009"
+        },
+        "yearStart": 1995,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "financing",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Provides annual federal grants for maintenance and teaching needs at public basic education schools, eligible special education schools and teacher-training centers of the Open University of Brazil.",
+        "summaryLong": "The Direct Money to School Program (PDDE) was created in 1995 as the Program for the Maintenance and Development of Primary Education (PMDE) and is now governed by Law 11.947 of 2009 and resolutions of the board of the National Education Development Fund (FNDE). It transfers federal money once a year, without the need for an agreement, to public basic education schools in municipal, state and Federal District networks, to non-profit private special education schools and to teacher-training centers of the Open University of Brazil. Schools use the money for priority operating needs, improvements to their physical and pedagogical infrastructure and to encourage school self-management with community oversight. Over time the program was extended from primary schools to all of basic education, and FNDE added targeted actions funded through the same channel, such as full-time schooling, accessible buildings and school improvement projects.",
+        "objectives": [
+          "Meet the priority needs that keep beneficiary schools running",
+          "Improve schools' physical and pedagogical infrastructure",
+          "Encourage school self-management and community participation in overseeing resources"
+        ],
+        "mechanisms": "Each school's annual amount has a fixed part per school and a variable part per student enrolled in the previous year's school census. Schools with more than 50 students must have their own executing unit (UEx), a non-profit body of parents, staff and community members that receives, spends and accounts for the money. For smaller schools without a UEx, the municipality or education secretariat receives the funds and only the per-student part applies. Schools must be up to date on accounting for past transfers to receive new ones.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two quasi-experimental studies reach different conclusions. Costa (2013) uses cutoffs in the program's funding rules and finds that more school-managed money improved school equipment and infrastructure, with larger effects where mothers were more educated and communities more involved, but had no effect on student performance. Souza and Araújo (2024) compare Northeast primary schools that did and did not receive PDDE funds over 2015 to 2021 and find higher pass rates and Ideb scores, but the pass-rate effect disappears with school fixed effects and the Ideb effect shrinks to about 0.04 points. One study is a doctoral dissertation and the other a conference paper.",
+        "keyOutcomes": [
+          {
+            "metric": "School infrastructure and equipment",
+            "effect": "More PDDE money managed by the school community improved school infrastructure, mainly equipment rather than buildings",
+            "source": "Costa 2013"
+          },
+          {
+            "metric": "Student performance",
+            "effect": "No effect on student test performance at the program's funding cutoffs",
+            "source": "Costa 2013"
+          },
+          {
+            "metric": "Ideb in Northeast primary schools",
+            "effect": "0.04 to 0.17 points higher in schools that received funds, depending on specification; the pass-rate effect was not significant with school fixed effects",
+            "source": "Souza and Araújo 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Joana Simões de Melo Costa",
+            "year": 2013,
+            "title": "Decentralization and School Quality: Evidence from Brazil's Direct Cash to School Program",
+            "methodology": "regression-discontinuity",
+            "journal": "Pontifícia Universidade Católica do Rio de Janeiro, doctoral dissertation",
+            "url": "https://www.econ.puc-rio.br/en/graduate/theses/thesis/?id=1349&tipo=10",
+            "keyFinding": "Regression-discontinuity designs based on two program rules show that more resources managed by the school community improved school infrastructure but had no effect on student performance, with larger infrastructure gains where mothers were more educated."
+          },
+          {
+            "authors": "Adeilson Elias de Souza and Hyolitta Adrielle Costa de Araújo",
+            "year": 2024,
+            "title": "Avaliação de impacto do Programa Dinheiro Direto na Escola (PDDE) sobre indicadores de rendimento escolar na região Nordeste",
+            "methodology": "difference-in-differences",
+            "journal": "Encontro Nacional de Economia, ANPEC",
+            "url": "https://www.anpec.org.br/encontro/2024/submissao/files_I/i5-c1509876331d318513027b778dad080b.pdf",
+            "keyFinding": "In Northeast primary schools over 2015 to 2021, receiving PDDE funds was associated with higher pass rates and Ideb; with school fixed effects the pass-rate effect was not significant and the Ideb effect was about 0.04 to 0.06 points."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2009,
+            "title": "Lei nº 11.947, de 16 de junho de 2009",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11947.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4740/programa-dinero-directo-escuela-pdde",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/pdde/media-pdde/manuais/GUIADEEXECUODOSRECURSOSDOPDDEv4FINAL_mar_2_2023.pdf/@@download/file",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://repositorio.enap.gov.br:443/bitstream/1/550/1/092_02_Programa%20dinheiro%20direto.pdf",
+            "label": "ENAP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/mec/pt-br/pdde",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11947.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4740
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Souza and Araújo 2024 (ANPEC) from the full text and Costa 2013 from the dissertation abstract on the PUC-Rio page",
+        "Wrote summaryLong, objectives and mechanisms from the program description in Souza and Araújo, which cites FNDE Resolution 15 of 2021",
+        "Rated emerging: two quasi-experimental studies, one with specification-sensitive estimates"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No national count of beneficiary schools was taken from the sources opened"
+        }
+      ]
     }
   ],
   "declined": [
     {
       "id": "argentina-credito-fiscal-1980",
       "why": "The only study (Monzón 2024, UNLP thesis) evaluates the SEPYME tax credit for small firms that train their own staff, a separate program under the same Law 22.317 regime. The entry (SITEAL 4905) is the INET technical-education arm that funds equipment and training at schools and training centers, and the thesis measures firm wages and employment, not anything at those institutions."
+    },
+    {
+      "id": "brazil-emenda-constitucional-n-59-2009",
+      "why": "The only study (Suzart 2015, Revista de Administração Pública) tracks federal education spending against constitutional floors under revenue de-earmarking (DRU) from 1994 to 2012; it notes that Amendment 59 ended DRU's effect on the education floor from 2011 but estimates no effect of the amendment, and nothing on its main provision, compulsory schooling from 4 to 17."
     }
   ]
 }
