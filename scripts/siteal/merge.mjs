@@ -12,7 +12,8 @@
 //     duplicate of a held row is counted in the summary line,
 //   - never touches an existing documented entry otherwise,
 //   - keeps an existing listed entry as is, unless --refresh is passed, in which
-//     case it is replaced in place by the incoming version,
+//     case it is replaced in place by the incoming version, carrying over the
+//     review fields the pipeline does not write (see carryReview),
 //   - with --refresh, removes this country's listed entries (a SITEAL provenance or
 //     an id starting with "<country>-") that are no longer in entries or gaps, for
 //     example because they moved to held/<country>.json or their id changed,
@@ -55,6 +56,31 @@ const withNid = (p, nid) => ({
 });
 
 // Pure merge: returns the new policies array and what happened.
+// Fields set after authoring, by the evaluation search and the source checks.
+// The authoring pipeline never writes them, so a refresh carries them over.
+// evidenceQuality, evidenceSearch and relatedDocumented describe the policy and
+// always carry. lastChecked certifies the entry's content, so it carries only when
+// what a reader sees is unchanged (sources compared without their accessed date);
+// otherwise it is dropped and the validator asks for a new check.
+const REVIEW_FIELDS = ['evidenceQuality', 'evidenceSearch', 'relatedDocumented'];
+
+function content(p) {
+  const { lastChecked: _l, evidenceQuality: _e, evidenceSearch: _s, relatedDocumented: _r, sources, ...rest } = p;
+  return JSON.stringify({ ...rest, sources: (sources ?? []).map(({ accessed: _a, ...src }) => src) });
+}
+
+export function carryReview(existing, entry) {
+  const next = { ...entry };
+  for (const f of REVIEW_FIELDS) if (existing[f] !== undefined && entry[f] === undefined) next[f] = existing[f];
+  if (next.evidenceQuality === 'not-reviewed' && existing.evidenceQuality && existing.evidenceQuality !== 'not-reviewed') next.evidenceQuality = existing.evidenceQuality;
+  if (existing.lastChecked && entry.lastChecked === undefined && content(existing) === content(entry)) next.lastChecked = existing.lastChecked;
+  // Keep the existing key order, so an unchanged entry stays byte-identical.
+  const ordered = {};
+  for (const k of Object.keys(existing)) if (k in next) ordered[k] = next[k];
+  for (const k of Object.keys(next)) if (!(k in ordered)) ordered[k] = next[k];
+  return ordered;
+}
+
 export function mergeCountry({ policies: before, incoming: rawIncoming, triage, held = [], country, refresh = false }) {
   const policies = [...before];
   const incoming = rawIncoming.map(stripPrivate);
@@ -111,8 +137,9 @@ export function mergeCountry({ policies: before, incoming: rawIncoming, triage, 
     }
     matched.add(i);
     const existing = policies[i];
-    if (refresh && !isDocumented(existing) && JSON.stringify(existing) !== JSON.stringify(entry)) {
-      policies[i] = entry;
+    const carried = isDocumented(existing) ? entry : carryReview(existing, entry);
+    if (refresh && !isDocumented(existing) && JSON.stringify(existing) !== JSON.stringify(carried)) {
+      policies[i] = carried;
       for (const nid of nidsOf(entry)) bySiteal.set(nid, i);
       stats.refreshed++;
     } else {
