@@ -10,10 +10,10 @@ Live site: https://www.rrmaximiliano.com/ed-policies/
 
 ## Overview
 
-The catalog holds 829 education policies (as of December 2026). 101 are documented entries with a full review and evidence rating. 728 are listed entries: the instrument, its year, one sentence on what it does, and sources, for national policies drawn from UNESCO IIEP's SITEAL database and a gap search in 18 countries (see `research/siteal/README.md`). A documented entry records:
+The catalog holds 829 education policies (as of December 2026). 192 are documented entries with a full review and evidence rating. 637 are listed entries: the instrument, its year, one sentence on what it does, and sources, for national policies drawn from UNESCO IIEP's SITEAL database and a gap search in 18 countries (see `research/siteal/README.md`). 610 of the listed entries were searched for evaluation studies in December 2026 and none were found; they show evidence "none" with a link to the search log (`research/evaluations/`). Every documented entry was checked against its sources in December 2026 (`research/documented/`). A documented entry records:
 
 - Policy mechanisms and objectives
-- Implementation status (pilot, regional, national, scaled-down, ended)
+- Implementation status (approved, pilot, regional, national, scaled-down, ended)
 - Target populations and coverage
 - Evidence quality ratings (high, moderate, emerging, low, not yet evaluated)
 - Evaluation studies and key findings
@@ -25,10 +25,10 @@ Every policy has its own citable page (`/policies/<id>`). Every country has a pa
 
 | Category | Count |
 |----------|-------|
-| Policies | 829 (101 documented, 728 listed) |
+| Policies | 829 (192 documented, 637 listed) |
 | Countries | 21 |
 | Policy types | 19 |
-| With evaluation studies | 87 |
+| With evaluation studies | 179 |
 
 ### Policy types
 
