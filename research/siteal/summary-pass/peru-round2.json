@@ -1,0 +1,97 @@
+{
+  "commit": "913231ad",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "peru-compromisos-de-desempeno-2014",
+      "verdict": "OK",
+      "current": "Transfers extra funds to regional education offices and local education units that meet targets on school management indicators."
+    },
+    {
+      "id": "peru-decreto-legislativo-1375-2018",
+      "verdict": "OK",
+      "current": "Defines technical and vocational education in the General Education Law and sets rules for its objectives, cycles and providers, with later amendments to recognition of prior learning.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Decreto Legislativo que modifica diversos artículos de la Ley 28044, sobre educación técnico-productiva",
+          "correct": "Decreto Legislativo 1375",
+          "evidenceUrl": "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/DL137520180814.PDF",
+          "note": "The stored title was a paraphrase of a long epigraph (\"Decreto Legislativo que modifica diversos artículos de la Ley Nº 28044, Ley General de Educación, sobre Educación Técnico-Productiva y dicta otras disposiciones\"); the rule calls for the citation form. The id changed from peru-decreto-legislativo-que-modifica-diversos-2018."
+        }
+      ],
+      "note": "Was peru-decreto-legislativo-que-modifica-diversos-2018 before the nameLocal fix."
+    },
+    {
+      "id": "peru-estrategia-arte-para-crecer-en-comunidad-2022",
+      "verdict": "OK",
+      "current": "Uses collective art activities in open spaces to build students' social-emotional well-being and civic skills."
+    },
+    {
+      "id": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+      "verdict": "OK",
+      "current": "Coordinates national, regional and local governments to deliver a package of early childhood development services to children under six and pregnant women."
+    },
+    {
+      "id": "peru-ley-de-los-centros-educativos-privados-1995",
+      "verdict": "OK",
+      "current": "Regulates the founding, management and fees of private schools."
+    },
+    {
+      "id": "peru-ley-general-de-educacion-1982",
+      "verdict": "OK",
+      "current": "Regulated the national education system until the 2003 General Education Law repealed it."
+    },
+    {
+      "id": "peru-ley-que-regula-la-participacion-de-las-2005",
+      "verdict": "OK",
+      "current": "Regulates how parent associations take part in the management of public schools and handle their funds."
+    },
+    {
+      "id": "peru-ley-universitaria-1983",
+      "verdict": "OK",
+      "current": "Governed public and private universities and university autonomy until the 2014 University Law replaced it."
+    },
+    {
+      "id": "peru-minedulab-2014",
+      "verdict": "OK",
+      "current": "Designs, runs and evaluates low-cost pilots of education interventions inside the Education Ministry.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": null,
+          "correct": "Directiva 005-2017-MINEDU/SG-SPE",
+          "evidenceUrl": "https://www.gob.pe/42106-minedulab",
+          "note": "MINEDU: \"Sus funciones están reguladas por la Directiva N.° 005-2017-MINEDU/SG-SPE\"."
+        }
+      ],
+      "note": "Status page last changed May 2024; a program page from 2024 meets the recency rule but is the oldest status source in this group."
+    },
+    {
+      "id": "peru-programa-de-mantenimiento-de-locales-educativos-2008",
+      "verdict": "OK",
+      "current": "Transfers grants to public school directors each year to maintain school buildings in safe and usable condition."
+    },
+    {
+      "id": "peru-programa-estrategico-logros-de-aprendizaje-2008",
+      "verdict": "OK",
+      "current": "Funds teaching staff and classroom supplies through a results-based budget program that helps public basic education schools deliver required teaching hours."
+    },
+    {
+      "id": "peru-programa-nacional-de-movilizacion-por-la-2006",
+      "verdict": "OK",
+      "current": "Ran a national literacy campaign for young people and adults through social mobilization with regional and local governments."
+    },
+    {
+      "id": "peru-programas-no-escolarizados-de-educacion-inicial-1973",
+      "verdict": "OK",
+      "current": "Provides early education to children under six through community educators and family participation in rural and underserved urban areas."
+    },
+    {
+      "id": "peru-reglamento-de-educacion-basica-alternativa-2004",
+      "verdict": "OK",
+      "current": "Regulated the alternative basic education modality for young people and adults who did not finish basic education at the usual age."
+    }
+  ]
+}
