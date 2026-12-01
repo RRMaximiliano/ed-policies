@@ -80,7 +80,11 @@ export function mergeCountry({ policies: before, incoming: rawIncoming, triage, 
       continue;
     }
     const owner = bySiteal.get(row.nid);
-    if (owner !== undefined && owner !== i) {
+    // The owner is the same policy under its old id when the incoming target shares a nid
+    // with it; a refresh replaces it with the target, so the nid moves with the target.
+    const replacedByTarget = owner !== undefined && j !== undefined && !isDocumented(policies[owner]) &&
+      nidsOf(incoming[j]).some((n) => bySiteal.get(n) === owner);
+    if (owner !== undefined && owner !== i && !replacedByTarget) {
       stats.warnings.push(`nid ${row.nid}: already used by ${policies[owner].id}; not added to ${row.duplicateOf}`);
       continue;
     }
