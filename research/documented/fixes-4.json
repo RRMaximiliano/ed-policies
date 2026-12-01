@@ -507,6 +507,100 @@
       "skipped": []
     },
     {
+      "id": "panama-jadenka",
+      "entry": {
+        "id": "panama-jadenka",
+        "entryType": "documented",
+        "name": "JADENKÄ",
+        "nameLocal": "Ari Taen JADENKÄ",
+        "country": "panama",
+        "jurisdiction": "Ngäbe-Buglé",
+        "yearStart": 2018,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "regional",
+        "policyTypes": [
+          "early-childhood",
+          "indigenous-ed",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "indigenous",
+          "rural"
+        ],
+        "summaryShort": "Intercultural bilingual ethnomathematics program for Ngabe preschool students in Panama's Ngabe-Bugle comarca.",
+        "summaryLong": "JADENKÄ is an intercultural bilingual preschool mathematics program designed for Ngabe children in the Ngabe-Bugle comarca. The program integrates the national preschool mathematics curriculum with Ngabe ethnomathematical knowledge, language, and cultural identity. It was developed with support from the Organization of Ibero-American States, the Inter-American Development Bank, and Panama's Ministry of Education. The randomized evaluation covered cohorts in 2018 and 2019. The Ministry of Education later extended the program to first grade as Ari Taen Jadenkä, starting on 22 May 2023 with 265 classrooms and 5,528 students, and includes it in its 2025 to 2029 strategic plan.",
+        "objectives": [
+          "Increase preschool children's mathematical skills",
+          "Develop ethnomathematical skills rooted in Ngabe culture",
+          "Strengthen cultural identity and culturally responsive teaching",
+          "Support teachers' knowledge of Ngabere language and culture"
+        ],
+        "mechanisms": "The program redesigned preschool mathematics lessons around intercultural bilingual and ethnomathematical content. It included teacher materials and classroom activities that connected counting, geometry, measurement, and operations to Ngabe language and cultural practices.",
+        "coverage": "Evaluation sample of 373 schools in the Ngabe-Bugle comarca",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized evaluation found positive effects on mathematics skills, ethnomathematics, and cultural identity. Published results report mathematics gains of about 0.12-0.18 standard deviations and ethnomathematics gains around 0.23 standard deviations.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics skills",
+            "effect": "+0.12 to +0.18 SD",
+            "source": "Naslund-Hadley et al. 2025"
+          },
+          {
+            "metric": "Ethnomathematics skills",
+            "effect": "About +0.23 SD",
+            "source": "Naslund-Hadley et al. 2025"
+          },
+          {
+            "metric": "Cultural identity",
+            "effect": "Positive effect on student cultural identity",
+            "source": "Naslund-Hadley et al. 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Naslund-Hadley, Emma; Hernandez-Agramonte, Juan; Santos, Humberto; Albertos, Carmen; Grigera, Ana; Hobbs, Cynthia; Alvarez, Horacio",
+            "year": 2025,
+            "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ program in the Ngabe-Bugle comarca, Panama",
+            "methodology": "rct",
+            "journal": "International Journal of Bilingual Education and Bilingualism",
+            "doi": "10.1080/13670050.2024.2446987",
+            "url": "https://www.tandfonline.com/doi/abs/10.1080/13670050.2024.2446987",
+            "keyFinding": "JADENKÄ improved mathematics, ethnomathematics, student cultural identity, and teacher knowledge of Ngabere language and culture."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Emma Näslund-Hadley, Juan Manuel Hernández Agramonte, Carmen Albertos, Ana Grigera, Cynthia Hobbs and Horacio Álvarez Marinelli",
+            "year": 2022,
+            "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ Program in the Ngabe-Bugle Comarca, Panama",
+            "source": "IDB publication",
+            "doi": "10.18235/0004150",
+            "url": "https://publications.iadb.org/publications/english/document/The-effects-of-ethnomathematics-education-on-student-outcomes-The-JADENK%C3%84-Program-in-the-Ng%C3%A4be-Bugle-Comarca-Panama.pdf"
+          },
+          {
+            "authors": "Ministerio de Educación de Panamá (MEDUCA)",
+            "year": 2025,
+            "title": "Plan Estratégico 2025-2029",
+            "source": "MEDUCA",
+            "url": "https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "yearEnd 2019 to null, isActive false to true, implementationStatus pilot to regional: MEDUCA's Plan Estratégico 2025-2029 reports that Ari Taen Jadenkä for first grade began on 22 May 2023 with 265 classrooms and 5,528 students. The program continues under the same name, so I treated it as active; 2019 was the end of the evaluation cohorts. summaryLong says so; added the plan as a reference",
+        "keyReferences[0] IDB 2022 working paper: personal authors from Crossref for DOI 10.18235/0004150",
+        "evidenceQuality: high to moderate (one cluster RCT; the IDB paper and journal article report the same trial)"
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences[0].authors (Humberto Santos Morales)",
+          "why": "The audit's list adds Humberto Santos Morales. Crossref's record for the IDB working paper lists six authors without him (he is on the 2025 journal article), and the IDB page is behind Cloudflare, so I used the Crossref list."
+        }
+      ]
+    },
+    {
       "id": "paraguay-bilingual-education",
       "entry": {
         "id": "paraguay-bilingual-education",
@@ -1418,6 +1512,775 @@
         "impactSummary: rewritten from the two studies; removed food quality and regional implementation claims that no cited source supports",
         "keyReferences[0]: added the program site url",
         "evidenceQuality: kept emerging (one randomized test-timing comparison of an immediate effect and one regression discontinuity, both mostly null)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "peru-teacher-reform",
+      "entry": {
+        "id": "peru-teacher-reform",
+        "entryType": "documented",
+        "name": "Ley de Reforma Magisterial",
+        "country": "peru",
+        "yearStart": 2012,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Peru's 2012 teacher career law, which created a single merit-based career with standardized evaluations for hiring, permanence and promotion.",
+        "summaryLong": "Peru's Teacher Career Reform Law (Ley de Reforma Magisterial, Law 29944, November 2012) established a unified merit-based career system for public school teachers, replacing the earlier separate regimes. The reform introduced standardized evaluations for hiring, permanence, and promotion. Teachers must pass evaluations to advance in the career ladder, with salary implications. The reform faced significant opposition from teachers' unions but was implemented with government support, and national promotion competitions were still being run under the law in 2026.",
+        "objectives": [
+          "Establish meritocratic teacher career system",
+          "Improve teacher quality through evaluation",
+          "Create standardized career progression",
+          "Link compensation to performance"
+        ],
+        "mechanisms": "Unified career ladder replacing multiple previous systems. Competitive examinations for hiring. Periodic performance evaluations. Salary scales linked to career level. Consequences for consistently poor performance.",
+        "coverage": "All public school teachers (approximately 400,000)",
+        "evidenceQuality": "low",
+        "impactSummary": "No evaluation of the reform's effects on teaching quality or student outcomes was found. One study of the national hiring process created under the reform found that teachers' scores on the curricular and pedagogical knowledge test correlate most strongly with their value added in primary school, while other hiring instruments show weak or non-robust correlations. This tests whether the instruments predict effectiveness; it does not estimate the reform's impact.",
+        "keyOutcomes": [
+          {
+            "metric": "Hiring test scores and teacher value added",
+            "effect": "Curricular and pedagogical knowledge scores have the strongest significant correlation with value added; reading comprehension the weakest; second-stage instruments show no significant or non-robust correlations in math",
+            "source": "Bertoni et al. 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Eleonora Bertoni, Gregory Elacqua, Carolina Méndez and Humberto Santos",
+            "year": 2021,
+            "title": "Teacher Hiring Instruments and Teacher Value Added: Evidence from Peru",
+            "methodology": "descriptive",
+            "journal": "Inter-American Development Bank Working Paper",
+            "doi": "10.18235/0003123",
+            "url": "https://doi.org/10.18235/0003123",
+            "keyFinding": "Correlating 2018 value-added estimates for public primary teachers with their 2015 and 2017 national hiring evaluation results, the curricular and pedagogical knowledge test has the strongest significant correlation with value added and reading comprehension the weakest. At the decentralized second stage there is no significant correlation for math, and the experience and classroom observation instruments show non-robust correlations, except a positive one between classroom observation and reading value added."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Congreso de la República del Perú",
+            "year": 2012,
+            "title": "Ley N.° 29944, Ley de Reforma Magisterial",
+            "source": "gob.pe",
+            "url": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/118463-29944"
+          },
+          {
+            "authors": "Ministerio de Educación del Perú",
+            "year": 2026,
+            "title": "Resolución Viceministerial N.° 044-2026-MINEDU (modifies the technical norm for the public competition for promotion under Ley 29944)",
+            "source": "gob.pe",
+            "url": "https://www.gob.pe/institucion/minedu/normas-legales/7997349-044-2026-minedu"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3134
+          ]
+        },
+        "instrument": {
+          "type": "law",
+          "reference": "Ley N.° 29944"
+        }
+      },
+      "applied": [
+        "evaluations[0] 'Bertoni et al. 2020, Teacher Career Reforms in Latin America': removed (NOT_FOUND)",
+        "evaluations: added Bertoni, Elacqua, Méndez and Santos, 'Teacher Hiring Instruments and Teacher Value Added: Evidence from Peru' (DOI 10.18235/0003123; Crossref abstract read; Crossref dates it 2021), as descriptive, since it studies the reform's hiring instruments by correlation",
+        "keyReferences[0] 'MINEDU 2020 Balance de Implementación': removed (NOT_FOUND); replaced by Law 29944 and RVM 044-2026-MINEDU, both opened on gob.pe",
+        "keyOutcomes: removed the career unification and evaluation rows (statutory facts, not study results; kept in summaryLong) and the union 'gradual acceptance' row (no source); added the hiring-instrument correlation result",
+        "summaryShort and summaryLong: removed 'comprehensive'; added the November 2012 date, the instrument and the 2026 promotion competition",
+        "impactSummary: rewritten; says no impact evaluation was found",
+        "evidenceQuality: emerging to low (one correlational study)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "plan-ceibal",
+      "entry": {
+        "id": "plan-ceibal",
+        "entryType": "documented",
+        "name": "Plan Ceibal",
+        "nameLocal": "Conectividad Educativa de Informática Básica para el Aprendizaje en Línea",
+        "acronym": "CEIBAL",
+        "country": "uruguay",
+        "yearStart": 2007,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Uruguay's pioneering one-laptop-per-child program providing free laptops and internet connectivity to all public school students and teachers.",
+        "summaryLong": "Plan Ceibal is Uruguay's implementation of the One Laptop Per Child (OLPC) initiative, making Uruguay the first country to provide a laptop to every primary school student and teacher in public schools. Launched in 2007, the program has distributed over 1 million devices and provides free internet connectivity in schools and public spaces. Beyond hardware distribution, the program includes teacher training, educational content development, and platforms for remote learning.",
+        "objectives": [
+          "Reduce the digital divide in education",
+          "Improve educational quality through technology",
+          "Provide universal access to information technology",
+          "Foster 21st century skills"
+        ],
+        "mechanisms": "Distribution of free laptops to all students and teachers in public schools. Provision of internet connectivity in schools and public spaces. Development of educational software and content. Teacher training in technology integration. Remote learning platforms and adaptive learning tools.",
+        "coverage": "All public school students and teachers (approximately 700,000 devices distributed)",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Two quasi-experimental studies find that Plan Ceibal sharply increased computer access but not learning or schooling. Access to a computer at home rose by about 17 percentage points among treated cohorts, yet a difference-in-differences study found no effect on math or reading scores in the first two years, and a cohort study found no increase in educational attainment in early adulthood and no narrowing of the schooling gap between private and public school students. The program has been more successful in promoting technology access than improving learning outcomes.",
+        "keyOutcomes": [
+          {
+            "metric": "Computer access at home",
+            "effect": "About 17 percentage points higher among treated cohorts",
+            "source": "Yanguas 2020"
+          },
+          {
+            "metric": "Test scores (math and reading)",
+            "effect": "No effect in the first two years",
+            "source": "de Melo, Machado and Miranda 2014"
+          },
+          {
+            "metric": "Educational attainment in early adulthood",
+            "effect": "No increase; exposed college students less likely to choose science and technology",
+            "source": "Yanguas 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gioia de Melo, Alina Machado and Alfonso Miranda",
+            "year": 2014,
+            "title": "The Impact of a One Laptop per Child Program on Learning: Evidence from Uruguay",
+            "methodology": "difference-in-differences",
+            "journal": "IZA Discussion Paper No. 8489",
+            "keyFinding": "Using days of exposure to the laptop as a continuous treatment in a difference-in-differences design with student fixed effects, the program had no effect on math or reading scores in its first two years. The authors note it had no compulsory teacher training and laptops were mainly used to search the internet.",
+            "url": "https://www.iza.org/publications/dp/8489/the-impact-of-a-one-laptop-per-child-program-on-learning-evidence-from-uruguay"
+          },
+          {
+            "authors": "Maria Lucia Yanguas",
+            "year": 2020,
+            "title": "Technology and educational choices: Evidence from a one-laptop-per-child program",
+            "methodology": "difference-in-differences",
+            "journal": "Economics of Education Review 76",
+            "doi": "10.1016/j.econedurev.2020.101984",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9671401/",
+            "keyFinding": "Exploiting cross-cohort and provincial variation in exposure, the program raised access to a computer at home among treated cohorts by about 17 percentage points, but did not raise educational attainment in early adulthood or close the schooling gap between private and public school students. College students exposed as children were less likely to enroll in science and technology."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Michael Fullan, Nancy Watson and Stephen Anderson",
+            "year": 2013,
+            "title": "Ceibal: Next Steps",
+            "source": "Michael Fullan Enterprises",
+            "url": "https://www.yumpu.com/en/document/view/19095863/ceibal-next-steps-plan-ceibal"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            554,
+            1191
+          ]
+        }
+      },
+      "applied": [
+        "evaluations[0] de Melo et al.: full authors, IZA DP 8489 url, methodology regression-discontinuity to difference-in-differences (continuous exposure with student fixed effects, per the abstract); keyFinding drops the digital-divide claim the paper does not estimate",
+        "evaluations: added Yanguas 2020 (Economics of Education Review 76, DOI 10.1016/j.econedurev.2020.101984), read on PMC: +17 points computer access, no attainment gain",
+        "keyOutcomes[0]: access effect now sourced to Yanguas 2020 with its 17 point estimate (the audit suggested the IDB DEO 2013, which is not an evaluation study)",
+        "keyOutcomes[2]: unsupported digital literacy row replaced with Yanguas's attainment result",
+        "keyReferences[0]: authors, title and url corrected to Fullan, Watson and Anderson, 'Ceibal: Next Steps' (January 30, 2013), read from the Wayback copy of the yumpu page",
+        "impactSummary: rewritten from the two studies",
+        "evidenceQuality: kept moderate (two quasi-experimental studies with consistent null learning results)"
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0].source",
+          "why": "The audit points to IDB DEO 2013 p. 63 for the access rise. Outcomes must trace to an evaluation in the entry, so I used Yanguas 2020's estimate instead."
+        },
+        {
+          "field": "evaluations (Ferrando et al.)",
+          "why": "The audit suggests adding Ferrando et al. from colibri.udelar.edu.uy. The repository did not respond and has no archive copy, so I did not add it."
+        }
+      ]
+    },
+    {
+      "id": "progresa-oportunidades-prospera",
+      "entry": {
+        "id": "progresa-oportunidades-prospera",
+        "entryType": "documented",
+        "name": "PROGRESA/Oportunidades/Prospera",
+        "nameLocal": "Programa de Educación, Salud y Alimentación",
+        "acronym": "PROGRESA",
+        "country": "mexico",
+        "yearStart": 1997,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "Mexico's pioneering conditional cash transfer program that provided payments to poor families conditional on children's school attendance and health check-ups.",
+        "summaryLong": "PROGRESA (later renamed Oportunidades and then Prospera) was Mexico's flagship anti-poverty program and one of the world's first large-scale conditional cash transfer programs. The program provided cash transfers to poor rural and urban families conditional on children attending school regularly and family members obtaining preventive health care. At its peak, the program reached approximately 6 million families (about 25% of Mexico's population). Its 2018 operating rules expired at the end of that year, and a decree of 31 May 2019 abolished the PROSPERA coordinating body and moved its education resources to the new Coordinación Nacional de Becas para el Bienestar Benito Juárez, whose scholarship programs replaced it.",
+        "objectives": [
+          "Increase school enrollment and attendance among poor children",
+          "Improve health outcomes through preventive care",
+          "Reduce poverty through direct cash transfers",
+          "Break the intergenerational transmission of poverty"
+        ],
+        "mechanisms": "The program provided direct cash transfers to mothers in poor households, conditional on children's school attendance (85% minimum) and regular health check-ups. Transfer amounts increased with grade level and were higher for girls in secondary school to address gender gaps. The program also provided nutritional supplements for children and pregnant/lactating women.",
+        "coverage": "6 million families at peak (approximately 25% of Mexican population)",
+        "evidenceQuality": "high",
+        "impactSummary": "Multiple rigorous evaluations found significant positive effects on education outcomes. In the randomized rollout, enrollment among children who had completed grade 6 rose by 14.8 percentage points for girls and 6.5 points for boys. A long-run study of childhood exposure estimates about 1.3 additional years of schooling, with larger gains in education and labor market outcomes for women than for men. The program became a model for CCT programs worldwide.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment at the transition to junior secondary",
+            "effect": "+6.5 percentage points for boys who had completed grade 6",
+            "source": "Schultz 2004"
+          },
+          {
+            "metric": "Years of schooling",
+            "effect": "About 1.3 more years for exposed cohorts; 1 to 1.6 more grades for women from early cohorts in fully treated municipalities",
+            "source": "Parker and Vogl 2023"
+          },
+          {
+            "metric": "Enrollment at the transition to junior secondary",
+            "effect": "+14.8 percentage points for girls who had completed grade 6",
+            "source": "Schultz 2004"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "T. Paul Schultz",
+            "year": 2004,
+            "title": "School subsidies for the poor: evaluating the Mexican Progresa poverty program",
+            "methodology": "rct",
+            "journal": "Journal of Development Economics",
+            "doi": "10.1016/j.jdeveco.2003.12.009",
+            "keyFinding": "Comparing children in communities randomly selected for the first phase with control communities, enrollment rose most at the transition to junior secondary school: by 11.1 percentage points among children who had completed grade 6, 14.8 points for girls and 6.5 points for boys. Across secondary school the average effect was 9.2 points for girls and 6.2 for boys in the panel sample."
+          },
+          {
+            "authors": "Susan W. Parker and Tom Vogl",
+            "year": 2023,
+            "title": "Do Conditional Cash Transfers Improve Economic Outcomes in the Next Generation? Evidence from Mexico",
+            "methodology": "difference-in-differences",
+            "journal": "The Economic Journal 133(655)",
+            "doi": "10.1093/ej/uead049",
+            "url": "https://www.nber.org/papers/w24303",
+            "keyFinding": "Using the age structure of benefits and geographic variation in early program penetration, childhood exposure raised women's educational attainment, mobility, labor market outcomes and living standards in early adulthood; effects for men were smaller. In the NBER working paper version, women from early cohorts in fully treated municipalities completed 1 to 1.6 more grades, and the authors put the overall schooling effect at 1.3 years."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Levy, Santiago",
+            "year": 2006,
+            "title": "Progress Against Poverty: Sustaining Mexico's Progresa-Oportunidades Program",
+            "source": "Brookings Institution Press"
+          },
+          {
+            "authors": "Susan W. Parker and Petra E. Todd",
+            "year": 2017,
+            "title": "Conditional Cash Transfers: The Case of Progresa/Oportunidades",
+            "source": "Journal of Economic Literature 55(3)",
+            "doi": "10.1257/jel.20151233",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/jel.20151233"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4262
+          ]
+        }
+      },
+      "applied": [
+        "yearEnd 2018 to 2019: the decree of 31 May 2019 (DOF, read on sidof.segob.gob.mx) abrogated the 2014 decree creating the PROSPERA coordinating body and moved PROSPERA resources to the Coordinación Nacional de Becas para el Bienestar Benito Juárez; summaryLong names this successor",
+        "keyOutcomes[0]: '+14 for 14-year-old boys' corrected to +6.5 points for boys who completed grade 6 (Schultz, Yale EGC DP 834 version of the JDE paper, enrollment discussion)",
+        "keyOutcomes[2]: 'Behrman et al. 2011, +9.3 for girls' replaced by Schultz's +14.8 points for girls who completed grade 6; the 9.3 figure could not be traced",
+        "evaluations[0] Schultz: keyFinding rewritten with the grade 6 transition and secondary averages (9.2 and 6.2 points)",
+        "evaluations[1] Parker and Todd 2017 is a literature review: moved to keyReferences; replaced in evaluations by Parker and Vogl 2023 (The Economic Journal, DOI 10.1093/ej/uead049, confirmed at Crossref), with figures read in NBER WP 24303",
+        "keyOutcomes[1]: 1.3 years now sourced to Parker and Vogl 2023 with the sample described",
+        "impactSummary: corrected the boys and girls figures and attributed the 1.3 years; removed the unsourced 'test score effects modest but positive'",
+        "evidenceQuality: kept high (randomized rollout plus a rigorous long-run quasi-experimental study, consistent)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "uruguay-escuelas-tiempo-completo",
+      "entry": {
+        "id": "uruguay-escuelas-tiempo-completo",
+        "entryType": "documented",
+        "name": "Full-Time Schools Program",
+        "nameLocal": "Escuelas de Tiempo Completo",
+        "acronym": "ETC",
+        "country": "uruguay",
+        "yearStart": 1992,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "extended-day",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Uruguay's flagship extended school day model, begun in the early 1990s and scaled up under the 1995 Rama reform, which converts half-day public primary schools in poor areas into full-day schools with meals, additional teachers and purpose-built infrastructure.",
+        "summaryLong": "The Escuelas de Tiempo Completo model emerged between 1992 and 1995 with the creation of the first 58 full-time schools, and was institutionalized and expanded as a centerpiece compensatory policy of the 1995-2000 education reform led by German Rama, with sustained support from World Bank projects (MECAEP and later PAEPU). The model lengthens the school day from about four hours to seven and a half hours in schools serving socioeconomically disadvantaged urban areas, combining a specific pedagogical proposal, school meals, teacher training and new or remodeled buildings. Between 1997 and 2000 alone 112 full-time schools were created, and the modality has continued to expand under successive administrations.",
+        "objectives": [
+          "Extend daily pedagogical time for children in socioeconomically disadvantaged areas",
+          "Compensate for unequal learning opportunities and improve achievement among poor students",
+          "Provide nutrition and extended care that supports families and child wellbeing",
+          "Develop a distinctive full-time pedagogical model with trained teachers and adequate buildings"
+        ],
+        "mechanisms": "Selected schools in poor urban areas operate a seven and a half hour day instead of the standard half-day shift. The program finances construction or remodeling of buildings with dining halls and multipurpose spaces, additional teaching positions and specific in-service training, and daily meals. Schools follow a specific pedagogical proposal for full-time education, and targeting prioritizes contexts of high social vulnerability. World Bank loans have financed much of the infrastructure and training since 1994.",
+        "coverage": "193 full-time schools serving 43,633 students, about 13 percent of urban public primary enrollment, as of 2015; together with extended-time schools the modalities covered about 49,000 students in grades 1 to 6 and about 12,000 preschool children in 2020.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A World Bank propensity score matching evaluation found that students in very disadvantaged full-time schools improved test scores by about 0.07 standard deviations per year of participation in mathematics and 0.04 in language relative to comparable half-day schools. A 2013 to 2016 longitudinal evaluation by ANEP, comparing 60 full-time schools with 60 matched schools, found 0.18 to 0.26 standard deviations more progress in mathematics between 3rd and 6th grade and no difference in reading. The evidence base is credible but rests on non-experimental matched designs.",
+        "keyOutcomes": [
+          {
+            "metric": "Sixth grade mathematics test scores",
+            "effect": "Improvement of about 0.07 standard deviations per year of participation for students in very disadvantaged schools",
+            "source": "Cerdan-Infantes and Vermeersch 2007"
+          },
+          {
+            "metric": "Sixth grade language test scores",
+            "effect": "Improvement of about 0.04 standard deviations per year of participation for students in very disadvantaged schools",
+            "source": "Cerdan-Infantes and Vermeersch 2007"
+          },
+          {
+            "metric": "Mathematics and reading progress from 3rd to 6th grade",
+            "effect": "0.18 to 0.26 SD more progress in mathematics; no difference in reading",
+            "source": "Cardozo Politi et al. 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Pedro Cerdan-Infantes and Christel Vermeersch",
+            "year": 2007,
+            "title": "More Time Is Better: An Evaluation of the Full-Time School Program in Uruguay",
+            "methodology": "propensity-score",
+            "journal": "World Bank Policy Research Working Paper 4167",
+            "url": "https://econpapers.repec.org/paper/wbkwbrwps/4167.htm",
+            "keyFinding": "Students in very disadvantaged schools gained about 0.07 standard deviations per year in math and 0.04 in language from full-time schooling",
+            "doi": "10.1596/1813-9450-4167"
+          },
+          {
+            "authors": "Santiago Cardozo Politi, Elisa Borba, Gimena Castelao and Diego Forteza",
+            "year": 2017,
+            "title": "Evaluación de impacto de las escuelas de Tiempo Completo en Uruguay 2013-2016",
+            "methodology": "quasi-experimental",
+            "journal": "ANEP, CODICEN, División de Investigación, Evaluación y Estadística",
+            "url": "https://observatorio.anep.edu.uy/sites/default/files/arch/Evaluaci%C3%B3n_de_impacto_Escuelas_de_Tiempo_Completo_2013-2016_resumen_ejecutivo.pdf",
+            "keyFinding": "Following about 4,700 students in 60 full-time schools and 60 matched comparison schools from 3rd grade (TERCE 2013) to 6th grade (2016), full-time school students progressed more in mathematics, by 0.18 to 0.26 standard deviations depending on the estimator, with no difference in reading progress."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2015,
+            "title": "En Uruguay, las escuelas de tiempo completo sientan las bases de las oportunidades",
+            "source": "World Bank",
+            "url": "https://www.bancomundial.org/es/news/feature/2015/02/03/en-uruguay-las-escuelas-de-tiempo-completo-sientan-las-bases-de-las-oportunidades"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1198
+          ]
+        }
+      },
+      "applied": [
+        "evaluations[0] Cerdan-Infantes and Vermeersch: added DOI 10.1596/1813-9450-4167 (Crossref); estimates confirmed in the WPS 4167 abstract",
+        "evaluations: added the ANEP 2017 longitudinal evaluation (Cardozo Politi, Borba, Castelao and Forteza), read in the executive summary: +0.18 to 0.26 SD in mathematics, no reading difference; added a matching outcome",
+        "keyReferences: removed the 2018 World Bank study, which evaluates Mexico's full-time schools program, not Uruguay's",
+        "impactSummary: adds the ANEP results; removed 'effects appear concentrated among the most disadvantaged schools', which the ANEP study does not test",
+        "evidenceQuality: kept moderate (two matched quasi-experimental studies)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "uruguay-maestros-comunitarios",
+      "entry": {
+        "id": "uruguay-maestros-comunitarios",
+        "entryType": "documented",
+        "name": "Community Teachers Program",
+        "nameLocal": "Programa de Maestros Comunitarios",
+        "acronym": "PMC",
+        "country": "uruguay",
+        "yearStart": 2005,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income",
+          "teachers"
+        ],
+        "summaryShort": "A program created in 2005 by Uruguay's primary education council and the Ministry of Social Development that assigns community teachers to vulnerable urban schools to provide extra pedagogical time, small-group tutoring and home-based work with families of struggling students.",
+        "summaryLong": "The Programa de Maestros Comunitarios was launched in 2005 as a joint initiative of the Consejo de Educacion Inicial y Primaria (ANEP) and the Ministerio de Desarrollo Social through the Infamilia program. It places specially designated community teachers in public primary schools with single four-hour shifts located in highly vulnerable urban contexts. Community teachers work along two main lines, pedagogical acceleration and learning integration groups inside the school, and alfabetizacion en hogares, working directly with families in their homes to strengthen the household's capacity to support children's schooling. The program became a reference model for educational inclusion in the region and was later integrated into Uruguay's National Strategy for Childhood and Adolescence.",
+        "objectives": [
+          "Restore the school trajectory of children with high absenteeism, repetition or learning difficulties",
+          "Increase pedagogical time for students in vulnerable single-shift schools",
+          "Strengthen the educational role of families through home visits",
+          "Build bridges between school, family and community"
+        ],
+        "mechanisms": "Each participating school receives one or more community teachers who work outside the regular classroom shift. They run small-group acceleration and learning integration spaces for children flagged by their classroom teachers, and conduct home visits in which they work with mothers, fathers or caregivers on supporting the child's learning. The program combines education funding and social ministry financing, and each community teacher attends roughly 30 children per year.",
+        "coverage": "About 15,700 children attended per year on average during 2005-2011, with each community teacher attending around 31 children; by the mid 2010s the program reached more than 300 schools and around 16,000 children annually across the country.",
+        "evidenceQuality": "low",
+        "impactSummary": "No evaluation with a credible counterfactual exists. A 2015 ANEP and MIDES evaluation using a constructed comparison group found a small reduction in absences, larger in early grades, and no evidence of effects on repetition or grades, while warning that participants are more disadvantaged than the comparison group in ways that likely understate effects. A 2010 CINVE study of participants only found that better attendance at the program was associated with more progress in grades and conduct. A 2023 INEEd evaluation describes the program as institutionalized and well targeted.",
+        "keyOutcomes": [
+          {
+            "metric": "School absences",
+            "effect": "Small reduction for participants, larger in the early grades",
+            "source": "ANEP and MIDES 2015"
+          },
+          {
+            "metric": "Repetition and grades",
+            "effect": "No evidence of effects",
+            "source": "ANEP and MIDES 2015"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "ANEP, Consejo de Educación Inicial y Primaria",
+            "year": 2010,
+            "title": "Programa de Maestros Comunitarios: caracteristicas generales del programa",
+            "source": "SITEAL / IIPE-UNESCO",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/734.pdf"
+          },
+          {
+            "authors": "ANEP (DIEE) and MIDES (DINEM)",
+            "year": 2015,
+            "title": "Programa Maestros Comunitarios (PMC): Informe de avance de resultados de Evaluación 2014",
+            "source": "MIDES Uruguay",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1185
+          ]
+        },
+        "evaluations": [
+          {
+            "authors": "Cecilia Llambí, Marcelo Perera and Cecilia Velázquez",
+            "year": 2010,
+            "title": "Una evaluación de las modalidades de atención del Programa de Maestros Comunitarios",
+            "methodology": "propensity-score",
+            "journal": "CINVE, final report for the MIDES Fondo Concursable Carlos Filgueira",
+            "url": "https://cinve.org.uy/wp-content/uploads/2012/12/Una-evaluaci%C3%B3n-de-las-modalidades-de-atenci%C3%B3n-del-Programa-de-Maestros-Comunitarios.pdf",
+            "keyFinding": "Using 2005 to 2008 monitoring data on participants only, with no untreated comparison group, better attendance at the program was associated with more progress in children's grades and conduct. Propensity score weighted models found no added effect of home literacy visits on grades beyond classroom activities, but an added effect on conduct."
+          },
+          {
+            "authors": "ANEP (DIEE) and MIDES (DINEM)",
+            "year": 2015,
+            "title": "Programa Maestros Comunitarios (PMC): Informe de avance de resultados de Evaluación 2014",
+            "methodology": "quasi-experimental",
+            "journal": "MIDES, Documento de trabajo No. 50",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf",
+            "keyFinding": "Comparing participants with a constructed comparison group, and schools before and after the program with difference-in-differences, the evaluation found a small reduction in absences, larger in the early grades, and no evidence of effects on repetition or grades. The authors note that participants are more vulnerable in ways the comparison does not capture, which likely biases estimates downward, and that reliable impact estimates are not possible under current targeting."
+          },
+          {
+            "authors": "Instituto Nacional de Evaluación Educativa (INEEd)",
+            "year": 2023,
+            "title": "Evaluación del Programa de Maestros Comunitarios",
+            "methodology": "descriptive",
+            "journal": "INEEd technical report",
+            "url": "https://redi.anii.org.uy/jspui/handle/20.500.12381/3814",
+            "keyFinding": "An evaluation carried out between October and December 2022 describes changes in the program's structure and participants, finds that it is universal within its target and institutionalized in the primary education directorate, and finds good targeting of schools."
+          }
+        ]
+      },
+      "applied": [
+        "evaluations: added three studies the audit names, each opened and read: Llambí, Perera and Velázquez (CINVE 2010, propensity score weighting among participants), ANEP and MIDES 2015 (evaluation 2014, comparison group and difference-in-differences), INEEd 2023 (descriptive)",
+        "keyOutcomes: added absences and repetition/grades outcomes from ANEP and MIDES 2015",
+        "impactSummary: rewritten from the three studies; removed the 85 percent promotion and falling-repetition figures, which I could not trace to a table",
+        "keyReferences[0]: authors set to ANEP, CEIP and url to the MIDES-hosted PDF (opened)",
+        "keyReferences[1]: dead DINEM link replaced by the 2014 evaluation report (title page dated July 2015, Documento de trabajo 50)",
+        "evidenceQuality: kept low (no credible counterfactual; the 2015 authors say reliable impact estimates are not possible)"
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences[1].year",
+          "why": "The audit sets 2014. The report covers the 2014 evaluation but its title page is dated July 2015, so I used 2015."
+        },
+        {
+          "field": "keyReferences[0].year",
+          "why": "The audit notes the PDF has no date. It reports 2012 program data, so 2010 is likely too early, but I found no publication date to replace it with; left as is."
+        }
+      ]
+    },
+    {
+      "id": "uruguay-preschool-attendance-nudges",
+      "entry": {
+        "id": "uruguay-preschool-attendance-nudges",
+        "entryType": "documented",
+        "name": "Preschool Attendance Nudges",
+        "nameLocal": "Nudges para aumentar la asistencia preescolar",
+        "country": "uruguay",
+        "yearStart": 2019,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "early-childhood",
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "rural",
+          "low-income"
+        ],
+        "summaryShort": "Nationwide behavioral messaging intervention using a government mobile app to nudge parents to improve preschool attendance.",
+        "summaryLong": "Uruguay's preschool attendance nudging intervention used the government's mobile app to send behaviorally informed messages to parents of public preschool children. The intervention addressed high absenteeism despite near-universal enrollment among four- and five-year-olds. It is one of the first Latin American behavioral interventions to study both preschool attendance and child development outcomes through government digital delivery.",
+        "objectives": [
+          "Reduce preschool absenteeism",
+          "Increase parent attention to the importance of regular attendance",
+          "Improve early language and child development outcomes"
+        ],
+        "mechanisms": "Parents received low-cost, behaviorally informed messages through a government mobile app. Messages focused on the importance of preschool attendance and included personalized or salient information intended to reduce absenteeism.",
+        "coverage": "Parents of children ages 3-5 enrolled in public preschools nationwide",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized evaluation found no average treatment effect on attendance overall. Quantile regressions show attendance gains of 0.32 to 0.68 days over 13 weeks at the 25th, 50th and 75th quantiles of the attendance distribution, and attendance in remote areas rose by 1.48 days. The intervention increased language development by 0.10 standard deviations overall, with larger child-development effects, about 0.33 to 0.37 standard deviations, in remote provinces.",
+        "keyOutcomes": [
+          {
+            "metric": "Attendance at the 25th, 50th and 75th quantiles of the attendance distribution",
+            "effect": "+0.32 to +0.68 days over 13 weeks (quantile treatment effects)",
+            "source": "Mateo-Berganza Diaz et al. 2020"
+          },
+          {
+            "metric": "Attendance in remote areas",
+            "effect": "+1.48 days",
+            "source": "Mateo-Berganza Diaz et al. 2020"
+          },
+          {
+            "metric": "Language development",
+            "effect": "+0.10 SD overall",
+            "source": "Mateo-Berganza Diaz et al. 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Mateo-Berganza Diaz, Maria Mercedes; Becerra, Laura; Hernandez Agramonte, Juan Manuel; Lopez Boo, Florencia; Perez Alfaro, Marcelo; Vasquez Echeverria, Alejandro",
+            "year": 2020,
+            "title": "Nudging Parents to Increase Preschool Attendance in Uruguay",
+            "methodology": "rct",
+            "journal": "IDB Working Paper Series",
+            "doi": "10.18235/0002901",
+            "url": "https://publications.iadb.org/en/nudging-parents-increase-preschool-attendance-uruguay",
+            "keyFinding": "No average effect on attendance; quantile treatment effects of 0.32 to 0.68 days over 13 weeks at the 25th to 75th quantiles and +1.48 days in remote areas. Language development rose by 0.10 standard deviations overall, and several child-development domains by about 0.33 to 0.37 standard deviations in remote provinces."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Nicolas Ajzenman, Laura Becerra Luna, Juan Manuel Hernández-Agramonte, Florencia Lopez Boo, Marcelo Perez Alfaro, Alejandro Vásquez-Echeverría and Mercedes Mateo Diaz",
+            "year": 2021,
+            "title": "Nudging Parents to Increase Preschool Attendance in Uruguay",
+            "source": "IZA Discussion Paper No. 14921",
+            "url": "https://docs.iza.org/dp14921.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "keyOutcomes[0]: metric relabeled as quantiles of the attendance distribution (IDB WP 1122, Table 6 quantile regression), not children with moderate baseline absenteeism",
+        "impactSummary and evaluations[0].keyFinding: same correction; added the 0.33 to 0.37 SD remote-province figure from the abstract",
+        "keyReferences[0] IZA DP 14921: author list from the paper cover, adding Marcelo Perez Alfaro; url to the PDF",
+        "evidenceQuality: high to moderate (one RCT; the IDB and IZA papers analyze the same trial)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "venezuela-canaima-educativo",
+      "entry": {
+        "id": "venezuela-canaima-educativo",
+        "entryType": "documented",
+        "name": "Canaima Educational Project",
+        "nameLocal": "Canaima Educativo",
+        "country": "venezuela",
+        "yearStart": 2009,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "teachers"
+        ],
+        "summaryShort": "Venezuela's one laptop per child style program, launched in 2009, which has distributed millions of small laptops known as Canaimitas with free software and curricular content to public school students, later extended to secondary and with tablets to other levels.",
+        "summaryLong": "Canaima Educativo began in 2009 under the government of Hugo Chávez as a program to deliver portable computers loaded with educational content to students and teachers in public and subsidized primary schools, using the Venezuelan Canaima GNU Linux operating system and locally developed digital content. The program started with classroom use in first grade and moved to a model in which children take the Canaimita home, and from 2013 it was extended to secondary education students. Government sources reported about 2.35 million devices delivered in the early 2010s and state investment of around 600 million dollars between 2013 and 2016. A January 2024 government statistical publication, citing the Ministry of Education, reports a cumulative 6,573,192 devices (5,274,613 laptops and 1,298,450 tablets) for students in basic and university education. Deliveries have continued intermittently in subsequent years amid Venezuela's economic crisis.",
+        "objectives": [
+          "Provide universal access to computers and digital educational content in public basic education",
+          "Support the national curriculum with locally produced free software and digital resources",
+          "Promote technological sovereignty through the Canaima GNU Linux platform and local assembly",
+          "Reduce the digital divide for low income students and their families"
+        ],
+        "mechanisms": "The state procures and partially assembles small laptops and tablets that run the Canaima GNU Linux distribution preloaded with curricular content developed by the Ministry of Education. Devices are distributed free of charge through public and subsidized schools, first for in classroom use in early grades and then under home use schemes, with teachers also receiving equipment and some training. Content updates and maintenance run through state technology agencies, and the scheme was later broadened with tablets for secondary and university students.",
+        "coverage": "A cumulative 6,573,192 laptops and tablets for students in basic and university education, as reported by the government in January 2024; government figures also reported about 4.5 million devices by 2014 and roughly 600 million dollars invested between 2013 and 2016.",
+        "evidenceQuality": "none",
+        "impactSummary": "No evaluation study of Canaima Educativo was found. The available literature consists of government reports and small scale descriptive and qualitative academic studies of particular schools or municipalities, which tend to report incomplete pedagogical integration, limited teacher training, maintenance problems and uneven use of the devices, alongside valued access to technology for poor households. Effects on achievement, attendance or digital skills have not been measured.",
+        "keyOutcomes": [],
+        "keyReferences": [
+          {
+            "authors": "UNESCO Policy Monitoring Platform",
+            "year": 2017,
+            "title": "Educational Canaima",
+            "source": "UNESCO",
+            "url": "https://www.unesco.org/creativity/en/policy-monitoring-platform/educational-canaima"
+          },
+          {
+            "authors": "Centro Nacional de Tecnologías de Información (CNTI)",
+            "year": 2011,
+            "title": "Proyecto Canaima: Soporte tecnológico para la educación primaria",
+            "source": "CNTI, Government of Venezuela",
+            "url": "https://cnti.gob.ve/proyecto-canaima-soporte-tecnologico-para-la-educacion-primaria/"
+          },
+          {
+            "authors": "Instituto Nacional de Estadística, República Bolivariana de Venezuela",
+            "year": 2024,
+            "title": "Venezuela en cifras, enero 2024 (Dotación acumulada de equipos programa Canaima, p. 231)",
+            "source": "Hosted by UNESCO SITEAL",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/vec-enero-2024_11-01-12m-vsrm_vsin-general.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            589
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong: the 'more than 6 million by 2017' claim replaced by the dated cumulative count from the January 2024 government statistical publication (6,573,192 devices: 5,274,613 laptops and 1,298,450 tablets, p. 231, source MPPE); added that reference",
+        "coverage: 'more than 6 million between 2009 and 2017' replaced by the January 2024 cumulative count",
+        "keyReferences[1] CNTI: year 2014 to 2011 (page metadata published 25 October 2011)",
+        "evidenceQuality: low to none. The entry has no evaluation studies, and the brief sets none when no evaluation remains; impactSummary now says no evaluation study was found"
+      ],
+      "skipped": [
+        {
+          "field": "summaryLong (UNESCO 2017 figure)",
+          "why": "The audit says the 2017 UNESCO submission reports more than four million laptops. The UNESCO page returned 429 on two tries, so I did not add that figure."
+        },
+        {
+          "field": "evidenceQuality",
+          "why": "The audit keeps low on the basis of small descriptive studies that are not cited in the entry. I set none because no evaluation study is in the entry; the operator may prefer low if those studies are added."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-misiones-educativas",
+      "entry": {
+        "id": "venezuela-misiones-educativas",
+        "entryType": "documented",
+        "name": "Misiones Educativas (Robinson, Ribas, Sucre)",
+        "nameLocal": "Misiones Robinson, Ribas y Sucre",
+        "country": "venezuela",
+        "yearStart": 2003,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access",
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Venezuela's educational missions providing adult literacy (Robinson), secondary completion (Ribas), and higher education access (Sucre).",
+        "summaryLong": "The Bolivarian Educational Missions emerged under President Hugo Chávez in 2003 with Cuban support: Misión Robinson I and II for adult literacy, Misión Ribas for secondary education completion, and Misión Sucre for higher education access. The programs created a parallel educational system outside traditional institutions, with students progressing from Robinson to Ribas to Sucre or the Bolivarian University. In an IVAD opinion poll reported in 2009, 79.3 percent of respondents agreed that the missions had raised the country's educational level. A study of Misión Robinson found at most a small effect on literacy, and a local efficiency study in metropolitan Mérida rated the missions close to inefficient.",
+        "objectives": [
+          "Eliminate adult illiteracy (Robinson)",
+          "Enable adults to complete secondary education (Ribas)",
+          "Democratize access to higher education (Sucre)"
+        ],
+        "mechanisms": "Parallel educational system with Cuban pedagogical support. Scholarships provided to students. Community-based 'university villages' and learning environments established. Competency-based evaluation focused on knowing, doing, being, and coexisting.",
+        "coverage": "Millions of beneficiaries across three programs; 72 university villages constructed",
+        "evidenceQuality": "low",
+        "impactSummary": "An evaluation of Misión Robinson using national survey data and literacy trends found at most a small positive effect on literacy rates, often statistically indistinguishable from zero, which is inconsistent with official claims that illiteracy was eradicated. A local study of 330 participants in metropolitan Mérida rated the three missions almost inefficient to close to inefficient in 2013 to 2015 (efficiency indices of about 0.25 to 0.36). Opinion polls report high public approval, with 79.3 percent agreeing that the missions raised educational levels, but these are perceptions, not measured effects. Critics note the missions created a closed educational circuit and parallel institutionality with ideological orientation.",
+        "keyOutcomes": [
+          {
+            "metric": "Efficiency rating (metropolitan Mérida, 2013 to 2015)",
+            "effect": "Annual intervals of 0.263 to 0.329, 0.291 to 0.355 and 0.254 to 0.324, rated almost inefficient to close to inefficient",
+            "source": "Contreras-Guillén and Hurtado-Briceño 2017"
+          },
+          {
+            "metric": "Adult literacy (Misión Robinson)",
+            "effect": "At most a small positive effect; often statistically indistinguishable from zero",
+            "source": "Ortega and Rodríguez 2008"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Darwin Diskey Contreras-Guillén and Alberto José Hurtado-Briceño",
+            "year": 2017,
+            "title": "Eficiencia de las misiones sociales de educación utilizando lógica difusa",
+            "methodology": "descriptive",
+            "journal": "Panorama Económico 25(1)",
+            "doi": "10.32997/2463-0470-vol.25-num.1-2017-2067",
+            "url": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf",
+            "keyFinding": "A descriptive fuzzy-logic efficiency model, based on a sample of 330 participants in Robinson, Ribas and Sucre in metropolitan Mérida, rated the combined educational missions almost inefficient to close to inefficient in 2013 to 2015, with annual efficiency intervals of 0.263 to 0.329, 0.291 to 0.355 and 0.254 to 0.324."
+          },
+          {
+            "authors": "Daniel Ortega and Francisco Rodríguez",
+            "year": 2008,
+            "title": "Freed from Illiteracy? A Closer Look at Venezuela's Misión Robinson Literacy Campaign",
+            "methodology": "difference-in-differences",
+            "journal": "Economic Development and Cultural Change 57(1): 1-30",
+            "doi": "10.1086/590461",
+            "url": "https://doi.org/10.1086/590461",
+            "keyFinding": "Using official household survey data and controlling for existing trends in literacy by age group over 1975 to 2005, Misión Robinson had at most a small positive effect on literacy rates, and in many specifications its effect is statistically indistinguishable from zero, including in state-level difference-in-differences estimates."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Mabel Mundó",
+            "year": 2009,
+            "title": "Las misiones educativas: ¿política pública para la inclusión o estrategia para el clientelismo político?",
+            "source": "Cuadernos del CENDES 26(71)",
+            "url": "https://ve.scielo.org/scielo.php?pid=S1012-25082009000200003&script=sci_arttext"
+          },
+          {
+            "authors": "Luis Bravo Jáuregui",
+            "year": 2009,
+            "title": "La Proyección Internacional de la Educación Venezolana: Explorando qué se proyecta, a dónde y cómo",
+            "source": "Revista de Pedagogía (reproduces the IVAD survey)",
+            "url": "https://ve.scielo.org/scielo.php?pid=S0798-97922009000100002&script=sci_arttext"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            888,
+            1118
+          ]
+        }
+      },
+      "applied": [
+        "evaluations[0]: 'Various authors 2015' corrected to Contreras-Guillén and Hurtado-Briceño 2017, Panorama Económico 25(1), DOI 10.32997/2463-0470-vol.25-num.1-2017-2067 (abstract read via OpenAlex; Dialnet timed out); keyFinding limited to metropolitan Mérida 2013 to 2015 with the three annual intervals",
+        "keyOutcomes[1]: efficiency '0.25-0.35' replaced by the three annual intervals, labeled as local and combined",
+        "keyOutcomes[0]: the 79.3 percent public opinion figure is a poll, not an evaluation result, so it moved to summaryLong and impactSummary, cited to Bravo Jáuregui 2009, which reproduces the IVAD survey (opened on SciELO)",
+        "evaluations: added Ortega and Rodríguez 2008 (EDCC 57(1), DOI 10.1086/590461), the Misión Robinson literacy study the audit names; abstract read; added its outcome, scoped to Robinson",
+        "keyReferences[0]: author corrected to Mabel Mundó, source Cuadernos del CENDES 26(71), url added (SciELO metadata read)",
+        "evidenceQuality: kept low. The added Robinson study is a trend-break and difference-in-differences analysis of one of the three missions with null-to-small results; the other study is descriptive and local"
       ],
       "skipped": []
     }
