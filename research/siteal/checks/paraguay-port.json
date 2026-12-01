@@ -1,0 +1,285 @@
+[
+  {
+    "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015",
+    "source": "sample",
+    "field": "isActive",
+    "from": false,
+    "to": true,
+    "evidenceUrl": "https://www.contrataciones.gov.py/api/ampliaciones/1f0cf883-0597-6c3c-a3ea-33d011bd1439/files/3afde42c-b00d-4ede-8308-6a904fa58c48/download",
+    "applied": true,
+    "why": "Also in the GPT note and the lead notes. The status source is now the FEEI page, which runs the program to 31/12/28 and reports progress to June 2026."
+  },
+  {
+    "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015",
+    "source": "sample",
+    "field": "implementationStatus",
+    "from": "ended",
+    "to": "national",
+    "evidenceUrl": "https://www.contrataciones.gov.py/api/convocatorias/1f08f381-9070-615c-a92c-c99b41ac2243/files/44b2df63-e340-4e1c-8f9b-6caabf595a33/download",
+    "applied": true
+  },
+  {
+    "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015",
+    "source": "sample",
+    "field": "yearEnd",
+    "from": 2022,
+    "to": null,
+    "evidenceUrl": "https://feei.gov.py/programas-y-proyectos/expansion-de-la-atencion-educativa-oportuna-para-el-desarrollo-integral-de-ninos-desde-la-gestacion-hasta-los-5-anos-a-nivel-nacional-alcance-ampliado/",
+    "applied": true
+  },
+  {
+    "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015",
+    "source": "sample",
+    "field": "nameLocal",
+    "from": "Expansión de la atención educativa oportuna para el desarrollo integral en la Primera Infancia",
+    "to": "Expansión de la atención educativa oportuna para el desarrollo integral de niños y niñas desde la gestación hasta los 5 años a nivel nacional",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10325.pdf",
+    "applied": true,
+    "why": "Title as the program document gives it. The id is unchanged because the slug cap keeps the same prefix."
+  },
+  {
+    "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015",
+    "source": "gpt",
+    "field": "yearUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10325.pdf",
+    "to": "https://feei.gov.py/programas-y-proyectos/expansion-de-la-atencion-educativa-oportuna-para-el-desarrollo-integral-de-ninos-desde-la-gestacion-hasta-los-5-anos-a-nivel-nacional-alcance-ampliado/",
+    "evidenceUrl": "https://feei.gov.py/programas-y-proyectos/expansion-de-la-atencion-educativa-oportuna-para-el-desarrollo-integral-de-ninos-desde-la-gestacion-hasta-los-5-anos-a-nivel-nacional-alcance-ampliado/",
+    "applied": true,
+    "why": "Year from the fund council approval on 24 April 2015 (Resolución 18/2015), which the lead rule for fund projects requires. yearStart stays 2015."
+  },
+  {
+    "id": "paraguay-hambre-cero-en-nuestras-escuelas-2024",
+    "source": "sample",
+    "field": "summaryShort",
+    "from": "Creates a national school feeding fund to give a daily lunch to every student in public and subsidized schools, from early childhood to upper secondary.",
+    "to": "Creates a national school feeding fund that pays for meals for public and subsidized school students at high risk of food insecurity, with upper secondary covered in 22 priority districts.",
+    "evidenceUrl": "https://www.abc.com.py/nacionales/2024/08/13/hambre-cero-aclaran-cuales-instituciones-educativas-seran-beneficiadas/",
+    "applied": true,
+    "why": "Targeting clause checked on the Ley 7264 BACN page (\"alta vulnerabilidad a la inseguridad alimentaria\")."
+  },
+  {
+    "id": "paraguay-capacitacion-para-el-fortalecimiento-de-las-2023",
+    "source": "sample",
+    "field": "yearStart",
+    "from": 2023,
+    "to": 2022,
+    "evidenceUrl": "https://www.ip.gov.py/ip/?p=442868",
+    "applied": true,
+    "why": "Fund council approval on 29 December 2022 (FEEI page; reported 30 December 2022). The id becomes paraguay-capacitacion-para-el-fortalecimiento-de-las-2022."
+  },
+  {
+    "id": "paraguay-capacitacion-para-el-fortalecimiento-de-las-2023",
+    "source": "gpt",
+    "field": "summaryShort",
+    "from": "Trains about 43,500 public school teachers at every level in teaching skills over four years, funded by the education excellence fund.",
+    "to": "Trains about 43,500 public school teachers at every level in teaching skills, funded by the education excellence fund.",
+    "evidenceUrl": "https://feei.gov.py/programas-y-proyectos/formacion-docente-2023-2026/",
+    "applied": true,
+    "why": "FEEI now runs the project to 30 June 2028, so \"over four years\" no longer holds. The status source is now the FEEI page (progress to September 2026)."
+  },
+  {
+    "id": "paraguay-ley-que-incorpora-la-educacion-cooperativa-a-la-2022",
+    "source": "sample",
+    "field": "isActive",
+    "from": true,
+    "to": null,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/10976/ley-n-6999-incorpora-la-educaci-n-cooperativa-a-la-malla-curricular-de-la-educaci-n-p-blica-y-privada-desde-el-primer-grado-de-la-educaci-n-escolar-b-sica-hasta-el-tercer-curso-de-la-educaci-n-media",
+    "applied": true,
+    "why": "No 2024-2026 instrument or consolidated text was found, so the row moves to held without statusUrl, as the lead note requires."
+  },
+  {
+    "id": "paraguay-mejoramiento-de-las-condiciones-de-aprendizaje-2015",
+    "source": "gpt",
+    "field": "yearEnd",
+    "from": 2019,
+    "to": 2026,
+    "evidenceUrl": "https://feei.gov.py/programas-y-proyectos/mejoramiento-de-las-condiciones-de-aprendizaje-y-la-gestion-educativa-mediante-la-incorporacion-de-tic-en-instituciones-educativas-y-unidades-de-gestion-en-paraguay/",
+    "applied": true,
+    "why": "FEEI: \"Este programa finalizó el primer semestre del 2026\". Name drops \"(2015-2019)\". The year and status source is now the FEEI page (approved 25 August 2015)."
+  },
+  {
+    "id": "paraguay-ley-de-alimentacion-escolar-y-control-sanitario-2014",
+    "source": "lead-rule",
+    "field": "yearStart",
+    "from": 2014,
+    "to": 2015,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/4636/ley-n-5210-de-alimentacion-escolar-y-control-sanitario-br",
+    "applied": false,
+    "why": "Kept 2014. The BACN page shows promulgation 20-06-2015, but the same page records final passage by the Chamber of Deputies on 4 June 2014. FAOLEX (UNEP LEAP) dates the text 20 June 2014, and Decreto 2366 of 7 October 2014 already regulates Ley 5210/14. A law cannot be regulated before it is promulgated, so the BACN year looks like a typo. yearUrl is now the FAOLEX record. The MEF PDF in the GPT note returned HTTP 523."
+  },
+  {
+    "id": "paraguay-ley-que-establece-la-gratuidad-de-la-educacion-2010",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/589/ley-n-4088-establece-la-gratuidad-de-la-educacion-inicial-y-de-la-educacion-media",
+    "to": null,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/589/ley-n-4088-establece-la-gratuidad-de-la-educacion-inicial-y-de-la-educacion-media",
+    "applied": true,
+    "why": "Held. The only status source was the original text. Education Ministry Resolución 285/2024 (2024 transfers under the law) shows up in searches, but its only copies (educaciontransparente.org.py, which does not resolve, and Scribd) did not load."
+  },
+  {
+    "id": "paraguay-ley-de-educacion-inclusiva-2013",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/2698/ley-n-5136-educacion-inclusiva",
+    "to": "https://www.unicef.org/paraguay/media/11426/file/Fasciculo%203%20Ajustes%20razonables%20Resol%20376.pdf.pdf",
+    "evidenceUrl": "https://www.unicef.org/paraguay/media/11426/file/Fasciculo%203%20Ajustes%20razonables%20Resol%20376.pdf.pdf",
+    "applied": true,
+    "why": "Education Ministry Resolución 376/2025 applies Ley 5136/13."
+  },
+  {
+    "id": "paraguay-ley-que-establece-el-boleto-estudiantil-2006",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/1881/ley-n-2507-establece-el-boleto-estudiantil",
+    "to": "https://www.abc.com.py/economia/2024/02/22/boleto-estudiantil-por-que-los-estudiantes-no-acceden-al-medio-pasaje/",
+    "evidenceUrl": "https://www.abc.com.py/economia/2024/02/22/boleto-estudiantil-por-que-los-estudiantes-no-acceden-al-medio-pasaje/",
+    "applied": true,
+    "why": "A February 2024 news report that cites the law as in force. No official 2024-2026 instrument was found, so this is the weakest status source in the table."
+  },
+  {
+    "id": "paraguay-ley-que-regula-las-becas-otorgadas-y-o-2013",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/955/ley-n-4842-regula-las-becas-otorgadas-yo-administradas-por-el-estado-modifica-la-estructura-y-funciones-del-nuevo-consejo-nacional-de-becas-y-deroga-la-ley-n-139799-que-crea-el-consejo-nacional-de-becas",
+    "to": "https://www.mef.gov.py/sites/default/files/2026-09/Proyecto_PGN_2027.pdf",
+    "evidenceUrl": "https://www.mef.gov.py/sites/default/files/2026-09/Proyecto_PGN_2027.pdf",
+    "applied": true,
+    "why": "Article 65 of the 2027 budget bill (September 2026) assigns state scholarships to the National Scholarship Council under Ley 4842/2013. It is an operative article, not a legal-basis list."
+  },
+  {
+    "id": "paraguay-ley-contra-el-acoso-escolar-en-instituciones-2012",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/3112/ley-n-4633-contra-el-acoso-escolar-en-instituciones-educativas-publicas-privadas-o-privadas-subvencionadas",
+    "to": null,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/3112/ley-n-4633-contra-el-acoso-escolar-en-instituciones-educativas-publicas-privadas-o-privadas-subvencionadas",
+    "applied": true,
+    "why": "Held under the law-status rule. The original text was the only status source, and no 2024-2026 instrument was found."
+  },
+  {
+    "id": "paraguay-ley-que-crea-la-direccion-general-de-educacion-2007",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/3278/ley-n-3231-crea-la-direccion-general-de-educacion-escolar-indigena",
+    "to": null,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/3278/ley-n-3231-crea-la-direccion-general-de-educacion-escolar-indigena",
+    "applied": true,
+    "why": "Held under the law-status rule. The original text was the only status source, and no 2024-2026 instrument was found."
+  },
+  {
+    "id": "paraguay-estatuto-del-educador-2001",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/769/ley-n-1725-establece-el-estatutodeleducador",
+    "to": null,
+    "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/769/ley-n-1725-establece-el-estatutodeleducador",
+    "applied": true,
+    "why": "Held under the law-status rule. The BACN page holds the 2001 text and its 2003 and 2013 amendments, and no 2024-2026 instrument was found."
+  },
+  {
+    "id": "paraguay-ley-general-de-educacion-1998",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/3766/ley-n-1264-general-de-educacion",
+    "to": "https://www.contrataciones.gov.py/api/ampliaciones/1f0cf883-0597-6c3c-a3ea-33d011bd1439/files/3afde42c-b00d-4ede-8308-6a904fa58c48/download",
+    "evidenceUrl": "https://www.contrataciones.gov.py/api/ampliaciones/1f0cf883-0597-6c3c-a3ea-33d011bd1439/files/3afde42c-b00d-4ede-8308-6a904fa58c48/download",
+    "applied": true,
+    "why": "A December 2025 Education Ministry projects unit resolution cites the law as the basis of the ministry's authority. The 2025 budget bill names it only in its \"base legal de creación\" list, which does not count."
+  },
+  {
+    "id": "paraguay-ley-que-establece-la-carta-organica-del-2017",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/5260/ley-n-5749-establece-la-carta-organica-del-ministerio-de-educacion-y-ciencias",
+    "to": "https://www.contrataciones.gov.py/api/ampliaciones/1f0cf883-0597-6c3c-a3ea-33d011bd1439/files/3afde42c-b00d-4ede-8308-6a904fa58c48/download",
+    "evidenceUrl": "https://www.contrataciones.gov.py/api/ampliaciones/1f0cf883-0597-6c3c-a3ea-33d011bd1439/files/3afde42c-b00d-4ede-8308-6a904fa58c48/download",
+    "applied": true,
+    "why": "Same December 2025 resolution, which quotes articles 3 and 17."
+  },
+  {
+    "id": "paraguay-ley-de-educacion-superior-2013",
+    "source": "full",
+    "field": "statusUrl",
+    "from": "https://www.bacn.gov.py/leyes-paraguayas/4401/ley-n-4995-de-educacion-superior",
+    "to": "https://contrataciones.gov.py/api/convocatorias/1f039dde-fa27-6756-b112-e7bceecccaf4/files/9a0a9831-aa80-413f-b7f6-66c5e40a5642/download",
+    "evidenceUrl": "https://contrataciones.gov.py/api/convocatorias/1f039dde-fa27-6756-b112-e7bceecccaf4/files/9a0a9831-aa80-413f-b7f6-66c5e40a5642/download",
+    "applied": true,
+    "why": "CONES Resolución Interna Particular 47/2025 (22 May 2025) cites Ley 4995/2013 and its amendment Ley 7301."
+  },
+  {
+    "id": "paraguay-incorporacion-de-tic-en-el-sistema-educativo-2013",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/proyecto_de_tic.pdf",
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/-_nextcloud.pdf",
+    "applied": true,
+    "why": "Held. Its end date came from the planned term, and no closure source was found. The 2024 extension that SITEAL attaches (read by OCR) belongs to the 2015 FEEI program."
+  },
+  {
+    "id": "paraguay-programa-de-educacion-basica-bilingue-y-media-2000",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": [
+      "prevé su finalización hasta el primer semestre de 2012"
+    ],
+    "to": [
+      "Evaluación Final del Programa PRODEPA",
+      "implementado entre los años 2001 y 2012"
+    ],
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf",
+    "applied": true,
+    "why": "The planned-term string is replaced by the final evaluation's closure statement. It stays ended 2012. The 2015 ICT program document says the program was handed to the Education Ministry in November 2013, which the note records."
+  },
+  {
+    "id": "paraguay-plan-nacional-de-desarrollo-integral-de-la-2011",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.unicef.org/paraguay/media/1751/file/plan-nacional-primera-infancia.pdf",
+    "to": "https://www.unevaluation.org/member_publications/evaluacion-conjunta-final-estrategica-del-plan-nacional-de-desarrollo-integral",
+    "evidenceUrl": "https://www.unevaluation.org/member_publications/evaluacion-conjunta-final-estrategica-del-plan-nacional-de-desarrollo-integral",
+    "applied": true,
+    "why": "Plan-status rule: the status source is now the 2020 joint final evaluation, not the plan's own text."
+  },
+  {
+    "id": "paraguay-namyendy-tata-politica-publica-de-educacion-de-2011",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/800.pdf",
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/800.pdf",
+    "applied": false,
+    "why": "Kept ended in 2024 under the planned-terms rule, because the policy's own title states 2011-2024. No successor or extension was found. The plan-status rule would hold it, so the two rules conflict for titled plans. The lead should settle this."
+  },
+  {
+    "id": "paraguay-plan-nacional-de-lectura-2010-2015-2010",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10331.pdf",
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10331.pdf",
+    "applied": false,
+    "why": "Same as Ñamyendy tata. The title states 2010-2015, so it stays ended in 2015 under the planned-terms rule. No successor plan was found."
+  },
+  {
+    "id": "paraguay-programa-de-capacitacion-de-los-educadores-para-2014",
+    "source": "full",
+    "field": "held",
+    "from": "held (paraguay-programa-de-capacitacion-de-los-educadores-para-2017, missing yearUrl and statusUrl)",
+    "to": "published, yearStart 2014, yearEnd 2023, ended",
+    "evidenceUrl": "https://feei.gov.py/programas-y-proyectos/capacitacion-de-los-educadores-para-el-mejoramiento-de-los-aprendizajes-de-ninos-ninas-jovenes-y-adultos-a-nivel-nacional/",
+    "applied": true,
+    "why": "The FEEI page gives approval by Resolución 14 of 30 December 2014, a term to 31/12/23 and a 2023 final closing report."
+  },
+  {
+    "id": "paraguay-programa-nacional-de-becas-de-postgrado-en-el-2015",
+    "source": "gpt",
+    "field": "instrument.reference",
+    "from": "Decreto 3726/2015; IDB loans 3491/OC-PR and 4895/OC-PR; Ley 7025/2022",
+    "to": "Resolución 19 (approval) per the BECAL legal page",
+    "evidenceUrl": "https://migracion.becal.gov.py/v2/informacion-legal/",
+    "applied": false,
+    "why": "The BECAL legal page returns a script shell with no text (both checked strings failed), so the resolution cannot be confirmed. The reference stays unchanged."
+  }
+]
