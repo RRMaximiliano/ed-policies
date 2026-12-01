@@ -1,6 +1,6 @@
 'use client';
 
-import { COUNTRY_LABELS, Policy } from '@/types/policy';
+import { COUNTRY_LABELS, PolicyIndexEntry } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace, formatYears } from '@/lib/format';
@@ -11,8 +11,8 @@ export function PolicyCardsView({
   policies,
   onPolicyClick,
 }: {
-  policies: Policy[];
-  onPolicyClick: (policy: Policy) => void;
+  policies: PolicyIndexEntry[];
+  onPolicyClick: (policy: PolicyIndexEntry) => void;
 }) {
   return (
     <ul className="grid gap-x-8 gap-y-10 pt-8 sm:grid-cols-2 lg:grid-cols-3">

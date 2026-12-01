@@ -1,11 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { Policy } from '@/types/policy';
+import { PolicyIndexEntry } from '@/types/policy';
 import { X } from 'lucide-react';
 
 interface CompareTrayProps {
-  policies: Policy[];
+  policies: PolicyIndexEntry[];
   limit?: number;
   onRemove: (policyId: string) => void;
   onClear: () => void;

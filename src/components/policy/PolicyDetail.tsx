@@ -1,14 +1,17 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Policy } from '@/types/policy';
+import { Policy, PolicyIndexEntry } from '@/types/policy';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
+import { PolicyName } from '@/components/policy/PolicyName';
+import { fetchPolicyRecord, loadedPolicyRecord } from '@/lib/data';
 import { ArrowRight } from 'lucide-react';
 
 interface PolicyDetailProps {
-  policy: Policy | null;
+  policy: PolicyIndexEntry | null;
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }
@@ -22,7 +25,8 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
         <DialogTitle className="sr-only">{policy.name}</DialogTitle>
         <ScrollArea className="max-h-[90vh] overflow-x-hidden">
           <div className="px-6 pb-10 pt-8 md:px-10">
-            <PolicyRecord policy={policy} headingLevel="h2" />
+            {/* Content mounts on each open, so a failed load retries on the next one. */}
+            <LoadedRecord key={policy.id} entry={policy} />
           </div>
           <div className="border-t border-border px-6 py-4 md:px-10">
             <Link
@@ -36,5 +40,46 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
         </ScrollArea>
       </DialogContent>
     </Dialog>
+  );
+}
+
+// The home page carries only the index; the full record loads from
+// /data/policies/<id>.json when the dialog opens.
+function LoadedRecord({ entry }: { entry: PolicyIndexEntry }) {
+  const [record, setRecord] = useState<Policy | 'failed' | undefined>(() =>
+    loadedPolicyRecord(entry.id)
+  );
+
+  useEffect(() => {
+    if (record) return;
+    let cancelled = false;
+    fetchPolicyRecord(entry.id).then(
+      (policy) => {
+        if (!cancelled) setRecord(policy);
+      },
+      () => {
+        if (!cancelled) setRecord('failed');
+      }
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [entry.id, record]);
+
+  if (record && record !== 'failed') {
+    return <PolicyRecord policy={record} headingLevel="h2" />;
+  }
+
+  return (
+    <div aria-busy={!record}>
+      <h2 className="mt-4 pr-8 text-[2rem] leading-[1.05] tracking-[-0.02em] text-foreground [overflow-wrap:break-word] md:text-[2.5rem]">
+        <PolicyName name={entry.name} />
+      </h2>
+      <p className="meta mt-4 text-muted-foreground" role="status">
+        {record === 'failed'
+          ? 'The record did not load. Open the policy page instead.'
+          : 'Loading the record'}
+      </p>
+    </div>
   );
 }
