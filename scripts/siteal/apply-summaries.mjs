@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Applies summary-pass corrections to a country's authoring table.
 //
-//   node scripts/siteal/apply-summaries.mjs --country peru [--dry-run]
+//   node scripts/siteal/apply-summaries.mjs --country peru [--pass peru-extra] [--dry-run]
 //
 // Reads research/siteal/summary-pass/<country>.json. For each result whose verdict is
 // OVERSTATES, UNDERSTATES or WRONG and that carries a proposedSummary, it finds the
@@ -60,7 +60,9 @@ async function main(argv) {
     console.error('usage: apply-summaries.mjs --country <slug> [--dry-run]');
     process.exit(2);
   }
-  const pass = JSON.parse(await readFile(path.join(ROOT, 'research/siteal/summary-pass', `${country}.json`), 'utf8'));
+  const passAt = argv.indexOf('--pass');
+  const passName = passAt >= 0 ? argv[passAt + 1] : country;
+  const pass = JSON.parse(await readFile(path.join(ROOT, 'research/siteal/summary-pass', `${passName}.json`), 'utf8'));
   const corrections = pass.results.filter((r) => FIX.has(r.verdict) && r.proposedSummary && r.current);
   const file = path.join(ROOT, 'research/siteal/authoring', `${country}.mjs`);
   const { source, report } = applyToSource(await readFile(file, 'utf8'), corrections);
