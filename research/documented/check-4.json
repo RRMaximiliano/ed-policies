@@ -88,8 +88,23 @@
     {
       "id": "nicaragua-red-proteccion-social",
       "record": {
-        "verdict": "OK",
-        "problems": []
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[1].effect",
+            "current": "Boys in early-treatment communities completed about half a grade more schooling, with significantly higher achievement test scores and earnings as young adults",
+            "correct": "In the March 2017 draft, boys aged 9–12 at baseline in early-treatment communities completed about 0.3 additional grades after ten years relative to late-treatment communities. Achievement and earnings also increased.",
+            "evidenceUrl": "https://ibs.colorado.edu/barham/PAPERS/BMM_2017_NicCCT_boys.pdf",
+            "note": "Section V.2.1 reports the randomized early-versus-late contrast. The working paper also reports separate nonrandom estimates using nearby comparisons."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The randomized IFPRI evaluation found large positive double-difference effects on school enrollment, attendance, and grade advancement, with the biggest gains among the extremely poor, plus reductions in child labor and improvements in child nutrition. Ten-year follow-up studies exploiting the randomized phase-in found persistent gains of roughly half a grade of completed schooling and significant learning and earnings gains for young men exposed at primary school age, demonstrating that CCT effects can outlast the program itself.",
+            "correct": "Describe the persistent increase in grades attained and subsequent learning and earnings findings, specifying the age cohort and randomized timing contrast.",
+            "evidenceUrl": "https://ibs.colorado.edu/barham/PAPERS/BMM_2017_NicCCT_boys.pdf",
+            "note": "The March 2017 draft reports about 0.3 grades rather than half a grade for this contrast."
+          }
+        ]
       },
       "studies": [
         {
@@ -174,7 +189,7 @@
             "journal": "World Bank Working Paper Series on Impact Evaluation of Education Reforms, No. 1"
           },
           "evidenceUrl": "https://documents.worldbank.org/curated/en/427001468743117176/pdf/multi0page.pdf#page=32",
-          "note": "World Bank bibliographies confirm Paper No. 1, year and the extended author list. The supplied full-report URL could not be confirmed, so the exact wording of its finding remains unverified. The Bank’s later overview confirms that the report documented early implementation."
+          "note": "World Bank bibliographies confirm Paper No. 1, year and the extended author list, also credited collectively as the Nicaragua Reform Evaluation Team. The supplied full-report URL could not be confirmed, so the exact wording of its finding remains unverified. The Bank’s later overview confirms that the report documented early implementation."
         },
         {
           "index": 0,
@@ -248,7 +263,7 @@
             "title": "The Nicaraguan Literacy Crusade: How Lasting Were Its Benefits?",
             "doi": "10.1080/096145249100077481",
             "methodology": "descriptive",
-            "keyFinding": "The 1980 campaign follow-up found little sustained literacy among women with no formal schooling. This follow-up provides historical evidence about the 1980 crusade."
+            "keyFinding": "The retrospective follow-up found substantial literacy loss among women who completed the 1980 campaign. Many of those who retained literacy also had prior formal schooling."
           },
           "evidenceUrl": "https://developmentinpractice.org/abstracts/vol04/v4n1a04.htm",
           "note": "The article reports a retrospective study of women from the 1980 crusade. It predates the policy being rated. Keep it only as historical context."
@@ -444,8 +459,16 @@
     {
       "id": "paraguay-escuela-viva",
       "record": {
-        "verdict": "OK",
-        "problems": []
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Escuela Viva Hekokatuva began in 2001 as the Programa de Fortalecimiento de la Reforma Educativa en la Educacion Escolar Basica, financed by the Inter-American Development Bank. Its first phase (2001-2007) worked with about 1,000 of the most vulnerable basic education schools, focusing on rural areas, urban-fringe neighborhoods and indigenous communities, and was followed by Escuela Viva II (approved 2008, executed mainly 2011-2018) with a 45 million dollar IDB loan that expanded coverage to roughly 3,000 mostly rural schools. The program combined in-service teacher training and pedagogical support circuits, parent and community participation in school management, provision of learning materials, and small infrastructure investments, with a specific line of work for indigenous schools.",
+            "correct": "Distinguish the 2007 approval of the second-phase loan from the 2011–2018 implementation period.",
+            "evidenceUrl": "https://www.iadb.org/en/project/PR-L1017",
+            "note": "IDB records approval on 11 July 2007. The first phase began operating in 2001."
+          }
+        ]
       },
       "studies": [
         {
@@ -487,11 +510,11 @@
         "verdict": "FIX",
         "problems": [
           {
-            "field": "keyOutcomes[0].effect",
-            "current": "+5-8 percentage points, especially for boys and older children",
-            "correct": "Attendance rose by about 5–8 percentage points in the evaluated pilot, depending on the estimation method.",
-            "evidenceUrl": "https://repositorio.cepal.org/bitstream/handle/11362/39101/S1600098_en.pdf?sequence=4#page=75",
-            "note": "The range is traceable to the pilot evaluation via ECLAC. A separate table is needed for the sex-by-age claim."
+            "field": "keyOutcomes[2].effect",
+            "current": "No significant reduction (program limitation)",
+            "correct": "No significant general reduction. The nonrandom pilot analysis detected a reduction for children aged 4–9.",
+            "evidenceUrl": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
+            "note": "Section 3.3 supports the overall and subgroup distinction. It also confirms the attendance range and separately larger effects among boys and older children."
           }
         ]
       },
@@ -500,14 +523,15 @@
           "index": 0,
           "kind": "evaluation",
           "title": "Achievements and Shortfalls of Conditional Cash Transfers: Impact Evaluation of Paraguay's Tekoporã Programme",
-          "verdict": "CITATION_FIX",
+          "verdict": "FINDING_FIX",
           "corrected": {
             "authors": "Fábio Veras Soares, Rafael Perez Ribas and Guilherme Issamu Hirata",
             "journal": "International Poverty Centre Evaluation Note No. 3",
-            "url": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download"
+            "url": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
+            "keyFinding": "The pilot comparison found gains in school attendance and per-capita consumption and little improvement in immunization. Child labor fell in the youngest subgroup, with no general reduction."
           },
           "evidenceUrl": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
-          "note": "The authors’ ex-post comparison reports gains in attendance and per-capita consumption and little success in reducing child labor or improving immunizations. Identification is nonrandom and sensitive to comparison selection."
+          "note": "The nonrandom pilot comparison reports positive effects on attendance and per-capita consumption. Section 3.3 finds a child labor reduction only for ages 4–9, with no broad reduction. School estimates use matching because a baseline was unavailable."
         },
         {
           "index": 0,
@@ -553,7 +577,7 @@
             "url": "https://busquedas.elperuano.pe/dispositivo/NL/1865282-1"
           },
           "evidenceUrl": "https://busquedas.elperuano.pe/dispositivo/NL/1865282-1",
-          "note": "The repository handle could not be confirmed. The gazette provides the official launch resolution and exact date."
+          "note": "MINEDU materials refer to the handle as a collection for parents. The gazette provides the official launch resolution and exact date."
         },
         {
           "index": 1,
@@ -628,7 +652,7 @@
           "title": "Aspirations and Academic Achievement: The Spillover Effects of Beca 18",
           "verdict": "NOT_FOUND",
           "evidenceUrl": "https://www.younglives.org.uk/publications/psychosocial-competencies-and-risky-behaviours-peru-0",
-          "note": "Exact-title and author/topic searches across BSE, Young Lives and the open web found no Beca 18 spillover study by Sánchez and Favara. Their related Peru study concerns aspirations and risky behavior rather than Beca 18."
+          "note": "Exact-title and author/topic searches across BSE, Young Lives and the open web found no Beca 18 spillover study by Sánchez and Favara. Their related Peru study concerns aspirations and risky behavior. An actual study of admission spillovers concerns COAR, a different program: https://scioteca.caf.com/handle/123456789/1708."
         },
         {
           "index": 0,
@@ -693,7 +717,7 @@
             "methodology": "instrumental-variables"
           },
           "evidenceUrl": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11790",
-          "note": "The ministry’s abstract confirms immediate enrollment and the career and wage estimates, including the 2015 subgroup. It describes the estimator as instrumental variables with fixed effects, using variation in admissions cutoffs."
+          "note": "The ministry’s indexed abstract confirms immediate enrollment and the career and wage estimates on 2015–2017 applicants, including the 2015 subgroup. The repository blocked direct full-text access during the audit. It describes the estimator as instrumental variables with fixed effects, using variation in admissions cutoffs."
         },
         {
           "index": 0,
@@ -931,11 +955,15 @@
         "verdict": "FIX",
         "problems": [
           {
-            "field": "keyOutcomes[0].source",
-            "current": "Gajate-Garrido & Ahuja 2015",
-            "correct": "Lavado and Barrón (2019), phase 1",
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Short-term cognition",
+              "effect": "Positive during school hours",
+              "source": "Gajate-Garrido & Ahuja 2015"
+            },
+            "correct": "The immediate comparison in 226 primary schools found no statistically significant average effect in the full sample. It reported short-term memory gains among girls and cognitive test gains among children who had not eaten breakfast at home. Source: Lavado and Barrón (2019), phase 1.",
             "evidenceUrl": "https://evidencia.midis.gob.pe/wp-content/uploads/2020/02/INFORME-DE-EVALUACION-EI-QALI-WARMA.pdf",
-            "note": "The official study supports immediate attention and short-term memory effects from the school breakfast."
+            "note": "The catalog omits the full-sample null and the restrictions on the subgroup findings."
           },
           {
             "field": "keyOutcomes[1]",
@@ -944,9 +972,9 @@
               "effect": "Limited long-term effects",
               "source": "Bos et al. 2022"
             },
-            "correct": "Remove the generic test-score outcome until an identifiable achievement study is cited.",
-            "evidenceUrl": "https://evidencia.midis.gob.pe/wp-content/uploads/2020/02/INFORME-DE-EVALUACION-EI-QALI-WARMA.pdf",
-            "note": "The MIDIS evaluation assesses cognitive performance and other outcomes. The Bos et al. 2022 attribution did not lead to a primary test-score evaluation."
+            "correct": "Remove the generic long-term claim or replace it with the specified grades, outcomes and design of Ayala Beas (2022).",
+            "evidenceUrl": "https://comunicacionunap.com/index.php/rev/article/view/669",
+            "note": "The Bos et al. attribution could not be traced to a Qali Warma primary test-score evaluation. Ayala Beas analyzes national assessment scores with a district panel."
           },
           {
             "field": "keyOutcomes[2]",
@@ -1096,8 +1124,7 @@
       ],
       "evidence": {
         "current": "moderate",
-        "proposed": "emerging",
-        "reason": "The catalog cites one quasi-experimental achievement study and one descriptive review. The contribution guide’s moderate threshold requires additional rigorous evidence. ECLAC traces launch to 2007 at https://repositorio.cepal.org/handle/11362/6191. Ceibal’s national services continue in 2026 at https://equipo.edux.ceibal.edu.uy/."
+        "reason": "Moderate is defensible after adding the separate quasi-experimental analyses by Ferrando et al. (https://www.colibri.udelar.edu.uy/items/3a5e338d-815f-4d9c-97d4-1126b6ed6cd3/full) and Yanguas (https://doi.org/10.1016/j.econedurev.2020.101984). The achievement results vary by sample and design, and the cited working paper alone is insufficient. ECLAC traces launch to 2007 at https://repositorio.cepal.org/handle/11362/6191. Ceibal’s national services continue in 2026 at https://equipo.edux.ceibal.edu.uy/."
       }
     },
     {
@@ -1109,7 +1136,7 @@
             "field": "yearEnd",
             "current": 2018,
             "correct": 2019,
-            "evidenceUrl": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5551581",
+            "evidenceUrl": "https://sidof.segob.gob.mx/notas/docFuente/5561693",
             "note": "Use 2019 for formal replacement of the program name. The original operating rules expired at the end of 2018, with a transition under the PROSPERA name in early 2019."
           },
           {
@@ -1160,7 +1187,7 @@
             "keyFinding": "The review documents generally positive schooling effects and discusses the limits of the evidence on outcomes after childhood. Use the original studies to report long-run effect sizes and labor-market subgroups."
           },
           "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/jel.20151233",
-          "note": "This Journal of Economic Literature paper reviews multiple studies. The entry attributes a result to the survey authors that is quantified in a separate Parker and Vogl paper."
+          "note": "This Journal of Economic Literature paper is a literature review. Move it to key references and cite study-level results separately. The catalog’s quantitative result comes from a separate Parker and Vogl paper."
         },
         {
           "index": 0,
@@ -1173,14 +1200,22 @@
       ],
       "evidence": {
         "current": "high",
-        "reason": "Multiple rigorous analyses support high evidence on schooling. The literature survey is background and the outcome estimates need their original sources. Levy documents the 1997 launch. The 2018 rules expired at year end and the official fiscal-2019 transition rules at https://dof.gob.mx/nota_detalle_popup.php?codigo=5551581 document the move to Becas para el Bienestar Benito Juárez."
+        "reason": "Multiple rigorous analyses support high evidence on schooling. The literature survey is background and the outcome estimates need their original sources. Levy documents the 1997 launch. The 2018 rules expired at year end and the decree of 31 May 2019 abrogated the existing coordinating body and created the successor at https://sidof.segob.gob.mx/notas/docFuente/5561693. Fiscal-2019 transition rules are at https://dof.gob.mx/nota_detalle_popup.php?codigo=5551581."
       }
     },
     {
       "id": "uruguay-escuelas-tiempo-completo",
       "record": {
-        "verdict": "OK",
-        "problems": []
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "impactSummary",
+            "current": "A World Bank propensity score matching evaluation found that students in very disadvantaged full-time schools improved test scores by about 0.07 standard deviations per year of participation in mathematics and 0.04 in language relative to comparable half-day schools. The evidence base is credible but rests mainly on non-experimental matching designs, and effects appear concentrated among the most disadvantaged schools.",
+            "correct": "Keep the 2007 matched estimates and add the 2017 ANEP longitudinal comparison. The latter finds greater progress in mathematics and no detectable average reading difference over primary school.",
+            "evidenceUrl": "https://observatorio.anep.edu.uy/sites/default/files/arch/Evaluaci%C3%B3n_de_impacto_Escuelas_de_Tiempo_Completo_2013-2016_resumen_ejecutivo.pdf",
+            "note": "The additional study covers Uruguay. Remove the 2018 Mexico study from this record."
+          }
+        ]
       },
       "studies": [
         {
@@ -1217,8 +1252,7 @@
       ],
       "evidence": {
         "current": "moderate",
-        "proposed": "emerging",
-        "reason": "The cited Uruguay evidence contains one nonexperimental matching study. The 2018 evaluation addresses Mexico and cannot support the Uruguay rating. The early 1990s origin is consistent with Uruguay’s rollout history. ANEP reports further primary-school conversions in 2026 at https://anep.edu.uy/especialistas-vislumbraron-oportunidades-instancias-descenso-la-matricula-en-primaria."
+        "reason": "A moderate rating is defensible after citing both the 2007 matching paper and the 2017 ANEP evaluation with different estimates for reading and mathematics. The catalog’s current Uruguay citation alone is insufficient. Uruguay’s MIDES documents the rollout from 1992 at https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/743.pdf. ANEP reports further primary-school conversions in 2026 at https://anep.edu.uy/especialistas-vislumbraron-oportunidades-instancias-descenso-la-matricula-en-primaria."
       }
     },
     {
@@ -1254,10 +1288,12 @@
           "title": "Programa de Maestros Comunitarios, monitoreo y evaluacion",
           "verdict": "CITATION_FIX",
           "corrected": {
+            "year": 2014,
+            "title": "Evaluación del Programa Maestros Comunitarios 2014",
             "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf"
           },
           "evidenceUrl": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf",
-          "note": "The monitoring site link did not resolve. The ministry’s downloadable report documents DINEM monitoring and earlier evaluation."
+          "note": "The monitoring site link did not resolve. The ministry’s downloadable 2014 evaluation documents DINEM monitoring and earlier evaluation."
         }
       ],
       "evidence": {
@@ -1334,14 +1370,78 @@
           "index": 1,
           "kind": "reference",
           "title": "Proyecto Canaima: Soporte tecnológico para la educación primaria",
-          "verdict": "VERIFIED",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2011
+          },
           "evidenceUrl": "https://cnti.gob.ve/proyecto-canaima-soporte-tecnologico-para-la-educacion-primaria/",
-          "note": "The CNTI page with the matching title exists. It supports the program description. The cited 2014 date needs confirmation against the page metadata."
+          "note": "CNTI’s byline date and publication metadata agree on 25 October 2011. The piece is about primary school devices and related teacher training."
         }
       ],
       "evidence": {
         "current": "low",
         "reason": "Documentary program and small descriptive studies support a low evidence rating. Current listings establish program continuity more clearly than scale. The 2009 enabling resolution is archived at https://siteal.iiep.unesco.org/bdnp/589/proyecto-canaima-educativo-elaboracion-contenidos-educativos-digitalizados. UNESCO SITEAL still includes the project among nationwide technology initiatives at https://siteal.iiep.unesco.org/pais/educacion-pdf/venezuela#page=8. Recent domestic school-delivery volumes were not independently verified."
+      }
+    },
+    {
+      "id": "venezuela-misiones-educativas",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].source",
+            "current": "IVAD Survey",
+            "correct": "IVAD survey as reproduced in Luis Bravo Jáuregui (2009), Revista de Pedagogía",
+            "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S0798-97922009000100002&script=sci_arttext",
+            "note": "The source records opinions of respondents. Its text above the quoted figures does not establish the sample size or causal effect."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Efficiency rating",
+              "effect": "0.25-0.35 (close to inefficient)",
+              "source": "Dialnet 2015"
+            },
+            "correct": "The model’s annual efficiency intervals in metropolitan Mérida were 0.263–0.329 (2013), 0.291–0.355 (2014), and 0.254–0.324 (2015). Source: Contreras-Guillén and Hurtado-Briceño (2017), Table 4.",
+            "evidenceUrl": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf#page=21",
+            "note": "These are local, combined annual indices rather than separate estimates for each mission nationwide."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Eficiencia de las Misiones Sociales de Venezuela",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Darwin Diskey Contreras-Guillén and Alberto José Hurtado-Briceño",
+            "year": 2017,
+            "title": "Eficiencia de las misiones sociales de educación utilizando lógica difusa",
+            "journal": "Panorama Económico",
+            "url": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf",
+            "keyFinding": "A descriptive fuzzy-logic model classified the combined educational missions in metropolitan Mérida as almost inefficient to close to inefficient during 2013–2015."
+          },
+          "evidenceUrl": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf",
+          "note": "The publication date is 2017. The measured period is 2013–2015 in metropolitan Mérida. The indices summarize performance under a fuzzy-logic model and should not be generalized nationally."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Las misiones educativas: ¿política pública para la inclusión o estrategia para el clientelismo político?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Mabel Mundó",
+            "journal": "Cuadernos del CENDES",
+            "url": "https://ve.scielo.org/scielo.php?pid=S1012-25082009000200003&script=sci_arttext"
+          },
+          "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1012-25082009000200003&script=sci_arttext",
+          "note": "The exact-title article is by Mabel Mundó. The cited names belong to a different 2008 study, Las misiones sociales en Venezuela, at https://collections.fes.de/publikationen/ident/fes/05576."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited study is descriptive and local. There is separate evidence on Robinson literacy outcomes at https://doi.org/10.1086/590461, which should be scoped to Robinson rather than used for all three. A government filing to the OAS confirms the 2003 launches at https://scm.oas.org/pdfs/2006/cp17346.pdf. Sucre state lists all three missions at https://fundesoes.com.ve/, and https://metrolosteques.gob.ve/metro-los-teques-inicia-actividades-educativas-en-el-ceia-manuelita-saenz-y-la-mision-ribas/ documents an active Ribas cohort in 2026. These establish continuation, with less direct evidence on current Robinson and Sucre scale."
       }
     }
   ]
