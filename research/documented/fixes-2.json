@@ -1,7 +1,7 @@
 {
   "base": "ef6f9f42",
   "model": "claude-opus-5-5",
-  "checkedAt": "2026-12-01T15:32:01Z",
+  "checkedAt": "2026-12-01T15:53:59Z",
   "results": [
     {
       "id": "chile-jornada-escolar-completa",
@@ -722,6 +722,1657 @@
         {
           "field": "implementationStatus",
           "why": "The audit proposed \"pilot\". The brief sets implementationStatus \"ended\" when the source shows the program closed, and J-PAL lists the program as running in 2010 only, so I used \"ended\"."
+        }
+      ]
+    },
+    {
+      "id": "chile-voucher-system",
+      "entry": {
+        "id": "chile-voucher-system",
+        "entryType": "documented",
+        "name": "School Voucher System",
+        "nameLocal": "Sistema de Subvenciones Escolares",
+        "country": "chile",
+        "yearStart": 1981,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "vouchers"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "all"
+        ],
+        "summaryShort": "Chile's nationwide school voucher system allowing families to choose between public and private subsidized schools, with per-student funding following students.",
+        "summaryLong": "Chile introduced one of the world's broadest school voucher systems in 1981, creating a market-based education system where public and private subsidized schools compete for students. All schools receive per-student subsidies, and families can choose any participating school. The system led to significant growth in the private subsidized sector. However, concerns about increasing socioeconomic segregation led to reforms including the 2008 Preferential School Subsidy (SEP) and the 2015 Inclusion Law.",
+        "objectives": [
+          "Increase school choice for families",
+          "Improve educational quality through competition",
+          "Expand private sector participation in education",
+          "Improve efficiency of education spending"
+        ],
+        "mechanisms": "Universal voucher system where funding follows students. Schools (public and private subsidized) receive per-student subsidies. Families can freely choose schools. Private schools could charge additional fees (co-payment) until recent reforms restricted this practice.",
+        "coverage": "Approximately 90% of students attend voucher-funded schools",
+        "evidenceQuality": "emerging",
+        "impactSummary": "After the 1981 reform more than 1,000 private schools entered and private enrollment rose by 20 percentage points, more in larger, more urban and wealthier municipalities. Using this differential impact across about 150 municipalities, Hsieh and Urquiola (2006) find no evidence that choice improved average test scores, repetition rates or years of schooling, and find increased sorting as the best public school students moved to private schools. Descriptive work finds that socioeconomic school segregation was very high and rose slightly over the 2000s, especially in high schools (Valenzuela, Bellei and de los Ríos 2014). Evidence on the later SEP and Inclusion Law reforms is covered in their own entries.",
+        "keyOutcomes": [
+          {
+            "metric": "Private enrollment",
+            "effect": "+20 percentage points after the 1981 reform",
+            "source": "Hsieh and Urquiola 2006"
+          },
+          {
+            "metric": "Average educational outcomes",
+            "effect": "No evidence of improvement in average test scores, repetition rates or years of schooling",
+            "source": "Hsieh and Urquiola 2006"
+          },
+          {
+            "metric": "Student sorting",
+            "effect": "Increased, as the best public school students left for the private sector",
+            "source": "Hsieh and Urquiola 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Hsieh, Chang-Tai and Urquiola, Miguel",
+            "year": 2006,
+            "title": "The effects of generalized school choice on achievement and stratification: Evidence from Chile's voucher program",
+            "methodology": "quasi-experimental",
+            "journal": "Journal of Public Economics",
+            "doi": "10.1016/j.jpubeco.2005.11.002",
+            "keyFinding": "Using differential private-school entry across about 150 municipalities after 1981, the study finds no evidence that choice improved average test scores, repetition rates or years of schooling, and finds increased sorting as the best public school students left for private schools.",
+            "url": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Elacqua, Gregory",
+            "year": 2012,
+            "title": "The impact of school choice and public policy on segregation: Evidence from Chile",
+            "source": "International Journal of Educational Development",
+            "doi": "10.1016/j.ijedudev.2011.08.003"
+          },
+          {
+            "authors": "Valenzuela, Juan Pablo; Bellei, Cristián; de los Ríos, Danae",
+            "year": 2014,
+            "title": "Socioeconomic school segregation in a market-oriented educational system. The case of Chile",
+            "source": "Journal of Education Policy",
+            "doi": "10.1080/02680939.2013.806995"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2478
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong: \"comprehensive\" replaced (prose rule); content unchanged.",
+        "impactSummary: rewritten from the Hsieh and Urquiola abstract and the Valenzuela, Bellei and de los Ríos abstract; separated the original reform from later reforms, as the audit asked.",
+        "keyOutcomes[1]: private enrollment now cites Hsieh and Urquiola 2006 with the +20 pp figure from its abstract (replaces the untraced 15 to over 50 percent from Elacqua 2012). keyOutcomes[2]: replaced \"modest improvements\" with the abstract finding of no improvement in average outcomes. Added the sorting outcome from the same study.",
+        "Hsieh and Urquiola CITATION_FIX: DOI corrected to 10.1016/j.jpubeco.2005.11.002 (Crossref and the PDF), url to the author PDF; keyFinding tightened to the abstract.",
+        "Elacqua 2012 reference CITATION_FIX: DOI added (Crossref). Added Valenzuela, Bellei and de los Ríos 2014 (Journal of Education Policy vol. 29, online 2013) as a reference.",
+        "evidenceQuality high to emerging: one quasi-experimental study of the 1981 reform remains in evaluations."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0]",
+          "why": "The audit replacement cites Valenzuela, Bellei and de los Ríos 2014, a descriptive study the audit says to add as a reference, not an evaluation. Outcomes must come from studies in evaluations, so I dropped the outcome, put the finding in impactSummary and added the study to keyReferences (DOI confirmed on Crossref)."
+        }
+      ]
+    },
+    {
+      "id": "colombia-de-cero-a-siempre",
+      "entry": {
+        "id": "colombia-de-cero-a-siempre",
+        "entryType": "documented",
+        "name": "De Cero a Siempre",
+        "country": "colombia",
+        "yearStart": 2011,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Colombia's national early childhood development policy providing integrated services for children from pregnancy to age 6, with a focus on the most vulnerable.",
+        "summaryLong": "De Cero a Siempre (From Zero to Forever) is Colombia's national policy for early childhood development. It began as a national strategy in 2011 and became state policy through Law 1804 of 2016. The policy coordinates several sectors (health, education, culture, social protection) to provide integrated care (atención integral) to pregnant women and children from birth to age 6, with priority for children in vulnerable situations. Services include health care, nutrition, early stimulation and preschool education.",
+        "objectives": [
+          "Ensure integrated early childhood development",
+          "Coordinate multi-sectoral services for young children",
+          "Reduce inequalities in early childhood outcomes",
+          "Support families in child-rearing"
+        ],
+        "mechanisms": "Integration of health, nutrition, education, and protection services. Child development centers (CDI) providing integrated care. Home visit programs for vulnerable families. Coordination across government agencies. Priority targeting of vulnerable children.",
+        "coverage": "Over 1.5 million children in integrated care",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A study of the 2011 to 2013 expansion finds that access to integrated center-based care had a large immediate effect on children's vocabulary that persisted five years into the intervention, with less robust effects on nutritional status (Bernal and Ramírez 2019). ICBF monitoring for 2022 to 2025 tracks service coverage under the policy but does not estimate effects.",
+        "keyOutcomes": [
+          {
+            "metric": "Receptive vocabulary",
+            "effect": "Large immediate gain from integrated center-based care, persisting five years into the intervention",
+            "source": "Bernal and Ramírez 2019"
+          },
+          {
+            "metric": "Nutritional status",
+            "effect": "Less robust effects",
+            "source": "Bernal and Ramírez 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Bernal, Raquel and Ramírez, Sara María",
+            "year": 2019,
+            "title": "Improving the quality of early childhood care at scale: The effects of “From Zero to Forever”",
+            "methodology": "quasi-experimental",
+            "journal": "World Development",
+            "doi": "10.1016/j.worlddev.2019.02.012",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0305750X19300373",
+            "keyFinding": "Studying the 2011 to 2013 expansion of the strategy, increased access to integrated center-based care (care, education, health and nutrition) had a large immediate effect on vocabulary that persisted five years into the intervention, and less robust effects on nutritional status."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Congreso de Colombia",
+            "year": 2016,
+            "title": "Ley 1804 de 2016, por la cual se establece la política de Estado para el Desarrollo Integral de la Primera Infancia de Cero a Siempre y se dictan otras disposiciones",
+            "source": "Congreso de Colombia",
+            "url": "https://www.icbf.gov.co/sites/default/files/politica_publica_nacional_de_primera_infancia_ley_1804_de_2016_0.pdf"
+          },
+          {
+            "authors": "ICBF",
+            "year": 2025,
+            "title": "Política de Estado para el desarrollo integral de la primera infancia De Cero a Siempre: Balance 2022-2025 y proyección estratégica 2026",
+            "source": "Instituto Colombiano de Bienestar Familiar",
+            "url": "https://www.icbf.gov.co/politica-de-estado-para-el-desarrollo-integral-de-la-primera-infancia-de-cero-siempre-balance"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            188,
+            626
+          ]
+        }
+      },
+      "applied": [
+        "summaryShort and summaryLong: dropped \"comprehensive\"; age range corrected from \"through age 5\" to birth to age 6, as article 1 of Law 1804 states (zero to six years).",
+        "coverage: \"comprehensive care\" reworded to \"integrated care\"; the figure was not checked and is unchanged.",
+        "impactSummary: limited to the center-based care result in Bernal and Ramírez 2019 (abstract on Semantic Scholar and RePEc); removed the unsourced claims about regional implementation quality and improved coordination.",
+        "keyOutcomes[0]: replaced the blanket cognitive and socio-emotional claim (Bernal 2015) with the vocabulary result, and added the nutrition result, both from Bernal and Ramírez 2019.",
+        "Bernal 2015 FINDING_FIX: replaced by the published version, Bernal and Ramírez 2019, World Development 118 (Crossref), keyFinding from its abstract.",
+        "Law 1804 reference CITATION_FIX: authors Congreso de Colombia, full title, url to the official text (opened). Added the ICBF balance page as a reference.",
+        "evidenceQuality moderate to emerging: one quasi-experimental study of the expansion.",
+        "objectives and mechanisms: \"comprehensive\" replaced with \"integrated\" (prose rule)."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement cites ICBF monitoring (Balance 2022-2025), which is not an evaluation study. I dropped the outcome and added the ICBF balance to keyReferences."
+        },
+        {
+          "field": "keyOutcomes[2]",
+          "why": "The audit replacement cites Law 1804, a statute, not an evaluation study. Dropped the outcome; the law stays in keyReferences."
+        },
+        {
+          "field": "evaluations[0].methodology",
+          "why": "The audit proposed difference-in-differences. The abstract I could read does not name the design, and the CEDE, SSRN and thesis versions were blocked, so I used \"quasi-experimental\"."
+        }
+      ]
+    },
+    {
+      "id": "colombia-escuela-nueva",
+      "entry": {
+        "id": "colombia-escuela-nueva",
+        "entryType": "documented",
+        "name": "New School",
+        "nameLocal": "Escuela Nueva",
+        "country": "colombia",
+        "yearStart": 1975,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural",
+          "teachers"
+        ],
+        "summaryShort": "A rural multigrade schooling model developed in Colombia in the mid 1970s by Vicky Colbert, Oscar Mogollón and Beryl Levinger that combines self paced learning guides, active pedagogy, flexible promotion and community participation; it became national rural policy in the 1980s and has been replicated internationally.",
+        "summaryLong": "Escuela Nueva emerged in 1975 as an improvement on Colombia's one teacher rural unitary schools, formalizing a model in which one or two teachers manage several grades simultaneously using structured self instructional learning guides, student government, classroom learning corners, flexible promotion and strong community involvement. With support from the Coffee Growers Federation, the Inter-American Development Bank and later the World Bank, the program expanded from pilot schools to roughly 8,000 schools by 1986 and was then scaled as national policy toward some 20,000 rural schools. The model has been adapted in numerous countries and is sustained in Colombia by the Ministry of Education and by the Fundación Escuela Nueva Volvamos a la Gente, founded by Vicky Colbert, whose work has received international recognition including the Yidan Prize.",
+        "objectives": [
+          "Provide complete, quality primary education in low density rural areas through multigrade teaching",
+          "Replace rote teaching with active, student centered and cooperative learning",
+          "Reduce repetition and dropout through flexible promotion adapted to rural life",
+          "Strengthen ties between school, family and community"
+        ],
+        "mechanisms": "Teachers in multigrade rural schools use sequenced self instructional learning guides that let students advance at their own pace individually or in small groups, while the teacher acts as facilitator across grades. Classrooms are organized with learning corners and small libraries, students participate in school government to build civic skills, promotion between grades is flexible so that children who miss time for harvests can resume without repeating, and teachers are trained through workshops and peer microcenters. Community members participate in school activities and management.",
+        "coverage": "Expanded to about 8,000 schools by 1986 and to roughly 20,000 rural schools with World Bank support thereafter, reaching hundreds of thousands of Colombian rural students; the model has since been adapted in more than a dozen countries.",
+        "evidenceQuality": "low",
+        "impactSummary": "Two observational studies compare Escuela Nueva students with students in traditional rural schools using regression controls. Psacharopoulos, Rojas and Vélez found higher achievement in all grade and subject tests except fifth-grade mathematics, and a positive independent association with civic behavior but not with creativity or self-esteem. McEwan (1998), with a 1992 sample, found positive and significant effects on third-grade Spanish and mathematics and fifth-grade Spanish, while noting that many schools had not implemented all the reforms. Schools and students that took part in the program differ from those that did not, which limits causal interpretation. Dropout evidence is limited to a self-reported intention to leave school, which was lower for Escuela Nueva fifth graders and higher for third graders.",
+        "keyOutcomes": [
+          {
+            "metric": "Third grade Spanish and mathematics achievement",
+            "effect": "Higher than in traditional rural schools after regression controls (observational)",
+            "source": "McEwan 1998"
+          },
+          {
+            "metric": "Civic behavior",
+            "effect": "Positive independent association; none for creativity or self-esteem (observational)",
+            "source": "Psacharopoulos, Rojas and Vélez 1993"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "George Psacharopoulos, Carlos Rojas and Eduardo Vélez",
+            "year": 1993,
+            "title": "Achievement Evaluation of Colombia's Escuela Nueva: Is Multigrade the Answer?",
+            "methodology": "descriptive",
+            "journal": "Comparative Education Review",
+            "doi": "10.1086/447190",
+            "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/447190",
+            "keyFinding": "Cross-sectional comparisons of rural schools with regression controls found Escuela Nueva positively associated with achievement in third-grade Spanish and mathematics and fifth-grade Spanish, but not fifth-grade mathematics. Among nonacademic measures, it had an independent association only with civic behavior, not with creativity or self-esteem."
+          },
+          {
+            "authors": "McEwan, Patrick J.",
+            "year": 1998,
+            "title": "The effectiveness of multigrade schools in Colombia",
+            "methodology": "descriptive",
+            "journal": "International Journal of Educational Development",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0738059398000236",
+            "keyFinding": "In a 1992 rural sample, Escuela Nueva schools had positive and statistically significant effects on third-grade Spanish and mathematics and fifth-grade Spanish relative to traditional rural schools. They had more inputs such as textbooks, but many had not implemented all the reforms. The comparison is observational with regression controls.",
+            "doi": "10.1016/S0738-0593(98)00023-6"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Fundación Escuela Nueva Volvamos a la Gente",
+            "year": 2017,
+            "title": "Historia de Escuela Nueva en Colombia: una renovación pedagógica para el siglo XXI",
+            "source": "Fundación Escuela Nueva",
+            "url": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf"
+          },
+          {
+            "authors": "Emily Gustafsson-Wright and Eileen McGivney",
+            "year": 2014,
+            "title": "Fundación Escuela Nueva: Changing the Way Children Learn from Colombia to Southeast Asia",
+            "source": "Brookings Institution",
+            "url": "https://www.brookings.edu/articles/fundacion-escuela-nueva-changing-the-way-children-learn-from-colombia-to-southeast-asia/"
+          }
+        ]
+      },
+      "applied": [
+        "impactSummary: rewritten from the McEwan abstract and the World Bank working paper version of Psacharopoulos, Rojas and Vélez (WPS 896, 1992). Removed \"multiple peer reviewed quasi-experimental studies\", the self-esteem claim, the unqualified lower-dropout claim and \"one of the most successful rural education innovations\".",
+        "keyOutcomes[0]: now cites one study (McEwan 1998) and is labeled observational. keyOutcomes[1]: restated from Table 5 discussion in the working paper version: Escuela Nueva had an independent effect only on civic behavior, not on creativity or self-esteem.",
+        "Psacharopoulos, Rojas and Vélez FINDING_FIX: methodology descriptive (observational regression comparison), keyFinding from the World Bank working paper version (WPS 896), which I read; the journal full text is paywalled.",
+        "McEwan 1998 FINDING_FIX: DOI added (Crossref), methodology descriptive, keyFinding from the abstract.",
+        "History reference CITATION_FIX: year 2017 and full title (cover of the PDF).",
+        "evidenceQuality moderate to low: both studies are observational comparisons with regression controls, and selection into the program is not addressed."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[1].metric",
+          "why": "The audit proposed \"social self-concept\". The version of the study I read (World Bank WPS 896) measures self-esteem and civic behavior and finds an association only for civic behavior, so the outcome names civic behavior."
+        },
+        {
+          "field": "keyReferences[0].authors",
+          "why": "The audit proposed María Cristina Gaviria and Vicky Colbert. The credits page lists roles in one column and names in another, so I could not confirm which role each person holds. I kept the foundation as author."
+        }
+      ]
+    },
+    {
+      "id": "colombia-generacion-e",
+      "entry": {
+        "id": "colombia-generacion-e",
+        "entryType": "documented",
+        "name": "Generación E",
+        "country": "colombia",
+        "yearStart": 2018,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "scaled-down",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Colombia's 2018 higher education access program that replaced Ser Pilo Paga, funding tuition at public institutions for low-income students and loans for high achievers; it has taken no new students since 2022.",
+        "summaryLong": "Generación E was launched in October 2018 and replaced the Ser Pilo Paga program. It had three components. Equidad funded tuition at public higher education institutions for low-income students (Sisbén score of 32 or less) and paid a living allowance. Excelencia gave forgivable loans to high-achieving low-income students at accredited public and private institutions. Equipo funded investment projects to strengthen public institutions. Since 2023, new public tuition support comes from the gratuity policy of Law 2307 of 2023: Equidad takes no new beneficiaries and continues only for students approved through 2022, and Excelencia, whose last call was in 2022, now only renews existing beneficiaries.",
+        "objectives": [
+          "Expand access to higher education",
+          "Strengthen public university system",
+          "Support merit-based advancement",
+          "Reduce student debt burden"
+        ],
+        "mechanisms": "Equidad: tuition at public institutions for students with a Sisbén score of 32 or less, plus a living allowance. Excelencia: forgivable loans covering tuition and a living allowance for high-achieving low-income students at accredited public and private institutions. Equipo: annual investment funds for public higher education institutions.",
+        "coverage": "276,954 cumulative beneficiaries by April 2022 (ministry projection: 336,000 by December 2022)",
+        "evidenceQuality": "emerging",
+        "impactSummary": "The ministry's 2022 technical note is descriptive: it reports 276,954 cumulative beneficiaries by April 2022, nearly all in Equidad. One regression discontinuity study examines the switch from Ser Pilo Paga to Excelencia, which had nearly the same benefits and requirements. It finds that the transition reduced exit-exam scores of students eligible for need-based aid and lowered their share among top performers (Penney et al. 2026). No study estimates the effect of the Equidad component on enrollment or completion.",
+        "keyOutcomes": [
+          {
+            "metric": "Cumulative beneficiaries",
+            "effect": "276,954 by April 2022 (3,667 Excelencia, 273,287 Equidad)",
+            "source": "Ministerio de Educación Nacional 2022"
+          },
+          {
+            "metric": "Exit-exam scores of aid-eligible students",
+            "effect": "Fell after the switch from Ser Pilo Paga to Excelencia",
+            "source": "Penney et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ministerio de Educación Nacional",
+            "year": 2022,
+            "title": "Equidad social en el acceso y permanencia en la educación superior: Generación E y gratuidad",
+            "methodology": "descriptive",
+            "journal": "Ministerio de Educación Nacional, nota técnica",
+            "url": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Generacion-E.pdf",
+            "keyFinding": "The technical note documents implementation from 2019: 276,954 cumulative beneficiaries by April 2022 (273,287 in Equidad and 3,667 in Excelencia), with a projection of 336,000 by December 2022. It does not estimate effects."
+          },
+          {
+            "authors": "Penney, Jeffrey; Moisan, Matéo; Bernal, Gloria L.; Daniel-Cañizares, Jesús",
+            "year": 2026,
+            "title": "Scholarships and student effort - The transition from Ser Pilo Paga to Excelencia",
+            "methodology": "regression-discontinuity",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2026.102791",
+            "keyFinding": "Using the need-based eligibility threshold, the replacement of Ser Pilo Paga by Generación E Excelencia, a formally identical scholarship, reduced test scores for eligible students and reduced their representation among the highest performers."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ministerio de Educación Nacional",
+            "year": 2018,
+            "title": "Gobierno lanzó Generación E, el nuevo programa de educación superior que beneficiará a 336 mil estudiantes de todo el país durante el cuatrienio",
+            "source": "Ministerio de Educación Nacional",
+            "url": "https://www.mineducacion.gov.co/1759/w3-printer-377779.html"
+          },
+          {
+            "authors": "Ministerio de Educación Nacional",
+            "year": 2023,
+            "title": "Política de Gratuidad en la Educación Superior",
+            "source": "Ministerio de Educación Nacional",
+            "url": "https://www.mineducacion.gov.co/portal/Educacion-Superior/Politica-de-Gratuidad-Puedo-Estudiar/409830:Politica-de-Gratuidad-en-la-Educacion-Superior"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart 2019 to 2018: the ministry launched Generación E on 20 October 2018 (MEN press release); 2019 was the first beneficiary cohort.",
+        "implementationStatus national to scaled-down, isActive kept true: the ministry says the Equidad component takes no new beneficiaries from 2023 and continues only for students approved through 2022, under the gratuity policy of Law 2307 of 2023; ICETEX shows the last Excelencia call in 2022 and renewal calendars for 2026-1 and 2026-2.",
+        "summaryLong: official component names and functions (MEN launch page and 2022 technical note), launch year, and the post-2022 status with its successor. Dropped \"aims to\".",
+        "mechanisms: replaced the nonexistent \"Access (credit support)\" component with Equipo and described each component from the MEN launch page and technical note.",
+        "coverage: \"Over 300,000 (as of 2022)\" replaced with the observed April 2022 count and the projection, both from Table 3 of the MEN 2022 technical note.",
+        "impactSummary: replaced unsourced statements with the MEN count and the finding of Penney et al. 2026.",
+        "keyOutcomes[0]: coverage restated with the observed April 2022 count from MEN 2022 (Table 3). keyOutcomes[2]: replaced the unidentified Sánchez 2020 debate item with the exit-exam result from Penney et al. 2026.",
+        "MEN report CITATION_FIX: title, publisher and url of the June 2022 technical note (opened); keyFinding restated from its Table 3.",
+        "Added Penney et al. 2026 (Economics of Education Review 112, doi 10.1016/j.econedurev.2026.102791), named by the audit; Crossref and the abstract confirm it evaluates the Excelencia component.",
+        "Removed NOT_FOUND reference \"Comparing Ser Pilo Paga and Generación E\" (Sánchez 2020). Added the MEN launch release and the MEN gratuity policy page (status source) as references.",
+        "evidenceQuality kept at emerging: one regression discontinuity study of the Excelencia component plus a descriptive ministry report."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement (\"the Equipo component provided resources to strengthen public institutions\") describes program design, not an outcome. I dropped the outcome and described Equipo in mechanisms."
+        }
+      ]
+    },
+    {
+      "id": "colombia-jornada-unica",
+      "entry": {
+        "id": "colombia-jornada-unica",
+        "entryType": "documented",
+        "name": "Jornada Única",
+        "country": "colombia",
+        "yearStart": 2014,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "extended-day"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Colombia's policy to move public schools from half-day shifts to a single full school day, with longer required hours at each level.",
+        "summaryLong": "Jornada Única is Colombia's policy to replace multiple half-day shifts in public schools with a single full school day. It was set out in the 2014 to 2018 National Development Plan, implemented from 2015 and regulated by Decree 501 of 2016, which sets 7 hours a day in school for preschool, 8 for primary and 9 for lower and upper secondary, including at least one hour for rest and meals. Moving to a single shift requires changes to the curriculum, teaching staff, infrastructure and the school meals program, so implementation has been gradual and schools apply through their education secretariat.",
+        "objectives": [
+          "Increase instructional time",
+          "Improve educational quality",
+          "Reduce dropout rates",
+          "Provide safe spaces for students"
+        ],
+        "mechanisms": "Decree 501 of 2016 sets 7 hours a day in school for preschool, 8 for primary and 9 for secondary, with 30, 35 and 40 weekly hours of teaching activities. Schools adjust the curriculum and study plan, the teaching staff (more teachers or paid overtime), infrastructure (new or adapted classrooms) and the school meals program (PAE) for full-day students.",
+        "coverage": "1,180,012 students in 2,872 schools, 16% of public school enrollment (November 2020)",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A DNP difference-in-differences evaluation of the first two years (2015 and 2016) across 46,197 school sites found small test-score effects: in grade 5 language the share of students at the minimum level fell by 2.5 percentage points and the share at the advanced level rose by 1.8 points, while grade 3 math results worsened. It could not attribute any effect on dropout or grade repetition to the program. A 2019 operations and results evaluation repeated the estimates and found results that were positive in some grades and subjects and negative in grade 3. It found gaps between the design and its planning, implementation and monitoring. Dropout and failure fell in Jornada Única schools from 2014 to 2017, but the same trends appeared in other schools.",
+        "keyOutcomes": [
+          {
+            "metric": "Dropout and grade repetition",
+            "effect": "No effect attributable to the first two years of the program",
+            "source": "Departamento Nacional de Planeación 2018"
+          },
+          {
+            "metric": "Grade 5 language (share at minimum level)",
+            "effect": "-2.5 percentage points (0.011 SD)",
+            "source": "Departamento Nacional de Planeación 2018"
+          },
+          {
+            "metric": "Test scores across grades and subjects",
+            "effect": "Mixed: positive in some, negative in grade 3",
+            "source": "Unión Temporal Econometría-SEI 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Departamento Nacional de Planeación",
+            "year": 2018,
+            "title": "Evaluación de impacto de corto plazo de la estrategia Jornada Única",
+            "methodology": "difference-in-differences",
+            "journal": "DNP, Sinergia",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Ficha_Evcaluacion_Jornada_Unica.pdf",
+            "keyFinding": "With a 2012 to 2016 panel of 46,197 school sites, the program reduced the share of grade 5 students at the minimum level in language by 2.5 percentage points (0.011 SD) and raised the share at the advanced level by 1.8 points, reduced grade 3 math results, and had no attributable effect on dropout or repetition. Effects were larger in schools serving low-income students."
+          },
+          {
+            "authors": "Unión Temporal Econometría-SEI",
+            "year": 2019,
+            "title": "Evaluación de operaciones y de resultados del programa Jornada Única que permita analizar el proceso de implementación y los resultados generados en los beneficiarios",
+            "methodology": "quasi-experimental",
+            "journal": "Departamento Nacional de Planeación",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Jornada_Unica_Producto_4_Informe_Resultados.pdf",
+            "keyFinding": "Repeating the DNP difference-in-differences estimates, it found positive effects in grade 5 language and grade 9 math, no longer found effects in grade 9 language, and found negative effects in grade 3. Descriptive declines in dropout and failure in program schools from 2014 to 2017 also appeared in other schools. The operations evaluation found gaps in planning, implementation and monitoring."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ministerio de Educación Nacional",
+            "year": 2021,
+            "title": "Informe de Gestión 2021",
+            "source": "Ministerio de Educación Nacional",
+            "url": "https://www.mineducacion.gov.co/1759/articles-385377_recurso_20.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "summaryShort: removed \"early evidence suggesting reduced dropout rates\"; the DNP impact evaluation found no attributable effect on dropout.",
+        "summaryLong: replaced \"5-6 hours to 8 hours\" with the hours set by Decree 501 of 2016 as summarized in the DNP evaluation sheet; removed the unsourced claim that rollout prioritized disadvantaged areas.",
+        "mechanisms: restated from Decree 501 of 2016 as described in the DNP evaluation sheet.",
+        "coverage: \"approximately 15% of public schools\" replaced with the November 2020 figures from the MEN Informe de Gestión 2021 (16% of official enrollment, 1,180,012 students, 2,872 schools).",
+        "impactSummary: rewritten from the DNP 2018 evaluation sheet and the 2019 Econometría-SEI report; removed the unsupported lower-dropout claim.",
+        "keyOutcomes[0]: replaced the lower-dropout claim (MEN 2019) with the DNP 2018 finding of no attributable effect (audit fix, confirmed in the evaluation sheet). Added the grade 5 language estimate from DNP 2018 and the mixed test-score result from the 2019 evaluation.",
+        "MEN 2019 \"Evaluación de Jornada Única\" FINDING_FIX: replaced by the August 2019 Unión Temporal Econometría-SEI operations and results evaluation for DNP (opened; authors and date from the report), methodology quasi-experimental, keyFinding from its conclusions. The old lower-dropout and school-climate claim is not supported.",
+        "Added the DNP 2018 short-run impact evaluation, which the audit cites for the dropout outcome; I opened the evaluation sheet and confirmed the design and results. The sheet is undated; the 2019 report dates the DNP estimate to 2018.",
+        "Removed NOT_FOUND reference \"Plan de Implementación de la Jornada Única\" (MEN 2020). Added the MEN Informe de Gestión 2021 as the coverage source.",
+        "evidenceQuality kept at emerging: a difference-in-differences evaluation with small, mixed short-run effects and a follow-up that repeats it."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement describes the scheduled school day from the ministry site, which is design, not an outcome from an evaluation study. I dropped the outcome and put the decree hours in mechanisms."
+        },
+        {
+          "field": "keyOutcomes[2]",
+          "why": "The audit replacement (16% of official enrollment, November 2020; confirmed in the MEN Informe de Gestión 2021) is a management report figure, not an evaluation result. I put it in coverage and dropped the outcome."
+        }
+      ]
+    },
+    {
+      "id": "colombia-pae",
+      "entry": {
+        "id": "colombia-pae",
+        "entryType": "documented",
+        "name": "Programa de Alimentación Escolar",
+        "acronym": "PAE",
+        "country": "colombia",
+        "yearStart": 1941,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Colombia's national school feeding program, one of Latin America's oldest, providing meals to millions of students with decentralized implementation.",
+        "summaryLong": "Colombia's School Feeding Program (PAE) is one of the oldest in Latin America, dating back to 1941. The program provides school meals to students in public schools, with implementation managed at the departmental and municipal level. Coverage has expanded significantly in recent decades, though challenges with implementation quality, food safety, and corruption have affected the program.",
+        "objectives": [
+          "Ensure food security for school-age children",
+          "Support school attendance and retention",
+          "Improve nutritional status",
+          "Reduce educational inequality"
+        ],
+        "mechanisms": "School meal provision managed by departments and municipalities. National guidelines on nutritional requirements. Mix of direct provision and contracted operators. Targeting prioritizes poorest areas and most vulnerable students.",
+        "coverage": "Over 5 million students",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A 2024 study uses the staggered rollout of PAE across municipalities, schools and grades within the same school, with seven years of data on all public school students. Compared with grades without meals, grades with PAE had 10% to 25% lower dropout and 7% to 13% lower grade repetition; the program also raised high school completion by 39%, Saber 11 scores by 0.1 standard deviations and access to higher education by 20% (Collante Zárate, Rodríguez Orgales and Sánchez Torres 2024). A 2019 Contraloría diagnostic based on 76 visits and 127 surveys in 31 municipalities, 10 capital cities and Bogotá documents implementation problems. Corruption cases and uneven quality have affected the program in some areas.",
+        "keyOutcomes": [
+          {
+            "metric": "Dropout rate",
+            "effect": "10% to 25% lower in grades with PAE",
+            "source": "Collante Zárate, Rodríguez Orgales and Sánchez Torres 2024"
+          },
+          {
+            "metric": "Grade repetition",
+            "effect": "7% to 13% lower in grades with PAE",
+            "source": "Collante Zárate, Rodríguez Orgales and Sánchez Torres 2024"
+          },
+          {
+            "metric": "Saber 11 scores",
+            "effect": "+0.1 SD",
+            "source": "Collante Zárate, Rodríguez Orgales and Sánchez Torres 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Collante Zárate, Sofía; Rodríguez Orgales, Catherine; Sánchez Torres, Fabio",
+            "year": 2024,
+            "title": "The power of a meal. School feeding and its educational effects: Evidence from Colombia",
+            "methodology": "quasi-experimental",
+            "journal": "Documentos CEDE 2024-24, Universidad de los Andes",
+            "url": "https://repositorio.uniandes.edu.co/bitstreams/handle/1992/74428/dcede2024-24.pdf",
+            "keyFinding": "Exploiting rollout across municipalities, schools and grades within the same school, grades with PAE had 10% to 25% lower dropout and 7% to 13% lower repetition than grades without it. PAE raised high school completion by 39%, Saber 11 scores by 0.1 SD and higher education access by 20%."
+          },
+          {
+            "authors": "Contraloría General de la República",
+            "year": 2019,
+            "title": "Diagnóstico Preceptivo Sobre el Programa de Alimentación Escolar",
+            "methodology": "descriptive",
+            "journal": "CGR Report",
+            "url": "https://www.mineducacion.gov.co/1759/w3-printer-390131.html",
+            "keyFinding": "Based on 76 visits and 127 surveys of program actors in 31 municipalities, 10 capital cities and Bogotá (February to June 2019), the diagnostic reviewed implementation of the program."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Unidad Administrativa Especial de Alimentación Escolar",
+            "year": 2020,
+            "title": "Resolución 0006 del 25 de marzo de 2020, por la cual se adicionan transitoriamente los lineamientos técnicos-administrativos, los estándares y las condiciones mínimas del Programa de Alimentación Escolar en el marco de la emergencia por COVID-19",
+            "source": "Ministerio de Educación Nacional",
+            "url": "https://mineducacion.gov.co/portal/normativa/Resoluciones/394501%3AResolucion-0006-del-25-Marzo-de-2020"
+          },
+          {
+            "authors": "Unidad Administrativa Especial de Alimentación Escolar",
+            "year": 2026,
+            "title": "Resolución 0003 del 7 de enero de 2026, por la cual se establecen los lineamientos técnicos-administrativos, los estándares y las condiciones mínimas del Programa de Alimentación Escolar",
+            "source": "Alimentos para Aprender",
+            "url": "https://www.alimentosparaaprender.gov.co/normatividad/resolucion-no-0003-del-07-de-enero-2026"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            647
+          ]
+        }
+      },
+      "applied": [
+        "impactSummary: added the quasi-experimental estimates from the 2024 CEDE study (RePEc abstract) and described the Contraloría diagnostic from the MEN notice; dropped \"rigorous impact evaluations are limited\".",
+        "keyOutcomes: dropped the coverage, guidelines and regional quality items; replaced them with dropout, repetition and Saber 11 estimates from the 2024 CEDE study.",
+        "Added Collante Zárate, Rodríguez Orgales and Sánchez Torres 2024 (Documentos CEDE 2024-24), named by the audit; the RePEc abstract confirms it evaluates PAE. The Uniandes PDF link serves a JavaScript page to my client, so I read the abstract on RePEc.",
+        "CGR study CITATION_FIX: title \"Diagnóstico Preceptivo Sobre el Programa de Alimentación Escolar\" and url of the MEN notice that describes it. keyFinding limited to what that notice states; the old claim of large regional variation could not be checked against the diagnostic itself.",
+        "Guidelines reference CITATION_FIX: identified as Resolution 0006 of 2020 (opened on the MEN site). Added Resolution 0003 of 2026, the current standards (status source).",
+        "evidenceQuality kept at emerging: one quasi-experimental study using staggered rollout, plus a descriptive diagnostic."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0]",
+          "why": "The audit replacement cites the Presidency report to Congress 2021 for coverage. It is an administrative report, not an evaluation study, and the PDF did not download. Dropped the outcome; the coverage field is unchanged."
+        },
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement (standards set by Resolution 0003 of 2026, confirmed on the UApA page) is a regulation, not an outcome. Dropped the outcome and added the resolution to keyReferences."
+        }
+      ]
+    },
+    {
+      "id": "colombia-ser-pilo-paga",
+      "entry": {
+        "id": "colombia-ser-pilo-paga",
+        "entryType": "documented",
+        "name": "Ser Pilo Paga",
+        "acronym": "SPP",
+        "country": "colombia",
+        "yearStart": 2014,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Colombia's 2014 to 2018 program of forgivable loans covering full tuition and living stipends for high-achieving, low-income students at high-quality universities.",
+        "summaryLong": "Ser Pilo Paga ('It Pays to Be Smart') was a Colombian government program launched in 2014. It offered full tuition coverage plus living stipends to students admitted to one of 33 government-certified high-quality universities, as a loan that became a grant once the student completed a bachelor's degree. To qualify, students had to score in the top 10% of the national high school exit exam (Saber 11) and have below-median household wealth. The program enrolled about 40,000 students before it was replaced by Generación E, launched in October 2018.",
+        "objectives": [
+          "Expand access to quality higher education for low-income students",
+          "Reward academic merit among disadvantaged students",
+          "Reduce socioeconomic barriers to university education",
+          "Improve social mobility through education"
+        ],
+        "mechanisms": "Merit-based scholarships covering full tuition at any accredited university (public or private) plus living stipends. Students must maintain satisfactory academic progress. Loans convert to scholarships upon graduation.",
+        "coverage": "Approximately 40,000 students (2014-2018)",
+        "evidenceQuality": "high",
+        "impactSummary": "Regression discontinuity estimates show that eligibility raised immediate college enrollment by 56.5% to 86.5%, depending on the complier population, driven by enrollment at private high-quality colleges, and closed the socioeconomic enrollment gap among high achievers; a difference-in-differences analysis suggests enrollment of ineligible students also rose as college supply expanded (Londoño-Vélez, Rodríguez and Sánchez 2020). Following students up to eight years after high school, a later study finds gains in enrollment, college quality and degree completion, especially in STEM fields, and substantial and growing earnings gains. The working paper version estimates a marginal value of public funds above 4.8 (Londoño-Vélez et al. 2026).",
+        "keyOutcomes": [
+          {
+            "metric": "Immediate college enrollment",
+            "effect": "+56.5% to 86.5% with aid eligibility, driven by private high-quality colleges",
+            "source": "Londoño-Vélez, Rodríguez and Sánchez 2020"
+          },
+          {
+            "metric": "Diversity at private high-quality colleges",
+            "effect": "+46%",
+            "source": "Londoño-Vélez, Rodríguez and Sánchez 2020"
+          },
+          {
+            "metric": "Marginal value of public funds",
+            "effect": "Above 4.8 per dollar of government spending (working paper version)",
+            "source": "Londoño-Vélez et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Londoño-Vélez, Juliana; Rodríguez, Catherine; Sánchez, Fabio",
+            "year": 2020,
+            "title": "Upstream and Downstream Impacts of College Merit-Based Financial Aid for Low-Income Students: Ser Pilo Paga in Colombia",
+            "methodology": "regression-discontinuity",
+            "journal": "American Economic Journal: Economic Policy",
+            "doi": "10.1257/pol.20180131",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20180131",
+            "keyFinding": "RD estimates show aid eligibility raised immediate enrollment by 56.5% to 86.5%, depending on the complier population, driven by private high-quality colleges, closing the SES enrollment gap among high achievers. A difference-in-differences analysis suggests enrollment of ineligible students also rose as college supply expanded, and diversity at private high-quality colleges increased 46%."
+          },
+          {
+            "authors": "Londoño-Vélez, Juliana; Rodríguez, Catherine; Sánchez, Fabio; Álvarez-Arango, Luis Esteban",
+            "year": 2026,
+            "title": "Financial Aid and Upward Mobility: Evidence from Colombia’s Ser Pilo Paga",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Political Economy",
+            "doi": "10.1086/740226",
+            "keyFinding": "Using RD and difference-in-differences with administrative data up to eight years after high school, aid improved college enrollment, quality and attainment, especially in STEM, and produced substantial, growing earnings gains, partly through skill gains at high-quality universities. The NBER working paper version (w31737) reports an MVPF above 4.8 and narrower socioeconomic gaps without harm to non-recipients."
+          }
+        ],
+        "keyReferences": []
+      },
+      "applied": [
+        "summaryShort and summaryLong: corrected \"any accredited university\" to the 33 certified high-quality universities, \"lowest socioeconomic strata\" to below-median household wealth, described the loan-to-grant design, and dated the successor launch to October 2018, all from the NBER abstract of Londoño-Vélez et al. and the MEN launch release for Generación E.",
+        "impactSummary: removed the 4.9% versus 10.9% dropout contrast (from a separate 2017 CEDE paper I could not open) and attributed the enrollment and welfare results to the two studies that produced them.",
+        "keyOutcomes[1]: replaced \"+33 pp enrollment in high-quality universities\" with the abstract estimate (+56.5% to 86.5% immediate enrollment). keyOutcomes[2]: the MVPF now cites the later study (JPE 2026); the \"above 4.8\" figure is from its NBER working paper abstract, since the journal abstract was not available to me. Added the diversity result from the 2020 abstract.",
+        "Londoño-Vélez et al. 2020 FINDING_FIX: DOI corrected from 10.1257/pol.20180722 (does not resolve) to 10.1257/pol.20180131, full authors and title, url, keyFinding from the abstract.",
+        "Added Londoño-Vélez, Rodríguez, Sánchez and Álvarez-Arango 2026 (JPE 134, doi 10.1086/740226), named by the audit; Crossref confirms the article and the NBER w31737 abstract describes its findings.",
+        "Removed NOT_FOUND reference \"Is Ser Pilo Paga Being Well Spent?\" (Sánchez and Velasco 2019). No other reference was added, so keyReferences is empty.",
+        "evidenceQuality kept at high: two studies using regression discontinuity and difference-in-differences with consistent findings."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0]",
+          "why": "The audit sources the 4.9% versus 10.9% dropout contrast to CEDE document 2017-59. The Uniandes repository returned a bot-detection page and SSRN blocked access, so I could not open it. Dropped the outcome rather than add an unread study."
+        }
+      ]
+    },
+    {
+      "id": "colombia-todos-a-aprender",
+      "entry": {
+        "id": "colombia-todos-a-aprender",
+        "entryType": "documented",
+        "name": "Everyone Learning Program",
+        "nameLocal": "Programa Todos a Aprender",
+        "acronym": "PTA",
+        "country": "colombia",
+        "yearStart": 2011,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "tutoring",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "teachers",
+          "rural",
+          "low-income"
+        ],
+        "summaryShort": "Colombia's largest in service teacher professional development program, launched by the Ministry of National Education in 2011 and implemented from 2012, in which trained tutors coach primary school teachers in low performing public schools and distribute structured teaching materials.",
+        "summaryLong": "The Programa Todos a Aprender, formally the program for the transformation of educational quality, was launched by the Ministry of National Education in 2011 and implemented from 2012 as the government's main instrument to raise learning in primary education in public schools with weak results, a majority of them rural. The program selects and trains expert teachers who work as tutors, each accompanying teachers in a set of focused schools through classroom observation, feedback and situated training, complemented by the distribution of textbooks and teacher guides in mathematics and language. It became PTA 2.0 in 2015. Under article 125 of Law 2294 of 2023, Ministerial Directive 003 of 2023 turned it into PTA/FI 3.0, the Programa de Tutorías para el Aprendizaje y la Formación Integral, which a November 2026 ministry response confirms is still operating. Coverage in recent cycles has been around 4,000 to 4,500 school establishments and roughly 84,000 to 100,000 teachers accompanied.",
+        "objectives": [
+          "Improve learning outcomes in mathematics and language in primary grades of low performing public schools",
+          "Transform classroom practice through situated professional development and coaching by tutors",
+          "Provide high quality textbooks and teacher guides at scale",
+          "Close urban rural gaps in educational quality"
+        ],
+        "mechanisms": "The ministry identifies low performing public schools using national Saber test results and assigns each a tutor, an outstanding teacher selected by competition and trained by a smaller group of trainers. Tutors visit schools regularly, model and observe lessons, give feedback, and run study communities of teachers, following a structured pedagogical route. Schools receive student textbooks and teacher guides aligned with national standards in mathematics and language, and program operation is monitored through cycles of accompaniment.",
+        "coverage": "In 2020 the program operated in 798 municipalities and about 4,500 school establishments covering more than 14,000 school sites, accompanying over 83,000 classroom teachers with about 4,400 tutors; by September 2021 it had accompanied 100,794 teachers.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study links Saber test results in grades 3, 5 and 9 over four years to years of PTA participation, using linear and logit models with school fixed effects. In most grades and areas an additional year in PTA correlates positively with performance, most robustly in third-grade mathematics in schools with lower socioeconomic level; the authors ask that the results be read with caution (Dueñas Herrera et al. 2018). A case study reports that Universidad de los Andes impact evaluations in 2016 found PTA raised the share of students at satisfactory or advanced levels on Saber, but those evaluations are not cited here directly. There is no randomized evaluation of the program.",
+        "keyOutcomes": [
+          {
+            "metric": "Saber test performance, grades 3, 5 and 9",
+            "effect": "An additional year in PTA correlates positively with performance, most robustly in third-grade mathematics in lower socioeconomic schools (association)",
+            "source": "Dueñas Herrera et al. 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dueñas Herrera, Ximena; Escobar Escobar, Ana Bolena; Godoy Mateus, Silvana; Duarte Rodríguez, Jorge Leonardo",
+            "year": 2018,
+            "title": "Coaching a docentes y rendimiento académico: PTA en Colombia",
+            "methodology": "descriptive",
+            "journal": "Revista de Educación",
+            "url": "https://www.educacionfpydeportes.gob.es/revista-de-educacion/numeros-revista-educacion/numeros-anteriores/2018/381/381-7.html",
+            "keyFinding": "Using four years of Saber 3, 5 and 9 data and linear and logit models with school fixed effects, an additional year in PTA correlates positively with performance in most grades and areas, most robustly in third-grade mathematics in schools with lower socioeconomic level. The authors advise caution in reading the results.",
+            "doi": "10.4438/1988-592X-RE-2017-381-385"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ministry of National Education of Colombia",
+            "year": 2021,
+            "title": "Todos a Aprender, Educación rinde cuentas",
+            "source": "Ministry of National Education of Colombia",
+            "url": "https://educacionrindecuentas.mineducacion.gov.co/pilar-1-educacion-de-calidad/todos-a-aprender/"
+          },
+          {
+            "authors": "Chelsea Raubenheimer, Milena Rosenzvit, Laura Ospina and Rin Kim",
+            "year": 2020,
+            "title": "Supporting Teacher Professional Development: Program Sustainability in Colombia",
+            "source": "Empowering Teachers to Build a Better World (SpringerBriefs in Education), Springer",
+            "url": "https://link.springer.com/chapter/10.1007/978-981-15-2137-9_3",
+            "doi": "10.1007/978-981-15-2137-9_3"
+          },
+          {
+            "authors": "Ministerio de Educación Nacional",
+            "year": 2026,
+            "title": "Respuesta 2026-EE-411792 sobre el Programa de Tutorías para el Aprendizaje y la Formación Integral PTA/FI 3.0",
+            "source": "Ministerio de Educación Nacional",
+            "url": "https://www.mineducacion.gov.co/1780/articles-431855_pdf.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1271
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong: added the 2023 transformation into PTA/FI 3.0 under Directive 003 of 2023 and Law 2294 of 2023 article 125, from the ministry response of 4 November 2026 (radicado 2026-EE-411792). The decree PDF named by the audit returned an empty file, so I cite the ministry response instead. Status stays active and national: the entry covers the tutoring program, which continues under the new name.",
+        "impactSummary: restated the 2018 study as fixed-effects associations from its abstract; the 2016 Universidad de los Andes evaluations are now attributed to the Springer case study that reports them; removed the unidentified 2014 review claims.",
+        "keyOutcomes: labeled the result an association, as the abstract does.",
+        "Dueñas Herrera et al. FINDING_FIX: journal name, DOI (resolves to the journal page), methodology descriptive (fixed-effects associations), keyFinding from the English abstract.",
+        "Springer chapter CITATION_FIX: title without the book name, book in source, DOI added (Crossref). Added the November 2026 ministry response as the status source.",
+        "evidenceQuality moderate to low: the only evaluation study reports fixed-effects associations, and the 2016 evaluations are known only through a case study."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-tutoring",
+      "entry": {
+        "id": "colombia-tutoring",
+        "entryType": "documented",
+        "name": "Aprendamos Todos a Leer Remedial Reading Tutoring",
+        "nameLocal": "Aprendamos Todos a Leer, tutorías de remediación",
+        "country": "colombia",
+        "yearStart": 2014,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "regional",
+        "policyTypes": [
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "A Manizales reading program run by the city and Fundación Luker that gives struggling primary students small-group remedial tutoring during school hours, evaluated in three randomized cohorts.",
+        "summaryLong": "Aprendamos Todos a Leer is a literacy program run since 2014 by the Manizales Secretaría de Educación in partnership with Fundación Luker. It uses a phonics-based method in preschool and first grade, offers remedial tutoring to struggling students in grades 2 to 5, and trains teachers. The remedial component was evaluated from 2015 to 2017 with third graders in most public schools of the city: students who scored low on an initial literacy test received small-group tutorials during school hours from trained instructors using structured materials, which were refined after each cohort.",
+        "objectives": [
+          "Improve foundational literacy skills",
+          "Prevent reading failure in early grades",
+          "Reduce educational inequality",
+          "Provide cost-effective remediation"
+        ],
+        "mechanisms": "Students are screened with an initial literacy test, and those struggling to read join small tutorial groups during school hours. Trained instructors use structured, scalable pedagogical materials. In the evaluation, half of the schools were randomly assigned to treatment, tutors were randomly allocated to schools and students to groups.",
+        "coverage": "Most public primary schools in Manizales; third-grade struggling readers in three cohorts (2015 to 2017) in the evaluation",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Three consecutive randomized cohorts of third graders in Manizales (2015 to 2017) show that the tutorials raised overall literacy scores of eligible students by 0.270 standard deviations at the end of third grade, 0.264 at the start of fourth grade and 0.152 at the end of fourth grade. Treated students also did better on addition problems (0.081 to 0.104 SD). Effects grew from 0.138 SD in the first cohort to 0.525 SD in the third as dosage rose and materials were refined (Álvarez Marinelli, Berlinski and Busso 2024).",
+        "keyOutcomes": [
+          {
+            "metric": "Overall literacy score",
+            "effect": "+0.270 SD at end of grade 3; +0.152 SD one year later",
+            "source": "Álvarez Marinelli, Berlinski and Busso 2024"
+          },
+          {
+            "metric": "Math (addition problems)",
+            "effect": "+0.081 to 0.104 SD",
+            "source": "Álvarez Marinelli, Berlinski and Busso 2024"
+          },
+          {
+            "metric": "Literacy effect by cohort",
+            "effect": "Grew from 0.138 SD (cohort 1) to 0.525 SD (cohort 3)",
+            "source": "Álvarez Marinelli, Berlinski and Busso 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Álvarez Marinelli, Horacio; Berlinski, Samuel; Busso, Matías",
+            "year": 2024,
+            "title": "Remedial Education: Evidence from a Sequence of Experiments in Colombia",
+            "methodology": "rct",
+            "journal": "Journal of Human Resources",
+            "doi": "10.3368/jhr.0320-10801R2",
+            "url": "https://jhr.uwpress.org/content/59/1/141",
+            "keyFinding": "In three randomized cohorts of struggling third-grade readers in Manizales (2015 to 2017), small-group remedial tutorials raised literacy scores by 0.270 SD at the end of third grade and 0.152 SD a year later, improved addition scores by 0.081 to 0.104 SD, and grew more effective across cohorts (0.138 to 0.525 SD) as dosage rose and materials were refined."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Alcaldía de Manizales",
+            "year": 2026,
+            "title": "Aprendamos Todos a Leer, alfabetización desde los primeros años",
+            "source": "Centro de Información, Alcaldía de Manizales",
+            "url": "https://centrodeinformacion.manizales.gov.co/aprendamos-todos-a-leer-alfabetizacion-desde-los-primeros-anos/"
+          },
+          {
+            "authors": "Fundación Luker",
+            "year": 2026,
+            "title": "Proyectos de Educación: Aprendamos Todos a Leer",
+            "source": "Fundación Luker",
+            "url": "https://fundacionluker.org.co/proyecto/proyectos-de-educacion/"
+          }
+        ],
+        "jurisdiction": "Manizales"
+      },
+      "applied": [
+        "Scope: the generic \"Programa de Tutores de Lectura\" could not be identified, and its evidence came from studies of other programs. Re-anchored the entry to the program the audit identified and I confirmed: Aprendamos Todos a Leer, run by the Manizales Secretaría de Educación with Fundación Luker, whose remedial tutoring component was evaluated in randomized cohorts. Renamed it, set jurisdiction Manizales and yearStart 2014 (Fundación Luker: \"se desarrolla desde el 2014\"). Status stays active and regional: the city reported on the program in September 2026.",
+        "summaryLong: rewritten from the Fundación Luker and city pages and the JHR article; removed \"one-on-one, 30 minutes daily, first and second grade\" and the claim of multiple RCTs with persistent effects on literacy and math years later.",
+        "mechanisms: replaced the one-on-one description with the small-group design from the JHR article.",
+        "coverage: \"multiple school districts\" replaced with the Manizales scope reported in the JHR article.",
+        "impactSummary: rewritten from the JHR article; the 0.27 SD figure now comes from the Colombian study (end of third grade), not from Banerjee et al. 2007, an India study.",
+        "keyOutcomes: all from Álvarez Marinelli, Berlinski and Busso 2024 with numbers read in the article. Dropped the grade repetition outcome (no identifiable source).",
+        "Removed NOT_FOUND study \"Literacy Tutoring Programs: Replication and Persistence of Effects\" (Borman et al. 2020). Added the audit-named replacement, Álvarez Marinelli, Berlinski and Busso (IDB working paper 2019, doi 10.18235/0002075), in its published form: Journal of Human Resources 59(1), 2024 (open access; I read the PDF, which confirms the Manizales setting and the Fundación Luker partnership).",
+        "Removed NOT_FOUND reference \"Tutoring Policy Insights\" (J-PAL 2019). Added the city page (8 September 2026) and the Fundación Luker program page as references. The Luker page is undated; 2026 is the year I accessed it.",
+        "evidenceQuality high to moderate: the evidence is one well-designed study of three randomized cohorts in one city by one team. The audit argued this supports high; I read the table as asking for more than one independent study."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "costa-rica-avancemos",
+      "entry": {
+        "id": "costa-rica-avancemos",
+        "entryType": "documented",
+        "name": "Avancemos Conditional Cash Transfer Program",
+        "nameLocal": "Programa Avancemos",
+        "country": "costa-rica",
+        "yearStart": 2006,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "Costa Rica's national conditional cash transfer, created in 2006, pays monthly subsidies to poor families so adolescents stay in school instead of working. Administered by IMAS, it reached about 274,000 students in 2023 and was given a permanent legal basis by Law 9617.",
+        "summaryLong": "Avancemos was established on 8 May 2006 to reduce secondary school dropout among adolescents from families in poverty, on the premise that a monetary subsidy conditional on school attendance offsets the opportunity cost of adolescent work. The program is administered by the Instituto Mixto de Ayuda Social (IMAS), with beneficiaries selected through the national social registry (SINIRUBE), and is coordinated with the Ministry of Public Education and the Ministry of Labor. Law No. 9617 of 2018 strengthened the program's legal foundation.\n\nTransfers are paid monthly to families conditional on enrollment and permanence in the education system. In 2023 amounts were 18,000 colones per month for primary students and 30,000 to 40,000 colones for secondary students depending on grade, and the government programmed transfers for about 274,000 students. Originally focused on secondary students, the conditional transfer scheme now also covers students in primary education under the IMAS benefit structure. Two quasi-experimental evaluations have found positive effects on attendance, permanence and reinsertion of dropouts.",
+        "objectives": [
+          "Reduce dropout and promote permanence in secondary education among adolescents in poverty",
+          "Offset the opportunity cost of adolescent labor through a monthly cash subsidy",
+          "Promote reinsertion of out-of-school youth into the education system",
+          "Link poor families to the social protection system through the national beneficiary registry"
+        ],
+        "mechanisms": "IMAS pays a monthly cash transfer to eligible families identified through the SINIRUBE social registry, conditional on the student's enrollment, attendance, and permanence in primary or secondary education. Amounts increase with education level (18,000 colones for primary, 30,000 for lower secondary, 40,000 for upper secondary per month in 2023). Noncompliance with study conditions leads to suspension of the benefit.",
+        "coverage": "About 274,000 students programmed to receive transfers in 2023 (Government of Costa Rica / IMAS); the program operates nationwide and is targeted to households in poverty or extreme poverty.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A first-year evaluation using a 2006 to 2007 household survey panel with propensity score matching and difference-in-differences found that Avancemos reduced secondary school dropout and increased reinsertion: for 10% to 16% of students who stayed in school, the program was the reason (Mata and Hernández 2015). A later propensity score matching analysis of household surveys for 2006 to 2014 finds that the program raised attendance among beneficiaries by about 27% and schooling by 0.72 years and lowered the likelihood of adolescent labor participation by 6% (Meza-Cordero and Gulemetova 2023). There is no experimental evidence, and the two studies estimate different outcomes on different samples.",
+        "keyOutcomes": [
+          {
+            "metric": "School permanence (avoided dropout)",
+            "effect": "For 10% to 16% of secondary students who stayed in school in the first year, the program was the reason",
+            "source": "Mata and Hernández 2015"
+          },
+          {
+            "metric": "Attendance and attainment",
+            "effect": "About +27% attendance and +0.72 years of schooling; 6% lower likelihood of adolescent labor participation (2006 to 2014)",
+            "source": "Meza-Cordero and Gulemetova 2023"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Mata, Catherine and Hernández, Karla",
+            "year": 2015,
+            "title": "Evaluación de impacto de la implementación de transferencias monetarias condicionadas para educación secundaria en Costa Rica (Avancemos)",
+            "methodology": "propensity-score",
+            "journal": "Revista de Ciencias Económicas",
+            "doi": "10.15517/rce.v33i1.19964",
+            "url": "https://revistas.ucr.ac.cr/index.php/reconomicas/article/view/6210",
+            "keyFinding": "Using a 2006 to 2007 household survey panel with propensity score matching and difference-in-differences, the program reduced dropout and increased reinsertion in its first year: for 10% to 16% of students who did not leave secondary school, Avancemos was the reason."
+          },
+          {
+            "authors": "Meza-Cordero, Jaime A. and Gulemetova, Michaela",
+            "year": 2023,
+            "title": "Re-evaluating the behavioral change from conditional cash transfers: Evidence from the Avancemos National Program in Costa Rica",
+            "methodology": "propensity-score",
+            "journal": "Poverty & Public Policy",
+            "doi": "10.1002/pop4.359",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/pop4.359",
+            "keyFinding": "Using propensity score matching on the National Household Survey (2006 to 2014), Avancemos increased attendance among beneficiaries by about 27% and schooling by 0.72 years and decreased the likelihood of labor participation by 6%. The authors argue economic vulnerability is not the only or main cause of dropout."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Instituto Mixto de Ayuda Social (IMAS)",
+            "year": 2024,
+            "title": "Avancemos: descripción del beneficio",
+            "source": "IMAS, Government of Costa Rica",
+            "url": "https://www.imas.go.cr/es/beneficios/avancemos-0"
+          },
+          {
+            "authors": "Ministerio de Trabajo y Seguridad Social",
+            "year": 2023,
+            "title": "Gobierno de la República beneficiará a 274.000 estudiantes del programa Avancemos",
+            "source": "Government of Costa Rica",
+            "url": "https://www.mtss.go.cr/prensa/comunicados/2023/enero/cp_24_01_2023_imas.html"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            235
+          ]
+        }
+      },
+      "applied": [
+        "impactSummary: attributed the 10 to 16 percent permanence estimate to Mata and Hernández 2015 and the attendance, schooling and labor estimates to Meza-Cordero and Gulemetova 2023, with numbers from each abstract.",
+        "keyOutcomes[0]: source corrected to Mata and Hernández 2015, the first-year study that reports it (audit fix, confirmed in its abstract). keyOutcomes[1]: added the magnitudes from the Meza-Cordero and Gulemetova abstract.",
+        "Meza-Cordero and Gulemetova FINDING_FIX: methodology propensity-score, keyFinding with the abstract estimates.",
+        "Added Mata and Hernández 2015 (Revista de Ciencias Económicas 33(1), doi 10.15517/rce.v33i1.19964), named by the audit as the source of the permanence estimate; I opened the journal page and read its abstract.",
+        "summaryLong: \"several\" evaluations changed to \"two\", matching the evaluations listed.",
+        "evidenceQuality kept at moderate: two independent quasi-experimental studies with consistent positive findings."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "costa-rica-preschool-sms-covid",
+      "entry": {
+        "id": "costa-rica-preschool-sms-covid",
+        "entryType": "documented",
+        "name": "Preschool SMS Remote Learning Campaign",
+        "nameLocal": "Campaña de mensajes SMS para educación preescolar remota",
+        "country": "costa-rica",
+        "yearStart": 2020,
+        "yearEnd": 2020,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "early-childhood",
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Costa Rica remote-learning intervention that sent parents of preschool students SMS messages with simple learning activities during COVID-19 school closures.",
+        "summaryLong": "During COVID-19 school closures, Costa Rica's Ministry of Public Education remote-learning strategy included regular SMS messages to parents of four- and five-year-old public preschool students. The messages offered simple activities and parenting guidance intended to increase parent engagement with children's learning at home. The intervention is useful for comparing low-cost remote early-childhood supports during emergency school closures.",
+        "objectives": [
+          "Support preschool learning during COVID-19 school closures",
+          "Increase parent engagement in home learning activities",
+          "Provide low-cost remote guidance to families with preschool children"
+        ],
+        "mechanisms": "Parents received regular SMS messages with short, actionable activities to support early numeracy, literacy, and cognitive development at home. Messages also addressed parenting style, time management, healthy habits, and routines conducive to learning.",
+        "coverage": "Randomized field experiment with 691 parent networks of public preschool students",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized field experiment found that after 15 weeks, children whose families received SMS messages scored 0.11-0.12 standard deviations higher on cognitive skills than the control group.",
+        "keyOutcomes": [
+          {
+            "metric": "Cognitive skills",
+            "effect": "+0.11 to +0.12 SD after 15 weeks",
+            "source": "Hernandez-Agramonte et al. 2024"
+          },
+          {
+            "metric": "Parent involvement",
+            "effect": "Suggestive evidence of increased parent engagement in proposed learning activities",
+            "source": "Hernandez-Agramonte et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Hernandez-Agramonte, Juan Manuel; Namen, Olga; Naslund-Hadley, Emma; Biehl, Maria Loreto",
+            "year": 2024,
+            "title": "Supporting early childhood development remotely: Experimental evidence from SMS messages",
+            "methodology": "rct",
+            "journal": "Journal of Development Economics",
+            "doi": "10.1016/j.jdeveco.2023.103201",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0304387823001578",
+            "keyFinding": "Regular text messages to parents raised preschool children's cognitive skills by 0.11-0.12 standard deviations after 15 weeks."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Hernández-Agramonte, Juan Manuel; Namen, Olga; Näslund-Hadley, Emma; Biehl, Maria Loreto",
+            "year": 2024,
+            "title": "Supporting Early Childhood Development Remotely: Experimental Evidence from SMS Messages",
+            "source": "Journal of Development Economics (copy hosted by Innovations for Poverty Action)",
+            "url": "https://poverty-action.org/sites/default/files/2023-11/1-s2.0-S0304387823001578-main.pdf",
+            "doi": "10.1016/j.jdeveco.2023.103201"
+          }
+        ]
+      },
+      "applied": [
+        "Reference CITATION_FIX: the IPA file is a copy of the journal article, so authors, year 2024, journal and DOI now match the article (Crossref).",
+        "evidenceQuality high to moderate: one randomized field experiment."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "costa-rica-results-education",
+      "entry": {
+        "id": "costa-rica-results-education",
+        "entryType": "documented",
+        "name": "Costa Rica Results in Education",
+        "nameLocal": "Resultados en Educación Costa Rica",
+        "country": "costa-rica",
+        "yearStart": 2024,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion",
+          "teacher-reform",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "early-childhood"
+        ],
+        "summaryShort": "World Bank-supported project to improve foundational learning, digital competencies, and employability skills for one million Costa Rican students.",
+        "summaryLong": "The World Bank's Board approved the Costa Rica Results in Education (CORE) project on 6 December 2024. It is designed to reach one million students (51% girls) in public preschool, primary and secondary education administered by the Ministry of Public Education (MEP), and to improve foundational learning, digital competencies, employability skills and the testing and grading systems. As of the 1 December 2026 check, the latest World Bank Implementation Status and Results Report (archived April 2026) listed the US$200 million loan as signed but not yet effective, with nothing disbursed, pending ratification by the Legislative Assembly and the setup of a project implementation unit and operational manual.",
+        "objectives": [
+          "Improve foundational learning outcomes",
+          "Develop digital competencies for students",
+          "Enhance employability skills",
+          "Address post-pandemic learning losses"
+        ],
+        "mechanisms": "Investment project financing of US$200 million from the World Bank to the Ministry of Public Education for foundational learning, digital competencies and employability skills, and for testing and grading systems. Planned activities include pedagogical platforms for about 90,000 teachers and administrative staff, digital tools for about 18,000 MEP employees, and upgrades reaching about 180,000 technical program students and 50,000 Indigenous, migrant and refugee students.",
+        "coverage": "1 million students (51% girls) in public preschool, primary, and secondary education",
+        "evidenceQuality": "none",
+        "impactSummary": "No impact evaluation was located, and the project had not started disbursing as of the check date. The Ministry of Public Education administers national standardized tests by subject under Executive Decree 45509-MEP, which could serve to measure learning outcomes once the project is under way.",
+        "keyOutcomes": [],
+        "evaluations": [],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2024,
+            "title": "World Bank Approves Funding to Transform Education in Costa Rica and Bridge the Digital Divide",
+            "source": "World Bank Press Release",
+            "url": "https://www.worldbank.org/en/news/press-release/2024/12/04/banco-mundial-transforma-educacion-costa-rica-reduce-brecha-digital"
+          },
+          {
+            "authors": "World Bank",
+            "year": 2026,
+            "title": "Costa Rica Results in Education (CORE) (P181174): Implementation Status and Results Report, Seq. 3",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/099040526051099904/pdf/P181174-5d533dbd-48cc-4a59-951d-6f68342fad62.pdf"
+          },
+          {
+            "authors": "Ministerio de Educación Pública",
+            "year": 2026,
+            "title": "Pruebas Nacionales Estandarizadas",
+            "source": "Dirección de Gestión y Evaluación de la Calidad, MEP",
+            "url": "https://dgec.mep.go.cr/pruebas-nacionales-estandarizadas/"
+          }
+        ]
+      },
+      "applied": [
+        "summaryLong: restated the approval date, intended coverage and aims from the World Bank release; added that the loan had not become effective as of the check date (World Bank ISR, April 2026: \"Not Effective\", 0 disbursed, pending ratification); removed the unsourced PISA, COVID and \"historically strong\" claims and \"aims to\".",
+        "impactSummary: removed the claim that national exams were eliminated in 2018 and the research-opportunity sentence; the MEP assessment page shows national standardized tests are administered under Decree 45509-MEP.",
+        "Press release reference CITATION_FIX: full title. Added the April 2026 World Bank status report (loan status) and the MEP assessment page as references.",
+        "evidenceQuality kept at none: no evaluation exists.",
+        "mechanisms: dropped \"Comprehensive\" and the unverified claim of results-based financing (the World Bank status report lists the project as Investment Project Financing); restated planned activities from the World Bank release."
+      ],
+      "skipped": [
+        {
+          "field": "implementationStatus",
+          "why": "status needs operator. The loan was signed but had no disbursement and was not yet effective (World Bank ISR archived April 2026). Per the brief, isActive and implementationStatus are left as they are, and summaryLong now says the loan had not become effective as of the check date."
+        }
+      ]
+    },
+    {
+      "id": "cuba-education-system",
+      "entry": {
+        "id": "cuba-education-system",
+        "entryType": "documented",
+        "name": "Cuban Universal Education System",
+        "nameLocal": "Sistema Nacional de Educación",
+        "country": "cuba",
+        "yearStart": 1961,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "tertiary",
+          "teachers",
+          "all"
+        ],
+        "summaryShort": "Cuba's free, centrally planned public education system, which achieved near-universal literacy and ranked first in the first regional learning assessment of the late 1990s, though it faces recent challenges.",
+        "summaryLong": "Cuba's education system, transformed after the 1961 Literacy Campaign, achieved remarkable outcomes: universal enrollment, near-universal adult literacy, and top regional performance in mathematics and science. Cuba was the only LAC country to meet all UNESCO Education for All 2000-2015 goals. The system emphasizes teacher training as lifelong process, with 75-97% of teachers holding university degrees. However, recent challenges include teacher shortages, young people preferring tourism jobs, and declining university enrollment.",
+        "objectives": [
+          "Provide universal free education at all levels",
+          "Maintain high teacher quality through continuous training",
+          "Achieve educational equity across regions and populations"
+        ],
+        "mechanisms": "Centralized public education system with intensive pre-service and in-service teacher training. Fifteen pedagogical institutes provide formal teacher preparation. All teachers certified with majority holding university degrees. Continuous assessment and participatory teacher evaluation process.",
+        "coverage": "Universal coverage from primary through higher education",
+        "evidenceQuality": "low",
+        "impactSummary": "A 2000 World Bank country study describes universal enrollment and attendance, nearly universal adult literacy and consistent quality across classrooms. It reports that the number of illiterate people fell from over one million in 1959 to 241,000 out of 11 million in the mid-1990s, and that in a regional study of the late 1990s Cuba ranked first in math and science at all grade levels, often by as much as two standard deviations (Gasperini 2000). These are descriptive comparisons, not estimates of the effect of specific policies, and they predate the economic difficulties and teacher shortages reported since.",
+        "keyOutcomes": [
+          {
+            "metric": "Illiterate population",
+            "effect": "Over one million in 1959; 241,000 of 11 million in the mid-1990s",
+            "source": "Gasperini 2000"
+          },
+          {
+            "metric": "Regional assessment (late 1990s)",
+            "effect": "Ranked first in math and science at all grade levels, often by up to two standard deviations",
+            "source": "Gasperini 2000"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gasperini, Lavinia",
+            "year": 2000,
+            "title": "The Cuban Education System: Lessons and Dilemmas",
+            "methodology": "descriptive",
+            "journal": "World Bank, Education Reform and Management Publication Series, Country Studies, Vol. I No. 5",
+            "keyFinding": "A descriptive country study (July 2000) that documents universal enrollment, nearly universal adult literacy, gender equity and first place in a late-1990s regional assessment, and attributes these to continuity of strategy, sustained investment and teacher training, while noting economic and governance challenges.",
+            "url": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Gasperini, Lavinia",
+            "year": 2000,
+            "title": "The Cuban Education System: Lessons and Dilemmas",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "summaryShort: dropped \"comprehensive\" and dated the regional ranking.",
+        "impactSummary: rewritten from what the Gasperini 2000 country study states (read in the World Bank PDF); removed the EFA claim, the 1961 campaign figures (they belong to the literacy campaign entry and their source mixes years) and the degree counts, which the audit notes are not enrollment and have no dated source here.",
+        "keyOutcomes: both now cite Gasperini 2000, the study in evaluations, with its figures; the regional ranking is dated to the late 1990s study it refers to.",
+        "Gasperini 2000 CITATION_FIX: author, series and url (World Bank PDF opened; cover shows Vol. I No. 5, July 2000).",
+        "Reference: added the url to the same Gasperini document.",
+        "evidenceQuality moderate to low: the only study is a descriptive country review with no impact design."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0]",
+          "why": "The audit replacement cites Lorenzetto and Neys 1965 (UNESCO mission, 3.9% post-campaign and 23% from the 1953 census). The PDF host did not respond, so I could not open it; that report is also not an evaluation listed here. I replaced the outcome with literacy figures I read in Gasperini 2000."
+        },
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement cites ERCE 2019. The UNESCO page returned 429 and the archived Cuba release would not download as a PDF, so I could not read the results, and ERCE is not in evaluations. I kept the ranking but sourced and dated it to Gasperini 2000, which states it."
+        }
+      ]
+    },
+    {
+      "id": "cuba-literacy-campaign",
+      "entry": {
+        "id": "cuba-literacy-campaign",
+        "entryType": "documented",
+        "name": "Cuban National Literacy Campaign",
+        "nameLocal": "Campana Nacional de Alfabetizacion en Cuba",
+        "country": "cuba",
+        "yearStart": 1961,
+        "yearEnd": 1961,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum",
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "all",
+          "rural",
+          "low-income",
+          "women-girls"
+        ],
+        "summaryShort": "A one-year national mobilization in 1961 in which more than 250,000 volunteer teachers, many of them urban students, taught reading and writing to over 700,000 adults; Cuba then reported illiteracy at 3.9 percent of its population.",
+        "summaryLong": "Declared by the revolutionary government as the 'Year of Education,' the 1961 Cuban National Literacy Campaign ran from January to December 1961, with the most intensive phase between April and December. Around 268,000 volunteers, including some 100,000 student brigadistas of the Conrado Benitez brigades, many of them teenagers and a majority young women, moved to the countryside, lived with illiterate families, and taught basic reading and writing using the standardized primers Venceremos and Alfabeticemos, which combined phonics instruction with revolutionary themes. The campaign reported that 707,212 of the 979,207 illiterate people it had enumerated, or 72.2 percent, became literate by the end of 1961, and that people who had not become literate made up 3.9 percent of the population. The last pre-revolution census, in 1953, had recorded illiteracy of about 23 percent (41.7 percent in rural areas); the two figures come from different sources and dates. A UNESCO mission that visited Cuba in 1964 endorsed the results and described the campaign's scale and organization as exceptional, and the model later influenced literacy campaigns in other countries.",
+        "objectives": [
+          "Eliminate adult illiteracy across Cuba within one year",
+          "Extend basic education to rural and marginalized populations excluded from schooling",
+          "Mobilize urban youth as volunteer literacy teachers in the countryside",
+          "Consolidate a mass base for the subsequent expansion of the national education system"
+        ],
+        "mechanisms": "The government closed schools for several months in 1961 and recruited student volunteers, alongside professional teachers and adult worker volunteers, into literacy brigades. Brigadistas were given short training, a uniform, a lantern, and standardized teaching materials, then assigned to live with rural families while teaching them nightly. A national census located illiterate adults, progress was tracked through letters that new readers wrote to Fidel Castro, and the campaign concluded in December 1961 with Cuba declared a 'territory free of illiteracy.'",
+        "coverage": "707,212 adults reported taught to read and write during 1961 by roughly 268,000 volunteer teachers, including about 100,000 youth brigadistas.",
+        "evidenceQuality": "low",
+        "impactSummary": "No counterfactual evaluation exists; the evidence is historical and descriptive. The 1964 UNESCO mission described the campaign's organization, its primer-based instruction with final tests and diplomas, and post-literacy follow-up, and reproduced the campaign's reported results: 707,212 of 979,207 enumerated illiterates (72.2 percent) became literate in 1961, and those remaining were 3.9 percent of the population. That end-of-campaign figure is administrative reporting and is not directly comparable with the roughly 23 percent illiteracy in the 1953 census. Historians note the literacy standard achieved was basic and that the campaign also served political mobilization goals.",
+        "keyOutcomes": [
+          {
+            "metric": "Reported illiteracy after the campaign",
+            "effect": "707,212 of 979,207 enumerated illiterates (72.2 percent) became literate in 1961; 3.9 percent of the population remained illiterate, per campaign reporting",
+            "source": "Lorenzetto and Neys 1965"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lorenzetto, Anna and Neys, Karel",
+            "year": 1965,
+            "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: UNESCO Report",
+            "methodology": "descriptive",
+            "journal": "UNESCO",
+            "url": "https://files.eric.ed.gov/fulltext/ED051486.pdf",
+            "keyFinding": "The UNESCO mission that visited Cuba in 1964 documented the campaign's organization, volunteer structure, primer-based instruction with final tests and post-literacy follow-up, and reproduced the campaign's reported result: 707,212 people became literate in 1961 and 3.9 percent of the population remained illiterate."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "UNESCO",
+            "year": 1970,
+            "title": "Equality of Access of Women to Literacy: Comparative Study (ED/MD/14)",
+            "source": "UNESCO (ERIC ED051486)",
+            "url": "https://files.eric.ed.gov/fulltext/ED051486.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "summaryShort: no longer presents the 23 to under 4 percent comparison as a one-year drop; the two figures come from the 1953 census and the 1961 campaign report.",
+        "summaryLong: restated the results as the campaign reported them (707,212 of 979,207, 72.2 percent; 3.9 percent of the population) and separated the 1953 census baseline (41.7 percent rural), from the UNESCO 1970 study that summarizes the mission report.",
+        "coverage: removed the \"fell from about 23 percent to 3.9 percent\" clause, which compares figures from different sources and years.",
+        "impactSummary: replaced the \"drop from roughly 23 percent to 3.9 percent in one year\" with the campaign's reported figures and a note that they are not comparable with the 1953 census.",
+        "keyOutcomes[0]: restated as reported end-of-campaign figures, not a change from the 1953 census (audit fix). Figures read in the UNESCO 1970 comparative study, which cites the mission report.",
+        "Lorenzetto and Neys FINDING_FIX: full author names, title and keyFinding. The audit url (maestrathefilm.org) did not resolve and WorldCat returned 403, so I could not open the report itself. I read its figures in the UNESCO 1970 study \"Equality of Access of Women to Literacy\" (ERIC ED051486), which cites it, and set that as the url. The author names match a Springer chapter citation.",
+        "evidenceQuality kept at low: a descriptive historical account of administrative results."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences[0]",
+          "why": "The audit corrected this reference to the Lorenzetto and Neys report at a maestrathefilm.org url that did not resolve. The reference duplicated the evaluation, so I replaced it with the UNESCO 1970 study I read, which reports the same figures and cites the mission report."
+        }
+      ]
+    },
+    {
+      "id": "dominican-republic-progresando",
+      "entry": {
+        "id": "dominican-republic-progresando",
+        "entryType": "documented",
+        "name": "Progresando con Solidaridad",
+        "acronym": "PROSOLI",
+        "country": "dominican-republic",
+        "yearStart": 2012,
+        "yearEnd": 2021,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Dominican Republic's integrated social protection program combining cash transfers with socioeconomic accompaniment services to promote human capital development.",
+        "summaryLong": "Progresando con Solidaridad (PROSOLI) was the Dominican Republic's main social protection program from 2012, when the conditional cash transfer program Solidaridad and the Progresando accompaniment program were brought together in the social protection network. Beyond cash transfers such as Comer es Primero for food and the education transfers ILAE (primary) and BEEP (secondary), it provided home visits, family schools and links to other services. In 2020 it also paid the temporary Quédate en Casa transfer during COVID-19. Decree 377-21 of June 2021 renamed it Supérate, transferred its components and budget to the new program, and repealed the decrees that organized it.",
+        "objectives": [
+          "Reduce poverty and extreme poverty",
+          "Promote human capital development",
+          "Provide integrated social support services",
+          "Enable graduation from poverty"
+        ],
+        "mechanisms": "Monthly cash transfers conditional on education and health requirements. Socioeconomic accompaniment through family promoters. Links to complementary social services. SIUBEN targeting system for eligibility.",
+        "coverage": "In 2020, 863,524 families received Comer es Primero, 85,882 families the primary school attendance incentive (ILAE) and 149,370 families the secondary school bonus (BEEP)",
+        "evidenceQuality": "none",
+        "impactSummary": "No evaluation of PROSOLI's educational effects was identified. The 2020 institutional report documents coverage by benefit: 863,524 families received Comer es Primero, and 85,882 and 149,370 families received the primary and secondary education transfers, which were tied to school enrollment and attendance. Supérate replaced PROSOLI in 2021.",
+        "keyOutcomes": [],
+        "evaluations": [],
+        "keyReferences": [
+          {
+            "authors": "Progresando con Solidaridad",
+            "year": 2020,
+            "title": "Memoria institucional año 2020: Programa Progresando con Solidaridad",
+            "source": "Progresando con Solidaridad",
+            "url": "https://transparencia.superate.gob.do/document/Download?id=7440"
+          },
+          {
+            "authors": "Presidencia de la República Dominicana",
+            "year": 2021,
+            "title": "Decreto núm. 377-21 que crea el programa Supérate",
+            "source": "SITEAL, IIEP-UNESCO",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            860,
+            1165,
+            3916
+          ]
+        }
+      },
+      "applied": [
+        "Status: yearEnd 2021, isActive false, implementationStatus ended. Decree 377-21 of 14 June 2021 renames Progresando con Solidaridad as Supérate, transfers its components and budget, and repeals decrees 536-05 and 488-12. The program continues under a new name; I treat the entry as ended because it is about the named PROSOLI program created in 2012, and name Supérate as successor in summaryLong.",
+        "summaryLong: added the 2021 succession by Supérate (Decree 377-21) and the transfer names from the 2020 institutional report; removed the unsourced 900,000 household figure.",
+        "objectives: \"comprehensive\" replaced with \"integrated\" (prose rule).",
+        "coverage: replaced \"approximately 900,000 households\" with benefit-specific counts from the Memoria institucional 2020, as the audit asked.",
+        "impactSummary: removed the claim of emerging educational evidence; states coverage from the administrative report and the 2021 succession.",
+        "keyOutcomes: emptied. Coverage and the attendance requirement come from an administrative report and describe design, not effects, and the poverty-reduction outcome had no source (World Bank 2018 not found).",
+        "Removed NOT_FOUND study \"Dominican Republic Social Protection Assessment\" (World Bank 2018). No evaluation remains.",
+        "Memoria 2020 reference CITATION_FIX: full title and url (opened); year kept at 2020. Added Decree 377-21 as the status source.",
+        "evidenceQuality emerging to none: no evaluation study remains (the brief sets none when none remains; the audit proposed low)."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0]",
+          "why": "The audit replacement (Comer es Primero coverage, PROSOLI Memoria 2020) is an administrative count, not an evaluation finding. I moved the confirmed figure (863,524 families) to coverage and impactSummary."
+        },
+        {
+          "field": "keyOutcomes[2]",
+          "why": "The audit replacement describes a design feature (education transfers tied to attendance), not an outcome. Described in impactSummary instead."
+        }
+      ]
+    },
+    {
+      "id": "dr-jornada-escolar-extendida",
+      "entry": {
+        "id": "dr-jornada-escolar-extendida",
+        "entryType": "documented",
+        "name": "Extended School Day Program",
+        "nameLocal": "Jornada Escolar Extendida",
+        "acronym": "JEE",
+        "country": "dominican-republic",
+        "yearStart": 2011,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "extended-day",
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Policy that doubled the public school day from 4 to 8 hours with school meals included, piloted in 2011 and massively expanded after the country began allocating 4 percent of GDP to pre-university education in 2013. It now covers most public school students.",
+        "summaryLong": "The Jornada Escolar Extendida began as a pilot in the 2011-2012 school year with under 9,000 students and became the flagship education policy of President Danilo Medina's government. Its rapid expansion was financed by the historic decision, won by a sustained civil society campaign (the Yellow Movement), to allocate 4 percent of GDP to pre-university education starting with the 2013 budget, as already mandated by the 1997 education law but never fulfilled; the National Pact for Education Reform signed on April 1, 2014 consolidated the commitment. Under JEE, public schools move from half-day shifts to a single 8-hour day from roughly 8am to 4pm, with breakfast, lunch, and a snack provided, additional instructional time in core subjects, and extracurricular workshops. Enrollment under the modality grew from 8,969 students in 2011-2012 to over 1.3 million students in more than 5,500 schools by 2025, about 72 percent of the public school population, supported by one of Latin America's largest school construction drives.",
+        "objectives": [
+          "Extend daily instructional time in public schools from 4 to 8 hours",
+          "Improve learning outcomes in language and mathematics",
+          "Provide students with full daily nutrition through school meals",
+          "Support working families and reduce children's exposure to risks outside school"
+        ],
+        "mechanisms": "Schools converting to JEE abandon the traditional double-shift system and operate a single extended day of about 8 hours. The additional time is allocated to core academic subjects, tutoring, and arts, sports, and technology workshops. The school feeding institute INABIE provides breakfast, lunch, and a snack to all JEE students. Conversion required a large school construction and rehabilitation program to eliminate shared shifts, financed by the 4 percent of GDP allocation in force since 2013.",
+        "coverage": "From 8,969 students in the 2011-2012 pilot to 1,346,455 students in 5,527 schools by 2025, around 72 percent of public pre-university enrollment.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Two IDB studies exploit the gradual rollout of JEE across municipalities and over time. Greater municipal exposure, measured as the share of secondary students covered, reduced the incidence of teenage pregnancy, and the effect was stronger once coverage reached at least half of secondary students (Garganta, Pinto and Zentner 2022). An event study of 2010 to 2019 national test scores finds low and unstable average effects on secondary learning, with changes in gender gaps: the program appears to have favored girls on the low-stakes evaluation and improved boys' relative scores on high-stakes exams (Garganta, Pinto and Zentner 2024).",
+        "keyOutcomes": [
+          {
+            "metric": "Teenage fertility",
+            "effect": "Higher municipal JEE exposure reduced teenage pregnancies; stronger once coverage reached half of secondary students",
+            "source": "Garganta, Pinto and Zentner 2022"
+          },
+          {
+            "metric": "Secondary test scores",
+            "effect": "Low and unstable average effects; relative gains for girls on low-stakes tests and for boys on high-stakes exams",
+            "source": "Garganta, Pinto and Zentner 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Garganta, Santiago; Pinto, María Florencia; Zentner, Joaquín",
+            "year": 2022,
+            "title": "Extended School Day and Teenage Fertility in Dominican Republic",
+            "methodology": "difference-in-differences",
+            "journal": "Inter-American Development Bank Technical Note 2559",
+            "url": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic",
+            "keyFinding": "Exploiting geographic and time variation in the gradual rollout, higher municipal exposure to JEE (share of secondary students covered) reduced the incidence of teenage pregnancy, with a stronger effect once coverage reached at least half of secondary students.",
+            "doi": "10.18235/0004496"
+          },
+          {
+            "authors": "Garganta, Santiago; Pinto, María Florencia; Zentner, Joaquín",
+            "year": 2024,
+            "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+            "methodology": "difference-in-differences",
+            "journal": "Inter-American Development Bank",
+            "doi": "10.18235/0013303",
+            "url": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "keyFinding": "An event study of the gradual rollout using 2010-2019 national test scores finds low and unstable average impacts on secondary learning, but meaningful changes in gender gaps, with girls gaining in low-stakes tests and boys improving relative scores in high-stakes exams."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Caraballo, Enrique Darwin",
+            "year": 2015,
+            "title": "Teacher Policy in the Dominican Republic",
+            "source": "PREAL Blog (Inter-American Dialogue)",
+            "url": "https://prealblog.wordpress.com/2015/05/05/teacher-policy-in-the-dominican-republic/"
+          },
+          {
+            "authors": "Garganta, S., Pinto, M. F. and Zentner, J.",
+            "year": 2024,
+            "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+            "source": "IADB",
+            "url": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "doi": "10.18235/0013303"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            847
+          ]
+        }
+      },
+      "applied": [
+        "impactSummary: restated from the two abstracts; removed the unsourced descriptive claims on school climate, family time and nutrition and the cost comparison, which the learning paper does not estimate.",
+        "keyOutcomes[0]: source now names all three authors (Garganta, Pinto and Zentner 2022). keyOutcomes[1]: \"narrowing of gender gaps\" replaced with the abstract wording on gains by test stakes.",
+        "Garganta, Pinto and Zentner 2022 CITATION_FIX: third author, series (Technical Note 2559, per the audit and the IDB page), DOI 10.18235/0004496 (Crossref lists all three authors), url. Methodology set to difference-in-differences (geographic and time variation in rollout).",
+        "Teacher policy reference CITATION_FIX: url to the PREAL blog archive (opened). The post names Enrique Darwin Caraballo as author, so I used that instead of the audit’s \"PREAL\" and put PREAL and the Inter-American Dialogue in source.",
+        "Second reference CITATION_FIX: DOI 10.18235/0013303 added (Crossref).",
+        "evidenceQuality kept at moderate: two quasi-experimental rollout studies on different outcomes."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[0].effect",
+          "why": "The audit proposed \"associated with\". The study identifies a causal effect from rollout variation and its abstract says exposure \"reduces\" teenage pregnancies, so I kept causal wording."
+        }
+      ]
+    },
+    {
+      "id": "dr-republica-digital",
+      "entry": {
+        "id": "dr-republica-digital",
+        "entryType": "documented",
+        "name": "República Digital Educación",
+        "nameLocal": "República Digital Educación",
+        "country": "dominican-republic",
+        "yearStart": 2016,
+        "yearEnd": 2021,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Dominican Republic's initiative to bridge the digital divide through technology access, infrastructure, and digital skills development.",
+        "summaryLong": "República Digital was created by Decree 258-16 in September 2016 to give citizens access to technology, with an education component (República Digital Educación) that provided devices, connectivity and online platforms for students and teachers in public schools, with attention to gender equity and vulnerable groups. During COVID-19 school closures the government extended its platforms for remote learning. Decree 71-21 of February 2021 eliminated the program and transferred its functions to the new Gabinete de Transformación Digital. Digital education policy now falls under Agenda Digital 2030 (Decree 527-21); in March 2026 the Ministry of Education presented a National Digital Education Strategy approved by the National Education Council.",
+        "objectives": [
+          "Bridge the digital divide in education",
+          "Provide technology access for vulnerable populations",
+          "Strengthen technological infrastructure in schools",
+          "Develop digital skills for teachers and students"
+        ],
+        "mechanisms": "Device distribution, internet connectivity expansion, teacher digital training, and community technology centers. Integrated with broader education assessment reforms including development of national learning assessments.",
+        "coverage": "Public primary and secondary schools nationwide",
+        "evidenceQuality": "low",
+        "impactSummary": "No quantitative evaluation of the program was identified. A qualitative case study based on policy analysis and interviews with officials finds that the pandemic extension of the platforms did not reach vulnerable groups equally: low-income students lacked the resources for remote learning, there was no information on access for students with disabilities, and Haitian migrants and Dominicans of Haitian descent were left out (Diaz 2021).",
+        "keyOutcomes": [
+          {
+            "metric": "Access to remote digital learning",
+            "effect": "Barriers for low-income students, students with disabilities and Haitian migrants (qualitative)",
+            "source": "Diaz 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Diaz, Katia",
+            "year": 2021,
+            "title": "COVID-19 and Digital Learning in the Dominican Republic: Implications for Marginalized Communities",
+            "methodology": "qualitative",
+            "journal": "Current Issues in Comparative Education",
+            "doi": "10.52214/cice.v23i2.8560",
+            "keyFinding": "A case study based on policy analysis and interviews with local officials finds that extending República Digital platforms during COVID-19 left out vulnerable groups: low-income students faced cost barriers, access for students with disabilities was not addressed, and Haitian migrants and people of Haitian descent were left out."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ramírez, María José; Barón, Juan D.; Scheker, Ancell; Yanez Pagans, Monica",
+            "year": 2022,
+            "title": "How to reform learning assessment systems? Lessons from the Dominican Republic",
+            "source": "World Bank Blog",
+            "url": "https://blogs.worldbank.org/en/latinamerica/how-reform-learning-assessment-systems-lessons-dominican-republic"
+          },
+          {
+            "authors": "Presidencia de la República Dominicana",
+            "year": 2021,
+            "title": "Decreto núm. 71-21 que crea e integra el Gabinete de Transformación Digital",
+            "source": "Gaceta Oficial No. 11009",
+            "url": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf"
+          },
+          {
+            "authors": "Ministerio de Educación de la República Dominicana",
+            "year": 2026,
+            "title": "Luis Miguel De Camps impulsa Estrategia Nacional de Educación Digital para modernizar el sistema educativo",
+            "source": "MINERD",
+            "url": "https://www.minerd.gob.do/comunicaciones/noticias/luis-miguel-de-camps-impulsa-estrategia-nacional-de-educacion-digital-para-modernizar-el-sistema-educativo"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            543,
+            856
+          ]
+        }
+      },
+      "applied": [
+        "Status: yearEnd 2021, isActive false, implementationStatus ended. Article 11 of Decree 71-21 (Gaceta Oficial 11009, 11 February 2021) repeals Decree 258-16, which created República Digital, eliminates the program and hands its functions to the Gabinete de Transformación Digital, which decides whether its projects continue. The entry is about the named program, so I treat it as ended. (The audit cited article 8; the repeal is in article 11.)",
+        "summaryLong: added creation and repeal decrees and the successor framework (Decree 71-21, MINERD release of 18 March 2026 citing Agenda Digital 2030 and Decree 527-21); removed \"aims to\".",
+        "impactSummary: rewritten from the Diaz 2021 abstract; removed the 35 percent access figure (no source located), the World Bank assessment claim (a separate reform) and the research-opportunity sentence.",
+        "keyOutcomes[0]: replaced the untraced \"35% of students had access (MINERD 2021)\" with the qualitative finding of Diaz 2021, as the audit proposed.",
+        "Diaz reference CITATION_FIX applied (author Katia Diaz, year 2021, full title, journal, DOI; confirmed on Crossref) and moved from keyReferences to evaluations as a qualitative study, because its abstract says it studies the extension of República Digital and it is now the source of the key outcome. The audit url (an issue PDF) served a bot check, so I give the DOI instead.",
+        "World Bank blog reference CITATION_FIX: four authors, year 2022 (dated 26 October 2022 on the page), title and url. Added Decree 71-21 and the MINERD March 2026 release as references.",
+        "evidenceQuality kept at low: one qualitative case study."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "dr-teacher-wages",
+      "entry": {
+        "id": "dr-teacher-wages",
+        "entryType": "documented",
+        "name": "Teacher Standards and Wage Reform",
+        "country": "dominican-republic",
+        "yearStart": 2014,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Dominican Republic's teacher reforms under the 2014 education pact, which set professional standards, tightened initial teacher education and entry, and raised teacher pay; real teacher wages rose 31% from 2012 to 2016.",
+        "summaryLong": "As part of the reforms that followed the commitment to spend 4 percent of GDP on education and the National Education Pact 2014-2030, the Dominican Republic changed its teacher policies. In 2014 the Ministry of Education published professional and performance standards for the teaching career; in 2015 Normative Framework 09-15 set requirements for initial teacher education programs; and from 2017 applicants to education programs faced a stricter entry test. Teacher salaries also rose: real teacher wages increased 31 percent between 2012 and 2016, compared with 5 percent for other professions, a period that starts before the 2014 standards.",
+        "objectives": [
+          "Attract higher-quality candidates to teaching",
+          "Improve teacher retention",
+          "Raise professional standards",
+          "Improve educational outcomes"
+        ],
+        "mechanisms": "Increased entry requirements for teacher certification. New evaluation processes. Salary increases (real teacher wages rose 31% from 2012 to 2016). Professional development investments. Performance-linked compensation elements.",
+        "coverage": "All public school teachers (approximately 80,000)",
+        "evidenceQuality": "low",
+        "impactSummary": "No causal estimate of the reforms' effects on teacher quality or student learning was identified. A 2025 World Bank case study reports, citing Saavedra and Barón, that real teacher wages rose 31 percent from 2012 to 2016 against 5 percent for other professions. In its focus groups and survey of 425 principals in late 2024, 77 percent of principals said teacher education under the new framework prepares teachers to address students' learning challenges, while many noted new teachers lack practical classroom experience. These are perceptions, not measured effects.",
+        "keyOutcomes": [
+          {
+            "metric": "Real teacher wages",
+            "effect": "+31% from 2012 to 2016, against +5% for other professions",
+            "source": "Bullard, Arancibia and Barón 2025"
+          },
+          {
+            "metric": "Principals’ view of new teachers’ preparation",
+            "effect": "77% of 425 surveyed principals said reformed teacher education prepares teachers for students’ learning challenges (perception survey, 2024)",
+            "source": "Bullard, Arancibia and Barón 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Bullard, Kathryn; Arancibia, Violeta; Barón, Juan D.",
+            "year": 2025,
+            "title": "Dominican Republic: Strengthening the Teaching Profession through Initial Teacher Education Reforms (From Prospective to Prepared Teacher, Illustrative Case Study 10)",
+            "methodology": "descriptive",
+            "journal": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf",
+            "keyFinding": "The case study documents the 2014 professional standards, Normative Framework 09-15 for initial teacher education and stricter entry testing, and reports a 31% real rise in teacher wages from 2012 to 2016 against 5% for other professions. In a 2024 survey, 77% of 425 principals said graduates of reformed programs are adequately prepared, though many cited a lack of practical experience."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ministerio de Economía, Planificación y Desarrollo",
+            "year": 2018,
+            "title": "Informe sobre la puesta en marcha de los compromisos asumidos en el Pacto Nacional para la Reforma Educativa: Primer semestre 2018",
+            "source": "MEPyD, Unidad Asesora de Análisis Económico y Social",
+            "url": "https://www.ces.gob.do/ArchivosPortalCES/MEPYD-INFORME20181erSemestrePactoEducativo29-11-2018.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "summaryShort and summaryLong: described the 2014 standards, Normative Framework 09-15 and the entry test from the 2025 World Bank case study; the 31 percent figure now carries its comparison (5 percent for other professions) and the note that the period starts in 2012.",
+        "impactSummary: removed the unsupported claims of improved teacher quality and attractiveness; states the wage comparison and the principal survey results from the World Bank case study, labeled as descriptive.",
+        "keyOutcomes[0]: the wage outcome now cites the 2025 World Bank case study that reports it (audit fix). Added the principal survey result from the same study. Dropped keyOutcomes[2] (teacher applications, INAFOCAM 2019): no application series was found.",
+        "Removed NOT_FOUND study \"Dominican Republic Education Sector Review\" (World Bank 2018). Added the 2025 World Bank case study the audit cites for the wage figure, as a descriptive study; I read the PDF (authors on its first page).",
+        "Pact progress report CITATION_FIX: issuing body MEPyD, full title and url (cover confirms MEPyD/UAAES, first semester 2018).",
+        "mechanisms: salary sentence reworded to match the source wording.",
+        "evidenceQuality emerging to low: the only study is a descriptive case study with a perception survey."
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes[1]",
+          "why": "The audit replacement (entry standards set by the Plan de Educación Horizonte 2034) describes policy design, not an outcome, and I did not open the plan. I described the 2014 standards, Normative Framework 09-15 and the entry test in summaryLong from the World Bank case study instead."
         }
       ]
     }
