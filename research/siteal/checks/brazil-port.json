@@ -1,0 +1,359 @@
+[
+  {
+    "id": "brazil-programa-mais-professores-para-o-brasil-2025",
+    "source": "sample",
+    "field": "instrument",
+    "from": {
+      "type": "program"
+    },
+    "to": {
+      "type": "decree",
+      "reference": "Decreto 12.358/2025"
+    },
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12358.htm",
+    "applied": true
+  },
+  {
+    "id": "brazil-programa-mais-professores-para-o-brasil-2025",
+    "source": "sample",
+    "field": "summaryShort",
+    "from": "Combines a national teacher selection exam, incentives to place teachers where they are scarce, and grants and training for public basic education teachers.",
+    "to": "Creates a national teacher selection exam, grants that draw high-scoring Enem students into teaching degrees, grants for teachers who take posts where teachers are scarce, and teacher training.",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12358.htm",
+    "applied": true
+  },
+  {
+    "id": "brazil-programa-de-bolsa-permanencia-2013",
+    "source": "sample",
+    "field": "summaryShort",
+    "from": "Pays monthly grants to low-income undergraduates at federal higher education institutions, with larger grants for indigenous and quilombola students.",
+    "to": "Pays monthly grants to low-income undergraduates at federal higher education institutions; since 2016 new grants go only to indigenous and quilombola students.",
+    "evidenceUrl": "https://www.gov.br/pt-br/servicos/obter-bolsa-do-programa-de-bolsa-permanencia",
+    "applied": true
+  },
+  {
+    "id": "brazil-pacto-nacional-pela-retomada-de-obras-e-de-2023",
+    "source": "sample",
+    "field": "nameLocal",
+    "from": "Pacto Nacional pela Retomada de Obras e de Serviços de Engenharia Destinados à Educação Básica",
+    "to": "Pacto Nacional pela Retomada de Obras e de Serviços de Engenharia Destinados à Educação Básica e Profissionalizante e à Saúde",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14719.htm",
+    "applied": true,
+    "why": "Also applied to name and summaryShort, which now cover vocational schools and health facilities."
+  },
+  {
+    "id": "brazil-programa-de-bolsa-permanencia-2013",
+    "source": "gpt",
+    "field": "summaryShort",
+    "from": "larger grants for indigenous and quilombola students",
+    "to": "since 2016 new grants go only to indigenous and quilombola students",
+    "evidenceUrl": "https://www.gov.br/pt-br/servicos/obter-bolsa-do-programa-de-bolsa-permanencia",
+    "applied": true,
+    "why": "Same finding as the sample."
+  },
+  {
+    "id": "brazil-lei-da-reforma-universitaria-1968",
+    "source": "gpt",
+    "field": "summaryShort",
+    "from": "Set rules for organizing and running higher education, tied university teaching to research and linked higher education to secondary schooling.",
+    "to": "Set rules for organizing and running higher education and tied university teaching to research; the 1996 LDB revoked all of it except the article on appointing rectors.",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l5540.htm",
+    "applied": true,
+    "why": "Article 16 survived the 1996 repeal until Lei 15.367/2026. yearEnd stays 1996, when the law stopped governing higher education."
+  },
+  {
+    "id": "brazil-politica-nacional-de-equidade-educacao-para-as-2024",
+    "source": "gpt",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Portaria MEC 470/2024",
+    "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2026/resolucao-cd-fnde-no-8-de-7-de-maio-de-2026/@@download/file",
+    "applied": true,
+    "why": "Also a lead note. The gazette page returned a 150-character stub, so the year source is FNDE Resolução 8/2026, which cites the ordinance by number and date."
+  },
+  {
+    "id": "brazil-rede-certifica-2024",
+    "source": "gpt",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Portaria MEC 902/2024",
+    "evidenceUrl": "https://www.gov.br/mec/pt-br/rede-certifica",
+    "applied": true,
+    "why": "Also a lead note."
+  },
+  {
+    "id": "brazil-programa-dinheiro-direto-na-escola-1995",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Lei 11.947/2009",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11947.htm",
+    "applied": true,
+    "why": "The FNDE resolution that created the program in 1995 (as PMDE) was not found on any official site; MEC and ENAP date the start to 1995. Lei 11.947/2009 now governs PDDE, so it is cited as the governing instrument."
+  },
+  {
+    "id": "brazil-programa-dinheiro-direto-na-escola-equidade-2024",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Resolução CD/FNDE 8/2026",
+    "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2024/resolucao-no-17-de-15-de-agosto-de-2024",
+    "applied": true,
+    "why": "Resolução CD/FNDE 17/2024 created PDDE Equidade; Resolução 8/2026 revoked and replaced it."
+  },
+  {
+    "id": "brazil-programa-dinheiro-direto-na-escola-equidade-2024",
+    "source": "lead-rule",
+    "field": "yearStart",
+    "from": 2025,
+    "to": 2024,
+    "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2024/resolucao-no-17-de-15-de-agosto-de-2024",
+    "applied": true,
+    "why": "Creating instrument dated 15 August 2024; the MEC \"launch May 2025\" is the first adhesion cycle. Id changed from brazil-programa-dinheiro-direto-na-escola-equidade-2025."
+  },
+  {
+    "id": "brazil-sistema-de-avaliacao-da-educacao-basica-1990",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Decreto 9.432/2018",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9432.htm",
+    "applied": true,
+    "why": "INEP history says \"1990 - Saeb é criado\" with no instrument. Academic sources cite Portaria MEC 1.795/1994; no official copy found, so yearStart stays 1990 and the governing decree is cited."
+  },
+  {
+    "id": "brazil-sistema-de-selecao-unificada-2010",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": null,
+    "to": "Portaria Normativa MEC 2/2010",
+    "evidenceUrl": "https://www.gov.br/mec/pt-br/media/sesu/pdf/SISUPortariaNormativa2.pdf",
+    "applied": true
+  },
+  {
+    "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2007",
+    "source": "lead-rule",
+    "field": "entry",
+    "from": "held (no yearUrl)",
+    "to": "published gap entry, reference Decreto 7.219/2010",
+    "evidenceUrl": "https://www.gov.br/capes/en/access-to-information/actions-and-programs/basic-education-teaching-qualification/pibid/history",
+    "applied": true,
+    "why": "Year from CAPES history (first call 2007). The creating Portaria Normativa MEC 38/2007 has no official copy online, so the governing Decreto 7.219/2010 is the reference; status from CAPES call 10/2024, which cites the decree."
+  },
+  {
+    "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2026",
+    "source": "full",
+    "field": "summaryShort",
+    "from": "Makes the teaching initiation scholarship program a permanent state policy that pays teaching-degree students to work in public schools under supervision.",
+    "to": "Sets PIBID in law, with scholarships for teaching-degree students in every semester who train in public basic education schools under supervision by school and university teachers.",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15518.htm",
+    "applied": true,
+    "why": "The law institutes the program; it does not say \"permanent state policy\"."
+  },
+  {
+    "id": "brazil-programa-crianca-feliz-2016",
+    "source": "lead-rule",
+    "field": "isActive/statusUrl",
+    "from": "held (no status source)",
+    "to": "published, active; reference Decreto 8.869/2016, consolidated into Decreto 9.579/2018",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9579.htm",
+    "applied": true,
+    "why": "Compiled-decree rule: Decreto 9.579/2018 keeps the Criança Feliz articles, amended in 2023. Summary now states the home visits and Bolsa Família priority in the decree."
+  },
+  {
+    "id": "brazil-programa-de-apoio-a-planos-de-reestruturacao-e-2007",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm",
+    "to": null,
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm",
+    "applied": true,
+    "why": "Planned-terms rule: the five-year plan term in its own decree is not a closure source, and no official closure was found. Moved to held."
+  },
+  {
+    "id": "brazil-programa-brasil-alfabetizado-2003",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": "Decreto 4.834/2003",
+    "to": "Decreto 10.959/2022",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10959.htm",
+    "applied": true,
+    "why": "Decreto 4.834 was revoked by Decreto 6.093/2007, itself revoked by Decreto 10.959/2022, which governs the program as amended in 2024. Status now rests on that decree; summary says the grants go to volunteer literacy teachers."
+  },
+  {
+    "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+    "source": "lead-rule",
+    "field": "yearStart",
+    "from": 2017,
+    "to": 1985,
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto/1980-1989/1985-1987/d91542.htm",
+    "applied": true,
+    "why": "Decreto 91.542/1985 instituted the program; Decreto 9.099/2017 renamed and widened the same program and stays the reference. Id changed from brazil-programa-nacional-do-livro-e-do-material-2017."
+  },
+  {
+    "id": "brazil-programa-nacional-de-tecnologia-educacional-1997",
+    "source": "lead-rule",
+    "field": "yearStart",
+    "from": 2007,
+    "to": 1997,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/programa_nacional_de_informatica_na_educacao.pdf",
+    "applied": true,
+    "why": "ProInfo started in 1997 (MEC guidelines of July 1997, SITEAL nid 109); Decreto 6.300/2007 restructured it and stays the reference. Portaria MEC 522/1997 has no official copy online. Id changed from brazil-programa-nacional-de-tecnologia-educacional-2007."
+  },
+  {
+    "id": "brazil-programa-nacional-de-fomento-a-equidade-na-2025",
+    "source": "lead-rule",
+    "field": "yearStart",
+    "from": 2023,
+    "to": 2025,
+    "evidenceUrl": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2855421_sei_2854365_edital_n__23_2026.pdf/@@display-file/file",
+    "applied": true,
+    "why": "Procedures rule: the 2023 call is not the creating instrument; Portaria CAPES 102 of 24 April 2025 instituted Parfor Equidade. Id changed from brazil-programa-nacional-de-fomento-a-equidade-na-2023."
+  },
+  {
+    "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
+    "source": "full",
+    "field": "statusExpect",
+    "from": "revoked by a 2023 decree (unnamed)",
+    "to": "Revogado pelo Decreto nº 10.611, de 2023",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D10004.htm",
+    "applied": true
+  },
+  {
+    "id": "brazil-programa-nacional-de-apoio-ao-transporte-do-2004",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Transfers federal funds automatically to states and municipalities to pay for transporting rural public school students.",
+    "to": "Transfers federal funds automatically to states, municipalities and, since 2025, federal schools to pay for transporting public school students who live in rural areas.",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.880.htm",
+    "applied": true,
+    "why": "Lei 15.255/2025 added federal network schools. Status source moved from the FNDE report to the compiled law."
+  },
+  {
+    "id": "brazil-programa-nacional-de-inclusao-de-jovens-2008",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Reorganizes youth programs into four strands (Adolescente, Urbano, Campo and Trabalhador) that help people aged 15 to 29 return to school and gain job skills.",
+    "to": "Sets up four youth strands for people aged 15 to 29; the Education Ministry now runs Projovem Urbano and Campo, which pay a monthly grant to young people who attend classes to finish primary school.",
+    "evidenceUrl": "https://www.gov.br/mec/pt-br/projovem",
+    "applied": true
+  },
+  {
+    "id": "brazil-reforma-do-ensino-medio-lei-13-415-2017-2017",
+    "source": "lead-rule",
+    "field": "summaryShort/statusUrl",
+    "from": "Reorganizes upper secondary school into a common core plus elective pathways, raises minimum hours and funds full-time secondary schools.",
+    "to": "Created the upper secondary common core and elective pathways, raised minimum school hours and funds full-time secondary schools; Lei 14.945/2024 later rewrote the pathway rules.",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "applied": true,
+    "why": "Amending law: status source is now the current LDB."
+  },
+  {
+    "id": "brazil-reforma-do-ensino-medio-lei-14-945-2024-2024",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14945.htm",
+    "to": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "applied": true,
+    "why": "Amending law."
+  },
+  {
+    "id": "brazil-lei-que-inclui-no-curriculo-a-tematica-historia-2003",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": null,
+    "to": [
+      "Incluído pela Lei nº 10.639, de 9.1.2003",
+      "Redação dada pela Lei nº 11.645, de 2008"
+    ],
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "applied": true,
+    "why": "Amending law; status source was already the LDB."
+  },
+  {
+    "id": "brazil-lei-que-cria-o-conselho-nacional-de-educacao-1995",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/leis/l9131.htm",
+    "to": "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm",
+    "applied": true,
+    "why": "Amending law: articles 6 to 9 of Lei 4.024, as rewritten by Lei 9.131, are in force."
+  },
+  {
+    "id": "brazil-emenda-constitucional-n-59-2009",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc59.htm",
+    "to": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "applied": true,
+    "why": "Amending text: status from the current Constitution."
+  },
+  {
+    "id": "brazil-plano-nacional-de-educacao-2014-2024-2014",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13005.htm",
+    "to": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15388.htm",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15388.htm",
+    "applied": true,
+    "why": "Plan-status rule: the successor plan is the status source."
+  },
+  {
+    "id": "brazil-plano-nacional-de-educacao-2001-2010-2001",
+    "source": "lead-rule",
+    "field": "yearEnd",
+    "from": 2010,
+    "to": 2011,
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10172.htm",
+    "applied": true,
+    "why": "Ten-year term from the January 2001 law ended in January 2011. Status source is now the successor plan (Lei 13.005/2014)."
+  },
+  {
+    "id": "brazil-fundo-de-financiamento-estudantil-2001",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/fundo-de-financiamento-estudantil-fies",
+    "to": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10260.htm",
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10260.htm",
+    "applied": true,
+    "why": "Compiled law amended in 2026. yearStart stays 2001: MEC dates FIES to the law, which converted MP 1.827/1999."
+  },
+  {
+    "id": "brazil-lei-que-cria-o-instituto-nacional-de-1968",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/leis/l5537.htm",
+    "to": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2026/resolucao-cd-fnde-no-8-de-7-de-maio-de-2026/@@download/file",
+    "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2026/resolucao-cd-fnde-no-8-de-7-de-maio-de-2026/@@download/file",
+    "applied": true,
+    "why": "Compiled text last amended in 2014; a 2026 FNDE resolution cites the law."
+  },
+  {
+    "id": "brazil-politica-nacional-de-formacao-dos-profissionais-2016",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8752.htm",
+    "to": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/29052024_Edital_2386922_SEI_2386489_Edital_10_2024.pdf/@@download/file",
+    "evidenceUrl": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/29052024_Edital_2386922_SEI_2386489_Edital_10_2024.pdf/@@download/file",
+    "applied": true,
+    "why": "A 2024 CAPES call cites the decree."
+  },
+  {
+    "id": "brazil-programa-caminho-da-escola-2007",
+    "source": "lead-rule",
+    "field": "instrument",
+    "from": {
+      "type": "program"
+    },
+    "to": {
+      "type": "decree",
+      "reference": "Decreto 11.162/2022"
+    },
+    "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11162.htm",
+    "applied": true,
+    "why": "Decreto 6.768/2009 governed it until Decreto 11.162/2022 revoked and replaced it. Status source moved from the FNDE report to the decree."
+  }
+]

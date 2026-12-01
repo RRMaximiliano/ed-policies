@@ -2,13 +2,13 @@
 
 import { Dispatch, SetStateAction, useEffect, useRef } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { useFilterStore } from '@/store/filterStore';
+import { DEFAULT_FILTERS, useFilterStore } from '@/store/filterStore';
 import {
   AffectedPopulation,
   Country,
-  DEFAULT_FILTERS,
   DEFAULT_POLICY_SORT,
   EvidenceQuality,
+  InstrumentType,
   PolicySortKey,
   PolicySortState,
   PolicyType,
@@ -42,6 +42,7 @@ export function useUrlSync({
   const policyTypes = useFilterStore((state) => state.policyTypes);
   const affectedPopulations = useFilterStore((state) => state.affectedPopulations);
   const evidenceQuality = useFilterStore((state) => state.evidenceQuality);
+  const instrumentTypes = useFilterStore((state) => state.instrumentTypes);
   const activeOnly = useFilterStore((state) => state.activeOnly);
   const yearRange = useFilterStore((state) => state.yearRange);
 
@@ -57,6 +58,7 @@ export function useUrlSync({
       policyTypes: toList<PolicyType>(searchParams.get('types')),
       affectedPopulations: toList<AffectedPopulation>(searchParams.get('populations')),
       evidenceQuality: toList<EvidenceQuality>(searchParams.get('evidence')),
+      instrumentTypes: toList<InstrumentType>(searchParams.get('instruments')),
       activeOnly: searchParams.get('active') === 'true',
       yearRange: [
         parseYear(searchParams.get('yearStart'), DEFAULT_FILTERS.yearRange[0]),
@@ -90,6 +92,9 @@ export function useUrlSync({
     if (evidenceQuality.length > 0) {
       params.set('evidence', evidenceQuality.join(','));
     }
+    if (instrumentTypes.length > 0) {
+      params.set('instruments', instrumentTypes.join(','));
+    }
     if (activeOnly) {
       params.set('active', 'true');
     }
@@ -118,6 +123,7 @@ export function useUrlSync({
     affectedPopulations,
     countries,
     evidenceQuality,
+    instrumentTypes,
     pathname,
     policyTypes,
     router,

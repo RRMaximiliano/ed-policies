@@ -7,15 +7,18 @@ import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
   EVIDENCE_QUALITY_DESCRIPTIONS,
+  INSTRUMENT_TYPE_LABELS,
   POLICY_TYPE_LABELS,
   STUDY_METHODOLOGY_LABELS,
+  DocumentedPolicy,
   Policy,
 } from '@/types/policy';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
-import policiesData from '@/data/policies.json';
-import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { PolicyName } from '@/components/policy/PolicyName';
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { allPolicies } from '@/data/catalog';
+import { BackLink } from '@/components/layout/IndexHeader';
+import { formatPlace, formatYears } from '@/lib/format';
 
-const allPolicies = policiesData as Policy[];
 const compareLimit = 4;
 
 export function CompareClient() {
@@ -29,55 +32,46 @@ export function CompareClient() {
     .filter((policy): policy is Policy => Boolean(policy));
 
   return (
-    <div className="min-h-screen bg-[#fafafa]">
-      <header className="border-b border-[#e4e4e7] bg-[#fafafa]">
-        <div className="shell-wide py-8 md:py-10">
-          <Link
-            href="/"
-            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#18181b]"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            Back to browser
-          </Link>
-          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#18181b] md:text-5xl">
-            Policy comparison
-          </h1>
-          <p className="mt-4 max-w-prose text-[#52525b]">
-            {selectedPolicies.length > 0
-              ? `Comparing ${selectedPolicies.length} ${selectedPolicies.length === 1 ? 'policy' : 'policies'} by implementation context, target population, evidence strength, outcomes, and sources.`
-              : 'Compare policies by implementation context, target population, evidence strength, outcomes, and sources.'}
-          </p>
-        </div>
-      </header>
+    <div className="shell-wide pt-8 md:pt-10">
+      <BackLink label="Back to browser" />
+      <h1 className="mt-10 text-[clamp(2.5rem,6vw,3.5rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
+        Policy comparison
+      </h1>
+      <p className="mt-5 max-w-[65ch] text-lg text-muted-foreground">
+        {selectedPolicies.length > 0
+          ? `Comparing ${selectedPolicies.length} ${selectedPolicies.length === 1 ? 'policy' : 'policies'} by implementation context, target population, evidence strength, outcomes, and sources.`
+          : 'Compare policies by implementation context, target population, evidence strength, outcomes, and sources.'}
+      </p>
 
-      <main className="shell-wide py-8">
+      <div className="mt-12">
         {selectedPolicies.length === 0 ? (
           <EmptyCompareState />
         ) : (
           <>
             {selectedPolicies.length === 1 && (
-              <div className="mb-6 border border-[#e4e4e7] bg-white p-4 text-sm text-[#52525b]">
-                Select at least one more policy from the browser for a meaningful comparison.
-              </div>
+              <p className="mb-6 text-sm text-muted-foreground">
+                Add at least one more policy from the browser to compare.
+              </p>
             )}
             <CompareMatrix policies={selectedPolicies} />
           </>
         )}
-      </main>
+      </div>
     </div>
   );
 }
 
 function EmptyCompareState() {
   return (
-    <div className="border border-[#e4e4e7] bg-white p-8 text-center">
-      <h2 className="font-display text-2xl text-[#18181b]">No policies selected</h2>
-      <p className="mx-auto mt-3 max-w-xl text-[#52525b]">
-        Go back to the policy browser, select 2-4 policies, and open the comparison from the tray.
+    <div className="border-t border-border pt-6">
+      <h2 className="text-[1.75rem] text-foreground">No policies selected</h2>
+      <p className="mt-2 max-w-[65ch] text-muted-foreground">
+        In the browser, check two to four policies, then open the comparison from the tray at
+        the bottom of the page.
       </p>
       <Link
         href="/"
-        className="mt-6 inline-flex h-10 items-center justify-center bg-[#18181b] px-4 text-sm font-medium text-white hover:bg-[#2f2f36]"
+        className="mt-4 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline"
       >
         Browse policies
       </Link>
@@ -86,32 +80,67 @@ function EmptyCompareState() {
 }
 
 function CompareMatrix({ policies }: { policies: Policy[] }) {
+  // Rows that only a documented policy can fill are dropped when every column
+  // is a listed policy; a listed column in a mixed comparison reads "Not reviewed".
+  const hasDocumented = policies.some((policy) => policy.entryType === 'documented');
+
   return (
-    <div className="overflow-x-auto border border-[#e4e4e7] bg-white">
-      <table className="w-full min-w-[920px] border-collapse text-sm">
+    <div className="-mx-4 overflow-x-auto px-4 md:mx-0 md:px-0">
+      <table
+        className="w-full border-collapse text-left text-sm"
+        style={{ minWidth: `${10 + policies.length * 17}rem` }}
+      >
         <thead>
-          <tr className="border-b-2 border-[#18181b] bg-[#f4f4f5]">
-            <th className="sticky left-0 z-10 w-48 border-r border-[#e4e4e7] bg-[#f4f4f5] px-4 py-4 text-left text-xs uppercase font-medium text-[#52525b]">
-              Field
+          <tr className="border-b border-foreground">
+            <th className="sticky left-0 z-10 w-40 bg-background py-4 pr-4 align-bottom font-normal">
+              <span className="sr-only">Field</span>
             </th>
             {policies.map((policy) => (
               <th
                 key={policy.id}
-                className="min-w-[260px] border-r border-[#e4e4e7] px-4 py-4 text-left align-top last:border-r-0"
+                scope="col"
+                className="min-w-[16rem] border-l border-border px-5 py-4 align-bottom font-normal"
               >
-                <div className="font-display text-xl leading-snug text-[#18181b]">
-                  {policy.name}
-                </div>
+                <Link
+                  href={`/policies/${policy.id}`}
+                  className="font-display text-[1.375rem] leading-tight text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                >
+                  <PolicyName name={policy.name} />
+                </Link>
                 {policy.acronym && (
-                  <div className="mt-1 text-xs uppercase text-[#52525b]">{policy.acronym}</div>
+                  <span className="meta mt-1 block text-muted-foreground">{policy.acronym}</span>
                 )}
               </th>
             ))}
           </tr>
         </thead>
         <tbody>
-          <CompareRow label="Country" policies={policies} render={(policy) => COUNTRY_LABELS[policy.country]} />
+          <CompareRow
+            label="Country"
+            policies={policies}
+            render={(policy) => formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+          />
           <CompareRow label="Years" policies={policies} render={formatYears} />
+          {policies.some((policy) => policy.instrument) && (
+            <CompareRow
+              label="Instrument"
+              policies={policies}
+              render={(policy) =>
+                policy.instrument ? (
+                  <>
+                    {INSTRUMENT_TYPE_LABELS[policy.instrument.type]}
+                    {policy.instrument.reference && (
+                      <span className="meta mt-0.5 block text-muted-foreground">
+                        {policy.instrument.reference}
+                      </span>
+                    )}
+                  </>
+                ) : (
+                  '-'
+                )
+              }
+            />
+          )}
           <CompareRow
             label="Policy type"
             policies={policies}
@@ -124,41 +153,91 @@ function CompareMatrix({ policies }: { policies: Policy[] }) {
               formatList(policy.affectedPopulations.map((population) => AFFECTED_POPULATION_LABELS[population]))
             }
           />
+          <CompareRow label="Summary" policies={policies} render={(policy) => policy.summaryShort} />
           <CompareRow
             label="Evidence rating"
             policies={policies}
             render={(policy) => <EvidenceBlock policy={policy} />}
           />
-          <CompareRow
-            label="Key outcomes"
-            policies={policies}
-            render={(policy) => (
-              <ul className="space-y-2">
-                {(policy.keyOutcomes.length > 0
-                  ? policy.keyOutcomes
-                  : [{ metric: 'Impact', effect: policy.impactSummary }]
-                ).map((outcome, index) => (
-                  <li key={`${outcome.metric}-${index}`}>
-                    <span className="font-medium text-[#18181b]">{outcome.metric}: </span>
-                    <span>{outcome.effect}</span>
-                    {outcome.source && <span className="text-[#52525b]/70"> ({outcome.source})</span>}
-                  </li>
-                ))}
-              </ul>
-            )}
-          />
-          <CompareRow label="Mechanism" policies={policies} render={(policy) => policy.mechanisms} />
-          <CompareRow label="Coverage" policies={policies} render={(policy) => policy.coverage || 'Not specified'} />
-          <CompareRow
-            label="Evaluation studies"
-            policies={policies}
-            render={(policy) => <EvaluationList policy={policy} />}
-          />
-          <CompareRow
-            label="Key references"
-            policies={policies}
-            render={(policy) => <ReferenceList policy={policy} />}
-          />
+          {hasDocumented && (
+            <CompareRow
+              label="Key outcomes"
+              policies={policies}
+              render={(policy) => whenDocumented(policy, (policy) => (
+                <ul className="space-y-3">
+                  {(policy.keyOutcomes.length > 0
+                    ? policy.keyOutcomes
+                    : [{ metric: 'Impact', effect: policy.impactSummary }]
+                  ).map((outcome, index) => (
+                    <li key={`${outcome.metric}-${index}`}>
+                      <span className="font-medium text-foreground">{outcome.metric}: </span>
+                      <span>{outcome.effect}</span>
+                      {outcome.source && (
+                        <span className="meta mt-0.5 block text-muted-foreground">{outcome.source}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              ))}
+            />
+          )}
+          {hasDocumented && (
+            <CompareRow
+              label="Mechanism"
+              policies={policies}
+              render={(policy) => whenDocumented(policy, (policy) => policy.mechanisms)}
+            />
+          )}
+          {policies.some((policy) => policy.coverage) && (
+            <CompareRow
+              label="Coverage"
+              policies={policies}
+              render={(policy) => policy.coverage || 'Not specified'}
+            />
+          )}
+          {hasDocumented && (
+            <CompareRow
+              label="Evaluation studies"
+              policies={policies}
+              render={(policy) => whenDocumented(policy, (policy) => <EvaluationList policy={policy} />)}
+            />
+          )}
+          {hasDocumented && (
+            <CompareRow
+              label="Key references"
+              policies={policies}
+              render={(policy) => whenDocumented(policy, (policy) => <ReferenceList policy={policy} />)}
+            />
+          )}
+          {policies.some((policy) => policy.sources?.length) && (
+            <CompareRow
+              label="Sources"
+              policies={policies}
+              render={(policy) =>
+                policy.sources?.length ? (
+                  <ul className="space-y-2">
+                    {policy.sources.map((source) => (
+                      <li key={source.url}>
+                        <a
+                          href={source.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-accent underline-offset-4 hover:underline"
+                        >
+                          {source.label}
+                        </a>
+                        <span className="meta mt-0.5 block text-muted-foreground">
+                          Accessed {source.accessed}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  '-'
+                )
+              }
+            />
+          )}
         </tbody>
       </table>
     </div>
@@ -175,12 +254,15 @@ function CompareRow({
   render: (policy: Policy) => ReactNode;
 }) {
   return (
-    <tr className="border-b border-[#e4e4e7] last:border-b-0">
-      <th className="sticky left-0 z-10 border-r border-[#e4e4e7] bg-[#f4f4f5] px-4 py-4 text-left align-top text-xs uppercase font-medium text-[#52525b]">
+    <tr className="border-b border-border">
+      <th
+        scope="row"
+        className="meta sticky left-0 z-10 bg-background py-4 pr-4 align-top font-normal text-muted-foreground"
+      >
         {label}
       </th>
       {policies.map((policy) => (
-        <td key={policy.id} className="border-r border-[#e4e4e7] px-4 py-4 align-top text-[#52525b] last:border-r-0">
+        <td key={policy.id} className="border-l border-border px-5 py-4 align-top text-foreground">
           <div className="max-w-[52ch]">{render(policy)}</div>
         </td>
       ))}
@@ -188,16 +270,24 @@ function CompareRow({
   );
 }
 
+function whenDocumented(policy: Policy, render: (policy: DocumentedPolicy) => ReactNode) {
+  return policy.entryType === 'documented' ? (
+    render(policy)
+  ) : (
+    <span className="text-muted-foreground">Not reviewed</span>
+  );
+}
+
 function EvidenceBlock({ policy }: { policy: Policy }) {
   return (
-    <div className="space-y-3">
-      <EvidenceBadge quality={policy.evidenceQuality} />
-      <p>{EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}</p>
+    <div className="space-y-2">
+      <EvidenceMeter quality={policy.evidenceQuality} />
+      <p className="text-muted-foreground">{EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}</p>
     </div>
   );
 }
 
-function EvaluationList({ policy }: { policy: Policy }) {
+function EvaluationList({ policy }: { policy: DocumentedPolicy }) {
   const evaluations = policy.evaluations ?? [];
   if (evaluations.length === 0) {
     return 'No evaluation studies yet';
@@ -207,20 +297,22 @@ function EvaluationList({ policy }: { policy: Policy }) {
     <ul className="space-y-4">
       {evaluations.map((study, index) => (
         <li key={`${study.title}-${index}`}>
-          <div className="font-medium text-[#18181b]">{study.title}</div>
-          <div className="mt-1 text-xs text-[#52525b]">
-            {study.authors} ({study.year}) - {STUDY_METHODOLOGY_LABELS[study.methodology]}
+          <div className="font-medium text-foreground">{study.title}</div>
+          <div className="mt-1 text-muted-foreground">
+            {study.authors} ({study.year})
           </div>
-          <p className="mt-2">{study.keyFinding}</p>
+          <div className="meta mt-1 text-muted-foreground">
+            {STUDY_METHODOLOGY_LABELS[study.methodology]}
+          </div>
+          <p className="mt-2 text-muted-foreground">{study.keyFinding}</p>
           {(study.doi || study.url) && (
             <a
               href={study.doi ? `https://doi.org/${study.doi}` : study.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-[#1e43c8] hover:underline"
+              className="mt-2 inline-block text-accent underline-offset-4 hover:underline"
             >
               Source
-              <ExternalLink className="h-3 w-3" />
             </a>
           )}
         </li>
@@ -229,7 +321,7 @@ function EvaluationList({ policy }: { policy: Policy }) {
   );
 }
 
-function ReferenceList({ policy }: { policy: Policy }) {
+function ReferenceList({ policy }: { policy: DocumentedPolicy }) {
   const references = policy.keyReferences ?? [];
   if (references.length === 0) {
     return 'No key references listed';
@@ -239,26 +331,22 @@ function ReferenceList({ policy }: { policy: Policy }) {
     <ul className="space-y-3">
       {references.slice(0, 3).map((reference, index) => (
         <li key={`${reference.title}-${index}`}>
-          <span className="font-medium text-[#18181b]">{reference.authors}</span> ({reference.year}).{' '}
+          <span className="font-medium text-foreground">{reference.authors}</span> ({reference.year}).{' '}
           <em>{reference.title}</em>. {reference.source}.
           {reference.url && (
             <a
               href={reference.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-1 inline-flex items-center gap-1 text-[#1e43c8] hover:underline"
+              className="ml-1 text-accent underline-offset-4 hover:underline"
             >
-              <ExternalLink className="h-3 w-3" />
+              Source
             </a>
           )}
         </li>
       ))}
     </ul>
   );
-}
-
-function formatYears(policy: Policy) {
-  return `${policy.yearStart}${policy.isActive ? '-Present' : policy.yearEnd ? `-${policy.yearEnd}` : ''}`;
 }
 
 function formatList(values: string[]) {

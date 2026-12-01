@@ -60,22 +60,34 @@ export type PolicyType =
   | 'tutoring'
   | 'curriculum'
   | 'infrastructure'
-  | 'governance';
+  | 'governance'
+  | 'tvet'
+  | 'inclusive-ed'
+  | 'assessment'
+  | 'adult-ed'
+  | 'financing'
+  | 'access';
 
 export const POLICY_TYPE_LABELS: Record<PolicyType, string> = {
-  cct: 'Conditional Cash Transfers',
-  'school-feeding': 'School Feeding',
-  'digital-inclusion': 'Digital Inclusion',
-  'teacher-reform': 'Teacher Reform',
-  vouchers: 'Vouchers/School Choice',
-  'higher-ed-access': 'Higher Education Access',
-  'early-childhood': 'Early Childhood',
-  'extended-day': 'Extended School Day',
-  'indigenous-ed': 'Indigenous Education',
-  tutoring: 'Tutoring & Remediation',
-  curriculum: 'Curriculum Reform',
+  cct: 'Conditional cash transfers',
+  'school-feeding': 'School feeding',
+  'digital-inclusion': 'Digital inclusion',
+  'teacher-reform': 'Teacher reform',
+  vouchers: 'Vouchers and school choice',
+  'higher-ed-access': 'Higher education access',
+  'early-childhood': 'Early childhood',
+  'extended-day': 'Extended school day',
+  'indigenous-ed': 'Indigenous education',
+  tutoring: 'Tutoring and remediation',
+  curriculum: 'Curriculum reform',
   infrastructure: 'Infrastructure',
-  governance: 'Governance & Management',
+  governance: 'Governance and management',
+  tvet: 'Technical and vocational education',
+  'inclusive-ed': 'Inclusive and special education',
+  assessment: 'Assessment and quality agencies',
+  'adult-ed': 'Adult education and literacy',
+  financing: 'Education financing',
+  access: 'Access and expansion',
 };
 
 // Affected populations
@@ -92,22 +104,24 @@ export type AffectedPopulation =
   | 'all';
 
 export const AFFECTED_POPULATION_LABELS: Record<AffectedPopulation, string> = {
-  'early-childhood': 'Early Childhood (0-5)',
-  primary: 'Primary School',
-  secondary: 'Secondary School',
-  tertiary: 'Higher Education',
-  indigenous: 'Indigenous Communities',
-  rural: 'Rural Areas',
-  'low-income': 'Low-Income Families',
-  'women-girls': 'Women & Girls',
+  'early-childhood': 'Early childhood (0-5)',
+  primary: 'Primary school',
+  secondary: 'Secondary school',
+  tertiary: 'Higher education',
+  indigenous: 'Indigenous communities',
+  rural: 'Rural areas',
+  'low-income': 'Low-income families',
+  'women-girls': 'Women and girls',
   teachers: 'Teachers',
-  all: 'General Population',
+  all: 'General population',
 };
 
 // Implementation status - how far the policy actually reached, independent of
 // whether it was ever evaluated. This is what makes unevaluated policies
-// first-class catalog entries.
+// first-class catalog entries. 'approved' is signed or enacted but not yet
+// running (a loan not yet effective, a law not yet in force); isActive is false.
 export type ImplementationStatus =
+  | 'approved'
   | 'pilot'
   | 'regional'
   | 'national'
@@ -115,6 +129,7 @@ export type ImplementationStatus =
   | 'ended';
 
 export const IMPLEMENTATION_STATUS_LABELS: Record<ImplementationStatus, string> = {
+  approved: 'Approved, not started',
   pilot: 'Pilot',
   regional: 'Regional',
   national: 'National',
@@ -122,8 +137,11 @@ export const IMPLEMENTATION_STATUS_LABELS: Record<ImplementationStatus, string> 
   ended: 'Ended',
 };
 
-// Evidence quality ratings
-export type EvidenceQuality = 'high' | 'moderate' | 'emerging' | 'low' | 'none';
+// Evidence quality ratings. 'none' means someone looked and found no
+// evaluation; 'not-reviewed' means nobody has looked yet. A listed entry is
+// 'not-reviewed' or, after a search found nothing, 'none' with an evidenceSearch.
+export type EvidenceRating = 'high' | 'moderate' | 'emerging' | 'low' | 'none';
+export type EvidenceQuality = EvidenceRating | 'not-reviewed';
 
 export const EVIDENCE_QUALITY_LABELS: Record<EvidenceQuality, string> = {
   high: 'High',
@@ -131,6 +149,7 @@ export const EVIDENCE_QUALITY_LABELS: Record<EvidenceQuality, string> = {
   emerging: 'Emerging',
   low: 'Low',
   none: 'Not yet evaluated',
+  'not-reviewed': 'Not reviewed',
 };
 
 export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
@@ -138,7 +157,8 @@ export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
   moderate: 'At least one well-designed RCT or multiple high-quality quasi-experimental studies',
   emerging: 'Promising evidence from quasi-experimental studies or early-stage RCTs',
   low: 'Limited evidence, primarily descriptive or correlational studies',
-  none: 'No systematic evaluation evidence available yet. An open opportunity for researchers.',
+  none: 'No systematic evaluation yet',
+  'not-reviewed': 'Listed from official sources. Nobody has searched for evaluation studies yet',
 };
 
 // Key outcomes from evaluations
@@ -162,16 +182,16 @@ export type StudyMethodology =
   | 'meta-analysis';
 
 export const STUDY_METHODOLOGY_LABELS: Record<StudyMethodology, string> = {
-  rct: 'Randomized Controlled Trial',
-  'quasi-experimental': 'Quasi-Experimental',
-  'regression-discontinuity': 'Regression Discontinuity',
-  'difference-in-differences': 'Difference-in-Differences',
-  'instrumental-variables': 'Instrumental Variables',
-  'propensity-score': 'Propensity Score Matching',
+  rct: 'Randomized controlled trial',
+  'quasi-experimental': 'Quasi-experimental',
+  'regression-discontinuity': 'Regression discontinuity',
+  'difference-in-differences': 'Difference-in-differences',
+  'instrumental-variables': 'Instrumental variables',
+  'propensity-score': 'Propensity score matching',
   descriptive: 'Descriptive',
   qualitative: 'Qualitative',
-  'systematic-review': 'Systematic Review',
-  'meta-analysis': 'Meta-Analysis',
+  'systematic-review': 'Systematic review',
+  'meta-analysis': 'Meta-analysis',
 };
 
 // Evaluation study reference
@@ -196,14 +216,40 @@ export interface Reference {
   doi?: string;
 }
 
-// Main Policy interface
-export interface Policy {
+// A documented policy has a full write-up and an evidence review. A listed
+// policy has the instrument, the year, one sentence, and its sources; nobody
+// has reviewed its research yet. Both are first-class catalog entries.
+export type EntryType = 'documented' | 'listed';
+
+export type InstrumentType = 'law' | 'decree' | 'program' | 'plan';
+
+export const INSTRUMENT_TYPE_LABELS: Record<InstrumentType, string> = {
+  law: 'Law',
+  decree: 'Decree',
+  program: 'Program',
+  plan: 'Plan or strategy',
+};
+
+export interface Source {
+  url: string;
+  label: string;
+  /** YYYY-MM-DD */
+  accessed: string;
+}
+
+interface PolicyBase {
   id: string;
   name: string;
   nameLocal?: string;
   acronym?: string;
 
   country: Country;
+  /** Absent means national; otherwise the state, province or city, e.g. "Ceará". */
+  jurisdiction?: string;
+  instrument?: {
+    type: InstrumentType;
+    reference?: string;
+  };
   yearStart: number;
   yearEnd?: number | null;
   isActive: boolean;
@@ -213,12 +259,22 @@ export interface Policy {
   affectedPopulations: AffectedPopulation[];
 
   summaryShort: string;
+  coverage?: string;
+  sources?: Source[];
+  /**
+   * SITEAL nids, sorted and unique, so a re-ingest can match the entry. A policy
+   * can have more than one SITEAL record (a law and its program record).
+   */
+  provenance?: { siteal?: number[] };
+}
+
+export interface DocumentedPolicy extends PolicyBase {
+  entryType: 'documented';
   summaryLong: string;
   objectives: string[];
   mechanisms: string;
-  coverage?: string;
 
-  evidenceQuality: EvidenceQuality;
+  evidenceQuality: EvidenceRating;
   impactSummary: string;
   keyOutcomes: Outcome[];
   // Optional by design: a policy that has never been studied is still a
@@ -227,6 +283,26 @@ export interface Policy {
   keyReferences?: Reference[];
 }
 
+/** A search for evaluation studies that found none. */
+export interface EvidenceSearch {
+  /** YYYY-MM-DD */
+  searchedAt: string;
+  /** Number of searches run. */
+  searches: number;
+  /** Repository path of the search log with every query, e.g. "research/evaluations/a.json". */
+  log: string;
+}
+
+export interface ListedPolicy extends PolicyBase {
+  entryType: 'listed';
+  evidenceQuality: 'not-reviewed' | 'none';
+  /** Present exactly when evidenceQuality is 'none'. */
+  evidenceSearch?: EvidenceSearch;
+  sources: Source[];
+}
+
+export type Policy = DocumentedPolicy | ListedPolicy;
+
 // Filter state interface
 export interface FilterState {
   searchQuery: string;
@@ -234,19 +310,10 @@ export interface FilterState {
   policyTypes: PolicyType[];
   affectedPopulations: AffectedPopulation[];
   evidenceQuality: EvidenceQuality[];
+  instrumentTypes: InstrumentType[];
   activeOnly: boolean;
   yearRange: [number, number];
 }
-
-export const DEFAULT_FILTERS: FilterState = {
-  searchQuery: '',
-  countries: [],
-  policyTypes: [],
-  affectedPopulations: [],
-  evidenceQuality: [],
-  activeOnly: false,
-  yearRange: [1950, new Date().getFullYear()],
-};
 
 export type PolicySortKey = 'relevance' | 'name' | 'country' | 'year' | 'evidence' | 'studies';
 export type SortDirection = 'asc' | 'desc';

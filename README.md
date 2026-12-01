@@ -4,44 +4,53 @@
 [![Deploy to GitHub Pages](https://github.com/RRMaximiliano/ed-policies/actions/workflows/deploy.yml/badge.svg)](https://github.com/RRMaximiliano/ed-policies/actions/workflows/deploy.yml)
 <!-- badges: end -->
 
-A catalog of education policies implemented across Latin America and the Caribbean. The goal is to document **every education policy that happened in the region, whether or not it has been evaluated**, with evidence ratings and evaluation studies where research exists. Designed for researchers, policymakers, and PhD students.
+A catalog of education policies implemented across Latin America and the Caribbean. The goal is to document every education policy that happened in the region, whether or not it has been evaluated, with evidence ratings and evaluation studies where research exists.
 
-**Live site**: https://www.rrmaximiliano.com/ed-policies/
+Live site: https://www.rrmaximiliano.com/ed-policies/
 
 ## Overview
 
-This database catalogs 100+ education policies (as of June 2026) with detailed information on:
+The catalog holds 829 education policies (as of December 2026). 192 are documented entries with a full review and evidence rating. 637 are listed entries: the instrument, its year, one sentence on what it does, and sources, for national policies drawn from UNESCO IIEP's SITEAL database and a gap search in 18 countries (see `research/siteal/README.md`). 610 of the listed entries were searched for evaluation studies in December 2026 and none were found; they show evidence "none" with a link to the search log (`research/evaluations/`). Every documented entry was checked against its sources in December 2026 (`research/documented/`). A documented entry records:
 
 - Policy mechanisms and objectives
-- Implementation status (pilot, regional, national, scaled-down, ended)
+- Implementation status (approved, pilot, regional, national, scaled-down, ended)
 - Target populations and coverage
 - Evidence quality ratings (high, moderate, emerging, low, not yet evaluated)
 - Evaluation studies and key findings
-- Academic references
+- Key references
 
-Every policy gets its own citable page (`/policies/<id>`), and every country gets a landing page (`/countries/<country>`).
+Every policy has its own citable page (`/policies/<id>`). Every country has a page (`/countries/<country>`), and so does every policy type (`/topics/<type>`).
 
 ### Coverage
 
 | Category | Count |
 |----------|-------|
-| Policies | 100+ |
+| Policies | 829 (192 documented, 637 listed) |
 | Countries | 21 |
-| Policy types | 13 |
-| With evaluation studies | 90+ |
+| Policy types | 19 |
+| With evaluation studies | 179 |
 
-### Policy Types
+### Policy types
 
-- Conditional Cash Transfers
-- School Feeding Programs
-- Extended School Day
-- Digital Inclusion
-- Teacher Reform
-- Vouchers/School Choice
-- Higher Education Access
-- Early Childhood Education
-- Indigenous/Bilingual Education
-- Tutoring and Remediation
+- Conditional cash transfers
+- School feeding
+- Digital inclusion
+- Teacher reform
+- Vouchers and school choice
+- Higher education access
+- Early childhood
+- Extended school day
+- Indigenous education
+- Tutoring and remediation
+- Curriculum reform
+- Infrastructure
+- Governance and management
+- Technical and vocational education
+- Inclusive and special education
+- Assessment and quality agencies
+- Adult education and literacy
+- Education financing
+- Access and expansion
 
 ## Installation
 
@@ -76,18 +85,19 @@ npm run build
 
 Output is generated in the `out/` directory.
 
-## Tech Stack
+## Tech stack
 
 | Component | Technology |
 |-----------|------------|
 | Framework | Next.js 16 (static export) |
 | Styling | Tailwind CSS 4 |
-| UI Components | shadcn/ui |
-| State Management | Zustand |
+| UI primitives | Radix UI (shadcn/ui), cmdk |
+| Type | Piazzolla, Archivo, IBM Plex Mono (next/font) |
+| State | Zustand |
 | Search | Fuse.js |
 | Deployment | GitHub Pages |
 
-## Data Structure
+## Data structure
 
 Policy entries are stored in `src/data/policies.json`. Each entry includes:
 
@@ -115,27 +125,27 @@ interface Policy {
 }
 ```
 
-Policies **without research are first-class entries**: set `evidenceQuality: "none"` and omit `evaluations`/`keyReferences`.
+Policies without research are first-class entries. Set `evidenceQuality: "none"` and omit `evaluations` and `keyReferences`.
 
 Validate the dataset any time with:
 
 ```bash
 npm run validate   # schema check for src/data/policies.json
-npm run verify     # validate + typecheck + lint (also runs in CI)
+npm run verify     # validate + check-design + typecheck + lint (also runs in CI)
 ```
 
 ## Contributing
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new policies or corrections.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to add a policy or correct an entry.
 
-## Data Sources
+## Data sources
 
 - IADB Publications
 - World Bank Documents
 - J-PAL Evaluations
 - ECLAC Social Protection Database
 - NBER Working Papers
-- VoxDev Education Research
+- VoxDev education research
 
 ## License
 

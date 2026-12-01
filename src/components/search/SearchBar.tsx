@@ -9,7 +9,6 @@ export function SearchBar({ className }: { className?: string }) {
   const setSearchQuery = useFilterStore((state) => state.setSearchQuery);
   const [localQuery, setLocalQuery] = useState(() => useFilterStore.getState().searchQuery);
   const localQueryRef = useRef(localQuery);
-  const [isFocused, setIsFocused] = useState(false);
 
   const updateLocalQuery = useCallback((query: string) => {
     localQueryRef.current = query;
@@ -47,30 +46,32 @@ export function SearchBar({ className }: { className?: string }) {
   }, [setSearchQuery, updateLocalQuery]);
 
   return (
-    <div className={cn('relative h-11 w-full max-w-md group', className)}>
-      <Search className={`absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 transition-colors ${isFocused ? 'text-[#1e43c8]' : 'text-[#52525b]'}`} />
+    <div className={cn('relative h-10 w-full', className)}>
+      <Search
+        className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground"
+        aria-hidden
+      />
       <input
-        type="text"
-        placeholder="Search by name, country, or acronym..."
+        type="search"
+        aria-label="Search policies"
+        placeholder="Search by name, country, or acronym"
         value={localQuery}
         onChange={(e) => updateLocalQuery(e.target.value)}
-        onFocus={() => setIsFocused(true)}
-        onBlur={() => setIsFocused(false)}
-        className="w-full h-11 pl-11 pr-20 bg-white border border-[#e4e4e7] text-[#18181b] placeholder:text-[#52525b]/60 text-sm focus:outline-none focus:border-[#1e43c8] focus:ring-1 focus:ring-[#1e43c8]/20 transition-all"
+        className="h-10 w-full border border-border bg-transparent pl-9 pr-20 text-sm text-foreground transition-colors duration-150 ease-out placeholder:text-muted-foreground hover:border-muted-foreground focus:border-foreground [&::-webkit-search-cancel-button]:hidden"
       />
       {localQuery ? (
         <button
+          type="button"
           onClick={handleClear}
-          className="absolute right-3 top-1/2 -translate-y-1/2 p-1.5 text-[#52525b] hover:text-[#18181b] transition-colors"
+          className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-muted-foreground transition-colors duration-150 ease-out hover:text-foreground"
         >
-          <X className="h-4 w-4" />
+          <X className="h-4 w-4" aria-hidden />
           <span className="sr-only">Clear search</span>
         </button>
       ) : (
-        <div className="absolute right-3 top-1/2 -translate-y-1/2 hidden sm:flex items-center gap-1 text-xs text-[#52525b]">
-          <kbd className="px-1.5 py-0.5 bg-[#f4f4f5] border border-[#e4e4e7] rounded text-[10px] font-mono">Ctrl</kbd>
-          <kbd className="px-1.5 py-0.5 bg-[#f4f4f5] border border-[#e4e4e7] rounded text-[10px] font-mono">K</kbd>
-        </div>
+        <kbd className="meta pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 text-2xs text-muted-foreground sm:block">
+          Ctrl K
+        </kbd>
       )}
     </div>
   );

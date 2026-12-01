@@ -1,0 +1,1674 @@
+{
+  "base": "3ad02492",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+      "upgrade": true,
+      "entry": {
+        "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+        "entryType": "documented",
+        "name": "School Feeding Law",
+        "nameLocal": "Ley de Alimentación Escolar en el marco de la Soberanía Alimentaria y la Economía Plural",
+        "country": "bolivia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 622 de 29 de diciembre de 2014"
+        },
+        "yearStart": 2014,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Sets school meal duties across levels of government, prioritizes local food and permits municipalities in two population categories to buy directly from eligible local suppliers.",
+        "summaryLong": "Law 622 of 2014 regulates Complementary School Feeding (Alimentación Complementaria Escolar), the breakfast or snack served to students in public and publicly subsidized (convenio) schools of the Plurinational Education System. It assigns school meal duties to the central, departmental and municipal governments, with municipalities in charge of delivery, and asks that meals use locally produced food. It also lets municipalities in two population categories buy directly from eligible local suppliers, so that school meal purchases support small producers and the community economy.\n\nSchool feeding in Bolivia predates the law. It began in industrial, railway and mining schools in 1951 and became a municipal responsibility in the 1990s. Law 622 gave it a single legal framework and tied it to food sovereignty and local production.",
+        "objectives": [
+          "Progressively guarantee complementary school feeding in the schools of the Plurinational Education System",
+          "Use locally produced food in school meals",
+          "Promote the social community economy by buying from local suppliers",
+          "Contribute to school performance and to students staying in school"
+        ],
+        "mechanisms": "Municipal governments plan, buy and deliver the school breakfast or snack to students in public and convenio schools, within duties the law splits across levels of government. Menus are to favor local food. Municipalities in two population categories may contract eligible local producers directly instead of running a standard tender.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study estimates what receiving the school meal is worth to households, using propensity score matching on the 2017 to 2019 household surveys in Beni, Cochabamba, La Paz and Santa Cruz. Households whose children received the meal spent less on food (7.6 percent less in the simple matched comparison, with magnitudes that vary by estimator) and were less likely to report food insecurity. Health results were inconclusive in urban areas. The comparison rests on observed characteristics only, and the study measures receipt of the meal, not the law's procurement rules.",
+        "keyOutcomes": [
+          {
+            "metric": "Household food spending",
+            "effect": "Lower among households whose children receive the school meal (7.6 percent in the simple matched comparison; size varies by estimator)",
+            "source": "Aguilar and Chirino 2021"
+          },
+          {
+            "metric": "Household food insecurity",
+            "effect": "Lower probability of reported food insecurity among recipients",
+            "source": "Aguilar and Chirino 2021"
+          },
+          {
+            "metric": "Child health problems",
+            "effect": "Inconclusive in urban areas",
+            "source": "Aguilar and Chirino 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lucila Aguilar and Álvaro Chirino",
+            "year": 2021,
+            "title": "Consecuencias de la ausencia del desayuno/merienda escolar: una evaluación de impacto",
+            "methodology": "propensity-score",
+            "journal": "Revista Latinoamericana de Desarrollo Económico",
+            "url": "https://www.scielo.org.bo/scielo.php?pid=S2074-47062021000100004&script=sci_arttext",
+            "keyFinding": "Using matched households from the 2017 to 2019 household surveys in four departments, receiving the school breakfast or snack was associated with lower household food spending and a lower probability of reported food insecurity; health effects were inconclusive in urban areas."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3408/ley-6622014-alimentacion-escolar-marco-soberania-alimentaria-economia-plural",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/152913",
+            "label": "Gaceta Oficial del Estado Plurinacional de Bolivia",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/busqueda?n=622",
+            "label": "Gaceta Oficial del Estado Plurinacional de Bolivia",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.minedu.gob.bo/files/documentos-normativos/resoluciones-ministeriales/0001_Educacion_Alternativa_y_Especial.pdf",
+            "label": "Ministerio de Educación",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            619,
+            3408
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "wrote summaryLong, objectives, mechanisms, impactSummary and keyOutcomes from the law's SITEAL record and the study",
+        "evidenceQuality low: one matching study on cross-sectional survey data (search proposed emerging)",
+        "methodology matching mapped to propensity-score; keyFinding rewritten from the paper"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-computadores-para-educar-1999",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-computadores-para-educar-1999",
+        "entryType": "documented",
+        "name": "Computers for Education",
+        "nameLocal": "Computadores para Educar",
+        "acronym": "CPE",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Documento CONPES 3063 de 1999"
+        },
+        "yearStart": 1999,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Delivers donated and new computers to public schools and trains teachers to use them; the program now operates as Tecnologías para Aprender.",
+        "summaryLong": "Computers for Education (Computadores para Educar) was created by CONPES document 3063 of 1999 as part of Colombia's national connectivity agenda. Public bodies and private firms donate computers, which the program refurbishes and installs in public schools, and it trains teachers to use them in teaching. In the version evaluated by the 2009 experiment, a training model run by the Universidad de Antioquia focused on using computers to teach Spanish reading and writing.\n\nThe program has run nationally for more than two decades and now operates as Tecnologías para Aprender.",
+        "objectives": [
+          "Give public schools computers through mass donation by public bodies and private firms",
+          "Support school management and teaching from a pedagogical perspective",
+          "Train teachers to integrate computers into classroom teaching"
+        ],
+        "mechanisms": "Donated computers are refurbished and delivered to public schools that apply, usually through the school director. Teachers receive training on teaching methods that use the computers. The program is run jointly by national ministries and SENA.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A two-year randomized evaluation in 97 schools with 5,201 children found that the program added about 15 computers per school but had little effect on math or Spanish test scores and other outcomes, because teachers did not bring the computers into their lessons. A larger study using administrative data on students in public schools from 2005 to 2008, with school fixed effects and instrumental variables, found lower dropout, higher Saber 11 scores and more entry to higher education, with gains that grew with years of exposure and appeared in language and philosophy but not in the sciences. The two studies cover different periods and horizons, so the short-run null and the longer-run gains are not directly comparable.",
+        "keyOutcomes": [
+          {
+            "metric": "Math and Spanish test scores (two years)",
+            "effect": "Little effect in a randomized trial",
+            "source": "Barrera-Osorio and Linden 2009"
+          },
+          {
+            "metric": "Computers per school",
+            "effect": "About 15 more computers in treatment schools",
+            "source": "Barrera-Osorio and Linden 2009"
+          },
+          {
+            "metric": "Dropout",
+            "effect": "5.9 percentage points lower after three years of exposure",
+            "source": "Rodríguez et al. 2011"
+          },
+          {
+            "metric": "Saber 11 scores",
+            "effect": "Positive and growing with years in the program; significant from the fourth year against similar schools",
+            "source": "Rodríguez et al. 2011"
+          },
+          {
+            "metric": "Entry to higher education",
+            "effect": "12.6 percent higher after four years of school exposure and 21.4 percent after eight",
+            "source": "Rodríguez et al. 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Felipe Barrera-Osorio and Leigh L. Linden",
+            "year": 2009,
+            "title": "The Use and Misuse of Computers in Education: Evidence from a Randomized Experiment in Colombia",
+            "methodology": "rct",
+            "journal": "World Bank Policy Research Working Paper 4836",
+            "url": "https://documents1.worldbank.org/curated/en/346301468022433230/pdf/wps4836.pdf",
+            "keyFinding": "In a two-year randomized evaluation in 97 schools with 5,201 children, the program increased computers in schools but had little effect on test scores and other student outcomes, because teachers did not incorporate the computers into the curriculum."
+          },
+          {
+            "authors": "Catherine Rodríguez Orgales, Fabio Sánchez Torres and Juliana Márquez Zúñiga",
+            "year": 2011,
+            "title": "Impacto del Programa “Computadores para Educar” en la deserción estudiantil, el logro escolar y el ingreso a la educación superior",
+            "methodology": "quasi-experimental",
+            "journal": "Documentos CEDE 2011-15, Universidad de los Andes",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/3234.pdf",
+            "keyFinding": "Using student records from public schools for 2005 to 2008, school fixed effects and instrumental variables, the program reduced dropout, raised Saber 11 scores and increased entry to higher education, with larger effects for longer exposure."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/708/programa-donacion-masiva-computadores-colegios-publicos-computadores-educar-documento",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3063.pdf",
+            "label": "Departamento Nacional de Planeación (CONPES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://mintic.gov.co/micrositios/empalme-gobierno/2026/918/articles-439421_empalme_0001.pdf",
+            "label": "Ministerio TIC",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            708
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFindings rewritten from the papers",
+        "Rodríguez et al. methodology set to quasi-experimental: the main design is school fixed effects with exposure years, instrumental variables are a robustness check (search said instrumental-variables)",
+        "evidenceQuality moderate: one randomized trial plus one quasi-experimental study"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-decreto-ley-1278-de-2002-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-decreto-ley-1278-de-2002-2002",
+        "entryType": "documented",
+        "name": "Teacher Professionalization Statute",
+        "nameLocal": "Decreto Ley 1278 de 2002",
+        "country": "colombia",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto Ley 1278 de 2002"
+        },
+        "yearStart": 2002,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Sets merit entry, probation, evaluation and promotion for public teachers under the general career statute, with separate rules for schools serving designated ethnic communities.",
+        "summaryLong": "Decree-Law 1278 of 2002 is the Teacher Professionalization Statute. It governs public teachers and school directors hired from 2002 onward in preschool, primary, secondary and upper secondary schools. Entry is through a public merit competition that includes a standardized examination, followed by a probation period. Tenure, promotion and pay steps then depend on performance and competency evaluations. Teachers hired before 2002 stayed under the older 1979 statute (Decree 2277), so the two regimes have run side by side for two decades.\n\nThe statute has separate rules for schools serving designated ethnic communities.",
+        "objectives": [
+          "Ensure that public teaching is done by qualified educators",
+          "Base entry, tenure, promotion and exit on training, experience, performance and competencies",
+          "Improve the quality of education and the professional growth of teachers"
+        ],
+        "mechanisms": "Candidates sit a national merit competition with a standardized exam, interviews and credential review, and winners fill vacancies on probation. Teachers who pass the probation evaluation gain tenure and move up a salary scale through competency evaluations. In practice many vacancies were filled by temporary teachers who had not passed the entry exam.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two studies reach different conclusions. Comparing subjects taught by new-statute and old-statute teachers within the same secondary school and year, Brutti and Sánchez Torres find that screened teachers raise student achievement by about 7 percent of a standard deviation, and that entry exam scores predict performance on the job. Comparing public and private school students before and after merit hiring began in 2005, Busso and coauthors find that the reform replaced many experienced contract teachers with novices and lowered public school exit exam scores by about 8 percent of a standard deviation, with lower college enrollment and graduation. The first measures the quality of screened teachers relative to their colleagues; the second measures the system-wide effect, including the loss of experience.",
+        "keyOutcomes": [
+          {
+            "metric": "Student achievement (within school, year and subject)",
+            "effect": "About 7 percent of a standard deviation higher with new-statute teachers",
+            "source": "Brutti and Sánchez Torres 2022"
+          },
+          {
+            "metric": "Public school exit exam scores (system wide)",
+            "effect": "About 8 percent of a standard deviation lower after merit hiring began",
+            "source": "Busso et al. 2024"
+          },
+          {
+            "metric": "College enrollment and graduation",
+            "effect": "Down by more than 10 percent",
+            "source": "Busso et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Zelda Brutti and Fabio Sánchez Torres",
+            "year": 2022,
+            "title": "Turning around teacher quality in Latin America: Renewed confidence and lessons from Colombia",
+            "methodology": "quasi-experimental",
+            "journal": "Economic Analysis and Policy",
+            "doi": "10.1016/j.eap.2021.10.008",
+            "url": "https://repositori.upf.edu/server/api/core/bitstreams/28b4ab50-6b7a-4e6a-b5bf-3e0a2ed80641/content",
+            "keyFinding": "Using variation across subjects within the same secondary school and year, teachers hired under the 2002 statute improve student achievement by about 7 percent of a standard deviation relative to teachers under the old regulation, and entry exam scores predict on-the-job performance."
+          },
+          {
+            "authors": "Matias Busso, Sebastián Montaño, Juan Muñoz-Morales and Nolan Pope",
+            "year": 2024,
+            "title": "The Unintended Consequences of Merit-Based Teacher Selection: Evidence from a Large-Scale Reform in Colombia",
+            "methodology": "difference-in-differences",
+            "journal": "IZA Discussion Paper 17294",
+            "url": "https://docs.iza.org/dp17294.pdf",
+            "keyFinding": "Comparing public and private school students over two decades, merit-based hiring from 2005 replaced experienced contract teachers with novices and lowered public students' exit exam scores by about 8 percent of a standard deviation and their college enrollment and graduation by more than 10 percent."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3157/decreto-12782002-estatuto-profesionalizacion-docente",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/decreto_1278_2002.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3157
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "replaced the 2017 CEDE working paper (its Uniandes PDF is behind a bot wall) with the published 2022 version of the same paper, which I opened",
+        "added Busso et al. 2024 (not in the search results), a difference-in-differences evaluation of the same statute with the opposite sign",
+        "evidenceQuality emerging: two quasi-experimental studies with conflicting results"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-ley-119-de-1994-1994",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-119-de-1994-1994",
+        "entryType": "documented",
+        "name": "SENA restructuring law",
+        "nameLocal": "Ley 119 de 1994",
+        "acronym": "SENA",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 119 de 1994"
+        },
+        "yearStart": 1994,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Restructures the National Learning Service (SENA), the public body that provides free vocational training, and sets its governance, functions and funding.",
+        "summaryLong": "Law 119 of 1994 restructured the National Learning Service (SENA), a national public body with its own budget and administrative autonomy, attached to the Ministry of Labor. SENA carries out the state's duty to invest in the social and technical development of Colombian workers by offering free integral vocational training (Formación Profesional Integral). The law sets SENA's governance, functions and funding, including employer contributions calculated on payrolls.\n\nSENA training has two tracks: titled programs (operator, assistant and labor technician levels, plus tertiary technologist programs) and short complementary courses. It also runs apprenticeship contracts with firms.",
+        "objectives": [
+          "Invest in the social and technical development of Colombian workers",
+          "Offer free integral vocational training for productive work",
+          "Contribute to the country's social, economic and technological development"
+        ],
+        "mechanisms": "SENA runs training centers across the country that deliver titled programs and short complementary courses in person, virtually or at a distance, free to students. Its main revenue is a monthly contribution on payrolls paid by employers, including the nation and territorial governments, and it is directed by a National Board chaired by the Minister of Labor and a Director General.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "An evaluation commissioned by the National Planning Department compared SENA graduates from 2016 to 2022 with applicants who were not admitted or withdrew, using social security records and a dynamic difference-in-differences design, plus a matched survey. Graduates of titled programs, complementary courses and both had higher contribution-based earnings and more stable formal employment, and the report finds that benefits exceed costs overall, except for the group combining both tracks. The evaluation measures SENA's current training, not the 1994 restructuring itself.",
+        "keyOutcomes": [
+          {
+            "metric": "Formal earnings (social security contribution base)",
+            "effect": "Higher for graduates of titled programs, complementary courses and both",
+            "source": "DNP 2023"
+          },
+          {
+            "metric": "Employment stability",
+            "effect": "More stable formal employment among graduates",
+            "source": "DNP 2023"
+          },
+          {
+            "metric": "Social return",
+            "effect": "Positive net present value overall at a 9 percent discount rate; negative for graduates who combined both tracks",
+            "source": "DNP 2023"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Departamento Nacional de Planeación and UT Economía Urbana-SEI",
+            "year": 2023,
+            "title": "Evaluación de impacto de la Formación Profesional Integral (FPI) ofertada por el SENA",
+            "methodology": "difference-in-differences",
+            "journal": "Departamento Nacional de Planeación, results report (Product 4)",
+            "url": "https://www.camara.gov.co/wp-content/uploads/2025/10/control_politico/Publicaci%C3%B3n/6745/respuesta_dnp_anexo_3_evaluacion_de_impacto_de_la_formacion_profesi-0dee6739.pdf",
+            "keyFinding": "Comparing 2016 to 2022 graduates with applicants who were not admitted or withdrew, using social security records and a dynamic difference-in-differences design, SENA training raised formal earnings and employment stability, and its social benefits exceeded its costs overall."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3161/ley-1191994-servicio-nacional-aprendizaje-sena",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0119_1994.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3161
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFinding rewritten: the search's claim of lower continuation to university is not in the report's findings, so it is dropped",
+        "evidenceQuality emerging: one administrative-data difference-in-differences evaluation"
+      ],
+      "skipped": [
+        {
+          "field": "keyOutcomes",
+          "why": "the report's peso earnings effects do not state the period they cover, so no peso figure is given"
+        }
+      ]
+    },
+    {
+      "id": "colombia-ley-60-de-1993-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-60-de-1993-1993",
+        "entryType": "documented",
+        "name": "Law on competencies and resources (1993)",
+        "nameLocal": "Ley 60 de 1993",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 60 de 1993"
+        },
+        "yearStart": 1993,
+        "yearEnd": 2001,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "financing",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Decentralized education and health by assigning responsibilities to departments and municipalities and sharing national revenue with them, until Ley 715 de 2001 replaced it.",
+        "summaryLong": "Law 60 of 1993 put into effect the decentralization of education and health set out in the 1991 Constitution. It assigned responsibilities to the nation, departments and municipalities and set how national revenue would be shared with them. Departments received the situado fiscal, a share of national current revenue that rose to 24.5 percent, mostly earmarked for education and health, and municipalities received their own transfers distributed largely by unmet basic needs. Departments administered teachers and education funds; the nation kept policy, curriculum standards and the information system.\n\nLaw 715 of 2001 replaced it with the General System of Transfers.",
+        "objectives": [
+          "Assign education and health responsibilities to the nation, departments and municipalities",
+          "Share national revenue with departments and municipalities to finance those services",
+          "Strengthen decentralized management of public education"
+        ],
+        "mechanisms": "The nation transferred the situado fiscal to departments and a share of revenue to municipalities by formula, with fixed portions to be spent on education. Departments managed teacher payrolls and school funding; municipalities handled infrastructure and some services. The law set no link between transfers and student results.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study estimates cost and production frontiers for public education in 24 departments, comparing 1987 to 1993 with 1994 to 1999, the period when Law 60 and the 1994 General Education Law applied. It finds high inefficiency across departments, higher spending per student after 1993, wider coverage and lower student achievement on state exams in the later period. The design compares periods and cannot separate Law 60 from other changes of the time, including Law 115.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment coverage",
+            "effect": "Higher in the period the law applied",
+            "source": "Melo 2005"
+          },
+          {
+            "metric": "Student achievement on state exams",
+            "effect": "Lower in the period the law applied",
+            "source": "Melo 2005"
+          },
+          {
+            "metric": "Spending per student",
+            "effect": "Higher after 1993, with large inefficiency across departments",
+            "source": "Melo 2005"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ligia Melo Becerra",
+            "year": 2005,
+            "title": "Impacto de la Descentralización Fiscal sobre la Educación Pública Colombiana",
+            "methodology": "descriptive",
+            "journal": "Borradores de Economía 350, Banco de la República",
+            "url": "https://www.banrep.gov.co/sites/default/files/publicaciones/pdfs/borra350.pdf",
+            "keyFinding": "Frontier cost and production models for 24 departments show that the 1994 to 1999 period of Laws 60 and 115 brought higher spending per student and coverage but lower student achievement than 1987 to 1993."
+          }
+        ],
+        "sources": [
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0060_1993.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "impactSummary states that the period comparison also captures Law 115 of 1994"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-ley-715-de-2001-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-ley-715-de-2001-2001",
+        "entryType": "documented",
+        "name": "General System of Transfers Law (education and health)",
+        "nameLocal": "Ley 715 de 2001",
+        "acronym": "SGP",
+        "country": "colombia",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 715 de 2001"
+        },
+        "yearStart": 2001,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "financing",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Sets how national transfers for education and health are distributed to departments and municipalities and divides responsibility for schools and teachers among levels of government.",
+        "summaryLong": "Law 715 of 2001 sets the organic rules for the General System of Transfers (Sistema General de Participaciones), the resources the nation transfers to departments, districts and municipalities to finance education, health and other services. It replaced Law 60 of 1993 and drew a clear line of responsibility for public schools: municipalities with 100,000 or more inhabitants in 2002 were certified to run their own education system, including teachers and schools, while departments ran education for smaller municipalities and could certify those that met the law's requirements.\n\nEducation transfers are distributed mainly by the student population served, multiplied by a per student allocation that the nation sets each year by level and urban or rural zone.",
+        "objectives": [
+          "Set the rules for national transfers that finance education and health in territorial entities",
+          "Assign responsibility for public schools and teachers among levels of government",
+          "Organize the delivery of education and health services"
+        ],
+        "mechanisms": "The nation transfers education funds to certified entities by formula, mainly per student served. Certified municipalities and departments manage teacher payrolls, staff allocation and school administration. Certification was automatic above the 100,000 inhabitant threshold.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Using the 100,000 inhabitant certification threshold in a regression discontinuity design, one study finds that the effect of municipal autonomy on Saber 11 scores depends on local development. In the decade after the reform, certified municipalities in the most developed quartile gained about 2 points (0.2 student standard deviations) and those in the least developed quartile lost about 1.5 points (0.15 standard deviations), a gap that widened over time. More developed cities added their own funds to the transfers. The estimate applies to municipalities near the threshold.",
+        "keyOutcomes": [
+          {
+            "metric": "Saber 11 scores, most developed certified municipalities",
+            "effect": "About +0.2 student standard deviations",
+            "source": "Brutti 2016"
+          },
+          {
+            "metric": "Saber 11 scores, least developed certified municipalities",
+            "effect": "About -0.15 student standard deviations",
+            "source": "Brutti 2016"
+          },
+          {
+            "metric": "Education spending",
+            "effect": "More developed certified cities supplemented transfers with own resources",
+            "source": "Brutti 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Zelda Brutti",
+            "year": 2016,
+            "title": "Cities Drifting Apart: Heterogeneous Outcomes of Decentralizing Public Education",
+            "methodology": "regression-discontinuity",
+            "journal": "IEB Working Paper 2016/26",
+            "url": "https://diposit.ub.edu/server/api/core/bitstreams/141b8815-989d-4a5f-8eca-5c8fa4a6a9ef/content",
+            "keyFinding": "At the 100,000 inhabitant certification threshold, autonomous school management raised Saber 11 scores by about 0.2 standard deviations in the most developed municipalities and lowered them by about 0.15 in the least developed, a gap that grew over time."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/681/ley-7152001-sistema-general-participaciones-sgp",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0715_2001.html",
+            "label": "Secretaría General del Senado",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            681
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "cited the 2016 IEB working paper version, which I opened; the 2015 IZA conference copy in the search would not load",
+        "evidenceQuality emerging: one regression discontinuity study"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "an IDB study on the same threshold (Elacqua and coauthors 2019) was not added because its PDF would not open"
+        }
+      ]
+    },
+    {
+      "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+        "entryType": "documented",
+        "name": "National Reading and Writing Plan",
+        "nameLocal": "Plan Nacional de Lectura y Escritura",
+        "acronym": "PNLE",
+        "country": "colombia",
+        "instrument": {
+          "type": "plan"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Supports school book collections and educator training to strengthen reading and writing, with its current phase also covering oral skills and school libraries.",
+        "summaryLong": "The National Reading and Writing Plan (Plan Nacional de Lectura y Escritura, \"Leer es mi Cuento\") seeks to improve the reading and writing of students from early childhood through upper secondary school by strengthening the role of schools and families in forming readers and writers. It was designed in 2010 with an education component run by the Ministry of Education and a culture component that strengthens public libraries.\n\nIn schools, the plan delivers book collections such as the Leer es mi Cuento series, trains teachers and runs the \"¡Pásate a la Biblioteca Escolar!\" pilot to institutionalize school libraries, alongside reading marathons and a national story contest. Its current phase also covers oral skills.",
+        "objectives": [
+          "Develop students' language skills by improving reading behavior, reading comprehension and text production",
+          "Strengthen the role of schools and families in forming readers and writers",
+          "Strengthen school libraries and the use of book collections across subjects"
+        ],
+        "mechanisms": "The Ministry of Education sends book collections to public schools, trains teachers and school library teams, and in pilot schools supports a library coordinator and a school library committee. Schools take part in reading marathons and the national story contest.",
+        "evidenceQuality": "low",
+        "impactSummary": "An evaluation for the National Planning Department surveyed 596 participating schools and modeled Saber 11 critical reading results. Having a person in charge of the school library and building the plan's collections into the curriculum were associated with higher reading scores, more than receiving the collections alone. These are associations from an explanatory model without a comparison group, and the authors note they mainly capture schools' own commitment to reading.",
+        "keyOutcomes": [
+          {
+            "metric": "Saber 11 critical reading",
+            "effect": "Higher where schools had a library coordinator and used the collections in the curriculum (association)",
+            "source": "UT Econometría-SEI 2018"
+          },
+          {
+            "metric": "School library operation",
+            "effect": "About a third of pilot schools ran the library with the promoted model",
+            "source": "UT Econometría-SEI 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "UT Econometría-SEI",
+            "year": 2018,
+            "title": "Evaluación de impacto y resultados del Plan Nacional de Lectura y Escritura “Leer es mi Cuento”",
+            "methodology": "descriptive",
+            "journal": "Departamento Nacional de Planeación, executive summary",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Plan_Nacional_Lectura_Escritura_Resumen_Ejecutivo.pdf",
+            "keyFinding": "In schools reached by the plan, having a library coordinator and using the collections in the curriculum were associated with higher Saber 11 critical reading scores, more so than receiving the collections alone."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3033/plan-nacional-lectura-escritura-educacion-inicial-preescolar-basica-media",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4068.pdf",
+            "label": "Departamento Nacional de Planeación (CONPES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3033
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "impactSummary covers only the school component; the report's public library estimates concern the culture sector plan"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "dominican-republic-programa-construyendo-la-base-de-los-2022",
+      "upgrade": true,
+      "entry": {
+        "id": "dominican-republic-programa-construyendo-la-base-de-los-2022",
+        "entryType": "documented",
+        "name": "Building the Foundations of Learning (CON BASE)",
+        "nameLocal": "Programa Construyendo la Base de los Aprendizajes",
+        "acronym": "CON BASE",
+        "country": "dominican-republic",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2022,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "teachers"
+        ],
+        "summaryShort": "Trains teachers and supports classroom practice in the first three grades of primary school so that students build a solid base in early reading, writing and mathematics.",
+        "summaryLong": "Building the Foundations of Learning (Construyendo la Base de los Aprendizajes, CON BASE) is a Ministry of Education program for the first three grades of public primary school. It seeks to improve teaching in those grades so that students build a solid base in early literacy and mathematics that carries them through school, and to replace copying and memorization with student-centered teaching.\n\nThe program gives teachers didactic guides with lesson sequences, training workshops and in-school coaching. Its first year of implementation was the 2022-2023 school year.",
+        "objectives": [
+          "Improve teaching in the first three grades of primary school",
+          "Help students build a solid base in early reading, writing and mathematics",
+          "Shift classroom practice from copying and memorization toward student-centered teaching"
+        ],
+        "mechanisms": "First to third grade teachers in participating public schools receive didactic guides with lesson sequences, attend training workshops and get classroom coaching from pedagogical coordinators and technical staff of the ministry.",
+        "evidenceQuality": "low",
+        "impactSummary": "A first-year study by FLACSO, IDEICE and the ministry compared 302 participating schools with 77 similar schools that had not started the program. Second and third graders in CON BASE schools more often reached satisfactory levels in Spanish and mathematics; for example, 40.3 percent of second graders in CON BASE schools were at the insufficient level in reading comprehension and writing, against 45.6 percent in comparison schools. The comparison is a single cross-section tested with chi-square tests, without baseline scores or controls, so differences between the school groups may explain part of the gap.",
+        "keyOutcomes": [
+          {
+            "metric": "Second grade reading comprehension and writing, insufficient level",
+            "effect": "40.3 percent in CON BASE schools against 45.6 percent in comparison schools",
+            "source": "Roncagliolo et al. 2024"
+          },
+          {
+            "metric": "Second grade mathematics",
+            "effect": "Larger share at satisfactory levels in CON BASE schools in all three processes tested",
+            "source": "Roncagliolo et al. 2024"
+          },
+          {
+            "metric": "Third grade diagnostic test",
+            "effect": "Significantly higher average levels in Spanish and mathematics in CON BASE schools",
+            "source": "Roncagliolo et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Renzo Roncagliolo, Joel Zapata Valerio and Patricia Rebagliatti",
+            "year": 2024,
+            "title": "Programa Construyendo la Base de los Aprendizajes, CON BASE. Resumen del estudio sobre el primer año (2022-2023) de su implementación en la República Dominicana",
+            "methodology": "descriptive",
+            "journal": "FLACSO República Dominicana, IDEICE and MINERD",
+            "url": "https://flacso.edu.do/wp-content/uploads/2024/09/FLACSO-Resumen-CON-BASE-2.pdf",
+            "keyFinding": "Comparing 302 participating and 77 non-participating public schools after the first year, students in CON BASE schools more often reached satisfactory levels in Spanish and mathematics in second and third grade, with no difference in some second grade language skills."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5168/programa-construyendo-base-aprendizajes-base",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://presidencia.gob.do/noticias/minerd-destaca-avances-en-materia-de-alfabetizacion-que-impulsan-educacion-inclusiva",
+            "label": "Presidencia de la República",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://ministeriodeeducacion.gob.do/transparencia/media/plan-estrategico-institucional-pei/memorias-institucionales/zyv-memoria-institucional-2025-version-002-00pdf.pdf",
+            "label": "MINERD",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5168
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "methodology correlational mapped to descriptive",
+        "keyFinding rewritten from the summary report; school counts read from its sample table"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "guatemala-mi-familia-progresa-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "guatemala-mi-familia-progresa-2008",
+        "entryType": "documented",
+        "name": "Mi Familia Progresa",
+        "nameLocal": "Mi Familia Progresa",
+        "country": "guatemala",
+        "instrument": {
+          "type": "program",
+          "reference": "Acuerdos Gubernativos 117-2008, 273-2008 and 52-2009"
+        },
+        "yearStart": 2008,
+        "yearEnd": 2011,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "low-income",
+          "primary",
+          "early-childhood"
+        ],
+        "summaryShort": "Paid extremely poor families separate cash benefits for school attendance and for health visits for young children and pregnant or nursing mothers.",
+        "summaryLong": "Mi Familia Progresa (MIFAPRO) was Guatemala's conditional cash transfer program from 2008 to 2011. It paid households in extreme poverty with children under 15 or pregnant women two flat bimonthly grants: an education grant for families with children aged 6 to 15, conditional on school attendance, and a health and nutrition grant for families with children under 6 or pregnant women, conditional on health checkups and health talks. Each grant was 150 quetzales every two months, paid to the mother at public events.\n\nThe program was created by government agreements 117-2008, 273-2008 and 52-2009 and run by the Ministry of Education under the Council of Social Cohesion. It was replaced by Mi Bono Seguro.",
+        "objectives": [
+          "Raise school enrollment and attendance of children in extremely poor households",
+          "Improve health and nutrition of young children and pregnant or nursing mothers",
+          "Support the income of families in extreme poverty"
+        ],
+        "mechanisms": "Municipalities were prioritized geographically and households selected by a proxy means test. Mothers received each grant every two months if the family met its conditions: 80 percent school attendance for the education grant and health checkups for the health grant. Families that failed the conditions three times lost the transfer.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "The external evaluation by Mexico's National Institute of Public Health followed a panel of 10,229 eligible children aged 7 to 15 between the 2009 baseline and 2010, comparing early beneficiaries with matched households that joined later. The program raised completed schooling by about 0.1 years, raised enrollment by 3.6 percentage points and reduced years behind grade by 0.12, and families spent more on school supplies. It found no effect on grade failure or age at school entry. The estimates cover one year of exposure.",
+        "keyOutcomes": [
+          {
+            "metric": "School enrollment",
+            "effect": "+3.6 percentage points",
+            "source": "Abreu Lastra and Charles 2011"
+          },
+          {
+            "metric": "Completed years of schooling",
+            "effect": "+0.1 years (5.4 percent over baseline)",
+            "source": "Abreu Lastra and Charles 2011"
+          },
+          {
+            "metric": "Years behind grade",
+            "effect": "-0.12 years",
+            "source": "Abreu Lastra and Charles 2011"
+          },
+          {
+            "metric": "Grade failure and age at first enrollment",
+            "effect": "No detectable effect",
+            "source": "Abreu Lastra and Charles 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Raúl Abreu Lastra and Amlin Charles",
+            "year": 2011,
+            "title": "Evaluación externa de impacto del programa de transferencias monetarias condicionadas Mi Familia Progresa: Efectos en indicadores de educación",
+            "methodology": "difference-in-differences",
+            "journal": "Instituto Nacional de Salud Pública, Centro de Investigación en Evaluación y Encuestas",
+            "url": "https://www.insp.mx/images/stories/Centros/CIEE/Evaluacion_de_Impacto_MIFAPRO_Educacion_FINAL.pdf",
+            "keyFinding": "In a 2009 to 2010 panel of eligible children aged 7 to 15, matched difference-in-differences against late entrants estimated gains of 0.1 completed years of schooling and 3.6 percentage points in enrollment, and 0.12 fewer years behind grade."
+          }
+        ],
+        "coverage": "302 of 333 municipalities in 2011",
+        "sources": [
+          {
+            "url": "https://dds.cepal.org/bpsnc/programme?id=17",
+            "label": "CEPAL, Non-contributory Social Protection Programmes Database",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "coverage added from the CEPAL programme record",
+        "keyFinding checked against Table 4a of the report"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "guatemala-programa-de-hogares-comunitarios-1995",
+      "upgrade": true,
+      "entry": {
+        "id": "guatemala-programa-de-hogares-comunitarios-1995",
+        "entryType": "documented",
+        "name": "Community Homes Program",
+        "nameLocal": "Programa de Hogares Comunitarios",
+        "country": "guatemala",
+        "instrument": {
+          "type": "program",
+          "reference": "Acuerdo Gubernativo 171-95; reformulated by Acuerdo Gubernativo 824-97"
+        },
+        "yearStart": 1995,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Provides daycare, meals and early learning in community homes and childcare centers for young children of low-income working families.",
+        "summaryLong": "The Community Homes Program (Programa de Hogares Comunitarios) provides low-cost daycare for young children of low-income working parents. A group of parents chooses a woman from the neighborhood who cares for up to 10 children aged seven or younger in her home, Monday to Friday from 6 a.m. to 6 p.m. Children receive breakfast, lunch and two snacks, care and early stimulation activities. The program began as a government pilot in Guatemala City in 1991, was formalized by Acuerdo Gubernativo 171-95 and later expanded to all departments and to rural areas. It is run by the Secretariat of Social Works of the President's Wife (SOSEP), and it now also operates childcare centers.",
+        "objectives": [
+          "Support the integrated development of young children of working parents",
+          "Provide affordable, reliable childcare so that low-income parents can work",
+          "Promote community participation in children's development"
+        ],
+        "mechanisms": "The program gives each caretaker furniture, equipment, educational materials, initial training and menus, and pays her cash to buy food, gas and supplies and as compensation for her work. Parents pay a small monthly fee.",
+        "evidenceQuality": "low",
+        "impactSummary": "An IFPRI evaluation in the Mixco area of Guatemala City compared children aged 2 to 5 in community homes with neighborhood children of working mothers matched on age, and checked the result with propensity score matching. Participating children consumed about 20 percent more energy, protein and iron and 50 percent more vitamin A at their place of care, and their weekend diets were slightly better, so parents did not offset the program at home. The study is a single cross-section in one urban area of the early program, and high turnover among children may limit effects on nutritional status.",
+        "keyOutcomes": [
+          {
+            "metric": "Energy, protein and iron intake at place of care",
+            "effect": "About 20 percent higher than matched non-participants",
+            "source": "Ruel and Quisumbing 2006"
+          },
+          {
+            "metric": "Vitamin A intake at place of care",
+            "effect": "About 50 percent higher",
+            "source": "Ruel and Quisumbing 2006"
+          },
+          {
+            "metric": "Weekend diet at home",
+            "effect": "Slightly more nutritious for participants",
+            "source": "Ruel and Quisumbing 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Marie T. Ruel, Agnes R. Quisumbing, Kelly Hallman, Bénédicte de la Brière and Nora Coj de Salazar",
+            "year": 2006,
+            "title": "The Guatemala Community Day Care Program: An Example of Effective Urban Programming",
+            "methodology": "propensity-score",
+            "journal": "International Food Policy Research Institute Research Report 144",
+            "url": "https://ageconsearch.umn.edu/record/37886/files/rr144.pdf",
+            "keyFinding": "In a cross-sectional comparison in one area of Guatemala City, children attending community homes consumed about 20 percent more energy, protein and iron and 50 percent more vitamin A at their place of care than matched children using other childcare."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/1042/programa-hogares-comunitarios",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/manual_de_procedimientos_del_programa_hogares_comunitarios.pdf",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://agn.gt/sosep-asiste-a-400-ninas-y-ninos-en-el-marco-del-dia-del-nino/",
+            "label": "Agencia Guatemalteca de Noticias (AGN)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1042
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "evidenceQuality low: one cross-sectional matched comparison in one urban area (search proposed emerging)",
+        "impactSummary states the study covers the Guatemala City program before national expansion"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-decreto-que-crea-el-colegio-nacional-de-1978",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-decreto-que-crea-el-colegio-nacional-de-1978",
+        "entryType": "documented",
+        "name": "National College of Technical Professional Education (creation decree)",
+        "nameLocal": "Decreto que crea el Colegio Nacional de Educación Profesional Técnica",
+        "acronym": "CONALEP",
+        "country": "mexico",
+        "instrument": {
+          "type": "decree",
+          "reference": "DOF 29/12/1978"
+        },
+        "yearStart": 1978,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Creates the National College of Technical Professional Education as a decentralized public body that trains technical professionals for the productive sector.",
+        "summaryLong": "The 1978 decree created the National College of Technical Professional Education (CONALEP) as a decentralized public body with its own legal personality and assets. CONALEP provides technical professional education at the upper secondary level to meet the productive sector's demand for qualified technicians, and since later reforms it also offers a baccalaureate so that graduates can continue to higher education.\n\nCONALEP is Mexico's largest technical upper secondary system and mainly serves students from low-income families. Its features include a curriculum that combines technical and general skills and links to industry.",
+        "objectives": [
+          "Train qualified technical professionals for the country's productive sector",
+          "Offer upper secondary technical education to young people",
+          "Allow graduates to continue to higher education through a baccalaureate"
+        ],
+        "mechanisms": "CONALEP runs its own network of upper secondary schools that teach technical careers alongside general education, with a flexible curriculum, its own financing structure and close links to industry.",
+        "evidenceQuality": "low",
+        "impactSummary": "A World Bank study re-evaluated the labor market results of CONALEP graduates with two non-experimental methods. Matching suggests that graduates earn about 22 percent more than comparable workers, below the 30 to 40 percent of earlier evaluations, while the double difference estimate finds no earnings gain. Graduates did not find jobs faster or receive more training than the comparison group. The author calls the earnings results inconclusive.",
+        "keyOutcomes": [
+          {
+            "metric": "Earnings",
+            "effect": "About 22 percent higher by matching; no gain by double difference (inconclusive)",
+            "source": "López-Acevedo 2005"
+          },
+          {
+            "metric": "Time to find a job",
+            "effect": "No difference from the comparison group",
+            "source": "López-Acevedo 2005"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gladys López-Acevedo",
+            "year": 2005,
+            "title": "Evaluation of National School for Professional Technology Education in Mexico",
+            "methodology": "quasi-experimental",
+            "journal": "World Bank Policy Research Working Paper 3572",
+            "url": "https://documents1.worldbank.org/curated/en/330041468300550288/pdf/wps3572.pdf",
+            "keyFinding": "Using double differences and propensity score matching, the earnings effect for CONALEP graduates was inconclusive (about 22 percent by matching, none by double difference), and graduates did not find jobs faster than the comparison group."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4264/decreto-dof-29121978-crea-colegio-nacional-educacion-profesional-tecnica",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=4770373&fecha=29/12/1978",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2024-2030/2do_informe_de_labores.pdf",
+            "label": "SEP",
+            "accessed": "2026-11-30"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4264
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "evidenceQuality low: the single study calls its earnings results inconclusive (search proposed emerging)",
+        "methodology set to quasi-experimental because the study reports both double difference and matching"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
+        "entryType": "documented",
+        "name": "Free Textbook Commission (creation decree)",
+        "nameLocal": "Decreto que crea la Comisión Nacional de Libros de Texto Gratuitos",
+        "acronym": "CONALITEG",
+        "country": "mexico",
+        "instrument": {
+          "type": "decree",
+          "reference": "DOF 13/02/1959"
+        },
+        "yearStart": 1959,
+        "yearEnd": 1980,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Creates a national commission that produces and hands out free textbooks so that primary education is free of charge in practice.",
+        "summaryLong": "The 1959 decree created the National Free Textbook Commission (Comisión Nacional de Libros de Texto Gratuitos, CONALITEG) to produce and hand out free textbooks, so that primary education would be free of charge in practice and not only in law. The first free and mandatory textbooks reached primary schools in 1960.",
+        "objectives": [
+          "Make primary education free of charge in practice by giving students their textbooks",
+          "Produce and distribute free textbooks to primary schools across the country"
+        ],
+        "mechanisms": "A national commission produces uniform textbooks and hands them out to primary school students at no cost, and their use is mandatory.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study uses a shift-share instrumental variable design that links 1960 literacy rates to the textbook rollout, with census data and the Mexican Health and Aging Study for cohorts born from 1930 to 1965. The program increased literacy, years of education and late-life cognitive engagement, and improved cognition among adults from lower socioeconomic backgrounds in childhood. It is the only causal estimate found, and it measures long-run effects decades after exposure.",
+        "keyOutcomes": [
+          {
+            "metric": "Literacy and years of education",
+            "effect": "Increased for exposed cohorts",
+            "source": "Aguila and Aranda 2026"
+          },
+          {
+            "metric": "Late-life cognitive engagement",
+            "effect": "Increased",
+            "source": "Aguila and Aranda 2026"
+          },
+          {
+            "metric": "Late-life cognition",
+            "effect": "Improved for adults with lower early-life socioeconomic status",
+            "source": "Aguila and Aranda 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emma Aguila and Rodrigo Aranda",
+            "year": 2026,
+            "title": "Causal effect of mandatory elementary education textbooks on literacy and cognition of low socioeconomic status older adults",
+            "methodology": "instrumental-variables",
+            "journal": "Social Science and Medicine",
+            "doi": "10.1016/j.socscimed.2026.119724",
+            "url": "https://europepmc.org/article/MED/42664748",
+            "keyFinding": "For cohorts born from 1930 to 1965, the 1960 introduction of free and mandatory textbooks increased literacy, years of education and late-life cognitive engagement, and improved cognition for those with lower early-life socioeconomic status."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5489950&fecha=12/07/2017",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "read the abstract through Europe PMC (PubMed blocked the fetch)",
+        "keyFinding rewritten from the abstract"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-de-estancias-infantiles-para-apoyar-a-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-de-estancias-infantiles-para-apoyar-a-2007",
+        "entryType": "documented",
+        "name": "Childcare Centers Program for Working Mothers",
+        "nameLocal": "Programa de Estancias Infantiles para Apoyar a Madres Trabajadoras",
+        "country": "mexico",
+        "instrument": {
+          "type": "program",
+          "reference": "Reglas de Operación, DOF 10/01/2007"
+        },
+        "yearStart": 2007,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income",
+          "women-girls"
+        ],
+        "summaryShort": "Subsidized child care for eligible low-income mothers, single fathers and guardians without child care access, for children aged 1 to 3 or 1 to 5 with a disability.",
+        "summaryLong": "The Childcare Centers Program for Working Mothers (Programa de Estancias Infantiles para Apoyar a Madres Trabajadoras) subsidized childcare for low-income mothers who worked, looked for work or studied, and for single fathers, when they lacked childcare through social security. It covered most of the cost of a place in a registered childcare center for children aged 1 to 3, or 1 to 5 for children with a disability. The program grew very fast after its launch in 2007, to about 357,000 places by mid-2010.",
+        "objectives": [
+          "Help low-income mothers work, look for work or study by giving them access to childcare",
+          "Expand the supply of childcare for low-income families",
+          "Provide safe care for young children while their parents work"
+        ],
+        "mechanisms": "Eligible families enrolled children in community childcare centers registered with the program. The federal government paid the center a monthly subsidy per child, about 692 pesos on average in the 3ie survey, and parents paid a monthly co-payment.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Two quasi-experimental studies agree on the main labor result. A pipeline evaluation of 1,573 households in seven states, comparing beneficiaries with families on waiting lists, found 18 percent higher maternal employment and 24 more hours worked per month, but no significant effect on reported income and no average effect on child development or diet. A national study using triple differences and synthetic control found that the rollout raised women's probability of working and their labor income and reduced time spent on child rearing. Effects on children remain unclear.",
+        "keyOutcomes": [
+          {
+            "metric": "Maternal employment",
+            "effect": "+18 percent (pipeline comparison)",
+            "source": "Angeles et al. 2014"
+          },
+          {
+            "metric": "Hours worked per month",
+            "effect": "+24 hours",
+            "source": "Angeles et al. 2014"
+          },
+          {
+            "metric": "Child development and diet diversity",
+            "effect": "No significant average effect",
+            "source": "Angeles et al. 2014"
+          },
+          {
+            "metric": "Women's probability of working and labor income",
+            "effect": "Increased",
+            "source": "Calderón 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gustavo Angeles, Paola Gadsden, Sebastian Galiani, Paul Gertler, Andrea Herrera, Patricia Kariger and Enrique Seira",
+            "year": 2014,
+            "title": "The impact of daycare on maternal labour supply and child development in Mexico",
+            "methodology": "quasi-experimental",
+            "journal": "3ie Impact Evaluation Report 6",
+            "url": "https://www.3ieimpact.org/sites/default/files/2019-01/ie_6-gustavo-mexico_daycare-top.pdf",
+            "keyFinding": "Comparing 1,255 beneficiary households with 318 on waiting lists in seven states, the program raised maternal employment by 18 percent and hours worked by 24 per month, with no significant effect on reported income, child development or diet diversity."
+          },
+          {
+            "authors": "Gabriela Calderón",
+            "year": 2014,
+            "title": "The Effects of Child Care Provision in Mexico",
+            "methodology": "quasi-experimental",
+            "journal": "Banco de México Working Paper 2014-07",
+            "url": "https://ideas.repec.org/p/bdm/wpaper/2014-07.html",
+            "keyFinding": "Using triple differences and synthetic control on the national rollout, the program increased women's probability of working and their labor income and reduced the time they spent on child rearing."
+          }
+        ],
+        "coverage": "About 357,000 childcare places by mid-2010",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/1283/programa-estancias-infantiles-apoyar-madres-trabajadoras",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=4945206&fecha=10/01/2007",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5551573&fecha=28/02/2019",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_20_S174.pdf",
+            "label": "CONEVAL",
+            "accessed": "2026-11-30"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1283
+          ]
+        }
+      },
+      "applied": [
+        "entryType listed to documented",
+        "coverage added from Calderón 2014",
+        "Angeles et al. methodology set to quasi-experimental (pipeline waiting-list comparison, search said matching)",
+        "Calderón methodology set to quasi-experimental (triple differences and synthetic control)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-enciclomedia-2003",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-enciclomedia-2003",
+        "entryType": "documented",
+        "name": "Enciclomedia",
+        "nameLocal": "Programa Enciclomedia",
+        "country": "mexico",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2003,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Equipped fifth- and sixth-grade public primary classrooms with computers, projectors and interactive whiteboards for multimedia lessons.",
+        "summaryLong": "Enciclomedia, which formally began in August 2003, brought information and communication technology into teaching in fifth and sixth grade classrooms of public primary schools. Each equipped classroom had a computer, projector, interactive whiteboard and printer for multimedia lessons. Classrooms were equipped in phases, so schools joined in different years. A 2005 federal audit found that far fewer classrooms were installed that year than planned, and a congressional review reported gaps in teacher preparation and no conclusive evidence that the program improved learning.",
+        "objectives": [
+          "Promote more meaningful learning through new ways to reach knowledge with technology in the classroom",
+          "Bring information and communication technology into teaching in public primary classrooms",
+          "Improve student learning in the upper primary grades"
+        ],
+        "mechanisms": "The Ministry of Public Education installed and paid for equipment in fifth and sixth grade classrooms as a federal program. Some classrooms were maintained under a multi-year service model and others had equipment bought outright with a three-year warranty. Teachers used the equipment to present lessons and activities across subjects.",
+        "evidenceQuality": "low",
+        "impactSummary": "A longitudinal study tested fifth and sixth graders in 1,242 schools across all states from a 2005-2006 baseline to 2008-2009. Achievement rose over the period, but schools that had the equipment from the start, schools that got it in 2006 and schools that got it in 2007 showed similar gains, which gives no sign that earlier or longer exposure raised learning. The study is descriptive and compares groups that differ in other ways.",
+        "keyOutcomes": [
+          {
+            "metric": "Fifth and sixth grade achievement, 2005-2006 to 2008-2009",
+            "effect": "Rose by similar amounts in early and later rollout schools",
+            "source": "Martínez Rodríguez et al. 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Félix Francisco Martínez Rodríguez, María Eugenia Ortega Canto, Joaquín Quesada García and María del Consuelo Sánchez Zúñiga",
+            "year": 2010,
+            "title": "Evaluación de Enciclomedia",
+            "methodology": "descriptive",
+            "journal": "Revista Latinoamericana de Estudios Educativos",
+            "url": "https://rlee.ibero.mx/index.php/rlee/es/article/download/351/961",
+            "keyFinding": "Across 1,242 primary schools, fifth and sixth grade achievement rose from the 2005-2006 baseline to 2008-2009, with similar gains in schools that joined the program in 2005, 2006 and 2007."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www3.diputados.gob.mx/camara/content/download/206336/504072/file/InformeEnciclomedia.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5173498&fecha=31/12/2010",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "url changed to the journal's own copy (the cee.edu.mx link in the search returns 404)"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-programa-escuelas-de-calidad-2001",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-programa-escuelas-de-calidad-2001",
+        "entryType": "documented",
+        "name": "Quality Schools Program",
+        "nameLocal": "Programa Escuelas de Calidad",
+        "acronym": "PEC",
+        "country": "mexico",
+        "instrument": {
+          "type": "program",
+          "reference": "Reglas de Operación, DOF 03/04/2001"
+        },
+        "yearStart": 2001,
+        "yearEnd": 2015,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Gives grants, funded by federal and state contributions to state trusts, to public basic education schools that join the program, to strengthen school-based management.",
+        "summaryLong": "The Quality Schools Program (Programa Escuelas de Calidad, PEC) gave grants to public basic education schools that joined it, to strengthen school-based management. Each school's staff and community drew up a multi-year school improvement plan, and the grant, funded by federal and state contributions to state trusts, paid for the plan's actions. The program grew from 2,239 schools in 2001 to about 55,432 in 2014 and was then replaced by a new school-based management program, Escuelas al Centro.",
+        "objectives": [
+          "Strengthen school-based management in public basic education schools",
+          "Involve teachers, directors and parents in planning school improvement",
+          "Improve student outcomes through school-level resources and planning"
+        ],
+        "mechanisms": "Schools applied voluntarily and wrote a strategic improvement plan with their community. Selected schools received annual grants through state trust funds. The federal contribution was at least 50,000 pesos a year per school, and states matched funds raised by the school and local community.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "A matched difference-in-differences study of a three-year panel of 74,700 schools found that participation reduced dropout and failure by 0.24 percentage points and repetition by 0.31 points, small but significant effects, with no measurable effect in Indigenous schools. A randomized evaluation in 98 primary schools in Colima, starting in 2006, detected no intent-to-treat effect on test scores, although the schools in that sample already had high scores and some prior school-based management. Together the studies suggest small effects on progression and none detected on learning.",
+        "keyOutcomes": [
+          {
+            "metric": "Dropout rate",
+            "effect": "-0.24 percentage points",
+            "source": "Skoufias and Shapiro 2006"
+          },
+          {
+            "metric": "Repetition rate",
+            "effect": "-0.31 percentage points",
+            "source": "Skoufias and Shapiro 2006"
+          },
+          {
+            "metric": "Outcomes in Indigenous schools",
+            "effect": "No measurable effect",
+            "source": "Skoufias and Shapiro 2006"
+          },
+          {
+            "metric": "Test scores (Colima trial)",
+            "effect": "No intent-to-treat effect detected",
+            "source": "Garcia-Moreno et al. 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emmanuel Skoufias and Joseph Shapiro",
+            "year": 2006,
+            "title": "Evaluating the Impact of Mexico's Quality Schools Program: The Pitfalls of Using Nonexperimental Data",
+            "methodology": "difference-in-differences",
+            "journal": "World Bank Policy Research Working Paper 4036",
+            "url": "https://ideas.repec.org/p/wbk/wbrwps/4036.html",
+            "keyFinding": "In a three-year panel of 74,700 schools, matched difference-in-differences estimates show that participation decreased dropout and failure by 0.24 percentage points and repetition by 0.31, with no measurable impact in Indigenous schools."
+          },
+          {
+            "authors": "Vicente Garcia-Moreno, Paul Gertler and Harry Anthony Patrinos",
+            "year": 2019,
+            "title": "School-Based Management and Learning Outcomes: Experimental Evidence from Colima, Mexico",
+            "methodology": "rct",
+            "journal": "World Bank Policy Research Working Paper 8874",
+            "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/School-Based-Management-and-Learning-Outcomes-Experimental-Evidence-from-Colima-Mexico_June2019.pdf",
+            "keyFinding": "Among 98 applicant primary schools in Colima randomized into treatment and control from 2006, the intent-to-treat analysis did not detect any impact on learning outcomes."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=766732&fecha=03/04/2001",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.cuentapublica.hacienda.gob.mx/work/models/PTP/Reingenieria_Gasto/imagenes/Ventanas/Ramo_11/11U082.pdf",
+            "label": "SHCP",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "dropped Murnane, Willett and Cardenas 2006: only a ResearchGate record, which blocked the fetch, and no other copy found",
+        "added Garcia-Moreno, Gertler and Patrinos 2019 (not in the search results), the randomized evaluation of PEC in Colima",
+        "evidenceQuality moderate: one randomized trial plus one matched difference-in-differences study"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-reforma-a-los-articulos-3o-y-31-constitucionales-2012",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-reforma-a-los-articulos-3o-y-31-constitucionales-2012",
+        "entryType": "documented",
+        "name": "Constitutional reform making upper secondary school compulsory (2012)",
+        "nameLocal": "Reforma a los artículos 3o y 31 constitucionales de 2012",
+        "country": "mexico",
+        "instrument": {
+          "type": "law",
+          "reference": "DOF 09/02/2012"
+        },
+        "yearStart": 2012,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Makes upper secondary education compulsory and required a gradual rollout of places for students of typical school age who had completed basic education, with full coverage due by 2021 to 2022.",
+        "summaryLong": "The February 2012 amendment to Articles 3 and 31 of the Mexican Constitution made upper secondary education (media superior) compulsory, adding it to preschool, primary and lower secondary. Article 3 obliges the state to provide it, and Article 31 obliges parents to see that their children attend. Its transitional articles required a gradual rollout of places for students of typical school age who had finished basic education, starting in the 2012-2013 school year, with full coverage due by the 2021-2022 school year.",
+        "objectives": [
+          "Make upper secondary education compulsory",
+          "Guarantee places in upper secondary school for young people who finish basic education",
+          "Reach universal upper secondary coverage by the 2021-2022 school year"
+        ],
+        "mechanisms": "Federal and state governments expanded upper secondary capacity through new schools and places, with the obligation phased in from 2012. Parents are legally responsible for their children's attendance.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One difference-in-differences study compares municipalities with large and small increases in high school availability after the reform, using administrative data on schools, enrollment and births. Enrollment rose by about 7.5 percent and teenage birth rates fell by 2.8 percent in high-exposure municipalities relative to low-exposure ones. The authors attribute the fertility decline to changed expectations rather than time spent in school. The design compares municipalities, not individuals, and the paper is a working paper.",
+        "keyOutcomes": [
+          {
+            "metric": "High school enrollment",
+            "effect": "About +7.5 percent in high-exposure municipalities",
+            "source": "Garcez et al. 2024"
+          },
+          {
+            "metric": "Teenage birth rate",
+            "effect": "-2.8 percent in high-exposure municipalities",
+            "source": "Garcez et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lucas N. Garcez, Cecilia Peluffo, María Padilla-Romo and Mayra Pineda-Torres",
+            "year": 2024,
+            "title": "Improvements in Schooling Opportunities and Teen Births",
+            "methodology": "difference-in-differences",
+            "journal": "IZA Discussion Paper 16791",
+            "url": "https://docs.iza.org/dp16791.pdf",
+            "keyFinding": "After the 2012 reform, enrollment rose by about 7.5 percent and teenage birth rates fell by 2.8 percent in the 511 municipalities with large increases in high school availability, relative to the 1,945 with small increases."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_201_09feb12.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFinding rewritten from the abstract and results section"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993",
+        "entryType": "documented",
+        "name": "Constitutional reform making secondary school compulsory (1993)",
+        "nameLocal": "Reforma al artículo 3o constitucional de 1993",
+        "country": "mexico",
+        "instrument": {
+          "type": "law",
+          "reference": "DOF 05/03/1993"
+        },
+        "yearStart": 1993,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Makes lower secondary school compulsory along with primary and states that every person has the right to receive education.",
+        "summaryLong": "The March 1993 amendment to Article 3 of the Mexican Constitution states that every person has the right to receive education and makes lower secondary school (grades 7 to 9) compulsory along with primary, raising compulsory schooling from six to nine years. The General Education Law of July 1993 implemented the mandate and obliged states to provide basic education, including secondary. The expansion was accompanied by more schools, including telesecundaria for rural areas.\n\nThe mandate applied to children younger than 12 at the start of the 1993 school year, which creates a birth-cohort cutoff that researchers use to estimate its effects.",
+        "objectives": [
+          "Recognize every person's right to receive education",
+          "Make lower secondary school compulsory along with primary",
+          "Raise educational attainment, especially where it was lowest"
+        ],
+        "mechanisms": "The state became obliged to provide nine years of basic education and parents to send their children, and federal and state governments expanded lower secondary supply. There are no penalties for parents whose children do not attend.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Two cohort regression discontinuity studies agree that the mandate raised schooling. Using the 2020 census, de la Fuente Stevens finds the largest gains among Indigenous and rural populations, where Indigenous literacy rose by 4.5 percentage points and lower secondary completion by 3.8, with downstream gains in employment, lower fertility and more schooling for the next generation. Using employment surveys for 2009 to 2017, León-Bravo finds only a marginal rise in schooling and no effect on earnings or type of employment. A third study uses the mandate as an instrument and finds that more schooling among adult children improved their older parents' cognition. The two labor market results differ in data, period and outcome.",
+        "keyOutcomes": [
+          {
+            "metric": "Indigenous literacy",
+            "effect": "+4.5 percentage points",
+            "source": "de la Fuente Stevens 2026"
+          },
+          {
+            "metric": "Indigenous lower secondary completion",
+            "effect": "+3.8 percentage points",
+            "source": "de la Fuente Stevens 2026"
+          },
+          {
+            "metric": "Earnings and type of employment",
+            "effect": "No detectable effect in 2009 to 2017",
+            "source": "León-Bravo 2022"
+          },
+          {
+            "metric": "Older parents' cognition",
+            "effect": "Higher with each extra year of their children's schooling (instrumented by the mandate)",
+            "source": "Ma et al. 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Diego de la Fuente Stevens",
+            "year": 2026,
+            "title": "Compulsory Education, Life Trajectories, and Intergenerational Mobility: Evidence from Mexico's 1993 Schooling Reform",
+            "methodology": "regression-discontinuity",
+            "journal": "IZA Discussion Paper 18864",
+            "url": "https://docs.iza.org/dp18864.pdf",
+            "keyFinding": "Using the 2020 census and the 1981 birth-cohort cutoff, the reform raised attainment in all groups, most among Indigenous and rural populations, where Indigenous literacy rose by 4.5 percentage points and lower secondary completion by 3.8, with lower fertility and higher employment."
+          },
+          {
+            "authors": "Erendira Leon-Bravo",
+            "year": 2022,
+            "title": "Does Compulsory Schooling Impact Labour Market Outcomes? Evidence from the 1993 Educational Reform in Mexico",
+            "methodology": "regression-discontinuity",
+            "journal": "Westminster Business School Working Paper Series 2022/002",
+            "url": "https://www.westminster.ac.uk/sites/default/public-files/general-documents/does-compulsory-schooling-impact-labour-market-outcomes-working-paper.pdf",
+            "keyFinding": "A fuzzy regression discontinuity on month of birth with 2009 to 2017 employment survey data finds that the mandate marginally raised schooling but had no effect on hourly earnings or on self-employment, formal or informal work."
+          },
+          {
+            "authors": "Mingming Ma, Jenjira Yahirun, Joseph Saenz and Connor Sheehan",
+            "year": 2021,
+            "title": "Offspring Educational Attainment and Older Parents' Cognition in Mexico",
+            "methodology": "instrumental-variables",
+            "journal": "Demography",
+            "doi": "10.1215/00703370-8931725",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894606/",
+            "keyFinding": "Using the 1993 compulsory schooling change as an instrument for adult children's schooling, each extra year of offspring schooling raised older parents' overall cognition, mainly verbal learning, verbal fluency and orientation."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_124_05mar93_ima.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "attributed de la Fuente Stevens 2026 here and not to the 1993 General Education Law: the study estimates the compulsory lower secondary mandate, which this amendment enacted",
+        "keyFindings rewritten from the papers"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-2002-2002",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-reforma-al-articulo-3o-constitucional-de-2002-2002",
+        "entryType": "documented",
+        "name": "Constitutional reform making preschool compulsory (2002)",
+        "nameLocal": "Reforma al artículo 3o constitucional de 2002",
+        "country": "mexico",
+        "instrument": {
+          "type": "law",
+          "reference": "DOF 12/11/2002"
+        },
+        "yearStart": 2002,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Makes preschool part of compulsory basic education alongside primary and lower secondary school.",
+        "summaryLong": "The November 2002 amendment to Article 3 of the Mexican Constitution made preschool part of compulsory basic education, alongside primary and lower secondary school, so that basic education became preschool, primary and secondary.",
+        "objectives": [
+          "Make preschool compulsory as part of basic education",
+          "Expand access to preschool for all children"
+        ],
+        "mechanisms": "The state became obliged to provide preschool as part of basic education, and parents to enroll their children.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One local difference-in-differences study separates the effect of the 2002 mandate from school-entry age effects. The mandate raised cognitive test scores, most among better-off households outside Prospera, the cash transfer program for the poor, but did most to improve grade progression for disadvantaged children: boys in Prospera households had the largest fall in grade failure. Boys outside Prospera gained in noncognitive skills, with no similar gains for girls. The paper is a short conference paper.",
+        "keyOutcomes": [
+          {
+            "metric": "Cognitive test scores",
+            "effect": "Increased, especially in non-Prospera households",
+            "source": "Behrman et al. 2026"
+          },
+          {
+            "metric": "Grade failure",
+            "effect": "Largest reduction for boys in Prospera households",
+            "source": "Behrman et al. 2026"
+          },
+          {
+            "metric": "Noncognitive skills",
+            "effect": "Improved for boys in non-Prospera households; no comparable gain for girls",
+            "source": "Behrman et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Jere R. Behrman, Susan W. Parker, Petra E. Todd and Weilong Zhang",
+            "year": 2026,
+            "title": "How Universal Preschool Shapes Boys' and Girls' Outcomes in Poor and Better-Off Households: Evidence from Mexico",
+            "methodology": "difference-in-differences",
+            "journal": "AEA Papers and Proceedings",
+            "doi": "10.1257/pandp.20261113",
+            "url": "https://www.repository.cam.ac.uk/items/57eae018-0d6c-4c0b-a972-095a3db9cbc4",
+            "keyFinding": "A local difference-in-differences design finds that the 2002 preschool mandate raised cognitive test scores, most in non-Prospera households, and reduced grade failure most for boys in Prospera households."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_153_12nov02_ima.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+            "label": "Cámara de Diputados",
+            "accessed": "2026-11-30"
+          }
+        ]
+      },
+      "applied": [
+        "entryType listed to documented",
+        "keyFinding rewritten from the abstract"
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "dominican-republic-ley-que-crea-el-instituto-nacional-de-1980",
+      "why": "The only study, INFOTEP's 2025 graduate follow-up, is a cross-sectional survey of its own graduates with frequency tables (36 percent job entry, 57 percent employability) and no comparison group, so it does not estimate an effect of the training."
+    },
+    {
+      "id": "dominican-republic-programa-nacional-de-induccion-2022",
+      "why": "Neither study estimates an effect. Tavarez Santana and Herrera León 2025 is a non-experimental survey of teachers' retrospective self-ratings in one district, with tables of 51 respondents against a stated sample of 346, and it calls the program by another name. Mata de Salcedo and Román Santana 2024 (IDEICE congress) is a cross-sectional convenience survey of 481 teachers' self-assessed competencies after training, with no comparison group."
+    },
+    {
+      "id": "mexico-acuerdo-numero-06-06-15-por-el-que-se-establece-2015",
+      "why": "Espinal Betanzo 2024 is mainly qualitative: 27 interviews in Guanajuato and a 200-person survey whose only reported figure is apprentices' self-rating of their training. It does not estimate an effect of dual training."
+    },
+    {
+      "id": "mexico-ley-general-de-educacion-1993",
+      "why": "The only study (de la Fuente Stevens 2026) estimates the compulsory lower secondary mandate, which the March 1993 Article 3 amendment enacted; it is attributed to that entry and not counted twice. No study evaluates the law's other provisions.",
+      "relatedId": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993"
+    },
+    {
+      "id": "mexico-programa-para-el-desarrollo-profesional-docente-2014",
+      "why": "Negrete Urbano et al. 2021 is a case study of one university (UABC) based on 20 in-depth interviews and institutional indicators over time, with no comparison group, and it covers the program since its 1996 predecessor (PROMEP). It does not estimate an effect of PRODEP."
+    }
+  ]
+}

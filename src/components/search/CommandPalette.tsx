@@ -13,7 +13,6 @@ import {
 } from '@/components/ui/command';
 import { Policy, COUNTRY_LABELS } from '@/types/policy';
 import { useFilterStore } from '@/store/filterStore';
-import { MapPin, Calendar, FileText, Filter, RotateCcw } from 'lucide-react';
 
 interface CommandPaletteProps {
   policies: Policy[];
@@ -65,20 +64,24 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
     : policies.slice(0, 5);
 
   return (
-    <CommandDialog open={open} onOpenChange={setOpen}>
+    <CommandDialog
+      open={open}
+      onOpenChange={setOpen}
+      title="Search policies"
+      description="Find a policy by name, country, or acronym"
+    >
       <CommandInput
-        placeholder="Search policies by name, country, or acronym..."
+        placeholder="Search policies by name, country, or acronym"
         value={search}
         onValueChange={setSearch}
       />
       <CommandList>
-        <CommandEmpty>No policies found.</CommandEmpty>
+        <CommandEmpty>No matching policies</CommandEmpty>
 
         {search && (
           <>
-            <CommandGroup heading="Actions">
+            <CommandGroup heading="Search">
               <CommandItem onSelect={handleSearch}>
-                <Filter className="mr-2 h-4 w-4" />
                 Search for &quot;{search}&quot; in all policies
               </CommandItem>
             </CommandGroup>
@@ -86,28 +89,21 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
           </>
         )}
 
-        <CommandGroup heading={search ? 'Matching Policies' : 'Recent Policies'}>
+        <CommandGroup heading={search ? 'Matching policies' : 'Policies'}>
           {filteredPolicies.map((policy) => (
             <CommandItem
               key={policy.id}
               value={`${policy.name} ${policy.acronym || ''} ${COUNTRY_LABELS[policy.country]}`}
               onSelect={() => handleSelect(policy)}
             >
-              <FileText className="mr-2 h-4 w-4 shrink-0" />
-              <div className="flex flex-col flex-1 overflow-hidden">
-                <span className="truncate">{policy.name}</span>
-                <span className="text-xs text-muted-foreground flex items-center gap-2">
-                  <MapPin className="h-3 w-3" />
-                  {COUNTRY_LABELS[policy.country]}
-                  <span className="text-muted-foreground/50">|</span>
-                  <Calendar className="h-3 w-3" />
-                  {policy.yearStart}
+              <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+                <span className="truncate font-display text-base">{policy.name}</span>
+                <span className="meta text-muted-foreground">
+                  {COUNTRY_LABELS[policy.country]} · {policy.yearStart}
                 </span>
               </div>
               {policy.acronym && (
-                <span className="text-xs text-muted-foreground ml-2 shrink-0">
-                  {policy.acronym}
-                </span>
+                <span className="meta ml-2 shrink-0 text-muted-foreground">{policy.acronym}</span>
               )}
             </CommandItem>
           ))}
@@ -115,14 +111,13 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
 
         <CommandSeparator />
 
-        <CommandGroup heading="Quick Actions">
+        <CommandGroup heading="Actions">
           <CommandItem
             onSelect={() => {
               clearFilters();
               setOpen(false);
             }}
           >
-            <RotateCcw className="mr-2 h-4 w-4" />
             Clear all filters
           </CommandItem>
           <CommandItem
@@ -131,8 +126,7 @@ export function CommandPalette({ policies }: CommandPaletteProps) {
               setOpen(false);
             }}
           >
-            <FileText className="mr-2 h-4 w-4" />
-            About & Methodology
+            About and methodology
           </CommandItem>
         </CommandGroup>
       </CommandList>

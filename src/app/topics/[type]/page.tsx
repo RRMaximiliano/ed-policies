@@ -1,21 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import policiesData from '@/data/policies.json';
-import {
-  COUNTRY_LABELS,
-  IMPLEMENTATION_STATUS_LABELS,
-  POLICY_TYPE_LABELS,
-  Country,
-  Policy,
-  PolicyType,
-} from '@/types/policy';
+import { allPolicies } from '@/data/catalog';
+import { POLICY_TYPE_LABELS, PolicyType } from '@/types/policy';
 import { TOPIC_DESCRIPTIONS } from '@/data/topics';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
+import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
+import { BackLink, CountsLine } from '@/components/layout/IndexHeader';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 
-const allPolicies = policiesData as Policy[];
 const typeSlugs = Object.keys(POLICY_TYPE_LABELS) as PolicyType[];
 
 export const dynamicParams = false;
@@ -34,7 +26,7 @@ export async function generateMetadata({
   if (!label) return {};
 
   const count = allPolicies.filter((p) => p.policyTypes.includes(type as PolicyType)).length;
-  const description = `${count} ${label.toLowerCase()} ${count === 1 ? 'policy' : 'policies'} across Latin America and the Caribbean, with evaluation evidence where research exists.`;
+  const description = `${count} ${label.toLowerCase()} ${count === 1 ? 'policy' : 'policies'} from Latin America and the Caribbean, with evaluation studies where research exists.`;
   return {
     title: `${label} policies in Latin America | ${SITE_NAME}`,
     description,
@@ -64,92 +56,49 @@ export default async function TopicPage({
   const countries = new Set(policies.map((p) => p.country));
 
   return (
-    <div className="bg-[#fafafa]">
-      <header className="border-b border-[#e4e4e7] bg-[#fafafa]">
-        <div className="shell-article py-8 md:py-10">
-          <Link
-            href="/"
-            className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-[#52525b] hover:text-[#18181b]"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            All policies
-          </Link>
-          <h1 className="font-display text-3xl leading-tight text-[#18181b] md:text-5xl">
-            {label}
-          </h1>
-          <p className="mt-4 max-w-prose leading-relaxed text-[#52525b]">
-            {TOPIC_DESCRIPTIONS[slug]}
-          </p>
-          <p className="mt-3 text-sm text-[#52525b]">
-            {policies.length} {policies.length === 1 ? 'policy' : 'policies'} in{' '}
-            {countries.size} {countries.size === 1 ? 'country' : 'countries'}, listed oldest
-            first.
-          </p>
-        </div>
-      </header>
+    <div className="shell-article pt-8 md:pt-10">
+      <BackLink />
+      <h1 className="mt-10 text-[clamp(2.5rem,6vw,3.5rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
+        {label}
+      </h1>
+      <p className="mt-5 max-w-[65ch] text-lg text-muted-foreground">{TOPIC_DESCRIPTIONS[slug]}</p>
+      <CountsLine
+        items={[
+          [policies.length, policies.length === 1 ? 'Policy' : 'Policies'],
+          [countries.size, countries.size === 1 ? 'Country' : 'Countries'],
+        ]}
+      />
+      <p className="mt-2 text-sm text-muted-foreground">Listed oldest first.</p>
 
-      <main className="shell-article py-8">
+      <div className="mt-12">
         {policies.length === 0 ? (
-          <div className="border border-[#e4e4e7] bg-white px-4 py-16 text-center">
-            <h2 className="font-display text-2xl text-[#18181b]">No policies cataloged yet</h2>
-            <p className="mx-auto mt-3 max-w-xl text-[#52525b]">
-              We have not documented any {label.toLowerCase()} policies yet. Know one that
-              belongs here?
+          <div className="border-t border-border pt-6">
+            <h2 className="text-[1.75rem] text-foreground">No policies cataloged yet</h2>
+            <p className="mt-2 max-w-[65ch] text-muted-foreground">
+              The catalog has no {label.toLowerCase()} policies yet. If you know one, add it.
             </p>
             <Link
               href="/contribute"
-              className="mt-6 inline-flex h-10 items-center justify-center bg-[#18181b] px-4 text-sm font-medium text-white hover:bg-[#2f2f36]"
+              className="mt-4 inline-block text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
               Contribute a policy
             </Link>
           </div>
         ) : (
-          <ol className="divide-y divide-[#e4e4e7] border border-[#e4e4e7] bg-white">
-            {policies.map((policy) => (
-              <li key={policy.id}>
-                <Link
-                  href={`/policies/${policy.id}`}
-                  className="group block px-5 py-5 transition-colors hover:bg-[#fafafa]"
-                >
-                  <div className="flex items-start gap-5">
-                    <div className="w-14 shrink-0 pt-0.5 font-display text-lg tabular-nums text-[#1e43c8]">
-                      {policy.yearStart}
-                    </div>
-                    <div className="min-w-0 flex-1">
-                      <h2 className="font-display text-lg leading-snug text-[#18181b] group-hover:underline">
-                        {policy.name}
-                      </h2>
-                      <p className="mt-1 text-sm text-[#52525b]">
-                        {COUNTRY_LABELS[policy.country as Country]}
-                        {' · '}
-                        {IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}
-                      </p>
-                      <p className="mt-2 line-clamp-2 max-w-[65ch] text-sm leading-relaxed text-[#52525b]">
-                        {policy.summaryShort}
-                      </p>
-                    </div>
-                    <div className="flex shrink-0 flex-col items-end gap-2">
-                      <EvidenceBadge quality={policy.evidenceQuality} />
-                      <ArrowUpRight className="h-4 w-4 text-[#52525b] opacity-0 transition-opacity group-hover:opacity-100" />
-                    </div>
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ol>
+          <PolicyIndexList policies={policies} />
         )}
+      </div>
 
-        <p className="mt-6 text-sm text-[#52525b]">
-          Want to combine this with country or evidence filters?{' '}
-          <Link
-            href={`/?types=${slug}`}
-            className="font-medium text-[#1e43c8] hover:underline"
-          >
-            Open {label.toLowerCase()} in the policy browser
-          </Link>
-          .
-        </p>
-      </main>
+      <p className="mt-8 text-sm text-muted-foreground">
+        To combine this topic with country or evidence filters,{' '}
+        <Link
+          href={`/?types=${slug}`}
+          className="font-medium text-accent underline-offset-4 hover:underline"
+        >
+          open it in the browser
+        </Link>
+        .
+      </p>
     </div>
   );
 }

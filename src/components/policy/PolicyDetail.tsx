@@ -5,7 +5,7 @@ import { Policy } from '@/types/policy';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 interface PolicyDetailProps {
   policy: Policy | null;
@@ -18,17 +18,19 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-3xl max-h-[90vh] overflow-hidden border-[#e4e4e7] bg-[#fafafa] p-0">
+      <DialogContent className="max-h-[90vh] max-w-3xl gap-0 overflow-hidden p-0 sm:max-w-3xl">
         <DialogTitle className="sr-only">{policy.name}</DialogTitle>
         <ScrollArea className="max-h-[90vh] overflow-x-hidden">
-          <PolicyRecord policy={policy} headingLevel="h2" />
-          <div className="border-t border-[#e4e4e7] bg-white px-6 py-4">
+          <div className="px-6 pb-10 pt-8 md:px-10">
+            <PolicyRecord policy={policy} headingLevel="h2" />
+          </div>
+          <div className="border-t border-border px-6 py-4 md:px-10">
             <Link
               href={`/policies/${policy.id}`}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1e43c8] hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
-              Open full page for citing and sharing
-              <ArrowUpRight className="h-3.5 w-3.5" />
+              Open the policy page
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden />
             </Link>
           </div>
         </ScrollArea>

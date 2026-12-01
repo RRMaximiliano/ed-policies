@@ -1,0 +1,1850 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "argentina-auh",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School attendance",
+              "effect": "+1.3 percentage points",
+              "source": "Edo & Marchionni 2019"
+            },
+            "correct": {
+              "metric": "Secondary school attendance at the start of the school year",
+              "effect": "The increase was concentrated among eligible boys of upper-secondary age",
+              "source": "Edo and Marchionni 2019"
+            },
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "The authors' summary reports subgroup estimates. It does not support the catalog's pooled 1.3-point figure."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Secondary enrollment",
+              "effect": "Positive effect, especially for poorest quintile",
+              "source": "Bustos & Villafañe 2011"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.academia.edu/6625456/Bustos_y_Villafa%C3%B1e_2011_Asignaci%C3%B3n_Universal_por_Hijo_Evaluaci%C3%B3n_del_impacto_en_los_ingresos_de_los_hogares_y_el_mercado_de_trabajo",
+            "note": "The authors' cited study examines household income and the labor market. Remove this enrollment claim unless supported by a different cited evaluation."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Child poverty reduction",
+              "effect": "Significant reduction in extreme poverty",
+              "source": "Gasparini & Cruces 2010"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "Gasparini and Cruces are absent from the record's references and evaluations. Replace or cite their work directly and identify the simulated result as such."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Studies show modest positive effects on school attendance and enrollment, particularly at the secondary level. The program reduced school dropout and improved attendance rates by approximately 1.3 percentage points.",
+            "correct": "Attendance at the beginning of the year rose chiefly among eligible upper-secondary-age boys. Intra-year dropout fell among eligible adolescent girls, and some groups saw better primary completion.",
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+            "note": "The record cites one quasi-experimental evaluation. The separate attendance study cited by the authors is a candidate for addition, but it does not substantiate the catalog's figures as written."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of a Conditional Cash Transfer on Education: The Universal Child Allowance in Argentina",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "The impact of a conditional cash transfer programme on education outcomes beyond school attendance in Argentina",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2019.1666898",
+            "keyFinding": "Early-year attendance gains were concentrated among eligible boys of upper-secondary age. Intra-year dropout declined among eligible adolescent girls, and primary completion improved for some groups."
+          },
+          "evidenceUrl": "https://www.cedlas.econo.unlp.edu.ar/wp/el-impacto-de-la-auh-en-la-educacion-mas-alla-de-la-asistencia-escolar/",
+          "note": "The CEDLAS working paper is a different version, issued in 2018. Keep the 2019 journal citation and distinguish attendance, dropout and primary completion."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Asignación Universal por Hijo - Informe de Gestión",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Informe de Estadísticas de la Seguridad Social 2021",
+            "url": "https://www.anses.gob.ar/sites/default/files/2022-08/Informe%20de%20Estad%C3%ADsticas%20de%20la%20Seguridad%20Social%202021.pdf#page=13"
+          },
+          "evidenceUrl": "https://www.anses.gob.ar/sites/default/files/2022-08/Informe%20de%20Estad%C3%ADsticas%20de%20la%20Seguridad%20Social%202021.pdf#page=13",
+          "note": "Exact management-report title was not located in the ANSES and government search. The agency's verified 2021 statistical report has an AUH section and is a suitable replacement."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The record cites one quasi-experimental evaluation. The separate attendance study cited by the authors is a candidate for addition, but it does not substantiate the catalog's figures as written. AUH began in 2009 and ANSES still publishes national benefit rates in November 2026. (https://www.anses.gob.ar/node/5735)"
+      }
+    },
+    {
+      "id": "argentina-conectar-igualdad",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2015,
+            "correct": 2018,
+            "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto-386-2018-309610/texto",
+            "note": "Keep the 2010 rollout as the historical entry to match the 2012 evaluation. The shift from device distribution to Plan Aprender Conectados occurred in 2018. Decree 11/2022 formally repealed the founding decree and created the successor, so a separate current entry is warranted."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Computer access",
+              "effect": "Significant increase, especially for low-income students",
+              "source": "Alderete & Formichella 2016"
+            },
+            "correct": null,
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+            "note": "Alderete and Formichella use computer participation to study achievement, and do not estimate increased computer access for low-income students. Use administrative coverage evidence if retaining an access outcome."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Learning outcomes",
+              "effect": "Limited evidence of effects on test scores",
+              "source": "Benítez Larghi et al. 2015"
+            },
+            "correct": {
+              "metric": "Academic achievement",
+              "effect": "Recipients had higher average PISA scores than matched comparison students in the 2012 data",
+              "source": "Alderete and Formichella 2016"
+            },
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+            "note": "Benítez Larghi et al. is not listed, and the cited evaluation reports a significant difference."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The program successfully increased access to technology and reduced the digital divide. However, evidence on effects on learning outcomes is limited. Integration of devices into classroom instruction was uneven, with many teachers struggling to effectively use the technology pedagogically.",
+            "correct": "Matching estimates from PISA 2012 show higher average achievement for recipients. The design compares students on observed characteristics, so unmeasured differences remain a possible explanation.",
+            "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Efecto de las TIC en el rendimiento educativo",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Efecto de las TIC en el rendimiento educativo: el Programa Conectar Igualdad en la Argentina",
+            "methodology": "propensity-score",
+            "journal": "Revista de la CEPAL",
+            "doi": "10.18356/c7045fd1-es",
+            "keyFinding": "Argentine PISA 2012 participants who received a Conectar Igualdad computer had higher average academic achievement than comparable nonparticipants after propensity-score matching."
+          },
+          "evidenceUrl": "https://repositorio.cepal.org/handle/11362/40404",
+          "note": "The achievement finding and method require correction. The 2012 PISA study is a matched observational comparison."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Estado del arte sobre la gestión de las políticas de integración de computadoras y dispositivos móviles en los sistemas educativos",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1745.pdf",
+          "note": "The UNICEF report exists and discusses the implementation and pedagogical challenges of technology integration."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "The one matched observational evaluation supports an emerging evidence rating. The 2010 program was redirected in 2018. In 2022 it was legally replaced by a program of the same name, which was transferred to Educ.ar in 2025. (https://www.argentina.gob.ar/normativa/nacional/decreto-289-2025-412080/texto)"
+      }
+    },
+    {
+      "id": "argentina-ley-financiamiento-educativo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Law 26.075, sanctioned in December 2005, established a binding schedule for increasing consolidated public investment in education, science and technology from roughly 4 percent of GDP to 6 percent by 2010, with intermediate targets of 4.7 percent in 2006, 5.0 percent in 2007, 5.3 percent in 2008 and 5.6 percent in 2009. It assigned 60 percent of the additional effort to the provinces and the City of Buenos Aires and 40 percent to the national government, and created a specific earmarked allocation within federal tax co-participation to fund the provincial share. The 2006 National Education Law (Ley 26.206) later consolidated the 6 percent floor for education. Monitoring by civil society organizations shows the targets were broadly met during 2006-2010 in a favorable macroeconomic context, but the 6 percent goal was first reached only in 2013 and spending has oscillated below the target in many subsequent years.",
+            "correct": "Describe the 2006–2010 schedule in Article 3. Distinguish financing that remains in effect under Article 7 from the separate education-only floor in Law 26.206, whose Article 9 was repealed starting in fiscal 2026.",
+            "evidenceUrl": "https://www.boletinoficial.gov.ar/detalleAviso/primera/337027/20260102",
+            "note": "Article 13 renews the earmark in Article 7 of Law 26.075. Article 30(a) repeals the budget floor in Law 26.206."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Consolidated education, science and technology spending as a share of GDP",
+              "effect": "Increased from roughly 4 percent in 2005 toward the 6 percent target, which was first met in 2013; spending later fell below target in several years",
+              "source": "Argentinos por la Educacion 2023"
+            },
+            "correct": {
+              "metric": "Consolidated public spending as a share of GDP",
+              "effect": "The 2023 report identifies 2013 as the year the 6% measure including science and technology was reached, and 2015 for education alone within its reported series.",
+              "source": "Narodowski, Catri and Nistal 2023"
+            },
+            "evidenceUrl": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/02/Lo-prometido-es-deuda-educativa.-La-impotencia-para-alcanzar-el-6-por-ciento-del-PBI-para-educacion..pdf",
+            "note": "The source changes the spending definition. Its 2015 result should not be read as another observation from the same series definition."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Lo prometido es deuda (educativa): la impotencia para alcanzar el 6 por ciento del PBI para educacion",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Mariano Narodowski, Gabriela Catri and Martín Nistal"
+          },
+          "evidenceUrl": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/02/Lo-prometido-es-deuda-educativa.-La-impotencia-para-alcanzar-el-6-por-ciento-del-PBI-para-educacion..pdf",
+          "note": "The technical report has named authors and reports historical spending trends."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Se cumplio la Ley de Financiamiento Educativo?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Pablo Bezem, Florencia Mezzadra and Axel Rivas",
+            "year": 2014,
+            "title": "¿Se cumplió la Ley de Financiamiento Educativo?",
+            "url": "https://www.cippec.org/wp-content/uploads/2017/03/1331.pdf"
+          },
+          "evidenceUrl": "https://www.cippec.org/wp-content/uploads/2017/03/1331.pdf",
+          "note": "June 2014 policy brief, distinct from CIPPEC's 2007–2012 monitoring project."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Ley 26.075 de Financiamiento Educativo",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-26075-112976/texto",
+          "note": "Official law supports the original financing design and date."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited work monitors spending and legal targets descriptively. Law 26.075 was enacted in 2005. Its spending schedule ended in 2010, but the 2026 budget explicitly continued Article 7, so the law remains partly operative nationally. (https://www.boletinoficial.gov.ar/detalleAviso/primera/337027/20260102)"
+      }
+    },
+    {
+      "id": "argentina-plan-fines",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Plan de Finalización de Estudios Primarios y Secundarios (Plan Fines): una aproximación a su evolución cuantitativa, 2008-2018",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.37177/UNICEN/EB32-337",
+            "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/espacios-en-blanco/article/view/1188"
+          },
+          "evidenceUrl": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/espacios-en-blanco/article/view/1188",
+          "note": "The paper reconstructs national administrative enrollment and completion records and discusses missing or inconsistent counts across years and modalities. Treat this as descriptive enrollment and graduation evidence."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Terminalidad extendida: la secundaria de jovenes y adultos",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Romina De Luca, Martín Nistal and Eugenia Orlicki",
+            "title": "Terminalidad extendida: Secundaria de Jóvenes y Adultos"
+          },
+          "evidenceUrl": "https://argentinosporlaeducacion.org/informe/terminalidad-extendida-secundaria-de-jovenes-y-adultos/",
+          "note": "The report covers secondary education for youth and adults. Cite its named authors."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Resolución CFE Nº 66/08, Plan FinEs",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Consejo Federal de Educación",
+            "url": "https://cfe.educacion.gob.ar/resoluciones/res08/66-08.pdf"
+          },
+          "evidenceUrl": "https://cfe.educacion.gob.ar/resoluciones/res08/66-08.pdf",
+          "note": "The resolution was issued by the Consejo Federal de Educación. It confirms the first-stage design."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The only listed evaluation is descriptive, and no causal estimate is claimed. The Federal Education Council approved the program in 2008. Argentina's national site lists FinEs for 2026. (https://www.argentina.gob.ar/node/189282)"
+      }
+    },
+    {
+      "id": "argentina-preschool-expansion",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effect of pre-primary education on primary school performance",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jpubeco.2008.09.002",
+          "note": "The published study supports the third-grade test result and the teacher-reported behavior measures. It uses rollout variation to instrument preschool attendance."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "The effect of a large expansion of pre-primary school facilities on preschool attendance and maternal employment",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.labeco.2007.01.003"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.labeco.2007.01.003",
+          "note": "The study uses cohort and geographic variation in classroom construction and reports gains in pre-primary attendance and maternal employment."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Long-run Effects of Universal Pre-Primary Education Expansion: Evidence from Argentina",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Samuel Berlinski, Guillermo Cruces, Sebastian Galiani, Paul Gertler and Fabian Enrique Gonzalez",
+            "doi": "10.3386/w34552"
+          },
+          "evidenceUrl": "https://www.nber.org/papers/w34552",
+          "note": "The NBER working paper uses census cohorts and a difference-in-differences design. Its abstract supports long-run education and labor market gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The effect of pre-primary education on primary school performance",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jpubeco.2008.09.002",
+          "note": "Duplicate of evaluation 0. The paper supports the school performance and behavior claims."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Several quasi-experimental studies of the same expansion report consistent benefits across cohorts and outcomes. The study documents the completed federal classroom-construction rollout from 1993 to 1999. (https://www.nber.org/papers/w34552)"
+      }
+    },
+    {
+      "id": "argentina-progresar",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0.source",
+            "current": "Ensayos de Economía 2019",
+            "correct": "Jiménez-Martínez and Jiménez-Martínez 2019",
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+            "note": "The estimate is for eligibility and formal wage employment, mainly for transitions from inactivity."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Women's formal employment",
+              "effect": "+6.2 percentage points",
+              "source": "Ensayos de Economía 2019"
+            },
+            "correct": {
+              "metric": "Women's transition to formal employment without other job-quality deficits",
+              "effect": "+6.2 percentage points",
+              "source": "Jiménez-Martínez and Jiménez-Martínez 2019"
+            },
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1"
+          },
+          {
+            "field": "coverage",
+            "current": "1.4 million vulnerable young people; 800,000+ accessed benefits in 2024",
+            "correct": "Date the World Bank's 1.4 million figure to its 2023 project announcement.",
+            "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo",
+            "note": "The cited figure refers to the population reached at the time of the announcement."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+            "note": "One quasi-experimental fixed-effects study estimates labor-market transitions. The record cites no randomized or independent corroborating evaluation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Effects of Argentine Students' Support Program on Labor Transitions and Job Quality",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Maribel Jiménez-Martínez and Mónica Jiménez-Martínez",
+            "title": "Effects of Argentine Students’ Support Program on Labor Transitions and Job Quality of Young People",
+            "doi": "10.15446/ede.v29n54.78313"
+          },
+          "evidenceUrl": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1",
+          "note": "The panel fixed-effects paper supports the reported point estimates. Its comparisons are based on eligibility, and the women-specific outcome is formal employment without other deficits."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Argentina: Improving Inclusion in Secondary and Higher Education",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "World Bank Provides US$450 Million to Improve Education and Promote Inclusive, Sustainable Urban Development",
+            "url": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo"
+          },
+          "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo",
+          "note": "The project exists. The World Bank's 2023 announcement is the source that supports the stated coverage and educational attainment figures."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One quasi-experimental fixed-effects study estimates labor-market transitions. The record cites no randomized or independent corroborating evaluation. Progresar began under Decree 84/2014 and national enrollment for the scholarship continued in 2026. (https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-172-2026-424256/texto)"
+      }
+    },
+    {
+      "id": "argentina-salta-diagnostic-feedback-performance-management",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2018,
+            "correct": 2015,
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "Baseline testing occurred at the end of 2014. Reports were first delivered in 2015."
+          },
+          {
+            "field": "yearEnd",
+            "current": 2020,
+            "correct": 2016,
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "The last implementation year was 2016. Data through 2018 measure later outcomes."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "moderate",
+            "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+            "note": "The record includes a single well-designed randomized experiment with multiple arms. The compendium does not supply independent replications."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The impact of combining performance-management tools and training with diagnostic feedback in public schools: Experimental evidence from Argentina",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://alejandroganimian.com/files/dehoyosetal2023.pdf",
+          "note": "The randomized study supports both repetition contrasts, the overage increase under feedback alone and the qualification on the imprecise achievement results."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Operationalizing Impact: Education-Focused Impact Evaluations Funded by the World Bank",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.worldbank.org/en/topic/education/publication/impact-evaluations",
+          "note": "The World Bank compendium exists and is a guide to the supported evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The record includes a single well-designed randomized experiment with multiple arms. The compendium does not supply independent replications. The paper dates delivery of the completed experimental pilot to the 2015 and 2016 school years. (https://alejandroganimian.com/files/dehoyosetal2023.pdf)"
+      }
+    },
+    {
+      "id": "bolivia-asep-education-law",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley de la Educación No 070 Avelino Siñani-Elizardo Pérez",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/view/138872",
+          "note": "The official text supports the education rights, system structure and plurilingual mandate."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Bolivia: Education Law Avelino Siñani-Elizardo Pérez, issued in 2010",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Bolivia: Education Law ‘Avelino Siñani - Elizardo Pérez’",
+            "year": 2023,
+            "url": "https://www.uil.unesco.org/en/articles/bolivia-education-law-avelino-sinani-elizardo-perez"
+          },
+          "evidenceUrl": "https://www.uil.unesco.org/en/articles/bolivia-education-law-avelino-sinani-elizardo-perez",
+          "note": "2010 is the date of the law. The UNESCO UIL article was published in 2023 and updated in 2026."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Ley 70/2010. Ley de Educación Avelino Siñani-Elizardo Pérez",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2010
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/bdnp/92/ley-702010-ley-educacion-avelino-sinani-elizardo-perez",
+          "note": "The page dates the instrument to 2010 and does not substantiate a 2019 publication date for the database entry."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "The sources describe a legal framework. Targeted searches surfaced implementation discussions but no systematic evaluation of the overall 2010 reform. The Official Gazette dates Law 070 to 2010. Bolivia's language institute still lists it as an operative legal basis alongside its 2026 implementation instruments. (https://ipelc.gob.bo/index.php/normativa-externa/)"
+      }
+    },
+    {
+      "id": "bolivia-bono-juancito-pinto",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "The Bono Juancito Pinto was introduced by the government of Evo Morales in October 2006 as a yearly cash payment to children enrolled in public schools, with the explicit objective of improving enrollment, retention and completion rates. It initially covered the first years of primary school and was progressively expanded so that by 2014 it reached all grades of public primary and secondary education. The benefit is a flat 200 bolivianos per student per year, roughly 29 US dollars, delivered at school pay points with support from the armed forces and financed largely with transfers from state owned enterprises, especially the oil and gas company YPFB. It is one of the largest social programs in Bolivia by number of beneficiaries and has been paid every year since 2006.",
+            "correct": "Date the 200-boliviano amount to earlier years. The 2026 decree sets the transfer at 300 bolivianos per eligible student.",
+            "evidenceUrl": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/281359"
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "Increase of roughly 1 percentage point in the likelihood of enrollment",
+              "source": "Canelas and Niño-Zarazúa 2019"
+            },
+            "correct": {
+              "metric": "Grade-nine school enrollment",
+              "effect": "An additional 5.2 percentage points in the national analysis sample.",
+              "source": "Canelas and Niño-Zarazúa 2019, Table 5"
+            },
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
+            "note": "The published table estimates a difference-in-differences coefficient of 0.052 using kernel propensity score matching in the national sample of 2,472 observations."
+          },
+          {
+            "field": "impactSummary",
+            "current": "A peer reviewed quasi-experimental study found that the transfer raises the probability of school enrollment by about one percentage point on average but has no sizeable effect on child labor, which the authors attribute to the small size of the transfer relative to the opportunity cost of older children's time. Other analyses associate the program with small reductions in extreme poverty and inequality. There is no experimental evaluation.",
+            "correct": "The study estimates a positive grade-nine enrollment effect, concentrated among rural children and girls, with no sizeable effect on child labor.",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
+            "note": "Only one quasi-experimental evaluation is listed. Its working-paper version and the payment decree do not add independent evidence."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Schooling and Labor Market Impacts of Bolivia's Bono Juancito Pinto Program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "difference-in-differences",
+            "keyFinding": "The program raised grade-nine enrollment by about 5 percentage points in the national analysis sample and did not yield a sizeable change in child labor."
+          },
+          "evidenceUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/padr.12270#page=12",
+          "note": "The published enrollment table reports 0.052 for the national sample, with 2,472 observations. The authors combine matching with differences-in-differences."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Schooling and labour market impacts of Bolivia's Bono Juancito Pinto",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.35188/unu-wider/2018/478-0"
+          },
+          "evidenceUrl": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2018-36.pdf",
+          "note": "Working-paper version of the journal evaluation. It is not an independent evaluation."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Decreto Supremo No 5031, authorizing the 2023 payment of the Bono Juancito Pinto",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117238/DS%205031%20BOL.pdf",
+          "note": "The decree identifies the 2023 financing, coverage and payment mechanism."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "Only one quasi-experimental evaluation is listed. Its working-paper version and the payment decree do not add independent evidence. The transfer began in 2006 and the official gazette authorized national delivery again in 2026. (https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/281359)"
+      }
+    },
+    {
+      "id": "bolivia-indigenous-education",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "nameLocal",
+            "current": "Ley de la Educación Avelino Siñani - Elizardo Pérez",
+            "correct": "Educación intercultural bilingüe e intracultural, intercultural y plurilingüe",
+            "evidenceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/view/138872",
+            "note": "The entry spans two frameworks. The current name identifies only Law 070, which started in 2010 and has its own record. Keep the broader program title if retaining the 1994 start, or scope the entry to the 1994 reform and end it in 2010."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Indigenous language instruction",
+              "effect": "Expanded significantly",
+              "source": "UNESCO 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/view/138872",
+            "note": "No UNESCO 2019 item is listed. Law 070 mandates the use of indigenous languages but does not measure nationwide expansion."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Teacher training",
+              "effect": "New programs for intercultural teachers",
+              "source": "López 2009"
+            },
+            "correct": {
+              "metric": "Teacher training",
+              "effect": "The 1994 reform included specialized institutes for intercultural bilingual teacher training.",
+              "source": "Bolivian Ministry of Education, Documento de trabajo por pueblo"
+            },
+            "evidenceUrl": "https://www.minedu.gob.bo/files/publicaciones/minedu/EncuentroPedagogico/dt-pueblo.pdf#page=6",
+            "note": "Add the ministry source if retaining this implementation claim. The López chapter provides broad regional context."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "emerging",
+            "correct": "low",
+            "evidenceUrl": "https://www.funproeibandes.org/wp-content/uploads/2024/07/libro-Desafios-de-la-educacion-intracultural.pdf#page=47",
+            "note": "The record relies on qualitative and historical accounts of implementation. They do not identify effects on learning or participation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "La EIB en Bolivia",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "journal": "In Luis Enrique López and Carlos Rojas (eds.), La EIB en América Latina bajo examen, pp. 25–110. Plural Editores / PROEIB Andes"
+          },
+          "evidenceUrl": "https://www.funproeibandes.org/wp-content/uploads/2024/07/libro-Desafios-de-la-educacion-intracultural.pdf#page=47",
+          "note": "The chapter predates Law 070. It documents the 1994 reform and participation through indigenous education councils. The evidence is qualitative and historical."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Interculturalidad, educación y política en América Latina",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Interculturalidad, educación y política en América Latina: perspectivas desde el Sur, pistas para una investigación comprometida y dialogal",
+            "journal": "In Luis Enrique López (ed.), Interculturalidad, educación y ciudadanía: perspectivas latinoamericanas. FUNPROEIB Andes / Plural Editores"
+          },
+          "evidenceUrl": "https://hum.unsa.edu.ar/cursoextension/3.2.LuisEnriqueLopezetal-solamentepp427-454.pdf",
+          "note": "The text is a chapter in a volume edited by López, not a standalone book."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The record relies on qualitative and historical accounts of implementation. They do not identify effects on learning or participation. The 1994 framework was superseded by Law 070 in 2010. Intercultural and plurilingual education continues nationally under Law 070. (https://gacetaoficialdebolivia.gob.bo/normas/view/138872)"
+      }
+    },
+    {
+      "id": "bolivia-yo-si-puedo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Program completion",
+              "effect": "819,417 adults graduated from the literacy course between 2006 and 2008",
+              "source": "Ministry of Education of Bolivia 2008"
+            },
+            "correct": {
+              "metric": "Program completion",
+              "effect": "The Ministry of Economy and Public Finance retrospectively reported 824,101 graduates for the 2006–2008 campaign.",
+              "source": "Memoria de la Economía Boliviana 2015"
+            },
+            "evidenceUrl": "https://www.economiayfinanzas.gob.bo/sites/default/files/2022-11/memoria2015.pdf#page=206",
+            "note": "The 2008 public declaration and later administrative retrospective should be attributed separately. Add the official source to substantiate its count."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Official figures show near universal completion among the identified illiterate population, and Bolivia declared itself free of illiteracy in 2008. An independent quasi-experimental assessment by researchers at Fundación ARU questioned how much of the decline in illiteracy can be attributed to the program and whether illiteracy actually fell below the 4 percent threshold, finding more modest effects on basic reading and writing skills than official graduation counts suggest. No experimental evaluation exists.",
+            "correct": "The government declared the literacy campaign complete in 2008. The evaluation found no evidence of a change in the national illiteracy rate or trend, with an exception for urban women, and found small gains on some tested literacy skills.",
+            "evidenceUrl": "https://lajed.ucb.edu.bo/a/article/view/e109"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "¿Libres de Analfabetismo? Evaluando la Experiencia Boliviana con el Programa Nacional de Alfabetización Yo Sí Puedo",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "doi": "10.35319/lajed.20150376",
+            "url": "https://lajed.ucb.edu.bo/a/article/view/e109",
+            "keyFinding": "The authors found no reduction in the national illiteracy level or trend, with an exception for urban women. They report small gains in mechanical reading and written communication."
+          },
+          "evidenceUrl": "https://lajed.ucb.edu.bo/a/article/view/e109",
+          "note": "Use the journal version. The abstract draws separate conclusions about national illiteracy trends and basic literacy tests."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa Nacional de Alfabetización Yo Sí Puedo",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2006
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/bdnp/3476/programa-nacional-alfabetizacion-yo-si-puedo",
+          "note": "SITEAL describes Decree 28675 of 2006 and the program's time-limited mandate. It does not date the program to 2019."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Bolivia territorio libre de analfabetismo",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.opinion.com.bo/noticias1/opini-oacute-n/bolivia-territorio-libre-analfabetismo/20081221192916300558.amp.html",
+          "note": "A contemporaneous account documents the public closing declaration."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "One independent quasi-experimental evaluation supports emerging evidence. Official graduation figures are program outputs. The economy ministry dates the original national campaign from March 2006 to its December 2008 close. A separate post-literacy program followed. (https://www.economiayfinanzas.gob.bo/sites/default/files/2022-11/memoria2015.pdf#page=206)"
+      }
+    },
+    {
+      "id": "bolsa-familia",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Bolsa Família is Brazil's largest social assistance program, created in 2003 by unifying several pre-existing transfer programs. It provides monthly cash transfers to poor families (income below R$218 per capita) conditional on children's school attendance (minimum 85% for ages 6-15, 75% for ages 16-17) and health check-ups. The program reaches approximately 14 million families (about 50 million people) and is credited with significant reductions in poverty and inequality in Brazil.",
+            "correct": "Distinguish the original 2003 program from the 2023 reinstatement. Under current rules the minimum attendance is 60% for ages 4–5 and 75% for ages 6–17 who have not completed basic education. Date any beneficiary count.",
+            "evidenceUrl": "https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/informes/2026/informe_bolsa_familia_n_127.pdf",
+            "note": "Use the ministry's current dashboard for coverage. The 2023 act establishes the replacement of Auxílio Brasil."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School enrollment (grades 1-4)",
+              "effect": "+5.5%",
+              "source": "Glewwe & Kassouf 2012"
+            },
+            "correct": {
+              "metric": "School-level enrollment in grades 1–4",
+              "effect": "+5.5% after three years of exposure to Bolsa Escola/Família",
+              "source": "Glewwe and Kassouf 2012"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387811000538",
+            "note": "This is an average overall school-level result for the historic rollout."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Dropout rate",
+              "effect": "-0.5 percentage points",
+              "source": "Oliveira & Soares 2013"
+            },
+            "correct": {
+              "metric": "Dropout rate in grades 1–4",
+              "effect": "About 0.5 percentage points lower after three years",
+              "source": "Glewwe and Kassouf 2012"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387811000538",
+            "note": "The cited evaluation reports this figure. Oliveira and Soares is not included among the record's citations."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School progression",
+              "effect": "+6% increase in grade promotion",
+              "source": "de Brauw et al. 2015"
+            },
+            "correct": null,
+            "evidenceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2405714",
+            "note": "De Brauw et al. is absent from the record. The authors report that gains in progression were concentrated among girls. Use a complete citation and the appropriate subgroup estimate."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "emerging",
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387811000538",
+            "note": "The entry lists one historical quasi-experimental evaluation and a design report. Add and assess additional studies, including de Brauw et al., before retaining a higher rating."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The impact of the Bolsa Escola/Familia conditional cash transfer program on enrollment, dropout rates and grade promotion in Brazil",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "difference-in-differences",
+            "keyFinding": "Across Brazilian schools observed in the education census, three years of Bolsa Escola/Família increased enrollment and grade promotion and reduced dropout. Average enrollment in grades 1–4 was 5.5% higher."
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387811000538",
+          "note": "The participants-only effect is extrapolated from a school-level estimate. The study does not estimate a growing enrollment effect across household-income levels."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Nuts and Bolts of Brazil's Bolsa Família Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "The Nuts and Bolts of Brazil’s Bolsa Família Program: Implementing Conditional Cash Transfers in a Decentralized Context",
+            "authors": "Kathy Lindert, Anja Linder, Jason Hobbs and Bénédicte de la Brière",
+            "url": "https://documents.worldbank.org/curated/en/972261468231296002/pdf/398530SP1709.pdf"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/curated/en/972261468231296002/pdf/398530SP1709.pdf",
+          "note": "The discussion paper documents design and decentralized administration for the original program."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "The entry lists one historical quasi-experimental evaluation and a design report. Add and assess additional studies, including de Brauw et al., before retaining a higher rating. Brazil introduced the original program in 2003, replaced it with Auxílio Brasil in 2021, and reinstated Bolsa Família through Law 14.601 in 2023. The ministry reports national operation in 2026. (https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/paginas/bolsa-em-numeros)"
+      }
+    },
+    {
+      "id": "brazil-ceara-classroom-observation-coaching",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "National secondary exit exam",
+              "effect": "+0.04 to +0.06 SD overall; +0.13 to +0.17 SD in highest-fidelity schools",
+              "source": "Bruns et al. 2018"
+            },
+            "correct": {
+              "metric": "National secondary exit exam, Portuguese",
+              "effect": "+0.06 SD in the published article's headline result",
+              "source": "Bruns, Costa and Cunha 2018"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0272775717303576",
+            "note": "The World Bank and Stanford abstracts for earlier versions report the 0.04–0.06 SD range. Match figures to the published version and identify subgroup comparisons explicitly."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "moderate",
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0272775717303576",
+            "note": "One well-designed randomized evaluation supports moderate. Fidelity subgroups belong to the same trial."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Through the looking glass: can classroom observation and coaching improve teacher performance in Brazil?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Barbara Bruns, Leandro Oliveira Costa and Nina Menezes Cunha",
+            "doi": "10.1016/j.econedurev.2018.03.003",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272775717303576"
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0272775717303576",
+          "note": "The journal publication has three authors. The working-paper DOI in the automated lookup is for another version. The randomized trial supports improved practice, increased scores, higher estimates in high-fidelity schools and the quoted per-student coaching cost."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Education in Brazil: An International Perspective",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1787/60a667f7-en"
+          },
+          "evidenceUrl": "https://www.oecd.org/en/publications/education-in-brazil_60a667f7-en/full-report/component-9.html",
+          "note": "The chapter supports general teacher-policy context. Use the trial for the intervention and estimates."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One well-designed randomized evaluation supports moderate. Fidelity subgroups belong to the same trial. The experiment evaluated one school year of the Ceará coaching intervention in 2015. (https://thedocs.worldbank.org/en/doc/660951466186068639-0050022016/original/LeandroCosta.pdf)"
+      }
+    },
+    {
+      "id": "brazil-ceara-literacy",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Literacy rate (2nd grade)",
+              "effect": "Increased from 48% to 78% adequate literacy",
+              "source": "Loureiro et al. 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/281071593675958517/pdf/The-State-of-Ceara-in-Brazil-is-a-Role-Model-for-Reducing-Learning-Poverty.pdf",
+            "note": "The identified Loureiro et al. report documents large gains in literacy, but the exact 48% to 78% pair and cohort were not located. Replace with a dated SPAECE series or an estimate from a verified study."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "IDEB scores",
+              "effect": "Ceará ranks among top states despite poverty",
+              "source": "INEP 2019"
+            },
+            "correct": {
+              "metric": "Ideb ranking",
+              "effect": "Ceará moved up substantially in national rankings during the reform period.",
+              "source": "Loureiro et al. 2020"
+            },
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/281071593675958517/pdf/The-State-of-Ceara-in-Brazil-is-a-Role-Model-for-Reducing-Learning-Poverty.pdf",
+            "note": "Add the identified report or an INEP release and specify assessment grade and year."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Learning inequality",
+              "effect": "Reduced gaps between municipalities",
+              "source": "Cruz & Loureiro 2020"
+            },
+            "correct": {
+              "metric": "Adequate reading performance",
+              "effect": "PAIC increased the share of pupils achieving an adequate reading level, with larger gains in more disadvantaged contexts.",
+              "source": "Kasmirski, Gusmão and Ribeiro 2017"
+            },
+            "evidenceUrl": "https://publicacoes.fcc.org.br/eae/article/view/3761",
+            "note": "Add the verified evaluation and use its inequality measure. The catalog does not cite the Cruz and Loureiro work it attributes this claim to."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "low",
+            "evidenceUrl": "https://journals.sagepub.com/doi/10.3102/0162373715571437",
+            "note": "The located sources behind the existing record are descriptive and the sole listed evaluation could not be verified. Add the verified Costa and Carnoy and other evaluations before assigning a higher rating."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of a Statewide Literacy Reform on School District Management and Student Outcomes",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://journals.sagepub.com/doi/10.3102/0162373715571437",
+          "note": "Exact-title web, World Bank publication and scholarly-index searches found no paper as cited. Loureiro et al. 2020 wrote a descriptive World Bank report. Costa and Carnoy 2015 is a verified triple-difference evaluation of PAIC and reports positive grade-five effects in Portuguese and math. Neither verifies the cited 0.3 SD literacy result."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "PAIC - Programa Alfabetização na Idade Certa",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "História do Programa PAIC Integral",
+            "year": 2022,
+            "url": "https://paicintegral.seduc.ce.gov.br/2022/04/13/historia-do-programa-aprendizagem-na-idade-certa-maispaic/"
+          },
+          "evidenceUrl": "https://paicintegral.seduc.ce.gov.br/2022/04/13/historia-do-programa-aprendizagem-na-idade-certa-maispaic/",
+          "note": "The current state site documents the original program and its successive expansions. The located official history is dated 2022."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "low",
+        "reason": "The located sources behind the existing record are descriptive and the sole listed evaluation could not be verified. Add the verified Costa and Carnoy and other evaluations before assigning a higher rating. Ceará assumed statewide implementation in 2007. The program continues in Ceará under the PAIC Integral name. (https://www.crede07.seduc.ce.gov.br/wp-content/uploads/sites/130/2026/02/Chamada-5_Paic-Integral-2026_Anos-Iniciais-Matematica-e-Ciclo-de-Alfab.-Matematica.docx.pdf)"
+      }
+    },
+    {
+      "id": "brazil-cotas",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Brazil's quota law (Lei de Cotas, Law 12.711/2012) requires all federal universities and technical institutes to reserve 50% of admissions for students who completed high school in public institutions. Within this 50%, sub-quotas apply for low-income students and for Black, mixed-race (pardo), and indigenous students in proportion to state demographics. The policy was implemented gradually between 2012 and 2016 and has significantly increased diversity in higher education.",
+            "correct": "Retain the public-school reservation and update the eligibility rules to include disability and quilombola status and the revised income threshold.",
+            "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14723.htm"
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "GPA gap",
+              "effect": "Quota students close ~50% of initial gap by graduation",
+              "source": "Mello 2022"
+            },
+            "correct": null,
+            "evidenceUrl": "https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190639",
+            "note": "Mello's verified 2022 work studies access, not GPA convergence. The number is unsupported."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Enrollment of Black/mixed-race students",
+              "effect": "Significant increase at federal universities",
+              "source": "IBGE 2019"
+            },
+            "correct": {
+              "metric": "Representation in federal higher education",
+              "effect": "The profile of entrants shifted toward public-school graduates and Black, mixed-race and indigenous groups during the implementation period.",
+              "source": "Senkevics and Mello 2019"
+            },
+            "evidenceUrl": "https://publicacoes.fcc.org.br/cp/article/view/5980",
+            "note": "Add the verified study. Describe its enrollment-composition trends as descriptive."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Graduation rates",
+              "effect": "Similar rates for quota and non-quota students",
+              "source": "Francis & Tannuri-Pianto 2012"
+            },
+            "correct": null,
+            "evidenceUrl": "https://doi.org/10.1353/jhr.2012.0024",
+            "note": "The reference evaluates the University of Brasília's 2004 racial quota. It cannot support graduation rates under the 2012 national quota law."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Research shows quota students perform similarly to or better than non-quota peers after initial semesters. Quota students close about 50% of the initial GPA gap by graduation. Dropout rates are only slightly higher for quota students. The policy has substantially increased diversity in universities.",
+            "correct": "Summarize changes in access and representation. Remove the GPA convergence and national graduation or dropout comparisons pending correctly attributed studies of the federal law.",
+            "evidenceUrl": "https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190639"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "emerging",
+            "evidenceUrl": "https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190639",
+            "note": "The existing citations do not substantiate a high rating for the national law. Mello's verified observational policy studies provide evidence on access and schooling choices. Add them explicitly before publishing a revised rating."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Affirmative Action and the Choice of Professions",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190639",
+          "note": "Exact-title web, Econometrica, AEA and RePEc searches do not locate the cited work. Mello's 2022 AEJ: Economic Policy paper studies centralized admissions and low-income enrollment. The 2023 Journal of Public Economics paper proposed by Crossref studies public/private school choice. Neither measures the stated GPA catch-up."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Using Brazil's Racial Continuum to Examine the Short-Term Effects of Affirmative Action in Higher Education",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1353/jhr.2012.0024"
+          },
+          "evidenceUrl": "https://doi.org/10.1353/jhr.2012.0024",
+          "note": "Real Journal of Human Resources study. It addresses a University of Brasília quota introduced in 2004 and reports on admissions, preparation, racial identity and racial gaps, outside the scope of the national 2012 policy."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "The existing citations do not substantiate a high rating for the national law. Mello's verified observational policy studies provide evidence on access and schooling choices. Add them explicitly before publishing a revised rating. The federal law dates to 2012 and remains active nationwide under amendments, including Law 14.723 of 2023. (https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14723.htm)"
+      }
+    },
+    {
+      "id": "brazil-fundef-fundeb",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Per-student spending",
+              "effect": "Increased by approximately 40 percent between 1996 and 2000, with the largest gains in poor northern and northeastern municipalities",
+              "source": "Gordon and Vegas 2005"
+            },
+            "correct": {
+              "metric": "Per-student spending",
+              "effect": "FUNDEF reduced spending inequality across municipalities, with larger resource gains for lower-spending municipal systems.",
+              "source": "Gordon and Vegas 2005"
+            },
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169",
+            "note": "The claimed national 40% per-student increase from 1996 to 2000 is not supported by the cited chapter as stated."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Primary enrollment",
+              "effect": "Enrollment rose sharply during 1997-2002, including increases of 61 percent in the Northeast and 32 percent in the North",
+              "source": "Gordon and Vegas 2005"
+            },
+            "correct": {
+              "metric": "Enrollment in the upper grades of fundamental education (EF2)",
+              "effect": "Enrollment in EF2 rose 61% in the Northeast and 32% in the North from 1997 to 2002.",
+              "source": "Gordon and Vegas 2005"
+            },
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169",
+            "note": "The figures concern EF2, generally grades 5–8, and are descriptive changes during the reform period."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Do teachers' wages matter for proficiency? Evidence from a funding reform in Brazil",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1016/j.econedurev.2007.08.003"
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0272775707000660",
+          "note": "The article compares grade-eight public-school performance before and after the reform, using private schools as a reference for the relative wage change. The finding is about grade-eight performance under FUNDEF."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Educational Finance Equalization, Spending, Teacher Quality, and Student Outcomes: The Case of Brazil's FUNDEF",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Nora Gordon and Emiliana Vegas",
+            "journal": "In Emiliana Vegas (ed.), Incentives to Improve Teaching: Lessons from Latin America. World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169",
+          "note": "The source is a chapter in Incentives to Improve Teaching: Lessons from Latin America. It describes equalization and municipal enrollment trends, and uses pre/post funding variation to estimate educational outcomes."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Educational Finance Equalization, Spending, Teacher Quality, and Student Outcomes: The Case of Brazil's FUNDEF",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Nora Gordon and Emiliana Vegas",
+            "journal": "In Emiliana Vegas (ed.), Incentives to Improve Teaching: Lessons from Latin America. World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/401221468774284844/pdf/334390Incentives00821362151.pdf#page=169",
+          "note": "The same chapter is already listed as evaluation 1. Link the published volume."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Congresso promulga a Emenda Constitucional 108, que torna o Fundeb permanente",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Emenda Constitucional que garante a permanência do Fundeb é promulgada",
+            "url": "https://www12.senado.leg.br/noticias/materias/2020/08/26/emenda-constitucional-que-garante-a-permanencia-do-fundeb-e-promulgada"
+          },
+          "evidenceUrl": "https://www12.senado.leg.br/noticias/materias/2020/08/26/emenda-constitucional-que-garante-a-permanencia-do-fundeb-e-promulgada",
+          "note": "This Senate release reports the completed promulgation. The catalog title is from the preceding notice."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "A Emenda Constitucional 108/2020, Fundeb Permanente",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2022,
+            "url": "https://bd.camara.leg.br/bd/items/d71a879a-6e27-46eb-946d-764661c4854a"
+          },
+          "evidenceUrl": "https://bd.camara.leg.br/bd/items/d71a879a-6e27-46eb-946d-764661c4854a",
+          "note": "The Chamber library dates this infographic to April 2022. The constitutional amendment itself is from 2020."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "The record includes multiple quasi-experimental analyses of FUNDEF. Its later FUNDEB phases should be described separately because the same studies do not estimate those effects. The 1996 start refers to FUNDEF, which operated nationally from 1998 and was superseded by FUNDEB. Constitutional Amendment 108 made FUNDEB permanent in 2020 and FNDE publishes 2026 national distributions. (https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb/2026)"
+      }
+    },
+    {
+      "id": "brazil-ideb",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Indice de Desenvolvimento da Educacao Basica (Ideb)",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www2.unifap.br/gpcem/files/2011/09/IDEB-_Texto_para_discuss%C3%A3o26.pdf",
+          "note": "The 2007 INEP paper is by Reynaldo Fernandes. It defines the indicator as combining proficiency and school progression."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Achieving World-Class Education in Brazil: The Next Agenda",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/978-0-8213-8854-9"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/993851468014439962/pdf/656590REPLACEM0hieving0world0class0.pdf",
+          "note": "The World Bank book's recommended citation uses 2012, consistent with the record, and its discussion supports the description of the indicator."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited sources describe the index and its use. They provide limited evidence on the effects of introducing it. INEP introduced the indicator in 2007. Its current national results archive includes the 2025 round, published in 2026. (https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados)"
+      }
+    },
+    {
+      "id": "brazil-mais-educacao",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2017,
+            "correct": 2016,
+            "evidenceUrl": "https://portal.mec.gov.br/docman/dezembro-2016-pdf/53071-novo-mais-educacao-perguntas-frequentes-pdf/file",
+            "note": "The Ministry announced the replacement and opened adhesion in 2016. Some remaining program balances were spent in 2017 during the transition."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Math test scores",
+              "effect": "No effect or negative",
+              "source": "Gandra & Gomes 2018"
+            },
+            "correct": {
+              "metric": "Math test scores",
+              "effect": "Estimates were negative in most evaluated grade and exposure groups.",
+              "source": "Gandra 2017"
+            },
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Portuguese test scores",
+              "effect": "No effect or negative",
+              "source": "Gandra & Gomes 2018"
+            },
+            "correct": {
+              "metric": "Portuguese test scores",
+              "effect": "Estimates were negative in most evaluated grade and exposure groups.",
+              "source": "Gandra 2017"
+            },
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School climate",
+              "effect": "Mixed results, some improvement in student engagement",
+              "source": "Leclerc & Moll 2012"
+            },
+            "correct": null,
+            "evidenceUrl": "https://portal.mec.gov.br/index.php?Itemid=30192&alias=15842-manual-operacional-de-educacao-integral-2014&category_slug=junho-2014-pdf&option=com_docman&view=download",
+            "note": "The cited manual specifies program rules. The record does not list the Leclerc and Moll source, and the Gandra thesis does not establish this school-climate result."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Rigorous evaluations found no positive effect or even negative effects on standardized test scores. The program may have disrupted regular instruction time. Implementation quality varied significantly across schools.",
+            "correct": "Available studies find little evidence of learning benefits. Some estimates for mathematics or Portuguese are negative. Remove the claim about disruption of regular instruction unless it is supported by a process study.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/316291468185036423/pdf/WPS7644.pdf"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content",
+            "note": "The corrected citation is one quasi-experimental thesis. The World Bank and IPEA evaluations are relevant additional studies and should be cited and independently assessed before retaining moderate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Impact Evaluation of the Mais Educação Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juliana Mara de Fátima Viana Gandra",
+            "year": 2017,
+            "title": "O impacto da educação em tempo integral no desempenho escolar: uma avaliação do Programa Mais Educação",
+            "journal": "Master's thesis, Universidade Federal de Viçosa",
+            "url": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content",
+          "note": "The likely source is Juliana Gandra's UFV thesis, also presented at ABEP. A translated title in the catalog conflates this thesis with the separate Oliveira and Terra IPEA working paper. The thesis uses matching and differences-in-differences. Its results are predominantly negative."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Manual Operacional de Educação Integral",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://portal.mec.gov.br/index.php?Itemid=30192&alias=15842-manual-operacional-de-educacao-integral-2014&category_slug=junho-2014-pdf&option=com_docman&view=download",
+          "note": "The Ministry's 2014 operational manual confirms eligible activities, design and implementation requirements."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The corrected citation is one quasi-experimental thesis. The World Bank and IPEA evaluations are relevant additional studies and should be cited and independently assessed before retaining moderate. The original federal program was created in 2007, first implemented in 2008 and superseded by Novo Mais Educação in 2016 for the 2017 cycle. (https://portal.mec.gov.br/docman/dezembro-2016-pdf/53071-novo-mais-educacao-perguntas-frequentes-pdf/file)"
+      }
+    },
+    {
+      "id": "brazil-novo-mais-educacao",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Early literacy",
+              "effect": "Positive effects in participating schools",
+              "source": "MEC 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.portaldeperiodicos.idp.edu.br/redea/article/view/6391",
+            "note": "The evidence that could be verified does not support a general early-literacy gain. Costa Coitinho's matched analysis finds more consistently positive results for later grades, and another analysis reports null or negative results for those grades. Cite methods and cohorts separately if adding either."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Focus",
+              "effect": "Shifted from diverse activities to academic support",
+              "source": "Xerxenevsky 2017"
+            },
+            "correct": {
+              "metric": "Program focus",
+              "effect": "Gave Portuguese and mathematics tutoring priority while retaining some arts, culture, sport and leisure activities.",
+              "source": "Ministério da Educação, Portaria 1.144/2016"
+            },
+            "evidenceUrl": "https://portal.mec.gov.br/docman/outubro-2016-pdf/49131-port-1144mais-educ-pdf/file"
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Approximately 25,000 schools before discontinuation",
+              "source": "MEC 2019"
+            },
+            "correct": {
+              "metric": "2017 administrative coverage",
+              "effect": "The federal government's 2018 message to Congress reports 36,100 participating schools in 2017.",
+              "source": "Mensagem ao Congresso Nacional 2018"
+            },
+            "evidenceUrl": "https://www.gov.br/secretariageral/pt-br/centrais-de-conteudo/biblioteca-da-pr/galeria-dos-ex-presidentes/michel-miguel-elias-temer-lulia/mensagens-presidenciais/mensagem-ao-congresso-nacional-2018.pdf/@@download/file#page=159",
+            "note": "The report dates this coverage figure. The catalog's 25,000 figure has no verified source."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evaluations suggest more positive effects than the original Mais Educação, particularly for early-grade literacy. The program was discontinued in 2019 amid broader education policy changes. Limited time for comprehensive impact assessment.",
+            "correct": "The program prioritized Portuguese and mathematics. Studies report differing score effects across grade groups and samples. Cite the two evaluations directly and specify each result.",
+            "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2024.103150"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Novo Mais Educação - Relatório de Avaliação",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2024.103150",
+          "note": "The MEC publications, FNDE, journal and exact-title searches did not locate the stated 2019 evaluation report. Verified alternatives are Costa Coitinho (2022) and Full-time education: Assessment of the impact on learning of the Brazilian program Novo Mais Educação (2024). Their results differ by grade and design."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "From Mais Educação to Novo Mais Educação: Lessons from Brazil's Extended Day Programs",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://portal.mec.gov.br/docman/outubro-2016-pdf/49131-port-1144mais-educ-pdf/file",
+          "note": "The exact title and author searches did not locate this 2017 policy brief. The retrieved Xerxenevsky research concerns the original Mais Educação program. The official 2016 order verifies the successor's focus and is a suitable reference."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Independent observational evaluations exist and could support emerging after replacing the unverifiable citations. The direction differs by study and sample. Ministry order 1.144 created the program in October 2016. Its first school-year implementation was in 2017, and the independent evaluation dates operation through 2019. (https://www.portaldeperiodicos.idp.edu.br/redea/article/view/6391)"
+      }
+    },
+    {
+      "id": "brazil-pe-de-meia",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Dropout rate reduction",
+              "effect": "-15% in served regions (preliminary 2024)",
+              "source": "MEC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://agenciagov.ebc.com.br/noticias/202606/ensino-medio-publico-avanca-e-reprovacao-cai-62-em-tres-anos",
+            "note": "MEC, TCU and exact-claim searches did not verify the 2024 15% regional reduction. The ministry reports national descriptive trends, which do not isolate the program effect."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Attendance increase",
+              "effect": "+25% in some Northeast schools",
+              "source": "MEC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/2261/2026/Plen%C3%A1rio",
+            "note": "MEC and TCU searches did not identify the 25% claim, its schools or its baseline. The TCU decision requests an assessment."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early Ministry of Education data (2024) indicates 15% reduction in dropout rates in served regions and 25% increase in attendance in some schools, particularly in the Northeast. Enem participation increased 18%. Program too new for rigorous evaluation. Significant research opportunity for PhD students.",
+            "correct": "Report school-abandonment trends as descriptive changes. Published ex-ante projections and later descriptive analyses should be attributed and distinguished from observed causal effects.",
+            "evidenceUrl": "https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/2261/2026/Plen%C3%A1rio",
+            "note": "The 18% Enem figure also has no traceable source in the entry. A relevant 2026 projection is Abreu, Barros, Machado and Franco, Bolsas de estudo e evasão (https://repositorio-api.insper.edu.br/server/api/core/bitstreams/0900b226-d6b2-48b9-b26c-b4f1a2168838/content)."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Pé-de-Meia was established by Law 14,818 in January 2024 to combat high school dropout in Brazil. The program provides monthly incentives plus annual bonuses to public high school students from low-income families (registered in CadÚnico and Bolsa Família). Students can receive up to R$5,600 during high school, with an additional R$3,000 locked savings released upon graduation. In 2024, the program reached 3.9 million students (54% of public secondary enrollment).",
+            "correct": "Use the official four components: enrollment, attendance, annual completion and an ENEM bonus. Date any coverage count and specify whether it counts current-year beneficiaries or cumulative recipients.",
+            "evidenceUrl": "https://www.gov.br/mec/pt-br/assuntos/pe-de-meia"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "emerging",
+            "correct": "low",
+            "evidenceUrl": "https://www.gov.br/mec/pt-br/assuntos/pe-de-meia",
+            "note": "The entry has administrative and descriptive evidence. The 2026 projections and trend analyses found during the audit do not establish a causal effect for the exact results cited."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Pé-de-Meia Program Profile",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://dds.cepal.org/bpsnc/programa?id=261",
+          "note": "The ECLAC profile exists. Its metadata begins in 2023, the date of the precursor legal measure. The January 2024 law and payment rollout support the catalog start date. The profile documents design and coverage, not the two quantitative outcomes."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The entry has administrative and descriptive evidence. The 2026 projections and trend analyses found during the audit do not establish a causal effect for the exact results cited. Law 14.818 created the national program in January 2024. Caixa publishes a 2026 payment calendar. (https://www.gov.br/mec/pt-br/assuntos/pe-de-meia)"
+      }
+    },
+    {
+      "id": "brazil-pedagogical-innovation-project",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2016,
+            "correct": 2015,
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "The paper distinguishes 2014 launch and 2015 delivery. Use the first year of school delivery. The randomized cohort began delivery in 2016."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "pilot",
+            "correct": "ended",
+            "evidenceUrl": "https://www.governocidadao.rn.gov.br/smiv3/site/documentos/arquivo/1c9b858c4c26c45fce8a5ff22911d990.pdf",
+            "note": "The region-wide record covers all editions. The randomized trial evaluated a single cohort. The state report gives the funding period but does not identify the exact date of the last school activity."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Implementation heterogeneity",
+              "effect": "Effects concentrated where teachers were most affected and project implementation was highest",
+              "source": "Piza et al. 2024"
+            },
+            "correct": {
+              "metric": "Implementation heterogeneity",
+              "effect": "Treatment estimates were strongest in grade 6, where staff exposure and uptake were greater.",
+              "source": "Piza et al. 2024"
+            },
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "Avoid giving fidelity itself a causal interpretation within treatment."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "moderate",
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher-led innovations to improve education outcomes: Experimental evidence from Brazil",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+          "note": "The published randomized study confirms consistent learning and progression gains in grade 6. It documents delays in earmarked grants, so do not assign the effect to on-time grant delivery."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Teacher-led innovations to improve education outcomes: Experimental evidence from Brazil",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0047272724000598",
+          "note": "Duplicate citation of evaluation 0. The journal abstract confirms the grade-specific finding."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation. The state launched PIP in 2014, with first school delivery in 2015. The trial studies the 2016 cohort. The state closeout describes three completed editions and reports funding during 2014–2019. (https://www.governocidadao.rn.gov.br/smiv3/site/documentos/arquivo/1c9b858c4c26c45fce8a5ff22911d990.pdf)"
+      }
+    },
+    {
+      "id": "brazil-pnae",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Coverage",
+              "effect": "45 million students reached",
+              "source": "FNDE 2022"
+            },
+            "correct": {
+              "metric": "Administrative coverage",
+              "effect": "The national audit release reports that the program serves approximately 40 million students annually.",
+              "source": "Tribunal de Contas da União 2025 audit release"
+            },
+            "evidenceUrl": "https://portal.tcu.gov.br/imprensa/noticias/programa-nacional-de-alimentacao-escolar-precisa-melhorar-controle-interno-de-recursos",
+            "note": "The claimed FNDE 2022 figure of 45 million was not substantiated. The audit describes coverage and not an impact estimate."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Local procurement",
+              "effect": "30% minimum from family farms",
+              "source": "FNDE 2022"
+            },
+            "correct": {
+              "metric": "Minimum share of federal PNAE funds for family-farm procurement",
+              "effect": "45% from January 2026, up from 30% under the previous rule.",
+              "source": "Law 15.226/2025"
+            },
+            "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15226.htm",
+            "note": "This is a statutory allocation rule. Add the law to the references."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School attendance",
+              "effect": "Positive association with meal provision",
+              "source": "Gelli et al. 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+            "note": "The cited report could not be located as written. WFP's verified publications summarize international evidence and describe Brazilian program design, but this attendance claim needs a Brazil-specific analysis."
+          },
+          {
+            "field": "summaryLong",
+            "current": "PNAE is one of the oldest and largest school feeding programs in the world, providing free meals to all students in Brazil's public education system. Since 2009, the program mandates that at least 30% of food must be purchased from local family farmers, creating a link between school nutrition and local agricultural development. The program covers approximately 45 million students across all grades in public schools.",
+            "correct": "Date the 30% rule to the earlier law and report the increase to 45% starting January 2026. Distinguish public school coverage from outcomes.",
+            "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15226.htm"
+          },
+          {
+            "field": "impactSummary",
+            "current": "Studies show positive effects on school attendance and reduced hunger. The local procurement requirement has benefited family farmers. Nutritional impacts vary by implementation quality. Limited rigorous evidence on learning outcomes.",
+            "correct": "Describe PNAE's school meals and family-farm procurement. The record does not provide a Brazil-specific attendance effect or a credible hunger estimate.",
+            "evidenceUrl": "https://portal.tcu.gov.br/imprensa/noticias/programa-nacional-de-alimentacao-escolar-precisa-melhorar-controle-interno-de-recursos"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "low",
+            "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+            "note": "The verified sources provide implementation and descriptive evidence. The record has no verified impact evaluation supporting the moderate rating."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The State of School Feeding Worldwide",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+          "note": "Exact-title, WFP archive and Gelli publication searches identified WFP institutional editions for 2013 and 2020, but no 2019 report by Gelli et al. The identified WFP reports can support program description, not a causal evaluation of PNAE attendance."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa Nacional de Alimentação Escolar - Relatório de Gestão",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Relatório de Gestão 2022",
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2022"
+          },
+          "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2022",
+          "note": "The FNDE management report covers the whole agency. PNAE is a section."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The verified sources provide implementation and descriptive evidence. The record has no verified impact evaluation supporting the moderate rating. FNDE dates the origin to the 1955 school-meal campaign. The PNAE name came later. The 2026 implementing resolution confirms national operation. (https://www.gov.br/mda/pt-br/noticias/2026/10/nova-resolucao-do-pnae-traz-novas-regras-para-fortalecer-a-agricultura-familiar-e-amplia-oportunidades-de-comercializacao/)"
+      }
+    },
+    {
+      "id": "brazil-prouni",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "ProUni was created by the government of President Luiz Inacio Lula da Silva through Law No. 11.096 of January 13, 2005. It offers full scholarships to students with per capita family income up to 1.5 minimum wages and partial (50 percent) scholarships to students with income up to 3 minimum wages, to study at private universities and colleges. Candidates must have attended public high school or held a full scholarship at a private school, and are selected based on their scores in the national secondary exam ENEM; quotas apply for Afro-Brazilian, indigenous, and disabled candidates. Participating private institutions receive exemptions from several federal taxes. Between 2005 and 2024 the program awarded more than 3.5 million scholarships, and around half of beneficiaries have been Black or mixed-race Brazilians.",
+            "correct": "Explain that the 2022 amendments allow applicants from private secondary schools with partial or no scholarship, subject to the current priorities and other eligibility rules.",
+            "evidenceUrl": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/07/prouni-abre-periodo-de-inscricoes-para-o-2o-semestre-de-2026/",
+            "note": "The record gives the original eligibility restriction."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Despite its scale, ProUni has no published rigorous counterfactual impact evaluation. Available evidence is descriptive and survey-based, indicating high beneficiary satisfaction, labor market insertion of graduates, and a strong racial inclusion profile, with about half of scholarship holders identifying as Black or mixed race. Causal effects on attainment, earnings, or equity remain unquantified.",
+            "correct": "Distinguish graduate surveys from later matched evaluations of ENADE scores and working-paper analyses of access. The listed Felicetti survey estimates associations among graduates.",
+            "evidenceUrl": "https://doi.org/10.11606/1980-5330/ea161118",
+            "note": "A published matched comparison evaluates ENADE scores. The categorical claim that only descriptive and survey evidence exists is misleading."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "University for All Programs (ProUni): Engagement, Satisfaction, and Employability",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "doi": "10.5539/ies.v10n8p29",
+            "keyFinding": "Among surveyed ProUni graduates, satisfaction with their training, employment in the field of study and income were associated. The graduate-only survey has no comparison group."
+          },
+          "evidenceUrl": "https://ccsenet.org/journal/index.php/ies/article/view/66435",
+          "note": "The study is a descriptive graduate survey. Its conclusion is about associations between respondents' satisfaction and employability. It cannot estimate whether receiving a scholarship caused employment."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Half of govt university scholarship beneficiaries are blacks",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://agenciabrasil.ebc.com.br/en/educacao/noticia/2014-05/govt-scholarships-paid-university-help-promote-racial-inclusion",
+          "note": "The 2014 EBC release supports historical representation. It is not a source for current cumulative coverage."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "University for All Programs (ProUni): Engagement, Satisfaction, and Employability",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.5539/ies.v10n8p29"
+          },
+          "evidenceUrl": "https://ccsenet.org/journal/index.php/ies/article/view/66435",
+          "note": "Duplicate of evaluation 0."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The current citations are descriptive. Add and assess the published ENADE evaluation separately before raising the rating. The program originated in a 2004 provisional measure and was instituted by Law 11.096 in 2005. The federal program advertised applications for the second semester of 2026. (https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/07/prouni-abre-periodo-de-inscricoes-para-o-2o-semestre-de-2026/)"
+      }
+    },
+    {
+      "id": "chile-crece-contigo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2006,
+            "correct": 2007,
+            "evidenceUrl": "https://www.minsal.cl/presidenta-bachelet-encabezo-el-10-aniversario-del-programa-chile-crece-contigo/",
+            "note": "The program was announced in 2006. Ministry history dates initial operation to 2007."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Chile Crece Contigo is a comprehensive intersectoral social protection system for early childhood that accompanies children from gestation through preschool. The program provides universal services through the public health system (prenatal care, developmental screenings) with additional targeted support for vulnerable families, including priority access to childcare, home visits, and educational materials. It represents a systematic approach to early childhood development as a national priority.",
+            "correct": "Update the scope to the current Chile Crece Más system, which follows children beyond preschool and integrates additional targeted services.",
+            "evidenceUrl": "https://www.chileatiende.gob.cl/fichas/2161-chile-crece-mas-ex-chile-crece-contigo"
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Childcare coverage",
+              "effect": "+130% expansion",
+              "source": "Bentancor 2013"
+            },
+            "correct": null,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf",
+            "note": "Bentancor 2013 is not listed. Identify the geography, years, and type of childcare places before retaining the expansion percentage."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Female labor force participation",
+              "effect": "+14 percentage points",
+              "source": "Encina & Martínez 2009"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.undp.org/es/chile/publicaciones/chile-crece-contigo-el-efecto-de-la-implementacion-de-salas-cunas-publicas-en-participacion-laboral-femenina",
+            "note": "Encina and Martínez are not listed. Their childcare-supply study does not establish a general 14 percentage-point gain in female labor force participation."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Child development",
+              "effect": "Improved cognitive and socio-emotional scores",
+              "source": "Behrman et al. 2013"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+            "note": "The cited Behrman working paper was not verified. A related study estimates the effects of attending childcare centers, a different exposure."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Evaluations show significant expansion in childcare coverage (130% increase) and positive effects on child development and maternal employment. The program increased female labor force participation by 14 percentage points among eligible mothers.",
+            "correct": "Discuss evidence for each part of the system. Clarke et al. study prenatal health outcomes and report modest improvements in some measures. Child development and maternal labor supply claims need verified studies of the relevant component.",
+            "evidenceUrl": "https://doi.org/10.1007/s00148-019-00761-6"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "emerging",
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+            "note": "The lone listed evaluation is unverifiable. Clarke et al. provide quasi-experimental evidence for prenatal outcomes. Add that evaluation and keep the rating scoped to the verified outcomes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of Chile Crece Contigo (ChCC) on Child Development and Daycare Choices",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+          "note": "Exact-title, RePEc, Behrman publication and University of Chile searches did not locate a 2013 paper with this title. The related published public-childcare centers study by Noboa-Hidalgo and Urzúa is a different treatment and has no Behrman authorship."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Chile Crece Contigo: el desafío de la protección social a la infancia",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Paula Bedregal, Andrea Torres and Camila Carvallo",
+            "year": 2014,
+            "journal": "Programa de las Naciones Unidas para el Desarrollo",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf"
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf",
+          "note": "The signed text is a December 2014 PNUD working paper. It describes the system's design and rollout and reviews evaluation evidence."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "The lone listed evaluation is unverifiable. Clarke et al. provide quasi-experimental evidence for prenatal outcomes. Add that evaluation and keep the rating scoped to the verified outcomes. Chile began implementation in 2007 and institutionalized the system in 2009. The active national successor brand is Chile Crece Más. (https://www.chileatiende.gob.cl/fichas/2161-chile-crece-mas-ex-chile-crece-contigo)"
+      }
+    },
+    {
+      "id": "chile-gratuidad",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Overall enrollment",
+              "effect": "No significant increase",
+              "source": "Bucarey et al. 2020"
+            },
+            "correct": {
+              "metric": "Enrollment responses across expansions",
+              "effect": "A study found no significant enrollment response to initial 2016 eligibility in most institutions, with an exception for traditional private universities. Later expansions showed gains in affected groups.",
+              "source": "Canals, Carvajal and Mizala 2024"
+            },
+            "evidenceUrl": "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/6/ID92_informe_final_v1.pdf",
+            "note": "Add the verified report. It distinguishes cohorts and reforms rather than generalizing the initial estimate to the entire policy."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Enrollment in quality institutions",
+              "effect": "Some positive reallocation",
+              "source": "MINEDUC 2020"
+            },
+            "correct": {
+              "metric": "Enrollment in higher-quality programs among top-ranked students",
+              "effect": "Positive reallocation among high-achieving students from low-income households.",
+              "source": "Martin and Puentes 2022"
+            },
+            "evidenceUrl": "https://bidat.gob.cl/contenido-web/recurso/solicitudes-de-colaboracion/ID14_informe_final.pdf/si",
+            "note": "Add the verified study. Its quality result is for a subgroup and does not come from the ministry's 2020 administrative balance."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Student debt",
+              "effect": "Reduced for covered students",
+              "source": "MINEDUC 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://portal.beneficiosestudiantiles.cl/gratuidad",
+            "note": "The benefit covers tuition and enrollment fees during the nominal program duration. The ministry's administrative balance does not estimate the amount of student debt avoided."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evidence suggests the policy has not significantly increased overall enrollment but has shifted enrollment patterns toward higher-quality institutions. The policy may have benefited students who would have enrolled anyway by reducing their debt burden rather than expanding access to new students.",
+            "correct": "Enrollment findings vary by expansion and subgroup. One study found few enrollment gains under the 2016 rules and increases for some groups under later expansions. Another study documents changes in program choice among high-achieving students.",
+            "evidenceUrl": "https://bidat.gob.cl/mant-solicitudes-colaboracion/solicitudes/download/6/ID92_informe_final_v1.pdf"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of Free Tuition on College Enrollment and Completion",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://dspace.mit.edu/entities/publication/6bdad174-0396-444b-aaec-7da265c3d02e",
+          "note": "Exact-title, MIT, journal and RePEc searches did not identify the cited Bucarey et al. working paper. Bucarey's 2018 MIT thesis predicts effects of free college using regression discontinuity and a structural model for earlier aid. The cited title resembles a Kalamazoo scholarship study. Chile-specific alternatives are the 2024 Canals, Carvajal and Mizala and 2022 Martin and Puentes reports."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Balance de Gratuidad en Educación Superior",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Balance Mineduc 2020",
+            "url": "https://www.mineduc.cl/wp-content/uploads/sites/19/2021/01/BalanceMineduc2020.pdf#page=45"
+          },
+          "evidenceUrl": "https://www.mineduc.cl/wp-content/uploads/sites/19/2021/01/BalanceMineduc2020.pdf#page=45",
+          "note": "The official 2020 ministry balance contains a higher-education student-benefits section. It reports administrative coverage and does not estimate institutional quality shifts or debt effects."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Verified Chile-specific quasi-experimental work supports an emerging rating when cited directly. The currently listed evaluation could not be verified. Chile introduced the benefit in 2016. Mineduc publishes eligibility and participating institutions for the active nationwide 2026 benefit. (https://portal.beneficiosestudiantiles.cl/gratuidad)"
+      }
+    }
+  ]
+}

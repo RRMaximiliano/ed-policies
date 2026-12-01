@@ -1,211 +1,193 @@
+import Link from 'next/link';
 import {
   EVIDENCE_QUALITY_LABELS,
   EVIDENCE_QUALITY_DESCRIPTIONS,
+  POLICY_TYPE_LABELS,
   EvidenceQuality,
-  Policy,
+  PolicyType,
 } from '@/types/policy';
 import { ArrowUpRight } from 'lucide-react';
-import { EvidenceBadge } from '@/components/policy/EvidenceBadge';
-import policiesData from '@/data/policies.json';
-
-const allPolicies = policiesData as Policy[];
+import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
+import { allPolicies } from '@/data/catalog';
 const countryCount = new Set(allPolicies.map((policy) => policy.country)).size;
 
 export const metadata = {
-  title: 'About & Methodology | Latin America Education Policy Database',
+  title: 'About and methodology | Latin America Education Policy Database',
   description:
-    'Learn about our methodology for cataloging education policies, evidence quality ratings, and how to interpret policy impact findings.',
+    'How the catalog rates evidence, which study methods it weighs most, where the data comes from, and its limits.',
 };
 
+const METHODS = [
+  {
+    title: 'Randomized controlled trials',
+    acronym: 'RCTs',
+    description: 'Participants are randomly assigned to treatment or control groups.',
+  },
+  {
+    title: 'Regression discontinuity',
+    acronym: 'RDD',
+    description: 'Compares outcomes just above and just below a sharp eligibility cutoff.',
+  },
+  {
+    title: 'Difference-in-differences',
+    acronym: 'DiD',
+    description: 'Compares changes over time between treatment and comparison groups.',
+  },
+  {
+    title: 'Instrumental variables',
+    acronym: 'IV',
+    description: 'Uses exogenous variation to estimate causal effects when randomization is not possible.',
+  },
+];
+
+// Short glosses for each intervention type. Labels come from POLICY_TYPE_LABELS
+// so the names match the rest of the site.
+const CATEGORY_GLOSSES: Record<PolicyType, string> = {
+  cct: 'Payments conditional on school attendance',
+  'school-feeding': 'Free meals or snacks at school',
+  'extended-day': 'Increased instructional time',
+  'digital-inclusion': 'Technology and connectivity programs',
+  'teacher-reform': 'Training, evaluation, and incentives',
+  vouchers: 'Subsidies for private school attendance',
+  'higher-ed-access': 'Scholarships and affirmative action',
+  'early-childhood': 'Programs for children 0-5',
+  'indigenous-ed': 'Bilingual and intercultural programs',
+  tutoring: 'One-on-one or small group instruction',
+  curriculum: 'Curriculum reforms, literacy programs, and structured pedagogy',
+  infrastructure: 'School construction and facilities',
+  governance: 'Decentralization, school management, and accountability',
+  tvet: 'Technical schools, apprenticeships, and job training',
+  'inclusive-ed': 'Disability, special education, and inclusion',
+  assessment: 'National tests and quality agencies',
+  'adult-ed': 'Adult literacy and second-chance schooling',
+  financing: 'Funding formulas and transfers',
+  access: 'New schools, community and distance services, and coverage expansion',
+};
+
+const SOURCES = [
+  { name: 'IADB Publications', url: 'https://publications.iadb.org/' },
+  { name: 'World Bank Documents', url: 'https://documents.worldbank.org/' },
+  { name: 'J-PAL Evaluations', url: 'https://www.povertyactionlab.org/' },
+  { name: 'ECLAC Social Protection', url: 'https://dds.cepal.org/bpsnc/' },
+  { name: 'NBER Working Papers', url: 'https://www.nber.org/' },
+  { name: 'VoxDev Education', url: 'https://voxdev.org/topic/education' },
+];
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-[#fafafa]">
-      {/* Page header */}
-      <div className="border-b border-[#e4e4e7] bg-white">
-        <div className="shell-article py-12 md:py-16">
-          <h1 className="font-display text-3xl md:text-5xl font-semibold leading-tight tracking-tight text-[#18181b] mb-5">
-            About this database
-          </h1>
-          <p className="text-lg text-[#52525b] leading-relaxed max-w-prose">
-            A searchable catalog of education policies implemented across {countryCount} countries
-            in Latin America and the Caribbean, built for researchers, policymakers, and
-            students.
-          </p>
-        </div>
-      </div>
+    <div className="shell-article">
+      <ReadingHeader
+        title="About this database"
+        lede={`A searchable catalog of education policies from ${countryCount} countries in Latin America and the Caribbean.`}
+      />
 
-      <div className="shell-article py-12 md:py-16">
-        {/* Who Is This For */}
-        <section className="mb-16">
-          <SectionHeader>Who Is This For?</SectionHeader>
-          <p className="max-w-prose text-[#52525b] leading-relaxed">
-            This database serves <strong className="text-[#18181b]">researchers</strong> studying education policy and development economics,
-            <strong className="text-[#18181b]"> policy evaluators</strong> designing impact studies and identifying evidence gaps,
-            and <strong className="text-[#18181b]">policymakers</strong> seeking evidence-based options for improving education outcomes across Latin America.
+      <div className="space-y-16">
+        <ReadingSection title="Who it is for">
+          <p>
+            Researchers who study education policy and development economics. Evaluators who
+            design impact studies and look for evidence gaps. Policymakers who want to know what
+            has been tried in the region and what the evaluation studies found.
           </p>
-        </section>
+        </ReadingSection>
 
-        {/* Evidence Quality Ratings */}
-        <section className="mb-16">
-          <SectionHeader>Evidence Quality Ratings</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
-            We rate each policy&apos;s evidence base on a five-tier scale based on the rigor and
-            consistency of available evaluations:
+        <ReadingSection title="Evidence ratings">
+          <p>
+            Each documented policy gets one of five ratings, based on how rigorous and consistent
+            its evaluation studies are. A listed policy has its instrument, year, summary and
+            sources, and shows Not reviewed until someone searches for its evaluation studies.
           </p>
-
-          <div className="border border-[#e4e4e7] bg-white">
+          <dl className="mt-6 border-t border-border">
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
               <div
                 key={quality}
-                className="grid gap-1 border-b border-[#e4e4e7] p-5 last:border-b-0 sm:grid-cols-[160px_1fr] sm:gap-4"
+                className="grid gap-x-6 gap-y-1 border-b border-border py-3 sm:grid-cols-[10rem_1fr]"
               >
-                <EvidenceBadge quality={quality} />
-                <p className="text-sm text-[#52525b] leading-relaxed">
+                <dt className="pt-0.5">
+                  <EvidenceMeter quality={quality} />
+                </dt>
+                <dd className="text-sm text-muted-foreground">
                   {EVIDENCE_QUALITY_DESCRIPTIONS[quality]}
-                </p>
+                </dd>
               </div>
             ))}
-          </div>
-        </section>
+          </dl>
+        </ReadingSection>
 
-        {/* Study Methodologies */}
-        <section className="mb-16">
-          <SectionHeader>Study Methodologies</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
-            We prioritize evaluations using rigorous methodologies that can establish causal impacts:
+        <ReadingSection title="Study methods">
+          <p>
+            Ratings give the most weight to evaluation studies whose methods can identify causal
+            effects.
           </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <MethodCard
-              title="Randomized Controlled Trials"
-              acronym="RCTs"
-              description="The gold standard for causal inference. Participants are randomly assigned to treatment or control groups."
-            />
-            <MethodCard
-              title="Regression Discontinuity"
-              acronym="RDD"
-              description="Exploits sharp eligibility thresholds to compare outcomes just above and below cutoffs."
-            />
-            <MethodCard
-              title="Difference-in-Differences"
-              acronym="DiD"
-              description="Compares changes over time between treatment and comparison groups."
-            />
-            <MethodCard
-              title="Instrumental Variables"
-              acronym="IV"
-              description="Uses exogenous variation to isolate causal effects when randomization isn't possible."
-            />
-          </div>
-        </section>
-
-        {/* Policy Categories */}
-        <section className="mb-16">
-          <SectionHeader>Policy Categories</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
-            Policies are categorized by intervention type. Many policies span multiple categories:
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              { label: 'Conditional Cash Transfers', desc: 'Payments conditional on school attendance' },
-              { label: 'School Feeding', desc: 'Free meals or snacks at school' },
-              { label: 'Extended School Day', desc: 'Increased instructional time' },
-              { label: 'Digital Inclusion', desc: 'Technology and connectivity programs' },
-              { label: 'Teacher Reform', desc: 'Training, evaluation, and incentives' },
-              { label: 'Vouchers/School Choice', desc: 'Subsidies for private school attendance' },
-              { label: 'Higher Education Access', desc: 'Scholarships and affirmative action' },
-              { label: 'Early Childhood', desc: 'Programs for children 0-5' },
-              { label: 'Indigenous Education', desc: 'Bilingual and intercultural programs' },
-              { label: 'Tutoring', desc: 'One-on-one or small group instruction' },
-            ].map((category) => (
-              <div key={category.label} className="p-4 bg-white border border-[#e4e4e7]">
-                <span className="font-medium text-[#18181b]">{category.label}</span>
-                <p className="text-sm text-[#52525b] mt-1">{category.desc}</p>
+          <dl className="mt-6 border-t border-border">
+            {METHODS.map((method) => (
+              <div key={method.acronym} className="border-b border-border py-3">
+                <dt className="font-medium text-foreground">
+                  {method.title}
+                  <span className="meta ml-2 text-muted-foreground">{method.acronym}</span>
+                </dt>
+                <dd className="mt-1 text-sm text-muted-foreground">{method.description}</dd>
               </div>
             ))}
-          </div>
-        </section>
+          </dl>
+        </ReadingSection>
 
-        {/* Data Sources */}
-        <section className="mb-16">
-          <SectionHeader>Data Sources</SectionHeader>
-          <p className="max-w-prose text-[#52525b] mb-8 leading-relaxed">
-            Policy information and evaluation evidence is compiled from peer-reviewed research and
-            official government documentation:
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              { name: 'IADB Publications', url: 'https://publications.iadb.org/' },
-              { name: 'World Bank Documents', url: 'https://documents.worldbank.org/' },
-              { name: 'J-PAL Evaluations', url: 'https://www.povertyactionlab.org/' },
-              { name: 'ECLAC Social Protection', url: 'https://dds.cepal.org/bpsnc/' },
-              { name: 'NBER Working Papers', url: 'https://www.nber.org/' },
-              { name: 'VoxDev Education', url: 'https://voxdev.org/topic/education' },
-            ].map((source) => (
-              <a
-                key={source.name}
-                href={source.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between p-4 bg-white border border-[#e4e4e7] hover:border-[#1e43c8] hover:bg-[#1e43c8]/5 transition-all group"
+        <ReadingSection title="Policy categories">
+          <p>Each policy is tagged with one or more intervention types.</p>
+          <dl className="mt-6 border-t border-border">
+            {(Object.keys(CATEGORY_GLOSSES) as PolicyType[]).map((type) => (
+              <div
+                key={type}
+                className="grid gap-x-6 gap-y-0.5 border-b border-border py-2.5 sm:grid-cols-[14rem_1fr]"
               >
-                <span className="text-[#18181b] group-hover:text-[#1e43c8] transition-colors">
-                  {source.name}
-                </span>
-                <ArrowUpRight className="h-4 w-4 text-[#52525b] group-hover:text-[#1e43c8] transition-colors" />
-              </a>
+                <dt>
+                  <Link
+                    href={`/topics/${type}`}
+                    className="text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                  >
+                    {POLICY_TYPE_LABELS[type]}
+                  </Link>
+                </dt>
+                <dd className="text-sm text-muted-foreground sm:pt-0.5">
+                  {CATEGORY_GLOSSES[type]}
+                </dd>
+              </div>
             ))}
-          </div>
-        </section>
+          </dl>
+        </ReadingSection>
 
-        {/* Limitations */}
-        <section className="mb-16">
-          <SectionHeader>Limitations</SectionHeader>
-          <div className="bg-[#f4f4f5] border-l-4 border-[#1e43c8] p-6">
-            <p className="max-w-prose text-[#52525b] leading-relaxed">
-              This database aims to be comprehensive but has limitations. Not all policies have been
-              rigorously evaluated, and we may not have captured all relevant studies. Evidence quality
-              ratings are our assessment and may differ from others. Impact findings should be
-              interpreted in context: effects may vary by implementation quality, target population, and
-              local conditions.
-            </p>
-          </div>
-        </section>
+        <ReadingSection title="Data sources">
+          <p>
+            Policy details and evaluation studies come from peer-reviewed research and official
+            government documents, found through these collections:
+          </p>
+          <ul className="mt-6 border-t border-border">
+            {SOURCES.map((source) => (
+              <li key={source.name} className="border-b border-border">
+                <a
+                  href={source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between py-2.5 text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                >
+                  {source.name}
+                  <ArrowUpRight className="h-4 w-4 text-muted-foreground" aria-hidden />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </ReadingSection>
+
+        <ReadingSection title="Limitations">
+          <p>
+            The catalog aims to include every policy, but it has gaps. Many policies have no
+            rigorous evaluation, and we may have missed relevant studies. Evidence ratings are
+            our own judgment, and other reviewers could rate a policy differently. Read impact
+            findings in context. Effects depend on how well a policy was implemented, whom it
+            reached, and local conditions.
+          </p>
+        </ReadingSection>
       </div>
-    </div>
-  );
-}
-
-function SectionHeader({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex items-center gap-4 mb-6">
-      <h2 className="font-display text-2xl text-[#18181b]">{children}</h2>
-      <div className="flex-1 h-[1px] bg-[#e4e4e7]" />
-    </div>
-  );
-}
-
-function MethodCard({
-  title,
-  acronym,
-  description,
-}: {
-  title: string;
-  acronym: string;
-  description: string;
-}) {
-  return (
-    <div className="p-5 bg-white border border-[#e4e4e7] hover:shadow-md transition-shadow">
-      <div className="flex items-baseline gap-2 mb-3">
-        <h3 className="font-medium text-[#18181b]">{title}</h3>
-        <span className="text-[10px] uppercase tracking-wide text-[#52525b] bg-[#f4f4f5] px-1.5 py-0.5">
-          {acronym}
-        </span>
-      </div>
-      <p className="text-sm text-[#52525b] leading-relaxed">{description}</p>
     </div>
   );
 }

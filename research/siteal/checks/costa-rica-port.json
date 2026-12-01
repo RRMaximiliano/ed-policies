@@ -1,0 +1,222 @@
+[
+  {
+    "id": "costa-rica-programa-aulas-de-escucha-2018",
+    "source": "sample",
+    "field": "isActive",
+    "from": true,
+    "to": "held (statusUrl removed)",
+    "evidenceUrl": "https://www.mep.go.cr/programas-proyectos/aulas-escucha",
+    "applied": true,
+    "why": "Undated MEP page with documents up to 2022. Searches of the 2026 MEP end-of-term reports (INF-190, INF-214, INF-215, INF-229) and the web found no 2024-2026 source, so the row is held for its status source as the lead asked."
+  },
+  {
+    "id": "costa-rica-plan-estrategico-de-tecnologias-de-informacion-2020",
+    "source": "sample",
+    "field": "_statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan-estrategico-tecnologia-informacion-peti.pdf",
+    "to": "https://www.mep.go.cr/sites/default/files/2026-06/HaciaGobernanzaArticuladaTD.pdf",
+    "evidenceUrl": "https://www.mep.go.cr/sites/default/files/2026-06/HaciaGobernanzaArticuladaTD.pdf",
+    "applied": true,
+    "why": "Section 3.1.1 of the 2026 MEP study says the PETI covered 2019-2024 and no instrument continues it; the old PDF stays in sources."
+  },
+  {
+    "id": "costa-rica-crea-fondo-juntas-educacion-y-administrativas-1982",
+    "source": "sample",
+    "field": "summaryShort",
+    "from": "Creates a fund in the Education Ministry budget that finances the boards of public schools; the yearly allocation may not fall below the previous year's.",
+    "to": "Creates a fund that finances public school boards, 85 percent by enrollment; since a 2025 reform its yearly allocation may not fall below the previous year's plus inflation.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=33885&version=148358&busqueda=",
+    "applied": true,
+    "why": "The floor comes from the 2025 rewrite of article 4 by Ley 10757, not the 1982 text. The status source is now the full text, which carries the Ley 10757 notes."
+  },
+  {
+    "id": "costa-rica-creacion-del-programa-nacional-de-educacion-2001",
+    "source": "sample",
+    "field": "_note",
+    "from": null,
+    "to": "Ley 10983 (9 Nov 2026) reforms it from 1 May 2027; summary follows the current text.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=46036&version=48558&busqueda=",
+    "applied": true,
+    "why": "Lead note. The current text is unreformed (version 1 of 1), so the summary stays."
+  },
+  {
+    "id": "costa-rica-programa-de-becas-de-postsecundaria-2020",
+    "source": "sample",
+    "field": "_note",
+    "from": "Decreto 45013-MEP (2025) regulates it.",
+    "to": "Ley 9903 stays the reference; the cited SINALEVI card and text are Decreto 45013-MEP, which confirms that origin.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=104736&version=146547",
+    "applied": true,
+    "why": "Lead note: keep Ley 9903 as instrument.reference and cite the decree card, which the row already did. Status strings now include the 2026 guidelines on the MEP page."
+  },
+  {
+    "id": "costa-rica-politica-para-el-aprovechamiento-de-las-2021",
+    "source": "gpt",
+    "field": "_statusUrl",
+    "from": "https://www.mep.go.cr/sites/default/files/2026-05/INF-221-AGV-ViceministraPlanificacionInstitucional2025-2026.pdf",
+    "to": "https://www.mep.go.cr/sites/default/files/2026-06/HaciaGobernanzaArticuladaTD.pdf",
+    "evidenceUrl": "https://www.mep.go.cr/sites/default/files/2026-06/HaciaGobernanzaArticuladaTD.pdf",
+    "applied": true,
+    "why": "GPT noted the 2026 report only lists PATDE among areas of policy advice. The 2026 MEP study (section 3.1.2) shows its commission adjusting the 2026-2034 action plan, which is direct current evidence. INF-221 stays in sources."
+  },
+  {
+    "id": "costa-rica-liceos-rurales-2009",
+    "source": "gpt",
+    "field": "_statusUrl",
+    "from": "https://www.mep.go.cr/sites/default/files/2026-05/INF-214-SRG-ViceministraAdm2022-2026.pdf",
+    "to": "https://www.mep.go.cr/sites/default/files/2026-05/INF-214-SRG-ViceministraAdm2022-2026.pdf",
+    "evidenceUrl": "https://www.mep.go.cr/sites/default/files/2026-05/INF-214-SRG-ViceministraAdm2022-2026.pdf",
+    "applied": false,
+    "why": "GPT noted the 2026 report mentions liceos rurales only in a connectivity target. That target is a CGR order to give secondary schools, including liceos rurales, minimum bandwidth, which treats them as a current service. Kept."
+  },
+  {
+    "id": "costa-rica-programa-nacional-de-ferias-de-ciencia-y-2004",
+    "source": "lead-rule",
+    "field": "instrument.reference",
+    "from": "Decreto Ejecutivo 31900 de 28/06/2004",
+    "to": "Decreto Ejecutivo 39853 de 31/05/2016",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=82467&version=105472",
+    "applied": true,
+    "why": "Decreto 39853 repealed and replaced Decreto 31900 for the same program (SINALEVI marks 31900 repealed by its article 8). yearStart stays 2004 from the creating decree."
+  },
+  {
+    "id": "costa-rica-plan-nacional-de-la-educacion-superior-2015",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/6126.pdf",
+    "to": "https://repositorio.conare.ac.cr/handle/20.500.12337/8034",
+    "evidenceUrl": "https://repositorio.conare.ac.cr/handle/20.500.12337/8034",
+    "applied": true,
+    "why": "Plan status: cite the successor plan, PLANES 2021-2025."
+  },
+  {
+    "id": "costa-rica-plan-nacional-de-la-educacion-superior-2020",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://repositorio.conare.ac.cr/handle/20.500.12337/8034",
+    "to": "https://kimuk.conare.ac.cr/Record/RCONARE_fc21f065050ee44359c17217d1649918",
+    "evidenceUrl": "https://kimuk.conare.ac.cr/Record/RCONARE_fc21f065050ee44359c17217d1649918",
+    "applied": true,
+    "why": "Plan status: cite the successor, PLANES 2026-2030 (OPES no. 07-2026). Its repository handle page was logged as blocked, so the CONARE catalog record is cited."
+  },
+  {
+    "id": "costa-rica-de-la-carrera-docente-titulo-ii-del-estatuto-de-1970",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=31639&version=33376",
+    "to": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=32708&version=148455&busqueda=",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=32708&version=148455&busqueda=",
+    "applied": true,
+    "why": "Ley 4565 is an amending law; the status source is the current Estatuto de Servicio Civil text (version 18 of 18, 29/10/2025), which keeps the teaching career title as amended by Ley 10777."
+  },
+  {
+    "id": "costa-rica-reforma-constitucional-articulo-78-1973-1973",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=28648&version=30302",
+    "to": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "applied": true,
+    "why": "Amending law: status from the current constitution text, whose Article 78 is the Ley 8954 text. The Ley 7676 card stays in sources for the 1997 end year."
+  },
+  {
+    "id": "costa-rica-reforma-constitucional-articulo-78-1997-1997",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=70834&version=85778",
+    "to": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "applied": true,
+    "why": "Amending law: status from the current constitution text. The Ley 8954 card stays in sources for the 2011 end year."
+  },
+  {
+    "id": "costa-rica-reforma-del-articulo-78-de-la-constitucion-2011",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=70834&version=85778",
+    "to": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "applied": true,
+    "why": "Amending law: status from the current constitution text, which shows Article 78 as reformed by Ley 8954."
+  },
+  {
+    "id": "costa-rica-codigo-de-educacion-1944",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Codifies the rules for public and private schools, school boards, teaching staff and school administration in a single code.",
+    "to": "Codifies rules for public education, mainly on teaching staff appointments, duties, rights, leave and discipline; later laws repealed many articles, including its school board chapter in 2025.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=31486&version=144922&busqueda=",
+    "applied": true,
+    "why": "Full text: Ley 10631 (2025) repealed all 14 articles of the school board chapter, and about 230 article notes mark repeals."
+  },
+  {
+    "id": "costa-rica-ley-para-financiamiento-y-desarrollo-de-1993",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Transfers to technical high schools, IPEC and CINDEA centers an amount equal to 6 percent of the National Learning Institute's annual budget.",
+    "to": "Has the Executive pass to technical high schools, IPEC and CINDEA centers and secondary special education services an amount equal to 6 percent of the National Learning Institute's yearly budget.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=22489&version=144303&busqueda=",
+    "applied": true,
+    "why": "Article 1 as reformed by Ley 9807 (2020) also covers III and IV cycle special education services."
+  },
+  {
+    "id": "costa-rica-subvencion-a-las-juntas-de-educacion-y-juntas-1995",
+    "source": "lead-rule",
+    "field": "summaryShort",
+    "from": "Requires municipalities to give at least 10 percent of their property tax revenue each year to the boards of the public schools in their territory.",
+    "to": "Requires municipalities to give at least 10 percent of their property tax revenue each year to the boards of public schools in their territory and of public special education centers in their province.",
+    "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=24953&version=150699&busqueda=",
+    "applied": true,
+    "why": "Ley 10885 (2026) added public special education centers to article 1."
+  },
+  {
+    "id": "costa-rica-proyecto-de-apoyo-a-la-educacion-secundaria-para-2011",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/proyecto_de_apoyo_a_la_educacion_secundaria_para_la_reduccion_del_abandono_estudiantil.pdf",
+    "to": null,
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/proyecto_de_apoyo_a_la_educacion_secundaria_para_la_reduccion_del_abandono_estudiantil.pdf",
+    "applied": true,
+    "why": "A planned project term (2011-2015) is not a closure source. The row was already held for its year; it is now held for both."
+  },
+  {
+    "id": "costa-rica-linea-aqui-estoy-2020",
+    "source": "lead-rule",
+    "field": "_statusUrl",
+    "from": "https://www.mep.go.cr/programas-proyectos/aqui-estoy",
+    "to": "https://www.mep.go.cr/sites/default/files/2024-03/dvm-ac-dve-02-0065-2024-circular-atencion-lae-2024-0101364463.pdf",
+    "evidenceUrl": "https://www.mep.go.cr/sites/default/files/2024-03/dvm-ac-dve-02-0065-2024-circular-atencion-lae-2024-0101364463.pdf",
+    "applied": true,
+    "why": "The MEP page is undated like the Aulas de Escucha page; the 2024 MEP circular on the line is dated current evidence."
+  },
+  {
+    "id": "costa-rica-programa-nacional-de-convivencia-en-centros-2011",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": null,
+    "to": "centros educativos 2026",
+    "evidenceUrl": "https://www.mep.go.cr/programas-proyectos/programa-convivir",
+    "applied": true,
+    "why": "Program page status now rests on a dated 2026 item on the page, not only the program name."
+  },
+  {
+    "id": "costa-rica-reglamento-del-servicio-comunal-estudiantil-2002",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": null,
+    "to": "DVM-AC-DVE-0143-2026",
+    "evidenceUrl": "https://www.mep.go.cr/programas-proyectos/programa-servicio-comunal-estudiantil",
+    "applied": true,
+    "why": "Program page status now rests on a dated 2026 item on the page, not only the program name."
+  },
+  {
+    "id": "costa-rica-reglamento-para-la-organizacion-y-funcionamiento-2009",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": null,
+    "to": "elecciones en IPEC y CINDEA para el curso lectivo de 2026",
+    "evidenceUrl": "https://www.mep.go.cr/programas-proyectos/programa-gobiernos-estudiantiles",
+    "applied": true,
+    "why": "Program page status now rests on a dated 2026 item on the page, not only the program name."
+  }
+]

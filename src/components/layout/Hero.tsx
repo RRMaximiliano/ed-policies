@@ -1,7 +1,8 @@
-'use client';
+import { CountryMap } from '@/components/layout/CountryMap';
 
 interface HeroProps {
   totalPolicies: number;
+  countryCounts: Map<string, number>;
   countryCount: number;
   activeCount: number;
   evaluatedCount: number;
@@ -9,42 +10,45 @@ interface HeroProps {
 
 export function Hero({
   totalPolicies,
+  countryCounts,
   countryCount,
   activeCount,
   evaluatedCount,
 }: HeroProps) {
-  return (
-    <section className="border-b border-[#e4e4e7] bg-white">
-      <div className="shell-wide py-10 md:py-14">
-        <div className="max-w-3xl">
-          <h1 className="font-display text-3xl font-semibold leading-tight tracking-tight text-[#18181b] md:text-5xl">
-            Education policies of Latin America
-          </h1>
-          <p className="mt-4 max-w-prose text-base leading-relaxed text-[#52525b] md:text-lg">
-            A catalog of {totalPolicies} policies across {countryCount} countries in Latin
-            America and the Caribbean. Every policy that happened belongs here, with evidence
-            ratings and evaluation studies where research exists.
-          </p>
-        </div>
+  const counts = [
+    { value: totalPolicies, label: 'Policies' },
+    { value: countryCount, label: 'Countries' },
+    { value: activeCount, label: 'Active' },
+    { value: evaluatedCount, label: 'Evaluated' },
+  ];
 
-        <dl className="mt-8 flex flex-wrap justify-between gap-x-12 gap-y-4 border-t border-[#e4e4e7] pt-6">
-          <Figure value={totalPolicies} label="Policies" />
-          <Figure value={countryCount} label="Countries" />
-          <Figure value={activeCount} label="Active today" />
-          <Figure value={evaluatedCount} label="With evaluations" />
-        </dl>
+  return (
+    <section className="shell-wide grid gap-10 pb-12 pt-14 md:pb-16 md:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
+      <div>
+        <h1 className="max-w-[14ch] text-[clamp(2.75rem,7vw,4.5rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
+          Education policies of Latin America
+        </h1>
+        <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
+          A catalog of {totalPolicies} education policies from {countryCount} countries in Latin
+          America and the Caribbean, evaluated or not. Where research exists, a policy has an
+          evidence rating and a list of evaluation studies.
+        </p>
+        <p className="meta mt-8 grid grid-cols-2 gap-y-1 text-[0.8125rem] text-muted-foreground sm:flex sm:flex-wrap sm:gap-x-3">
+          {counts.map((count, index) => (
+            <span key={count.label} className="whitespace-nowrap">
+              {index > 0 && (
+                <span aria-hidden className="mr-3 hidden sm:inline">
+                  ·
+                </span>
+              )}
+              <span className="text-foreground">{count.value}</span> {count.label}
+            </span>
+          ))}
+        </p>
+      </div>
+      <div className="w-full max-w-[22rem] justify-self-center lg:justify-self-end">
+        <CountryMap countryCounts={countryCounts} />
       </div>
     </section>
-  );
-}
-
-function Figure({ value, label }: { value: number | string; label: string }) {
-  return (
-    <div>
-      <dd className="font-display text-3xl font-semibold tabular-nums text-[#18181b]">
-        {value}
-      </dd>
-      <dt className="mt-0.5 text-sm text-[#52525b]">{label}</dt>
-    </div>
   );
 }

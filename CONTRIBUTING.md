@@ -13,20 +13,95 @@ Thank you for your interest in contributing! This database is a community resour
 5. **Submit a Pull Request** with a clear description of changes
 
 > **Policies without research are welcome.** A policy that was implemented but never
-> evaluated belongs in this catalog. Set `"evidenceQuality": "none"` and omit
-> `evaluations` and `keyReferences` (or leave them as empty arrays).
+> evaluated belongs in this catalog. Add it as a listed entry (below). If you searched
+> for evaluation studies and found none, set the listed entry's evidence to `"none"`
+> and record the search (see `evidenceSearch` below).
 
 ### Via Issue
 
 If you're not comfortable with Git, you can [open an issue](../../issues/new) with the policy information you'd like to add.
 
-## Policy Entry Structure
+## Two kinds of entry
 
-Each policy entry must include the following fields:
+Every entry has `"entryType"` set to `"documented"` or `"listed"`.
+
+- A **documented** entry has a full write-up and an evidence review: summary,
+  objectives, mechanisms, evidence rating, outcomes and evaluation studies.
+- A **listed** entry records that the policy exists. It has the instrument, the year,
+  one sentence on what the policy does, and its sources. Its evidence is
+  `"not-reviewed"`, which means nobody has searched for evaluation studies yet, or
+  `"none"`, which means someone searched and found no evaluation.
+
+The site shows both kinds in the same table with the same weight. A listed entry
+becomes documented when someone writes the review.
+
+## Adding a listed policy
+
+```json
+{
+  "id": "mexico-ley-general-de-educacion-2019",
+  "entryType": "listed",
+  "name": "General Education Law",
+  "nameLocal": "Ley General de Educación",
+  "acronym": "LGE",
+  "country": "mexico",
+  "instrument": { "type": "law", "reference": "DOF 30/09/2019" },
+  "yearStart": 2019,
+  "yearEnd": null,
+  "isActive": true,
+  "implementationStatus": "national",
+  "policyTypes": ["governance"],
+  "affectedPopulations": ["all"],
+  "summaryShort": "Governs the national education system from early childhood to higher education, and repeals the 1993 General Education Law.",
+  "evidenceQuality": "not-reviewed",
+  "sources": [
+    {
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5573858&fecha=30/09/2019",
+      "label": "Diario Oficial de la Federación",
+      "accessed": "2026-11-30"
+    }
+  ]
+}
+```
+
+Rules for a listed entry:
+
+- `id` is `<country>-<slug of nameLocal or name>-<yearStart>`.
+- `summaryShort` is one English sentence of at most 220 characters. Start it with a verb
+  ("Creates", "Requires", "Funds") and say what the instrument does.
+- `sources` has at least one entry. Each has an `http` or `https` URL that you opened,
+  a label naming the publisher, and the date you opened it as `YYYY-MM-DD`. Prefer an
+  official source such as a gazette, ministry or legislature.
+- `instrument.type` is `law`, `decree`, `program` or `plan`. Laws include ministerial
+  agreements; plans include national strategies. `instrument.reference` is optional,
+  for example `"Ley 115 de 1994"` or `"DOF 30/09/2019"`.
+- Set `jurisdiction` only for a state, province or city policy, for example
+  `"Ceará"`. Leave it out for a national policy.
+- `implementationStatus` is `national` while the policy runs and `ended` once it was
+  repealed or closed. Use `pilot` or `regional` only when a source says so, and
+  `approved` for a policy signed or enacted but not yet running (a loan not yet
+  effective, a law not yet in force), with `isActive` false.
+- `evidenceQuality` is `"not-reviewed"` until someone searches for evaluation studies.
+  After a search that finds none, set it to `"none"` and add
+  `"evidenceSearch": { "searchedAt": "YYYY-MM-DD", "searches": 12, "log": "research/evaluations/a.json" }`,
+  where `log` is the file in this repository that lists every query. A search that finds
+  studies turns the entry into a documented one.
+- `policyTypes` has one to three values.
+- Leave out the documented fields (`summaryLong`, `objectives`, `mechanisms`,
+  `impactSummary`, `keyOutcomes`, `evaluations`, `keyReferences`). The validator rejects
+  them on a listed entry.
+- `provenance.siteal` holds the SITEAL record number when the entry came from the
+  SITEAL policy database. Two entries cannot share one.
+
+## Adding a documented policy
+
+Each documented entry must include the following fields. `jurisdiction`, `instrument`
+and `sources` work the same way as on a listed entry and are optional here.
 
 ```json
 {
   "id": "unique-policy-slug",
+  "entryType": "documented",
   "name": "Full Policy Name in English",
   "nameLocal": "Name in Local Language (optional)",
   "acronym": "ACRONYM (optional)",
@@ -88,8 +163,15 @@ jamaica, mexico, nicaragua, panama, paraguay, peru, uruguay, venezuela
 ```
 cct, school-feeding, digital-inclusion, teacher-reform, vouchers,
 higher-ed-access, early-childhood, extended-day, indigenous-ed,
-tutoring, curriculum, infrastructure, governance
+tutoring, curriculum, infrastructure, governance, tvet,
+inclusive-ed, assessment, adult-ed, financing
 ```
+
+`tvet` is technical and vocational education. `inclusive-ed` covers disability, special
+education and inclusion. `assessment` covers national tests, evaluation institutes and
+quality agencies. `adult-ed` covers adult education and literacy. `financing` covers
+funding formulas and transfers to schools or subnational governments. Framework
+education laws use `governance` plus any type that fits.
 
 ### Affected Populations
 
@@ -104,6 +186,7 @@ How far the policy actually reached, independent of whether it was evaluated:
 
 | Status | Definition |
 |--------|------------|
+| `approved` | Signed or enacted but not yet running (`isActive` false) |
 | `pilot` | Small-scale trial or research experiment, never scaled |
 | `regional` | Operating in a subset of states, provinces, or districts |
 | `national` | Operating countrywide |
@@ -118,7 +201,11 @@ How far the policy actually reached, independent of whether it was evaluated:
 | `moderate` | At least one well-designed RCT or multiple high-quality quasi-experimental studies |
 | `emerging` | Promising evidence from quasi-experimental studies or early-stage RCTs |
 | `low` | Limited evidence, primarily descriptive or correlational studies |
-| `none` | Not yet evaluated. No systematic evaluation evidence available |
+| `none` | Not yet evaluated. Someone searched and found no systematic evaluation |
+| `not-reviewed` | Listed entries only. Nobody has searched for evaluation studies yet |
+
+A listed entry can be `none` (with `evidenceSearch`) or `not-reviewed`; a documented
+entry carries one of the five ratings.
 
 ### Study Methodologies
 
@@ -132,6 +219,7 @@ systematic-review, meta-analysis
 
 Before submitting, please verify:
 
+- [ ] `entryType` is set, and a listed entry has at least one source you opened
 - [ ] All required fields are filled out
 - [ ] Country code matches our standard list
 - [ ] Policy types and populations use valid values

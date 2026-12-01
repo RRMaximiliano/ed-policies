@@ -3,123 +3,91 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Custom fonts.
-   Display: Archivo (variable), a grotesque by Omnibus-Type, Buenos Aires.
-   Text: Source Sans 3. */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url('https://fonts.gstatic.com/s/archivo/v25/k3kPo8UDI-1M0wlSV9XAw6lQkqWY8Q82sLydOxKsv4Rn.woff2') format('woff2');
-}
-
-@font-face {
-  font-family: 'Source Sans 3';
-  font-style: normal;
-  font-weight: 300 900;
-  font-display: swap;
-  src: url('https://fonts.gstatic.com/s/sourcesans3/v15/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Ky462EM.woff2') format('woff2');
-}
-
+/* Fonts are self-hosted by next/font in src/app/layout.tsx, which defines
+   --font-piazzolla (display serif), --font-archivo (text and UI) and
+   --font-plex-mono (metadata). */
 @theme inline {
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-piazzolla), Georgia, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1.4;
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Archivo', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, 'SF Mono', Monaco, monospace;
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
   --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-evidence-high: var(--evidence-high);
+  --color-evidence-moderate: var(--evidence-moderate);
+  --color-evidence-emerging: var(--evidence-emerging);
+  --color-evidence-low: var(--evidence-low);
+  --color-meter-empty: var(--meter-empty);
+  --color-map-1: var(--map-1);
+  --color-map-2: var(--map-2);
+  --color-map-3: var(--map-3);
+  --color-map-4: var(--map-4);
+  --color-map-5: var(--map-5);
+
+  --radius-xs: var(--radius);
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
+  --radius-xl: var(--radius);
 }
 
 :root {
   --radius: 0rem;
 
-  /* Neutral paper background, near-black ink */
+  /* Paper, ink, one cobalt accent */
   --background: #fafafa;
   --foreground: #18181b;
-
-  --card: #ffffff;
-  --card-foreground: #18181b;
-
-  --popover: #ffffff;
-  --popover-foreground: #18181b;
-
-  /* Ink primary */
-  --primary: #18181b;
-  --primary-foreground: #fafafa;
-
-  --secondary: #f4f4f5;
-  --secondary-foreground: #18181b;
-
   --muted: #f4f4f5;
   --muted-foreground: #52525b;
-
-  /* Single cobalt accent */
   --accent: #1e43c8;
-  --accent-foreground: #ffffff;
+  --accent-foreground: #fafafa;
 
+  --primary: #18181b;
+  --primary-foreground: #fafafa;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --popover: #fafafa;
+  --popover-foreground: #18181b;
   --destructive: #b3261e;
 
-  --border: #e4e4e7;
-  --input: #e4e4e7;
+  /* One hairline color for every rule and border */
+  --border: #d4d4d8;
+  --input: #d4d4d8;
   --ring: #1e43c8;
 
-  /* Evidence quality colors (text-only labels) */
+  /* Evidence meter fills and the empty segment outline (src/lib/evidence.ts).
+     The outline keeps 3.7:1 against paper. */
   --evidence-high: #166534;
   --evidence-moderate: #1e40af;
   --evidence-emerging: #854d0e;
   --evidence-low: #9a3412;
-  --evidence-none: #52525b;
+  --meter-empty: color-mix(in oklab, var(--muted-foreground) 70%, var(--background));
 
-  --chart-1: #1e43c8;
-  --chart-2: #166534;
-  --chart-3: #854d0e;
-  --chart-4: #9a3412;
-  --chart-5: #52525b;
-
-  --sidebar: #fafafa;
-  --sidebar-foreground: #18181b;
-  --sidebar-primary: #18181b;
-  --sidebar-primary-foreground: #fafafa;
-  --sidebar-accent: #f4f4f5;
-  --sidebar-accent-foreground: #18181b;
-  --sidebar-border: #e4e4e7;
-  --sidebar-ring: #1e43c8;
+  /* Country map: five steps from light cobalt to cobalt, mixed from the
+     tokens above (src/components/layout/CountryMap.tsx). The light end keeps
+     2:1 against paper and each step is at least 0.06 OKLCH lightness apart. */
+  --map-1: color-mix(in oklab, var(--accent) 42%, var(--background));
+  --map-2: color-mix(in oklab, var(--accent) 56%, var(--background));
+  --map-3: color-mix(in oklab, var(--accent) 71%, var(--background));
+  --map-4: color-mix(in oklab, var(--accent) 85%, var(--background));
+  --map-5: var(--accent);
 }
 
 @layer base {
@@ -127,91 +95,42 @@
     @apply border-border outline-ring/50;
   }
 
-  html {
-    scroll-behavior: smooth;
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
 
   body {
     @apply bg-background text-foreground;
     font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
     font-feature-settings: "kern" 1, "liga" 1;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    line-height: 1.6;
-    letter-spacing: -0.011em;
   }
 
-  /* Grotesque display headings */
+  /* Piazzolla for every heading: regular weight, tight at large sizes. */
   h1, h2, h3 {
     font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.15;
+    font-weight: 400;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+    line-height: 1.1;
+    text-wrap: balance;
   }
 
-  h1 {
-    font-size: 2.5rem;
-  }
-
-  h2 {
-    font-size: 1.625rem;
-  }
-
-  h3 {
-    font-size: 1.125rem;
-  }
-
-  /* Refined body text */
-  p {
-    line-height: 1.7;
-  }
-
-  /* Selection color */
   ::selection {
-    background: rgba(30, 67, 200, 0.15);
-    color: #18181b;
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+    color: var(--foreground);
   }
 }
 
-/* Elegant scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--background);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--border);
-  border: 2px solid var(--background);
-  border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--muted-foreground);
-}
-
-/* Line clamp utilities */
-.line-clamp-2 {
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.line-clamp-3 {
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-/* Page shells - the only two content widths in the app.
-   shell-wide: working surfaces (browser, compare) and chrome (header/footer).
-   shell-article: reading surfaces (records, country/topic, about, contribute). */
 @layer utilities {
+  /* Page shells: the only two content widths in the app.
+     shell-wide: working surfaces (browser, compare) and chrome (header/footer).
+     shell-article: reading surfaces (country/topic, about, contribute). */
   .shell-wide,
   .shell-article {
     width: 100%;
@@ -235,35 +154,35 @@
   }
 }
 
-/* Font utilities */
-.font-display {
-  font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: -0.01em;
+/* Metadata voice: Plex Mono, small, uppercase, open tracking. Facts only,
+   never sentences. Size and color come from the call site. */
+@utility meta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
 }
 
-.font-sans {
-  font-family: var(--font-sans);
-}
-
-/* Checkbox styling */
-[data-state="checked"] {
-  background-color: var(--primary) !important;
-  border-color: var(--primary) !important;
-}
-
-/* Focus styles */
+/* Unlayered so no utility can hide it. Surfaces filled with cobalt set
+   --focus to paper; fields inside clipped containers set --focus-offset. */
 *:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  outline: 2px solid var(--focus, var(--accent));
+  outline-offset: var(--focus-offset, 2px);
 }
 
-/* Print styles */
-@media print {
-  body {
-    background: white;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
+}
 
+@media print {
   .no-print {
     display: none;
   }

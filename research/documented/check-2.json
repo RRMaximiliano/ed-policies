@@ -1,0 +1,2107 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01T15:17:08Z",
+  "results": [
+    {
+      "id": "chile-jornada-escolar-completa",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2010,
+            "correct": null,
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The rollout period examined in the studies ended around 2010. The full-day regime remains in law."
+          },
+          {
+            "field": "isActive",
+            "current": false,
+            "correct": true,
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The July 2026 version of the subsidy law still specifies the full-day regime."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "ended",
+            "correct": "national",
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The regime applies nationally to subsidized schools under statutory conditions."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Adult labor income",
+              "effect": "+10%",
+              "source": "Berthelon et al. 2019"
+            },
+            "correct": {
+              "metric": "Earnings in young adulthood",
+              "effect": "Increased with exposure to full-day schooling",
+              "source": "Dominguez and Ruffini 2023"
+            },
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
+            "note": "The published study is a replacement source for this outcome. Its appendix distinguishes earnings measures and specifications."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Intergenerational mobility",
+              "effect": "+8.6%",
+              "source": "Cáceres & Muñoz 2022"
+            },
+            "correct": null,
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
+            "note": "Searches for Cáceres and Muñoz, Jornada Escolar Completa and mobility did not locate a paper supporting this estimate. The earnings paper does not measure intergenerational mobility."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teen pregnancy",
+              "effect": "-5% reduction",
+              "source": "Berthelon & Kruger 2011"
+            },
+            "correct": {
+              "metric": "Adolescent motherhood",
+              "effect": "Lower probability among adolescents from poor households and in urban areas with greater access to full-day schools",
+              "source": "Berthelon and Kruger 2011"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0047272710001210",
+            "note": "Add the Journal of Public Economics study. The published abstract identifies the subgroup and measures motherhood."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Long-term studies show significant positive effects on adult outcomes. Students exposed to JEC had 10% higher labor income as adults and 8.6% higher intergenerational mobility. Effects on test scores were more modest but positive for disadvantaged students.",
+            "correct": "Quasi-experimental studies find higher earnings in young adulthood, lower adolescent motherhood in some groups, and modest gains in high-school test scores.",
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
+            "note": "Remove the unsupported mobility and earnings figures and revise the test-score subgroup claim using Bellei."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of the Full-day School Program on Adult Labor Market Outcomes",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
+          "note": "Exact-title, author and journal searches did not locate the cited Berthelon article. Dominguez and Ruffini (2023), Long-Term Gains from Longer School Days, Journal of Human Resources, is a verified replacement for the earnings claim. Berthelon and Kruger (2011) study adolescent motherhood and crime. The authors exploit cross-municipality and cross-cohort variation in exposure. IDB’s earlier version is at https://doi.org/10.18235/0002416."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Does lengthening the school day increase students' academic achievement?",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Does lengthening the school day increase students’ academic achievement? Results from a natural experiment in Chile",
+            "methodology": "difference-in-differences",
+            "keyFinding": "High-school test scores improved modestly, with stronger evidence in language than mathematics. Exploratory results suggest larger gains for rural and public-school students and students higher in the achievement distribution."
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2009.01.008",
+          "note": "The publisher abstract identifies rural students, public-school students and students higher in the achievement distribution as groups with larger gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La reforma educacional chilena",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juan Eduardo García-Huidobro (ed.)",
+            "year": 1999,
+            "url": "https://editorialpopular.com/libros/la-reforma-educional-chilena/"
+          },
+          "evidenceUrl": "https://catalogo.academia.cl/cgi-bin/koha/opac-detail.pl?biblionumber=13832",
+          "note": "The book catalogs and DIPRES bibliography identify the 1999 edition. The volume covers the early education reform."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The corrected evidence base includes several quasi-experimental studies of the rollout with positive effects on different outcomes. The earnings study and the adolescent motherhood study should be cited directly. Status source: https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01"
+      }
+    },
+    {
+      "id": "chile-ley-inclusion",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Quality gap (poor vs. non-poor)",
+              "effect": "-16% reduction",
+              "source": "Neilson 2021"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.christopher-neilson.com/portfolio-SEP/",
+            "note": "The cited Neilson paper concerns the 2008 SEP law."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Socioeconomic segregation",
+              "effect": "Early signs of reduction",
+              "source": "Valenzuela & Montecinos 2017"
+            },
+            "correct": {
+              "metric": "Socioeconomic segregation",
+              "effect": "Segregation declined during the implementation of the Inclusion Law and SAE. A recent fixed-effects study examines their joint contribution.",
+              "source": "CIAE, ¿Pueden las políticas integradoras revertir la segregación escolar?"
+            },
+            "evidenceUrl": "https://ciae.uchile.cl/biblioteca/documentos/pueden-las-politicas-integradoras-revertir-la-segregacion-escolar-evidencia-del-sistema-educativo-de-chile",
+            "note": "The 2017 Valenzuela and Montecinos chapter discusses expected effects. Cite the direct 2026 analysis."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Private school enrollment",
+              "effect": "Stable, some conversion to non-profit",
+              "source": "MINEDUC 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.bcn.cl/leychile/N?i=1078172",
+            "note": "The statute verifies the nonprofit condition. An identified MINEDUC series is needed to substantiate stable private enrollment and conversions."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evidence suggests the reform has begun to reduce quality gaps between students from different socioeconomic backgrounds. The gap in school quality between poor and non-poor students decreased by 16%. Full effects will take time to materialize as the reform continues implementation.",
+            "correct": "Recent work examines how the law and centralized admissions jointly relate to declining school segregation. The cited research on targeted vouchers evaluates SEP.",
+            "evidenceUrl": "https://ciae.uchile.cl/biblioteca/documentos/pueden-las-politicas-integradoras-revertir-la-segregacion-escolar-evidencia-del-sistema-educativo-de-chile",
+            "note": "Remove the misattributed estimate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Targeted Vouchers, Competition Among Schools, and the Academic Achievement of Poor Students",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "quasi-experimental",
+            "keyFinding": "The 2008 targeted voucher encouraged private voucher schools to improve quality, especially in poorer neighborhoods."
+          },
+          "evidenceUrl": "https://www.christopher-neilson.com/portfolio-SEP/",
+          "note": "Move or remove this item. The design combines variation in exposure to the 2008 reform with a structural model of competition and demand."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Models of regulation, education policies, and changes in the education system: a long-term analysis of the Chilean case",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2023,
+            "doi": "10.1007/s10833-021-09435-1",
+            "journal": "Journal of Educational Change"
+          },
+          "evidenceUrl": "https://link.springer.com/article/10.1007/s10833-021-09435-1",
+          "note": "Published online in 2021 and assigned to the 2023 issue. The article analyzes the history of Chilean regulatory reforms."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The listed voucher study belongs to SEP. The direct CIAE analysis of the Inclusion Law and SAE uses fixed effects and gives emerging evidence on their joint relationship with segregation. Status source: https://www.bcn.cl/leychile/N?i=1078172"
+      }
+    },
+    {
+      "id": "chile-nueva-educacion-publica",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Dropout rate",
+              "effect": "-20% (1.9% to 1.5%) 2022-2024",
+              "source": "MINEDUC 2024"
+            },
+            "correct": {
+              "metric": "School disengagement rate in SLEP schools",
+              "effect": "Fell from 1.95% in 2023 to 1.68% in 2024 in official monitoring",
+              "source": "Dirección de Educación Pública, Balance de avances y desafíos 2024"
+            },
+            "evidenceUrl": "https://educacionpublica.gob.cl/wp-content/uploads/2025/04/AvancesyDesafiosSEP2024_070425-1.pdf#page=7",
+            "note": "DEP reports a descriptive comparison for these years. Cite the dependency and source."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Infrastructure investment",
+              "effect": "$26.6 billion CLP in SLEP (2024)",
+              "source": "MINEDUC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://s3.amazonaws.com/gobcl-prod/public_files/Campa%C3%B1as/Cuenta-P%C3%BAblica-2025/Cuentas-ministeriales/09._Ministerio_de_Educacion.pdf#page=42",
+            "note": "The exact investment amount and its scope were not located in the cited evaluation or identified MINEDUC balance. Use a budget execution table if retaining a figure."
+          },
+          {
+            "field": "impactSummary",
+            "current": "External evaluation by Universidad de Chile (2024) identified implementation challenges including financing tensions, weak inter-institutional collaboration, and limited DEP capacity. Dropout rates fell 20% (1.9% to 1.5%) between 2022-2024. Infrastructure investment of $26.6 billion CLP in 2024. Reform represents major research opportunity on education governance.",
+            "correct": "The external evaluation identifies financing and coordination challenges during SLEP installation and recommends changes. Official monitoring separately reports school disengagement rates.",
+            "evidenceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+            "note": "The cited evaluation is an implementation assessment. The original outcomes need revised provenance."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación externa de la política de Nueva Educación Pública",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "CIAE and Centro de Sistemas Públicos, Universidad de Chile",
+            "title": "Evaluación externa de la política de Nueva Educación Pública sobre la correcta instalación y traspaso de los SLEP",
+            "methodology": "descriptive",
+            "url": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+            "keyFinding": "The mixed-methods implementation study found financing and inter-institutional coordination challenges and proposed standards for school transfer and SLEP installation."
+          },
+          "evidenceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+          "note": "CIAE and Centro de Sistemas Públicos used documents, administrative indicators and interviews. The schema has no mixed-methods tag. Descriptive best captures this process evaluation."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Análisis Nueva Educación Pública en Chile",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Educación 2020 and Fundación Friedrich Ebert en Chile",
+            "title": "Nueva educación pública en Chile: propuestas para la implementación de los servicios locales de educación",
+            "url": "https://collections.fes.de/publikationen/ident/fes/21290"
+          },
+          "evidenceUrl": "https://collections.fes.de/publikationen/ident/fes/21290",
+          "note": "The publisher record lists both organizations and the full title. It analyzes implementation and makes recommendations."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The Universidad de Chile evaluation is mixed-methods implementation research. Ministry monitoring and the FES proposals provide descriptive evidence. Status source: https://www.mineduc.cl/informe-2025-del-consejo-de-evaluacion-releva-avances-en-la-implementacion-de-los-slep-y-entrega-recomendaciones-para-su-consolidacion/"
+      }
+    },
+    {
+      "id": "chile-p900",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Central Role of Noise in Evaluating Interventions That Use Test Scores to Rank Schools",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/0002828054825529",
+          "note": "The paper uses score cutoffs to address mean reversion and finds positive gains substantially smaller than naive comparisons. The fourth-grade outcome is supported."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa de Escuelas de Sectores Pobres (P-900), informe final de evaluacion",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2001,
+            "title": "Programa de Escuelas de Sectores Pobres (P-900): Informe final"
+          },
+          "evidenceUrl": "https://www.dipres.gob.cl/597/w3-propertyvalue-23076.html",
+          "note": "DIPRES lists its evaluation under 2001 and the executive summary covers 1997–2000. The file is the cited final report."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "El programa de las 900 escuelas",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.cepchile.cl/investigacion/el-programa-de-las-900-escuelas/",
+          "note": "The 1990 CEP brief describes the program at launch and the support provided to participating schools."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One rigorous regression-discontinuity study supports the positive test-score result. The DIPRES evaluation and CEP account provide program and monitoring context. The 2007 supervision report documents the final listed P-900 cohort. An explicit closure instrument was not located. Status source: https://www.dipres.gob.cl/597/articles-141083_informe_final.pdf#page=32"
+      }
+    },
+    {
+      "id": "chile-papas-al-dia",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Reducing Parent-School Information Gaps and Improving Education Outcomes: Evidence from High-Frequency Text Messages",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://publications.iadb.org/en/reducing-parent-school-information-gaps-and-improving-education-outcomes-evidence-high-frequency",
+          "note": "The same 2021 study was circulated by IDB and NBER. Students from participating schools were randomly assigned to the parent SMS intervention. The paper supports school outcomes and information gaps, and IDB reports the attendance-threshold estimate for the first school year."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Parents up to Date to Improve Children's School Performance",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://behavioral.iadb.org/en/our-projects/parents-date-improve-childrens-school-performance",
+          "note": "IDB project summary confirms the 2014–2015 randomized field intervention and specifies that the attendance result concerns the first five months."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One well-designed randomized experiment supports moderate evidence. The NBER and IDB papers and the journal article are versions of the same experiment. Status source: https://behavioral.iadb.org/en/our-projects/parents-date-improve-childrens-school-performance"
+      }
+    },
+    {
+      "id": "chile-sep",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Academic achievement of poor students (SIMCE test scores)",
+              "effect": "Test scores among the poorest students increased after SEP and the achievement gap between the richest 60 percent and poorest 40 percent narrowed significantly",
+              "source": "Neilson 2021"
+            },
+            "correct": {
+              "metric": "Academic achievement of low-income students",
+              "effect": "Achievement improved under SEP. The studies distinguish score changes, differences by school poverty and structural estimates of school quality.",
+              "source": "Correa, Parro and Reyes 2014; Mizala and Torche 2017; Neilson"
+            },
+            "evidenceUrl": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf",
+            "note": "Tie the precise subgroup or contrast to the table and version used. The revised Neilson abstract emphasizes school quality and competitive incentives."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of Vouchers on School Results: Evidence from Chile's Targeted Voucher Program",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.journals.uchicago.edu/doi/10.1086/679282",
+          "note": "The journal abstract confirms the difference-in-differences and market-level analyses and positive standardized test-score result."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Means-Tested School Vouchers and Educational Achievement: Evidence from Chile's Universal Voucher System",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "The ANNALS of the American Academy of Political and Social Science",
+            "doi": "10.1177/0002716217732033",
+            "methodology": "quasi-experimental",
+            "keyFinding": "Time-distributed fixed-effects models find positive math and language effects, especially for private voucher schools serving poorer students."
+          },
+          "evidenceUrl": "https://doi.org/10.1177/0002716217732033",
+          "note": "The authors label the primary specification time-distributed fixed effects. They interpret mechanisms in the discussion without separately identifying their contributions."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Targeted Vouchers, Competition Among Schools, and the Academic Achievement of Poor Students",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2025,
+            "journal": "Working paper",
+            "url": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf"
+          },
+          "evidenceUrl": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf",
+          "note": "The stable author PDF is a revised version. The author lists the article as forthcoming in Econometrica in 2026. Cite the dated PDF when relying on working-paper estimates. The structural model tests competition as a mechanism."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley 20.248, Establece Ley de Subvencion Escolar Preferencial",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=269001",
+          "note": "The current statute establishes the additional voucher and agreement conditions."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Evaluación Subvención Escolar Preferencial, informe final",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.dipres.gob.cl/597/articles-308400_informe_final.pdf",
+          "note": "The official March 2023 final report documents design, implementation and coverage."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Several studies use independent designs and find achievement or school-quality improvements. They differ in their interpretations of the mechanisms. Status source: https://www.bcn.cl/leychile/navegar?idNorma=269001"
+      }
+    },
+    {
+      "id": "chile-teacher-evaluation",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2023,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "Law 21.625 repealed the old system in October 2023. Docentemás describes 2024 as the first cycle of the unified system. https://www.docentemas.cl/2024-con-un-unico-sistema-de-evaluacion-cuales-son-los-cambios-de-la-nueva-ley-n-21-625/"
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The 2004 assessment system with the listed instruments was superseded."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The national successor operates under a different statutory framework and instruments."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Evaluation coverage",
+              "effect": "Near-universal among public school teachers",
+              "source": "CPEIP 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf",
+            "note": "The standards document provides a framework for practice rather than a coverage denominator."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Correlation with student outcomes",
+              "effect": "Evaluation results predict student achievement",
+              "source": "Taut et al. 2016"
+            },
+            "correct": {
+              "metric": "Association with student learning gains",
+              "effect": "Generally positive but sometimes weak associations across evaluation measures and achievement gains",
+              "source": "Taut et al. 2016"
+            },
+            "evidenceUrl": "https://doi.org/10.1080/0969594X.2014.961406",
+            "note": "This is a validity study using linked assessment data."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teacher dismissal",
+              "effect": "Rare, most struggling teachers receive support",
+              "source": "MINEDUC 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The 2019 source is underspecified and the claim concerns the superseded assessment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher Performance and Student Learning: Evidence from Chile's Docentemás Program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Sandy Taut, Edgar Valencia, Diego Palacios, María V. Santelices, Daniela Jiménez and Jorge Manzi",
+            "title": "Teacher performance and student learning: linking evidence from two national assessment programmes",
+            "journal": "Assessment in Education: Principles, Policy & Practice",
+            "doi": "10.1080/0969594X.2014.961406",
+            "methodology": "descriptive",
+            "keyFinding": "Linked administrative data show generally positive, sometimes weak, associations between teacher evaluation measures and students’ value-added test-score gains."
+          },
+          "evidenceUrl": "https://doi.org/10.1080/0969594X.2014.961406",
+          "note": "The issue year is 2016. The study compares teaching measures with estimated achievement growth using multilevel models."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Evaluación Docente: Marco para la Buena Enseñanza",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2021,
+            "title": "Estándares de la Profesión Docente: Marco para la Buena Enseñanza",
+            "url": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf"
+          },
+          "evidenceUrl": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf",
+          "note": "CPEIP published this edition in 2021. It describes teaching standards."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The verified study is correlational validation research. Activity continues under the unified successor. The dates proposed here treat the old DocenteMás system as the named policy. Status source: https://www.cpeip.cl/vigencia-ley-21625/"
+      }
+    },
+    {
+      "id": "chile-volunteer-tutoring",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2000,
+            "correct": 2010,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "Use the documented trial dates if retaining its evaluation as the basis of a program record. No single operating program beginning in 2000 was identified."
+          },
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2010,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "The trial was a short intervention in 2010. The active Letra Libre program dates from 2020 and is a separate program."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "This correction narrows the record to the intervention with identified evidence. Volunteer tutoring as a category remains active."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "regional",
+            "correct": "pilot",
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "The evaluated intervention was a trial in Greater Santiago and Biobío."
+          },
+          {
+            "field": "mechanisms",
+            "current": "One-on-one tutoring sessions (typically 30-45 minutes, 2-3 times weekly). Trained volunteer tutors (often university students). Structured literacy activities and materials. Targeting students identified through school assessments.",
+            "correct": "College student volunteers provided short-term small-group reading tutoring to fourth graders in participating schools.",
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "The study evaluates small groups. Reconcile the record scope if retaining a general description of active one-to-one programs."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Reading achievement",
+              "effect": "Positive effects on literacy skills",
+              "source": "Rosas et al. 2011"
+            },
+            "correct": {
+              "metric": "Short-term reading achievement",
+              "effect": "Small short-term effects on reading outcomes in the evaluated pilot",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Use the identifiable randomized evaluation."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Dropout",
+              "effect": "Reduced dropout rates for tutored students",
+              "source": "Cabezas et al. 2011"
+            },
+            "correct": {
+              "metric": "Dropout",
+              "effect": "Lower dropout in administrative follow-up",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Update the citation to the follow-up paper."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Graduation",
+              "effect": "Improved high school completion",
+              "source": "Cabezas et al. 2011"
+            },
+            "correct": {
+              "metric": "Timely school progression",
+              "effect": "Improved on-time progression and completion",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Use the follow-up and specify the distinction between timely graduation and eventual attainment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effect of a Tutoring Program on the School Outcomes of Chilean Students",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Verónica Cabezas, José Ignacio Cuesta and Francisco A. Gallego",
+            "year": 2021,
+            "title": "Does Short-Term School Tutoring have Medium-Term Effects? Experimental Evidence from Chile",
+            "journal": "Pontificia Universidad Católica de Chile, Instituto de Economía, Documento de Trabajo 565",
+            "url": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "methodology": "rct",
+            "keyFinding": "Random assignment to short-term small-group reading tutoring reduced dropout and improved timely school progression, attendance, grades and test scores in administrative follow-up."
+          },
+          "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+          "note": "The cited title did not surface. The same authors have a 2011 short-run draft and a 2021 follow-up of the 2010 randomized trial. The long-run outcomes attributed to 2011 identify the follow-up."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Volunteer Tutoring for Reading: Evidence from Chile",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+          "note": "Exact-title and Spanish searches for Ricardo Rosas, tutoría and lectura did not locate the source. The Cabezas trial provides an identifiable reading result."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "A well-designed Chilean RCT follows the same 2010 cohort for up to eight years. Current providers run related tutoring. Evidence from the trial pertains to its own program. Status source: https://www.letralibre.cl/"
+      }
+    },
+    {
+      "id": "chile-voucher-system",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Socioeconomic segregation",
+              "effect": "Significant increase over decades",
+              "source": "Valenzuela et al. 2014"
+            },
+            "correct": {
+              "metric": "Socioeconomic school segregation",
+              "effect": "Already high and increased slightly over the period studied, especially in secondary schools",
+              "source": "Valenzuela, Bellei and de los Ríos 2014"
+            },
+            "evidenceUrl": "https://doi.org/10.1080/02680939.2013.806995",
+            "note": "Add the underlying study to the references. Its scope is narrower than a decades-long significant causal increase."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Private school enrollment",
+              "effect": "Growth from 15% to over 50%",
+              "source": "Elacqua 2012"
+            },
+            "correct": {
+              "metric": "Private enrollment",
+              "effect": "Rose substantially after nationwide school choice was introduced",
+              "source": "Hsieh and Urquiola 2006"
+            },
+            "evidenceUrl": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf",
+            "note": "The article documents enrollment growth following the reform. Cite the study and specify the period before retaining numerical endpoints."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Test scores",
+              "effect": "Modest improvements in private subsidized sector",
+              "source": "Hsieh & Urquiola 2006"
+            },
+            "correct": {
+              "metric": "Average educational outcomes",
+              "effect": "No evidence of improvement in average test scores, repetition rates or years of schooling",
+              "source": "Hsieh and Urquiola 2006"
+            },
+            "evidenceUrl": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf",
+            "note": "The estimate concerns average outcomes across the local school market."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Extensive research shows mixed effects. While competition may have improved some efficiency metrics, the system significantly increased socioeconomic segregation in schools. Recent reforms (SEP, Inclusion Law) have aimed to address equity concerns with some positive early results.",
+            "correct": "The 1981 reform increased private enrollment. The main evaluation found evidence of student sorting and no improvement in average educational outcomes.",
+            "evidenceUrl": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf",
+            "note": "Separate results for the original reform from later evidence on SEP and inclusion."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effects of generalized school choice on achievement and stratification: Evidence from Chile's voucher program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "journal": "Journal of Public Economics",
+            "doi": "10.1016/j.jpubeco.2005.11.002",
+            "url": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf"
+          },
+          "evidenceUrl": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf",
+          "note": "The article uses differential private-school entry across municipalities. Its abstract confirms sorting and the absence of improvements in average academic outcomes."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The impact of school choice and public policy on segregation: Evidence from Chile",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "journal": "International Journal of Educational Development",
+            "doi": "10.1016/j.ijedudev.2011.08.003"
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0738059311001283",
+          "note": "The journal article uses disaggregated enrollment data to compare patterns of segregation across public and private school sectors."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "The listed impact study uses differential private-school entry across municipalities. Elacqua separately describes enrollment stratification. The record needs additional rigorous studies to support a high rating. Status source: https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=127911&idVersion=2026-07-01"
+      }
+    },
+    {
+      "id": "colombia-de-cero-a-siempre",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Child development",
+              "effect": "Positive effects on cognitive and socio-emotional indicators",
+              "source": "Bernal 2015"
+            },
+            "correct": {
+              "metric": "Child development",
+              "effect": "Integrated center-based care improved receptive vocabulary and the gain persisted at follow-up. Nutritional effects were less robust.",
+              "source": "Bernal and Ramírez 2019"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0305750X19300373",
+            "note": "The published analysis supports vocabulary. Replace the blanket socio-emotional claim."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Service coverage",
+              "effect": "Significant expansion of comprehensive care",
+              "source": "ICBF 2019"
+            },
+            "correct": {
+              "metric": "Service coverage",
+              "effect": "Official monitoring documents expansion of comprehensive early childhood services",
+              "source": "ICBF, Balance 2022–2025 y proyección estratégica 2026"
+            },
+            "evidenceUrl": "https://www.icbf.gov.co/politica-de-estado-para-el-desarrollo-integral-de-la-primera-infancia-de-cero-siempre-balance",
+            "note": "Use an identified monitoring source for coverage."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Sector coordination",
+              "effect": "Improved cross-sector planning",
+              "source": "DNP 2018"
+            },
+            "correct": {
+              "metric": "Intersectoral governance",
+              "effect": "Law 1804 establishes intersectoral responsibilities",
+              "source": "Law 1804 of 2016"
+            },
+            "evidenceUrl": "https://www.icbf.gov.co/sites/default/files/politica_publica_nacional_de_primera_infancia_ley_1804_de_2016_0.pdf",
+            "note": "The statute documents the coordination structure. An identified DNP report and comparison are needed to claim improved planning."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Evaluations show positive effects on child development indicators, particularly for children in center-based care. Implementation quality varies across regions. The policy has improved coordination across sectors and increased coverage of early childhood services.",
+            "correct": "The expansion of integrated centers improved receptive vocabulary, with less robust nutritional effects. Official monitoring tracks service coverage under the broader strategy.",
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0305750X19300373",
+            "note": "Limit the reported effects to the service contrast studied."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of Early Childhood Development Programs on Child Development in Colombia",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Raquel Bernal and Sara María Ramírez",
+            "year": 2019,
+            "title": "Improving the quality of early childhood care at scale: The effects of “From Zero to Forever”",
+            "journal": "World Development",
+            "doi": "10.1016/j.worlddev.2019.02.012",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0305750X19300373",
+            "methodology": "difference-in-differences",
+            "keyFinding": "The expansion of integrated center-based childcare improved receptive vocabulary, including at follow-up. Nutritional effects were less robust."
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0305750X19300373",
+          "note": "Author and title searches located a 2015 Uniandes thesis by Sara María Ramírez Arias with Bernal as coauthor and a matching published line of work in World Development. Use the published study and its outcome definition. Thesis: https://repositorio.uniandes.edu.co/bitstream/handle/1992/13326/u722026.pdf?sequence=1"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley 1804 de 2016 - Política de Estado para el Desarrollo Integral de la Primera Infancia",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Congreso de Colombia",
+            "title": "Ley 1804 de 2016, por la cual se establece la política de Estado para el Desarrollo Integral de la Primera Infancia de Cero a Siempre y se dictan otras disposiciones",
+            "url": "https://www.icbf.gov.co/sites/default/files/politica_publica_nacional_de_primera_infancia_ley_1804_de_2016_0.pdf"
+          },
+          "evidenceUrl": "https://www.icbf.gov.co/sites/default/files/politica_publica_nacional_de_primera_infancia_ley_1804_de_2016_0.pdf",
+          "note": "The official law confirms the national policy framework and is dated August 2016."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The exact single-author citation could not be confirmed. The published analysis of the expansion is a difference-in-differences study. Evidence from trials of specific service variants can be cited with each treatment clearly identified. Status source: https://www.icbf.gov.co/politica-de-estado-para-el-desarrollo-integral-de-la-primera-infancia-de-cero-siempre-balance"
+      }
+    },
+    {
+      "id": "colombia-escuela-nueva",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Civic values and self esteem",
+              "effect": "Higher scores among Escuela Nueva students in third and fifth grades",
+              "source": "Psacharopoulos, Rojas and Vélez 1993"
+            },
+            "correct": {
+              "metric": "Civic behavior and social self-concept",
+              "effect": "Early observational comparisons found advantages on some measures",
+              "source": "Psacharopoulos, Rojas and Vélez 1993"
+            },
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/10.1086/447190",
+            "note": "Use the instrument-specific social self-concept label. The broad self-esteem and grade-level statement needs estimates from the original tables."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Multiple peer reviewed quasi-experimental studies from the late 1980s and 1990s found that Escuela Nueva students outperformed students in conventional rural schools in third grade Spanish and mathematics and in fifth grade Spanish, and scored higher on civic values and self esteem measures, with evidence of lower dropout. Effects vary across samples and the studies are observational, so selection into the program cannot be fully ruled out. The model is widely cited as one of the most successful rural education innovations in the developing world.",
+            "correct": "Observational comparisons found better third-grade language and mathematics results and some later language advantages for Escuela Nueva students. Differences in participating schools and students limit causal interpretation.",
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0738059398000236",
+            "note": "A separate historical comparison is needed for dropout, and any effect should be qualified as observational."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Achievement Evaluation of Colombia's Escuela Nueva: Is Multigrade the Answer?",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "Comparative Education Review",
+            "methodology": "descriptive",
+            "keyFinding": "Regression-adjusted comparisons found higher achievement in several grade and subject combinations, alongside advantages in some nonacademic measures."
+          },
+          "evidenceUrl": "https://www.journals.uchicago.edu/doi/10.1086/447190",
+          "note": "The researchers use cross-sectional rural-school comparisons with regression controls. The study reports advantages for some attainment and nonacademic outcomes. Distinguish social self-concept from general academic self-esteem."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "The effectiveness of multigrade schools in Colombia",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "International Journal of Educational Development",
+            "doi": "10.1016/S0738-0593(98)00023-6",
+            "methodology": "descriptive",
+            "keyFinding": "In a 1992 rural sample, adjusted differences favored Escuela Nueva in third-grade Spanish and mathematics and fifth-grade Spanish."
+          },
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0738059398000236",
+          "note": "The publisher and Spanish version confirm the grade and subject results. The rural school comparisons are observational and based on regression controls."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Historia de Escuela Nueva en Colombia: una renovación pedagógica",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2017,
+            "title": "Historia de Escuela Nueva en Colombia: una renovación pedagógica para el siglo XXI",
+            "url": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf",
+            "authors": "María Cristina Gaviria and Vicky Colbert"
+          },
+          "evidenceUrl": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf#page=2",
+          "note": "The title page credits María Cristina Gaviria and Vicky Colbert for research and text and names the foundation. The colophon gives 2017."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Fundación Escuela Nueva: Changing the Way Children Learn from Colombia to Southeast Asia",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.brookings.edu/articles/fundacion-escuela-nueva-changing-the-way-children-learn-from-colombia-to-southeast-asia/",
+          "note": "The publisher identifies both authors and April 2014 publication. It documents diffusion and adaptation of the model."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The legacy studies compare observational samples using regression controls. Selection into Escuela Nueva remains a material limitation. The ministry retains the model and the foundation provides 2026 guides at https://staging.escuelanueva.org/guias-de-aprendizaje-ena/. Status source: https://www.mineducacion.gov.co/portal//340089%3AEscuela-Nueva"
+      }
+    },
+    {
+      "id": "colombia-generacion-e",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2019,
+            "correct": 2018,
+            "evidenceUrl": "https://www.mineducacion.gov.co/1759/w3-printer-377779.html",
+            "note": "The ministry dates the national program launch to October 2018. The next year is the first enrollment cohort in the 2022 report."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "scaled-down",
+            "evidenceUrl": "https://web.icetex.gov.co/-/generacion-e-excelencia-4ta-convocatoria",
+            "note": "In 2026 ICETEX schedules renewals for existing Excelencia beneficiaries. New public tuition access is now reported under the national gratuity policy. No current new Generación E intake was confirmed."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Generación E replaced the Ser Pilo Paga program in 2019, shifting the model from full coverage at any accredited university (often private) to a program with three components: Equity (free tuition at public universities), Excellence (merit-based support for top students), and Equity in Access. The program aims to expand access while directing more funding to public institutions.",
+            "correct": "Generación E launched in 2018 with Equidad, Excelencia and Equipo. Equidad funded tuition in public institutions, Excelencia offered forgivable loans for eligible high achievers, and Equipo strengthened public institutions.",
+            "evidenceUrl": "https://www.mineducacion.gov.co/1759/w3-printer-377779.html",
+            "note": "Use the official component names and functions."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Over 300,000 beneficiaries",
+              "source": "MEN 2022"
+            },
+            "correct": {
+              "metric": "Coverage",
+              "effect": "Ministry counts rose over successive cohorts. Its mid-2022 report distinguishes observed totals from end-of-year projections.",
+              "source": "Ministerio de Educación Nacional 2022"
+            },
+            "evidenceUrl": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Generacion-E.pdf",
+            "note": "Use the observed or projected column as appropriate. The report’s April count is below the catalog threshold."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Public university focus",
+              "effect": "Increased funding to public institutions",
+              "source": "MEN 2022"
+            },
+            "correct": {
+              "metric": "Support for public institutions",
+              "effect": "The Equipo component provided resources to strengthen public institutions",
+              "source": "Ministerio de Educación Nacional 2022"
+            },
+            "evidenceUrl": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Generacion-E.pdf",
+            "note": "This describes program funding and design."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Program design",
+              "effect": "Ongoing debate on equity vs. excellence trade-offs",
+              "source": "Sánchez 2020"
+            },
+            "correct": {
+              "metric": "High-school exit-exam performance",
+              "effect": "Scores fell among students eligible for merit aid after the transition from Ser Pilo Paga to Excelencia",
+              "source": "Scholarships and student effort, Economics of Education Review, 2026"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0272775726000336",
+            "note": "The transition study measures the Excelencia component and replaces the unidentified debate citation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Generación E: Balance de Implementación",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Equidad social en el acceso y permanencia en la educación superior: Generación E y gratuidad",
+            "journal": "Ministerio de Educación Nacional",
+            "url": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Generacion-E.pdf"
+          },
+          "evidenceUrl": "https://ote.mineducacion.gov.co/sites/default/files/otepublic/2022-06/Generacion-E.pdf",
+          "note": "The ministry published a closely matching 2022 report with administrative coverage, funding and access chapters. It is a descriptive implementation account."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Comparing Ser Pilo Paga and Generación E",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0272775726000336",
+          "note": "Exact English title, Spanish variants, Fabio Sánchez and program names were searched in university sources, RePEc and Google-indexed results. A 2026 journal paper studies the transition but is a different article."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "The ministry report is descriptive. A 2026 regression-discontinuity study of the transition to the Excelencia component provides emerging evidence on precollege scores. Keep the rating with a direct citation and a component-specific outcome. Status source: https://web.icetex.gov.co/-/generacion-e-excelencia-4ta-convocatoria"
+      }
+    },
+    {
+      "id": "colombia-jornada-unica",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Dropout rates",
+              "effect": "Lower in participating schools",
+              "source": "MEN 2019"
+            },
+            "correct": {
+              "metric": "Dropout and grade repetition",
+              "effect": "No effect was attributable to the first two years of the program in the DNP short-run evaluation",
+              "source": "DNP 2018, Evaluación de impacto de corto plazo"
+            },
+            "evidenceUrl": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Ficha_Evcaluacion_Jornada_Unica.pdf",
+            "note": "Later ministry data show descriptive differences between schedule types. The evaluation addresses the program’s effect."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Instructional time",
+              "effect": "Increased by 2-3 hours daily",
+              "source": "MEN 2019"
+            },
+            "correct": {
+              "metric": "School-day schedule",
+              "effect": "The extended schedule varies by educational level and includes academic activities and other required time",
+              "source": "Ministerio de Educación Nacional, Jornada Única"
+            },
+            "evidenceUrl": "https://www.mineducacion.gov.co/portal/especiales/Jornada-unica/",
+            "note": "Use the ministry or decree for scheduled time. Actual instructional exposure requires a measured comparison."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Coverage",
+              "effect": "15% of schools, expanding gradually",
+              "source": "MEN 2020"
+            },
+            "correct": {
+              "metric": "Enrollment coverage",
+              "effect": "Reached 16% of official enrollment as of November 2020",
+              "source": "Ministerio de Educación Nacional, Informe de Gestión 2021"
+            },
+            "evidenceUrl": "https://www.mineducacion.gov.co/1759/articles-385377_recurso_20.pdf#page=88",
+            "note": "The ministry reports the percentage of official enrollment, with a separate count of sites."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evidence suggests lower dropout rates in schools implementing Jornada Única. Full implementation faces infrastructure constraints. Effects on learning outcomes are still being evaluated as the program expands.",
+            "correct": "DNP estimates some small short-run test-score gains and finds no attributable effect on dropout or grade repetition. The operations evaluation identifies constraints to expansion.",
+            "evidenceUrl": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Ficha_Evcaluacion_Jornada_Unica.pdf",
+            "note": "Separate the descriptive implementation evidence from the estimate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación de Jornada Única",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Unión Temporal Econometría–SEI",
+            "title": "Evaluación de operaciones y de resultados del programa Jornada Única que permita analizar el proceso de implementación y los resultados generados en los beneficiarios",
+            "journal": "Departamento Nacional de Planeación",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Jornada_Unica_Producto_4_Informe_Resultados.pdf",
+            "methodology": "quasi-experimental",
+            "keyFinding": "The operations and results evaluation examines rollout, school-level implementation and variation in test-score results across sites."
+          },
+          "evidenceUrl": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Jornada_Unica_Producto_4_Informe_Resultados.pdf",
+          "note": "The August 2019 contractor report, catalogued by DNP, includes mixed-methods operations work and quantitative comparisons. The affirmative dropout and climate claims should cite a verified comparison or be removed. The separate 2018 DNP short-run analysis finds no effect on dropout or repetition."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Plan de Implementación de la Jornada Única",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.colombiaaprende.edu.co/recurso-coleccion/lineamientos-para-la-implementacion-de-la-jornada-unica-en-colombia",
+          "note": "MEN, Colombia Aprende and DNP searches found the 2020 management and monitoring reports and the formal 2022 guidelines. The cited standalone 2020 plan could not be identified."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "DNP’s short-run difference-in-differences study finds some small test-score gains and no attributable change in dropout or grade repetition. The operations evaluation gives separate implementation evidence. The 2014 date reflects the reform plan and the 2015–2016 dates the initial implementation cohorts. Status source: https://www.mineducacion.gov.co/portal/especiales/Jornada-unica/"
+      }
+    },
+    {
+      "id": "colombia-pae",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Over 5 million students reached",
+              "source": "MEN 2020"
+            },
+            "correct": {
+              "metric": "Coverage",
+              "effect": "Over five million learners received school feeding in 2020",
+              "source": "Presidencia de Colombia, Informe al Congreso 2021"
+            },
+            "evidenceUrl": "https://dapre.presidencia.gov.co/oci/DocumentosOCI/Informe_congreso_2021-IDM.pdf#page=202",
+            "note": "Add the identified report. The 2020 guidelines specify implementation conditions."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Nutritional standards",
+              "effect": "National guidelines established",
+              "source": "MEN 2020"
+            },
+            "correct": {
+              "metric": "National standards",
+              "effect": "Current technical and administrative standards are set by Resolution 0003 of 2026",
+              "source": "Unidad Administrativa Especial de Alimentación Escolar 2026"
+            },
+            "evidenceUrl": "https://www.alimentosparaaprender.gov.co/normatividad/resolucion-no-0003-del-07-de-enero-2026",
+            "note": "The 2020 resolution temporarily added emergency rules to existing national standards."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The program has expanded coverage significantly but faces implementation challenges. Corruption scandals and quality issues have affected the program in some areas. Rigorous impact evaluations are limited.",
+            "correct": "Administrative reports document coverage and implementation problems. A 2024 study of the grade-level rollout estimates lower dropout and repetition in grades receiving meals.",
+            "evidenceUrl": "https://repositorio.uniandes.edu.co/bitstreams/handle/1992/74428/dcede2024-24.pdf#page=3",
+            "note": "Add the directly relevant quasi-experimental evidence."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Auditoría al Programa de Alimentación Escolar",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Diagnóstico Preceptivo Sobre el Programa de Alimentación Escolar",
+            "url": "https://www.mineducacion.gov.co/1759/w3-printer-390131.html"
+          },
+          "evidenceUrl": "https://www.mineducacion.gov.co/1759/w3-printer-390131.html",
+          "note": "The ministry identifies the Contraloría’s 2019 diagnostic exercise under this title and describes visits and surveys in multiple jurisdictions. It is an implementation diagnostic."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Lineamientos Técnicos del Programa de Alimentación Escolar",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Unidad Administrativa Especial de Alimentación Escolar",
+            "title": "Resolución 0006 del 25 de marzo de 2020, por la cual se adicionan transitoriamente los lineamientos del Programa de Alimentación Escolar en el marco de la emergencia por COVID-19",
+            "url": "https://mineducacion.gov.co/portal/normativa/Resoluciones/394501%3AResolucion-0006-del-25-Marzo-de-2020"
+          },
+          "evidenceUrl": "https://mineducacion.gov.co/portal/normativa/Resoluciones/394501%3AResolucion-0006-del-25-Marzo-de-2020",
+          "note": "The ministry links the exact emergency resolution. The issuing body temporarily added the pandemic provisions to national PAE guidelines."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "The audit and guidelines are administrative evidence. Collante Zárate, Rodríguez Orgales and Sánchez Torres (2024) exploit rollout across grades within schools and provide emerging evidence on dropout, repetition and attainment. Add the study at https://repositorio.uniandes.edu.co/bitstreams/handle/1992/74428/dcede2024-24.pdf. Status source: https://www.alimentosparaaprender.gov.co/normatividad/resolucion-no-0003-del-07-de-enero-2026"
+      }
+    },
+    {
+      "id": "colombia-ser-pilo-paga",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Dropout rate",
+              "effect": "4.9% vs 10.9% for similar peers",
+              "source": "Londoño-Vélez et al. 2020"
+            },
+            "correct": {
+              "metric": "Early dropout",
+              "effect": "The first-cohort estimate was lower for recipients in a comparison within their programs. Other reported contrasts should be kept distinct.",
+              "source": "El programa Ser Pilo Paga: impactos iniciales, CEDE 2017"
+            },
+            "evidenceUrl": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/8852/dcede2017-59.pdf#page=55",
+            "note": "The 4.9% and 10.9% figures appear in this separate early evaluation."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "University enrollment",
+              "effect": "+33 percentage points enrollment in high-quality universities",
+              "source": "Londoño-Vélez et al. 2020"
+            },
+            "correct": {
+              "metric": "Immediate postsecondary enrollment",
+              "effect": "Financial aid eligibility increased immediate enrollment, with gains driven by private high-quality colleges",
+              "source": "Londoño-Vélez, Rodríguez and Sánchez 2020"
+            },
+            "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/pol.20180131",
+            "note": "The original entry conflates total enrollment with the high-quality subset and rounds a specific cutoff contrast."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "MVPF (cost-effectiveness)",
+              "effect": "4.8-5.6",
+              "source": "Londoño-Vélez et al. 2020"
+            },
+            "correct": {
+              "metric": "Marginal value of public funds",
+              "effect": "A later cost-benefit analysis estimates positive welfare gains per public dollar",
+              "source": "Londoño-Vélez, Rodríguez, Sánchez and Álvarez-Arango 2026"
+            },
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/10.1086/740226",
+            "note": "The welfare calculation belongs to the later study. Cite the chosen version and estimate before retaining a range."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Rigorous evaluation shows the program significantly reduced dropout rates and improved academic outcomes. SPP students had dropout rates of 4.9% compared to 10.9% for similar peers. The program's Marginal Value of Public Funds (MVPF) was estimated at 4.8-5.6, indicating high cost-effectiveness.",
+            "correct": "Eligibility increased immediate college enrollment, especially at high-quality private institutions. Separate studies examine early dropout and longer-run welfare gains.",
+            "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/pol.20180131",
+            "note": "Attribute results to the relevant studies and cohorts."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Upstream and Downstream Impacts of College Merit-Based Financial Aid for Low-Income Students",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Juliana Londoño-Vélez, Catherine Rodríguez and Fabio Sánchez",
+            "title": "Upstream and Downstream Impacts of College Merit-Based Financial Aid for Low-Income Students: Ser Pilo Paga in Colombia",
+            "journal": "American Economic Journal: Economic Policy",
+            "doi": "10.1257/pol.20180131",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20180131",
+            "keyFinding": "Eligibility substantially increased immediate enrollment, driven by private high-quality colleges. Other estimates suggest expansion of college supply for ineligible students."
+          },
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/pol.20180131",
+          "note": "The listed DOI identifies a different work. The 2020 article uses RD for eligibility and difference-in-differences for downstream market outcomes. Its main results concern enrollment, choice and student composition."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Is 'Ser Pilo Paga' Being Well Spent?",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://repositorio.uniandes.edu.co/bitstream/handle/1992/8852/dcede2017-59.pdf#page=55",
+          "note": "Exact-title and Spanish searches in the Uniandes repository, DNP and SSRN found the 2017 CEDE impact paper coauthored by Sánchez and Velasco. No separate 2019 item as cited was located."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The corrected 2020 RD and difference-in-differences study and the later Journal of Political Economy study support a high rating once both are cited. National new awards ran through 2018. Program administration for legacy beneficiaries is separate. Status source: https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=74061"
+      }
+    },
+    {
+      "id": "colombia-todos-a-aprender",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "The Programa Todos a Aprender, formally the program for the transformation of educational quality, was launched in 2011 and has operated since 2012 as the Colombian government's main instrument to raise learning in primary education in public schools with weak results, a majority of them rural. The program selects and trains a cadre of expert teachers who work as tutors, each accompanying teachers in a set of focused schools through classroom observation, feedback, and situated training sessions, complemented by the mass distribution of textbooks and teacher guides in mathematics and language. The program was relaunched as PTA 2.0 in 2015 and has continued under successive governments, with national coverage figures around 4,000 to 4,500 school establishments and roughly 84,000 to 100,000 teachers accompanied in recent cycles.",
+            "correct": "The ministry launched Todos a Aprender in 2011 and began implementation in 2012. The 2023 ministerial directive transformed it into PTA/FI 3.0, the national tutoring program for learning and comprehensive education.",
+            "evidenceUrl": "https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%202268%20DEL%2029%20DE%20DICIEMBRE%20DE%202023.pdf",
+            "note": "A November 2026 ministry response and the current training cycle confirm continuity under PTA/FI 3.0. https://www.mineducacion.gov.co/1780/articles-431855_pdf.pdf"
+          },
+          {
+            "field": "impactSummary",
+            "current": "Quasi-experimental analyses using school fixed effects and several years of Saber test data find that additional years of exposure to PTA are associated with better student performance, with the largest effects in third grade mathematics and in schools serving lower socioeconomic populations. Government commissioned evaluations, including work by Universidad de los Andes researchers around 2016, found positive but heterogeneous effects that depended strongly on implementation quality, and earlier reviews around 2014 found stagnant outcomes and irregular tutor visits, which motivated the redesign as PTA 2.0. There is no randomized evaluation of the full program.",
+            "correct": "The cited study links longer exposure to higher school-level Saber performance using fixed-effects regressions. The strongest associations are in third-grade mathematics in the lowest socioeconomic group.",
+            "evidenceUrl": "https://www.educacionfpydeportes.gob.es/revista-de-educacion/numeros-revista-educacion/numeros-anteriores/2018/381/381-7.html",
+            "note": "Fixed effects address time-invariant school differences. The results are associations. Identify the additional commissioned claims before treating them as impact findings."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Coaching a docentes y rendimiento académico: PTA en Colombia",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "Revista de Educación",
+            "doi": "10.4438/1988-592X-RE-2017-381-385",
+            "methodology": "descriptive",
+            "keyFinding": "School fixed-effects models associate an additional year of program exposure with better performance. The strongest patterns are in third-grade mathematics in the lowest socioeconomic stratum."
+          },
+          "evidenceUrl": "https://www.educacionfpydeportes.gob.es/revista-de-educacion/numeros-revista-educacion/numeros-anteriores/2018/381/381-7.html",
+          "note": "The abstract and DOI confirm the regression design and reported associations. The authors describe the result as correlational."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Todos a Aprender, Educación rinde cuentas",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://educacionrindecuentas.mineducacion.gov.co/pilar-1-educacion-de-calidad/todos-a-aprender/",
+          "note": "The ministry page provides historical program coverage and implementation monitoring."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Supporting Teacher Professional Development: Program Sustainability in Colombia (in Empowering Teachers to Build a Better World)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Supporting Teacher Professional Development: Program Sustainability in Colombia",
+            "journal": "Empowering Teachers to Build a Better World",
+            "doi": "10.1007/978-981-15-2137-9_3"
+          },
+          "evidenceUrl": "https://link.springer.com/chapter/10.1007/978-981-15-2137-9_3",
+          "note": "The Springer chapter documents implementation, stakeholder support and sustainability."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The 2018 publication estimates adjusted associations. The case study studies implementation and sustainability. Evidence for the current PTA/FI 3.0 model must be tied to that version. Status source: https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%202268%20DEL%2029%20DE%20DICIEMBRE%20DE%202023.pdf"
+      }
+    },
+    {
+      "id": "colombia-tutoring",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "nameLocal",
+            "current": "Programa de Tutores de Lectura",
+            "correct": "Aprendamos Todos a Leer, tutorías de remediación en Manizales",
+            "evidenceUrl": "https://centrodeinformacion.manizales.gov.co/aprendamos-todos-a-leer-alfabetizacion-desde-los-primeros-anos/",
+            "note": "This is the locally implemented and evaluated program identified in the sources. Treat it as a proposed replacement for the underspecified catalog entity."
+          },
+          {
+            "field": "yearStart",
+            "current": 2010,
+            "correct": 2014,
+            "evidenceUrl": "https://fundacionluker.org.co/proyecto/proyectos-de-educacion/",
+            "note": "Fundación Luker dates the broader local program to 2014. The evaluated tutoring cohorts were run from 2015 to 2017."
+          },
+          {
+            "field": "summaryLong",
+            "current": "This structured tutoring program provides intensive one-on-one literacy instruction to first and second-grade students struggling with reading. Trained tutors work with students for 30 minutes daily, following a structured curriculum. The program has been rigorously evaluated through multiple RCTs and has shown persistent positive effects on both literacy and math outcomes, even years after the intervention ended.",
+            "correct": "In Manizales, the city and Fundación Luker run Aprendamos Todos a Leer. The evaluated remedial component provided structured small-group literacy instruction during school hours to struggling third-graders.",
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The study identifies the grade, group size and setting. Current program materials cover additional grades."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Reading achievement",
+              "effect": "+0.27 SD (persistent)",
+              "source": "Banerjee et al. 2007"
+            },
+            "correct": {
+              "metric": "Reading achievement",
+              "effect": "Positive impacts on literacy scores persisted in follow-up of the evaluated Manizales cohorts",
+              "source": "Álvarez Marinelli, Berlinski and Busso 2019"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The Banerjee citation is an India evaluation. Use the Colombian trial and its cohort-specific estimates."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Math achievement",
+              "effect": "Positive spillover effects",
+              "source": "Borman et al. 2020"
+            },
+            "correct": {
+              "metric": "Mathematics achievement",
+              "effect": "Positive spillovers on some mathematics outcomes",
+              "source": "Álvarez Marinelli, Berlinski and Busso 2019"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The verified result is from the Manizales experiments."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Grade repetition",
+              "effect": "Reduced likelihood",
+              "source": "Borman et al. 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The source attached to the grade repetition claim could not be identified. The verified study’s headline results concern literacy and mathematics."
+          },
+          {
+            "field": "impactSummary",
+            "current": "RCT evidence shows significant and persistent effects on literacy and numeracy. Effects on reading persist at 0.27 standard deviations one year after the intervention. Notably, the program also improved math achievement despite not directly targeting it.",
+            "correct": "In Manizales, successive randomized cohorts showed persistent literacy gains and some mathematics spillovers. The program and materials were refined between cohorts.",
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "Use the actual study and label variation by cohort."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Literacy Tutoring Programs: Replication and Persistence of Effects",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+          "note": "Exact title, Borman author, Colombia, literacy intervention and persistence searches did not find the cited paper. The distinct Manizales study by Horacio Álvarez Marinelli, Samuel Berlinski and Matías Busso (2019), doi:10.18235/0002075, reports persistent literacy effects and some math spillovers in randomized cohorts."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Tutoring Policy Insights",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.povertyactionlab.org/policy-insight/tailoring-instruction-students-learning-levels-increase-learning",
+          "note": "The exact title and year did not match a J-PAL item. Its Tailoring instruction to students’ learning levels to increase learning policy insight is a broader evidence review and describes the India study separately."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The program described in the catalog could not be identified as written. Multiple randomized cohorts support a high rating if the entry is anchored to the Manizales remedial component of Aprendamos Todos a Leer and the correct study is added. Status source: https://centrodeinformacion.manizales.gov.co/aprendamos-todos-a-leer-alfabetizacion-desde-los-primeros-anos/"
+      }
+    },
+    {
+      "id": "costa-rica-avancemos",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "School permanence (avoided dropout)",
+              "effect": "Between 10 and 16 percent of beneficiary students who did not leave high school stayed only because of Avancemos, per quasi-experimental estimates",
+              "source": "Meza-Cordero and Gulemetova 2023"
+            },
+            "correct": {
+              "metric": "School permanence and reinsertion",
+              "effect": "The first-year evaluation found less dropout and more reinsertion among secondary students",
+              "source": "Mata and Hernández 2015"
+            },
+            "evidenceUrl": "https://revistas.ucr.ac.cr/index.php/reconomicas/article/view/6210",
+            "note": "Attribute the original permanence estimate to its first-year study and specify the comparison and denominator if keeping a number."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Quasi-experimental evaluations using propensity score matching and difference-in-differences designs have found that Avancemos reduced dropout and promoted reinsertion, with estimates that 10 to 16 percent of beneficiary students who stayed in school did so because of the program, and analyses of national household survey data finding higher attendance and educational attainment along with a lower probability of adolescent work. There is no experimental evidence, and estimates vary across methods and periods.",
+            "correct": "An early study finds reduced dropout and increased reinsertion. A later propensity-score analysis finds greater attendance and attainment and lower labor participation among adolescents.",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1002/pop4.359",
+            "note": "Cite both sources and distinguish their outcomes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Re-evaluating the behavioral change from conditional cash transfers: Evidence from the Avancemos National Program in Costa Rica",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "Poverty & Public Policy",
+            "methodology": "propensity-score",
+            "keyFinding": "Matched household survey data show higher attendance and school completion and lower adolescent labor participation among beneficiaries."
+          },
+          "evidenceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1002/pop4.359",
+          "note": "The paper estimates impacts of Avancemos using propensity-score matching in household survey data. It reports attendance, school completion and labor participation. The separate first-year study provides the avoided-dropout estimate."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Avancemos: descripción del beneficio",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.imas.go.cr/es/beneficios/avancemos-0",
+          "note": "The official benefit page explains eligibility, educational participation and coordination under Law 9617. It is a continuously maintained page with no publication date visible."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Gobierno de la República beneficiará a 274.000 estudiantes del programa Avancemos",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.mtss.go.cr/prensa/comunicados/2023/enero/cp_24_01_2023_imas.html",
+          "note": "Contemporaneous government release supports the 2023 program target and payments. The figure is planned beneficiaries."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Multiple independent nonrandomized evaluations find improved schooling outcomes. The first-year study and the later household-survey analysis estimate different outcomes on different samples. Status source: https://www.imas.go.cr/es/comunicado/avancemos-logra-cobertura-del-100-para-estudiantes-de-primaria-en-pobreza-extrema"
+      }
+    },
+    {
+      "id": "costa-rica-preschool-sms-covid",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Supporting early childhood development remotely: Experimental evidence from SMS messages",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387823001578",
+          "note": "The journal article reports random assignment and the stated cognitive-skills result after the 15-week campaign. The parent-activity mechanism is suggestive. The study estimates short-run effects on preschool children."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Supporting Early Childhood Development Remotely: Experimental Evidence from SMS Messages",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juan Manuel Hernández-Agramonte, Olga Namen, Emma Näslund-Hadley and Maria Loreto Biehl",
+            "year": 2024,
+            "journal": "Journal of Development Economics",
+            "doi": "10.1016/j.jdeveco.2023.103201"
+          },
+          "evidenceUrl": "https://poverty-action.org/sites/default/files/2023-11/1-s2.0-S0304387823001578-main.pdf",
+          "note": "The IPA link hosts a copy of the same journal article. Its cover gives the four authors, January 2024 issue and 2023 online availability."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One randomized field experiment supports moderate. The SMS and parent network arms and the paper versions belong to the same experiment. The 2020 intervention dates support pilot status. Status source: https://poverty-action.org/sites/default/files/2023-11/1-s2.0-S0304387823001578-main.pdf#page=3"
+      }
+    },
+    {
+      "id": "costa-rica-results-education",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Approved in December 2024, this World Bank-funded project aims to transform Costa Rica's education system, which has faced challenges including declining PISA scores and learning losses from COVID-19. The project benefits one million students (51% girls) in preschool through secondary education, focusing on foundational learning, digital competencies, and employability skills. Costa Rica's education system, while historically strong, now faces quality challenges as economic demands change.",
+            "correct": "The World Bank approved Costa Rica Results in Education in December 2024. The project is designed to reach students from preschool through secondary school and improve foundational learning, digital competencies and employability skills.",
+            "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2024/12/04/banco-mundial-transforma-educacion-costa-rica-reduce-brecha-digital",
+            "note": "The announcement gives intended coverage. The 2026 central bank discussion concerns the ratification bill for the financing. https://www.bccr.fi.cr/content/dam/bccr/bccr-espanol/sobre-bccr/gobierno-corporativo/acuerdos-de-junta-directiva/2026/bccr-6340-2026-art7.pdf"
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": null,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099040526051099904/pdf/P181174-5d533dbd-48cc-4a59-951d-6f68342fad62.pdf#page=10",
+            "note": "The financing status is signed with zero disbursed and the loan table records it as not effective. Legislative tracker 25384 lists the ratification bill in committee. The catalog lacks an implementation status for approved projects awaiting effectiveness. https://delfino.cr/asamblea/proyecto/25384"
+          },
+          {
+            "field": "impactSummary",
+            "current": "Project approved December 2024. No evaluation evidence yet. Costa Rica eliminated standardized national exams in 2018, creating data gaps on student achievement. New assessment tools being developed. Significant research opportunity for PhD students.",
+            "correct": "No impact evaluation was located. The project targets foundational learning and digital skills. The Ministry of Public Education currently administers standardized national assessments.",
+            "evidenceUrl": "https://dgec.mep.go.cr/pruebas-nacionales-estandarizadas/",
+            "note": "Distinguish replacement of the former Bachillerato exams with FARO from the operation of later national assessments."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "World Bank Approves Funding to Transform Education in Costa Rica",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "World Bank Approves Funding to Transform Education in Costa Rica and Bridge the Digital Divide"
+          },
+          "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2024/12/04/banco-mundial-transforma-educacion-costa-rica-reduce-brecha-digital",
+          "note": "The release exists and supports the approval, aims and intended coverage. Its full title includes the digital divide and its text dates board approval to December 6, 2024."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "World Bank approval is confirmed for 2024. The finance dashboard shows a signed loan and no disbursement. The status report loan table lists it as not effective. No impact evaluation was located. Status source: https://financesone.worldbank.org/countries/costa%20rica"
+      }
+    },
+    {
+      "id": "cuba-education-system",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "1961 literacy campaign",
+              "effect": "Illiteracy reduced from 23% to 3.9% in one year",
+              "source": "UNESCO"
+            },
+            "correct": {
+              "metric": "1961 literacy campaign",
+              "effect": "The UNESCO mission reported a post-campaign illiteracy estimate of 3.9%. The approximately 23% comparison comes from the 1953 census.",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=24",
+            "note": "The stated values refer to different years and enumeration methods. Identify the mission report as a reference."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Regional assessment ranking",
+              "effect": "First in LAC for math and science at all grade levels",
+              "source": "UNESCO LLECE"
+            },
+            "correct": {
+              "metric": "Regional assessments",
+              "effect": "Cuba performed above the regional mean in several areas tested in ERCE 2019, including third-grade mathematics and sixth-grade science",
+              "source": "UNESCO LLECE, ERCE 2019"
+            },
+            "evidenceUrl": "https://www.unesco.org/es/resultados-logros-aprendizaje-erce2019",
+            "note": "The ranking varies by assessment round, grade and subject."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Cuba achieved exceptional results in regional assessments (first in LAC for math/science at all grade levels) and met all UNESCO EFA goals. The 1961 literacy campaign reduced illiteracy from 23% to 3.9% in one year. However, recent data shows declining higher education enrollment (89,560 degrees in 2012-13 vs. 23,478 in 2016-17) and teacher shortages as economic incentives favor tourism sector.",
+            "correct": "Historical reports document the nationalization of education and literacy campaign. Regional assessments describe performance in the grades and subjects tested.",
+            "evidenceUrl": "https://www.unesco.org/es/resultados-logros-aprendizaje-erce2019",
+            "note": "Use dated primary evidence for each comparison. The reported degree counts are separate from higher-education enrollment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Cuban Education System: Lessons and Dilemmas",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Lavinia Gasperini",
+            "journal": "World Bank, Education Reform and Management Publication Series, Country Studies",
+            "url": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf",
+          "note": "Lavinia Gasperini authored this July 2000 World Bank country study. It describes access, Cuban education and its long-run economic and governance challenges."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Cuban Education System: Lessons and Dilemmas",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf",
+          "note": "The World Bank archive confirms the author, year and title. This is the same document as the evaluation slot."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The World Bank case study and regional tests describe achievement and the system. They provide no impact design. The current school year confirms ongoing operation, and the nationalization law supports the 1961 start convention. Status source: https://www.granma.cu/cuba/2026-08-27/educacion-cubana-prepara-un-curso-escolar-con-mayor-presencialidad-y-respuestas-diferenciadas-27-08-2026-15-08-37"
+      }
+    },
+    {
+      "id": "cuba-literacy-campaign",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "National illiteracy rate",
+              "effect": "Fell from about 23 percent (1953 census) to 3.9 percent by December 1961",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "correct": {
+              "metric": "Reported national illiteracy",
+              "effect": "About 23% in the 1953 census and 3.9% in the campaign’s December 1961 administrative reporting",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=24",
+            "note": "The 1953 census figure comes from an earlier census of the population aged 10 or older. The campaign’s 1961 estimate uses the entire estimated Cuban population, including young children, and appears in the mission report table. See also https://files.eric.ed.gov/fulltext/ED051486.pdf#page=39."
+          },
+          {
+            "field": "impactSummary",
+            "current": "No counterfactual evaluation exists; evidence is historical and descriptive. The headline outcome, a drop in measured illiteracy from roughly 23 percent to 3.9 percent in one year, was reviewed by a UNESCO mission in 1964 that endorsed the campaign's methods and results, while historians note the literacy standard achieved was basic, around a first-grade level, and that the campaign also served political mobilization goals.",
+            "correct": "The 1964 UNESCO mission describes the 1961 campaign’s implementation and reproduces the reported end-of-campaign literacy figures. Its published account includes the instructional methods and post-literacy follow-up.",
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+            "note": "Replace the claim of a one-year drop from the 1953 census baseline."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: Report of a UNESCO Mission",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Anna Lorenzetto and Karel Neys",
+            "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: UNESCO Report",
+            "url": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+            "keyFinding": "The UNESCO mission documented the literacy campaign’s organization and reported the Cuban authorities’ December 1961 illiteracy estimate of 3.9%."
+          },
+          "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+          "note": "The mission visited in February and March 1964 and published a historical report. It presents the result reported by the Cuban campaign and discusses enumeration and the literacy assessment."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Anna Lorenzetto and Karel Neys",
+            "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: UNESCO Report",
+            "url": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf"
+          },
+          "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+          "note": "The digitized volume and library records establish the full title and authors. It is the same work as the evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The UNESCO mission account is historical and descriptive. It documents the 1961 campaign and presents administrative totals from the campaign. Status source: https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=37"
+      }
+    },
+    {
+      "id": "dominican-republic-progresando",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2021,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "Decree 377-21 established Supérate, transferred the budget and repealed PROSOLI’s organizing decree."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "The 2012 PROSOLI program name and governing decree ended in 2021. Supérate succeeds it."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "Apply the status to the named PROSOLI program."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Reached 900,000+ households",
+              "source": "PROSOLI 2020"
+            },
+            "correct": {
+              "metric": "Comer es Primero coverage",
+              "effect": "PROSOLI’s 2020 report records more than 860,000 families receiving this specific transfer",
+              "source": "PROSOLI, Memoria institucional 2020"
+            },
+            "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+            "note": "The report counts several benefits with different denominators. Identify which benefit the number covers."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Poverty reduction",
+              "effect": "Contributed to declining poverty rates",
+              "source": "World Bank 2018"
+            },
+            "correct": null,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100423173035920/pdf/P14721305134d90fa0ab930ed93c86de7e3.pdf",
+            "note": "The completion report documents targeting and program delivery. No poverty reduction effect was identified in the cited 2018 study."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "School attendance",
+              "effect": "Required for transfer receipt",
+              "source": "PROSOLI 2020"
+            },
+            "correct": {
+              "metric": "School attendance requirement",
+              "effect": "The education transfers tied receipt to enrollment or attendance requirements",
+              "source": "PROSOLI, Memoria institucional 2020"
+            },
+            "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+            "note": "This is a design feature and applies to the education transfers."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The program has expanded coverage significantly and linked cash transfers with support services. Evidence on educational impacts is emerging, with the school attendance conditionality expected to affect enrollment and retention.",
+            "correct": "Administrative sources document coverage, targeting and conditional transfers. Supérate replaced PROSOLI in 2021.",
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "A study of observed educational outcomes is needed to support an education impact claim."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Dominican Republic Social Protection Assessment",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100423173035920/pdf/P14721305134d90fa0ab930ed93c86de7e3.pdf",
+          "note": "World Bank Documents & Reports and year/title variants yielded a 2018 implementation status report, policy notes and a later project completion report. No standalone 2018 Dominican Republic Social Protection Assessment matching the citation was found."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Memoria Institucional 2020",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Memoria institucional año 2020: Programa Progresando con Solidaridad",
+            "url": "https://transparencia.superate.gob.do/document/Download?id=7440"
+          },
+          "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+          "note": "Official transparency archive has the precise report and corroborates benefit coverage and design. The automated candidate is an unrelated Costa Rican report."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The verified sources provide coverage and targeting indicators and a successor decree. The catalog has no identified quasi-experimental evidence for PROSOLI’s educational effects. Status source: https://www.superate.gob.do/nosotros/marco-legal/"
+      }
+    },
+    {
+      "id": "dr-jornada-escolar-extendida",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Teenage fertility",
+              "effect": "Higher municipal exposure to JEE reduced the likelihood of early pregnancy among adolescent girls",
+              "source": "Garganta and Pinto 2022"
+            },
+            "correct": {
+              "metric": "Teenage fertility",
+              "effect": "Higher municipal JEE exposure was associated with fewer teenage pregnancies in the rollout analysis",
+              "source": "Garganta, Pinto and Zentner 2022"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic",
+            "note": "Add the third author printed on the cover of the technical note."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Secondary test scores",
+              "effect": "Low and unstable average impacts on national test scores during 2010-2019, but a narrowing of learning gender gaps, favoring girls in low-stakes tests and boys in high-stakes exams",
+              "source": "Garganta, Pinto and Zentner 2024"
+            },
+            "correct": {
+              "metric": "Secondary test scores",
+              "effect": "Small and unstable average effects, with relative gains for girls on low-stakes tests and for boys on high-stakes exams",
+              "source": "Garganta, Pinto and Zentner 2024"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "note": "The paper describes changes in gender gaps by test type. A general claim of narrowing requires baseline gaps and comparisons."
+          },
+          {
+            "field": "impactSummary",
+            "current": "IDB quasi-experimental studies exploiting the staggered rollout find that greater exposure to JEE reduced teenage pregnancy, while average effects on secondary test scores are small and unstable, with relevant changes in learning gender gaps. Descriptive national studies report improvements in school climate, family time organization, and nutrition. Effects on overall learning remain modest relative to the program's cost.",
+            "correct": "The rollout studies estimate lower teenage pregnancy with greater municipal exposure and small, unstable average secondary test-score effects, with different gender patterns by assessment stakes.",
+            "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "note": "The learning paper does not estimate a return relative to program costs. Support claims about nutrition, climate and schedules with separately identified descriptive studies."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Extended School Day and Teenage Fertility in Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Santiago Garganta, María Florencia Pinto and Joaquín Zentner",
+            "journal": "Inter-American Development Bank Technical Note 2559",
+            "doi": "10.18235/0004496",
+            "url": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic",
+          "note": "The publisher and PDF cover confirm three authors and publication as a technical note. The rollout design and finding on municipal exposure are supported."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+          "note": "The paper uses an event study and confirms small, unstable average estimates and differing relative scores by gender and test stakes."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Teacher Policy in the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "PREAL",
+            "url": "https://prealblog.wordpress.com/2015/05/05/teacher-policy-in-the-dominican-republic/"
+          },
+          "evidenceUrl": "https://prealblog.wordpress.com/2015/05/05/teacher-policy-in-the-dominican-republic/",
+          "note": "The PREAL archive carries the same intervention context and credits the Inter-American Dialogue-led work. The post discusses teacher policy and the expanded-day context."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.18235/0013303"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+          "note": "The IDB page confirms the work. This duplicates the second evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Two credible rollout studies support moderate evidence. Their estimands cover different outcomes. The 2025–2026 schedule and 2026–2027 calendar document ongoing national operation. Status source: https://minerd.gob.do/media/3b4efd0d7d868b183b5899cc2a73a93c3a9d3ac4calendario-escolar-25-26-web-2pdf.pdf#page=12"
+      }
+    },
+    {
+      "id": "dr-republica-digital",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2021,
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "Article 8 repeals the founding decree and eliminates República Digital."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "The framework that housed República Digital Educación was eliminated."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "The new cabinet took over its functions in 2021. The ministry’s education strategy now operates under Agenda Digital 2030. https://www.minerd.gob.do/comunicaciones/noticias/luis-miguel-de-camps-impulsa-estrategia-nacional-de-educacion-digital-para-modernizar-el-sistema-educativo"
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Virtual platform access (COVID)",
+              "effect": "Only 35% of students had access (2021)",
+              "source": "MINERD 2021"
+            },
+            "correct": {
+              "metric": "Barriers to accessing digital learning",
+              "effect": "A qualitative case study describes barriers faced by vulnerable groups during emergency remote learning",
+              "source": "Katia Diaz 2021"
+            },
+            "evidenceUrl": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153",
+            "note": "No identified MINERD 2021 source establishes the claimed national student-access percentage. Ministry data on platform visits count a different thing."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Limited rigorous evaluation available. COVID-19 revealed significant regional disparities in digital access despite program. World Bank technical support helped develop learning assessment systems. Research opportunity exists to evaluate digital inclusion effects, particularly given revealed inequalities during pandemic remote learning.",
+            "correct": "Qualitative evidence describes uneven access during remote learning. The República Digital framework ended in 2021 and a successor national digital agenda is in operation.",
+            "evidenceUrl": "https://www.minerd.gob.do/comunicaciones/noticias/luis-miguel-de-camps-impulsa-estrategia-nacional-de-educacion-digital-para-modernizar-el-sistema-educativo",
+            "note": "The World Bank assessment article concerns a separate education reform."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "How to Reform Learning Assessment Systems: Lessons from the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "María José Ramírez, Juan D. Barón, Ancell Scheker and Monica Yanez Pagans",
+            "year": 2022,
+            "title": "How to reform learning assessment systems? Lessons from the Dominican Republic",
+            "url": "https://blogs.worldbank.org/en/latinamerica/how-reform-learning-assessment-systems-lessons-dominican-republic"
+          },
+          "evidenceUrl": "https://blogs.worldbank.org/en/latinamerica/how-reform-learning-assessment-systems-lessons-dominican-republic",
+          "note": "The blog post was published in 2022 and credits four authors. It supports the separate learning-assessment reform context."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "COVID-19 Digital Learning Strategies in the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Katia Diaz",
+            "year": 2021,
+            "title": "COVID-19 and Digital Learning in the Dominican Republic: Implications for Marginalized Communities",
+            "journal": "Current Issues in Comparative Education",
+            "doi": "10.52214/cice.v23i2.8560",
+            "url": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153"
+          },
+          "evidenceUrl": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153",
+          "note": "The Columbia journal’s original issue identifies Katia Diaz and 2021 publication. The article is a qualitative case study of marginalized communities."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The verified case study uses policy analysis and interviews. It supports limited descriptive evidence on access barriers. The 2026 ministry strategy is part of the successor Agenda Digital 2030. Status source: https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10"
+      }
+    },
+    {
+      "id": "dr-teacher-wages",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Teacher wages",
+              "effect": "+31% real increase (2012-2016)",
+              "source": "World Bank 2018"
+            },
+            "correct": {
+              "metric": "Real teacher wages",
+              "effect": "Rose by 31% from 2012 to 2016 in the wage comparison reported by the World Bank’s later case study",
+              "source": "World Bank, Strengthening the Teaching Profession through Initial Teacher Education Reforms, 2025"
+            },
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf#page=4",
+            "note": "The case study cites Saavedra and Barón for this figure. The period starts two years before the 2014 standards."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Entry standards",
+              "effect": "Raised certification requirements",
+              "source": "MINERD 2018"
+            },
+            "correct": {
+              "metric": "Teacher entry standards",
+              "effect": "National professional standards and the competitive process govern teacher certification and entry",
+              "source": "MINERD, Plan de Educación Horizonte 2034"
+            },
+            "evidenceUrl": "https://ministeriodeeducacion.gob.do/media/banners/cd802da8011b0478894bc91cc5b9e4d534dd97f7plan-de-educacion-horizonte-2034pdf.pdf#page=102",
+            "note": "Distinguish the professional standards, entry exams and preservice accreditation requirements."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teacher applications",
+              "effect": "Increased interest in teaching profession",
+              "source": "INAFOCAM 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://ministeriodeeducacion.gob.do/media/banners/cd802da8011b0478894bc91cc5b9e4d534dd97f7plan-de-educacion-horizonte-2034pdf.pdf#page=102",
+            "note": "The official plan reports training participation and recruitment activity. An application series and comparison are needed to establish increased interest or attribute it to wages."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The reforms significantly improved teacher compensation and raised entry standards. Early evidence suggests improved teacher quality indicators and increased attractiveness of the profession. Long-term effects on student learning are being monitored.",
+            "correct": "The Dominican Republic adopted professional standards and changed teacher preparation and recruitment. Real salaries rose over the documented period. The available case study describes these changes and their implementation.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf",
+            "note": "Remove the unsupported claims about teacher quality and the causal effect of wages on recruitment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Dominican Republic Education Sector Review",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf",
+          "note": "Exact title, year, topic and World Bank Documents & Reports searches did not find a matching 2018 sector review. Saavedra and Barón’s 2018 World Bank blog and the 2025 World Bank case study document related policies. The 2025 case study reports the wage change."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Pacto Nacional para la Reforma Educativa - Informe de Avances",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Ministerio de Economía, Planificación y Desarrollo",
+            "title": "Informe sobre la puesta en marcha de los compromisos asumidos en el Pacto Nacional para la Reforma Educativa: Primer semestre 2018",
+            "url": "https://www.ces.gob.do/ArchivosPortalCES/MEPYD-INFORME20181erSemestrePactoEducativo29-11-2018.pdf"
+          },
+          "evidenceUrl": "https://www.ces.gob.do/ArchivosPortalCES/MEPYD-INFORME20181erSemestrePactoEducativo29-11-2018.pdf",
+          "note": "The official 2018 monitoring report was issued by MEPyD, as the cover and CES listing show. It reports progress on the pact and descriptive teacher indicators."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The wage changes and standards are documented descriptively. The identified sources provide no causal estimate of the reform’s effects on teacher quality or student learning. MINERD confirms ongoing teacher evaluation and incentive payments. Status source: https://www.minerd.gob.do/comunicaciones/noticias/ministerio-de-educacion-avanza-en-acciones-de-la-evaluacion-del-desempeno-docente-y-anuncia-proximos-pasos-en-beneficio-del-magisterio"
+      }
+    }
+  ]
+}

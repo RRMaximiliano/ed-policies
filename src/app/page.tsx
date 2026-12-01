@@ -23,11 +23,13 @@ import {
   Policy,
   PolicySortState,
 } from '@/types/policy';
-import policiesData from '@/data/policies.json';
-import { FileSearch, RotateCcw } from 'lucide-react';
+import { allPolicies } from '@/data/catalog';
+import { studyCount } from '@/lib/format';
 
-const allPolicies = policiesData as Policy[];
 const compareLimit = 4;
+// Rows the table and cards views mount at a time. At 1,500 entries mounting
+// every row costs about a second of main thread on a mid-range phone.
+const pageSize = 100;
 
 const evidenceRank: Record<EvidenceQuality, number> = {
   high: 5,
@@ -35,6 +37,7 @@ const evidenceRank: Record<EvidenceQuality, number> = {
   emerging: 3,
   low: 2,
   none: 1,
+  'not-reviewed': 0,
 };
 
 function PolicyBrowser() {
@@ -49,8 +52,6 @@ function PolicyBrowser() {
   const { policies, totalCount, stats } = usePolicies(allPolicies, filters);
   const filterOptions = useFilterOptions(allPolicies);
 
-  useUrlSync({ sort, setSort, sortTouched, setSortTouched });
-
   const effectiveSort: PolicySortState = useMemo(() => {
     if (sortTouched) {
       return sort;
@@ -62,6 +63,14 @@ function PolicyBrowser() {
   const sortedPolicies = useMemo(
     () => sortPolicies(policies, effectiveSort),
     [policies, effectiveSort]
+  );
+
+  // The page limit resets whenever filters, search or sort produce a new list.
+  const [paging, setPaging] = useState({ list: sortedPolicies, limit: pageSize });
+  const limit = paging.list === sortedPolicies ? paging.limit : pageSize;
+  const visiblePolicies = useMemo(
+    () => sortedPolicies.slice(0, limit),
+    [sortedPolicies, limit]
   );
 
   const selectedComparePolicies = useMemo(
@@ -106,28 +115,44 @@ function PolicyBrowser() {
 
   return (
     <>
+      {/* useSearchParams has no value at build time, so only this null child
+          waits for the browser; the hero, filters and first rows prerender. */}
+      <Suspense fallback={null}>
+        <UrlSync
+          sort={sort}
+          setSort={setSort}
+          sortTouched={sortTouched}
+          setSortTouched={setSortTouched}
+        />
+      </Suspense>
+
       <Hero
         totalPolicies={totalCount}
+        countryCounts={filterOptions.countryCounts}
         countryCount={stats.countryCount}
         activeCount={stats.activeCount}
         evaluatedCount={stats.evaluatedCount}
       />
 
-      <div className="shell-wide py-6 md:py-8">
+      <div className="shell-wide">
         <FilterToolbar
           countryCounts={filterOptions.countryCounts}
           typeCounts={filterOptions.typeCounts}
           populationCounts={filterOptions.populationCounts}
           evidenceCounts={filterOptions.evidenceCounts}
+          instrumentCounts={filterOptions.instrumentCounts}
         />
 
-        <section className="border border-[#e4e4e7] bg-white">
-          <div className="flex flex-col gap-3 border-b border-[#e4e4e7] px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-[#52525b]">
-              Showing <span className="font-medium text-[#18181b]">{sortedPolicies.length}</span>{' '}
-              of <span className="font-medium text-[#18181b]">{totalCount}</span> policies
+        <section aria-labelledby="results-heading" className="mt-10">
+          <h2 id="results-heading" className="sr-only">
+            Policies
+          </h2>
+          <div className="flex flex-col gap-3 border-b border-foreground pb-3 sm:flex-row sm:items-center sm:justify-between">
+            <p className="meta text-muted-foreground" aria-live="polite">
+              Showing <span className="text-foreground">{sortedPolicies.length}</span> of{' '}
+              <span className="text-foreground">{totalCount}</span>
             </p>
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
               <ViewSwitcher view={view} onViewChange={setView} />
               {view !== 'timeline' && (
                 <SortSelect sort={effectiveSort} onSortChange={handleSortChange} />
@@ -139,7 +164,7 @@ function PolicyBrowser() {
             <NoResults onClearFilters={handleClearFilters} />
           ) : view === 'table' ? (
             <PolicyResultsTable
-              policies={sortedPolicies}
+              policies={visiblePolicies}
               onPolicyClick={handlePolicyClick}
               sort={effectiveSort}
               onSortChange={handleSortChange}
@@ -148,9 +173,25 @@ function PolicyBrowser() {
               onToggleCompare={handleToggleCompare}
             />
           ) : view === 'cards' ? (
-            <PolicyCardsView policies={sortedPolicies} onPolicyClick={handlePolicyClick} />
+            <PolicyCardsView policies={visiblePolicies} onPolicyClick={handlePolicyClick} />
           ) : (
             <PolicyTimelineView policies={sortedPolicies} onPolicyClick={handlePolicyClick} />
+          )}
+
+          {view !== 'timeline' && visiblePolicies.length < sortedPolicies.length && (
+            <div className="meta flex flex-wrap items-baseline gap-x-6 gap-y-2 pt-6 text-muted-foreground">
+              <span>
+                <span className="text-foreground">{visiblePolicies.length}</span> of{' '}
+                <span className="text-foreground">{sortedPolicies.length}</span> shown
+              </span>
+              <button
+                type="button"
+                onClick={() => setPaging({ list: sortedPolicies, limit: limit + pageSize })}
+                className="text-accent underline-offset-4 hover:underline"
+              >
+                Show {Math.min(pageSize, sortedPolicies.length - visiblePolicies.length)} more
+              </button>
+            </div>
           )}
         </section>
 
@@ -178,23 +219,23 @@ function PolicyBrowser() {
   );
 }
 
+function UrlSync(props: Parameters<typeof useUrlSync>[0]) {
+  useUrlSync(props);
+  return null;
+}
+
 function NoResults({ onClearFilters }: { onClearFilters: () => void }) {
   return (
-    <div className="flex flex-col items-center justify-center px-4 py-20 text-center">
-      <div className="mb-6 flex h-16 w-16 items-center justify-center border border-[#e4e4e7] bg-[#fafafa]">
-        <FileSearch className="h-7 w-7 text-[#52525b]" />
-      </div>
-      <h3 className="mb-2 font-display text-xl text-[#18181b]">No policies found</h3>
-      <p className="mb-6 max-w-md text-[#52525b]">
-        No policies match your current query. Adjust the filters or clear everything to start
-        over.
+    <div className="py-16">
+      <p className="font-display text-[1.75rem] text-foreground">No matching policies</p>
+      <p className="mt-2 max-w-[60ch] text-muted-foreground">
+        Remove a filter or clear them all.
       </p>
       <button
         type="button"
         onClick={onClearFilters}
-        className="inline-flex items-center gap-2 border border-[#18181b] px-4 py-2 text-sm font-medium text-[#18181b] transition-colors hover:bg-[#18181b] hover:text-white"
+        className="mt-6 text-sm font-medium text-accent underline-offset-4 hover:underline"
       >
-        <RotateCcw className="h-4 w-4" />
         Clear all filters
       </button>
     </div>
@@ -216,42 +257,51 @@ function BrowseIndexes({
     .sort((a, b) => POLICY_TYPE_LABELS[a].localeCompare(POLICY_TYPE_LABELS[b]));
 
   return (
-    <div className="mt-10 grid gap-8 border-t border-[#e4e4e7] pt-6 lg:grid-cols-2">
-      <nav aria-label="Browse by topic">
-        <h2 className="mb-3 font-display text-lg text-[#18181b]">Browse by topic</h2>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          {types.map((type) => (
-            <li key={type}>
-              <Link
-                href={`/topics/${type}`}
-                className="text-[#52525b] hover:text-[#18181b] hover:underline"
-              >
-                {POLICY_TYPE_LABELS[type]}
-                <span className="ml-1 text-xs text-[#52525b]/70">({typeCounts.get(type)})</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      <nav aria-label="Browse by country">
-        <h2 className="mb-3 font-display text-lg text-[#18181b]">Browse by country</h2>
-        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
-          {countries.map((country) => (
-            <li key={country}>
-              <Link
-                href={`/countries/${country}`}
-                className="text-[#52525b] hover:text-[#18181b] hover:underline"
-              >
-                {COUNTRY_LABELS[country]}
-                <span className="ml-1 text-xs text-[#52525b]/70">
-                  ({countryCounts.get(country)})
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
+    <div className="mt-24 grid gap-12 lg:grid-cols-2">
+      <IndexList
+        title="Browse by topic"
+        items={types.map((type) => ({
+          href: `/topics/${type}`,
+          label: POLICY_TYPE_LABELS[type],
+          count: typeCounts.get(type) ?? 0,
+        }))}
+      />
+      <IndexList
+        title="Browse by country"
+        items={countries.map((country) => ({
+          href: `/countries/${country}`,
+          label: COUNTRY_LABELS[country],
+          count: countryCounts.get(country) ?? 0,
+        }))}
+      />
     </div>
+  );
+}
+
+function IndexList({
+  title,
+  items,
+}: {
+  title: string;
+  items: Array<{ href: string; label: string; count: number }>;
+}) {
+  return (
+    <nav aria-label={title}>
+      <h2 className="text-[1.75rem] text-foreground">{title}</h2>
+      <ul className="mt-4 border-t border-border sm:columns-2 sm:gap-x-8">
+        {items.map((item) => (
+          <li key={item.href} className="break-inside-avoid border-b border-border">
+            <Link
+              href={item.href}
+              className="group flex items-baseline justify-between gap-4 py-2.5 text-[0.9375rem] text-foreground transition-colors duration-150 ease-out hover:text-accent"
+            >
+              {item.label}
+              <span className="meta text-muted-foreground">{item.count}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   );
 }
 
@@ -273,7 +323,7 @@ function sortPolicies(policies: Policy[], sort: PolicySortState) {
       return evidenceTie;
     }
 
-    const studyTie = (b.evaluations?.length ?? 0) - (a.evaluations?.length ?? 0);
+    const studyTie = (studyCount(b) ?? -1) - (studyCount(a) ?? -1);
     if (studyTie !== 0) {
       return studyTie;
     }
@@ -293,7 +343,7 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
     case 'evidence':
       return evidenceRank[a.evidenceQuality] - evidenceRank[b.evidenceQuality];
     case 'studies':
-      return (a.evaluations?.length ?? 0) - (b.evaluations?.length ?? 0);
+      return (studyCount(a) ?? -1) - (studyCount(b) ?? -1);
     case 'relevance':
     default:
       return 0;
@@ -301,9 +351,5 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
 }
 
 export default function Home() {
-  return (
-    <Suspense fallback={<div className="flex items-center justify-center min-h-screen">Loading...</div>}>
-      <PolicyBrowser />
-    </Suspense>
-  );
+  return <PolicyBrowser />;
 }

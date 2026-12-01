@@ -6,15 +6,16 @@ import {
   POLICY_TYPE_LABELS,
   AFFECTED_POPULATION_LABELS,
   EVIDENCE_QUALITY_LABELS,
+  INSTRUMENT_TYPE_LABELS,
   Country,
   PolicyType,
   AffectedPopulation,
   EvidenceQuality,
+  InstrumentType,
 } from '@/types/policy';
 import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { Sheet, SheetContent, SheetTrigger, SheetTitle } from '@/components/ui/sheet';
-import { Filter, RotateCcw, ChevronDown } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import { useState } from 'react';
 
 interface FilterSidebarProps {
@@ -22,6 +23,7 @@ interface FilterSidebarProps {
   typeCounts?: Map<string, number>;
   populationCounts?: Map<string, number>;
   evidenceCounts?: Map<string, number>;
+  instrumentCounts?: Map<string, number>;
 }
 
 export function FilterSidebar({
@@ -29,17 +31,20 @@ export function FilterSidebar({
   typeCounts,
   populationCounts,
   evidenceCounts,
+  instrumentCounts,
 }: FilterSidebarProps) {
   const {
     countries,
     policyTypes,
     affectedPopulations,
     evidenceQuality,
+    instrumentTypes,
     activeOnly,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
     toggleEvidenceQuality,
+    toggleInstrumentType,
     setActiveOnly,
     clearFilters,
     hasActiveFilters,
@@ -51,22 +56,20 @@ export function FilterSidebar({
   return (
     <div className="w-full">
       {/* Header */}
-      <div className="flex items-center justify-between mb-6 pb-4 border-b border-[#e4e4e7]">
-        <div className="flex items-center gap-2">
-          <span className="font-display text-lg text-[#18181b]">Filters</span>
+      <div className="mb-6 flex items-baseline justify-between border-b border-border pb-4 pr-8">
+        <p className="font-display text-2xl text-foreground">
+          Filters
           {filterCount > 0 && (
-            <span className="text-xs bg-[#1e43c8] text-white px-2 py-0.5 rounded-full">
-              {filterCount}
-            </span>
+            <span className="meta ml-2 align-middle text-accent">{filterCount}</span>
           )}
-        </div>
+        </p>
         {hasActiveFilters() && (
           <button
+            type="button"
             onClick={clearFilters}
-            className="flex items-center gap-1.5 text-xs text-[#52525b] hover:text-[#1e43c8] transition-colors"
+            className="meta text-accent underline-offset-4 hover:underline"
           >
-            <RotateCcw className="h-3 w-3" />
-            Clear
+            Clear all
           </button>
         )}
       </div>
@@ -79,20 +82,19 @@ export function FilterSidebar({
               <Checkbox
                 id="active-only"
                 checked={activeOnly}
-                onCheckedChange={(checked) => setActiveOnly(checked as boolean)}
-                className="border-[#e4e4e7] data-[state=checked]:bg-[#18181b] data-[state=checked]:border-[#18181b]"
+                onCheckedChange={(checked) => setActiveOnly(checked === true)}
               />
               <label
                 htmlFor="active-only"
-                className="text-sm text-[#18181b] cursor-pointer select-none"
+                className="text-sm text-foreground cursor-pointer select-none"
               >
-                Active policies only
+                Active only
               </label>
             </div>
           </FilterSection>
 
           {/* Evidence Quality */}
-          <FilterSection title="Evidence Quality" defaultOpen>
+          <FilterSection title="Evidence quality" defaultOpen>
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
               <FilterCheckbox
                 key={quality}
@@ -106,7 +108,7 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Policy Types */}
-          <FilterSection title="Policy Type" defaultOpen>
+          <FilterSection title="Policy type" defaultOpen>
             {(Object.keys(POLICY_TYPE_LABELS) as PolicyType[]).map((type) => (
               <FilterCheckbox
                 key={type}
@@ -115,6 +117,20 @@ export function FilterSidebar({
                 checked={policyTypes.includes(type)}
                 count={typeCounts?.get(type)}
                 onChange={() => togglePolicyType(type)}
+              />
+            ))}
+          </FilterSection>
+
+          {/* Instrument types */}
+          <FilterSection title="Instrument">
+            {(Object.keys(INSTRUMENT_TYPE_LABELS) as InstrumentType[]).map((type) => (
+              <FilterCheckbox
+                key={type}
+                id={`instrument-${type}`}
+                label={INSTRUMENT_TYPE_LABELS[type]}
+                checked={instrumentTypes.includes(type)}
+                count={instrumentCounts?.get(type)}
+                onChange={() => toggleInstrumentType(type)}
               />
             ))}
           </FilterSection>
@@ -136,7 +152,7 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Affected Populations */}
-          <FilterSection title="Target Population">
+          <FilterSection title="Target population">
             {(Object.keys(AFFECTED_POPULATION_LABELS) as AffectedPopulation[]).map(
               (population) => (
                 <FilterCheckbox
@@ -168,16 +184,17 @@ function FilterSection({
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
   return (
-    <div className="border-b border-[#e4e4e7] pb-5">
+    <div className="border-b border-border pb-5">
       <button
+        type="button"
+        aria-expanded={isOpen}
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center justify-between w-full text-left mb-3 group"
+        className="mb-3 flex w-full items-center justify-between text-left"
       >
-        <h3 className="text-xs uppercase tracking-[0.15em] font-medium text-[#52525b]">
-          {title}
-        </h3>
+        <span className="meta text-muted-foreground">{title}</span>
         <ChevronDown
-          className={`h-4 w-4 text-[#52525b] transition-transform ${isOpen ? 'rotate-180' : ''}`}
+          className={`h-4 w-4 text-muted-foreground ${isOpen ? 'rotate-180' : ''}`}
+          aria-hidden
         />
       </button>
       {isOpen && <div className="space-y-2.5">{children}</div>}
@@ -201,52 +218,17 @@ function FilterCheckbox({
   return (
     <div className="flex items-center justify-between group">
       <div className="flex items-center space-x-3">
-        <Checkbox
-          id={id}
-          checked={checked}
-          onCheckedChange={onChange}
-          className="border-[#e4e4e7] data-[state=checked]:bg-[#18181b] data-[state=checked]:border-[#18181b]"
-        />
+        <Checkbox id={id} checked={checked} onCheckedChange={onChange} />
         <label
           htmlFor={id}
-          className="text-sm text-[#18181b] cursor-pointer select-none group-hover:text-[#1e43c8] transition-colors"
+          className="cursor-pointer select-none text-sm text-foreground transition-colors duration-150 ease-out group-hover:text-accent"
         >
           {label}
         </label>
       </div>
       {count !== undefined && count > 0 && (
-        <span className="text-xs text-[#52525b] tabular-nums">{count}</span>
+        <span className="meta text-muted-foreground">{count}</span>
       )}
     </div>
-  );
-}
-
-// Mobile filter sheet wrapper
-export function MobileFilterSheet({
-  ...props
-}: FilterSidebarProps & { children?: React.ReactNode }) {
-  const { getActiveFilterCount } = useFilterStore();
-  const filterCount = getActiveFilterCount();
-
-  return (
-    <Sheet>
-      <SheetTrigger asChild>
-        <button className="lg:hidden inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-[#18181b] border border-[#e4e4e7] bg-white hover:border-[#1e43c8] transition-colors">
-          <Filter className="h-4 w-4" />
-          Filters
-          {filterCount > 0 && (
-            <span className="bg-[#1e43c8] text-white px-2 py-0.5 rounded-full text-xs">
-              {filterCount}
-            </span>
-          )}
-        </button>
-      </SheetTrigger>
-      <SheetContent side="left" className="w-[320px] sm:w-[380px] bg-[#fafafa] border-r border-[#e4e4e7] p-0">
-        <SheetTitle className="sr-only">Filter Policies</SheetTitle>
-        <div className="p-6">
-          <FilterSidebar {...props} />
-        </div>
-      </SheetContent>
-    </Sheet>
   );
 }

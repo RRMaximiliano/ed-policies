@@ -10,6 +10,8 @@ const fuseOptions: IFuseOptions<Policy> = {
     { name: 'nameLocal', weight: 0.2 },
     { name: 'acronym', weight: 0.25 },
     { name: 'summaryShort', weight: 0.1 },
+    { name: 'jurisdiction', weight: 0.05 },
+    { name: 'instrument.reference', weight: 0.05 },
     { name: 'summaryLong', weight: 0.05 },
     { name: 'objectives', weight: 0.05 },
     { name: 'impactSummary', weight: 0.05 },

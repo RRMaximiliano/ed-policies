@@ -1,108 +1,109 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 
+const GITHUB_URL = 'https://github.com/RRMaximiliano/ed-policies';
+
+const SOURCES = [
+  { label: 'IADB Publications', href: 'https://publications.iadb.org/' },
+  { label: 'J-PAL Evaluations', href: 'https://www.povertyactionlab.org/' },
+  { label: 'World Bank Documents', href: 'https://documents.worldbank.org/' },
+  { label: 'VoxDev Research', href: 'https://voxdev.org/topic/education' },
+];
+
 export function Footer() {
   return (
-    <footer className="border-t border-[#e4e4e7] bg-[#18181b] text-white">
-      <div className="shell-wide py-12 md:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8">
-          {/* Brand column */}
-          <div className="md:col-span-5">
-            <div className="mb-6">
-              <div className="font-display text-xl font-bold tracking-tight">Ed Policies</div>
-              <div className="mt-0.5 text-sm text-white/60">
-                Latin America &amp; the Caribbean
-              </div>
-            </div>
-            <p className="text-sm text-white/70 leading-relaxed max-w-md">
-              A catalog of education policies implemented across Latin America and the
-              Caribbean, with evaluation evidence where research exists. Built for
-              researchers, policymakers, and students.
-            </p>
-          </div>
-
-          {/* Navigation */}
-          <div className="md:col-span-2">
-            <h3 className="text-xs uppercase tracking-[0.15em] text-white/50 mb-4">Navigation</h3>
-            <ul className="space-y-3">
-              <FooterLink href="/">Browse Policies</FooterLink>
-              <FooterLink href="/about">About & Methodology</FooterLink>
-              <FooterLink href="/contribute">Contribute</FooterLink>
-            </ul>
-          </div>
-
-          {/* Resources */}
-          <div className="md:col-span-3">
-            <h3 className="text-xs uppercase tracking-[0.15em] text-white/50 mb-4">Resources</h3>
-            <ul className="space-y-3">
-              <FooterExternalLink href="https://publications.iadb.org/">
-                IADB Publications
-              </FooterExternalLink>
-              <FooterExternalLink href="https://www.povertyactionlab.org/">
-                J-PAL Evaluations
-              </FooterExternalLink>
-              <FooterExternalLink href="https://documents.worldbank.org/">
-                World Bank Documents
-              </FooterExternalLink>
-              <FooterExternalLink href="https://voxdev.org/topic/education">
-                VoxDev Research
-              </FooterExternalLink>
-            </ul>
-          </div>
-
-          {/* CTA */}
-          <div className="md:col-span-2">
-            <h3 className="text-xs uppercase tracking-[0.15em] text-white/50 mb-4">Open Source</h3>
-            <a
-              href="https://github.com/RRMaximiliano/ed-policies"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 border border-white/30 text-sm hover:bg-white hover:text-[#18181b] transition-colors"
-            >
-              View on GitHub
-              <ArrowUpRight className="h-4 w-4" />
-            </a>
-          </div>
-        </div>
-
-        {/* Bottom bar */}
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/50">
-            Data compiled from peer-reviewed research and official government sources.
-          </p>
-          <p className="text-xs text-white/50">
-            Open source under the MIT license
+    <footer className="mt-24 border-t border-border">
+      <div className="shell-wide grid gap-10 py-12 md:grid-cols-12 md:gap-8">
+        <div className="md:col-span-6">
+          <Link href="/" className="font-display text-xl leading-none text-foreground">
+            Ed Policies
+          </Link>
+          <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">
+            A catalog of education policies implemented across Latin America and the Caribbean,
+            with evaluation evidence where research exists.
           </p>
         </div>
+
+        <FooterList title="Site" className="md:col-span-3">
+          <FooterLink href="/">Browse policies</FooterLink>
+          <FooterLink href="/about">About and methodology</FooterLink>
+          <FooterLink href="/contribute">Contribute</FooterLink>
+          <FooterLink href={GITHUB_URL} external>
+            GitHub
+          </FooterLink>
+        </FooterList>
+
+        <FooterList title="Sources" className="md:col-span-3">
+          {SOURCES.map((source) => (
+            <FooterLink key={source.href} href={source.href} external>
+              {source.label}
+            </FooterLink>
+          ))}
+        </FooterList>
+      </div>
+
+      <div className="shell-wide">
+        <p className="meta flex flex-wrap gap-x-3 gap-y-1 border-t border-border py-5 text-muted-foreground">
+          <span>MIT license</span>
+          <span aria-hidden>·</span>
+          <a
+            href={`${GITHUB_URL}/blob/main/src/data/policies.json`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors duration-150 ease-out hover:text-foreground"
+          >
+            Data: policies.json on GitHub
+          </a>
+        </p>
       </div>
     </footer>
   );
 }
 
-function FooterLink({ href, children }: { href: string; children: React.ReactNode }) {
+function FooterList({
+  title,
+  className,
+  children,
+}: {
+  title: string;
+  className?: string;
+  children: React.ReactNode;
+}) {
   return (
-    <li>
-      <Link
-        href={href}
-        className="text-sm text-white/70 hover:text-[#1e43c8] transition-colors"
-      >
-        {children}
-      </Link>
-    </li>
+    <div className={className}>
+      <h2 className="mb-3 font-mono text-xs tracking-normal text-muted-foreground">{title}</h2>
+      <ul className="space-y-2 text-sm">{children}</ul>
+    </div>
   );
 }
 
-function FooterExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
+function FooterLink({
+  href,
+  external = false,
+  children,
+}: {
+  href: string;
+  external?: boolean;
+  children: React.ReactNode;
+}) {
+  const className =
+    'inline-flex items-center gap-0.5 text-foreground transition-colors duration-150 ease-out hover:text-accent';
+
+  if (!external) {
+    return (
+      <li>
+        <Link href={href} className={className}>
+          {children}
+        </Link>
+      </li>
+    );
+  }
+
   return (
     <li>
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-sm text-white/70 hover:text-[#1e43c8] transition-colors inline-flex items-center gap-1"
-      >
+      <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
         {children}
-        <ArrowUpRight className="h-3 w-3 opacity-50" />
+        <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground" aria-hidden />
       </a>
     </li>
   );

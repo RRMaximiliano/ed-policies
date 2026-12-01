@@ -1,0 +1,1448 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "mexico-telesecundaria",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "For every 50 children, an additional telesecundaria led about 10 students to enroll in junior secondary education and 2 to continue further",
+            "correct": "An additional telesecundaria per 50 children induced about 10 junior secondary enrollments. Report further schooling only with the exact attainment measure and specification.",
+            "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+            "note": "The December 2021 abstract verifies ten junior secondary enrollments. It does not give the catalog’s two additional students continuing further."
+          },
+          {
+            "field": "keyOutcomes[1].effect",
+            "current": "Each additional year of education induced by telesecundaria access increased average income by 17.6 percent",
+            "correct": "Each additional year of schooling induced by the expansion increased long-run income by 12.5–13.9%.",
+            "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+            "note": "The linked 2021 version reports this range."
+          },
+          {
+            "field": "keyOutcomes[2].source",
+            "current": "Fabregas 2020",
+            "correct": "Fabregas 2019",
+            "evidenceUrl": "https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf",
+            "note": "The linked paper is the March 2019 draft."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/app.20220065",
+          "note": "The marginal treatment effects model finds average one-year gains in mathematics and Spanish relative to traditional schools. The expansion result is a policy simulation."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "instrumental-variables",
+            "keyFinding": "The staggered rollout raised junior secondary enrollment. An additional year of schooling induced by the rollout increased long-run income by 12.5–13.9%, partly through labor force participation and movement out of agriculture and informality."
+          },
+          "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+          "note": "December 2021 working paper 2021-053, abstract and empirical strategy. The earlier draft estimate should not be carried into this version."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Broadcasting Education: The Long-Term Effects of Mexico's Telesecundarias",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2019
+          },
+          "evidenceUrl": "https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf",
+          "note": "The linked draft is dated March 2019, although it was posted for a 2020 conference. Its cohort-by-expansion-intensity design, attainment and fertility results support the finding."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/app.20220065",
+          "note": "The publisher confirms this duplicate of evaluation 0. DOI 10.1257/app.20220065 is already given there."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+          "note": "The HCEO cover confirms working paper 2021-053 and its author, title and December 2021 date."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The distinct analyses provide rigorous evidence on access, learning and adult outcomes. SEP confirms the 1968 start and current national secondary-school service at https://telesecundaria.sep.gob.mx/."
+      }
+    },
+    {
+      "id": "nicaragua-red-proteccion-social",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[1].effect",
+            "current": "Boys in early-treatment communities completed about half a grade more schooling, with significantly higher achievement test scores and earnings as young adults",
+            "correct": "In the March 2017 draft, boys aged 9–12 at baseline in early-treatment communities completed about 0.3 additional grades after ten years relative to late-treatment communities. Achievement and earnings also increased.",
+            "evidenceUrl": "https://ibs.colorado.edu/barham/PAPERS/BMM_2017_NicCCT_boys.pdf",
+            "note": "Section V.2.1 reports the randomized early-versus-late contrast. The working paper also reports separate nonrandom estimates using nearby comparisons."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The randomized IFPRI evaluation found large positive double-difference effects on school enrollment, attendance, and grade advancement, with the biggest gains among the extremely poor, plus reductions in child labor and improvements in child nutrition. Ten-year follow-up studies exploiting the randomized phase-in found persistent gains of roughly half a grade of completed schooling and significant learning and earnings gains for young men exposed at primary school age, demonstrating that CCT effects can outlast the program itself.",
+            "correct": "Describe the persistent increase in grades attained and subsequent learning and earnings findings, specifying the age cohort and randomized timing contrast.",
+            "evidenceUrl": "https://ibs.colorado.edu/barham/PAPERS/BMM_2017_NicCCT_boys.pdf",
+            "note": "The March 2017 draft reports about 0.3 grades rather than half a grade for this contrast."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Impact Evaluation of a Conditional Cash Transfer Program: The Nicaraguan Red de Protección Social",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.2499/0896291464rr141"
+          },
+          "evidenceUrl": "https://ageconsearch.umn.edu/record/37889",
+          "note": "The IFPRI Research Report title page names Maluccio and Flores. The community-randomized pilot supports the listed direction of effects, especially for the extremely poor. The Crossref first-author mismatch is a parsing artifact."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Are Conditional Cash Transfers Fulfilling Their Promise? Schooling, Learning, and Earnings After 10 Years",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "url": "https://cepr.org/publications/dp11937",
+            "journal": "CEPR Discussion Paper No. 11937"
+          },
+          "evidenceUrl": "https://cepr.org/publications/dp11937",
+          "note": "The original community randomized phase-in supplies the early-versus-late exposure comparison for a cohort of boys aged 9–12 at baseline. The publisher confirms completed schooling, learning and earnings gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Nicaragua's Red de Protección Social: An Exemplary but Short-Lived Conditional Cash Transfer Programme",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.econstor.eu/bitstream/10419/71770/1/597838895.pdf",
+          "note": "IPC-IG Country Study No. 17 confirms the timeline and discontinuation."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Red de Protección Social (2000-2006), Nicaragua: Conditional Cash Transfer Programmes database",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://dds.cepal.org/bpsnc/programme?id=23",
+          "note": "The ECLAC database entry exists and supports the operating dates. Its page gives no independent publication date for the 2019 citation."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The studies give complementary randomized estimates for short- and long-run outcomes from the same phase-in experiment. Identify the common design when explaining the high rating. ECLAC records 2000–2006 and the closure at https://dds.cepal.org/bpsnc/programme?id=23."
+      }
+    },
+    {
+      "id": "nicaragua-school-autonomy",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "Greater de facto school-level decision-making was associated with higher student test scores; formal autonomous status alone showed no clear effect",
+            "correct": "Greater actual authority over personnel decisions was associated with higher primary-school scores. Formal program status alone showed no detectable effect.",
+            "evidenceUrl": "https://www.researchgate.net/publication/2514949_What%27s_Decentralization_Got_To_Do_With_Learning_Endogenous_School_Quality_and_Student_Performance_in_Nicaragua",
+            "note": "The positive association concerns primary-school pupils and is strongest for personnel decisions."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "What's Decentralization Got To Do with Learning? The Case of Nicaragua's School Autonomy Reform",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "descriptive",
+            "keyFinding": "Formal autonomy showed no clear relationship with test scores. Greater actual decision-making authority, especially over teacher staffing, salaries and incentives, was associated with higher primary-school test scores."
+          },
+          "evidenceUrl": "https://www.researchgate.net/publication/2514949_What%27s_Decentralization_Got_To_Do_With_Learning_Endogenous_School_Quality_and_Student_Performance_in_Nicaragua",
+          "note": "The World Bank cites the 1998 title and authors in Paper 9. The authors’ revised abstract gives the educational production-function analysis and limits the positive association to primary schools. The de facto measure is potentially endogenous."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Nicaragua's School Autonomy Reform: A First Look",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Elizabeth King, Laura Rawlings, Berk Özler, Patricia Callejas, Nora Gordon and Nora Mayorga",
+            "journal": "World Bank Working Paper Series on Impact Evaluation of Education Reforms, No. 1"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/curated/en/427001468743117176/pdf/multi0page.pdf#page=32",
+          "note": "World Bank bibliographies confirm Paper No. 1, year and the extended author list, also credited collectively as the Nicaragua Reform Evaluation Team. The supplied full-report URL could not be confirmed, so the exact wording of its finding remains unverified. The Bank’s later overview confirms that the report documented early implementation."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Empowering Parents While Making Them Pay: Autonomous Schools and Education Reform Processes in Nicaragua",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/Gershberg_Paper.pdf",
+          "note": "March 2002 workshop paper on the origins, implementation and financing of the autonomous schools."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The formal treatment comparison is null, and the positive result is an observational relationship with actual local authority. The early implementation report and the workshop paper are descriptive. The government progress report documents the 2007 abolition at https://www.elibrary.imf.org/view/journals/002/2011/323/article-A001-en.xml. The World Bank traces conversion to 1993 in https://documents.worldbank.org/curated/en/807061468756988457/pdf/multi-page.pdf#page=7."
+      }
+    },
+    {
+      "id": "nicaragua-yo-si-puedo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2009,
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "Use the 2007–2009 dates for De Martí a Fidel. Adult literacy efforts after the campaign have separate names and delivery arrangements."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "The 2009 national declaration marks completion of the national campaign described in the entry."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "The ministry separately describes subsequent adult literacy provision."
+          },
+          {
+            "field": "keyOutcomes",
+            "current": [
+              {
+                "metric": "1980 campaign result",
+                "effect": "Illiteracy reduced from 50% to 23%",
+                "source": "UNESCO"
+              },
+              {
+                "metric": "Long-term retention (1994)",
+                "effect": "Significant literacy loss, especially among women without prior schooling",
+                "source": "Development in Practice 1994"
+              }
+            ],
+            "correct": [],
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "Both outcomes concern the 1980 program. The ministry reports 50.3% before that crusade and 12.9% at its close, with 23% describing a later period. Any 2007–2009 administrative figures should be labeled as government-reported changes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Follow-up Study of 1980 Literacy Campaign",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Peter Sandiford, Colin Lankshear, María Martha Montenegro, Germana Sánchez and Jeffrey Cassel",
+            "title": "The Nicaraguan Literacy Crusade: How Lasting Were Its Benefits?",
+            "doi": "10.1080/096145249100077481",
+            "methodology": "descriptive",
+            "keyFinding": "The retrospective follow-up found substantial literacy loss among women who completed the 1980 campaign. Many of those who retained literacy also had prior formal schooling."
+          },
+          "evidenceUrl": "https://developmentinpractice.org/abstracts/vol04/v4n1a04.htm",
+          "note": "The article reports a retrospective study of women from the 1980 crusade. It predates the policy being rated. Keep it only as historical context."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Nicaragua's Literacy Campaign",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "National Literacy Crusade",
+            "url": "https://media.unesco.org/sites/default/files/webform/mow001/nicaragua_literacy.pdf"
+          },
+          "evidenceUrl": "https://media.unesco.org/sites/default/files/webform/mow001/nicaragua_literacy.pdf",
+          "note": "The 2006 UNESCO-hosted item is a Memory of the World nomination for 1980 archival material. It is historical background."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "proposed": "none",
+        "reason": "The named campaign has administrative reporting and historical descriptions. Searches of MINED, SITEAL and the literature found no systematic evaluation of the 2007–2009 campaign itself. MINED distinguishes the 2005 audiovisual method, the named 2007–2009 national campaign and later adult education at https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf."
+      }
+    },
+    {
+      "id": "panama-beca-universal",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Reform to Beca Universal Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Ministerio de Educación reformará ley que crea programa de apoyo educativo",
+            "url": "https://www.presidencia.gob.pa/publicacion/ministerio-de-educacion-reformara-ley-que-crea-programa-de-apoyo-educativo"
+          },
+          "evidenceUrl": "https://www.presidencia.gob.pa/publicacion/ministerio-de-educacion-reformara-ley-que-crea-programa-de-apoyo-educativo",
+          "note": "The August 2024 announcement concerns proposed changes to PASE-U, created by Law 148. Cite it for the successor only and use Law 148 for the repeal."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "No evaluation of the 2010 legal instrument was verified in the searches. The 2024 announcement is about the successor. The Procuraduría’s legal history confirms that the 2010 law was repealed by Ley 148 in 2020 and that PASE-U is the successor at https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=54308."
+      }
+    },
+    {
+      "id": "panama-bilingue",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Bilingual Panama: EFL Teacher Perceptions, Study Abroad in an Immersion Environment",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.17507/jltr.0804.05"
+          },
+          "evidenceUrl": "https://www.academypublication.com/issues2/jltr/vol08/04/05.pdf",
+          "note": "The thematic analysis of teachers’ accounts supports the benefits of immersion and perceived mismatch with Panamanian classrooms. This is qualitative evidence about teacher training."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley 18 de 10 de mayo de 2017, que crea el programa Panamá Bilingüe y dicta otra disposición",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.gacetaoficial.gob.pa/storage/gacetas/2017/05/28275_B/61057.pdf",
+          "note": "Official gazette verifies the law, title and date."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Programa Panamá Bilingüe (Ley 18/2017)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2017,
+            "url": "https://siteal.iiep.unesco.org/node/3447"
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/node/3447",
+          "note": "SITEAL lists the instrument year as 2017. The page gives no evidence for a 2019 publication year."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "Vargas provides qualitative evidence on immersion, with no causal evaluation of pupil outcomes. The study records the 2014 launch. Law 18 formalized the program in 2017 and MEDUCA still assigns nationwide operations to DNELE at https://www.meduca.gob.pa/organizacion/despacho-superior/direccion-nacional-de-ensenanza-de-lengua-extranjera/."
+      }
+    },
+    {
+      "id": "panama-jadenka",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2019,
+            "correct": null,
+            "evidenceUrl": "https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19",
+            "note": "2019 was the end of follow-up for the reported trial cohorts. MEDUCA subsequently implemented the first-grade extension."
+          },
+          {
+            "field": "isActive",
+            "current": false,
+            "correct": true,
+            "evidenceUrl": "https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19",
+            "note": "MEDUCA documents continued program implementation through Arí Taen Jadenkä."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "pilot",
+            "correct": "regional",
+            "evidenceUrl": "https://www.meduca.gob.pa/docentes-de-200-escuelas-priorizadas-se-capacitan/",
+            "note": "Published rollout evidence establishes implementation in selected schools beyond the original trial."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ program in the Ngabe-Bugle comarca, Panama",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.tandfonline.com/doi/pdf/10.1080/13670050.2024.2446987",
+          "note": "The cluster trial reports the listed mathematics and ethnomathematics gains in both cohorts, student identity gains and improvements in teacher language and cultural knowledge. Tables 2–4 support the outcome statements."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ Program in the Ngabe-Bugle Comarca, Panama",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Emma Näslund-Hadley, Juan Manuel Hernández Agramonte, Carmen Albertos, Ana Grigera, Cynthia Hobbs, Horacio Álvarez Marinelli and Humberto Santos Morales"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/effects-ethnomathematics-education-student-outcomes-jadenka-program-ngabe-bugle-comarca-panama",
+          "note": "IDB published the working paper version of the same evaluation. The author credit is personal."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The article and IDB paper are versions of one cluster RCT with two cohorts. They establish consistency within the trial. The program was evaluated in 2018–2019. MEDUCA includes the first-grade expansion in its 2025–2029 strategy at https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19."
+      }
+    },
+    {
+      "id": "paraguay-bilingual-education",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La reforma educativa en el Paraguay",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://repositorio.cepal.org/handle/11362/5972",
+          "note": "CEPAL’s report confirms the author, title, series and 2000 date, and documents implementation."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Ley No. 28/92 que declara obligatoria la inclusion de los dos idiomas nacionales en el curriculo educativo",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Ley N.º 28/92 que declara obligatoria la enseñanza de los idiomas nacionales en el currículum educativo",
+            "url": "https://www.unida.edu.py/calidad/autoevaluacion/normativas%20nacionales%20-%20LEGAL/LEY%20Nro%2028-92%20Obligatoriedad%20Ensenhanza%20Guarani.pdf"
+          },
+          "evidenceUrl": "https://www.unida.edu.py/calidad/autoevaluacion/normativas%20nacionales%20-%20LEGAL/LEY%20Nro%2028-92%20Obligatoriedad%20Ensenhanza%20Guarani.pdf",
+          "note": "The statute requires teaching Spanish and Guaraní at primary, secondary and university levels."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Plan Nacional de Educacion Intercultural Bilingue",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2017,
+            "url": "https://www.mre.gov.py/simoreplus/Adjuntos/Informes/Informe%20Nacional%20EPU%20-%203%C2%B0%20Ciclo.pdf#page=15"
+          },
+          "evidenceUrl": "https://www.mre.gov.py/simoreplus/Adjuntos/Informes/Informe%20Nacional%20EPU%20-%203%C2%B0%20Ciclo.pdf#page=15",
+          "note": "The Paraguayan government’s official report documents approval by MEC Resolution 11643/17 and gradual application through 2030. The catalog’s file URL could not be inspected."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited evidence describes implementation and the legal framework. It supports a low rating. Rivarola describes the 1994 curricular rollout. The national requirement continues under Article 9 of Law 4251 at https://www.bacn.gov.py/leyesparaguayas/2895/ley-n-4251-de-lenguas."
+      }
+    },
+    {
+      "id": "paraguay-escuela-viva",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Escuela Viva Hekokatuva began in 2001 as the Programa de Fortalecimiento de la Reforma Educativa en la Educacion Escolar Basica, financed by the Inter-American Development Bank. Its first phase (2001-2007) worked with about 1,000 of the most vulnerable basic education schools, focusing on rural areas, urban-fringe neighborhoods and indigenous communities, and was followed by Escuela Viva II (approved 2008, executed mainly 2011-2018) with a 45 million dollar IDB loan that expanded coverage to roughly 3,000 mostly rural schools. The program combined in-service teacher training and pedagogical support circuits, parent and community participation in school management, provision of learning materials, and small infrastructure investments, with a specific line of work for indigenous schools.",
+            "correct": "Distinguish the 2007 approval of the second-phase loan from the 2011–2018 implementation period.",
+            "evidenceUrl": "https://www.iadb.org/en/project/PR-L1017",
+            "note": "IDB records approval on 11 July 2007. The first phase began operating in 2001."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "IDB approves 45 million dollar loan to Paraguay for second stage of the Escuela Viva program",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.iadb.org/en/news/idb-approves-45-million-loan-paraguay-second-stage-escuela-viva-program",
+          "note": "The lender announcement confirms the amount and purpose of the second loan."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Closing Learning Gaps in Paraguay (Escuela Viva II results story)",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://crf.iadb.org/en/2020-2023/stories/closing-learning-gaps-paraguay",
+          "note": "IDB’s Corporate Results Framework story confirms the figure for urban-fringe schools. The framework is labeled 2020–2023. The 2019 Development Effectiveness Overview also documents the trend in all three school settings."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Escuela Viva Program II (PR-L1017), project page",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2007
+          },
+          "evidenceUrl": "https://www.iadb.org/en/project/PR-L1017",
+          "note": "Use the IDB project record with its approval date, rather than dating the project page by the start of phase II implementation. The loan is recorded under 2007."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The program monitoring evidence supports the completion trend and a low rating. The published trend has no comparison group. IDB lists the second phase as closed and gives its implementation period as 2011–2018 at https://publications.iadb.org/publications/english/document/Development_Effectiveness_Overview_DEO_2019.pdf#page=27."
+      }
+    },
+    {
+      "id": "paraguay-tekopora",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[2].effect",
+            "current": "No significant reduction (program limitation)",
+            "correct": "No significant general reduction. The nonrandom pilot analysis detected a reduction for children aged 4–9.",
+            "evidenceUrl": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
+            "note": "Section 3.3 supports the overall and subgroup distinction. It also confirms the attendance range and separately larger effects among boys and older children."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Achievements and Shortfalls of Conditional Cash Transfers: Impact Evaluation of Paraguay's Tekoporã Programme",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Fábio Veras Soares, Rafael Perez Ribas and Guilherme Issamu Hirata",
+            "journal": "International Poverty Centre Evaluation Note No. 3",
+            "url": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
+            "keyFinding": "The pilot comparison found gains in school attendance and per-capita consumption and little improvement in immunization. Child labor fell in the youngest subgroup, with no general reduction."
+          },
+          "evidenceUrl": "https://repositorio.ipea.gov.br/bitstreams/097c3ec5-7f5d-41af-8410-8f00968acbcb/download",
+          "note": "The nonrandom pilot comparison reports positive effects on attendance and per-capita consumption. Section 3.3 finds a child labor reduction only for ages 4–9, with no broad reduction. School estimates use matching because a baseline was unavailable."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Supporting Social Accountability for Better Outcomes: Paraguay's Tekoporã CCT Program",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.worldbank.org/en/results/2020/10/26/paraguak-tekopora-program",
+          "note": "The World Bank published this social-accountability results brief in October 2020. It supplies program context."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One nonrandom pilot comparison and a results brief support emerging evidence. The later article by the same team estimates other outcomes using the same pilot rather than adding a second independent evaluation. The pilot began in 2005. Paraguay reports national operation as Tekoporã Mbarete in 2026 at https://mediosdelestado.gov.py/ip/2026/09/10/tekopora-mbarete-llega-a-mas-de-500-000-personas-y-cubre-al-100-de-las-comunidades-indigenas-elegibles/."
+      }
+    },
+    {
+      "id": "peru-aprendo-en-casa",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Realities of Remote Learning: Lessons from Initial Findings of an 8,000-Household Survey in Peru During COVID-19",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Juan Manuel Hernández-Agramonte, Carolina Méndez, Olga Namen, Emma Näslund-Hadley and Luciana Velarde",
+            "keyFinding": "The descriptive survey found broad awareness and use of the remote-learning service, with differences in awareness and access channels by connectivity and school context. Television was especially important for households without home internet."
+          },
+          "evidenceUrl": "https://poverty-action.org/blog/realities-remote-learning-lessons-initial-findings-8000-household-survey-peru-during-covid-19",
+          "note": "The first phone survey covered 8,319 parents plus teachers and principals. The article reports differences in medium and awareness, warns about lower rural response, and records high participation even among households without home internet."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Aprendo en Casa, official documentation",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Resolución Ministerial N.º 160-2020-MINEDU",
+            "url": "https://busquedas.elperuano.pe/dispositivo/NL/1865282-1"
+          },
+          "evidenceUrl": "https://busquedas.elperuano.pe/dispositivo/NL/1865282-1",
+          "note": "MINEDU materials refer to the handle as a collection for parents. The gazette provides the official launch resolution and exact date."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Education Response to COVID-19 in Peru",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "University of Notre Dame, Global Center for the Development of the Whole Child",
+            "title": "COVID-19 and the Global Impact of School Closures: Education Response to COVID-19 in Peru"
+          },
+          "evidenceUrl": "https://iei.nd.edu/sites/default/files/2020-07/COVID19_PeruBrief_Final.pdf",
+          "note": "The Notre Dame center brief discusses delivery, participation and connectivity. The document does not credit PUCP as a coauthor."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The main evidence is a descriptive survey and education-response documentation. It does not estimate an effect on achievement. RM 160-2020 launched the emergency strategy in April 2020 at https://busquedas.elperuano.pe/dispositivo/NL/1865282-1. MINEDU reports nationwide in-person resumption in 2022 at https://www.gob.pe/institucion/minedu/noticias/636235-ministro-serna-el-retorno-a-la-presencialidad-se-concreto-en-un-100-en-abril-de-este-ano. The archived service page can outlast the stand-alone remote-schooling strategy."
+      }
+    },
+    {
+      "id": "peru-beca-18",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Academic performance",
+              "effect": "Scholarship recipients achieve higher grades than non-recipients",
+              "source": "Multiple studies"
+            },
+            "correct": "Describe academic outcomes by cohort, institution type and estimate, using a named evaluation. Separately report the consistent finding on access and persistence.",
+            "evidenceUrl": "https://www.mef.gob.pe/es/presupuesto-publico-sp-18162/624-evaluacion-independiente/5388-sector-educacion-2",
+            "note": "The MEF reports do not establish a general grade advantage across cohorts and institution types."
+          },
+          {
+            "field": "keyOutcomes[1].source",
+            "current": "MEF 2019",
+            "correct": "Rodríguez González (ed.), PUCP 2020, p. 13",
+            "evidenceUrl": "https://cdn01.pucp.education/comunicaciones/2020/10/17163846/beca-18-recomendaciones-final-1.pdf",
+            "note": "The estimate comes from surveyed recipients and should not be generalized beyond the report’s sample."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Research shows positive effects on academic performance and salary returns. Studies find spillover effects on younger students' aspirations. However, 28% of recipients report discrimination (78% citing scholarship status as reason). Challenges include retention of indigenous students, language barriers, and integration difficulties.",
+            "correct": "Evaluations establish improved access to higher education, with effects on persistence and academic performance varying by cohort and institution. Describe reported discrimination separately as survey data.",
+            "evidenceUrl": "https://www.mef.gob.pe/es/presupuesto-publico-sp-18162/624-evaluacion-independiente/5388-sector-educacion-2",
+            "note": "The cited aspiration spillover was not located. The salary chapter does not estimate the effect of Beca 18."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Salary Returns of Higher Education among Beca 18 Beneficiaries",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Victor Carlos Salazar Condor, Gonzalo Sanz-Magallón Rezusta and María del Carmen García Centeno",
+            "year": 2025,
+            "title": "Salary Returns of Higher Education and Determinants of University Dropout among Beneficiaries of a Peruvian State Scholarship Programme",
+            "doi": "10.5772/intechopen.1007487",
+            "methodology": "descriptive",
+            "keyFinding": "Wage regressions relate university completion to earnings in nationally representative household data. A separate model describes factors associated with loss of Beca 18 among beneficiaries."
+          },
+          "evidenceUrl": "https://doi.org/10.5772/intechopen.1007487",
+          "note": "The closely matching IntechOpen chapter is from 2025, has different authors and assesses salary returns to university education using national survey data and scholarship loss using Beca 18 beneficiary records. It does not identify the effect of receiving Beca 18."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Aspirations and Academic Achievement: The Spillover Effects of Beca 18",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.younglives.org.uk/publications/psychosocial-competencies-and-risky-behaviours-peru-0",
+          "note": "Exact-title and author/topic searches across BSE, Young Lives and the open web found no Beca 18 spillover study by Sánchez and Favara. Their related Peru study concerns aspirations and risky behavior. An actual study of admission spillovers concerns COAR, a different program: https://scioteca.caf.com/handle/123456789/1708."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Beca 18 Beneficiary Survey",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Yolanda Rodríguez González (ed.)",
+            "year": 2020,
+            "title": "Beca 18: Recomendaciones para la mejora de la implementación del Programa Nacional Beca 18 – Modalidad Ordinaria",
+            "url": "https://cdn01.pucp.education/comunicaciones/2020/10/17163846/beca-18-recomendaciones-final-1.pdf"
+          },
+          "evidenceUrl": "https://cdn01.pucp.education/comunicaciones/2020/10/17163846/beca-18-recomendaciones-final-1.pdf",
+          "note": "The source of the discrimination statistic is this PUCP report. MEF published separate impact evaluations, not the cited survey title."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Moderate is defensible after citing the actual MEF fuzzy regression-discontinuity evaluations and the MINEDU follow-up at https://repositorio.minedu.gob.pe/handle/20.500.12799/8682?show=full. The catalog’s current pair does not supply that evidence. The 2011 decree created the program at https://www.gob.pe/institucion/minedu/normas-legales/118242-017-2011-ed. PRONABEC’s 2026 national competition confirms it is active at https://www.pronabec.gob.pe/beca-18/."
+      }
+    },
+    {
+      "id": "peru-coar",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].source",
+            "current": "MINEDU and CAF 2021",
+            "correct": "Hatrick and Paniagua (2021)",
+            "evidenceUrl": "https://azapp-sciotecadspace9rest-pr-dtcfdwgaa4grd6bg.eastus-01.azurewebsites.net/dspace9/api/core/bitstreams/3eb9db04-8620-4ee3-9502-470b7e5e03f7/content",
+            "note": "Use the report’s named authors. The no-differences result concerns applicants near the admissions margin."
+          },
+          {
+            "field": "keyOutcomes[1].source",
+            "current": "MINEDU and CAF 2021",
+            "correct": "CAF (2020), Impacto de colegios de alto rendimiento en Perú",
+            "evidenceUrl": "https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/7094/Impacto%20de%20Colegios%20de%20Alto%20Rendimiento%20en%20Per%C3%BA.pdf#page=3",
+            "note": "The CAF brief gives the 14.5 percentage point effect. The 76% and 63% figures are rounded comparison levels."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación de Impacto del Modelo de Servicio Educativo para Estudiantes de Alto Desempeño implementado a través de los Colegios de Alto Rendimiento (COAR)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Agustina Hatrick and Cecilia Paniagua",
+            "url": "https://azapp-sciotecadspace9rest-pr-dtcfdwgaa4grd6bg.eastus-01.azurewebsites.net/dspace9/api/core/bitstreams/3eb9db04-8620-4ee3-9502-470b7e5e03f7/content"
+          },
+          "evidenceUrl": "https://azapp-sciotecadspace9rest-pr-dtcfdwgaa4grd6bg.eastus-01.azurewebsites.net/dspace9/api/core/bitstreams/3eb9db04-8620-4ee3-9502-470b7e5e03f7/content",
+          "note": "The imprint names the two authors. The 2016-cohort cutoff design supports no detected skill gains and stronger university intentions. The 14.5 percentage point figure is presented in the accompanying CAF results brief."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Evaluación de impacto de los Colegios de Alto Rendimiento (COAR): resultados en el acceso a la educación superior y el mercado laboral",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "instrumental-variables"
+          },
+          "evidenceUrl": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11790",
+          "note": "The ministry’s indexed abstract confirms immediate enrollment and the career and wage estimates on 2015–2017 applicants, including the 2015 subgroup. The repository blocked direct full-text access during the audit. It describes the estimator as instrumental variables with fixed effects, using variation in admissions cutoffs."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Impacto de colegios de alto rendimiento en Perú",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2020
+          },
+          "evidenceUrl": "https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/7094/Impacto%20de%20Colegios%20de%20Alto%20Rendimiento%20en%20Per%C3%BA.pdf#page=3",
+          "note": "The CAF brief gives the university-intention estimate. The title page and MINEDU metadata date it to December 2020."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Evaluation of the design and implementation of high performance schools COAR",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://grade.org.pe/en/publicaciones/evaluation-of-the-design-and-implementation-of-high-performance-schools-coar/",
+          "note": "GRADE’s project page verifies the design and implementation evaluation. Its repository report gives the findings."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Evaluación de impacto de los Colegios de Alto Rendimiento (COAR): resultados en el acceso a la educación superior y el mercado laboral",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://repositorio.minedu.gob.pe/handle/20.500.12799/11790",
+          "note": "The ministry’s repository confirms the December 2025 report and Dessiré Medina Tito’s authorship."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Two quasi-experimental analyses answer complementary questions and support moderate evidence, with the wage results limited to the formal sector. The Defensoría records implementation from 2014 and confirms active COAR schools in every region in May 2026 at https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-la-gestion-y-funcionamiento-de-los-25-colegios-de-alto-rendimiento/."
+      }
+    },
+    {
+      "id": "peru-educacion-intercultural",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 1993,
+            "correct": 2016,
+            "evidenceUrl": "https://www.gob.pe/institucion/minedu/normas-legales/118329-006-2016-minedu-normas-legales",
+            "note": "Use 2016 for the specific current sectoral policy referenced by the entry. If the entry is intended to represent earlier policy lineage, identify the instrument explicitly. Defensoría Informe 152 lists a 1991 national policy."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Language coverage",
+              "effect": "Materials and instruction in 47 languages",
+              "source": "MINEDU 2020"
+            },
+            "correct": "Describe officially recognized languages separately from the languages with materials, and date the coverage figure.",
+            "evidenceUrl": "https://www.gob.pe/institucion/minedu/noticias/1398137-mas-de-1-2-millones-de-estudiantes-aprenden-en-su-lengua-originaria",
+            "note": "The catalogue’s 47 collapses service and materials coverage. MINEDU reports preparing materials in 31 of 48 recognized Indigenous languages in 2026."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Teacher training",
+              "effect": "Thousands trained through PROEIB Andes",
+              "source": "López 2009"
+            },
+            "correct": "Identify the training program and report verified graduate counts by program and country, or omit the count.",
+            "evidenceUrl": "https://www.gcedclearinghouse.org/sites/default/files/resources/Reaching%20the%20unreached.pdf",
+            "note": "A regional training initiative is discussed, but the citation does not substantiate thousands of teachers trained specifically for Peru’s policy."
+          },
+          {
+            "field": "keyOutcomes[2].source",
+            "current": "UMC 2019",
+            "correct": "UMC, Resultados de las evaluaciones nacionales de logros de aprendizaje 2019, with the actual grade, language and comparison group specified",
+            "evidenceUrl": "https://umc.minedu.gob.pe/resultadosnacionales2019/",
+            "note": "The UMC assessment is a descriptive benchmark. Cite the table rather than inferring a policy effect or an Indigenous/non-Indigenous contrast from unlike assessments."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Reaching the Unreached: Indigenous Intercultural Bilingual Education in Latin America",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Luis Enrique López",
+            "year": 2010,
+            "journal": "UNESCO Education for All Global Monitoring Report 2010 background paper",
+            "url": "https://www.gcedclearinghouse.org/sites/default/files/resources/Reaching%20the%20unreached.pdf"
+          },
+          "evidenceUrl": "https://www.gcedclearinghouse.org/sites/default/files/resources/Reaching%20the%20unreached.pdf",
+          "note": "The GMR background paper is a regional qualitative review. It discusses Peru and uneven implementation as part of a broader regional argument."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Política Sectorial de Educación Intercultural Bilingüe",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2016,
+            "title": "Política Sectorial de Educación Intercultural y Educación Intercultural Bilingüe",
+            "url": "https://www.gob.pe/institucion/minedu/normas-legales/118329-006-2016-minedu-normas-legales"
+          },
+          "evidenceUrl": "https://www.gob.pe/institucion/minedu/normas-legales/118329-006-2016-minedu-normas-legales",
+          "note": "The named sectoral policy was adopted in 2016. Cite the official decree and full title."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The cited review and assessment results describe implementation and disparities. A more recent experiment on a particular bilingual intervention would concern that intervention rather than the entire sectoral policy. The sectoral policy was approved in 2016 at https://www.gob.pe/institucion/minedu/normas-legales/118329-006-2016-minedu-normas-legales. MINEDU documents nationwide EIB provision in 2026 at https://www.gob.pe/institucion/minedu/noticias/1398137-mas-de-1-2-millones-de-estudiantes-aprenden-en-su-lengua-originaria."
+      }
+    },
+    {
+      "id": "peru-juntos",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "implementationStatus",
+            "current": "regional",
+            "correct": "national",
+            "evidenceUrl": "https://www.gob.pe/institucion/juntos/noticias/1248451-juntos-cumple-20-anos-cambiando-la-vida-de-los-hogares-mas-pobres-del-pais",
+            "note": "Juntos currently operates in every region and province. Its targeting still limits which households are eligible."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Juntos is Peru's main conditional cash transfer program, targeting extremely poor households in rural areas. The program provides a monthly cash transfer of 200 soles (approximately $60) to mothers, conditional on children's school attendance (85% minimum) and compliance with health check-ups for children and prenatal care for pregnant women. The program prioritizes rural and indigenous communities and operates in all 24 departments of Peru.",
+            "correct": "The base transfer is S/ 100 for each qualifying month, ordinarily disbursed in two-month payment cycles.",
+            "evidenceUrl": "https://www.gob.pe/institucion/juntos/normas-legales/7774653-d000033-2026-de",
+            "note": "The record describes S/ 200 as the monthly amount. The 2026 payment resolution confirms the per-month rate."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "Increased, particularly in remote areas",
+              "source": "Perova & Vakis 2012"
+            },
+            "correct": "Among registered children aged 6–14, the IV analysis estimated a 25 percentage point attendance gain. School registration showed no significant effect.",
+            "evidenceUrl": "https://revistas.pucp.edu.pe/index.php/economia/article/download/2710/2654#page=17",
+            "note": "Table 5. The source explicitly distinguishes registration and attendance conditional on registration."
+          },
+          {
+            "field": "keyOutcomes[1].effect",
+            "current": "+40% increase in preventive visits",
+            "correct": "Selected vaccination and preventive-health indicators improved. Report an exact estimate only for a named outcome and denominator.",
+            "evidenceUrl": "https://revistas.pucp.edu.pe/index.php/economia/article/download/2710/2654#page=16",
+            "note": "The article presents distinct outcomes for children and women. The catalog gives a single percentage across preventive visits."
+          },
+          {
+            "field": "keyOutcomes[2].effect",
+            "current": "+8% increase",
+            "correct": "Food consumption increased by 15% according to the article’s preferred IV estimates.",
+            "evidenceUrl": "https://revistas.pucp.edu.pe/index.php/economia/article/download/2710/2654#page=13",
+            "note": "Section 4.1.1 and Table 2 give the food-specific estimate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "5 Years in Juntos: New Evidence on the Program's Short and Long-Term Impacts",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "Economía",
+            "doi": "10.18800/economia.201201.002",
+            "methodology": "instrumental-variables",
+            "keyFinding": "Estimated school attendance increased among children already registered, with no detected registration effect. Selected preventive health measures and consumption increased. The study did not measure achievement."
+          },
+          "evidenceUrl": "https://revistas.pucp.edu.pe/index.php/economia/article/download/2710/2654",
+          "note": "The published article uses geographic eligibility as an instrument, with matching in an appendix. Sections 4.1.1–4.1.3 distinguish attendance conditional on registration from registration itself. The paper does not test learning."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa Nacional de Apoyo Directo a los Más Pobres - JUNTOS",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "url": "https://www.gob.pe/juntos"
+          },
+          "evidenceUrl": "https://www.gob.pe/juntos",
+          "note": "The named source is the official agency/program site. A separate dated 2020 report was not identified."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Moderate is defensible for the broader evidence base once the catalog adds other quasi-experimental work, such as https://www.younglives.org.uk/publications/impact-juntos-conditional-cash-transfer-programme-peru-nutritional-and-cognitive. The currently cited evaluation alone does not meet that threshold. MIDIS confirms the 2005 start and current nationwide regional coverage at https://www.gob.pe/institucion/juntos/noticias/1248451-juntos-cumple-20-anos-cambiando-la-vida-de-los-hogares-mas-pobres-del-pais."
+      }
+    },
+    {
+      "id": "peru-mate-raymi",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "Positive impacts in an RCT of rural intercultural bilingual preschool schools",
+            "correct": "Both versions improved ethnomathematics. Only the bilingual arm significantly improved conventional mathematics.",
+            "evidenceUrl": "https://publications.iadb.org/en/intercultural-bilingual-education-and-early-childhood-mathematics-learning-rct-evidence-mate-raymi",
+            "note": "The existing outcome combines the two mathematics measures and treatment arms."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Intercultural Bilingual Education and Early Childhood Mathematics Learning: RCT Evidence from the Mate Raymi Program in Quechua Chanka Schools in Peru",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "keyFinding": "Both versions improved ethnomathematics and appreciation of Quechua culture. Only the bilingual version significantly improved conventional mathematics. The intercultural bilingual version produced larger gains on ethnomathematics and introduced additional cultural content."
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/intercultural-bilingual-education-and-early-childhood-mathematics-learning-rct-evidence-mate-raymi",
+          "note": "The cluster RCT compares two treatment arms. The study distinguishes conventional mathematics from ethnomathematics and reports no statistically significant conventional-math gain in the intercultural arm."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Strengthening Math Learning and Cultural Identity: The Mate Raymi Program in Rural Peru",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://poverty-action.org/strengthening-math-learning-and-cultural-identity-mate-raymi-program-rural-peru",
+          "note": "IPA’s project page verifies the program design and setting. The page identifies a 2021–2025 project window and does not independently supply a 2024 publication date."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The evidence comes from one well-designed cluster RCT with two arms. IPA gives the 2021–2025 project window at https://poverty-action.org/strengthening-math-learning-and-cultural-identity-mate-raymi-program-rural-peru. The working paper dates the trial delivery to September–November 2024. The reviewed sources identify a completed pilot in three regions."
+      }
+    },
+    {
+      "id": "peru-qali-warma",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Short-term cognition",
+              "effect": "Positive during school hours",
+              "source": "Gajate-Garrido & Ahuja 2015"
+            },
+            "correct": "The immediate comparison in 226 primary schools found no statistically significant average effect in the full sample. It reported short-term memory gains among girls and cognitive test gains among children who had not eaten breakfast at home. Source: Lavado and Barrón (2019), phase 1.",
+            "evidenceUrl": "https://evidencia.midis.gob.pe/wp-content/uploads/2020/02/INFORME-DE-EVALUACION-EI-QALI-WARMA.pdf",
+            "note": "The catalog omits the full-sample null and the restrictions on the subgroup findings."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Test scores",
+              "effect": "Limited long-term effects",
+              "source": "Bos et al. 2022"
+            },
+            "correct": "Remove the generic long-term claim or replace it with the specified grades, outcomes and design of Ayala Beas (2022).",
+            "evidenceUrl": "https://comunicacionunap.com/index.php/rev/article/view/669",
+            "note": "The Bos et al. attribution could not be traced to a Qali Warma primary test-score evaluation. Ayala Beas analyzes national assessment scores with a district panel."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Attendance",
+              "effect": "Modest positive association",
+              "source": "MIDIS 2018"
+            },
+            "correct": "Lavado and Barrón’s phase-2 analyses found no statistically significant attendance difference.",
+            "evidenceUrl": "https://evidencia.midis.gob.pe/wp-content/uploads/2020/02/INFORME-DE-EVALUACION-EI-QALI-WARMA.pdf",
+            "note": "The primary report does not support the catalog’s positive association. The generic MIDIS 2018 citation does not identify a study."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Qali Warma: Impact Evaluation of Peru's School Feeding Program",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://evidencia.midis.gob.pe/wp-content/uploads/2020/02/INFORME-DE-EVALUACION-EI-QALI-WARMA.pdf",
+          "note": "Exact-title and author searches across the open web, IFPRI, MINEDU and the MIDIS evaluation repository found no Gajate-Garrido and Ahuja 2015 Qali Warma paper. The relevant primary report is Lavado and Barrón (2019), Evaluación de impacto del Programa Nacional de Alimentación Escolar Qali Warma."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Qali Warma: Memoria Institucional",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://info.qaliwarma.gob.pe/memoria-institucional/",
+          "note": "Official program site lists the 2020 institutional report, which supplies administrative context."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Emerging is supportable once the actual MIDIS evaluation is cited. Its immediate breakfast comparison and longer-exposure fuzzy discontinuity address different outcomes. MIDIS records the 2012 founding decree and closure of the renamed Wasi Mikuna on 31 December 2025 at https://www.gob.pe/institucion/wasimikuna/normas-legales/2944224-rs-008-2012-midis. Current provision is through PAE under https://www.gob.pe/institucion/midis/normas-legales/7062809-008-2025-midis."
+      }
+    },
+    {
+      "id": "peru-teacher-reform",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].source",
+            "current": "MINEDU 2020",
+            "correct": "Ley N.º 29944 (2012), including transitional provisions",
+            "evidenceUrl": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/118463-29944",
+            "note": "Career unification is a statutory and administrative change."
+          },
+          {
+            "field": "keyOutcomes[1].source",
+            "current": "MINEDU 2020",
+            "correct": "Ley N.º 29944 and dated MINEDU competition rules",
+            "evidenceUrl": "https://www.gob.pe/institucion/minedu/normas-legales/7997349-044-2026-minedu",
+            "note": "Promotion evaluation is documented directly. Cite relevant instruments for each evaluation type."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Union relations",
+              "effect": "Significant initial opposition, gradual acceptance",
+              "source": "Bertoni et al. 2020"
+            },
+            "correct": "Omit gradual acceptance unless a study documents the change in attitudes.",
+            "evidenceUrl": "https://publications.iadb.org/en/teacher-policies-incentives-and-labor-markets-chile-colombia-and-peru-implications-equality",
+            "note": "The located Bertoni papers do not substantiate this union-relations conclusion."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher Career Reforms in Latin America",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://publications.iadb.org/en/teacher-policies-incentives-and-labor-markets-chile-colombia-and-peru-implications-equality",
+          "note": "Exact-title, author and year searches in the IDB library and open web turned up a 2018 comparative labor-market paper and a separate 2020 paper on selection instruments (https://doi.org/10.18235/0003123). The 2020 paper assesses correlations with teacher value added and does not evaluate career unification or union acceptance."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley de Reforma Magisterial - Balance de Implementación",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/118463-29944",
+          "note": "Exact-title and variants searched in MINEDU’s legal index, reforma-magisterial portal and open web. Law 29944 and subsequent implementation measures are verifiable, but the cited 2020 balance report could not be located."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "Verified material directly related to the cited claims is documentary or correlational. The selection instruments paper tests predictive relationships and does not identify the overall reform’s impact. Law 29944 dates to 2012 at https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/118463-29944. The national merit-promotion competition was still governed by it in 2026 at https://www.gob.pe/institucion/minedu/normas-legales/7997349-044-2026-minedu."
+      }
+    },
+    {
+      "id": "plan-ceibal",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].source",
+            "current": "de Melo et al. 2014",
+            "correct": "IDB Development Effectiveness Overview 2013, p. 63",
+            "evidenceUrl": "https://publications.iadb.org/publications/english/document/Development-Effectiveness-Overview-%28DEO%29-2013.pdf#page=63",
+            "note": "IDB reports a descriptive rise in household access among the poorest families. The de Melo study does not estimate the cited access effect."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Digital literacy",
+              "effect": "Improved, particularly for disadvantaged students",
+              "source": "Fullan et al. 2013"
+            },
+            "correct": "Describe expanded opportunities for digital skills and report measured changes only with a named assessment.",
+            "evidenceUrl": "https://www.yumpu.com/en/document/view/19095863/ceibal-next-steps-plan-ceibal",
+            "note": "The review does not establish a measured improvement in digital literacy among disadvantaged students."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of a One Laptop per Child Program on Learning: Evidence from Uruguay",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Gioia de Melo, Alina Machado and Alfonso Miranda",
+            "methodology": "difference-in-differences",
+            "url": "https://www.iza.org/publications/dp/8489/the-impact-of-a-one-laptop-per-child-program-on-learning-evidence-from-uruguay",
+            "keyFinding": "The study found no statistically significant effect on mathematics or reading scores during the first two years of implementation."
+          },
+          "evidenceUrl": "https://docs.iza.org/dp8489.pdf",
+          "note": "IZA DP 8489 exploits differenced exposure durations and individual fixed effects. The 2014 IZA paper and the SSRN posting are the same study. Household access is context or a covariate here."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Plan Ceibal: Scaling Up Educational Innovation",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Michael Fullan, Nancy Watson and Stephen Anderson",
+            "title": "Ceibal: Next Steps",
+            "url": "https://www.yumpu.com/en/document/view/19095863/ceibal-next-steps-plan-ceibal"
+          },
+          "evidenceUrl": "https://www.yumpu.com/en/document/view/19095863/ceibal-next-steps-plan-ceibal",
+          "note": "The authors’ commissioned report describes early rollout and recommends next steps. The report draws on prior material and a site visit."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Moderate is defensible after adding the separate quasi-experimental analyses by Ferrando et al. (https://www.colibri.udelar.edu.uy/items/3a5e338d-815f-4d9c-97d4-1126b6ed6cd3/full) and Yanguas (https://doi.org/10.1016/j.econedurev.2020.101984). The achievement results vary by sample and design, and the cited working paper alone is insufficient. ECLAC traces launch to 2007 at https://repositorio.cepal.org/handle/11362/6191. Ceibal’s national services continue in 2026 at https://equipo.edux.ceibal.edu.uy/."
+      }
+    },
+    {
+      "id": "progresa-oportunidades-prospera",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2018,
+            "correct": 2019,
+            "evidenceUrl": "https://sidof.segob.gob.mx/notas/docFuente/5561693",
+            "note": "Use 2019 for formal replacement of the program name. The original operating rules expired at the end of 2018, with a transition under the PROSPERA name in early 2019."
+          },
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "+14 percentage points for 14-year-old boys",
+            "correct": "Around 6.5 percentage points for boys who had completed sixth grade, using the estimate paired with the 14.8 point estimate for girls.",
+            "evidenceUrl": "https://ecourse.auca.kg/pluginfile.php/207294/mod_resource/content/0/Schultz%20on%20Progresa%20evaluation.pdf#page=15",
+            "note": "The catalog assigns the large female transition estimate to 14-year-old boys."
+          },
+          {
+            "field": "keyOutcomes[1].source",
+            "current": "Parker & Todd 2017",
+            "correct": "Parker and Vogl (2023), The Economic Journal, education section",
+            "evidenceUrl": "https://academic.oup.com/ej/article-abstract/133/655/2775/7234351",
+            "note": "The 1.3-year comparison is reported for childhood exposure in Parker and Vogl’s analysis. Specify the study sample and outcomes when quoting it."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Secondary enrollment",
+              "effect": "+9.3 percentage points for girls",
+              "source": "Behrman et al. 2011"
+            },
+            "correct": "Schultz (2004) reports a 14.8 percentage point enrollment gain for girls after sixth grade. To retain a separate 9.3-point outcome, identify the underlying short-run estimate and sample.",
+            "evidenceUrl": "https://doi.org/10.3368/jhr.46.1.93",
+            "note": "Behrman, Parker and Todd (2011) is a longer-term follow-up and does not establish the cited aggregate female enrollment estimate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "School subsidies for the poor: evaluating the Mexican Progresa poverty program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "keyFinding": "Among children who completed sixth grade, enrollment increased by about 14.8 percentage points for girls and 6.5 percentage points for boys in the relevant difference-in-differences comparison."
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.jdeveco.2003.12.009",
+          "note": "The rural randomized rollout estimates vary by grade completed and sex. Table 3 puts the largest effect at transition to junior secondary school. A copy of the author paper is at https://ecourse.auca.kg/pluginfile.php/207294/mod_resource/content/0/Schultz%20on%20Progresa%20evaluation.pdf#page=15."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Conditional Cash Transfers: The Case of Progresa/Oportunidades",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "keyFinding": "The review documents generally positive schooling effects and discusses the limits of the evidence on outcomes after childhood. Use the original studies to report long-run effect sizes and labor-market subgroups."
+          },
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/jel.20151233",
+          "note": "This Journal of Economic Literature paper is a literature review. Move it to key references and cite study-level results separately. The catalog’s quantitative result comes from a separate Parker and Vogl paper."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Progress Against Poverty: Sustaining Mexico's Progresa-Oportunidades Program",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.brookings.edu/books/progress-against-poverty/",
+          "note": "Brookings confirms the title, author and 2006 book. It documents the institutional history."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Multiple rigorous analyses support high evidence on schooling. The literature survey is background and the outcome estimates need their original sources. Levy documents the 1997 launch. The 2018 rules expired at year end and the decree of 31 May 2019 abrogated the existing coordinating body and created the successor at https://sidof.segob.gob.mx/notas/docFuente/5561693. Fiscal-2019 transition rules are at https://dof.gob.mx/nota_detalle_popup.php?codigo=5551581."
+      }
+    },
+    {
+      "id": "uruguay-escuelas-tiempo-completo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "impactSummary",
+            "current": "A World Bank propensity score matching evaluation found that students in very disadvantaged full-time schools improved test scores by about 0.07 standard deviations per year of participation in mathematics and 0.04 in language relative to comparable half-day schools. The evidence base is credible but rests mainly on non-experimental matching designs, and effects appear concentrated among the most disadvantaged schools.",
+            "correct": "Keep the 2007 matched estimates and add the 2017 ANEP longitudinal comparison. The latter finds greater progress in mathematics and no detectable average reading difference over primary school.",
+            "evidenceUrl": "https://observatorio.anep.edu.uy/sites/default/files/arch/Evaluaci%C3%B3n_de_impacto_Escuelas_de_Tiempo_Completo_2013-2016_resumen_ejecutivo.pdf",
+            "note": "The additional study covers Uruguay. Remove the 2018 Mexico study from this record."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "More Time Is Better: An Evaluation of the Full-Time School Program in Uruguay",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/1813-9450-4167"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/814001468124480715/pdf/wps4167.pdf",
+          "note": "The abstract and matching results verify both test-score estimates per year for very disadvantaged schools. The reported comparison is between matched schools."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Que impacto tiene el Programa Escuelas de Tiempo Completo?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Marcela Silveyra, Mónica Yáñez and Juan Bedoya",
+            "title": "¿Qué impacto tiene el Programa Escuelas de Tiempo Completo en los estudiantes de educación básica? Evaluación del programa en México, 2007–2016"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/157301536217801694/pdf/129769-WP-PUBLIC-SPANISH-EscuelasTiempoCompletoBajaRes.pdf",
+          "note": "This is a study of Mexico’s full-time school program. Remove it from the Uruguay evidence base. Keep it only as a cross-country comparison if needed."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "En Uruguay, las escuelas de tiempo completo sientan las bases de las oportunidades",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.bancomundial.org/es/news/feature/2015/02/03/en-uruguay-las-escuelas-de-tiempo-completo-sientan-las-bases-de-las-oportunidades",
+          "note": "The World Bank’s Uruguay feature verifies the operating model and institutional history."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "A moderate rating is defensible after citing both the 2007 matching paper and the 2017 ANEP evaluation with different estimates for reading and mathematics. The catalog’s current Uruguay citation alone is insufficient. Uruguay’s MIDES documents the rollout from 1992 at https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/743.pdf. ANEP reports further primary-school conversions in 2026 at https://anep.edu.uy/especialistas-vislumbraron-oportunidades-instancias-descenso-la-matricula-en-primaria."
+      }
+    },
+    {
+      "id": "uruguay-maestros-comunitarios",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "impactSummary",
+            "current": "No rigorous counterfactual impact evaluation has been published. Administrative monitoring by MIDES and ANEP shows high grade promotion among participants, around 85 percent in 2012 measurements, and falling repetition in participating schools between 2005 and 2012, but these are before-after and descriptive figures that cannot separate program effects from other trends.",
+            "correct": "Report the monitoring estimates by cohort and cite the underlying MIDES tables. Cite the CINVE 2010 study of components and the INEEd 2023 follow-up with their actual designs.",
+            "evidenceUrl": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf",
+            "note": "The record should acknowledge research beyond the monitoring series. CINVE report: https://cinve.org.uy/wp-content/uploads/2012/12/Una-evaluaci%C3%B3n-de-las-modalidades-de-atenci%C3%B3n-del-Programa-de-Maestros-Comunitarios.pdf. INEEd report: https://redi.anii.org.uy/jspui/handle/20.500.12381/3814."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa de Maestros Comunitarios: caracteristicas generales del programa",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Administración Nacional de Educación Pública, Consejo de Educación Inicial y Primaria",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/734.pdf"
+          },
+          "evidenceUrl": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/734.pdf",
+          "note": "The PDF is a program description produced by ANEP/CEIP and hosted by MIDES and SITEAL. The document does not give the cited 2010 date."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Programa de Maestros Comunitarios, monitoreo y evaluacion",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2014,
+            "title": "Evaluación del Programa Maestros Comunitarios 2014",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf"
+          },
+          "evidenceUrl": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1264.pdf",
+          "note": "The monitoring site link did not resolve. The ministry’s downloadable 2014 evaluation documents DINEM monitoring and earlier evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The available implementation assessments and monitoring are limited for identifying the effect of the whole program. The presidency documents the 2005 start and ongoing national delivery at https://www.gub.uy/presidencia/comunicacion/noticias/uruguay-conmemora-20-anos-del-programa-maestros-comunitarios."
+      }
+    },
+    {
+      "id": "uruguay-preschool-attendance-nudges",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].metric",
+            "current": "Attendance among moderately absent children",
+            "correct": "Attendance at the 25th, 50th and 75th quantiles of the attendance distribution",
+            "evidenceUrl": "https://poverty-action.org/sites/default/files/publications/Nudging-Parents-to-Improve-Preschool-Attendance-in-Uruguay.pdf#page=24",
+            "note": "IDB Table 6 is a quantile treatment-effect analysis. Avoid implying that its quantiles are defined by pretreatment individual attendance. The IZA version does analyze baseline attendance strata separately."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Nudging Parents to Increase Preschool Attendance in Uruguay",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://publications.iadb.org/en/nudging-parents-increase-preschool-attendance-uruguay",
+          "note": "The IDB trial reports a null average attendance effect. Its quantile and regional sample estimates and the overall language estimate trace to the cited version."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Nudging Parents to Increase Preschool Attendance in Uruguay",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Nicolas Ajzenman, Laura Becerra Luna, Juan Manuel Hernández-Agramonte, Florencia Lopez Boo, Marcelo Perez Alfaro, Alejandro Vásquez-Echeverría and Mercedes Mateo Diaz",
+            "url": "https://docs.iza.org/dp14921.pdf"
+          },
+          "evidenceUrl": "https://docs.iza.org/dp14921.pdf",
+          "note": "The actual IZA paper cover includes Marcelo Perez Alfaro, who is omitted from the IZA landing page. This is the same intervention and study sample, with a different analytical emphasis. The SSRN DOI points to another posting."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One well-designed RCT supports moderate evidence. The IDB and IZA papers are analyses of the same trial. The trial summary documents the fall 2019, 13-week intervention at https://oecd-opsi.org/bi-projects/nudging-parents-to-improve-preschool-attendance/. The IPA project includes follow-up work through 2020, and no standing national delivery program was identified."
+      }
+    },
+    {
+      "id": "venezuela-canaima-educativo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Canaima Educativo began in 2009 under the government of Hugo Chávez as a program to deliver portable computers loaded with educational content to students and teachers in public and subsidized primary schools, using the Venezuelan Canaima GNU Linux operating system and locally developed digital content. The program started with classroom use in first grade and moved to a model in which children take the Canaimita home, and from 2013 it was extended to secondary education students. Government sources report cumulative deliveries rising from about 2.35 million devices in the early 2010s to more than 6 million laptops and tablets by 2017, with reported state investment of around 600 million dollars between 2013 and 2016. Deliveries have continued intermittently in subsequent years amid Venezuela's economic crisis.",
+            "correct": "Date all cumulative laptop and tablet counts to the publication that reports them. The 2017 UNESCO submission reports more than four million laptops. Use the later government series for broader totals.",
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/vec-enero-2024_11-01-12m-vsrm_vsin-general.pdf#page=231",
+            "note": "The two sources cover different dates or device populations. The UNESCO record alone does not establish the catalog’s six-million figure for 2017."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Educational Canaima",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.unesco.org/creativity/en/policy-monitoring-platform/educational-canaima",
+          "note": "Venezuela’s entry on the UNESCO platform dates to 2017 and confirms the provision of culturally adapted devices and digital content for primary schools."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Proyecto Canaima: Soporte tecnológico para la educación primaria",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2011
+          },
+          "evidenceUrl": "https://cnti.gob.ve/proyecto-canaima-soporte-tecnologico-para-la-educacion-primaria/",
+          "note": "CNTI’s byline date and publication metadata agree on 25 October 2011. The piece is about primary school devices and related teacher training."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "Documentary program and small descriptive studies support a low evidence rating. Current listings establish program continuity more clearly than scale. The 2009 enabling resolution is archived at https://siteal.iiep.unesco.org/bdnp/589/proyecto-canaima-educativo-elaboracion-contenidos-educativos-digitalizados. UNESCO SITEAL still includes the project among nationwide technology initiatives at https://siteal.iiep.unesco.org/pais/educacion-pdf/venezuela#page=8. Recent domestic school-delivery volumes were not independently verified."
+      }
+    },
+    {
+      "id": "venezuela-misiones-educativas",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].source",
+            "current": "IVAD Survey",
+            "correct": "IVAD survey as reproduced in Luis Bravo Jáuregui (2009), Revista de Pedagogía",
+            "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S0798-97922009000100002&script=sci_arttext",
+            "note": "The source records opinions of respondents. Its text above the quoted figures does not establish the sample size or causal effect."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Efficiency rating",
+              "effect": "0.25-0.35 (close to inefficient)",
+              "source": "Dialnet 2015"
+            },
+            "correct": "The model’s annual efficiency intervals in metropolitan Mérida were 0.263–0.329 (2013), 0.291–0.355 (2014), and 0.254–0.324 (2015). Source: Contreras-Guillén and Hurtado-Briceño (2017), Table 4.",
+            "evidenceUrl": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf#page=21",
+            "note": "These are local, combined annual indices rather than separate estimates for each mission nationwide."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Eficiencia de las Misiones Sociales de Venezuela",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Darwin Diskey Contreras-Guillén and Alberto José Hurtado-Briceño",
+            "year": 2017,
+            "title": "Eficiencia de las misiones sociales de educación utilizando lógica difusa",
+            "journal": "Panorama Económico",
+            "url": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf",
+            "keyFinding": "A descriptive fuzzy-logic model classified the combined educational missions in metropolitan Mérida as almost inefficient to close to inefficient during 2013–2015."
+          },
+          "evidenceUrl": "https://dialnet.unirioja.es/descarga/articulo/6543967.pdf",
+          "note": "The publication date is 2017. The measured period is 2013–2015 in metropolitan Mérida. The indices summarize performance under a fuzzy-logic model and should not be generalized nationally."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Las misiones educativas: ¿política pública para la inclusión o estrategia para el clientelismo político?",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Mabel Mundó",
+            "journal": "Cuadernos del CENDES",
+            "url": "https://ve.scielo.org/scielo.php?pid=S1012-25082009000200003&script=sci_arttext"
+          },
+          "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1012-25082009000200003&script=sci_arttext",
+          "note": "The exact-title article is by Mabel Mundó. The cited names belong to a different 2008 study, Las misiones sociales en Venezuela, at https://collections.fes.de/publikationen/ident/fes/05576."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited study is descriptive and local. There is separate evidence on Robinson literacy outcomes at https://doi.org/10.1086/590461, which should be scoped to Robinson rather than used for all three. A government filing to the OAS confirms the 2003 launches at https://scm.oas.org/pdfs/2006/cp17346.pdf. Sucre state lists all three missions at https://fundesoes.com.ve/, and https://metrolosteques.gob.ve/metro-los-teques-inicia-actividades-educativas-en-el-ceia-manuelita-saenz-y-la-mision-ribas/ documents an active Ribas cohort in 2026. These establish continuation, with less direct evidence on current Robinson and Sucre scale."
+      }
+    }
+  ]
+}

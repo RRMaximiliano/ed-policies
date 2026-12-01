@@ -1,13 +1,11 @@
 import type { MetadataRoute } from 'next';
-import policiesData from '@/data/policies.json';
-import { COUNTRY_LABELS, POLICY_TYPE_LABELS, Policy } from '@/types/policy';
+import { allPolicies } from '@/data/catalog';
+import { COUNTRY_LABELS, POLICY_TYPE_LABELS } from '@/types/policy';
 import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const allPolicies = policiesData as Policy[];
-
   const staticPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: 'weekly', priority: 1 },
     { url: `${SITE_URL}/about`, changeFrequency: 'monthly', priority: 0.5 },
@@ -18,7 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const policyPages: MetadataRoute.Sitemap = allPolicies.map((policy) => ({
     url: `${SITE_URL}/policies/${policy.id}`,
     changeFrequency: 'monthly',
-    priority: 0.8,
+    // A listed page is one sentence and its sources; a documented page is the full review.
+    priority: policy.entryType === 'documented' ? 0.8 : 0.6,
   }));
 
   const countryPages: MetadataRoute.Sitemap = Object.keys(COUNTRY_LABELS).map((country) => ({
