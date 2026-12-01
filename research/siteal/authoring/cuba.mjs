@@ -38,7 +38,6 @@ const GOC_2021_O85 = 'https://www.mined.gob.cu/wp-content/uploads/2021/08/goc-20
 const DL_350_2017 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_decreto_ley_ndeg_350_de_2017_de_la_capacitacion_de_los_trabajadores.pdf';
 const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/resolucion_no._16_2021.pdf';
 // Council of Ministers Acuerdo 10207, Gaceta Oficial Extraordinaria No. 101 of 29/12/2025.
-const GOC_2025_EX101 = 'https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2025-ex101.pdf';
 
 function label(url) {
   const h = new URL(url).hostname;
