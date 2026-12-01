@@ -187,6 +187,7 @@ const G = [
     nameLocal: "Basic Education Improvement Project",
     instrument: { type: "program", reference: "SU0023, Loan 1521/OC-SU" },
     yearStart: 2003,
+    yearEnd: 2012,
     active: false,
     types: ["governance", "infrastructure"],
     pops: ["primary"],
@@ -196,6 +197,7 @@ const G = [
     yearExpect: ["SU0023", "Approval Date December 17, 2003"],
     statusUrl: "https://www.iadb.org/en/project/SU0023",
     statusExpect: ["SU0023 Approval Date December 17, 2003 Project Status Closed"],
+    note: "The completion report gives 31 March 2012 as the current date of final disbursement.",
   },
   {
     name: "Second Basic Education Improvement Program (2nd BEIP)",
