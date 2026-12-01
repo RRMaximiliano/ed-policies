@@ -1,11 +1,10 @@
 'use client';
 
 import { useMemo } from 'react';
-import { Policy, FilterState } from '@/types/policy';
+import { PolicyIndexEntry, FilterState } from '@/types/policy';
 import { useSearch } from './useSearch';
-import { studyCount } from '@/lib/format';
 
-function filterPolicies(policies: Policy[], filters: FilterState): Policy[] {
+function filterPolicies(policies: PolicyIndexEntry[], filters: FilterState): PolicyIndexEntry[] {
   return policies.filter((policy) => {
     // Country filter
     if (filters.countries.length > 0 && !filters.countries.includes(policy.country)) {
@@ -62,10 +61,10 @@ function filterPolicies(policies: Policy[], filters: FilterState): Policy[] {
 }
 
 export function usePolicies(
-  allPolicies: Policy[],
+  allPolicies: PolicyIndexEntry[],
   filters: FilterState
 ): {
-  policies: Policy[];
+  policies: PolicyIndexEntry[];
   totalCount: number;
   filteredCount: number;
   stats: {
@@ -89,7 +88,7 @@ export function usePolicies(
     const countries = new Set(allPolicies.map((p) => p.country));
     const activeCount = allPolicies.filter((p) => p.isActive).length;
     // Evaluated means a documented policy with at least one evaluation study.
-    const evaluatedCount = allPolicies.filter((p) => (studyCount(p) ?? 0) > 0).length;
+    const evaluatedCount = allPolicies.filter((p) => (p.studyCount ?? 0) > 0).length;
     const highEvidenceCount = allPolicies.filter((p) => p.evidenceQuality === 'high').length;
 
     return {
@@ -109,7 +108,7 @@ export function usePolicies(
 }
 
 // Hook to get filter options with counts
-export function useFilterOptions(policies: Policy[]) {
+export function useFilterOptions(policies: PolicyIndexEntry[]) {
   return useMemo(() => {
     const countryCounts = new Map<string, number>();
     const typeCounts = new Map<string, number>();

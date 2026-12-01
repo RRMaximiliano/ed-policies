@@ -1,6 +1,6 @@
 'use client';
 
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {
@@ -15,7 +15,7 @@ import {
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { allPolicies } from '@/data/catalog';
+import { fetchPolicyRecord } from '@/lib/data';
 import { BackLink } from '@/components/layout/IndexHeader';
 import { formatPlace, formatYears } from '@/lib/format';
 
@@ -27,9 +27,8 @@ export function CompareClient() {
     .split(',')
     .filter(Boolean)
     .slice(0, compareLimit);
-  const selectedPolicies = requestedIds
-    .map((id) => allPolicies.find((policy) => policy.id === id))
-    .filter((policy): policy is Policy => Boolean(policy));
+  const loaded = usePolicyRecords(requestedIds.join(','));
+  const selectedPolicies = loaded?.policies ?? [];
 
   return (
     <div className="shell-wide pt-8 md:pt-10">
@@ -44,10 +43,19 @@ export function CompareClient() {
       </p>
 
       <div className="mt-12">
-        {selectedPolicies.length === 0 ? (
+        {requestedIds.length > 0 && !loaded ? (
+          <p className="meta border-t border-border pt-6 text-muted-foreground" role="status">
+            Loading the policies
+          </p>
+        ) : selectedPolicies.length === 0 ? (
           <EmptyCompareState />
         ) : (
           <>
+            {loaded && loaded.missing > 0 && (
+              <p className="mb-6 text-sm text-muted-foreground">
+                {loaded.missing} of the requested policies did not load.
+              </p>
+            )}
             {selectedPolicies.length === 1 && (
               <p className="mb-6 text-sm text-muted-foreground">
                 Add at least one more policy from the browser to compare.
@@ -59,6 +67,34 @@ export function CompareClient() {
       </div>
     </div>
   );
+}
+
+// Full records load from /data/policies/<id>.json, so this page does not
+// bundle the catalog. An unknown id in the URL counts as missing.
+function usePolicyRecords(idList: string) {
+  const [result, setResult] = useState<{
+    idList: string;
+    policies: Policy[];
+    missing: number;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!idList) return;
+    let cancelled = false;
+    Promise.allSettled(idList.split(',').map((id) => fetchPolicyRecord(id))).then((results) => {
+      if (cancelled) return;
+      setResult({
+        idList,
+        policies: results.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : [])),
+        missing: results.filter((r) => r.status === 'rejected').length,
+      });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [idList]);
+
+  return result?.idList === idList ? result : null;
 }
 
 function EmptyCompareState() {

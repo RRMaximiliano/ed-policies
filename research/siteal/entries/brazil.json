@@ -42,6 +42,54 @@
     "_statusUrl": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
   },
   {
+    "id": "brazil-plano-nacional-pela-primeira-infancia-2010",
+    "entryType": "listed",
+    "name": "National Early Childhood Plan",
+    "nameLocal": "Plano Nacional pela Primeira Infância",
+    "acronym": "PNPI",
+    "country": "brazil",
+    "instrument": {
+      "type": "plan"
+    },
+    "yearStart": 2010,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "early-childhood",
+      "governance"
+    ],
+    "affectedPopulations": [
+      "early-childhood"
+    ],
+    "summaryShort": "Sets long-term goals and actions to protect and promote the rights of children under six in health, education, social assistance and family life.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/102/plan-nacional-primera-infancia",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/mais-programas/estrategias-intersetorial-para-a-prevencao-de-violencias-e-acidentes",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://brasilparticipativo.presidencia.gov.br/assemblies/conanda/media",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        102
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-crianca/mais-programas/estrategias-intersetorial-para-a-prevencao-de-violencias-e-acidentes",
+    "_statusUrl": "https://brasilparticipativo.presidencia.gov.br/assemblies/conanda/media",
+    "_note": "CONANDA approved the plan in December 2010. The council’s current thematic plans page lists the revised version through 2030."
+  },
+  {
     "id": "brazil-programa-crianca-feliz-2016",
     "entryType": "listed",
     "name": "Happy Child Program",
@@ -346,6 +394,56 @@
     "_note": "Created by Decreto 5.478/2005 for federal technical institutions; Decreto 5.840/2006 replaced it and widened the program. Planalto's compiled text of Decreto 5.840, last updated in 2019, shows no revocation. SITEAL holds the 2007 program document."
   },
   {
+    "id": "brazil-programa-nacional-de-educacao-do-campo-2013",
+    "entryType": "listed",
+    "name": "National Rural Education Program",
+    "nameLocal": "Programa Nacional de Educação do Campo",
+    "acronym": "PRONACAMPO",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria MEC 86/2013"
+    },
+    "yearStart": 2013,
+    "yearEnd": 2025,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "access",
+      "infrastructure"
+    ],
+    "affectedPopulations": [
+      "rural"
+    ],
+    "summaryShort": "Supported rural and quilombola schools with teacher training, teaching materials, school buildings and technical courses until its creating ordinance was revoked in 2025.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/934/programa-nacional-educacion-rural-pronacampo",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/mme/pt-br/arquivos/do-04-02-2013-s1.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.sijur.com.br/dou/2025/07/25/portaria-mec-538-gabinete-do-ministro.html",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        934
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/mme/pt-br/arquivos/do-04-02-2013-s1.pdf",
+    "_statusUrl": "https://www.sijur.com.br/dou/2025/07/25/portaria-mec-538-gabinete-do-ministro.html",
+    "_note": "Portaria 86 created the original program. The gazette transcription records repeal on publication of Portaria 538 in July 2025 and the creation of the broader Novo Pronacampo policy."
+  },
+  {
     "id": "brazil-programa-nacional-de-acesso-ao-ensino-tecnico-e-2011",
     "entryType": "listed",
     "name": "National Program for Access to Technical Education and Employment",
@@ -497,6 +595,51 @@
     "_yearUrl": "https://www.planalto.gov.br/ccivil_03/decreto/1980-1989/1985-1987/d91542.htm",
     "_statusUrl": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/D9099.htm",
     "_note": "Decreto 91.542/1985 created the Programa Nacional do Livro Didático. Decreto 9.099/2017, the current instrument, merged it with the school library program under the present name."
+  },
+  {
+    "id": "brazil-programa-bpc-na-escola-2007",
+    "entryType": "listed",
+    "name": "BPC at School Program",
+    "nameLocal": "Programa BPC na Escola",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria Normativa Interministerial 18/2007"
+    },
+    "yearStart": 2007,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "inclusive-ed",
+      "access"
+    ],
+    "affectedPopulations": [
+      "primary",
+      "secondary",
+      "low-income"
+    ],
+    "summaryShort": "Tracks school access for children and teens with disabilities who receive the Continuous Cash Benefit and helps remove the barriers that keep them out of school.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/2349/beneficio-pago-continuo-escuela",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://fnas.mds.gov.br/wp-content/uploads/2026/11/GUIA_DIDATICO_NORMATIVAS-vlogos.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        2349
+      ]
+    },
+    "_yearUrl": "https://fnas.mds.gov.br/wp-content/uploads/2026/11/GUIA_DIDATICO_NORMATIVAS-vlogos.pdf",
+    "_statusUrl": "https://fnas.mds.gov.br/wp-content/uploads/2026/11/GUIA_DIDATICO_NORMATIVAS-vlogos.pdf",
+    "_note": "The federal social assistance fund’s 2026 implementation guide identifies the 2007 creating ordinance and sets out the current program’s funding framework."
   },
   {
     "id": "brazil-programa-de-inovacao-educacao-conectada-2017",
@@ -864,6 +1007,152 @@
     "_note": "Challenged in the Supreme Court (ADI 6590) and revoked by Decreto 11.370/2023."
   },
   {
+    "id": "brazil-plano-nacional-de-pos-graduacao-2011-2020-2010",
+    "entryType": "listed",
+    "name": "National Graduate Education Plan 2011-2020",
+    "nameLocal": "Plano Nacional de Pós-Graduação 2011-2020",
+    "acronym": "PNPG",
+    "country": "brazil",
+    "instrument": {
+      "type": "plan"
+    },
+    "yearStart": 2010,
+    "yearEnd": 2020,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "higher-ed-access",
+      "governance"
+    ],
+    "affectedPopulations": [
+      "tertiary"
+    ],
+    "summaryShort": "Set goals for expanding and evaluating master's and doctoral programs for 2011 to 2020.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3538/plan-nacional-posgrado-2011-2020",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/pnpg-miolo-v2-pdf/@@download/file",
+        "label": "CAPES",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/capes/pt-br/assuntos/noticias/capes-celebra-74-anos-e-lanca-vii-plano-nacional-de-pos-graduacao",
+        "label": "CAPES",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3538
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/pnpg-miolo-v2-pdf/@@download/file",
+    "_statusUrl": "https://www.gov.br/capes/pt-br/assuntos/noticias/capes-celebra-74-anos-e-lanca-vii-plano-nacional-de-pos-graduacao",
+    "_note": "The CAPES plan has a titled term ending in 2020. CAPES launched the successor in 2025 after a pandemic delay."
+  },
+  {
+    "id": "brazil-plano-nacional-de-formacao-de-professores-da-2009",
+    "entryType": "listed",
+    "name": "National Plan for the Training of Basic Education Teachers",
+    "nameLocal": "Plano Nacional de Formação de Professores da Educação Básica",
+    "acronym": "PARFOR",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria Normativa MEC 9/2009"
+    },
+    "yearStart": 2009,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "teachers"
+    ],
+    "summaryShort": "Funds higher education institutions to run special degree classes for in-service public school teachers who lack a degree, a teaching degree or one in the subject they teach.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3543/plan-nacional-formacion-docente-educacion-basica-parfor",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2009/resolucao-cd-fnde-no-48-de-4-de-setembro-de-2009",
+        "label": "FNDE",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+        "label": "CAPES",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3543
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2009/resolucao-cd-fnde-no-48-de-4-de-setembro-de-2009",
+    "_statusUrl": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+    "_note": "Portaria Normativa 9 established the plan on 30 June 2009. CAPES posts its continuing enrollment calendar."
+  },
+  {
+    "id": "brazil-programa-escola-acessivel-2007",
+    "entryType": "listed",
+    "name": "Accessible School Program",
+    "nameLocal": "Programa Escola Acessível",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Decreto 6.094/2007"
+    },
+    "yearStart": 2007,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "inclusive-ed",
+      "infrastructure"
+    ],
+    "affectedPopulations": [
+      "primary",
+      "secondary"
+    ],
+    "summaryShort": "Gives public schools money through the PDDE to make buildings accessible and buy assistive technology for students with disabilities.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3546/programa-escuela-accesible",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.fnde.gov.br/phocadownload/fnde/legislacao/resolucoes/2011/res027_02062011_manual_escola_acessivel.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/pt-br/servicos/obter-recursos-para-obras-de-acessibilidade-em-escolas-publicas",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3546
+      ]
+    },
+    "_yearUrl": "https://www.fnde.gov.br/phocadownload/fnde/legislacao/resolucoes/2011/res027_02062011_manual_escola_acessivel.pdf",
+    "_statusUrl": "https://www.gov.br/pt-br/servicos/obter-recursos-para-obras-de-acessibilidade-em-escolas-publicas",
+    "_note": "The MEC manual traces creation to 2007 and distinguishes the 2008 move into PDDE funding. The federal services portal describes current access to funds."
+  },
+  {
     "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
     "entryType": "listed",
     "name": "National Civic-Military Schools Program",
@@ -907,6 +1196,149 @@
     "_yearUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D10004.htm",
     "_statusUrl": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D10004.htm",
     "_note": "Revoked by Decreto 10.611/2023."
+  },
+  {
+    "id": "brazil-programa-escola-da-terra-2013",
+    "entryType": "listed",
+    "name": "Escola da Terra",
+    "nameLocal": "Programa Escola da Terra",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria MEC 579/2013"
+    },
+    "yearStart": 2013,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "teachers",
+      "rural"
+    ],
+    "summaryShort": "Trains teachers in rural multigrade and quilombola schools and supplies teaching materials suited to rural communities.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3550/escuela-tierra-ordenanza-5792013",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/mec/pt-br/media/pronacampo/pdf/modelo_edital_tutores_escola_terra.pdf",
+        "label": "Ministério da Educação",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://portal.ifrn.edu.br/campus/canguaretama/noticias/encerramento-do-curso-de-aperfeicoamento-escola-da-terra/",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3550
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/mec/pt-br/media/pronacampo/pdf/modelo_edital_tutores_escola_terra.pdf",
+    "_statusUrl": "https://portal.ifrn.edu.br/campus/canguaretama/noticias/encerramento-do-curso-de-aperfeicoamento-escola-da-terra/",
+    "_note": "A federal institute reports completion of its December 2025 teacher training cohort under Escola da Terra. The closing event applies to the cohort."
+  },
+  {
+    "id": "brazil-acao-saberes-indigenas-na-escola-2013",
+    "entryType": "listed",
+    "name": "Indigenous Knowledge in School",
+    "nameLocal": "Ação Saberes Indígenas na Escola",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria MEC 1.061/2013"
+    },
+    "yearStart": 2013,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "indigenous-ed",
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "indigenous",
+      "teachers"
+    ],
+    "summaryShort": "Trains indigenous teachers in literacy and teaching in indigenous languages and Portuguese and funds teaching materials for indigenous schools.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3552/saberes-indigenas-escuela-ordenanza-982013",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2013/resolucao-cd-fnde-no-54-de-12-de-dezembro-de-2013",
+        "label": "FNDE",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://sistemas.semas.pa.gov.br/legislacao/files/compendio_politica_indigenista_volume3.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3552
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2013/resolucao-cd-fnde-no-54-de-12-de-dezembro-de-2013",
+    "_statusUrl": "https://sistemas.semas.pa.gov.br/legislacao/files/compendio_politica_indigenista_volume3.pdf",
+    "_note": "FNDE’s 2013 scholarship resolution cites the ordinance establishing the action. The April 2025 ordinance sets implementation rules and creates a collaboration network."
+  },
+  {
+    "id": "brazil-programa-incluir-acessibilidade-na-educacao-2005",
+    "entryType": "listed",
+    "name": "Incluir Program (Accessibility in Higher Education)",
+    "nameLocal": "Programa Incluir: Acessibilidade na Educação Superior",
+    "country": "brazil",
+    "instrument": {
+      "type": "program"
+    },
+    "yearStart": 2005,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "inclusive-ed"
+    ],
+    "affectedPopulations": [
+      "tertiary"
+    ],
+    "summaryShort": "Funds federal universities to set up accessibility units and remove physical, communication and teaching barriers for students with disabilities.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3555/programa-incluir",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://caadis.ufersa.edu.br/acoes/",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.ufrb.edu.br/proplan/images/DOCUMENTOS/PGO_2025.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3555
+      ]
+    },
+    "_yearUrl": "https://caadis.ufersa.edu.br/acoes/",
+    "_statusUrl": "https://www.ufrb.edu.br/proplan/images/DOCUMENTOS/PGO_2025.pdf",
+    "_note": "A participating federal university’s program history dates the first federal calls to 2005. The 2025 federal university budget schedules spending under the program."
   },
   {
     "id": "brazil-programa-de-bolsa-permanencia-2013",
@@ -1045,6 +1477,55 @@
     "_yearUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11692.htm",
     "_statusUrl": "https://www.gov.br/mec/pt-br/projovem",
     "_note": "Replaced the 2005 Projovem (Lei 11.129/2005, in gaps). The law sets four strands (Adolescente, Urbano, Campo and Trabalhador); the MEC page lists only the Urbano and Campo strands it runs."
+  },
+  {
+    "id": "brazil-programa-nacional-de-reestruturacao-e-aquisicao-2007",
+    "entryType": "listed",
+    "name": "National Program for Restructuring and Equipping Public Early Childhood Schools",
+    "nameLocal": "Programa Nacional de Reestruturação e Aquisição de Equipamentos para a Rede Escolar Pública de Educação Infantil",
+    "acronym": "Proinfância",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Resolução CD/FNDE 6/2007"
+    },
+    "yearStart": 2007,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "early-childhood",
+      "infrastructure"
+    ],
+    "affectedPopulations": [
+      "early-childhood"
+    ],
+    "summaryShort": "Funds municipalities to build and equip public daycare centers and preschools to standard federal designs.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/3620/programa-nacional-reestructuracion-adquisicion-equipamiento-red-escuelas-publicas",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2007/resolucao-cd-fnde-no-6-de-24-de-abril-de-2007",
+        "label": "FNDE",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2026/programas-educacionais/par-e-novo-pac",
+        "label": "FNDE",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        3620
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2007/resolucao-cd-fnde-no-6-de-24-de-abril-de-2007",
+    "_statusUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2026/programas-educacionais/par-e-novo-pac",
+    "_note": "The creating FNDE resolution is dated April 2007. FNDE’s management report and current program page describe ongoing work and funding."
   },
   {
     "id": "brazil-programa-auxilio-brasil-2021",
@@ -1436,6 +1917,53 @@
     "_statusUrl": "https://www.gov.br/mec/pt-br/escolas-conectadas"
   },
   {
+    "id": "brazil-programa-institucional-de-fomento-e-inducao-da-2021",
+    "entryType": "listed",
+    "name": "Institutional Program to Foster Innovation in Teacher Training",
+    "nameLocal": "Programa Institucional de Fomento e Indução da Inovação da Formação Inicial e Continuada de Professores e Diretores Escolares",
+    "country": "brazil",
+    "instrument": {
+      "type": "program",
+      "reference": "Portaria MEC 412/2021, amended by Portaria MEC 505/2024"
+    },
+    "yearStart": 2021,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "teachers"
+    ],
+    "summaryShort": "Funds higher education institutions to offer new teaching degree and continuing education courses for basic education teachers and principals.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/5069/programa-institucional-promocion-induccion-innovacion-formacion-docente-inicial-continua",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/mec/pt-br/media/acesso_informacacao/pdf/RELATRIOCGIRC.pdf",
+        "label": "Ministério da Educação",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://ufpi.br/images/Portarias/Portarias%202025/CAMEN%20942.pdf",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        5069
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/mec/pt-br/media/acesso_informacacao/pdf/RELATRIOCGIRC.pdf",
+    "_statusUrl": "https://ufpi.br/images/Portarias/Portarias%202025/CAMEN%20942.pdf",
+    "_note": "Portaria 412 instituted PRIL in 2021. A participating federal university’s 2025 course instrument documents implementation. MEC’s evaluation gives a planned term and does not report closure."
+  },
+  {
     "id": "brazil-pacto-nacional-pela-retomada-de-obras-e-de-2023",
     "entryType": "listed",
     "name": "National Pact to Resume Construction Works and Engineering Services for Basic and Vocational Education and Health",
@@ -1578,6 +2106,49 @@
     "_yearUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12686.htm",
     "_statusUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12686.htm",
     "_note": "Decreto 12.773/2025 amended article 1 to state the right to inclusion in mainstream classes and schools."
+  },
+  {
+    "id": "brazil-estrategia-brasileira-de-educacao-midiatica-2023",
+    "entryType": "listed",
+    "name": "Brazilian Media Education Strategy",
+    "nameLocal": "Estratégia Brasileira de Educação Midiática",
+    "country": "brazil",
+    "instrument": {
+      "type": "plan"
+    },
+    "yearStart": 2023,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "curriculum",
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "all",
+      "teachers"
+    ],
+    "summaryShort": "Trains teachers in media education and promotes the teaching of skills for reading, checking and producing media in and out of school.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://siteal.iiep.unesco.org/bdnp/5248/estrategia-brasilena-educacion-mediatica",
+        "label": "SITEAL (IIEP-UNESCO)",
+        "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://www.gov.br/secom/pt-br/assuntos/educacao-midiatica/inicio/",
+        "label": "Governo do Brasil",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "provenance": {
+      "siteal": [
+        5248
+      ]
+    },
+    "_yearUrl": "https://www.gov.br/secom/pt-br/assuntos/educacao-midiatica/inicio/",
+    "_statusUrl": "https://www.gov.br/secom/pt-br/assuntos/educacao-midiatica/inicio/",
+    "_note": "The issuing secretariat identifies the first version in 2023 and its current second version in 2025."
   },
   {
     "id": "brazil-decreto-12-456-2025-sobre-a-oferta-de-educacao-a-2025",

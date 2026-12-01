@@ -138,6 +138,13 @@ export function FilterSidebar({
           {/* Countries */}
           <FilterSection title="Country">
             {(Object.keys(COUNTRY_LABELS) as Country[])
+              // A country with no policies yet has nothing to filter to.
+              .filter(
+                (country) =>
+                  !countryCounts ||
+                  (countryCounts.get(country) ?? 0) > 0 ||
+                  countries.includes(country)
+              )
               .sort((a, b) => COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b]))
               .map((country) => (
                 <FilterCheckbox

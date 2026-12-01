@@ -6,11 +6,34 @@ import {
   EvidenceQuality,
   PolicyType,
 } from '@/types/policy';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Download } from 'lucide-react';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
 import { allPolicies } from '@/data/catalog';
+import {
+  BASE_PATH,
+  CITATION_AUTHOR,
+  CITATION_VERSION,
+  CITATION_YEAR,
+  REPO_URL,
+  SITE_NAME,
+  SITE_URL,
+} from '@/lib/site';
 const countryCount = new Set(allPolicies.map((policy) => policy.country)).size;
+
+// Row counts at build time. scripts/export-data.mjs writes the files from the same
+// policies.json before the build, one CSV row per policy and one per evaluation study.
+const studyTotal = allPolicies.reduce(
+  (total, policy) => total + (policy.entryType === 'documented' ? (policy.evaluations?.length ?? 0) : 0),
+  0,
+);
+const count = new Intl.NumberFormat('en-US');
+
+const DOWNLOADS = [
+  { label: 'Policies', file: 'policies.csv', rows: `${count.format(allPolicies.length)} rows` },
+  { label: 'Evaluation studies', file: 'studies.csv', rows: `${count.format(studyTotal)} rows` },
+  { label: 'Full catalog', file: 'policies.json', rows: `${count.format(allPolicies.length)} records` },
+];
 
 export const metadata = {
   title: 'About and methodology | Latin America Education Policy Database',
@@ -176,6 +199,61 @@ export default function AboutPage() {
               </li>
             ))}
           </ul>
+        </ReadingSection>
+
+        <ReadingSection title="Download the data">
+          <p>
+            The catalog is free to download. The CSV files have one row per policy and one row
+            per evaluation study, joined on the policy id. They are UTF-8 and open in Excel with
+            accents intact. The JSON file holds every field of every entry.
+          </p>
+          <ul className="mt-6 border-t border-border">
+            {DOWNLOADS.map((item) => (
+              <li key={item.file} className="border-b border-border">
+                <a
+                  href={`${BASE_PATH}/data/${item.file}`}
+                  download
+                  className="flex items-baseline justify-between gap-4 py-2.5 text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                >
+                  <span>
+                    {item.label}
+                    <span className="meta ml-2 text-muted-foreground">{item.file}</span>
+                  </span>
+                  <span className="meta flex items-center gap-2 text-muted-foreground">
+                    {item.rows}
+                    <Download className="h-4 w-4" aria-hidden />
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-sm text-muted-foreground">
+            Codes such as country, policy type and evidence level match policies.json. List
+            fields are separated by semicolons. The study count is empty for a listed policy,
+            because nobody has searched for its evaluation studies yet.
+          </p>
+          <p className="mt-4">
+            The data and the code are released under the MIT license.
+          </p>
+          <h3 className="mt-8 font-sans text-base font-medium tracking-normal text-foreground">
+            How to cite
+          </h3>
+          <p className="mt-2 text-foreground">
+            {CITATION_AUTHOR}. {CITATION_YEAR}. <em>{SITE_NAME}</em>. Version {CITATION_VERSION}.{' '}
+            {SITE_URL}
+          </p>
+          <p className="mt-4">
+            To cite one policy, cite its page, which has a stable address under /policies. The{' '}
+            <a
+              href={REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent underline-offset-4 hover:underline"
+            >
+              repository
+            </a>{' '}
+            has a CITATION.cff file, so GitHub can export this citation as APA or BibTeX.
+          </p>
         </ReadingSection>
 
         <ReadingSection title="Limitations">

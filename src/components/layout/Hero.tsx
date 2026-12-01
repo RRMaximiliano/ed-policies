@@ -1,4 +1,5 @@
 import { CountryMap } from '@/components/layout/CountryMap';
+import { formatCount } from '@/lib/format';
 
 interface HeroProps {
   totalPolicies: number;
@@ -29,7 +30,7 @@ export function Hero({
           Education policies of Latin America
         </h1>
         <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
-          A catalog of {totalPolicies} education policies from {countryCount} countries in Latin
+          A catalog of {formatCount(totalPolicies)} education policies from {countryCount} countries in Latin
           America and the Caribbean, evaluated or not. Where research exists, a policy has an
           evidence rating and a list of evaluation studies.
         </p>
@@ -41,7 +42,7 @@ export function Hero({
                   ·
                 </span>
               )}
-              <span className="text-foreground">{count.value}</span> {count.label}
+              <span className="text-foreground">{formatCount(count.value)}</span> {count.label}
             </span>
           ))}
         </p>

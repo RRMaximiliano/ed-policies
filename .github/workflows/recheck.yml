@@ -1,0 +1,72 @@
+name: Source recheck
+
+# Monthly: refetch every cited URL (scripts/recheck-sources.mjs) and open or update
+# one issue, "Source recheck <YYYY-MM>", with the counts, every DEAD and CHANGED URL
+# with the entries citing it, and the watchlist items that are due. Dead URLs never
+# fail the job; only a script error does. The job never commits or pushes: the full
+# result is kept as a run artifact.
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: source-recheck
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install pdftotext
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          pdftotext -v
+
+      - name: Recheck sources
+        run: npm run recheck
+
+      - name: Keep the result
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-recheck-${{ github.run_id }}
+          path: research/recheck/
+          retention-days: 90
+
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title="$(node scripts/recheck-report.mjs --latest --title)"
+          body="$RUNNER_TEMP/recheck-issue.md"
+          node scripts/recheck-report.mjs --latest --run-url "$RUN_URL" > "$body"
+          number="$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+            --jq "map(select(.title == \"$title\")) | first | .number // empty")"
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$body"
+            echo "Updated issue #$number: $title"
+          else
+            gh issue create --title "$title" --body-file "$body"
+          fi

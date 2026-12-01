@@ -60,7 +60,8 @@ becomes documented when someone writes the review.
       "label": "Diario Oficial de la Federación",
       "accessed": "2026-11-30"
     }
-  ]
+  ],
+  "lastChecked": { "date": "2026-12-01", "log": "research/siteal/summary-pass/mexico.json" }
 }
 ```
 
@@ -86,6 +87,10 @@ Rules for a listed entry:
   `"evidenceSearch": { "searchedAt": "YYYY-MM-DD", "searches": 12, "log": "research/evaluations/a.json" }`,
   where `log` is the file in this repository that lists every query. A search that finds
   studies turns the entry into a documented one.
+- `relatedDocumented` is optional. Set it to the id of a documented entry when that
+  entry holds the evaluation evidence for this policy, for example a law that governs a
+  program the catalog documents. The evidence stays `"not-reviewed"`, and the record
+  page links the documented entry. The validator checks that the id is a documented entry.
 - `policyTypes` has one to three values.
 - Leave out the documented fields (`summaryLong`, `objectives`, `mechanisms`,
   `impactSummary`, `keyOutcomes`, `evaluations`, `keyReferences`). The validator rejects
@@ -144,9 +149,24 @@ and `sources` work the same way as on a listed entry and are optional here.
       "keyFinding": "Main finding from the study"
     }
   ],
-  "keyReferences": []
+  "keyReferences": [],
+  "lastChecked": { "date": "2026-12-01", "log": "research/documented/fixes-1.json" }
 }
 ```
+
+## Last checked
+
+Every entry, listed or documented, carries
+`"lastChecked": { "date": "YYYY-MM-DD", "log": "research/..." }`: the date someone last
+read the entry against its sources, and the file in this repository that records that
+check. The record page shows it under the sources and links the log. The validator
+requires the field, a real date, and a log path under `research/` that exists.
+
+When you check an entry against its sources, commit the check log under `research/`
+and update `lastChecked`. `node scripts/documented/apply-last-checked.mjs` sets it for
+the whole catalog from the existing logs (`research/documented/fixes-*`, `upgrades-*`
+and `check-*`, and `research/siteal/summary-pass/*`), taking the newest check for each
+entry, and lists any entry no log covers. Never set a date without a log behind it.
 
 ## Valid Field Values
 
@@ -229,6 +249,7 @@ Before submitting, please verify:
 - [ ] All evaluation studies have proper citations
 - [ ] DOIs or URLs provided where available
 - [ ] Key findings are supported by the cited sources
+- [ ] `lastChecked` names the log of the check you ran, if you checked the entry
 - [ ] `npm run validate` passes locally
 
 ## Code of Conduct

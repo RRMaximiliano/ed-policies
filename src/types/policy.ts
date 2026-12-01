@@ -1,6 +1,9 @@
-// Country type - countries represented in the current policy dataset
+// Country type - countries the catalog covers. A country can have no policies yet.
 export type Country =
   | 'argentina'
+  | 'bahamas'
+  | 'barbados'
+  | 'belize'
   | 'bolivia'
   | 'brazil'
   | 'chile'
@@ -11,19 +14,25 @@ export type Country =
   | 'ecuador'
   | 'el-salvador'
   | 'guatemala'
+  | 'guyana'
   | 'haiti'
   | 'honduras'
+  | 'jamaica'
   | 'mexico'
   | 'nicaragua'
   | 'panama'
   | 'paraguay'
   | 'peru'
+  | 'suriname'
+  | 'trinidad-and-tobago'
   | 'uruguay'
-  | 'venezuela'
-  | 'jamaica';
+  | 'venezuela';
 
 export const COUNTRY_LABELS: Record<Country, string> = {
   argentina: 'Argentina',
+  bahamas: 'The Bahamas',
+  barbados: 'Barbados',
+  belize: 'Belize',
   bolivia: 'Bolivia',
   brazil: 'Brazil',
   chile: 'Chile',
@@ -34,16 +43,19 @@ export const COUNTRY_LABELS: Record<Country, string> = {
   ecuador: 'Ecuador',
   'el-salvador': 'El Salvador',
   guatemala: 'Guatemala',
+  guyana: 'Guyana',
   haiti: 'Haiti',
   honduras: 'Honduras',
+  jamaica: 'Jamaica',
   mexico: 'Mexico',
   nicaragua: 'Nicaragua',
   panama: 'Panama',
   paraguay: 'Paraguay',
   peru: 'Peru',
+  suriname: 'Suriname',
+  'trinidad-and-tobago': 'Trinidad and Tobago',
   uruguay: 'Uruguay',
   venezuela: 'Venezuela',
-  jamaica: 'Jamaica',
 };
 
 // Policy type categories
@@ -230,6 +242,14 @@ export const INSTRUMENT_TYPE_LABELS: Record<InstrumentType, string> = {
   plan: 'Plan or strategy',
 };
 
+/** When an entry was last read against its sources, and the log that records the check. */
+export interface LastChecked {
+  /** YYYY-MM-DD */
+  date: string;
+  /** Repository path of the check log, e.g. "research/documented/fixes-1.json". */
+  log: string;
+}
+
 export interface Source {
   url: string;
   label: string;
@@ -266,6 +286,7 @@ interface PolicyBase {
    * can have more than one SITEAL record (a law and its program record).
    */
   provenance?: { siteal?: number[] };
+  lastChecked: LastChecked;
 }
 
 export interface DocumentedPolicy extends PolicyBase {
@@ -298,10 +319,44 @@ export interface ListedPolicy extends PolicyBase {
   evidenceQuality: 'not-reviewed' | 'none';
   /** Present exactly when evidenceQuality is 'none'. */
   evidenceSearch?: EvidenceSearch;
+  /**
+   * Id of the documented entry that holds the evaluation evidence for this
+   * policy (for example the program a law governs). Evidence stays 'not-reviewed'.
+   */
+  relatedDocumented?: string;
   sources: Source[];
 }
 
 export type Policy = DocumentedPolicy | ListedPolicy;
+
+/**
+ * The fields the home page browser needs, built from policies.json by
+ * scripts/build-policy-index.mjs (keep its INDEX_FIELDS in step). studyCount is
+ * null for a listed policy, as studyCount() in src/lib/format.ts.
+ */
+export type PolicyIndexEntry = Pick<
+  Policy,
+  | 'id'
+  | 'name'
+  | 'nameLocal'
+  | 'acronym'
+  | 'country'
+  | 'jurisdiction'
+  | 'instrument'
+  | 'yearStart'
+  | 'yearEnd'
+  | 'isActive'
+  | 'policyTypes'
+  | 'affectedPopulations'
+  | 'summaryShort'
+  | 'entryType'
+  | 'evidenceQuality'
+> & { studyCount: number | null };
+
+/** Long text the home page search reads, fetched once the first query is typed. */
+export type PolicySearchText = Partial<
+  Pick<DocumentedPolicy, 'summaryLong' | 'objectives' | 'impactSummary'>
+>;
 
 // Filter state interface
 export interface FilterState {

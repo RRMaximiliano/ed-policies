@@ -11,29 +11,50 @@ with no research is a first-class entry, never second-class.
 - `npm run verify` - validate data + check-design + typecheck + lint (run before any commit; CI runs it)
 - `npm run validate` - schema-check `src/data/policies.json` only (takes an optional path)
 - `npm run build` - static export to `out/` (one page per policy, country and topic)
+- `npm run data` - rebuild the home page index (`src/data/generated/policy-index.json`,
+  gitignored). `predev`, `prebuild` and `pretypecheck` run it; after editing
+  `policies.json` with the dev server running, run it again to refresh the home page.
 
 ## Architecture
 
 - **Data**: `src/data/policies.json` (one array) typed by `src/types/policy.ts`.
   `Policy` is a union on `entryType`: `DocumentedPolicy | ListedPolicy`. All label maps
   (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, `INSTRUMENT_TYPE_LABELS`, ...) live in the
-  types file. Read the JSON through `src/data/catalog.ts` (`allPolicies`,
-  `EARLIEST_POLICY_YEAR`), never by importing `policies.json` directly.
+  types file. Read the JSON through `src/data/catalog.ts` (`allPolicies`), never by
+  importing `policies.json` directly.
+- **Home page data**: the home page never imports the catalog. It reads
+  `src/data/policyIndex.ts` (`policyIndex`, `EARLIEST_POLICY_YEAR`), a light index of
+  `PolicyIndexEntry` rows (table, cards, timeline, filters, counts, compare tray, Cmd+K,
+  precomputed `studyCount`) built by `scripts/build-policy-index.mjs`; its
+  `INDEX_FIELDS` must match `PolicyIndexEntry`. Two static route handlers under
+  `src/app/data/` emit the rest: `/data/policies/<id>.json` (one full record, fetched
+  when the dialog opens and by `/compare`) and `/data/search-text.json` (summaryLong,
+  objectives and impactSummary, fetched on the first search query so Fuse matches the
+  long text). Fetch them through `src/lib/data.ts`, which adds the basePath from
+  `NEXT_PUBLIC_BASE_PATH` (set in `next.config.ts`). Only a client component on the home
+  page or `/compare` must avoid `catalog.ts`; prerendered pages read it freely.
 - **Listed vs documented**: a documented entry has the full review (summaryLong,
   objectives, mechanisms, evidence rating, outcomes, studies). A listed entry has the
   instrument, year, one sentence, and sources, and its evidence is `not-reviewed`
   (nobody has looked), which differs from `none` (looked, found nothing). A listed
   entry whose search found nothing is `none` and carries `evidenceSearch` (date, count,
-  repository path of the query log); the record page links the log. Narrow on
+  repository path of the query log); the record page links the log. A listed entry
+  whose evaluation evidence sits on a documented entry (a law governing a documented
+  program) stays `not-reviewed` and names it in `relatedDocumented`. Every entry
+  carries `lastChecked` (date and repository path of the log of the last check
+  against its sources), set by `scripts/documented/apply-last-checked.mjs` and shown
+  under the sources on the record page. Narrow on
   `entryType` before reading review fields; `studyCount()` in `src/lib/format.ts`
-  returns null for listed entries, and the table shows "-". `provenance.siteal` keys
+  returns null for listed entries (the index carries the same value as `studyCount`),
+  and the table shows "-". `provenance.siteal` keys
   entries merged from the SITEAL policy database.
 - **Validation**: `scripts/validate-policies.mjs` duplicates the enum lists on purpose
   (runs without TS). **Any schema change in `src/types/policy.ts` must update this
   script in the same commit.**
 - **Routes**: `/` (client-side browser: filters + table + dialog), `/policies/[id]`
   (static page per policy via `generateStaticParams`), `/countries/[country]`,
-  `/compare?policies=a,b`, `/about`, `/contribute`, `sitemap.ts`.
+  `/compare?policies=a,b` (client-side, fetches records), `/about`, `/contribute`,
+  `sitemap.ts`, and the static JSON under `/data/`.
 - **State**: `src/store/filterStore.ts` (Zustand, sessionStorage persist) +
   `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`).
 - **Search**: `src/hooks/useSearch.ts` (Fuse.js); command palette is Cmd/Ctrl+K.

@@ -1,0 +1,64 @@
+{
+  "commit": "913231ad",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01T20:30:00Z",
+  "results": [
+    {
+      "id": "panama-academia-bilingue-panama-para-el-futuro-2020",
+      "verdict": "OVERSTATES",
+      "current": "Creates an official, experimental public school of excellence in the City of Knowledge that teaches with a STEAM approach and international standards, with certified English.",
+      "proposedSummary": "Creates an official, experimental upper secondary school of excellence in the City of Knowledge for high-achieving students from every region, offering science and international baccalaureates.",
+      "evidenceUrl": "https://www.meduca.gob.pa/con-la-finalizacion-de-los-examenes-trimestrales-estudiantes-de-la-academia-bilingue-panama-para-el-futuro-culminan-el-primer-trimestre-escolar/",
+      "evidenceQuote": "centro educativo de educación media y de excelencia, de carácter oficial, en que aplican jóvenes panameños de alto rendimiento académico, de las 16 regiones educativas del país",
+      "note": "Neither cited source mentions a STEAM approach or certified English; the 2025 MEDUCA note describes a science and an international baccalaureate."
+    },
+    {
+      "id": "panama-ley-2-de-2003-2003",
+      "verdict": "OK",
+      "current": "Makes English teaching compulsory in public and private primary and secondary schools and requires the Education Ministry to fund intensive English learning in public schools from the first level.",
+      "note": "Articles 1 and 3: compulsory English in public and private first and second level schools; Ministry funds intensive English from the first level."
+    },
+    {
+      "id": "panama-ley-245-de-2021-que-establece-y-regula-la-2021",
+      "verdict": "OK",
+      "current": "Establishes home education as a distance education option from preschool through upper secondary school, with enrollment at a school and instruction arranged by the family.",
+      "note": "Articles 1 and 6: optional home education through distance modalities for the first and second levels; students enrolled at designated schools."
+    },
+    {
+      "id": "panama-ley-378-de-2023-2023",
+      "verdict": "OK",
+      "current": "Sets guidelines for a policy of education for sustainable development that reaches all students in public and private schools, formal and nonformal.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Ley 378 de 2023, que establece lineamientos para la implementación de la política de Educación para el Desarrollo Sostenible",
+          "correct": "Ley 378 de 2023",
+          "evidenceUrl": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2020/2023/LEY/Eloy%20Vivar_29773-B_2023_5_3_ASAMBLEA%20NACIONAL_378.pdf",
+          "note": "Number plus long epigraph takes the citation form, as Ley 2 de 2003 already does. The id changes to panama-ley-378-de-2023-2023."
+        }
+      ],
+      "note": "Article 2: EDS for all students, regular and non-regular, formal and nonformal, public and private. See recordProblems for the title. Id renamed from panama-ley-378-de-2023-que-establece-lineamientos-para-2023 after the nameLocal fix."
+    },
+    {
+      "id": "panama-programa-aprende-al-maximo-2016",
+      "verdict": "OK",
+      "current": "Runs a national program to strengthen reading comprehension, mathematical reasoning and scientific inquiry in basic education, starting with a third-grade national reading and writing test.",
+      "note": "Brochure: reading comprehension, logical-mathematical reasoning, scientific inquiry; first action a third-grade national reading and writing test in October 2016."
+    },
+    {
+      "id": "panama-programa-de-alfabetizacion-muevete-por-panama-2007",
+      "verdict": "OK",
+      "current": "Teaches reading, writing and basic math to people who cannot read, with video classes based on the Yo sí puedo method.",
+      "note": "MIDES 2025 report: Yo Sí Puedo method, people aged 10 and over, 1,415 people learned to read and write."
+    },
+    {
+      "id": "panama-programa-red-de-oportunidades-2006",
+      "verdict": "UNDERSTATES",
+      "current": "Gives conditional cash transfers to households in extreme poverty, tied to their use of health and education services.",
+      "proposedSummary": "Pays conditional cash transfers to poor households with at least one Panamanian member, tied to their use of health and education services.",
+      "evidenceUrl": "https://www.mides.gob.pa/wp-content/uploads/2026/02/MEMORIA2025.pdf",
+      "evidenceQuote": "Este programa está dirigido a hogares en situación de pobreza que cuentan con al menos una persona de nacionalidad panameña",
+      "note": "The 2006 target was extreme poverty (INEC road map); MIDES's 2025 report describes current eligibility as households in poverty."
+    }
+  ]
+}

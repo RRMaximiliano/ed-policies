@@ -5,3 +5,13 @@ export const SITE_ORIGIN = 'https://www.rrmaximiliano.com';
 export const SITE_URL = `${SITE_ORIGIN}/ed-policies`;
 export const SITE_NAME = 'Latin America Education Policy Database';
 export const REPO_URL = 'https://github.com/RRMaximiliano/ed-policies';
+
+// basePath from next.config.ts ('' in dev). Only for plain <a> links to files in
+// public/, such as the data downloads; next/link applies basePath itself.
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+
+// How to cite the database. Keep in step with CITATION.cff and .zenodo.json
+// (scripts/test/citation.test.mjs checks that they agree).
+export const CITATION_AUTHOR = 'Rodriguez Ramirez, Rony Rodrigo Maximiliano';
+export const CITATION_VERSION = '2026.12';
+export const CITATION_YEAR = 2026;

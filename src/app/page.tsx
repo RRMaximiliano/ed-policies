@@ -20,11 +20,11 @@ import {
   DEFAULT_POLICY_SORT,
   EvidenceQuality,
   POLICY_TYPE_LABELS,
-  Policy,
+  PolicyIndexEntry,
   PolicySortState,
 } from '@/types/policy';
-import { allPolicies } from '@/data/catalog';
-import { studyCount } from '@/lib/format';
+import { policyIndex } from '@/data/policyIndex';
+import { formatCount } from '@/lib/format';
 
 const compareLimit = 4;
 // Rows the table and cards views mount at a time. At 1,500 entries mounting
@@ -41,7 +41,7 @@ const evidenceRank: Record<EvidenceQuality, number> = {
 };
 
 function PolicyBrowser() {
-  const [selectedPolicy, setSelectedPolicy] = useState<Policy | null>(null);
+  const [selectedPolicy, setSelectedPolicy] = useState<PolicyIndexEntry | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const [sort, setSort] = useState<PolicySortState>(DEFAULT_POLICY_SORT);
   const [sortTouched, setSortTouched] = useState(false);
@@ -49,8 +49,8 @@ function PolicyBrowser() {
   const [view, setView] = useState<BrowserView>('table');
 
   const filters = useFilterStore();
-  const { policies, totalCount, stats } = usePolicies(allPolicies, filters);
-  const filterOptions = useFilterOptions(allPolicies);
+  const { policies, totalCount, stats } = usePolicies(policyIndex, filters);
+  const filterOptions = useFilterOptions(policyIndex);
 
   const effectiveSort: PolicySortState = useMemo(() => {
     if (sortTouched) {
@@ -76,12 +76,12 @@ function PolicyBrowser() {
   const selectedComparePolicies = useMemo(
     () =>
       selectedCompareIds
-        .map((id) => allPolicies.find((policy) => policy.id === id))
-        .filter((policy): policy is Policy => Boolean(policy)),
+        .map((id) => policyIndex.find((policy) => policy.id === id))
+        .filter((policy): policy is PolicyIndexEntry => Boolean(policy)),
     [selectedCompareIds]
   );
 
-  const handlePolicyClick = useCallback((policy: Policy) => {
+  const handlePolicyClick = useCallback((policy: PolicyIndexEntry) => {
     setSelectedPolicy(policy);
     setDetailOpen(true);
   }, []);
@@ -95,7 +95,7 @@ function PolicyBrowser() {
     setSort(nextSort);
   }, []);
 
-  const handleToggleCompare = useCallback((policy: Policy) => {
+  const handleToggleCompare = useCallback((policy: PolicyIndexEntry) => {
     setSelectedCompareIds((current) => {
       if (current.includes(policy.id)) {
         return current.filter((id) => id !== policy.id);
@@ -149,8 +149,8 @@ function PolicyBrowser() {
           </h2>
           <div className="flex flex-col gap-3 border-b border-foreground pb-3 sm:flex-row sm:items-center sm:justify-between">
             <p className="meta text-muted-foreground" aria-live="polite">
-              Showing <span className="text-foreground">{sortedPolicies.length}</span> of{' '}
-              <span className="text-foreground">{totalCount}</span>
+              Showing <span className="text-foreground">{formatCount(sortedPolicies.length)}</span> of{' '}
+              <span className="text-foreground">{formatCount(totalCount)}</span>
             </p>
             <div className="flex flex-wrap items-center gap-x-8 gap-y-2">
               <ViewSwitcher view={view} onViewChange={setView} />
@@ -207,7 +207,7 @@ function PolicyBrowser() {
         onOpenChange={setDetailOpen}
       />
 
-      <CommandPalette policies={allPolicies} />
+      <CommandPalette policies={policyIndex} />
 
       <CompareTray
         policies={selectedComparePolicies}
@@ -305,7 +305,7 @@ function IndexList({
   );
 }
 
-function sortPolicies(policies: Policy[], sort: PolicySortState) {
+function sortPolicies(policies: PolicyIndexEntry[], sort: PolicySortState) {
   if (sort.key === 'relevance') {
     return policies;
   }
@@ -323,7 +323,7 @@ function sortPolicies(policies: Policy[], sort: PolicySortState) {
       return evidenceTie;
     }
 
-    const studyTie = (studyCount(b) ?? -1) - (studyCount(a) ?? -1);
+    const studyTie = (b.studyCount ?? -1) - (a.studyCount ?? -1);
     if (studyTie !== 0) {
       return studyTie;
     }
@@ -332,7 +332,7 @@ function sortPolicies(policies: Policy[], sort: PolicySortState) {
   });
 }
 
-function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
+function compareBySortKey(a: PolicyIndexEntry, b: PolicyIndexEntry, key: PolicySortState['key']) {
   switch (key) {
     case 'name':
       return a.name.localeCompare(b.name);
@@ -343,7 +343,7 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
     case 'evidence':
       return evidenceRank[a.evidenceQuality] - evidenceRank[b.evidenceQuality];
     case 'studies':
-      return (studyCount(a) ?? -1) - (studyCount(b) ?? -1);
+      return (a.studyCount ?? -1) - (b.studyCount ?? -1);
     case 'relevance':
     default:
       return 0;

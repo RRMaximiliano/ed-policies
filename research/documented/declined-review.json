@@ -1,0 +1,151 @@
+{
+  "reviewedAt": "2026-12-01",
+  "note": "Outcome for each listed entry whose upgrade was declined in research/documented/upgrades-<a-d>.json. 'none': the only study estimates no effect of the policy, and scripts/documented/apply-evidence-search.mjs marks the entry with an evidenceSearch from its evaluations file. 'not-reviewed': the entry stays as it is, for the reason in the note.",
+  "results": [
+    {
+      "id": "mexico-acuerdo-numero-06-06-15-por-el-que-se-establece-2015",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/c.json",
+      "declinedIn": "research/documented/upgrades-c.json"
+    },
+    {
+      "id": "mexico-programa-para-el-desarrollo-profesional-docente-2014",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/c.json",
+      "declinedIn": "research/documented/upgrades-c.json"
+    },
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/a.json",
+      "declinedIn": "research/documented/upgrades-a.json"
+    },
+    {
+      "id": "el-salvador-programa-de-alimentacion-y-salud-escolar-1984",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/a.json",
+      "declinedIn": "research/documented/upgrades-a.json"
+    },
+    {
+      "id": "honduras-ley-de-alimentacion-escolar-2016",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/a.json",
+      "declinedIn": "research/documented/upgrades-a.json"
+    },
+    {
+      "id": "dominican-republic-ley-que-crea-el-instituto-nacional-de-1980",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/c.json",
+      "declinedIn": "research/documented/upgrades-c.json"
+    },
+    {
+      "id": "dominican-republic-programa-nacional-de-induccion-2022",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/c.json",
+      "declinedIn": "research/documented/upgrades-c.json"
+    },
+    {
+      "id": "paraguay-programa-de-educacion-basica-bilingue-y-media-2000",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/d.json",
+      "declinedIn": "research/documented/upgrades-d.json",
+      "note": "The study estimates no effect, but the evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "paraguay-proyecto-de-mejoramiento-de-la-educacion-1995",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/d.json",
+      "declinedIn": "research/documented/upgrades-d.json",
+      "note": "The study estimates no effect, but the evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "brazil-emenda-constitucional-n-59-2009",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/b.json",
+      "declinedIn": "research/documented/upgrades-b.json",
+      "note": "The study estimates no effect, but the evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "brazil-programa-nacional-de-integracao-da-educacao-2005",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/b.json",
+      "declinedIn": "research/documented/upgrades-b.json",
+      "note": "The study estimates no effect, but the evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/b.json",
+      "declinedIn": "research/documented/upgrades-b.json",
+      "note": "The study estimates no effect, but the evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "argentina-credito-fiscal-1980",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/b.json",
+      "declinedIn": "research/documented/upgrades-b.json",
+      "note": "The only study evaluates a different program under the same law, so nothing found evaluates this entry. The evaluations file records no searches for it, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "panama-programa-estudiar-sin-hambre-2019",
+      "outcome": "not-reviewed",
+      "category": "no-search-count",
+      "evaluations": "research/evaluations/d.json",
+      "declinedIn": "research/documented/upgrades-d.json",
+      "note": "The only study validates a teaching guide and does not evaluate the meals program. The evaluations file records no searches for this entry, so it cannot carry an evidenceSearch with a search count. Rerun the search with its queries recorded."
+    },
+    {
+      "id": "uruguay-programa-de-escuelas-aprender-atencion-2011",
+      "outcome": "not-reviewed",
+      "category": "study-retrieved",
+      "evaluations": "research/evaluations/b.json",
+      "declinedIn": "research/documented/upgrades-b.json",
+      "note": "Retried 2026-12-01: the repository still returns 403, but the Wayback Machine holds the PDF (snapshot 2024-07-09, http://web.archive.org/web/20240709173017/http://redum.um.edu.uy/bitstream/handle/20.500.12806/1397/facal_juan_ferres_gonzalo_aprender_2022.pdf). The thesis evaluates APRENDER itself: a regression discontinuity at the ANEP school poverty-index cutoff that assigns schools to the program, using 2007 to 2020 administrative data on all urban public primary schools and the Aristas survey. It reports about 2.3 percentage points less grade repetition across grades 1 to 6 and +0.31 SD in language for grades 3 and 6 (sixth grade: +0.38 SD language, +0.48 SD math), and no significant effects on dropout, attendance or socio-emotional outcomes. Not upgraded here; a reviewer should decide the rating and write the documented entry."
+    },
+    {
+      "id": "peru-plan-nacional-de-infraestructura-educativa-pnie-2017",
+      "outcome": "not-reviewed",
+      "category": "study-unavailable",
+      "evaluations": "research/evaluations/d.json",
+      "declinedIn": "research/documented/upgrades-d.json",
+      "note": "Retried 2026-12-01: the MINEDU repository handle and the PDF both return 403, the Wayback Machine has no snapshot of either, and a web search found no other copy (only the repository record)."
+    },
+    {
+      "id": "panama-ley-71-de-2017-organica-del-instituto-tecnico-2017",
+      "outcome": "not-reviewed",
+      "category": "study-unavailable",
+      "evaluations": "research/evaluations/d.json",
+      "declinedIn": "research/documented/upgrades-d.json",
+      "note": "Retried 2026-12-01: scioteca.caf.com answers with an Incapsula challenge, the Wayback Machine was offline during the retry, and a web search found no other copy. The search did find a different CAF document, the ex post evaluation of the ITSE project phase I (https://www.caf.com/media/4680156/eval-expost-panama-proyecto-itse-fase-i.pdf), which is a project completion review, not the graduate follow-up; it was not read here."
+    },
+    {
+      "id": "chile-ley-aula-segura-2018",
+      "outcome": "not-reviewed",
+      "category": "study-unavailable",
+      "evaluations": "research/evaluations/a.json",
+      "declinedIn": "research/documented/upgrades-a.json",
+      "note": "Retried 2026-12-01: still known only from the UDD news item about the May 7, 2026 seminar; a web search found no report or paper. The news item describes 2,472 expulsions under the law from 2019 to 2024 linked to enrollment records, 22.5 percent of expelled students not returning, and odds ratios for non-return by sex, level and school type. All of it compares expelled students with each other; nothing compares outcomes before and after the law or against students not expelled."
+    },
+    {
+      "id": "mexico-ley-general-de-educacion-1993",
+      "outcome": "not-reviewed",
+      "category": "attributed-elsewhere",
+      "evaluations": "research/evaluations/c.json",
+      "declinedIn": "research/documented/upgrades-c.json",
+      "note": "The only study estimates the compulsory lower secondary mandate, which the catalog attributes to mexico-reforma-al-articulo-3o-constitucional-de-1993-1993 (documented). Neither 'none' nor a blocked study fits. Proposal, not applied: set relatedDocumented to that entry."
+    }
+  ]
+}

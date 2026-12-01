@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { allPolicies } from '@/data/catalog';
+import { allPolicies, policyById } from '@/data/catalog';
 import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
@@ -136,7 +136,16 @@ export default async function PolicyPage({
           </nav>
 
           <article>
-            <PolicyRecord policy={policy} headingLevel="h1" taxonomyClassName="xl:hidden" />
+            <PolicyRecord
+              policy={policy}
+              relatedName={
+                policy.entryType === 'listed' && policy.relatedDocumented
+                  ? policyById.get(policy.relatedDocumented)?.name
+                  : undefined
+              }
+              headingLevel="h1"
+              taxonomyClassName="xl:hidden"
+            />
           </article>
 
           <PolicyActions policy={policy} className="mt-10 xl:hidden" />
