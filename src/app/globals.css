@@ -35,6 +35,11 @@
   --color-evidence-emerging: var(--evidence-emerging);
   --color-evidence-low: var(--evidence-low);
   --color-evidence-none: var(--evidence-none);
+  --color-map-1: var(--map-1);
+  --color-map-2: var(--map-2);
+  --color-map-3: var(--map-3);
+  --color-map-4: var(--map-4);
+  --color-map-5: var(--map-5);
 
   --radius-xs: var(--radius);
   --radius-sm: var(--radius);
@@ -73,6 +78,15 @@
   --evidence-emerging: #854d0e;
   --evidence-low: #9a3412;
   --evidence-none: #52525b;
+
+  /* Country map: five steps from light cobalt to cobalt, mixed from the
+     tokens above (src/components/layout/CountryMap.tsx). The light end keeps
+     2:1 against paper and each step is at least 0.06 OKLCH lightness apart. */
+  --map-1: color-mix(in oklab, var(--accent) 42%, var(--background));
+  --map-2: color-mix(in oklab, var(--accent) 56%, var(--background));
+  --map-3: color-mix(in oklab, var(--accent) 71%, var(--background));
+  --map-4: color-mix(in oklab, var(--accent) 85%, var(--background));
+  --map-5: var(--accent);
 }
 
 @layer base {

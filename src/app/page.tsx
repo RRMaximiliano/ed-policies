@@ -119,6 +119,7 @@ function PolicyBrowser() {
     <>
       <Hero
         totalPolicies={totalCount}
+        countryCounts={filterOptions.countryCounts}
         countryCount={stats.countryCount}
         activeCount={stats.activeCount}
         evaluatedCount={stats.evaluatedCount}
