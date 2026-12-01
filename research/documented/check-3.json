@@ -15,9 +15,9 @@
               "effect": "Approximately 200,000 students enrolled",
               "source": "MINEDUC Ecuador 2019"
             },
-            "correct": "Replace with a dated official enrollment count and its defined school population.",
-            "evidenceUrl": "https://educacionbilingue.gob.ec/?page_id=13722",
-            "note": "MINEDUC Ecuador 2019 does not identify a report or table for the approximate figure."
+            "correct": "Use the official SEIBE 2024 accountability count of 141,121 students of Indigenous peoples and nationalities in the bilingual system.",
+            "evidenceUrl": "https://educacionbilingue.gob.ec/wp-content/uploads/2026/02/Informe-Rendicion-de-Cuentas_2024SEIBE-signed-signed-signed-signed-signed.pdf#page=16",
+            "note": "Section 2.8.3 provides the student population and census scope. The catalog does not identify a 2019 source for its original count."
           },
           {
             "field": "keyOutcomes.1",
@@ -315,23 +315,23 @@
           {
             "field": "yearEnd",
             "current": null,
-            "correct": 2016,
+            "correct": "Use 2016 only for the original series as defined by ECLAC. The date of the broader program’s last disbursements remains unverified.",
             "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
-            "note": "End date of the original program in ECLAC's series. The follow-on strategy began in 2017."
+            "note": "The original series transitioned in 2017, but later records use the same program name."
           },
           {
             "field": "isActive",
             "current": true,
-            "correct": false,
-            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
-            "note": "Catalog the evaluated original program."
+            "correct": "Mark the historical series inactive if the entry is scoped to ECLAC’s program definition. Verify continuity separately for the broader program.",
+            "evidenceUrl": "https://www.oecd.org/es/publications/estudio-multidimensional-de-el-salvador_926438d3-es/full-report/component-15.html",
+            "note": "The OECD documents closure of the administering agency in 2022 and finds no formal closure announcement."
           },
           {
             "field": "implementationStatus",
             "current": "national",
-            "correct": "ended",
-            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
-            "note": "ECLAC records a transition to a successor strategy."
+            "correct": "Use ended for the original ECLAC series. Treat the current status of broader transfers as unverified.",
+            "evidenceUrl": "https://www.oecd.org/es/publications/estudio-multidimensional-de-el-salvador_926438d3-es/full-report/component-15.html",
+            "note": "Agency closure and program closure are separate events."
           },
           {
             "field": "keyOutcomes.0",
@@ -340,8 +340,8 @@
               "effect": "+8 percentage points",
               "source": "Barham et al. 2018"
             },
-            "correct": "Use the age-five enrollment and attainment results from Sánchez Chico et al. (2018).",
-            "evidenceUrl": "https://doi.org/10.18235/0001167",
+            "correct": "Use the age-five enrollment and attainment results from Sánchez Chico et al. (2020).",
+            "evidenceUrl": "https://doi.org/10.1080/19439342.2020.1773900",
             "note": "The Barham citation and pooled school-entry figure could not be verified."
           },
           {
@@ -376,15 +376,16 @@
           "verdict": "NOT_FOUND",
           "corrected": {
             "authors": "Ana Sánchez Chico, Karen Macours, John A. Maluccio and Marco Stampini",
-            "title": "Six Years of Comunidades Solidarias Rurales: Impacts on School Entry of an Ongoing Conditional Cash Transfer Program in El Salvador",
-            "journal": "IDB Working Paper",
-            "doi": "10.18235/0001167",
-            "url": "https://doi.org/10.18235/0001167",
+            "title": "Impacts on school entry of exposure since birth to a conditional cash transfer programme in El Salvador",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2020.1773900",
+            "url": "https://doi.org/10.1080/19439342.2020.1773900",
             "methodology": "regression-discontinuity",
-            "keyFinding": "Exposure since birth increased enrollment and early grade attainment for children age five near the rollout eligibility cutoff, with smaller effects at age six."
+            "keyFinding": "Exposure since birth increased enrollment and early grade attainment for children age five near the rollout eligibility cutoff, with smaller effects at age six.",
+            "year": 2020
           },
-          "evidenceUrl": "https://doi.org/10.18235/0001167",
-          "note": "Searched the exact study title, Barham's publication list, Economica and IDB. Barham's randomized early-exposure work was in Nicaragua. The matching Salvadoran finding is from Sánchez Chico, Macours, Maluccio and Stampini (2018), an IDB regression discontinuity study. Policy status: ECLAC dates the original Red Solidaria/Comunidades Solidarias series to 2005–2016. It describes a transition to Familias SosteniblES in 2017. Later budget entries bearing the old label warrant distinguishing the original evaluation cohort from successor activity. https://dds.cepal.org/bpsnc/programa.php?id=16"
+          "evidenceUrl": "https://doi.org/10.1080/19439342.2020.1773900",
+          "note": "Searched the exact study title, Barham’s publication list, Economica and IDB. Barham’s randomized early-exposure work was in Nicaragua. The matching Salvadoran evidence is the regression discontinuity analysis by Sánchez Chico and coauthors, first published as IDB working paper 10.18235/0001167. Policy status: ECLAC’s historical series ends in 2016 and documents a transition to Familias SosteniblES in 2017. The OECD reports that FISDL closed in January 2022 and found no official announcement of program closure. A firm date for the broader program’s last disbursements remains unverified. https://www.oecd.org/es/publications/estudio-multidimensional-de-el-salvador_926438d3-es/full-report/component-15.html"
         },
         {
           "index": 0,
@@ -470,15 +471,15 @@
             "field": "yearStart",
             "current": 2020,
             "correct": 2021,
-            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-            "note": "Fieldwork began with the October–November 2021 baseline. The report does not support a 2020 pilot start."
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/America-Latina-Experiencias-exitosas-de-tutorias-remotas.pdf#page=9",
+            "note": "The study began with an October–November 2021 baseline."
           },
           {
             "field": "yearEnd",
             "current": 2021,
             "correct": 2022,
-            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-            "note": "Use the 2021–22 study window. The paper describes the eight-week pilot and post-treatment follow-up."
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/America-Latina-Experiencias-exitosas-de-tutorias-remotas.pdf#page=9",
+            "note": "Follow-up took place from January through June 2022 after the tutoring sessions."
           },
           {
             "field": "keyOutcomes.0",
@@ -487,9 +488,9 @@
               "effect": "+0.24 standard deviations",
               "source": "Angrist et al. 2022"
             },
-            "correct": "Report the assignment and treatment-on-the-treated estimates separately and cite Zoido et al. (2022).",
-            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-            "note": "The catalog attributes the result to another study."
+            "correct": "Retain 0.24 standard deviations as the treatment-on-the-treated estimate. Report the 0.12 standard deviation intention-to-treat estimate separately and cite Zoido et al. (2024).",
+            "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "note": "Table 2 reports both estimates for the IDB-Young 1ove test in the follow-up sample of 2,636 students."
           },
           {
             "field": "keyOutcomes.1",
@@ -498,9 +499,9 @@
               "effect": "Highly cost-effective ($10-20 per student)",
               "source": "Angrist et al. 2022"
             },
-            "correct": "Use the Salvadoran trial's cost for eight sessions and cite Zoido et al. (2022).",
-            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-            "note": "The reported cost differs from the catalog range."
+            "correct": "Use USD 38 per student for the eight-session course and cite Zoido et al. (2024).",
+            "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "note": "See the cost-effectiveness section."
           },
           {
             "field": "keyOutcomes.2",
@@ -510,8 +511,15 @@
               "source": "Angrist et al. 2022"
             },
             "correct": "Report observed take-up with its denominator or remove the qualitative claim.",
-            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-            "note": "The paper reports participation counts and documents incomplete take-up."
+            "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "note": "The paper documents incomplete take-up and the difference between assignment and attendance."
+          },
+          {
+            "field": "summaryLong",
+            "current": "During COVID-19 school closures in El Salvador, researchers implemented a low-cost remote tutoring program using basic phone calls. Trained tutors made weekly 15-minute calls to students (or their caregivers) to guide them through grade-appropriate math problems. The intervention demonstrated that simple, scalable approaches can produce meaningful learning gains even without internet access or smartphones.",
+            "correct": "Describe an eight-week pilot using SMS and 20-minute calls after partial school reopening.",
+            "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "note": "The Salvadoran study describes 20-minute calls and partially open schools."
           }
         ]
       },
@@ -522,15 +530,17 @@
           "title": "Building Resilient Education Systems: Evidence from Large-Scale Randomized Trials in Five Countries",
           "verdict": "FINDING_FIX",
           "corrected": {
-            "authors": "Pablo Zoido, Iván Flores, Felipe J. Hevia, Miguel Székely and Eleno Castro",
-            "title": "Tutorías remotas con medios de baja tecnología para acelerar los aprendizajes: evidencia para El Salvador",
-            "journal": "IDB Working Paper",
-            "doi": "10.18235/0004690",
-            "url": "https://doi.org/10.18235/0004690",
-            "keyFinding": "Assignment increased math scores by 0.12 standard deviations. The study reports 0.23 standard deviations for its treatment-on-the-treated estimate and a cost of USD 38 per student for eight sessions."
+            "authors": "Pablo Zoido, Iván Flores-Ceceña, Miguel Székely, Felipe J. Hevia and Eleno Castro",
+            "year": 2024,
+            "title": "Remote tutoring with low-tech means to accelerate learning: Evidence for El Salvador",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2023.102506",
+            "url": "https://doi.org/10.1016/j.econedurev.2023.102506",
+            "methodology": "rct",
+            "keyFinding": "In the IDB-Young 1ove math test, assignment increased scores by 0.12 standard deviations. The treatment-on-the-treated estimate was 0.24 standard deviations. Eight sessions cost USD 38 per student."
           },
-          "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
-          "note": "NBER Working Paper 31208 is dated 2023 and covers India, Kenya, Nepal, the Philippines and Uganda. Use the El Salvador trial instead. The follow-up analysis includes 2,636 students ages 9–14 across three departments. See the discussion of estimands and costs. Policy status: The evaluated intervention was a limited pilot after a late-2021 baseline, documented in a 2022 paper. https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf"
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2023.102506",
+          "note": "NBER Working Paper 31208 covers India, Kenya, Nepal, the Philippines and Uganda. The correct Salvadoran study followed 2,636 children aged 9–14 in three departments. Table 2 reports the assignment and treatment-on-the-treated estimates. Policy status: the IDB dates baseline fieldwork to October–November 2021 and follow-up to January–June 2022. This was the Salvadoran pilot. https://publications.iadb.org/publications/spanish/document/America-Latina-Experiencias-exitosas-de-tutorias-remotas.pdf#page=9"
         },
         {
           "index": 0,
@@ -607,6 +617,13 @@
             "correct": "Qualify as an increase in total household consumption concentrated in food spending, and add the paper to the source list.",
             "evidenceUrl": "https://doi.org/10.1111/j.1475-5890.2006.00041.x",
             "note": "The commonly cited average applies to total consumption. The paper reports food by category."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Familias en Acción is Colombia's largest social program, launched in 2001 as part of the country's response to the economic crisis. The program provides cash transfers to poor families conditional on children's school attendance and regular health check-ups. It has expanded significantly since its inception and now covers both rural and urban areas. The program includes education grants for children ages 7-17 and nutrition grants for children under 7.",
+            "correct": "Use past tense for Familias en Acción and name Renta Ciudadana as the successor.",
+            "evidenceUrl": "https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm",
+            "note": "The legacy program ended after its 2023 transition phase."
           }
         ]
       },
@@ -631,17 +648,18 @@
           "title": "Evaluación de Impacto de Familias en Acción",
           "verdict": "CITATION_FIX",
           "corrected": {
-            "title": "Evaluación de impacto del programa Más Familias en Acción",
+            "title": "Evaluación de impacto Familias en Acción",
             "year": 2019,
-            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf"
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf",
+            "authors": "N. X. Arteaga, C. L. Trujillo and L. S. Gómez"
           },
-          "evidenceUrl": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf",
-          "note": "DNP archives the 2019 report on the redesigned Más Familias en Acción program rather than an identifiable 2020 report under the catalog title."
+          "evidenceUrl": "https://www.defensoria.gov.co/documents/20123/1100367/Informe_MinimoVital_Versi%C3%B3n%2Bfinal-%2B10%2Bde%2Boctubre.pdf/8d900e44-96be-f3b8-635b-54ef51d830c4?t=1666129702749#page=113",
+          "note": "The 2019 DNP publication is documented by the Defensoría del Pueblo and the World Bank. It assesses a later phase of Familias en Acción."
         }
       ],
       "evidence": {
         "current": "high",
-        "reason": "The cited RCT is a difference-in-differences evaluation. Additional direct evidence from separate studies spans quasi-experimental designs, including the DNP evaluation and regression discontinuity research. Establish the rating with the relevant studies listed."
+        "reason": "The rural difference-in-differences evaluation and the separate Medellín regression discontinuity evaluation both find schooling benefits across different endpoints. Add the Medellín study to substantiate the high rating. https://www.nber.org/papers/w29056"
       }
     },
     {
@@ -938,6 +956,13 @@
             "correct": "Identify the attendance study and table, or use the enrollment endpoint from the randomized evaluation.",
             "evidenceUrl": "https://doi.org/10.1086/686583",
             "note": "The vague World Bank attribution does not trace to an attendance estimate in the record."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Bono 10,000 (now Bono Vida Mejor) is Honduras's flagship conditional cash transfer program, providing approximately $400 annually to extremely poor households. The program targets rural areas with high poverty rates and conditions transfers on children's school attendance (minimum 80%) and regular health check-ups. Evaluations show significant impacts on school enrollment and child labor reduction.",
+            "correct": "Describe the historical Bono 10,000 and Bono Vida Mejor phases and the subsequent reorganization of the transfer program under Red Solidaria.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099120723144542116/pdf/P1520570127c0807209f6c083c4ac2fc89b.pdf#page=8",
+            "note": "The article describes the older Bono Vida Mejor brand in the present tense."
           }
         ]
       },
@@ -1093,7 +1118,7 @@
             "keyFinding": "Achievement decompositions linked higher teacher effort and stronger parent involvement in PROHECO schools to higher achievement. Lower teacher experience and training, lower parental education and small classes partly offset those associations."
           },
           "evidenceUrl": "https://doi.org/10.1080/09645290902992816",
-          "note": "The paper's abstract identifies an observational achievement decomposition using 120 rural schools. It presents effort and parent involvement as plausible mechanisms. The broad quasi-experimental catalog label overstates how the paper identifies the mechanism. Policy status: The current ministry profile confirms national operation and a 1999 start. More recent PROHECO procurement and staffing records confirm institutional continuation. https://www.se.gob.hn/proheco-perfil/"
+          "note": "The paper's abstract identifies an observational achievement decomposition using 120 rural schools. It presents effort and parent involvement as plausible mechanisms. The broad quasi-experimental catalog label overstates how the paper identifies the mechanism. Policy status: The current ministry profile confirms national operation and a 1999 start. More recent PROHECO procurement and staffing records confirm institutional continuation. https://www.se.gob.hn/proheco-perfil/ The companion World Bank report reproduces the Honduras model comparisons in Table 15. https://documents1.worldbank.org/curated/en/661231468011105602/pdf/350360A0Compar1chool01OFFICIAL0USE1.pdf"
         },
         {
           "index": 0,
@@ -1448,9 +1473,9 @@
           {
             "field": "yearStart",
             "current": 1992,
-            "correct": 1997,
+            "correct": "Specify the starting event. Use 1992 if the entry indexes constitutional recognition, 1997 if it indexes the named primary modality, or 2001 for establishment of the federal coordinating office.",
             "evidenceUrl": "https://normatecainterna.sep.gob.mx/work/models/normateca/Resource/272/2/images/coordinacion_general_educacion_intercultural_bilingue.pdf#page=9",
-            "note": "Use SEP's 1997 date for the renamed Indigenous primary education modality, or use 2001 if the record is scoped to the CGEIB federal coordination instrument. The 1992 constitutional recognition is background."
+            "note": "The entry covers both a constitutional framework and programming. The SEP manual dates their implementation milestones separately."
           },
           {
             "field": "keyOutcomes.0",
@@ -1494,7 +1519,14 @@
           "title": "Indigenous Peoples, Poverty, and Human Development in Latin America",
           "verdict": "NOT_FOUND",
           "corrected": {
-            "url": "https://doi.org/10.1016/j.ijedudev.2015.11.015"
+            "authors": "Lucrecia Santibañez",
+            "year": 2016,
+            "title": "The indigenous achievement gap in Mexico: The role of teacher policy under intercultural bilingual education",
+            "journal": "International Journal of Educational Development",
+            "doi": "10.1016/j.ijedudev.2015.11.015",
+            "url": "https://doi.org/10.1016/j.ijedudev.2015.11.015",
+            "methodology": "descriptive",
+            "keyFinding": "In Chiapas, students in Indigenous intercultural bilingual schools scored higher when taught by a teacher who spoke their language. The observational study treats the estimated relationship as suggestive."
           },
           "evidenceUrl": "https://doi.org/10.1057/9780230377226",
           "note": "Searched the exact author–title pairing, the Palgrave book and the journal record. Hall and Patrinos edited the 2006 book. Patrinos and Velez (2009) study Guatemala. A direct Mexico analysis uses Chiapas assessment data and achievement decompositions. Policy status: SEP maintains the active federal Indigenous, intercultural and bilingual education directorate. Its historical manual identifies multiple milestones in the policy's institutional evolution. https://dgeiib.basica.sep.gob.mx/"
@@ -1574,6 +1606,39 @@
       ],
       "evidence": {
         "current": "moderate"
+      }
+    },
+    {
+      "id": "mexico-puebla-school-grants",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effect of school grants on test scores: experimental evidence from Mexico",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://mauricio-romero.com/pdfs/papers/Grants_Test_Scores_Mexico.pdf",
+          "note": "Publisher version confirms author, year, DOI, randomized assignment and the null results. The full text reports the spending increment excluding teacher salaries and the grade-repetition, pass-rate and enrollment checks. The experiment covered 200 public primary schools. Policy status: The Puebla grant experiment covered school years 2015–16 and 2016–17. The authors distinguish it from the wider, subsequently discontinued Escuela al Centro strategy. https://mauricio-romero.com/pdfs/papers/Grants_Test_Scores_Mexico.pdf"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Effect of School Grants on Test Scores: Experimental Evidence from Mexico",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Mauricio Romero, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos"
+          },
+          "evidenceUrl": "https://www.povertyactionlab.org/sites/default/files/research-paper/Grants_Test_Scores_Mexico.pdf",
+          "note": "The cover dates this preprint April 5, 2023 and credits the research team. J-PAL hosts the PDF."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One school-level randomized experiment supports moderate. The 2023 preprint and earlier World Bank report reuse the experiment and do not constitute independent replications."
       }
     }
   ]
