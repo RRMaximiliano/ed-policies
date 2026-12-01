@@ -1,7 +1,7 @@
 {
   "commit": "8fc067a4",
   "model": "gpt-6.2-sol",
-  "checkedAt": "2026-12-01T15:01:39Z",
+  "checkedAt": "2026-12-01T15:17:08Z",
   "results": [
     {
       "id": "chile-jornada-escolar-completa",
@@ -41,7 +41,7 @@
               "effect": "Increased with exposure to full-day schooling",
               "source": "Dominguez and Ruffini 2023"
             },
-            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
             "note": "The published study is a replacement source for this outcome. Its appendix distinguishes earnings measures and specifications."
           },
           {
@@ -52,7 +52,7 @@
               "source": "Cáceres & Muñoz 2022"
             },
             "correct": null,
-            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
             "note": "Searches for Cáceres and Muñoz, Jornada Escolar Completa and mobility did not locate a paper supporting this estimate. The earnings paper does not measure intergenerational mobility."
           },
           {
@@ -74,7 +74,7 @@
             "field": "impactSummary",
             "current": "Long-term studies show significant positive effects on adult outcomes. Students exposed to JEC had 10% higher labor income as adults and 8.6% higher intergenerational mobility. Effects on test scores were more modest but positive for disadvantaged students.",
             "correct": "Quasi-experimental studies find higher earnings in young adulthood, lower adolescent motherhood in some groups, and modest gains in high-school test scores.",
-            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
             "note": "Remove the unsupported mobility and earnings figures and revise the test-score subgroup claim using Bellei."
           }
         ]
@@ -85,8 +85,8 @@
           "kind": "evaluation",
           "title": "The Effects of the Full-day School Program on Adult Labor Market Outcomes",
           "verdict": "NOT_FOUND",
-          "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
-          "note": "Exact-title, author and journal searches did not locate the cited Berthelon article. Dominguez and Ruffini (2023), Long-Term Gains from Longer School Days, Journal of Human Resources, is a verified replacement for the earnings claim. Berthelon and Kruger (2011) study adolescent motherhood and crime."
+          "evidenceUrl": "https://doi.org/10.3368/jhr.59.2.0419-10160R2",
+          "note": "Exact-title, author and journal searches did not locate the cited Berthelon article. Dominguez and Ruffini (2023), Long-Term Gains from Longer School Days, Journal of Human Resources, is a verified replacement for the earnings claim. Berthelon and Kruger (2011) study adolescent motherhood and crime. The authors exploit cross-municipality and cross-cohort variation in exposure. IDB’s earlier version is at https://doi.org/10.18235/0002416."
         },
         {
           "index": 1,
@@ -442,7 +442,7 @@
             "current": null,
             "correct": 2023,
             "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
-            "note": "Law 21.625 consolidated the parallel systems under the Sistema de Reconocimiento in 2023. The Docentemás site supports the unified system."
+            "note": "Law 21.625 repealed the old system in October 2023. Docentemás describes 2024 as the first cycle of the unified system. https://www.docentemas.cl/2024-con-un-unico-sistema-de-evaluacion-cuales-son-los-cambios-de-la-nueva-ley-n-21-625/"
           },
           {
             "field": "isActive",
@@ -908,10 +908,11 @@
           "corrected": {
             "year": 2017,
             "title": "Historia de Escuela Nueva en Colombia: una renovación pedagógica para el siglo XXI",
-            "url": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf"
+            "url": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf",
+            "authors": "María Cristina Gaviria and Vicky Colbert"
           },
-          "evidenceUrl": "https://escuelanueva.org/wp-content/uploads/2019/11/RevistaJaveriana853ABR2019EscuelaNueva.compressed.pdf#page=2",
-          "note": "The foundation scan is a copy of the earlier book. The 2019 foundation article already cites it. The upload directory supplies a later date."
+          "evidenceUrl": "https://escuelanueva.org/wp-content/uploads/2020/04/HistoriaEscuelaNuevaEnColombia.compressed.pdf#page=2",
+          "note": "The title page credits María Cristina Gaviria and Vicky Colbert for research and text and names the foundation. The colophon gives 2017."
         },
         {
           "index": 1,
@@ -1566,7 +1567,7 @@
             "current": "national",
             "correct": null,
             "evidenceUrl": "https://documents1.worldbank.org/curated/en/099040526051099904/pdf/P181174-5d533dbd-48cc-4a59-951d-6f68342fad62.pdf#page=10",
-            "note": "An approved, signed project pending loan effectiveness does not document countrywide operation. No current catalog enum captures this stage. Confirm ratification and program operation before setting a status."
+            "note": "The financing status is signed with zero disbursed and the loan table records it as not effective. Legislative tracker 25384 lists the ratification bill in committee. The catalog lacks an implementation status for approved projects awaiting effectiveness. https://delfino.cr/asamblea/proyecto/25384"
           },
           {
             "field": "impactSummary",
@@ -1686,7 +1687,7 @@
               "source": "Lorenzetto and Neys 1965"
             },
             "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=24",
-            "note": "The mission reproduces the reported end-of-campaign estimate. The two measurements differ in date and enumeration method."
+            "note": "The 1953 census figure comes from an earlier census of the population aged 10 or older. The campaign’s 1961 estimate uses the entire estimated Cuban population, including young children, and appears in the mission report table. See also https://files.eric.ed.gov/fulltext/ED051486.pdf#page=39."
           },
           {
             "field": "impactSummary",
@@ -1929,6 +1930,177 @@
       "evidence": {
         "current": "moderate",
         "reason": "Two credible rollout studies support moderate evidence. Their estimands cover different outcomes. The 2025–2026 schedule and 2026–2027 calendar document ongoing national operation. Status source: https://minerd.gob.do/media/3b4efd0d7d868b183b5899cc2a73a93c3a9d3ac4calendario-escolar-25-26-web-2pdf.pdf#page=12"
+      }
+    },
+    {
+      "id": "dr-republica-digital",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2021,
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "Article 8 repeals the founding decree and eliminates República Digital."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "The framework that housed República Digital Educación was eliminated."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10",
+            "note": "The new cabinet took over its functions in 2021. The ministry’s education strategy now operates under Agenda Digital 2030. https://www.minerd.gob.do/comunicaciones/noticias/luis-miguel-de-camps-impulsa-estrategia-nacional-de-educacion-digital-para-modernizar-el-sistema-educativo"
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Virtual platform access (COVID)",
+              "effect": "Only 35% of students had access (2021)",
+              "source": "MINERD 2021"
+            },
+            "correct": {
+              "metric": "Barriers to accessing digital learning",
+              "effect": "A qualitative case study describes barriers faced by vulnerable groups during emergency remote learning",
+              "source": "Katia Diaz 2021"
+            },
+            "evidenceUrl": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153",
+            "note": "No identified MINERD 2021 source establishes the claimed national student-access percentage. Ministry data on platform visits count a different thing."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Limited rigorous evaluation available. COVID-19 revealed significant regional disparities in digital access despite program. World Bank technical support helped develop learning assessment systems. Research opportunity exists to evaluate digital inclusion effects, particularly given revealed inequalities during pandemic remote learning.",
+            "correct": "Qualitative evidence describes uneven access during remote learning. The República Digital framework ended in 2021 and a successor national digital agenda is in operation.",
+            "evidenceUrl": "https://www.minerd.gob.do/comunicaciones/noticias/luis-miguel-de-camps-impulsa-estrategia-nacional-de-educacion-digital-para-modernizar-el-sistema-educativo",
+            "note": "The World Bank assessment article concerns a separate education reform."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "How to Reform Learning Assessment Systems: Lessons from the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "María José Ramírez, Juan D. Barón, Ancell Scheker and Monica Yanez Pagans",
+            "year": 2022,
+            "title": "How to reform learning assessment systems? Lessons from the Dominican Republic",
+            "url": "https://blogs.worldbank.org/en/latinamerica/how-reform-learning-assessment-systems-lessons-dominican-republic"
+          },
+          "evidenceUrl": "https://blogs.worldbank.org/en/latinamerica/how-reform-learning-assessment-systems-lessons-dominican-republic",
+          "note": "The blog post was published in 2022 and credits four authors. It supports the separate learning-assessment reform context."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "COVID-19 Digital Learning Strategies in the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Katia Diaz",
+            "year": 2021,
+            "title": "COVID-19 and Digital Learning in the Dominican Republic: Implications for Marginalized Communities",
+            "journal": "Current Issues in Comparative Education",
+            "doi": "10.52214/cice.v23i2.8560",
+            "url": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153"
+          },
+          "evidenceUrl": "https://journals.library.columbia.edu/index.php/cice/issue/download/794/189#page=153",
+          "note": "The Columbia journal’s original issue identifies Katia Diaz and 2021 publication. The article is a qualitative case study of marginalized communities."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The verified case study uses policy analysis and interviews. It supports limited descriptive evidence on access barriers. The 2026 ministry strategy is part of the successor Agenda Digital 2030. Status source: https://admtransparencia.prodominicana.gob.do/Documentos/Marco%20Legal%20de%20Transparencia/Decretos/2024/Decreto%20No.%2071-21%20que%20crea%20e%20integra%20el%20gabinete%20de%20transformaci%C3%B3n%20digital..pdf#page=10"
+      }
+    },
+    {
+      "id": "dr-teacher-wages",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Teacher wages",
+              "effect": "+31% real increase (2012-2016)",
+              "source": "World Bank 2018"
+            },
+            "correct": {
+              "metric": "Real teacher wages",
+              "effect": "Rose by 31% from 2012 to 2016 in the wage comparison reported by the World Bank’s later case study",
+              "source": "World Bank, Strengthening the Teaching Profession through Initial Teacher Education Reforms, 2025"
+            },
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf#page=4",
+            "note": "The case study cites Saavedra and Barón for this figure. The period starts two years before the 2014 standards."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Entry standards",
+              "effect": "Raised certification requirements",
+              "source": "MINERD 2018"
+            },
+            "correct": {
+              "metric": "Teacher entry standards",
+              "effect": "National professional standards and the competitive process govern teacher certification and entry",
+              "source": "MINERD, Plan de Educación Horizonte 2034"
+            },
+            "evidenceUrl": "https://ministeriodeeducacion.gob.do/media/banners/cd802da8011b0478894bc91cc5b9e4d534dd97f7plan-de-educacion-horizonte-2034pdf.pdf#page=102",
+            "note": "Distinguish the professional standards, entry exams and preservice accreditation requirements."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teacher applications",
+              "effect": "Increased interest in teaching profession",
+              "source": "INAFOCAM 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://ministeriodeeducacion.gob.do/media/banners/cd802da8011b0478894bc91cc5b9e4d534dd97f7plan-de-educacion-horizonte-2034pdf.pdf#page=102",
+            "note": "The official plan reports training participation and recruitment activity. An application series and comparison are needed to establish increased interest or attribute it to wages."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The reforms significantly improved teacher compensation and raised entry standards. Early evidence suggests improved teacher quality indicators and increased attractiveness of the profession. Long-term effects on student learning are being monitored.",
+            "correct": "The Dominican Republic adopted professional standards and changed teacher preparation and recruitment. Real salaries rose over the documented period. The available case study describes these changes and their implementation.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf",
+            "note": "Remove the unsupported claims about teacher quality and the causal effect of wages on recruitment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Dominican Republic Education Sector Review",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100125140025149/pdf/P500917-571313b3-c3c2-4bec-9857-fde1b72736c9.pdf",
+          "note": "Exact title, year, topic and World Bank Documents & Reports searches did not find a matching 2018 sector review. Saavedra and Barón’s 2018 World Bank blog and the 2025 World Bank case study document related policies. The 2025 case study reports the wage change."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Pacto Nacional para la Reforma Educativa - Informe de Avances",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Ministerio de Economía, Planificación y Desarrollo",
+            "title": "Informe sobre la puesta en marcha de los compromisos asumidos en el Pacto Nacional para la Reforma Educativa: Primer semestre 2018",
+            "url": "https://www.ces.gob.do/ArchivosPortalCES/MEPYD-INFORME20181erSemestrePactoEducativo29-11-2018.pdf"
+          },
+          "evidenceUrl": "https://www.ces.gob.do/ArchivosPortalCES/MEPYD-INFORME20181erSemestrePactoEducativo29-11-2018.pdf",
+          "note": "The official 2018 monitoring report was issued by MEPyD, as the cover and CES listing show. It reports progress on the pact and descriptive teacher indicators."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The wage changes and standards are documented descriptively. The identified sources provide no causal estimate of the reform’s effects on teacher quality or student learning. MINERD confirms ongoing teacher evaluation and incentive payments. Status source: https://www.minerd.gob.do/comunicaciones/noticias/ministerio-de-educacion-avanza-en-acciones-de-la-evaluacion-del-desempeno-docente-y-anuncia-proximos-pasos-en-beneficio-del-magisterio"
       }
     }
   ]
