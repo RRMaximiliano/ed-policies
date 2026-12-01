@@ -7,6 +7,15 @@
       "2021-2040": false
     }
   },
+  "https://kimuk.conare.ac.cr/Record/RCONARE_fc21f065050ee44359c17217d1649918": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Plan nacional de la educacion superior 2026-2030": true,
+      "07-2026": false
+    }
+  },
   "https://mep.go.cr/sites/default/files/2023-09/cse-sg-0297-2023-fod-vf-sg.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -42,6 +51,16 @@
       "Plan de trabajo prioritario": false
     }
   },
+  "https://repositorio.conare.ac.cr/handle/20.500.12337/11633": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Plan nacional de la educacion superior 2026-2030": true,
+      "07-2026": true
+    }
+  },
   "https://repositorio.conare.ac.cr/handle/20.500.12337/8034": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -50,6 +69,24 @@
       "2020": true,
       "PLANES 2021-2025": true,
       "43-2020": true
+    }
+  },
+  "https://repositorio.conare.ac.cr/items/c3e9e20a-9778-4514-a783-75af68eeb0c4/full": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Plan nacional de la educacion superior 2026-2030": true,
+      "07-2026": true
+    }
+  },
+  "https://siesue.conare.ac.cr/wp-content/uploads/2026/05/OPES_O_14_metodologia_monitoreo_planes_2026_2030.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "PLANES 2026-2030": true
     }
   },
   "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=10147&version=10857": {
@@ -583,6 +620,71 @@
       "Programa de Becas de Postsecundaria": true
     }
   },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=22489&version=144303&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Instituto Nacional de Aprendizaje (INA)": true,
+      "seis por ciento (6%)": true,
+      "9807 del 21 de enero del 2020": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=24953&version=150699&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "10885": true,
+      "por lo menos el diez por ciento (10%)": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=31486&version=144922&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "CODIGO DE EDUCACION": true,
+      "10631 del 28 de enero de 2025": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=32708&version=148455&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Estatuto de Servicio Civil": true,
+      "tribunal de la carrera docente": true,
+      "10777 del 29 de octubre de 2025": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=33885&version=148358&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Crea Fondo Juntas": true,
+      "menor al monto presupuestado en el": true,
+      "10757 del 6 de octubre de 2025": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=46036&version=48558&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "10983 del 9 de noviembre de 2026": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "8954 del 9 de junio de 2011": true,
+      "transitorios de la ley": true
+    }
+  },
   "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=89499&version=117519&busqueda=": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -688,7 +790,8 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Programa de Becas Postsecundaria": true,
-      "SINIRUBE": true
+      "SINIRUBE": true,
+      "lineamientos 2026": true
     }
   },
   "https://www.mep.go.cr/programas-proyectos/aqui-estoy": {
@@ -732,7 +835,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {
-      "Programa Nacional de Convivencia": true
+      "Programa Nacional de Convivencia": true,
+      "centros educativos 2026": true
     }
   },
   "https://www.mep.go.cr/programas-proyectos/programa-de-alimentacion-y-nutricion": {
@@ -749,7 +853,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {
-      "35333-MEP": true
+      "35333-MEP": true,
+      "elecciones en IPEC y CINDEA para el curso lectivo de 2026": true
     }
   },
   "https://www.mep.go.cr/programas-proyectos/programa-integracion-productos-apoyo-estudiantes-condicion-discapacidad": {
@@ -776,7 +881,9 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "30226": true,
-      "requisito de graduacion": true
+      "requisito de graduacion": true,
+      "DVM-AC-DVE-0143-2026": true,
+      "calendario SCE 2026": true
     }
   },
   "https://www.mep.go.cr/programas-proyectos/programa-transporte-estudiantil": {
@@ -812,6 +919,15 @@
     "checks": {
       "Programa Nacional de Tecnologias Moviles (PNTM": true,
       "va a absorber": true
+    }
+  },
+  "https://www.mep.go.cr/sites/default/files/2024-03/dvm-ac-dve-02-0065-2024-circular-atencion-lae-2024-0101364463.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Linea Aqui Estoy": true,
+      "curso lectivo 2024": true
     }
   },
   "https://www.mep.go.cr/sites/default/files/2024-04/compendioMEP2023.pdf": {
@@ -867,6 +983,18 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Aprovechamiento de las Tecnologias Digitales en Educacion (PATDE)": true
+    }
+  },
+  "https://www.mep.go.cr/sites/default/files/2026-06/HaciaGobernanzaArticuladaTD.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Plan Estrategico de Tecnologias de la Informacion (PETI) para el periodo 2019-2024": true,
+      "no se dispone de un instrumento que garantice su continuidad": true,
+      "PETI 2019-2024 finalizado sin plan vigente": true,
+      "la comision tecnica para la implementacion de la PATDE": true,
+      "plan de accion 2026-2034": true
     }
   },
   "https://www.mep.go.cr/sites/default/files/2026-06/INF-229-VBVL-DespachoMinisterial2025-2026.pdf": {
