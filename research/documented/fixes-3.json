@@ -975,7 +975,7 @@
           "teachers"
         ],
         "summaryShort": "Guatemala's 2025-2035 strategic roadmap to modernize public education through connectivity, devices, and digital skills training.",
-        "summaryLong": "Launched in June 2025, Guatemala's Digital Transformation Policy aims to modernize the public education system serving 3.5 million students across 36,000 schools. The roadmap focuses on improving connectivity, distributing devices, upgrading technological infrastructure, and strengthening digital skills for teachers and students. By 2027, the government targets 80% coverage in secondary schools with connectivity and device provision.",
+        "summaryLong": "Launched in June 2025, Guatemala's Digital Transformation Policy is meant to modernize the public education system serving 3.5 million students across 36,000 schools. The roadmap focuses on improving connectivity, distributing devices, upgrading technological infrastructure, and strengthening digital skills for teachers and students. By 2027, the government targets 80% coverage in secondary schools with connectivity and device provision.",
         "objectives": [
           "Bridge the digital divide in education by 2035",
           "Achieve 80% connectivity in secondary schools by 2027",
@@ -1000,6 +1000,7 @@
       },
       "applied": [
         "keyReferences.0: replaced the untitled MINEDUC launch reference with the government news agency report of the June 2025 launch, which I opened; it confirms the ministry and the National Education Council launched the policy on 10 June 2025.",
+        "summaryLong: \"aims to modernize\" reworded to \"is meant to modernize\" (house style).",
         "Record OK; evidenceQuality stays none."
       ],
       "skipped": [
@@ -1545,6 +1546,662 @@
         "summaryLong: replaced \"rigorous randomized controlled trial\" with the regression discontinuity design.",
         "impactSummary: dropped the unverified claim that effects concentrated among children with low baseline attendance.",
         "evidenceQuality high to emerging: one quasi-experimental study near the eligibility cutoff."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-2013-education-reform",
+      "entry": {
+        "id": "mexico-2013-education-reform",
+        "entryType": "documented",
+        "name": "2013 Education Reform and Professional Teacher Service",
+        "nameLocal": "Reforma Educativa de 2013 y Servicio Profesional Docente",
+        "acronym": "SPD",
+        "country": "mexico",
+        "yearStart": 2013,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "teacher-reform",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "all"
+        ],
+        "summaryShort": "Constitutional reform that created a merit-based teacher career system (Servicio Profesional Docente) with compulsory evaluations and gave constitutional autonomy to the evaluation institute INEE. It was repealed in 2019.",
+        "summaryLong": "The 2013 education reform under President Enrique Pena Nieto amended the constitution to establish that teacher hiring, promotion, and permanence in public basic and upper secondary education would be governed by competitive, exam-based processes under the new Servicio Profesional Docente, ending discretionary and union-mediated allocation of teaching posts. The reform granted constitutional autonomy to the Instituto Nacional para la Evaluacion de la Educacion (INEE), which designed and oversaw mandatory teacher performance evaluations; incumbent teachers who failed the evaluation three times could be removed from classroom duties. The reform faced intense opposition from dissident teacher unions. In 2019 the government of President Andres Manuel Lopez Obrador repealed it, eliminated the INEE, replaced it with the commission MEJOREDU, and removed performance evaluation as a condition for job permanence, with the new legal framework in effect from September 2019.",
+        "objectives": [
+          "Establish merit-based, exam-driven rules for teacher hiring, promotion, and permanence",
+          "Reduce union and political discretion in the allocation of teaching posts",
+          "Create an autonomous national institute (INEE) to evaluate teachers, schools, and the education system",
+          "Improve teaching quality and student learning in basic and upper secondary education"
+        ],
+        "mechanisms": "The reform amended Article 3 of the constitution and created secondary legislation (Ley General del Servicio Profesional Docente and Ley del INEE). New teachers had to win posts through national competitive examinations, promotions to leadership positions required exams, and incumbent teachers underwent compulsory performance evaluations designed by the INEE, with training support and consequences for repeated failure. A national coordination office of the SPD organized hiring pools with states.",
+        "coverage": "Applied nationwide to public basic and upper secondary education; over its six years of operation the SPD subjected hundreds of thousands of teaching post assignments and promotions to competitive examination across all 32 states.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Evidence from before the reform shows that teachers hired through Mexico's national competitive examination added more to student achievement than teachers hired at the union's discretion (Estrada 2019). A World Bank study of the 2013 reform itself found that mandating rule-based recruitment led to new teachers with higher cognitive skills, driven by fewer discretionary hires drawn from the bottom of the skills distribution and better screening. Effects of the reform on student learning are harder to attribute because the reform was repealed after six years.",
+        "keyOutcomes": [
+          {
+            "metric": "Cognitive skills of newly hired teachers (after the reform)",
+            "effect": "Higher, with gains concentrated at the bottom of the skills distribution of new hires",
+            "source": "Bedoya et al. 2023"
+          },
+          {
+            "metric": "Teacher value added of exam-hired vs discretionary hires (before the reform)",
+            "effect": "Teachers hired at the union's discretion performed considerably worse in value added to student achievement than teachers hired through the competitive exam",
+            "source": "Estrada 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Estrada, R.",
+            "year": 2019,
+            "title": "Rules versus Discretion in Public Service: Teacher Hiring in Mexico",
+            "methodology": "difference-in-differences",
+            "journal": "Journal of Labor Economics",
+            "url": "https://www.journals.uchicago.edu/doi/10.1086/700192",
+            "keyFinding": "In data from before the 2013 mandate, teachers hired at the union's discretion performed considerably worse in value added to student achievement than teachers hired through the standardized examination.",
+            "doi": "10.1086/700192"
+          },
+          {
+            "authors": "Bedoya, J., de Hoyos, R. and Estrada, R.",
+            "year": 2023,
+            "title": "Rule-Based Civil Service: Evidence from a Nationwide Teacher Reform in Mexico",
+            "methodology": "quasi-experimental",
+            "journal": "World Bank Policy Research Working Paper 10540",
+            "url": "https://documents1.worldbank.org/curated/en/099354508072332378/pdf/IDU00398a50408dcd04a9b0a76a09eb52058468f.pdf",
+            "keyFinding": "The reform's mandate of rule-based recruitment led to hiring teachers with higher cognitive skills, driven by improvements at the bottom of the skills distribution of new hires: fewer discretionary hires and more efficient screening on cognitive skills.",
+            "doi": "10.1596/1813-9450-10540"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Estrada, R.",
+            "year": 2019,
+            "title": "Rules versus Discretion in Public Service: Teacher Hiring in Mexico",
+            "source": "Journal of Labor Economics",
+            "url": "https://www.journals.uchicago.edu/doi/10.1086/700192",
+            "doi": "10.1086/700192"
+          },
+          {
+            "authors": "Bedoya, J., de Hoyos, R. and Estrada, R.",
+            "year": 2023,
+            "title": "Rule-Based Civil Service: Evidence from a Nationwide Teacher Reform in Mexico",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/099354508072332378/pdf/IDU00398a50408dcd04a9b0a76a09eb52058468f.pdf",
+            "doi": "10.1596/1813-9450-10540"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            354
+          ]
+        }
+      },
+      "applied": [
+        "keyOutcomes.0: Estrada 2019 is now labelled as pre-reform evidence; added an outcome for the direct reform result from Bedoya et al. 2023 (new teachers' cognitive skills).",
+        "evaluations.0 and keyReferences.0: added doi 10.1086/700192 (Crossref: Journal of Labor Economics 37, April 2019); keyFinding scoped to pre-reform data.",
+        "evaluations.1 and keyReferences.1: added doi 10.1596/1813-9450-10540; keyFinding rewritten from the 2023 working paper abstract (teacher skills, not student learning).",
+        "impactSummary: dropped the claim that the World Bank study measured new hires' quality by student learning; the 2023 paper measures teachers' cognitive skills.",
+        "evidenceQuality moderate to emerging: one quasi-experimental study of the reform's effect on who was hired, plus pre-reform evidence on hiring rules."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations.1 (2026 journal version and its student math result)",
+          "why": "The 2026 Economics of Education Review article (doi 10.1016/j.econedurev.2026.102771) exists on Crossref and OpenAlex, but no abstract is indexed and ScienceDirect returned 403, so I could not read its student math estimate. I cited the 2023 working paper I read and did not use the 2026 result to keep the rating at moderate, as the audit suggested."
+        }
+      ]
+    },
+    {
+      "id": "mexico-becas-benito-juarez",
+      "entry": {
+        "id": "mexico-becas-benito-juarez",
+        "entryType": "documented",
+        "name": "Becas Benito Juárez",
+        "nameLocal": "Becas para el Bienestar Benito Juárez",
+        "country": "mexico",
+        "yearStart": 2019,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "tertiary",
+          "low-income",
+          "indigenous"
+        ],
+        "summaryShort": "Mexico's federal scholarship family created in 2019 to replace Prospera's education transfers; its basic education branch became the Beca Rita Cetina, while the Benito Juárez scholarship now covers public upper secondary students.",
+        "summaryLong": "The Benito Juárez Scholarships for Well-being replaced the educational components of the PROSPERA program in 2019. The basic education program gave a transfer per family (875 pesos a month in 2023) to families with children in priority public schools in Indigenous or highly marginalized localities, without a minimum attendance requirement or the health and nutrition conditions of Prospera; in 2022 it delivered about 3.37 million scholarships in primary schools and 1.21 million in lower secondary schools. Separate branches covered upper secondary and higher education (Jóvenes Escribiendo el Futuro). By the 2026-27 school year the government reported universal scholarships in public schools: the Beca Rita Cetina for primary and lower secondary students and the Beca Benito Juárez for upper secondary students.",
+        "objectives": [
+          "Strengthen inclusive and equitable education",
+          "Encourage school enrollment and graduation",
+          "Reduce economic barriers for vulnerable families",
+          "Prioritize indigenous and marginalized areas"
+        ],
+        "mechanisms": "Cash transfers to families with children in school. Geographic targeting based on Social Lag Index and Marginalization Index. Priority given to indigenous areas and high-marginalization zones. No health or nutrition conditionalities (unlike predecessor Prospera).",
+        "coverage": "About 3.37 million primary and 1.21 million lower secondary scholarships under the basic education program in 2022; from 2026-27, universal coverage of public upper secondary students under the Beca Benito Juárez, with primary and lower secondary under the Beca Rita Cetina",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A 2024 CONEVAL impact evaluation of the basic education program compared schools with different shares of scholarship holders over the 2019-20 to 2021-22 school years. It found short-run falls in dropout, larger in lower secondary schools (1.36 percent on average, with 1.59 percent lower failure) than in primary schools, and concentrated in municipalities with low marginalization; in highly marginalized areas the scholarships did not change dropout trends, except in Indigenous primary schools. A 2019-2020 design evaluation with fieldwork found gaps in verifying enrollment and attendance and, citing other programs, warned that per-family transfers could affect siblings' attendance.",
+        "keyOutcomes": [
+          {
+            "metric": "Dropout, lower secondary",
+            "effect": "Down 1.36 percent on average after the program began, and failure down 1.59 percent; larger effects in schools with more scholarship holders",
+            "source": "CONEVAL 2024"
+          },
+          {
+            "metric": "Dropout, primary",
+            "effect": "Down 0.48 percent in the first school year; effects concentrated in low-marginalization municipalities",
+            "source": "CONEVAL 2024"
+          },
+          {
+            "metric": "Scholarships delivered (2022)",
+            "effect": "About 3.37 million in primary schools and 1.21 million in lower secondary schools",
+            "source": "CONEVAL 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "CONEVAL",
+            "year": 2020,
+            "title": "Evaluación de Diseño con Trabajo de Campo del Programa de Becas de Educación Básica para el Bienestar Benito Juárez 2019-2020",
+            "methodology": "qualitative",
+            "url": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2020/Comunicado_12_BECAS_PARA_EL_BIENESTAR_EDUCACION_BASICA.pdf",
+            "keyFinding": "The design evaluation, based on interviews with beneficiaries, operators and managers, found the program did not yet verify school enrollment and attendance or follow students' trajectories. Citing evidence from similar programs, it flagged that per-family transfers could reduce siblings' attendance; this was not measured for this program."
+          },
+          {
+            "authors": "CONEVAL",
+            "year": 2024,
+            "title": "Evaluación de Impacto del Programa de Becas de Educación Básica para el Bienestar Benito Juárez",
+            "methodology": "quasi-experimental",
+            "url": "https://www.coneval.org.mx/InformesPublicaciones/Paginas/Mosaicos/Evaluacion_PBBBJ.aspx",
+            "keyFinding": "Using school administrative data for 2019-20 to 2021-22 and variation in the share of students with scholarships, the program reduced short-run dropout, more in lower secondary schools (1.36 percent on average) than in primary schools, with effects concentrated in low-marginalization municipalities. Focus groups and interviews in four states found that families with low incomes saw the scholarship as essential to keep children in basic education."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "CEPAL",
+            "year": 2019,
+            "title": "Becas para el Bienestar Benito Juárez (México): Ejemplo de programas de transferencias condicionadas (PTC)",
+            "source": "CEPAL, Caja de herramientas para la igualdad",
+            "url": "https://igualdad.cepal.org/es/repository-of-policies-and-strategies/becas-para-el-bienestar-benito-juarez-mexico-ejemplo-de"
+          },
+          {
+            "authors": "Programas para el Bienestar",
+            "year": 2026,
+            "title": "Inicia primer ciclo escolar con cobertura universal de Becas Bienestar de primaria a bachillerato",
+            "source": "Gobierno de México, 31 August 2026",
+            "url": "https://www.programasparaelbienestar.gob.mx/noticias-y-comunicados/noticia/inicia-primer-ciclo-escolar-con-cobertura-universal-de-becas-bienestar/"
+          },
+          {
+            "authors": "CONEVAL",
+            "year": 2024,
+            "title": "El CONEVAL presenta la evaluación de impacto del Programa de Becas de Educación Básica para el Bienestar Benito Juárez",
+            "source": "Comunicado No. 8, 27 August 2024",
+            "url": "https://www.coneval.org.mx/SalaPrensa/Comunicadosprensa/Documents/2024/Comunicado_08_Evaluacion_Impacto_PBBJ.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4985
+          ]
+        }
+      },
+      "applied": [
+        "keyOutcomes 0 and 1: replaced the unsupported 2021 counts (9.2 and 3.6 million, ECLAC) with CONEVAL's dated 2022 counts for the basic program, primary and lower secondary separately, and added the impact results; all trace to CONEVAL 2024.",
+        "summaryLong rewritten: 2019 origin, the basic program's per-family transfer without attendance threshold (CONEVAL), and the current split into Beca Rita Cetina (primary and lower secondary) and Beca Benito Juárez (upper secondary) reported by the government in August 2026. The program family stays active.",
+        "evaluations.0: title corrected to the 2019-2020 basic education design evaluation, methodology descriptive to qualitative, keyFinding rewritten: the sibling attendance warning comes from other programs. Gave the 2020 CONEVAL release url, which I opened, instead of the .zip.",
+        "Added the 2024 CONEVAL impact evaluation the audit recommended, scoped to its outcomes (dropout, failure; stronger in lower secondary and low-marginalization areas), from CONEVAL's release.",
+        "keyReferences.0: ECLAC profile title and url corrected (read through Wayback; the live page was behind Cloudflare). Added the government notice and the CONEVAL release.",
+        "coverage, summaryShort and impactSummary rewritten to match.",
+        "evidenceQuality stays emerging: one quasi-experimental impact evaluation plus a design evaluation."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations.0.url (.zip)",
+          "why": "Did not open the CONEVAL .zip archive; cited the 2020 CONEVAL press release that describes the same evaluation."
+        }
+      ]
+    },
+    {
+      "id": "mexico-carrera-magisterial",
+      "entry": {
+        "id": "mexico-carrera-magisterial",
+        "entryType": "documented",
+        "name": "Carrera Magisterial",
+        "country": "mexico",
+        "yearStart": 1992,
+        "yearEnd": 2015,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Mexico's teacher career ladder program providing salary increases based on a points system incorporating student test scores, professional development, and seniority.",
+        "summaryLong": "Carrera Magisterial was Mexico's main teacher incentive program, allowing teachers to earn salary increases (up to 200% of base salary) by accumulating points across multiple dimensions: student test scores, professional development, seniority, academic degrees, and peer evaluation. The program was negotiated with the powerful teachers' union (SNTE) and became a major component of teacher compensation. It was replaced by the Servicio Profesional Docente in 2013-2015.",
+        "objectives": [
+          "Improve teacher quality and motivation",
+          "Link teacher compensation to performance",
+          "Encourage professional development",
+          "Improve student learning outcomes"
+        ],
+        "mechanisms": "Points-based salary supplement system. Points earned for: student test scores (ENLACE), professional development courses, academic credentials, seniority, peer review. Teachers competed for limited advancement slots. Five salary levels with increasing supplements.",
+        "coverage": "Approximately 800,000 teachers participated",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A RAND evaluation used regression discontinuity designs around the program's point thresholds for entry and promotion. It found that the incentives had little discernible effect on student test scores for most teachers near those thresholds, and that scores could fall slightly after teachers were incorporated or promoted, since bonuses lasted for the rest of their careers. The design does not estimate the average effect of participating in the program.",
+        "keyOutcomes": [
+          {
+            "metric": "Student test scores",
+            "effect": "Zero or very small effect for teachers near the entry and promotion thresholds; small declines after incorporation or promotion",
+            "source": "Santibañez et al. 2007"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Santibañez, Lucrecia et al.",
+            "year": 2007,
+            "title": "Breaking Ground: Analysis of the Assessment System and Impact of Mexico's Teacher Incentive Program \"Carrera Magisterial\"",
+            "methodology": "regression-discontinuity",
+            "journal": "RAND Corporation Technical Report TR-458-SEP",
+            "keyFinding": "Regression discontinuity estimates around the entry and promotion thresholds, using 1998-2003 data for classroom teachers, found that the incentives had little discernible effect on student test scores, and small negative effects after teachers were incorporated or promoted.",
+            "doi": "10.7249/TR458",
+            "url": "https://www.rand.org/pubs/technical_reports/TR458.html"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Vegas, Emiliana & Umansky, Ilana",
+            "year": 2005,
+            "title": "Improving Teaching and Learning through Effective Incentives: What Can We Learn from Education Reforms in Latin America?",
+            "source": "World Bank",
+            "doi": "10.1596/8694"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations.0: title, report number TR-458-SEP, doi 10.7249/TR458 (Crossref) and url corrected; methodology quasi-experimental to regression-discontinuity; keyFinding from the report text (pages xvi and the chapter 6 conclusions).",
+        "keyOutcomes.0: null result scoped to teachers near the promotion thresholds.",
+        "keyOutcomes.1 (credential accumulation) removed: the Vegas and Umansky overview documents the award formula but gives no estimate; credentials stay in mechanisms as a factor in the formula.",
+        "keyOutcomes.2 (teacher sorting) removed: Luschei 2012 (doi 10.1086/661508) describes where higher-scoring teachers work in two states using program data, which is not an effect of the program, and it is not an evaluation in the record.",
+        "keyReferences.0: full title and doi 10.1596/8694.",
+        "impactSummary rewritten; dropped the uncited claims about credential gaming and union capture.",
+        "evidenceQuality moderate to emerging: one quasi-experimental study with a locally scoped null result."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-escuelas-tiempo-completo",
+      "entry": {
+        "id": "mexico-escuelas-tiempo-completo",
+        "entryType": "documented",
+        "name": "Full-Time Schools Program",
+        "nameLocal": "Programa Escuelas de Tiempo Completo",
+        "acronym": "PETC",
+        "country": "mexico",
+        "yearStart": 2007,
+        "yearEnd": 2022,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "extended-day",
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "Federal program that extended the school day in public basic education schools from 4.5 to 6 or 8 hours, with food services in the most marginalized communities. It operated from 2007 until its cancellation in February 2022.",
+        "summaryLong": "The Programa Escuelas de Tiempo Completo was launched by Mexico's Secretariat of Public Education in 2007 to lengthen the school day in public basic education schools, adding time for academics, arts, physical activity, and, in marginalized areas, school meals. By the late 2010s more than 25,000 schools had joined and the program reached roughly 3.6 million students, with priority given to schools in high-poverty and indigenous communities. On February 28, 2022 the federal government eliminated the program when it published the 2022 operating rules of La Escuela es Nuestra, a decision widely criticized because rigorous studies had documented learning gains and benefits for working mothers.",
+        "objectives": [
+          "Extend instructional time in public primary and basic education schools",
+          "Improve learning outcomes in math and reading, especially in marginalized communities",
+          "Provide food services in schools serving high-poverty populations",
+          "Support working parents, particularly mothers, by lengthening the time children spend in school"
+        ],
+        "mechanisms": "Participating public schools extended their daily schedule from 4.5 hours to 6 or 8 hours. The federal government transferred resources to states to pay salary supplements to teachers and principals for the additional hours, fund pedagogical materials, and, in schools in high-marginalization areas, finance food services. Schools entered the program gradually, and the staggered adoption across schools and years is what later allowed quasi-experimental evaluation.",
+        "coverage": "More than 25,000 public basic education schools and roughly 3.6 million students at its peak before cancellation in 2022, up from fewer than 500 schools in 2007.",
+        "evidenceQuality": "high",
+        "impactSummary": "Several published quasi-experimental studies find positive effects. Full-time elementary schooling in the Mexico City metropolitan area raised high-stakes high school admission scores by 4.8 percent of a standard deviation, with larger effects for girls, and reduced delays in completing school. Longer school days increased mothers' labor force participation by 5.5 percentage points. They increased the hours children spent on schooling and reduced child labor, but did not change school enrollment.",
+        "keyOutcomes": [
+          {
+            "metric": "High school admission exam scores",
+            "effect": "Exposure to full-time elementary schools increased high-stakes admission test scores by 4.8 percent of a standard deviation, with larger effects for girls",
+            "source": "Cabrera-Hernandez, Padilla-Romo and Peluffo 2023"
+          },
+          {
+            "metric": "Mothers' labor force participation",
+            "effect": "Increased by 5.5 percentage points, with weekly hours worked rising by 1.8",
+            "source": "Padilla-Romo and Cabrera-Hernandez 2019"
+          },
+          {
+            "metric": "Child labor and schooling time",
+            "effect": "Child labor down 0.9 percentage points (12 percent) per standard deviation increase in the share of full-time schools; more hours on schooling; no change in enrollment",
+            "source": "Kozhaya and Martínez Flores 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Cabrera-Hernandez, F., Padilla-Romo, M. and Peluffo, C.",
+            "year": 2023,
+            "title": "Full-time schools and educational trajectories: Evidence from high-stakes exams",
+            "methodology": "difference-in-differences",
+            "journal": "Economics of Education Review",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272775723000900",
+            "keyFinding": "Full-time elementary schools in the Mexico City metropolitan area had positive and long-lasting effects on students' performance, raising high school admission test scores by 4.8 percent of a standard deviation, with larger effects for females.",
+            "doi": "10.1016/j.econedurev.2023.102443"
+          },
+          {
+            "authors": "Padilla-Romo, M. and Cabrera-Hernandez, F.",
+            "year": 2019,
+            "title": "Easing the Constraints of Motherhood: The Effects of All-Day Schools on Mothers' Labor Supply",
+            "methodology": "difference-in-differences",
+            "journal": "Economic Inquiry",
+            "url": "https://ideas.repec.org/a/bla/ecinqu/v57y2019i2p890-909.html",
+            "keyFinding": "Extending the elementary school day increased mothers' labor force participation by 5.5 percentage points and weekly hours worked by 1.8.",
+            "doi": "10.1111/ecin.12740"
+          },
+          {
+            "authors": "Kozhaya, M. and Martínez Flores, F.",
+            "year": 2022,
+            "title": "School attendance and child labor: Evidence from Mexico's Full-Time School program",
+            "methodology": "difference-in-differences",
+            "journal": "Economics of Education Review",
+            "url": "https://ideas.repec.org/a/eee/ecoedu/v90y2022ics0272775722000681.html",
+            "keyFinding": "Using the staggered rollout across municipalities from 2009 to 2018, the program had no effect on school enrollment of children aged 7 to 14 but increased weekly hours spent on schooling and reduced child labor: a one standard deviation increase in the share of full-time schools lowered the probability of child labor by 0.9 percentage points, a 12 percent reduction.",
+            "doi": "10.1016/j.econedurev.2022.102294"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Cabrera-Hernandez, F., Padilla-Romo, M. and Peluffo, C.",
+            "year": 2023,
+            "title": "Full-time schools and educational trajectories: Evidence from high-stakes exams",
+            "source": "Economics of Education Review",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0272775723000900",
+            "doi": "10.1016/j.econedurev.2023.102443"
+          },
+          {
+            "authors": "Padilla-Romo, M. and Cabrera-Hernandez, F.",
+            "year": 2019,
+            "title": "Easing the Constraints of Motherhood: The Effects of All-Day Schools on Mothers' Labor Supply",
+            "source": "Economic Inquiry",
+            "url": "https://ideas.repec.org/a/bla/ecinqu/v57y2019i2p890-909.html",
+            "doi": "10.1111/ecin.12740"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3626
+          ]
+        }
+      },
+      "applied": [
+        "evaluations.0 and keyReferences.0: added doi 10.1016/j.econedurev.2023.102443 (journal abstract confirms 4.8 percent of an SD, larger for females).",
+        "evaluations.1 and keyReferences.1: added doi 10.1111/ecin.12740 (abstract confirms 5.5 points and 1.8 hours).",
+        "evaluations.2: authors corrected to Kozhaya and Martínez Flores, doi 10.1016/j.econedurev.2022.102294, url to the RePEc abstract; keyFinding rewritten: more schooling time and less child labor, no enrollment effect. Added a matching outcome.",
+        "impactSummary: removed the math and reading score claim and the poverty gradient, which no remaining study in the record supports; separated schooling time from enrollment.",
+        "Record OK; evidenceQuality stays high (three quasi-experimental studies with consistent findings)."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-intercultural-bilingual",
+      "entry": {
+        "id": "mexico-intercultural-bilingual",
+        "entryType": "documented",
+        "name": "Intercultural Bilingual Education",
+        "nameLocal": "Educación Intercultural Bilingüe",
+        "country": "mexico",
+        "yearStart": 1992,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "indigenous-ed",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "indigenous"
+        ],
+        "summaryShort": "Mexico's constitutional framework and programs providing education in indigenous languages alongside Spanish to preserve cultural heritage and improve indigenous education outcomes.",
+        "summaryLong": "Mexico's Intercultural Bilingual Education (EIB) policy provides instruction in indigenous languages alongside Spanish in schools serving indigenous communities. The entry dates the policy to 1992, when constitutional reforms recognized Mexico as a pluricultural nation; the federal programs and offices that deliver it were set up in later years. The policy seeks to preserve indigenous languages and cultures while ensuring indigenous children gain Spanish proficiency. Implementation has been uneven, with significant challenges in teacher preparation and material development: many intercultural bilingual schools do not have teachers who are indigenous and speak their students' language.",
+        "objectives": [
+          "Preserve and revitalize indigenous languages",
+          "Provide culturally relevant education for indigenous children",
+          "Improve educational outcomes for indigenous populations",
+          "Promote intercultural understanding"
+        ],
+        "mechanisms": "Bilingual instruction in indigenous language and Spanish. Development of curriculum materials in indigenous languages. Training of bilingual indigenous teachers. Indigenous education subsystem within SEP (DGEI).",
+        "coverage": "Approximately 1.2 million indigenous students",
+        "evidenceQuality": "low",
+        "impactSummary": "Evidence is descriptive and qualitative. Using data from Chiapas, Santibáñez (2016) found weak evidence that intercultural bilingual schools are associated with higher mathematics scores for indigenous students when the model is implemented as intended, with teachers who are indigenous and speak their students' language, but many schools do not meet that standard and the supply of qualified bilingual teachers is small. A comparative study of five schools found that students who learned to read in P'urhepecha scored higher in both languages than those taught in Spanish, while most indigenous schools still teach literacy mainly in Spanish (Hamel 2008). Indigenous students continue to have lower learning outcomes: in PLANEA 2015, 80 percent of students in indigenous primary schools were at the insufficient level in language and 83.3 percent in mathematics (INEE 2018).",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics scores (Chiapas)",
+            "effect": "Weak evidence of higher scores for indigenous students in intercultural bilingual schools taught by teachers who are indigenous and speak their language; observational",
+            "source": "Santibáñez 2016"
+          },
+          {
+            "metric": "Implementation",
+            "effect": "A large share of intercultural bilingual schools lack teachers who are indigenous and speak the students' language; few new qualified teachers enter",
+            "source": "Santibáñez 2016"
+          },
+          {
+            "metric": "Language use and literacy",
+            "effect": "Varies widely by region and school; in a five-school comparison, students who learned literacy in P'urhepecha scored higher in both languages",
+            "source": "Hamel 2008"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lucrecia Santibáñez",
+            "year": 2016,
+            "title": "The indigenous achievement gap in Mexico: The role of teacher policy under intercultural bilingual education",
+            "methodology": "descriptive",
+            "journal": "International Journal of Educational Development",
+            "doi": "10.1016/j.ijedudev.2015.11.015",
+            "url": "https://doi.org/10.1016/j.ijedudev.2015.11.015",
+            "keyFinding": "Using Chiapas data, regressions with and without school fixed effects found weak evidence that intercultural bilingual education is associated with higher mathematics scores for indigenous students when teachers are indigenous and speak the students' language. Many schools do not meet that standard, and the supply of qualified new bilingual teachers is small."
+          },
+          {
+            "authors": "Rainer Enrique Hamel",
+            "year": 2008,
+            "title": "Plurilingual Latin America: Indigenous Languages, Immigrant Languages, Foreign Languages. Towards an Integrated Policy of Language and Education",
+            "methodology": "qualitative",
+            "journal": "In C. Hélot and A.-M. de Mejía (eds.), Forging Multilingual Spaces, Multilingual Matters, pp. 58-108",
+            "url": "https://www.hamel.com.mx/Archivos-Publicaciones/2008e%20Plurilingual%20Latin%20America.pdf",
+            "keyFinding": "Most indigenous schools in Mexico teach literacy and content mainly in Spanish, using the indigenous language only where needed. In a comparative study of five schools in the P'urhepecha and Hñahñu regions, students who learned to read in P'urhepecha scored significantly higher in both languages than students taught to read in Spanish."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "INEE",
+            "year": 2018,
+            "title": "La Educación Obligatoria en México: Informe 2018",
+            "source": "Instituto Nacional para la Evaluación de la Educación",
+            "url": "https://gaceta.diputados.gob.mx/Gaceta/63/2018/abr/Inee_2018.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart kept at 1992 and the starting event named in summaryLong (constitutional recognition of a pluricultural nation), one of the options the audit listed; the SEP manual with the later milestones did not load (the site serves an HTML shell), so later dates are not given.",
+        "Removed evaluation Patrinos and Velez 2009 (NOT_FOUND as cited; their study is of Guatemala).",
+        "Added Santibáñez 2016 (doi 10.1016/j.ijedudev.2015.11.015), the Mexico-specific replacement the audit named; keyFinding from the RePEc abstract.",
+        "keyOutcomes.0 language preservation: added the full Hamel 2008 chapter citation (opened; Forging Multilingual Spaces, pp. 58-108) as a qualitative study, and described the variation it documents.",
+        "keyOutcomes.1 INEE gap: dropped as an outcome because INEE documents gaps without evaluating the policy; the PLANEA 2015 figures from the INEE 2018 report are in impactSummary, and the reference now has its url.",
+        "keyOutcomes.2: replaced the Guatemala-based claim with the Santibáñez 2016 findings on teacher assignment and achievement.",
+        "impactSummary and summaryLong rewritten to these sources; removed the unsourced \"68 languages\" figure.",
+        "evidenceQuality moderate to low: the remaining evidence is observational and qualitative."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-poder-dropout-prevention",
+      "entry": {
+        "id": "mexico-poder-dropout-prevention",
+        "entryType": "documented",
+        "name": "PODER Dropout Prevention Pilot",
+        "nameLocal": "Programa de Oportunidades y Desarrollo para Evitar Riesgos",
+        "acronym": "PODER",
+        "country": "mexico",
+        "jurisdiction": "Mexico City",
+        "yearStart": 2016,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "tutoring",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Mexico City upper-secondary dropout-prevention pilot combining cognitive behavioral therapy workshops with math tutoring for at-risk students.",
+        "summaryLong": "PODER was designed by Mexico's Secretariat of Public Education with the World Bank to reduce upper-secondary dropout. The pilot targeted first-year upper-secondary students at risk of dropping out and combined cognitive behavioral therapy-based socioemotional workshops with math tutoring. The program is important for the database because the rigorous evaluation documents both implementation limits and heterogeneous effects.",
+        "objectives": [
+          "Reduce upper-secondary dropout",
+          "Improve socioemotional skills",
+          "Strengthen math readiness for at-risk students",
+          "Test a scalable school-based dropout-prevention model"
+        ],
+        "mechanisms": "The intervention offered voluntary CBT-based workshops focused on decision-making, emotion management, and future orientation, complemented by math tutoring for students with accumulated academic gaps.",
+        "coverage": "More than 5,000 youth in 20 public upper-secondary schools in Mexico City",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized field experiment found some evidence of improved socioemotional skills, but no intention-to-treat effects on math outcomes or future attendance. Low take-up and implementation constraints appear to have limited impacts; exploratory analyses suggest heterogeneous effects by participation.",
+        "keyOutcomes": [
+          {
+            "metric": "Socioemotional skills",
+            "effect": "Some positive evidence",
+            "source": "Avitabile et al. 2019"
+          },
+          {
+            "metric": "Math outcomes",
+            "effect": "No intention-to-treat effect",
+            "source": "Avitabile et al. 2019"
+          },
+          {
+            "metric": "Future attendance",
+            "effect": "No intention-to-treat effect",
+            "source": "Avitabile et al. 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Avitabile, Ciro; Cuevas, Janina; de Hoyos Navarro, Rafael E.; Jamison, Julian C.",
+            "year": 2019,
+            "title": "Addressing High School Dropouts with a Scalable Intervention: The Case of PODER",
+            "methodology": "rct",
+            "journal": "World Bank Policy Research Working Paper 9085",
+            "url": "https://documents.worldbank.org/curated/en/563321576595684947/pdf/Addressing-High-School-Dropouts-with-a-Scalable-Intervention-The-Case-of-PODER.pdf",
+            "keyFinding": "The pilot improved some socioemotional outcomes but did not improve math outcomes or future attendance in intention-to-treat estimates.",
+            "doi": "10.1596/1813-9450-9085"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "J-PAL",
+            "year": 2024,
+            "title": "The Impact of School-based Cognitive Behavioral Therapy on High School Dropout Rates in Mexico",
+            "source": "J-PAL evaluation summary",
+            "url": "https://www.povertyactionlab.org/evaluation/impact-school-based-cognitive-behavioral-therapy-high-school-dropout-rates-mexico"
+          }
+        ]
+      },
+      "applied": [
+        "evaluations.0: added doi 10.1596/1813-9450-9085 (Crossref, December 2019), series number and the World Bank PDF url (opened).",
+        "Record OK; evidenceQuality stays moderate (one randomized experiment)."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-puebla-school-grants",
+      "entry": {
+        "id": "mexico-puebla-school-grants",
+        "entryType": "documented",
+        "name": "Puebla School Grants",
+        "nameLocal": "Apoyos escolares en Puebla",
+        "country": "mexico",
+        "jurisdiction": "Puebla",
+        "yearStart": 2015,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "governance",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "Experimental school-grants program in Puebla providing public primary schools with cash grants and support for school improvement planning.",
+        "summaryLong": "The Puebla school-grants intervention tested whether additional flexible resources could improve learning in public primary schools. Treated schools received cash grants averaging about US$16 per student per year for two years, increasing non-salary public spending per child by about 20 percent. The intervention is useful because it provides rigorous evidence on the limits of cash grants when used as a school-improvement lever.",
+        "objectives": [
+          "Increase school-level resources for public primary schools",
+          "Support school improvement planning",
+          "Improve student test scores and school progression",
+          "Assess whether flexible grants can raise learning outcomes"
+        ],
+        "mechanisms": "Schools received cash grants over two years, alongside improvement-planning support. Funds were intended to address locally identified needs and increase resources available for student learning.",
+        "coverage": "Randomized experiment across 200 public primary schools in Puebla",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized evaluation found no impact on student test scores, enrollment, grade repetition, or pass rates, despite grants increasing non-salary spending by approximately 20 percent per child. The null result does not appear to be driven by poor implementation or substitution away from other inputs.",
+        "keyOutcomes": [
+          {
+            "metric": "Student test scores",
+            "effect": "No detectable impact",
+            "source": "Romero et al. 2024"
+          },
+          {
+            "metric": "Enrollment, repetition, and pass rates",
+            "effect": "No detectable impact",
+            "source": "Romero et al. 2024"
+          },
+          {
+            "metric": "Public non-salary spending",
+            "effect": "Approximately +20% per child",
+            "source": "Romero et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Romero, Mauricio; Bedoya, Juan; Yanez-Pagans, Monica; Silveyra, Marcela; de Hoyos, Rafael",
+            "year": 2024,
+            "title": "The effect of school grants on test scores: experimental evidence from Mexico",
+            "methodology": "rct",
+            "journal": "Economica",
+            "doi": "10.1111/ecca.12523",
+            "url": "https://econpapers.repec.org/RePEc:bla:econom:v:91:y:2024:i:363:p:980-995",
+            "keyFinding": "Cash grants increased non-salary spending but had no detectable effects on test scores, enrollment, repetition, or pass rates."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Mauricio Romero, Juan Bedoya, Monica Yanez-Pagans, Marcela Silveyra and Rafael de Hoyos",
+            "year": 2023,
+            "title": "The Effect of School Grants on Test Scores: Experimental Evidence from Mexico",
+            "source": "Research paper",
+            "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/Grants_Test_Scores_Mexico.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "keyReferences.0: authors J-PAL to Romero, Bedoya, Yanez-Pagans, Silveyra and de Hoyos (cover of the April 5, 2023 preprint hosted by J-PAL).",
+        "evidenceQuality high to moderate: one school-level randomized experiment; the preprint and the journal article report the same experiment, so there are no independent replications."
       ],
       "skipped": []
     }
