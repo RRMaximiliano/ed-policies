@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { KeyboardEvent, useState } from 'react';
+import { KeyboardEvent, useRef, useState } from 'react';
 import mapData from '@/data/lac-map.json';
 import { useFilterStore } from '@/store/filterStore';
 import { COUNTRY_LABELS, Country } from '@/types/policy';
@@ -32,6 +32,8 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
   const selected = useFilterStore((state) => state.countries);
   const toggleCountry = useFilterStore((state) => state.toggleCountry);
   const [active, setActive] = useState<Country | null>(null);
+  const [focusable, setFocusable] = useState<Country | null>(null);
+  const paths = useRef(new Map<Country, SVGPathElement>());
 
   const countOf = (country: Country) => countryCounts.get(country) ?? 0;
   const shown = active ?? (selected.length === 1 ? selected[0] : null);
@@ -39,11 +41,29 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
   const listed = MAPPED_COUNTRIES.filter((country) => countOf(country) > 0).sort((a, b) =>
     COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b])
   );
+  // One tab stop for the whole map; arrow keys move between countries in
+  // alphabetical order, so Tab reaches the search field next.
+  const tabStop = focusable ?? selected.find((country) => listed.includes(country)) ?? listed[0];
 
   function handleKeyDown(event: KeyboardEvent, country: Country) {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
       toggleCountry(country);
+      return;
+    }
+    const index = listed.indexOf(country);
+    const next = {
+      ArrowRight: listed[(index + 1) % listed.length],
+      ArrowDown: listed[(index + 1) % listed.length],
+      ArrowLeft: listed[(index - 1 + listed.length) % listed.length],
+      ArrowUp: listed[(index - 1 + listed.length) % listed.length],
+      Home: listed[0],
+      End: listed[listed.length - 1],
+    }[event.key];
+    if (next) {
+      event.preventDefault();
+      setFocusable(next);
+      paths.current.get(next)?.focus();
     }
   }
 
@@ -52,7 +72,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
       <svg
         viewBox={mapData.viewBox}
         role="group"
-        aria-label="Policies per country. Select a country to filter the list."
+        aria-label="Policies per country. Select a country to filter the list; arrow keys move between countries."
         className="block h-auto w-full"
       >
         <path
@@ -85,8 +105,12 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
             <path
               key={country}
               d={COUNTRY_PATHS[country]}
+              ref={(node) => {
+                if (node) paths.current.set(country, node);
+                else paths.current.delete(country);
+              }}
               role="button"
-              tabIndex={0}
+              tabIndex={country === tabStop ? 0 : -1}
               aria-label={countLabel(country, count)}
               aria-pressed={isSelected}
               // The ink outline drawn below is the focus indicator; the global
@@ -99,7 +123,10 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
               onKeyDown={(event) => handleKeyDown(event, country)}
               onPointerEnter={() => setActive(country)}
               onPointerLeave={() => setActive(null)}
-              onFocus={() => setActive(country)}
+              onFocus={() => {
+                setActive(country);
+                setFocusable(country);
+              }}
               onBlur={() => setActive(null)}
             />
           );
