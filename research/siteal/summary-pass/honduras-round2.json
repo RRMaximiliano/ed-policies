@@ -1,0 +1,52 @@
+{
+  "commit": "c0a68a6f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01T19:58:49Z",
+  "results": [
+    {
+      "id": "honduras-escuelas-normales-bilingues-2023",
+      "verdict": "OK",
+      "current": "Trains new teachers in bilingual Spanish and English teaching in specialized normal schools so that English can be taught as a second language.",
+      "note": "Acuerdo 0441-SE-2025 (La Gaceta) records the 2023 curriculum (Acuerdo 0298-SE-2023) and the opening of the bilingual normal schools in 2023-2025 to train English teachers. Decreto 53-2025 makes them specialized education centers."
+    },
+    {
+      "id": "honduras-ley-contra-el-acoso-escolar-2014",
+      "verdict": "OK",
+      "current": "Requires schools to prevent, sanction and eliminate bullying and violence among students and sets the disciplinary measures that apply.",
+      "note": "Promulgated (\"Ejecútese\") 19 December 2014 and published 21 January 2015, so yearStart 2014 holds. The law also creates school coexistence committees and orders a regulation and prevention plan."
+    },
+    {
+      "id": "honduras-ley-del-vaso-de-leche-para-el-fortalecimiento-a-2010",
+      "verdict": "OVERSTATES",
+      "current": "Adds a daily 200 ml glass of milk to the school meal for children in public schools on 200 school days a year.",
+      "proposedSummary": "Declares children's nutrition of national interest and provides 200 ml of milk a day with public school meals; it went largely unfunded until the 2026 budget paid for a pilot.",
+      "evidenceUrl": "https://tnh.gob.hn/television/tras-16-anos-gobierno-destina-l200-millones-al-plan-vaso-de-leche",
+      "evidenceQuote": "Después de más de una década de permanecer únicamente en el papel, el programa “Vaso de Leche” podría finalmente comenzar a ejecutarse en Honduras.",
+      "recordProblems": [
+        {
+          "field": "implementationStatus",
+          "current": "national",
+          "correct": "pilot",
+          "evidenceUrl": "https://tnh.gob.hn/television/tras-16-anos-gobierno-destina-l200-millones-al-plan-vaso-de-leche",
+          "note": "Not applied: author.mjs maps every active row to national. The law is national in scope, but delivery in 2026 is a pilot. Lead decision."
+        }
+      ],
+      "note": "The decree declares nutrition of national interest (SITEAL: \"Declara de interés y conveniencia nacional\"). The state broadcaster reports the 2026 budget funds a pilot in municipalities still to be chosen. 16 June 2010 is the gazette date; no promulgation date was found."
+    },
+    {
+      "id": "honduras-plan-de-desarrollo-estrategico-del-sistema-de-2014",
+      "verdict": "OVERSTATES",
+      "current": "Sets higher education goals for 2014-2023, including wider coverage with regional and social equity, more graduate programs, research and university outreach.",
+      "proposedSummary": "Set higher education goals for 2014-2023, including wider coverage with regional and social equity, more graduate programs, research and university outreach.",
+      "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11177.pdf",
+      "evidenceQuote": "PLAN DE DESARROLLO ESTRATÉGICO DEL SISTEMA DE EDUCACIÓN SUPERIOR 2014-2023",
+      "note": "The entry is ended, so the summary takes the past tense. The content is otherwise right."
+    },
+    {
+      "id": "honduras-programa-matricula-gratis-2006",
+      "verdict": "OK",
+      "current": "Pays public pre-primary, basic and secondary schools a transfer so they stop charging enrollment fees to families.",
+      "note": "The TSC audit records PCM-01-2006 funding free pre-primary, basic and secondary education in public schools, transfers from 2006 to 2011 and none in 2012. The 2026 approved budget counts schools that benefit at each level."
+    }
+  ]
+}
