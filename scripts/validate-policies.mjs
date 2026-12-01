@@ -121,10 +121,14 @@ function validatePolicy(p, errors) {
   if (p.sources !== undefined) validateSources(p.sources, err);
 
   if (p.provenance !== undefined) {
-    const nid = p.provenance?.siteal;
+    const nids = p.provenance?.siteal;
     if (typeof p.provenance !== 'object' || p.provenance === null) err('provenance must be an object');
-    else if (nid !== undefined && (!Number.isInteger(nid) || nid <= 0)) {
-      err(`provenance.siteal "${nid}" must be a positive integer`);
+    else if (nids !== undefined) {
+      if (!Array.isArray(nids) || nids.length === 0 || !nids.every((n) => Number.isInteger(n) && n > 0)) {
+        err(`provenance.siteal ${JSON.stringify(nids)} must be a non-empty array of positive integers`);
+      } else if (nids.some((n, i) => i > 0 && n <= nids[i - 1])) {
+        err(`provenance.siteal ${JSON.stringify(nids)} must be sorted ascending with no repeats`);
+      }
     }
   }
 
@@ -268,11 +272,11 @@ const seenSiteal = new Map();
 for (const p of policies) {
   if (p.id && seenIds.has(p.id)) errors.push(`[${p.id}] duplicate id`);
   if (p.id) seenIds.add(p.id);
-  const nid = p.provenance?.siteal;
-  if (nid !== undefined && seenSiteal.has(nid)) {
-    errors.push(`[${p.id}] provenance.siteal ${nid} is already used by ${seenSiteal.get(nid)}`);
-  } else if (nid !== undefined) {
-    seenSiteal.set(nid, p.id);
+  // A SITEAL record belongs to one entry.
+  const nids = Array.isArray(p.provenance?.siteal) ? p.provenance.siteal : [];
+  for (const nid of new Set(nids)) {
+    if (seenSiteal.has(nid)) errors.push(`[${p.id}] provenance.siteal ${nid} is already used by ${seenSiteal.get(nid)}`);
+    else seenSiteal.set(nid, p.id);
   }
   validatePolicy(p, errors);
 }

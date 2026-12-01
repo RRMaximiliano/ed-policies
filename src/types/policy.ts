@@ -257,8 +257,11 @@ interface PolicyBase {
   summaryShort: string;
   coverage?: string;
   sources?: Source[];
-  /** SITEAL nid, so a re-ingest can match the entry. */
-  provenance?: { siteal?: number };
+  /**
+   * SITEAL nids, sorted and unique, so a re-ingest can match the entry. A policy
+   * can have more than one SITEAL record (a law and its program record).
+   */
+  provenance?: { siteal?: number[] };
 }
 
 export interface DocumentedPolicy extends PolicyBase {

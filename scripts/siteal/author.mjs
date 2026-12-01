@@ -141,7 +141,7 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
       summaryShort: row.summary,
       evidenceQuality: 'not-reviewed',
       sources,
-      ...(row.nid ? { provenance: { siteal: row.nid } } : {}),
+      ...(row.nid ? { provenance: { siteal: [row.nid] } } : {}),
       _yearUrl: row.yearUrl,
       _statusUrl: row.statusUrl,
       ...(row.note ? { _note: row.note } : {}),
@@ -156,13 +156,14 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
       const { missing, errors } = gateRow(row, log);
       gateErrors.push(...errors);
       if (errors.length) continue;
-      if (missing.length) held.push({ ...(row.nid ? { nid: row.nid } : { id: idFor(row) }), name: row.name, missing, note: row.note ?? '' });
+      // The id lets merge.mjs tell a duplicate of a held row from a broken duplicateOf.
+      if (missing.length) held.push({ ...(row.nid ? { nid: row.nid } : {}), id: idFor(row), name: row.name, missing, note: row.note ?? '' });
       else out.push(build(row));
     }
     return out;
   }
 
-  const entries = emit(kept).sort((a, b) => a.provenance.siteal - b.provenance.siteal);
+  const entries = emit(kept).sort((a, b) => a.provenance.siteal[0] - b.provenance.siteal[0]);
   const gapEntries = emit(gaps).sort((a, b) => a.yearStart - b.yearStart || a.id.localeCompare(b.id));
   if (gateErrors.length) throw new Error(`${gateErrors.length} source gate error(s):\n  ${gateErrors.join('\n  ')}`);
   held.sort((a, b) => (a.nid ?? Infinity) - (b.nid ?? Infinity) || (a.id ?? '').localeCompare(b.id ?? ''));
