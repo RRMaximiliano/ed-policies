@@ -49,6 +49,8 @@ const DOCUMENTED_ONLY = [
 ];
 
 const LISTED_SUMMARY_MAX = 220;
+// Long epigraphs ("Ley N de AAAA por la cual ...") go in the summary; the name is the citation form.
+const LISTED_NAME_LOCAL_MAX = 150;
 
 const IMPLEMENTATION_STATUSES = ['pilot', 'regional', 'national', 'scaled-down', 'ended'];
 
@@ -174,6 +176,9 @@ function validatePolicy(p, errors) {
 function validateListed(p, err) {
   if (p.evidenceQuality !== 'not-reviewed') {
     err(`evidenceQuality "${p.evidenceQuality}" must be "not-reviewed" on a listed entry`);
+  }
+  if (isNonEmptyString(p.nameLocal) && p.nameLocal.length > LISTED_NAME_LOCAL_MAX) {
+    err(`nameLocal is ${p.nameLocal.length} characters; use the citation form (for example "Ley 715 de 2001"), at most ${LISTED_NAME_LOCAL_MAX}`);
   }
   if (isNonEmptyString(p.summaryShort) && p.summaryShort.length > LISTED_SUMMARY_MAX) {
     err(`summaryShort is ${p.summaryShort.length} characters; a listed entry allows ${LISTED_SUMMARY_MAX}`);

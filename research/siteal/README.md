@@ -53,6 +53,10 @@ makes that call and records it in `_note`.
 - **Program name and decree name.** When a decree creates a program with its own name,
   `nameLocal` is the program name and `instrument.reference` names the decree. When the
   instrument does not use the program name, the entry takes the instrument's title.
+- **Citation form for long titles.** Many laws carry a number and then a long epigraph
+  ("Ley 715 de 2001 por la cual se dictan normas orgánicas..."). For those, `nameLocal`
+  is the citation form, "Ley 715 de 2001", and the summary says what the law does. The
+  validator rejects a listed `nameLocal` longer than 150 characters.
 - **Every URL is checked, and each row names its own proof.** Both URLs must be in
   `sources/<country>.json` with status 200 and without `blocked`. A row with `yearUrl`
   also has `yearExpect`, and a row with `statusUrl` also has `statusExpect`: the strings
