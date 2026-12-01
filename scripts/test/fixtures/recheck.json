@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2027-01-01",
+  "country": "all",
+  "skippedHosts": [],
+  "counts": { "OK": 2, "CHANGED": 1, "BLOCKED": 1, "DEAD": 2 },
+  "due": [
+    { "after": "2026-12-17", "ids": ["cuba-ley-a", "cuba-ley-b"], "check": "Did the new law pass?" }
+  ],
+  "results": [
+    { "url": "https://ok.test/1", "status": "OK", "http": 200, "cited": [{ "id": "a", "country": "peru", "field": "sources" }] },
+    { "url": "https://ok.test/2", "status": "OK", "http": 200, "cited": [{ "id": "a", "country": "peru", "field": "sources" }] },
+    { "url": "https://blocked.test/", "status": "BLOCKED", "http": 403, "cited": [{ "id": "b", "country": "peru", "field": "sources" }] },
+    { "url": "https://dead.test/gone", "status": "DEAD", "http": 404, "cited": [
+      { "id": "peru-x", "country": "peru", "field": "sources" },
+      { "id": "chile-y", "country": "chile", "field": "evaluations" }
+    ] },
+    { "url": "https://dead.test/timeout", "status": "DEAD", "http": 0, "error": "curl: (28) timed out", "cited": [{ "id": "peru-x", "country": "peru", "field": "keyReferences" }] },
+    { "url": "https://changed.test/ley", "status": "CHANGED", "http": 200, "missing": ["Ley 123", "1999"], "cited": [{ "id": "mexico-z", "country": "mexico", "field": "sources" }] }
+  ]
+}
