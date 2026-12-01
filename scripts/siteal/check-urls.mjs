@@ -117,7 +117,7 @@ export async function check(url, expected) {
     }
     const buf = await readFile(file).catch(() => Buffer.alloc(0));
     const isPdf = res.contentType?.includes('pdf') || buf.subarray(0, 5).toString() === '%PDF-';
-    const text = isPdf ? execFileSync('pdftotext', [file, '-'], { maxBuffer: 1 << 28 }).toString('utf8') : htmlText(buf, res.contentType);
+    const text = isPdf ? execFileSync('pdftotext', [file, '-'], { maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }).toString('utf8') : htmlText(buf, res.contentType);
     const blocked = !isPdf && res.status === 200 && isBotStub(decodeHtml(buf, res.contentType), text);
     const body = norm(text);
     return {
@@ -133,7 +133,7 @@ export async function check(url, expected) {
       contentType: null,
       fetchedAt: today(),
       checks: Object.fromEntries(expected.map((s) => [s, false])),
-      error: err.message.split('\n')[0],
+      error: (err.message.split('\n').find((l) => l.startsWith('curl:')) ?? err.message.split('\n')[0]).trim(),
     };
   } finally {
     await rm(dir, { recursive: true, force: true });
