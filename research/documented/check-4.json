@@ -1,0 +1,445 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "mexico-telesecundaria",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "For every 50 children, an additional telesecundaria led about 10 students to enroll in junior secondary education and 2 to continue further",
+            "correct": "An additional telesecundaria per 50 children induced about 10 junior secondary enrollments. Report further schooling only with the exact attainment measure and specification.",
+            "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+            "note": "The December 2021 abstract verifies ten junior secondary enrollments. It does not give the catalog’s two additional students continuing further."
+          },
+          {
+            "field": "keyOutcomes[1].effect",
+            "current": "Each additional year of education induced by telesecundaria access increased average income by 17.6 percent",
+            "correct": "Each additional year of schooling induced by the expansion increased long-run income by 12.5–13.9%.",
+            "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+            "note": "The linked 2021 version reports this range."
+          },
+          {
+            "field": "keyOutcomes[2].source",
+            "current": "Fabregas 2020",
+            "correct": "Fabregas 2019",
+            "evidenceUrl": "https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf",
+            "note": "The linked paper is the March 2019 draft."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/app.20220065",
+          "note": "The marginal treatment effects model finds average one-year gains in mathematics and Spanish relative to traditional schools. The expansion result is a policy simulation."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "instrumental-variables",
+            "keyFinding": "The staggered rollout raised junior secondary enrollment. An additional year of schooling induced by the rollout increased long-run income by 12.5–13.9%, partly through labor force participation and movement out of agriculture and informality."
+          },
+          "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+          "note": "December 2021 working paper 2021-053, abstract and empirical strategy. The earlier draft estimate should not be carried into this version."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Broadcasting Education: The Long-Term Effects of Mexico's Telesecundarias",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2019
+          },
+          "evidenceUrl": "https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf",
+          "note": "The linked draft is dated March 2019, although it was posted for a 2020 conference. Its cohort-by-expansion-intensity design, attainment and fertility results support the finding."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Marginal Returns to Distance Education: Evidence from Mexico's Telesecundarias",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/app.20220065",
+          "note": "The publisher confirms this duplicate of evaluation 0. DOI 10.1257/app.20220065 is already given there."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Secondary Schools with Televised Lessons: The Labor Market Returns of the Mexican Telesecundaria",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://humcap.uchicago.edu/RePEc/hka/wpaper/NavarroSola_2021_secondary-schools-televised-lessons.pdf",
+          "note": "The HCEO cover confirms working paper 2021-053 and its author, title and December 2021 date."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The distinct analyses provide rigorous evidence on access, learning and adult outcomes. SEP confirms the 1968 start and current national secondary-school service at https://telesecundaria.sep.gob.mx/."
+      }
+    },
+    {
+      "id": "nicaragua-red-proteccion-social",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Impact Evaluation of a Conditional Cash Transfer Program: The Nicaraguan Red de Protección Social",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.2499/0896291464rr141"
+          },
+          "evidenceUrl": "https://ageconsearch.umn.edu/record/37889",
+          "note": "The IFPRI Research Report title page names Maluccio and Flores. The community-randomized pilot supports the listed direction of effects, especially for the extremely poor. The Crossref first-author mismatch is a parsing artifact."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Are Conditional Cash Transfers Fulfilling Their Promise? Schooling, Learning, and Earnings After 10 Years",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "url": "https://cepr.org/publications/dp11937",
+            "journal": "CEPR Discussion Paper No. 11937"
+          },
+          "evidenceUrl": "https://cepr.org/publications/dp11937",
+          "note": "The original community randomized phase-in supplies the early-versus-late exposure comparison for a cohort of boys aged 9–12 at baseline. The publisher confirms completed schooling, learning and earnings gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Nicaragua's Red de Protección Social: An Exemplary but Short-Lived Conditional Cash Transfer Programme",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.econstor.eu/bitstream/10419/71770/1/597838895.pdf",
+          "note": "IPC-IG Country Study No. 17 confirms the timeline and discontinuation."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Red de Protección Social (2000-2006), Nicaragua: Conditional Cash Transfer Programmes database",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://dds.cepal.org/bpsnc/programme?id=23",
+          "note": "The ECLAC database entry exists and supports the operating dates. Its page gives no independent publication date for the 2019 citation."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The studies give complementary randomized estimates for short- and long-run outcomes from the same phase-in experiment. Identify the common design when explaining the high rating. ECLAC records 2000–2006 and the closure at https://dds.cepal.org/bpsnc/programme?id=23."
+      }
+    },
+    {
+      "id": "nicaragua-school-autonomy",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0].effect",
+            "current": "Greater de facto school-level decision-making was associated with higher student test scores; formal autonomous status alone showed no clear effect",
+            "correct": "Greater actual authority over personnel decisions was associated with higher primary-school scores. Formal program status alone showed no detectable effect.",
+            "evidenceUrl": "https://www.researchgate.net/publication/2514949_What%27s_Decentralization_Got_To_Do_With_Learning_Endogenous_School_Quality_and_Student_Performance_in_Nicaragua",
+            "note": "The positive association concerns primary-school pupils and is strongest for personnel decisions."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "What's Decentralization Got To Do with Learning? The Case of Nicaragua's School Autonomy Reform",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "descriptive",
+            "keyFinding": "Formal autonomy showed no clear relationship with test scores. Greater actual decision-making authority, especially over teacher staffing, salaries and incentives, was associated with higher primary-school test scores."
+          },
+          "evidenceUrl": "https://www.researchgate.net/publication/2514949_What%27s_Decentralization_Got_To_Do_With_Learning_Endogenous_School_Quality_and_Student_Performance_in_Nicaragua",
+          "note": "The World Bank cites the 1998 title and authors in Paper 9. The authors’ revised abstract gives the educational production-function analysis and limits the positive association to primary schools. The de facto measure is potentially endogenous."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Nicaragua's School Autonomy Reform: A First Look",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Elizabeth King, Laura Rawlings, Berk Özler, Patricia Callejas, Nora Gordon and Nora Mayorga",
+            "journal": "World Bank Working Paper Series on Impact Evaluation of Education Reforms, No. 1"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/curated/en/427001468743117176/pdf/multi0page.pdf#page=32",
+          "note": "World Bank bibliographies confirm Paper No. 1, year and the extended author list. The supplied full-report URL could not be confirmed, so the exact wording of its finding remains unverified. The Bank’s later overview confirms that the report documented early implementation."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Empowering Parents While Making Them Pay: Autonomous Schools and Education Reform Processes in Nicaragua",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/Gershberg_Paper.pdf",
+          "note": "March 2002 workshop paper on the origins, implementation and financing of the autonomous schools."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The formal treatment comparison is null, and the positive result is an observational relationship with actual local authority. The early implementation report and the workshop paper are descriptive. The government progress report documents the 2007 abolition at https://www.elibrary.imf.org/view/journals/002/2011/323/article-A001-en.xml. The World Bank traces conversion to 1993 in https://documents.worldbank.org/curated/en/807061468756988457/pdf/multi-page.pdf#page=7."
+      }
+    },
+    {
+      "id": "nicaragua-yo-si-puedo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2009,
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "Use the 2007–2009 dates for De Martí a Fidel. Adult literacy efforts after the campaign have separate names and delivery arrangements."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "The 2009 national declaration marks completion of the national campaign described in the entry."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "The ministry separately describes subsequent adult literacy provision."
+          },
+          {
+            "field": "keyOutcomes",
+            "current": [
+              {
+                "metric": "1980 campaign result",
+                "effect": "Illiteracy reduced from 50% to 23%",
+                "source": "UNESCO"
+              },
+              {
+                "metric": "Long-term retention (1994)",
+                "effect": "Significant literacy loss, especially among women without prior schooling",
+                "source": "Development in Practice 1994"
+              }
+            ],
+            "correct": [],
+            "evidenceUrl": "https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf",
+            "note": "Both outcomes concern the 1980 program. The ministry reports 50.3% before that crusade and 12.9% at its close, with 23% describing a later period. Any 2007–2009 administrative figures should be labeled as government-reported changes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Follow-up Study of 1980 Literacy Campaign",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Peter Sandiford, Colin Lankshear, María Martha Montenegro, Germana Sánchez and Jeffrey Cassel",
+            "title": "The Nicaraguan Literacy Crusade: How Lasting Were Its Benefits?",
+            "doi": "10.1080/096145249100077481",
+            "methodology": "descriptive",
+            "keyFinding": "The 1980 campaign follow-up found little sustained literacy among women with no formal schooling. This follow-up provides historical evidence about the 1980 crusade."
+          },
+          "evidenceUrl": "https://developmentinpractice.org/abstracts/vol04/v4n1a04.htm",
+          "note": "The article reports a retrospective study of women from the 1980 crusade. It predates the policy being rated. Keep it only as historical context."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Nicaragua's Literacy Campaign",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "National Literacy Crusade",
+            "url": "https://media.unesco.org/sites/default/files/webform/mow001/nicaragua_literacy.pdf"
+          },
+          "evidenceUrl": "https://media.unesco.org/sites/default/files/webform/mow001/nicaragua_literacy.pdf",
+          "note": "The 2006 UNESCO-hosted item is a Memory of the World nomination for 1980 archival material. It is historical background."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "proposed": "none",
+        "reason": "The named campaign has administrative reporting and historical descriptions. Searches of MINED, SITEAL and the literature found no systematic evaluation of the 2007–2009 campaign itself. MINED distinguishes the 2005 audiovisual method, the named 2007–2009 national campaign and later adult education at https://www.mined.gob.ni/wp-content/uploads/2025/03/NP-45-ANIVERSARIO-GRAN-CRUZADA-NACIONAL-DE-ALFABETIZACION.pdf."
+      }
+    },
+    {
+      "id": "panama-beca-universal",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Reform to Beca Universal Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Ministerio de Educación reformará ley que crea programa de apoyo educativo",
+            "url": "https://www.presidencia.gob.pa/publicacion/ministerio-de-educacion-reformara-ley-que-crea-programa-de-apoyo-educativo"
+          },
+          "evidenceUrl": "https://www.presidencia.gob.pa/publicacion/ministerio-de-educacion-reformara-ley-que-crea-programa-de-apoyo-educativo",
+          "note": "The August 2024 announcement concerns proposed changes to PASE-U, created by Law 148. Cite it for the successor only and use Law 148 for the repeal."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "No evaluation of the 2010 legal instrument was verified in the searches. The 2024 announcement is about the successor. The Procuraduría’s legal history confirms that the 2010 law was repealed by Ley 148 in 2020 and that PASE-U is the successor at https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=54308."
+      }
+    },
+    {
+      "id": "panama-bilingue",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Bilingual Panama: EFL Teacher Perceptions, Study Abroad in an Immersion Environment",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.17507/jltr.0804.05"
+          },
+          "evidenceUrl": "https://www.academypublication.com/issues2/jltr/vol08/04/05.pdf",
+          "note": "The thematic analysis of teachers’ accounts supports the benefits of immersion and perceived mismatch with Panamanian classrooms. This is qualitative evidence about teacher training."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley 18 de 10 de mayo de 2017, que crea el programa Panamá Bilingüe y dicta otra disposición",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.gacetaoficial.gob.pa/storage/gacetas/2017/05/28275_B/61057.pdf",
+          "note": "Official gazette verifies the law, title and date."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Programa Panamá Bilingüe (Ley 18/2017)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2017,
+            "url": "https://siteal.iiep.unesco.org/node/3447"
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/node/3447",
+          "note": "SITEAL lists the instrument year as 2017. The page gives no evidence for a 2019 publication year."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "Vargas provides qualitative evidence on immersion, with no causal evaluation of pupil outcomes. The study records the 2014 launch. Law 18 formalized the program in 2017 and MEDUCA still assigns nationwide operations to DNELE at https://www.meduca.gob.pa/organizacion/despacho-superior/direccion-nacional-de-ensenanza-de-lengua-extranjera/."
+      }
+    },
+    {
+      "id": "panama-jadenka",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2019,
+            "correct": null,
+            "evidenceUrl": "https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19",
+            "note": "2019 was the end of follow-up for the reported trial cohorts. MEDUCA subsequently implemented the first-grade extension."
+          },
+          {
+            "field": "isActive",
+            "current": false,
+            "correct": true,
+            "evidenceUrl": "https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19",
+            "note": "MEDUCA documents continued program implementation through Arí Taen Jadenkä."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "pilot",
+            "correct": "regional",
+            "evidenceUrl": "https://www.meduca.gob.pa/docentes-de-200-escuelas-priorizadas-se-capacitan/",
+            "note": "Published rollout evidence establishes implementation in selected schools beyond the original trial."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ program in the Ngabe-Bugle comarca, Panama",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.tandfonline.com/doi/pdf/10.1080/13670050.2024.2446987",
+          "note": "The cluster trial reports the listed mathematics and ethnomathematics gains in both cohorts, student identity gains and improvements in teacher language and cultural knowledge. Tables 2–4 support the outcome statements."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The effects of ethnomathematics education on student outcomes: The JADENKÄ Program in the Ngabe-Bugle Comarca, Panama",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Emma Näslund-Hadley, Juan Manuel Hernández Agramonte, Carmen Albertos, Ana Grigera, Cynthia Hobbs, Horacio Álvarez Marinelli and Humberto Santos Morales"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/effects-ethnomathematics-education-student-outcomes-jadenka-program-ngabe-bugle-comarca-panama",
+          "note": "IDB published the working paper version of the same evaluation. The author credit is personal."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The article and IDB paper are versions of one cluster RCT with two cohorts. They establish consistency within the trial. The program was evaluated in 2018–2019. MEDUCA includes the first-grade expansion in its 2025–2029 strategy at https://www.meduca.gob.pa/wp-content/uploads/2025/06/Plan_Estrategico_2025-2029.pdf#page=19."
+      }
+    },
+    {
+      "id": "paraguay-bilingual-education",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La reforma educativa en el Paraguay",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://repositorio.cepal.org/handle/11362/5972",
+          "note": "CEPAL’s report confirms the author, title, series and 2000 date, and documents implementation."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Ley No. 28/92 que declara obligatoria la inclusion de los dos idiomas nacionales en el curriculo educativo",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Ley N.º 28/92 que declara obligatoria la enseñanza de los idiomas nacionales en el currículum educativo",
+            "url": "https://www.unida.edu.py/calidad/autoevaluacion/normativas%20nacionales%20-%20LEGAL/LEY%20Nro%2028-92%20Obligatoriedad%20Ensenhanza%20Guarani.pdf"
+          },
+          "evidenceUrl": "https://www.unida.edu.py/calidad/autoevaluacion/normativas%20nacionales%20-%20LEGAL/LEY%20Nro%2028-92%20Obligatoriedad%20Ensenhanza%20Guarani.pdf",
+          "note": "The statute requires teaching Spanish and Guaraní at primary, secondary and university levels."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Plan Nacional de Educacion Intercultural Bilingue",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2017,
+            "url": "https://www.mre.gov.py/simoreplus/Adjuntos/Informes/Informe%20Nacional%20EPU%20-%203%C2%B0%20Ciclo.pdf#page=15"
+          },
+          "evidenceUrl": "https://www.mre.gov.py/simoreplus/Adjuntos/Informes/Informe%20Nacional%20EPU%20-%203%C2%B0%20Ciclo.pdf#page=15",
+          "note": "The Paraguayan government’s official report documents approval by MEC Resolution 11643/17 and gradual application through 2030. The catalog’s file URL could not be inspected."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited evidence describes implementation and the legal framework. It supports a low rating. Rivarola describes the 1994 curricular rollout. The national requirement continues under Article 9 of Law 4251 at https://www.bacn.gov.py/leyesparaguayas/2895/ley-n-4251-de-lenguas."
+      }
+    }
+  ]
+}
