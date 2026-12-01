@@ -1,0 +1,49 @@
+{
+  "commit": "913231ad",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "el-salvador-plan-nacional-de-formacion-de-docentes-en-2015",
+      "verdict": "OK",
+      "current": "Trained public school teachers in service through specialization courses by subject and level as a first step toward a national teacher training system."
+    },
+    {
+      "id": "el-salvador-plan-sectorial-de-educacion-2022-2030-2022",
+      "verdict": "OK",
+      "current": "Sets six priorities for 2022-2030 on learning, teacher training, science and technology, school infrastructure, inclusive schools and ministry reform."
+    },
+    {
+      "id": "el-salvador-proyecto-de-mejoramiento-de-los-aprendizajes-de-2015",
+      "verdict": "OK",
+      "current": "Developed primary and secondary mathematics textbooks, workbooks and teaching guides with JICA technical support."
+    },
+    {
+      "id": "el-salvador-reforma-educativa-mi-nueva-escuela-2022",
+      "verdict": "OK",
+      "current": "Rebuilds and equips public schools and renews curriculum, teacher training, early childhood services and classroom technology."
+    },
+    {
+      "id": "el-salvador-reglamento-especial-del-servicio-social-2019",
+      "verdict": "OK",
+      "current": "Requires upper secondary students to complete community service projects as part of the study plan needed for the bachiller degree.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Servicio Social Estudiantil de Educación Media",
+          "correct": "Reglamento Especial del Servicio Social Estudiantil de Educación Media",
+          "evidenceUrl": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2021/06/E76FA.PDF",
+          "note": "The instrument is the Reglamento Especial (Decreto Ejecutivo N° 4). The id changed from el-salvador-servicio-social-estudiantil-de-educacion-media-2019."
+        },
+        {
+          "field": "instrument.reference",
+          "current": "Decreto Ejecutivo 4, 28 de enero de 2019",
+          "correct": "Decreto Ejecutivo 4 del 28/01/2019, D.O. 20, Tomo 422, 30/01/2019",
+          "evidenceUrl": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2021/06/E76FA.PDF",
+          "note": "Acuerdo 15-0277: \"con fecha 28 de enero de 2019, se emitió el Reglamento Especial ... publicado en el Diario Oficial número 20, Tomo N° 422, de fecha 30 de enero\"."
+        }
+      ],
+      "note": "Was el-salvador-servicio-social-estudiantil-de-educacion-media-2019 before the nameLocal fix. The implementing guidelines set 150 hours."
+    }
+  ]
+}
