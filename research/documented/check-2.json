@@ -1348,6 +1348,588 @@
         "proposed": "low",
         "reason": "The 2018 publication estimates adjusted associations. The case study studies implementation and sustainability. Evidence for the current PTA/FI 3.0 model must be tied to that version. Status source: https://dapre.presidencia.gov.co/normativa/normativa/DECRETO%202268%20DEL%2029%20DE%20DICIEMBRE%20DE%202023.pdf"
       }
+    },
+    {
+      "id": "colombia-tutoring",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "nameLocal",
+            "current": "Programa de Tutores de Lectura",
+            "correct": "Aprendamos Todos a Leer, tutorías de remediación en Manizales",
+            "evidenceUrl": "https://centrodeinformacion.manizales.gov.co/aprendamos-todos-a-leer-alfabetizacion-desde-los-primeros-anos/",
+            "note": "This is the locally implemented and evaluated program identified in the sources. Treat it as a proposed replacement for the underspecified catalog entity."
+          },
+          {
+            "field": "yearStart",
+            "current": 2010,
+            "correct": 2014,
+            "evidenceUrl": "https://fundacionluker.org.co/proyecto/proyectos-de-educacion/",
+            "note": "Fundación Luker dates the broader local program to 2014. The evaluated tutoring cohorts were run from 2015 to 2017."
+          },
+          {
+            "field": "summaryLong",
+            "current": "This structured tutoring program provides intensive one-on-one literacy instruction to first and second-grade students struggling with reading. Trained tutors work with students for 30 minutes daily, following a structured curriculum. The program has been rigorously evaluated through multiple RCTs and has shown persistent positive effects on both literacy and math outcomes, even years after the intervention ended.",
+            "correct": "In Manizales, the city and Fundación Luker run Aprendamos Todos a Leer. The evaluated remedial component provided structured small-group literacy instruction during school hours to struggling third-graders.",
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The study identifies the grade, group size and setting. Current program materials cover additional grades."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Reading achievement",
+              "effect": "+0.27 SD (persistent)",
+              "source": "Banerjee et al. 2007"
+            },
+            "correct": {
+              "metric": "Reading achievement",
+              "effect": "Positive impacts on literacy scores persisted in follow-up of the evaluated Manizales cohorts",
+              "source": "Álvarez Marinelli, Berlinski and Busso 2019"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The Banerjee citation is an India evaluation. Use the Colombian trial and its cohort-specific estimates."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Math achievement",
+              "effect": "Positive spillover effects",
+              "source": "Borman et al. 2020"
+            },
+            "correct": {
+              "metric": "Mathematics achievement",
+              "effect": "Positive spillovers on some mathematics outcomes",
+              "source": "Álvarez Marinelli, Berlinski and Busso 2019"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The verified result is from the Manizales experiments."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Grade repetition",
+              "effect": "Reduced likelihood",
+              "source": "Borman et al. 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "The source attached to the grade repetition claim could not be identified. The verified study’s headline results concern literacy and mathematics."
+          },
+          {
+            "field": "impactSummary",
+            "current": "RCT evidence shows significant and persistent effects on literacy and numeracy. Effects on reading persist at 0.27 standard deviations one year after the intervention. Notably, the program also improved math achievement despite not directly targeting it.",
+            "correct": "In Manizales, successive randomized cohorts showed persistent literacy gains and some mathematics spillovers. The program and materials were refined between cohorts.",
+            "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+            "note": "Use the actual study and label variation by cohort."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Literacy Tutoring Programs: Replication and Persistence of Effects",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://publications.iadb.org/en/remedial-education-evidence-sequence-experiments-colombia",
+          "note": "Exact title, Borman author, Colombia, literacy intervention and persistence searches did not find the cited paper. The distinct Manizales study by Horacio Álvarez Marinelli, Samuel Berlinski and Matías Busso (2019), doi:10.18235/0002075, reports persistent literacy effects and some math spillovers in randomized cohorts."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Tutoring Policy Insights",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.povertyactionlab.org/policy-insight/tailoring-instruction-students-learning-levels-increase-learning",
+          "note": "The exact title and year did not match a J-PAL item. Its Tailoring instruction to students’ learning levels to increase learning policy insight is a broader evidence review and describes the India study separately."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The program described in the catalog could not be identified as written. Multiple randomized cohorts support a high rating if the entry is anchored to the Manizales remedial component of Aprendamos Todos a Leer and the correct study is added. Status source: https://centrodeinformacion.manizales.gov.co/aprendamos-todos-a-leer-alfabetizacion-desde-los-primeros-anos/"
+      }
+    },
+    {
+      "id": "costa-rica-avancemos",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "School permanence (avoided dropout)",
+              "effect": "Between 10 and 16 percent of beneficiary students who did not leave high school stayed only because of Avancemos, per quasi-experimental estimates",
+              "source": "Meza-Cordero and Gulemetova 2023"
+            },
+            "correct": {
+              "metric": "School permanence and reinsertion",
+              "effect": "The first-year evaluation found less dropout and more reinsertion among secondary students",
+              "source": "Mata and Hernández 2015"
+            },
+            "evidenceUrl": "https://revistas.ucr.ac.cr/index.php/reconomicas/article/view/6210",
+            "note": "Attribute the original permanence estimate to its first-year study and specify the comparison and denominator if keeping a number."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Quasi-experimental evaluations using propensity score matching and difference-in-differences designs have found that Avancemos reduced dropout and promoted reinsertion, with estimates that 10 to 16 percent of beneficiary students who stayed in school did so because of the program, and analyses of national household survey data finding higher attendance and educational attainment along with a lower probability of adolescent work. There is no experimental evidence, and estimates vary across methods and periods.",
+            "correct": "An early study finds reduced dropout and increased reinsertion. A later propensity-score analysis finds greater attendance and attainment and lower labor participation among adolescents.",
+            "evidenceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1002/pop4.359",
+            "note": "Cite both sources and distinguish their outcomes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Re-evaluating the behavioral change from conditional cash transfers: Evidence from the Avancemos National Program in Costa Rica",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "Poverty & Public Policy",
+            "methodology": "propensity-score",
+            "keyFinding": "Matched household survey data show higher attendance and school completion and lower adolescent labor participation among beneficiaries."
+          },
+          "evidenceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1002/pop4.359",
+          "note": "The paper estimates impacts of Avancemos using propensity-score matching in household survey data. It reports attendance, school completion and labor participation. The separate first-year study provides the avoided-dropout estimate."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Avancemos: descripción del beneficio",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.imas.go.cr/es/beneficios/avancemos-0",
+          "note": "The official benefit page explains eligibility, educational participation and coordination under Law 9617. It is a continuously maintained page with no publication date visible."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Gobierno de la República beneficiará a 274.000 estudiantes del programa Avancemos",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.mtss.go.cr/prensa/comunicados/2023/enero/cp_24_01_2023_imas.html",
+          "note": "Contemporaneous government release supports the 2023 program target and payments. The figure is planned beneficiaries."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Multiple independent nonrandomized evaluations find improved schooling outcomes. The first-year study and the later household-survey analysis estimate different outcomes on different samples. Status source: https://www.imas.go.cr/es/comunicado/avancemos-logra-cobertura-del-100-para-estudiantes-de-primaria-en-pobreza-extrema"
+      }
+    },
+    {
+      "id": "costa-rica-preschool-sms-covid",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Supporting early childhood development remotely: Experimental evidence from SMS messages",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0304387823001578",
+          "note": "The journal article reports random assignment and the stated cognitive-skills result after the 15-week campaign. The parent-activity mechanism is suggestive. The study estimates short-run effects on preschool children."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Supporting Early Childhood Development Remotely: Experimental Evidence from SMS Messages",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juan Manuel Hernández-Agramonte, Olga Namen, Emma Näslund-Hadley and Maria Loreto Biehl",
+            "year": 2024,
+            "journal": "Journal of Development Economics",
+            "doi": "10.1016/j.jdeveco.2023.103201"
+          },
+          "evidenceUrl": "https://poverty-action.org/sites/default/files/2023-11/1-s2.0-S0304387823001578-main.pdf",
+          "note": "The IPA link hosts a copy of the same journal article. Its cover gives the four authors, January 2024 issue and 2023 online availability."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One randomized field experiment supports moderate. The SMS and parent network arms and the paper versions belong to the same experiment. The 2020 intervention dates support pilot status. Status source: https://poverty-action.org/sites/default/files/2023-11/1-s2.0-S0304387823001578-main.pdf#page=3"
+      }
+    },
+    {
+      "id": "costa-rica-results-education",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "Approved in December 2024, this World Bank-funded project aims to transform Costa Rica's education system, which has faced challenges including declining PISA scores and learning losses from COVID-19. The project benefits one million students (51% girls) in preschool through secondary education, focusing on foundational learning, digital competencies, and employability skills. Costa Rica's education system, while historically strong, now faces quality challenges as economic demands change.",
+            "correct": "The World Bank approved Costa Rica Results in Education in December 2024. The project is designed to reach students from preschool through secondary school and improve foundational learning, digital competencies and employability skills.",
+            "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2024/12/04/banco-mundial-transforma-educacion-costa-rica-reduce-brecha-digital",
+            "note": "The announcement gives intended coverage. The 2026 central bank discussion concerns the ratification bill for the financing. https://www.bccr.fi.cr/content/dam/bccr/bccr-espanol/sobre-bccr/gobierno-corporativo/acuerdos-de-junta-directiva/2026/bccr-6340-2026-art7.pdf"
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": null,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099040526051099904/pdf/P181174-5d533dbd-48cc-4a59-951d-6f68342fad62.pdf#page=10",
+            "note": "An approved, signed project pending loan effectiveness does not document countrywide operation. No current catalog enum captures this stage. Confirm ratification and program operation before setting a status."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Project approved December 2024. No evaluation evidence yet. Costa Rica eliminated standardized national exams in 2018, creating data gaps on student achievement. New assessment tools being developed. Significant research opportunity for PhD students.",
+            "correct": "No impact evaluation was located. The project targets foundational learning and digital skills. The Ministry of Public Education currently administers standardized national assessments.",
+            "evidenceUrl": "https://dgec.mep.go.cr/pruebas-nacionales-estandarizadas/",
+            "note": "Distinguish replacement of the former Bachillerato exams with FARO from the operation of later national assessments."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "World Bank Approves Funding to Transform Education in Costa Rica",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "World Bank Approves Funding to Transform Education in Costa Rica and Bridge the Digital Divide"
+          },
+          "evidenceUrl": "https://www.worldbank.org/en/news/press-release/2024/12/04/banco-mundial-transforma-educacion-costa-rica-reduce-brecha-digital",
+          "note": "The release exists and supports the approval, aims and intended coverage. Its full title includes the digital divide and its text dates board approval to December 6, 2024."
+        }
+      ],
+      "evidence": {
+        "current": "none",
+        "reason": "World Bank approval is confirmed for 2024. The finance dashboard shows a signed loan and no disbursement. The status report loan table lists it as not effective. No impact evaluation was located. Status source: https://financesone.worldbank.org/countries/costa%20rica"
+      }
+    },
+    {
+      "id": "cuba-education-system",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "1961 literacy campaign",
+              "effect": "Illiteracy reduced from 23% to 3.9% in one year",
+              "source": "UNESCO"
+            },
+            "correct": {
+              "metric": "1961 literacy campaign",
+              "effect": "The UNESCO mission reported a post-campaign illiteracy estimate of 3.9%. The approximately 23% comparison comes from the 1953 census.",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=24",
+            "note": "The stated values refer to different years and enumeration methods. Identify the mission report as a reference."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Regional assessment ranking",
+              "effect": "First in LAC for math and science at all grade levels",
+              "source": "UNESCO LLECE"
+            },
+            "correct": {
+              "metric": "Regional assessments",
+              "effect": "Cuba performed above the regional mean in several areas tested in ERCE 2019, including third-grade mathematics and sixth-grade science",
+              "source": "UNESCO LLECE, ERCE 2019"
+            },
+            "evidenceUrl": "https://www.unesco.org/es/resultados-logros-aprendizaje-erce2019",
+            "note": "The ranking varies by assessment round, grade and subject."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Cuba achieved exceptional results in regional assessments (first in LAC for math/science at all grade levels) and met all UNESCO EFA goals. The 1961 literacy campaign reduced illiteracy from 23% to 3.9% in one year. However, recent data shows declining higher education enrollment (89,560 degrees in 2012-13 vs. 23,478 in 2016-17) and teacher shortages as economic incentives favor tourism sector.",
+            "correct": "Historical reports document the nationalization of education and literacy campaign. Regional assessments describe performance in the grades and subjects tested.",
+            "evidenceUrl": "https://www.unesco.org/es/resultados-logros-aprendizaje-erce2019",
+            "note": "Use dated primary evidence for each comparison. The reported degree counts are separate from higher-education enrollment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Cuban Education System: Lessons and Dilemmas",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Lavinia Gasperini",
+            "journal": "World Bank, Education Reform and Management Publication Series, Country Studies",
+            "url": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf",
+          "note": "Lavinia Gasperini authored this July 2000 World Bank country study. It describes access, Cuban education and its long-run economic and governance challenges."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "The Cuban Education System: Lessons and Dilemmas",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/549011468746733557/pdf/multi0page.pdf",
+          "note": "The World Bank archive confirms the author, year and title. This is the same document as the evaluation slot."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The World Bank case study and regional tests describe achievement and the system. They provide no impact design. The current school year confirms ongoing operation, and the nationalization law supports the 1961 start convention. Status source: https://www.granma.cu/cuba/2026-08-27/educacion-cubana-prepara-un-curso-escolar-con-mayor-presencialidad-y-respuestas-diferenciadas-27-08-2026-15-08-37"
+      }
+    },
+    {
+      "id": "cuba-literacy-campaign",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "National illiteracy rate",
+              "effect": "Fell from about 23 percent (1953 census) to 3.9 percent by December 1961",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "correct": {
+              "metric": "Reported national illiteracy",
+              "effect": "About 23% in the 1953 census and 3.9% in the campaign’s December 1961 administrative reporting",
+              "source": "Lorenzetto and Neys 1965"
+            },
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=24",
+            "note": "The mission reproduces the reported end-of-campaign estimate. The two measurements differ in date and enumeration method."
+          },
+          {
+            "field": "impactSummary",
+            "current": "No counterfactual evaluation exists; evidence is historical and descriptive. The headline outcome, a drop in measured illiteracy from roughly 23 percent to 3.9 percent in one year, was reviewed by a UNESCO mission in 1964 that endorsed the campaign's methods and results, while historians note the literacy standard achieved was basic, around a first-grade level, and that the campaign also served political mobilization goals.",
+            "correct": "The 1964 UNESCO mission describes the 1961 campaign’s implementation and reproduces the reported end-of-campaign literacy figures. Its published account includes the instructional methods and post-literacy follow-up.",
+            "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+            "note": "Replace the claim of a one-year drop from the 1953 census baseline."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: Report of a UNESCO Mission",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Anna Lorenzetto and Karel Neys",
+            "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: UNESCO Report",
+            "url": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+            "keyFinding": "The UNESCO mission documented the literacy campaign’s organization and reported the Cuban authorities’ December 1961 illiteracy estimate of 3.9%."
+          },
+          "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+          "note": "The mission visited in February and March 1964 and published a historical report. It presents the result reported by the Cuban campaign and discusses enumeration and the literacy assessment."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Anna Lorenzetto and Karel Neys",
+            "title": "Methods and Means Utilized in Cuba to Eliminate Illiteracy: UNESCO Report",
+            "url": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf"
+          },
+          "evidenceUrl": "https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf",
+          "note": "The digitized volume and library records establish the full title and authors. It is the same work as the evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The UNESCO mission account is historical and descriptive. It documents the 1961 campaign and presents administrative totals from the campaign. Status source: https://www.maestrathefilm.org/activos/educators/Lorenzetto%20UNESCO%20Study.pdf#page=37"
+      }
+    },
+    {
+      "id": "dominican-republic-progresando",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2021,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "Decree 377-21 established Supérate, transferred the budget and repealed PROSOLI’s organizing decree."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "The 2012 PROSOLI program name and governing decree ended in 2021. Supérate succeeds it."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "Apply the status to the named PROSOLI program."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Reached 900,000+ households",
+              "source": "PROSOLI 2020"
+            },
+            "correct": {
+              "metric": "Comer es Primero coverage",
+              "effect": "PROSOLI’s 2020 report records more than 860,000 families receiving this specific transfer",
+              "source": "PROSOLI, Memoria institucional 2020"
+            },
+            "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+            "note": "The report counts several benefits with different denominators. Identify which benefit the number covers."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Poverty reduction",
+              "effect": "Contributed to declining poverty rates",
+              "source": "World Bank 2018"
+            },
+            "correct": null,
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100423173035920/pdf/P14721305134d90fa0ab930ed93c86de7e3.pdf",
+            "note": "The completion report documents targeting and program delivery. No poverty reduction effect was identified in the cited 2018 study."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "School attendance",
+              "effect": "Required for transfer receipt",
+              "source": "PROSOLI 2020"
+            },
+            "correct": {
+              "metric": "School attendance requirement",
+              "effect": "The education transfers tied receipt to enrollment or attendance requirements",
+              "source": "PROSOLI, Memoria institucional 2020"
+            },
+            "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+            "note": "This is a design feature and applies to the education transfers."
+          },
+          {
+            "field": "impactSummary",
+            "current": "The program has expanded coverage significantly and linked cash transfers with support services. Evidence on educational impacts is emerging, with the school attendance conditionality expected to affect enrollment and retention.",
+            "correct": "Administrative sources document coverage, targeting and conditional transfers. Supérate replaced PROSOLI in 2021.",
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-377-211_crea_programa_superate.pdf#page=10",
+            "note": "A study of observed educational outcomes is needed to support an education impact claim."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Dominican Republic Social Protection Assessment",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099100423173035920/pdf/P14721305134d90fa0ab930ed93c86de7e3.pdf",
+          "note": "World Bank Documents & Reports and year/title variants yielded a 2018 implementation status report, policy notes and a later project completion report. No standalone 2018 Dominican Republic Social Protection Assessment matching the citation was found."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Memoria Institucional 2020",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Memoria institucional año 2020: Programa Progresando con Solidaridad",
+            "url": "https://transparencia.superate.gob.do/document/Download?id=7440"
+          },
+          "evidenceUrl": "https://transparencia.superate.gob.do/document/Download?id=7440",
+          "note": "Official transparency archive has the precise report and corroborates benefit coverage and design. The automated candidate is an unrelated Costa Rican report."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The verified sources provide coverage and targeting indicators and a successor decree. The catalog has no identified quasi-experimental evidence for PROSOLI’s educational effects. Status source: https://www.superate.gob.do/nosotros/marco-legal/"
+      }
+    },
+    {
+      "id": "dr-jornada-escolar-extendida",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Teenage fertility",
+              "effect": "Higher municipal exposure to JEE reduced the likelihood of early pregnancy among adolescent girls",
+              "source": "Garganta and Pinto 2022"
+            },
+            "correct": {
+              "metric": "Teenage fertility",
+              "effect": "Higher municipal JEE exposure was associated with fewer teenage pregnancies in the rollout analysis",
+              "source": "Garganta, Pinto and Zentner 2022"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic",
+            "note": "Add the third author printed on the cover of the technical note."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Secondary test scores",
+              "effect": "Low and unstable average impacts on national test scores during 2010-2019, but a narrowing of learning gender gaps, favoring girls in low-stakes tests and boys in high-stakes exams",
+              "source": "Garganta, Pinto and Zentner 2024"
+            },
+            "correct": {
+              "metric": "Secondary test scores",
+              "effect": "Small and unstable average effects, with relative gains for girls on low-stakes tests and for boys on high-stakes exams",
+              "source": "Garganta, Pinto and Zentner 2024"
+            },
+            "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "note": "The paper describes changes in gender gaps by test type. A general claim of narrowing requires baseline gaps and comparisons."
+          },
+          {
+            "field": "impactSummary",
+            "current": "IDB quasi-experimental studies exploiting the staggered rollout find that greater exposure to JEE reduced teenage pregnancy, while average effects on secondary test scores are small and unstable, with relevant changes in learning gender gaps. Descriptive national studies report improvements in school climate, family time organization, and nutrition. Effects on overall learning remain modest relative to the program's cost.",
+            "correct": "The rollout studies estimate lower teenage pregnancy with greater municipal exposure and small, unstable average secondary test-score effects, with different gender patterns by assessment stakes.",
+            "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+            "note": "The learning paper does not estimate a return relative to program costs. Support claims about nutrition, climate and schedules with separately identified descriptive studies."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Extended School Day and Teenage Fertility in Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Santiago Garganta, María Florencia Pinto and Joaquín Zentner",
+            "journal": "Inter-American Development Bank Technical Note 2559",
+            "doi": "10.18235/0004496",
+            "url": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/extended-school-day-and-teenage-fertility-dominican-republic",
+          "note": "The publisher and PDF cover confirm three authors and publication as a technical note. The rollout design and finding on municipal exposure are supported."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+          "note": "The paper uses an event study and confirms small, unstable average estimates and differing relative scores by gender and test stakes."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Teacher Policy in the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "PREAL",
+            "url": "https://prealblog.wordpress.com/2015/05/05/teacher-policy-in-the-dominican-republic/"
+          },
+          "evidenceUrl": "https://prealblog.wordpress.com/2015/05/05/teacher-policy-in-the-dominican-republic/",
+          "note": "The PREAL archive carries the same intervention context and credits the Inter-American Dialogue-led work. The post discusses teacher policy and the expanded-day context."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Do Longer School Days Improve Learning? The Case of the Dominican Republic",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.18235/0013303"
+          },
+          "evidenceUrl": "https://publications.iadb.org/en/do-longer-school-days-improve-learning-case-dominican-republic",
+          "note": "The IDB page confirms the work. This duplicates the second evaluation."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "Two credible rollout studies support moderate evidence. Their estimands cover different outcomes. The 2025–2026 schedule and 2026–2027 calendar document ongoing national operation. Status source: https://minerd.gob.do/media/3b4efd0d7d868b183b5899cc2a73a93c3a9d3ac4calendario-escolar-25-26-web-2pdf.pdf#page=12"
+      }
     }
   ]
 }
