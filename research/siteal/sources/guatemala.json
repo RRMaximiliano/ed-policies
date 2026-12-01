@@ -81,6 +81,46 @@
       "Decreto No. 43-86": true
     }
   },
+  "https://biblioteca.oj.gob.gt/digitales/21606.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1 de diciembre de 1976": false,
+      "se promulgó la Ley de Educación Nacional": false,
+      "73-76": false
+    },
+    "error": "curl: (28) Connection timed out after 20007 milliseconds"
+  },
+  "https://biblioteca.usac.edu.gt/EPS/07/07_10923.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "3 de enero de 2011": false,
+      "Disciplinario 01-2011": false
+    },
+    "error": "curl: (28) Connection timed out after 20002 milliseconds"
+  },
+  "https://ceps.edu.gt/ceps/constitucion_politica": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Decreto 82-87": true,
+      "Ley de Universidades Privadas": true,
+      "La amonestación por escrito": true
+    }
+  },
+  "https://ceps.edu.gt/ceps/historia": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "82-87 promulgado el 25 de noviembre de 1987": true,
+      "Consejo de la Enseñanza Privada Superior": true
+    }
+  },
   "https://conalfa.edu.gt/desc/Ley_de_alf.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -88,6 +128,61 @@
     "checks": {
       "DECRETO NUMERO 43-86": true,
       "Decreto No. 54-99": true
+    }
+  },
+  "https://congreso.gob.gt/buscador_decretos/17-95": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "17-95": false,
+      "29 de marzo de 1995": false,
+      "Ley de Institutos de Educación por Cooperativa de Enseñanza": false
+    }
+  },
+  "https://congreso.gob.gt/noticias_congreso/17420/2026/4": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Decreto 19-2022": false,
+      "Ley Contra el Acoso Escolar": false,
+      "noviembre de 2026": false
+    }
+  },
+  "https://darh.usac.edu.gt/wp-content/uploads/2024/04/Compilaci%C3%B3n-de-Leyes-y-Reglamentos.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "82-87": false,
+      "Ley de Universidades Privadas": false,
+      "Consejo de la Enseñanza Privada Superior": false
+    },
+    "error": "curl: (28) Connection timed out after 20011 milliseconds"
+  },
+  "https://dca.gob.gt/noticias-guatemala-diario-centro-america/jovenes-y-adultos-podran-capacitarse-en-los-cemucaf/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "creó, mediante el Acuerdo Ministerial 860-2025": true,
+      "Centros Municipales de Capacitación y Formación Humana": true,
+      "860-2025": true,
+      "Cemucaf": true
+    }
+  },
+  "https://dca.gob.gt/noticias-guatemala-diario-centro-america/mineduc-deroga-estrategia-de-mejoramiento-de-los-aprendizajes/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2024": true,
+      "creada el 27 de diciembre de 2023": true,
+      "Estrategia de Mejoramiento de los Aprendizajes": true,
+      "Mineduc deroga Estrategia de Mejoramiento de los Aprendizajes": true
     }
   },
   "https://dds.cepal.org/bpsnc/programme?id=17": {
@@ -125,6 +220,15 @@
       "El Acuerdo Gubernativo 22-2004 establece la Generalizacion de la Educacion Bilingue": true,
       "el pago del Bono especifico por bilinguismo a docentes bilingues": true,
       "Acuerdo Ministerial 1449-2007, por el cual se aprueba los procedimientos tecnicos y administrativos": true
+    }
+  },
+  "https://edu.mineduc.gob.gt/digeduca/documents/investigaciones/2015/Peps_San%20Marcos_y_Totonicapan.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "acuerdo Ministerial 413-2009": true,
+      "sobreedad": true
     }
   },
   "https://edu.mineduc.gob.gt/documents/2026/Mineduc_ANE_2026_11-08-26.pdf": {
@@ -254,6 +358,28 @@
       "Educacion Superior Privada": true
     }
   },
+  "https://infopublica.mineduc.gob.gt/mineduc/images/0/03/DIDEFI_PRO-BECAS-ESTUDIO-CARRERAS-TEC_INCISO6_2023_VERSION2.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "827-97": false,
+      "02 de diciembre de 1997": false,
+      "Reglamento de Becas para Estudiantes del nivel de Educación Media": false
+    },
+    "error": "curl: (28) Connection timed out after 20002 milliseconds"
+  },
+  "https://infopublica.mineduc.gob.gt/mineduc/images/f/f1/DIDEFI_SUBVENCION-INST-COOPERATIVA_INCISO6_2018_VERSION1.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "17-95": false,
+      "29 de marzo de 1995": false,
+      "Ley de Institutos de Educación por Cooperativa de Enseñanza": false
+    },
+    "error": "curl: (28) Connection timed out after 20006 milliseconds"
+  },
   "https://intecap.edu.gt/historia/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -271,6 +397,16 @@
       "Plan Operativo Anual 2026": true
     }
   },
+  "https://investors.mineduc.gob.gt/mineduc/es/saladeprensa/informacion-publica-noticias?start=5": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "deroga el Acuerdo Ministerial 1745-2000": false,
+      "Gobierno Escolar": false,
+      "3871-2026": false
+    }
+  },
   "https://leap.unep.org/en/countries/gt/national-legislation/decreto-numero-16-2017-ley-de-alimentacion-escolar": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -280,6 +416,15 @@
       "Ley de Alimentacion Escolar": true
     }
   },
+  "https://mcd.gob.gt/wp-content/uploads/2013/07/Breviario_deLegislacionCulturalporMaxAraujo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "964-2008 del 10/06/2008": true,
+      "Pentagrama": true
+    }
+  },
   "https://mcd.gob.gt/wp-content/uploads/2014/05/17.2.3-Decreto-1485-Escalafon.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -287,6 +432,39 @@
     "checks": {
       "Publicado en el Diario Oficial el 19 de septiembre de 1961": true,
       "DECRETO NUMERO 1485": true
+    }
+  },
+  "https://mides.gob.gt/noticias/15-programas-de-subsidios-becas-o-transferencias-2/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "04-2012": false,
+      "creación del Programa Social": false,
+      "Mi Beca Segura": false
+    }
+  },
+  "https://open.mineduc.gob.gt/mineduc/images/portal/documents/recursos/Protocolo_de_Identificacion_y_Referencia_de_Casos_de_Violencia_dentro_del_Sistema_Educativo_Nacional_2026.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2026": true,
+      "19-2022": false,
+      "Acoso Escolar": true,
+      "01-2011": true,
+      "Normativa de convivencia pacífica y disciplina": true,
+      "Comisión de Disciplina": true
+    }
+  },
+  "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10256.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1402-2010": true,
+      "10 de agosto de 2010": true,
+      "Me Gusta Matemática": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/2._ley_de_educacion_ambiental.pdf": {
@@ -452,6 +630,150 @@
     "checks": {
       "189 - 2017": true,
       "POLITICA NACIONAL DE EDUCACION": true
+    }
+  },
+  "https://www.congreso.gob.gt/assets/uploads/info_legislativo/diario_de_sesiones/a733b-diario-final-027-2007__14-08-07.pdf": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "En el año de 1995 el Congreso": false,
+      "17-95": false,
+      "Ley de Institutos de Educación por Cooperativa de Enseñanza": false
+    }
+  },
+  "https://www.congreso.gob.gt/buscador_decretos/17-95": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "17-95": false,
+      "29 de marzo de 1995": false,
+      "Ley de Institutos de Educación por Cooperativa de Enseñanza": false
+    }
+  },
+  "https://www.congreso.gob.gt/detalle_pdf/decretos/487": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1998": false,
+      "58-98": false,
+      "administración escolar": false
+    }
+  },
+  "https://www.congreso.gob.gt/noticias_congreso/15932/2026/4": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Decreto 19-2022": false,
+      "Ley Contra el Acoso Escolar": false,
+      "mayo de 2026": false
+    }
+  },
+  "https://www.congreso.gob.gt/noticias_congreso/17420/2026/4": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Decreto 19-2022": false,
+      "Ley Contra el Acoso Escolar": false,
+      "noviembre de 2026": false
+    }
+  },
+  "https://www.contraloria.gob.gt/imagenes/i_docs/i_inf_espe10/archivos/68_INSTITUTO%20POR%20COOPERATIVA%20BARRIO%20CHILAPA.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "17-95": false,
+      "29 de marzo de 1995": false,
+      "Ley de Institutos de Educación por Cooperativa de Enseñanza": false
+    }
+  },
+  "https://www.jica.go.jp/spanish/overseas/guatemala/activities/__icsFiles/afieldfile/2025/01/22/activity04_02.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Proyecto de Mejoramiento de la enseñanza matemática (Ciclo básico)": true,
+      "2016-2019": true
+    }
+  },
+  "https://www.lahora.gt/wp-content/uploads/sites/5/2026/09/Gobierno-estudiantil.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "3871-2026": true,
+      "1745-2000": false,
+      "Derogatoria": true,
+      "Derogatoria. Se deroga el Acuerdo Ministerial No. 1745": true,
+      "transformación de los Gobiernos": true
+    }
+  },
+  "https://www.mides.gob.gt/images/uip/ipublica/decreto132013/art4/informes/2014/II_InformeCuatrimestral2014_v10.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "en 2012 se institucionaliza el programa de becas": false,
+      "Mi Beca Segura": false
+    }
+  },
+  "https://www.mineduc.gob.gt/mineduc/es/saladeprensa/informacion-publica-noticias/mineducfortalecelademocraciayelliderazgoenlasaulas": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2026": true,
+      "Gobiernos Escolares": false
+    }
+  },
+  "https://www.mineduc.gob.gt/mineduc/es/saladeprensa/informacion-publica-noticias/mineducfortalecelademocraciayelliderazgoenlasaulas?highlight=WzIwMjZd": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2026": true,
+      "Gobiernos Escolares": false
+    }
+  },
+  "https://www.mineduc.gob.gt/mineduc/images/0/03/DIDEFI_PRO-BECAS-ESTUDIO-CARRERAS-TEC_INCISO6_2023_VERSION2.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "827-97": false,
+      "02 de diciembre de 1997": false,
+      "Reglamento de Becas para Estudiantes del nivel de Educación Media": false
+    }
+  },
+  "https://www.mineduc.gob.gt/mineduc/images/portal/DIGEACE/documentos5/Manual/PEI-MAN-02_Manual_elaboracion_PEI_CNA.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "2653-2014": true,
+      "Vivamos Juntos en Armonía": true,
+      "se recomienda consultar": true
+    }
+  },
+  "https://www.mineduc.gob.gt/mineduc/images/portal/DIGEDUCA/documents/informes/violencia/Folleto_instituciones.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "1147-2010": true,
+      "Educación para la Paz y Vida Plena": true,
+      "Vivamos Juntos en Armonía": true,
+      "2653-2014": true
     }
   },
   "https://www.prensalibre.com/guatemala/comunitario/mineduc-destinara-q38-millones-mensuales-a-nuevo-aumento-salarial-para-maestros/": {
