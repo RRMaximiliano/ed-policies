@@ -1,0 +1,995 @@
+{
+  "base": "52e19492",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "brazil-programa-bpc-na-escola-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-bpc-na-escola-2007",
+        "entryType": "documented",
+        "name": "BPC at School Program",
+        "nameLocal": "Programa BPC na Escola",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Portaria Normativa Interministerial 18/2007"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "inclusive-ed",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Tracks school access for children and teens with disabilities who receive the Continuous Cash Benefit and helps remove the barriers that keep them out of school.",
+        "summaryLong": "BPC na Escola was created by Interministerial Normative Ordinance 18 of 2007, signed by the ministries of social development, education and health and the human rights secretariat. It follows children and adolescents aged 0 to 18 with disabilities who receive the Continuous Cash Benefit (BPC) and works to get them into school and keep them there. Municipalities began joining in 2008. After joining, a municipality applies a barrier identification questionnaire to the families of beneficiaries and acts on the barriers it finds, in education, social assistance, health and transport. Federal funds support the work, and the program later became part of the education axis of the national plan for the rights of people with disabilities (Viver sem Limite).",
+        "objectives": [
+          "Identify the barriers that keep BPC beneficiaries aged 0 to 18 with disabilities out of school",
+          "Promote access to and permanence in school for these children and adolescents",
+          "Coordinate education, social assistance, health and human rights services around each beneficiary"
+        ],
+        "mechanisms": "States and municipalities join the program voluntarily. A joining municipality forms a local management group with representatives of social assistance, education, health and human rights, and its social assistance reference centers (CRAS) apply the barrier identification questionnaire to the families of beneficiaries and refer them to services. States train the teams that apply the questionnaire and monitor implementation. The federal government transfers funds that municipalities can use for staff training, school accessibility work and adapted teaching materials.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One municipal difference-in-differences study (Becker and Cardoso 2024) compares municipalities that joined BPC na Escola in different years with those that had not yet joined, from 2005 to 2018. Averaged across adoption cohorts, it finds no significant effect on the share of special education enrollments or on the share of schools with accessible facilities. Some cohorts show gains, including 0.115 percentage points in special education enrollment share for the 2008 cohort, and the event study shows an increase that holds for about three years and then fades. The outcome counts all special education enrollments, not only BPC beneficiaries, and the study is a conference paper.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of special education enrollments, average across adoption cohorts",
+            "effect": "0.099 percentage points, not significant",
+            "source": "Becker and Cardoso 2024"
+          },
+          {
+            "metric": "Share of special education enrollments, 2008 adoption cohort",
+            "effect": "+0.115 percentage points (5 percent level)",
+            "source": "Becker and Cardoso 2024"
+          },
+          {
+            "metric": "Share of schools with accessible facilities, 2014 adoption cohort",
+            "effect": "+2.5 percentage points (1 percent level); average across cohorts not significant",
+            "source": "Becker and Cardoso 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Kalinca Léia Becker and Mateus Naressi Cardoso",
+            "year": 2024,
+            "title": "Eliminação das barreiras que dificultam o acesso das pessoas com deficiência a educação: avaliação de impacto do Programa BPC na Escola",
+            "methodology": "difference-in-differences",
+            "journal": "52º Encontro Nacional de Economia (ANPEC), conference paper",
+            "url": "https://www.anpec.org.br/encontro/2024/submissao/files_I/i12-dfe4d83cb161567bb23f878c9d09c3e4.pdf",
+            "keyFinding": "Using the Callaway and Sant'Anna staggered difference-in-differences estimator on 5,553 Brazilian municipalities from 2005 to 2018, the study finds no significant average effect on the share of special education enrollments (0.099 percentage points) or of schools with accessible facilities. The 2008 adoption cohort gains 0.115 percentage points in special education enrollment share, and the 2014 cohort 2.5 percentage points in accessible schools; in the event study the enrollment effect lasts about three years and then fades."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/2349/beneficio-pago-continuo-escuela",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://fnas.mds.gov.br/wp-content/uploads/2026/11/GUIA_DIDATICO_NORMATIVAS-vlogos.pdf",
+            "label": "Governo do Brasil",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2349
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/brazil-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "brazil-programa-nacional-de-reestruturacao-e-aquisicao-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-de-reestruturacao-e-aquisicao-2007",
+        "entryType": "documented",
+        "name": "National Program for Restructuring and Equipping Public Early Childhood Schools",
+        "nameLocal": "Programa Nacional de Reestruturação e Aquisição de Equipamentos para a Rede Escolar Pública de Educação Infantil",
+        "acronym": "Proinfância",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Resolução CD/FNDE 6/2007"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Funds municipalities to build and equip public daycare centers and preschools to standard federal designs.",
+        "summaryLong": "Proinfância is a federal program, run by the National Fund for Education Development (FNDE), that pays for the construction, renovation, equipment and furniture of public daycare centers and preschools in municipal networks and the Federal District. Resolution CD/FNDE 6 of 2007 set its rules: municipalities apply with infrastructure projects that meet federal technical criteria and, for new buildings, adopt the standard designs supplied by FNDE. According to the program's main evaluation, it funded new buildings in nearly 45 percent of Brazilian municipalities between 2008 and 2017.",
+        "objectives": [
+          "Expand the supply of public daycare and preschool places",
+          "Build and equip early childhood schools to federal infrastructure standards",
+          "Improve the physical conditions of existing municipal early childhood schools"
+        ],
+        "mechanisms": "Municipalities and the Federal District submit infrastructure and equipment projects to FNDE. Projects must follow the basic infrastructure parameters for early childhood institutions and, for construction, use the standard executive designs FNDE provides. Approved projects receive federal transfers in installments under agreements, and the funds cannot be counted toward the 25 percent of tax revenue municipalities must spend on education.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One published difference-in-differences study (Castro and Cruz 2024) compares municipalities that took part in Proinfância with those that did not. More than a decade after the program began, it finds early education attendance 4 percentage points higher for children up to age three and 6 percentage points higher for children aged four and five. Effects on public school scores in Prova Brasil are small (at most 1 percent), and female labor force participation rises by about 1 percentage point, mostly among low-educated workers. The authors note the coverage increase fell well short of government targets.",
+        "keyOutcomes": [
+          {
+            "metric": "Early education attendance, children up to age 3",
+            "effect": "+4 percentage points",
+            "source": "Castro and Cruz 2024"
+          },
+          {
+            "metric": "Early education attendance, children aged 4 to 5",
+            "effect": "+6 percentage points",
+            "source": "Castro and Cruz 2024"
+          },
+          {
+            "metric": "Public school Prova Brasil scores",
+            "effect": "Small increase, at most 1 percent",
+            "source": "Castro and Cruz 2024"
+          },
+          {
+            "metric": "Female labor force participation",
+            "effect": "About +1 percentage point, larger for low-educated workers",
+            "source": "Castro and Cruz 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Marcelo Castro and Breno da Cruz",
+            "year": 2024,
+            "title": "Effects of a large-scale program for the construction of daycare and preschool centers on cognitive skills and female employment",
+            "methodology": "difference-in-differences",
+            "journal": "Education Economics",
+            "doi": "10.1080/09645292.2023.2254516",
+            "url": "https://sites.google.com/view/marcelo-castro/research",
+            "keyFinding": "In Brazilian municipalities that took part in Proinfância, early education attendance rose by 4 percentage points for children up to age three and 6 percentage points for children aged four and five more than a decade after the program started; Prova Brasil gains in public schools were at most 1 percent, and female labor force participation rose by about 1 percentage point."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3620/programa-nacional-reestructuracion-adquisicion-equipamiento-red-escuelas-publicas",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2007/resolucao-cd-fnde-no-6-de-24-de-abril-de-2007",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2026/programas-educacionais/par-e-novo-pac",
+            "label": "FNDE",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            920,
+            3620
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/brazil-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+        "entryType": "documented",
+        "name": "National Textbook and Teaching Materials Program",
+        "nameLocal": "Programa Nacional do Livro e do Material Didático",
+        "acronym": "PNLD",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 9.099/2017"
+        },
+        "yearStart": 1985,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Evaluates and provides textbooks, literature and other teaching materials free of charge to public basic education schools and eligible nonprofit institutions with public agreements.",
+        "summaryLong": "The National Textbook and Teaching Materials Program (PNLD) is the federal program that evaluates textbooks, literary works and other teaching materials and delivers them free of charge to public basic education schools and to nonprofit community, confessional or philanthropic institutions with agreements with the government. Its origins go back to Decree 91.542 of 1985, and Decree 9.099 of 2017 gave it its current form. Publishers register works for each cycle, teams of university and school teachers evaluate them, schools choose among the approved works, and the National Fund for Education Development (FNDE) negotiates, buys and distributes them. School networks join the program to take part.",
+        "objectives": [
+          "Improve teaching and learning in public basic education schools",
+          "Guarantee the quality of teaching materials used in public schools",
+          "Broaden access to sources of information and culture and encourage reading",
+          "Support teachers' professional development and the implementation of the national common curriculum (BNCC)"
+        ],
+        "mechanisms": "For each cycle the Ministry of Education issues a call, technical committees and evaluation teams of public and private university and basic education teachers review the registered works against published criteria, and schools choose among the approved works. FNDE then negotiates with publishers, buys the materials and pays a contractor to distribute them to participating schools. Federal, state, municipal and district networks must join the program to receive materials.",
+        "evidenceQuality": "low",
+        "impactSummary": "One master's thesis (Gomes 2022) uses propensity score matching on school-year records from 2013 to 2020 to compare schools that took part in the PNLD with those that did not. It reports a dropout rate 0.034 percentage points lower in participating schools (1.114 versus 1.148 percent), and describes the effect as significant and small. The reported inference is inconsistent: the table gives a standard error of 0.398 with a t-statistic of 1.983, while that standard error would imply a t-statistic near 0.09, so the estimate may not be distinguishable from zero. The comparison group is small (6,283 nonparticipating school-years against 518,889 participating ones within common support), and participation is voluntary, so selection on unobserved school traits remains likely.",
+        "keyOutcomes": [
+          {
+            "metric": "School dropout rate",
+            "effect": "-0.034 percentage points (1.114 versus 1.148 percent); the reported standard error (0.398) and t-statistic (1.983) are inconsistent",
+            "source": "Gomes 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Patrícia Ribeiro Silva Gomes",
+            "year": 2022,
+            "title": "Programa Nacional do Livro e do Material Didático (PNLD): análise de impacto no período de 2013-2020",
+            "methodology": "propensity-score",
+            "journal": "Universidade Federal de Goiás, master's thesis",
+            "url": "https://repositorio.bc.ufg.br/tede/items/c178f09e-d562-4091-b430-59914c37e89c",
+            "keyFinding": "Matching Brazilian public schools that took part in the PNLD from 2013 to 2020 with nonparticipating schools, the thesis reports a dropout rate 0.034 percentage points lower in participating schools (1.114 versus 1.148 percent); its table reports a standard error of 0.398 and a t-statistic of 1.983, which do not agree, so the significance it claims is uncertain."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/2348/programa-nacional-libro-material-didactico-decreto-90992017",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/mec/pt-br/pnld",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/decreto/1980-1989/1985-1987/d91542.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/D9099.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1387,
+            2348
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/brazil.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "chile-decreto-97-que-reglamenta-el-programa-de-becas-2013",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-decreto-97-que-reglamenta-el-programa-de-becas-2013",
+        "entryType": "documented",
+        "name": "Higher Education Scholarships Regulation (Decree 97 of 2013)",
+        "nameLocal": "Decreto 97 que reglamenta el Programa de Becas de Educación Superior",
+        "country": "chile",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 97 de 2013"
+        },
+        "yearStart": 2013,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Regulates the state higher education scholarships that pay all or part of tuition, and sets each scholarship's target students and requirements.",
+        "summaryLong": "Decree 97 of 2013 of the Ministry of Education regulates Chile's state Higher Education Scholarship Program. It defines each scholarship and its target students, among them the Beca Bicentenario for students at the traditional universities of the Council of Rectors (CRUCH), the Beca Juan Gómez Millas for students at other accredited institutions, the Beca Nuevo Milenio for technical and professional programs, the Beca Vocación de Profesor for teacher training, reparation scholarships and the academic excellence scholarship. The scholarships pay all or part of a program's tuition up to a reference amount, and the decree sets the common requirements on family income, test scores and grades as well as the application and allocation process. The decree has been amended several times since 2013.",
+        "objectives": [
+          "Cover all or part of the tuition of higher education students with scholarships",
+          "Set the target students and requirements of each state scholarship",
+          "Facilitate access to and permanence in higher education for students from lower income families"
+        ],
+        "mechanisms": "Students apply in a national process managed by the Ministry of Education's Undersecretariat of Higher Education. Eligibility depends on family income, results on the national admission test or secondary school grades, and enrollment in an eligible accredited institution, with thresholds that differ by scholarship. Scholarships pay all or part of the program's tuition up to a reference amount, and students who keep the academic progress the institution reports can renew them.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One regression discontinuity study (De Falco and Reichlin 2026) compares students just above and just below the test score cutoff for the Beca Bicentenario and Beca Juan Gómez Millas; students just below the cutoff can still get a state loan. In the version read for this review, the authors' 2025 thesis chapter, marginal eligibility for a grant instead of a loan raises STEM enrollment by 2.9 percentage points from a 25.3 percent baseline, mostly in engineering. The study covers cohorts from 2008 to 2015, so part of its sample predates the decree, and it estimates the effect of grant eligibility at the cutoff, not of the decree as a whole or of its other scholarships. The Beca Vocación de Profesor, another scholarship under the decree, has its own entry.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment in STEM fields at the grant eligibility cutoff",
+            "effect": "+2.9 percentage points from a 25.3 percent baseline",
+            "source": "De Falco and Reichlin 2026"
+          },
+          {
+            "metric": "Enrollment in engineering at the cutoff",
+            "effect": "+2.3 percentage points from a 23.2 percent baseline",
+            "source": "De Falco and Reichlin 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Adriano De Falco and Yannick Reichlin",
+            "year": 2026,
+            "title": "Grants Versus Loans: The Role of Financial Aid in College Major Choice",
+            "methodology": "regression-discontinuity",
+            "journal": "The Economic Journal",
+            "doi": "10.1093/ej/ueaf121",
+            "url": "https://portal.research.lu.se/sv/publications/grants-versus-loans-the-role-of-financial-aid-in-college-major-ch/",
+            "keyFinding": "Among Chilean applicants near the test score cutoff for the Beca Bicentenario and Beca Juan Gómez Millas, those marginally eligible for a grant rather than only a loan were 2.9 percentage points more likely to enroll in STEM fields, from a 25.3 percent baseline (figures from the authors' 2025 thesis version of the paper; the published abstract reports the same direction)."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Adriano De Falco",
+            "year": 2025,
+            "title": "Essays in Education and Family Economics",
+            "source": "European University Institute, doctoral thesis (chapter 1: Grants vs. Loans: the Role of Financial Aid in College Major Choice)",
+            "url": "https://cadmus.eui.eu/handle/1814/77736"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4231/programa-becas-educacion-superior",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://portal.beneficiosestudiantiles.cl/sites/default/files/20250909_38501_decreto-97_09-oct-2013_actualizacion_2025.pdf",
+            "label": "Gobierno de Chile",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4231
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/chile-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "added the 2025 thesis version of the study as a key reference, since the journal page returned 403 and its figures come from the thesis"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "chile-modalidad-educativa-conozca-a-su-hijo-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-modalidad-educativa-conozca-a-su-hijo-1993",
+        "entryType": "documented",
+        "name": "Know Your Child (CASH)",
+        "nameLocal": "Modalidad Educativa Conozca a su Hijo",
+        "acronym": "CASH",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1993,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "rural"
+        ],
+        "summaryShort": "Runs weekly parent groups, led by a trained monitor, where mothers and fathers share experiences on raising and educating their young children.",
+        "summaryLong": "Conozca a su Hijo (CASH) is a Ministry of Education program for families with children under six in poor rural localities where there is no formal early childhood education. Started in 1993, it organizes groups of mothers, fathers or guardians who meet weekly with a trained monitor, usually a mother from the community, to share experiences and learn how to support their children's development and education at home. The program runs in two-year cycles, and from the late 1990s the ministry implemented it in alliance with municipalities. A ministry document cited in the 1998 government evaluation reports 2,575 mothers and 3,791 children served in 194 rural localities of extreme poverty.",
+        "objectives": [
+          "Provide early childhood education to children under six in rural areas without access to formal preschool",
+          "Strengthen parents' role as educators of their young children",
+          "Improve children's physical, psychological and social development and the quality of family life"
+        ],
+        "mechanisms": "Ministry of Education early childhood supervisors train monitors, often mothers from the participating communities, who lead weekly group meetings of parents in rural localities over a two-year cycle, and parents carry out activities with their children at home. Municipalities share the cost under cooperation agreements, in some cases paying the monitors' fees.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only impact study is a 1997 CEDEP evaluation that compared children of participating mothers with children in similar rural localities whose mothers did not take part, measured after the program with no baseline. As summarized in the 1998 government panel evaluation, children of participants entering primary school had a lower share with cognitive deficits (40 versus 68 percent) and higher first grade achievement (56 versus 44 percent of objectives), with no differences among children under two. The advantage was not maintained when children were assessed again at the end of the school year, and the panel noted that participating mothers had more schooling (7.7 versus 6.7 years) and that the comparison group was assembled from whoever was available, so the differences may reflect selection rather than the program.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of children with cognitive deficit at entry to primary school",
+            "effect": "40 percent among children of participants versus 68 percent in the comparison group",
+            "source": "CEDEP 1997"
+          },
+          {
+            "metric": "First grade reading, writing and mathematics objectives achieved",
+            "effect": "56 percent versus 44 percent; the advantage was not maintained at a later assessment",
+            "source": "CEDEP 1997"
+          },
+          {
+            "metric": "Psychomotor development of children under two",
+            "effect": "No difference between groups",
+            "source": "CEDEP 1997"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "CEDEP",
+            "year": 1997,
+            "title": "Evaluación del impacto del Programa Conozca a su Hijo",
+            "methodology": "descriptive",
+            "journal": "Study for the Chilean Ministry of Education, summarized in the 1998 DIPRES evaluation of the program",
+            "url": "https://www.dipres.gob.cl/597/articles-140931_informe_final.pdf",
+            "keyFinding": "Comparing children of participating mothers with children from similar rural localities, measured after the program with no baseline, the study found a lower share with cognitive deficits at entry to primary school (40 versus 68 percent) and higher first grade achievement (56 versus 44 percent of objectives), with no difference for children under two; the first grade advantage did not hold at a later assessment (as reported in the 1998 DIPRES panel evaluation)."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Dirección de Presupuestos (DIPRES)",
+            "year": 1998,
+            "title": "Programa de Evaluación de Proyectos Gubernamentales 1998: Informe final, Programa Conozca a su Hijo",
+            "source": "Ministerio de Hacienda de Chile",
+            "url": "https://www.dipres.gob.cl/597/articles-140931_informe_final.pdf"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5087/modalidad-educativa-conozca-su-hijo-cash",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-140931_informe_final.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-430895_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5087
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/chile-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "cited the 1997 CEDEP study through the 1998 DIPRES evaluation that reports its design and results, since no copy of the study itself was found"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "The search's link to the 1998 MINEDUC synthesis on Scribd was blocked; the CEDEP findings are taken from the DIPRES report instead, and the search's sample size (411 children) and author list could not be checked there."
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-enlaces-1992",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-enlaces-1992",
+        "entryType": "documented",
+        "name": "Enlaces",
+        "nameLocal": "Programa Enlaces",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1992,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Brought computers, internet access and teacher training in digital tools to public and subsidized schools.",
+        "summaryLong": "Enlaces was the Chilean Ministry of Education's program, and later center, for bringing information and communication technologies into the school system. It began in 1992 as a pilot, became a national program in 1995 for publicly funded schools, and by 2000 reached more than half of basic schools and nearly all secondary schools. From 2000 Enlaces Rural extended it to rural basic schools with on-site support for teachers, and later lines opened school computer labs to the community and funded broadband and classroom equipment. In 2018 the Ministry's Innovation Center replaced it.",
+        "objectives": [
+          "Provide publicly funded schools with computers, networks and internet access",
+          "Train teachers to use digital technology in teaching",
+          "Integrate information and communication technologies into the curriculum and develop students' digital skills"
+        ],
+        "mechanisms": "Enlaces had three components: provision and installation of computer equipment and connectivity, provision of digital educational resources, and teacher training and technical assistance. Training and support were delivered by a national technical assistance network of universities (RATE), each responsible for schools in a region. Rural schools received equipment and periodic visits from trainers working with teacher groups (microcentros). Later initiatives such as Fondos para Banda Ancha and TIC en Aula cofinanced broadband contracts and supplied classrooms with a laptop, projector, screen and audio kit, with teacher training.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two quasi-experimental studies cover parts of Enlaces. The 2004 government evaluation matched Enlaces Rural schools with similar rural schools outside the program and found that teachers used computers more and scored higher on a computer skills test (11.5 versus 8.87 points out of 24), but students' computer use and skills did not differ. A difference-in-differences study weighted by propensity scores (Muñoz and Ortega 2015) found no significant average effect on SIMCE language or mathematics scores of two later Enlaces initiatives, Fondos para Banda Ancha and TIC en Aula; TIC en Aula raised language scores for rural and low-income groups. No study estimates learning effects of the original national program.",
+        "keyOutcomes": [
+          {
+            "metric": "Rural teachers' score on a computer skills test",
+            "effect": "11.5 versus 8.87 points out of 24 for matched comparison teachers",
+            "source": "CIDE, INVERTEC-IGT and Universidad Alberto Hurtado 2004"
+          },
+          {
+            "metric": "Rural students' computer skills and use",
+            "effect": "No difference from matched comparison schools",
+            "source": "CIDE, INVERTEC-IGT and Universidad Alberto Hurtado 2004"
+          },
+          {
+            "metric": "SIMCE language and mathematics scores (Fondos para Banda Ancha, TIC en Aula)",
+            "effect": "No significant average effect; TIC en Aula +0.104 standard deviations in rural language scores",
+            "source": "Muñoz and Ortega 2015"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Centro de Investigación y Desarrollo de la Educación (CIDE), INVERTEC-IGT and Universidad Alberto Hurtado",
+            "year": 2004,
+            "title": "Informe final: Evaluación en profundidad Programa Red Tecnológica Educacional - Enlaces",
+            "methodology": "propensity-score",
+            "journal": "Dirección de Presupuestos (Chile), Evaluación en Profundidad",
+            "url": "https://www.dipres.gob.cl/597/articles-139503_informe_final.pdf",
+            "keyFinding": "Matching each Enlaces Rural school with a similar rural school outside the program that also had computers, the evaluation found that program teachers used computers more and scored 11.5 out of 24 on a computer skills test against 8.87 for comparison teachers, while students' computer use and skills did not differ."
+          },
+          {
+            "authors": "Roberto E. Muñoz and Jorge A. Ortega",
+            "year": 2015,
+            "title": "¿Tienen la banda ancha y las TIC un impacto positivo sobre el rendimiento escolar? Evidencia para Chile",
+            "methodology": "difference-in-differences",
+            "journal": "El Trimestre Económico",
+            "doi": "10.20430/ete.v82i325.140",
+            "url": "https://www.scielo.org.mx/pdf/ete/v82n325/2448-718X-ete-82-325-00053.pdf",
+            "keyFinding": "Comparing schools that received the Enlaces initiatives Fondos para Banda Ancha (2006 to 2010) and TIC en Aula (2007 to 2011) with invited schools that did not, the study found no significant average effect on standardized SIMCE language or mathematics scores; TIC en Aula raised language scores in rural schools (0.104 standard deviations) and for low-income students, with no effect in mathematics."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/152/programa-enlaces-innovacion-calidad-era-digital-20-anos-impulsando-uso-tic-educacion",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-139503_informe_final.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.innovacion.mineduc.cl/quienes-somos/historia",
+            "label": "Gobierno de Chile",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            152
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/chile-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "peru-programa-estrategico-logros-de-aprendizaje-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "peru-programa-estrategico-logros-de-aprendizaje-2008",
+        "entryType": "documented",
+        "name": "Learning Achievement Program (PELA)",
+        "nameLocal": "Programa Estratégico Logros de Aprendizaje",
+        "acronym": "PELA",
+        "country": "peru",
+        "instrument": {
+          "type": "program",
+          "reference": "Programa presupuestal 0090"
+        },
+        "yearStart": 2008,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Funds teaching staff and classroom supplies through a results-based budget program that helps public basic education schools deliver required teaching hours.",
+        "summaryLong": "The Learning Achievement Program (PELA) is the results-based budget program for regular basic education that Peru created in 2008, now budget program 0090. It funds the inputs public schools need to reach expected learning, including teaching staff, educational materials and teacher support. Its central strategy for in-service teacher training is Acompañamiento Pedagógico, in which full-time coaches, themselves teachers, visit classrooms regularly to observe and give feedback. PELA first targeted the first two grades of primary school and from 2012 added initial and secondary education.",
+        "objectives": [
+          "Ensure that students in public initial, primary and secondary schools reach the expected learning for their grade",
+          "Improve teaching practice through in-service coaching of teachers",
+          "Provide public schools with the staff and educational materials needed to deliver instruction"
+        ],
+        "mechanisms": "The Ministry of Economy and Finance allocates budget to PELA's products, which the Ministry of Education and regional governments execute through local education offices (UGEL). Under Acompañamiento Pedagógico, coaches selected by regions visit each coached teacher in the classroom at least eight times a year for a full school day, hold micro-workshops with groups of teachers and run training workshops twice a year; schools with low results on the national student assessment were prioritized.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two matched difference-in-differences studies evaluate PELA's teacher coaching strategy, Acompañamiento Pedagógico, using second grade results on the national student assessment. Cruzado, Rossinelli and Ravina (2015) find that schools coached in 2011 and 2012 raised scores by 21.1 points (0.22 standard deviations) in mathematics and 12.1 points (0.15 standard deviations) in reading against matched schools, with larger effects in urban and complete multi-teacher schools. Rodríguez, Leyva and Hopkins (2016) find similar gains of 12.1 points in reading and 19.8 points in mathematics for rural multigrade schools coached in 2013. Neither study is randomized or covers the rest of the budget program, such as staffing and materials.",
+        "keyOutcomes": [
+          {
+            "metric": "Second grade mathematics score (Rasch)",
+            "effect": "+21.1 points (0.22 standard deviations), schools coached in 2011 and 2012",
+            "source": "Cruzado, Rossinelli and Ravina 2015"
+          },
+          {
+            "metric": "Second grade reading comprehension score (Rasch)",
+            "effect": "+12.1 points (0.15 standard deviations), schools coached in 2011 and 2012",
+            "source": "Cruzado, Rossinelli and Ravina 2015"
+          },
+          {
+            "metric": "Second grade scores in rural multigrade schools coached in 2013",
+            "effect": "+12.1 points in reading and +19.8 points in mathematics (matched difference-in-differences)",
+            "source": "Rodríguez, Leyva and Hopkins 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Viviana Cruzado, Diego Rossinelli and Renato Ravina",
+            "year": 2015,
+            "title": "Evaluación de impacto de la estrategia de Acompañamiento Pedagógico",
+            "methodology": "difference-in-differences",
+            "journal": "Ministerio de Economía y Finanzas del Perú, Dirección de Calidad del Gasto Público",
+            "url": "https://mef.gob.pe/contenidos/presu_publ/ppr/eval_indep/2015_Acompanamiento_Pedagogico_EI_pdf.pdf",
+            "keyFinding": "Comparing public schools coached in 2011 and 2012 with propensity-score-matched schools that were not, between the 2008 and 2012 national student assessments, the study estimates that coaching raised second grade scores by 21.1 points (0.22 standard deviations) in mathematics and 12.1 points (0.15 standard deviations) in reading comprehension, with larger effects in urban and complete multi-teacher schools."
+          },
+          {
+            "authors": "José S. Rodríguez G., Janneth Leyva Zegarra and Álvaro Hopkins Barriga",
+            "year": 2016,
+            "title": "El efecto del Acompañamiento Pedagógico sobre los rendimientos de los estudiantes de escuelas públicas rurales del Perú",
+            "methodology": "difference-in-differences",
+            "journal": "Proyecto FORGE, final report",
+            "url": "https://web.archive.org/web/20220327010559/https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/4874/El%20efecto%20del%20Acompa%C3%B1amiento%20Pedag%C3%B3gico%20sobre%20los%20rendimientos%20de%20los%20estudiantes%20de%20escuelas%20p%C3%BAblicas%20rurales%20del%20Per%C3%BA.pdf",
+            "keyFinding": "For rural multigrade public schools coached in 2013, difference-in-differences estimates with and without matching find second grade gains of 12 to 15 points in reading comprehension and 20 to 23 points in mathematics; the matched estimates are 12.1 and 19.8 points."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4518/programa-acompanamiento-pedagogico",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://escale.minedu.gob.pe/documents/inicio/Analisis/Edudatos/Edudatos%2006%20diciembre%202013.pdf",
+            "label": "MINEDU",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://ugelsucre.gob.pe/download/647/?tmstv=1772042774",
+            "label": "Plataforma del Estado Peruano (gob.pe)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            508,
+            1331,
+            1337
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/peru-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "peru-programas-no-escolarizados-de-educacion-inicial-1973",
+      "upgrade": true,
+      "entry": {
+        "id": "peru-programas-no-escolarizados-de-educacion-inicial-1973",
+        "entryType": "documented",
+        "name": "Non-School Early Education Programs",
+        "nameLocal": "Programas No Escolarizados de Educación Inicial",
+        "acronym": "PRONOEI",
+        "country": "peru",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1973,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "rural",
+          "low-income"
+        ],
+        "summaryShort": "Provides early education to children under six through community educators and family participation in rural and underserved urban areas.",
+        "summaryLong": "The Non-School Early Education Programs (PRONOEI) are a Peruvian public early education service for children under six, mainly aged three to five, in rural and marginal urban areas without a formal preschool. A community educator who is not a professional teacher runs each program with minimal training from the ministry, a coordinator appointed by the local education authority supervises it, and the community usually provides the premises and takes part in running it. PRONOEI date from the 1970s, and a 2025 technical norm (Resolución Viceministerial 081-2025-MINEDU) now governs their operation.",
+        "objectives": [
+          "Serve children aged three to five in marginal urban and rural areas who have no access to a formal early education center",
+          "Involve families, communities and local partners in children's care and education",
+          "Provide integrated attention that combines education, health and nutrition"
+        ],
+        "mechanisms": "Local education offices create PRONOEI where no formal preschool serves the population. Each program is run by a community educator, usually a woman chosen by the community, who receives a stipend rather than a salary and basic training in child care and development, and a coordinator appointed by the local education office monitors the programs. Communities and local partners such as municipalities and parishes supply the premises, and families take part in the program's activities.",
+        "evidenceQuality": "low",
+        "impactSummary": "Two observational studies compare children who attended a PRONOEI with children who had no preschool, adjusting for family background. Cueto and Díaz (1999), using records from nine Lima public schools with high repetition, report that PRONOEI attendance raised the probability of higher first grade achievement by 15 percent in language and 17 percent in mathematics, less than attendance at formal preschools. Díaz (2006), using the Young Lives cohort of eight-year-olds, finds positive but statistically insignificant associations between PRONOEI attendance and on-age enrollment, writing and mathematics, against significant gains for formal preschool. A 2025 ministry study with inverse probability weighting could not be opened for this review.",
+        "keyOutcomes": [
+          {
+            "metric": "Probability of higher first grade achievement, Lima public schools",
+            "effect": "15 percent higher in language and 17 percent in mathematics than for children without preschool",
+            "source": "Cueto and Díaz 1999"
+          },
+          {
+            "metric": "On-age enrollment, writing and mathematics at about age eight",
+            "effect": "Positive but not statistically significant",
+            "source": "Díaz 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Santiago Cueto and Juan José Díaz",
+            "year": 1999,
+            "title": "Impacto de la educación inicial en el rendimiento en primer grado de primaria en escuelas públicas urbanas de Lima",
+            "methodology": "descriptive",
+            "journal": "Revista de Psicología",
+            "doi": "10.18800/psico.199901.004",
+            "url": "https://revistas.pucp.edu.pe/index.php/psicologia/article/view/7384",
+            "keyFinding": "In a retrospective survey of first graders in nine Lima public schools with high repetition rates, children who had attended a PRONOEI had a probability of higher achievement 15 percent greater in language and 17 percent greater in mathematics than children without preschool, compared with 25 and 22 percent for children from formal preschools (CEI)."
+          },
+          {
+            "authors": "Juan José Díaz",
+            "year": 2006,
+            "title": "Pre-school Education and Schooling Outcomes in Peru",
+            "methodology": "descriptive",
+            "journal": "Niños del Milenio (Young Lives), technical note",
+            "url": "https://www.grade.org.pe/upload/publicaciones/archivo/download/pubs/preschool_jjd.pdf",
+            "keyFinding": "Among Peruvian eight-year-olds in the Young Lives cohort, probit estimates controlling for socioeconomic status, parenting and parental education find that formal preschool (CEI) attendance is associated with higher on-age enrollment, writing and mathematics, while the estimates for PRONOEI attendance are positive but not statistically significant."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5038/programas-escolarizados-educacion-inicial-pronoei",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gob.pe/institucion/regionlima-drelm/noticias/806492-los-pronoei-cumplen-48-anos-de-atencion-a-ninas-y-ninos-menores-de-seis-anos",
+            "label": "Plataforma del Estado Peruano (gob.pe)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gob.pe/institucion/minedu/normas-legales/7008320-081-2025-minedu",
+            "label": "MINEDU",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5038
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/peru-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Dropped Elorreaga and Soberón (2025, MINEDU, inverse probability weighting): the MINEDU repository returned 403 and a web application firewall block to curl, the browser and a web fetch, and no other copy was found."
+        }
+      ]
+    },
+    {
+      "id": "uruguay-programa-de-escuelas-aprender-atencion-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-programa-de-escuelas-aprender-atencion-2011",
+        "entryType": "documented",
+        "name": "APRENDER Schools Program",
+        "nameLocal": "Programa de Escuelas APRENDER (Atención Prioritaria en Entornos con Dificultades Estructurales Relativas)",
+        "acronym": "APRENDER",
+        "country": "uruguay",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access",
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "Gives public primary schools in the poorest contexts extra teaching support and targeted strategies to keep children enrolled and improve learning.",
+        "summaryLong": "APRENDER (Atención Prioritaria en Entornos con Dificultades Estructurales Relativas) is a program of Uruguay's public primary education directorate, created in 2011, for public schools that serve the most disadvantaged communities. Schools in the first two quintiles of the national school socioeconomic context index join the program. It works through school improvement projects drawn up by teaching teams (PODES) and short literacy-focused interventions for selected students (Trayectorias Protegidas), with teacher meetings, extra resources and remedial support. In 2020 it covered 260 institutions, 232 schools and 28 kindergartens.",
+        "objectives": [
+          "Guarantee access, permanence and quality learning trajectories for all children in schools in the most vulnerable contexts",
+          "Reduce repetition and absenteeism and improve learning levels",
+          "Build collaborative teaching teams and strengthen the school's ties with families and the community"
+        ],
+        "mechanisms": "ANEP classifies public schools every five years with a socioeconomic context index, and schools in the first two quintiles enter APRENDER. A national coordination with inspectors in each department supports the schools. Teaching teams design two-year improvement projects (PODES) and four-month protected trajectory interventions for students at risk, and the program provides monthly teacher meetings, in-kind resources and remedial education.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One master's thesis (Facal and Ferrés 2022) uses a regression discontinuity design at the poverty index cutoff for program eligibility, comparing urban public schools just inside APRENDER with schools just outside. It finds a reduction in grade repetition of about 2.3 percentage points across all six primary grades in 2017 to 2019, larger in grades one to three, and an increase of 0.31 standard deviations in language test scores for third and sixth graders in the national Aristas assessment, with sixth graders also gaining in mathematics. It finds no effect on dropout, insufficient attendance or socioemotional outcomes. The estimates apply to schools near the cutoff and come from a single unpublished thesis.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade repetition, grades 1 to 6",
+            "effect": "About -2.3 percentage points (2017 to 2019)",
+            "source": "Facal and Ferrés 2022"
+          },
+          {
+            "metric": "Language test scores, grades 3 and 6 (Aristas)",
+            "effect": "+0.31 standard deviations",
+            "source": "Facal and Ferrés 2022"
+          },
+          {
+            "metric": "Sixth grade test scores (Aristas)",
+            "effect": "+0.38 standard deviations in language and +0.48 in mathematics",
+            "source": "Facal and Ferrés 2022"
+          },
+          {
+            "metric": "Dropout, insufficient attendance and socioemotional outcomes",
+            "effect": "No significant effect",
+            "source": "Facal and Ferrés 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Juan Martín Facal and Gonzalo Ferrés",
+            "year": 2022,
+            "title": "APRENDER: Just a nice name for the most vulnerable schools?",
+            "methodology": "regression-discontinuity",
+            "journal": "Universidad de Montevideo, master's thesis",
+            "url": "https://web.archive.org/web/20240709173017id_/http://redum.um.edu.uy/bitstream/handle/20.500.12806/1397/facal_juan_ferres_gonzalo_aprender_2022.pdf",
+            "keyFinding": "Comparing urban public schools just below and just above the poverty index cutoff for APRENDER, the study finds a reduction in grade repetition of about 2.3 percentage points across the six primary grades and a 0.31 standard deviation gain in language scores for third and sixth graders, with sixth graders gaining 0.38 standard deviations in language and 0.48 in mathematics; dropout, attendance and socioemotional outcomes show no significant effect."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4196/programa-escuelas-aprender-atencion-prioritaria-entornos-dificultades-estructurales",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://pcentrales.anep.edu.uy/sites/default/files/2025-12/Mapeo%20de%20Oferta%20y%20Dispositivos%20de%20la%20ANEP_Informe%202025.pdf",
+            "label": "ANEP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/uruguay_programa_de_escuelas_aprender.pdf",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1196,
+            4196
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/uruguay.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "venezuela-ley-de-servicio-comunitario-del-estudiante-de-2005",
+      "upgrade": true,
+      "entry": {
+        "id": "venezuela-ley-de-servicio-comunitario-del-estudiante-de-2005",
+        "entryType": "documented",
+        "name": "Higher Education Student Community Service Law",
+        "nameLocal": "Ley de Servicio Comunitario del Estudiante de Educación Superior",
+        "country": "venezuela",
+        "instrument": {
+          "type": "law",
+          "reference": "Gaceta Oficial 38.272, 14/09/2005"
+        },
+        "yearStart": 2005,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Requires higher education students to complete community service in local communities as a condition for receiving their degree.",
+        "summaryLong": "Venezuela's Higher Education Student Community Service Law, published in Gaceta Oficial 38.272 in September 2005, makes community service a requirement for obtaining a higher education degree. Students who have completed at least half of their program's academic load must take a course or workshop on community realities and then carry out at least 120 academic hours of unpaid service over no less than three months, in projects that apply what they have learned to the needs of local communities. Higher education institutions approve and supervise the projects and adapt the requirement to their academic regimes.",
+        "objectives": [
+          "Foster students' solidarity and commitment to the community as an ethical and civic norm",
+          "Enrich higher education through service learning that applies academic knowledge in communities",
+          "Integrate higher education institutions with communities to contribute to the country's development"
+        ],
+        "mechanisms": "Projects respond to community needs and may be proposed by the ministry, higher education institutions, students, professional associations, public or private institutions or organized communities, and the institution approves them. Students become eligible after completing 50 percent of their program's coursework, take a preparatory course or seminar, and then complete at least 120 academic hours of service over at least three months. The service is unpaid, creates no employment relationship, may not include partisan political activity, and must be completed before the degree is awarded.",
+        "evidenceQuality": "low",
+        "impactSummary": "One small study (Sandrea Toledo and Reyes 2010) evaluates a single service learning project designed by the authors for senior bioanalysis students at the Universidad del Zulia. The 100 students enrolled were split into 50 who did the project and 50 who did no service project during the study; the paper calls the design quasi-experimental and gives conflicting statements on whether the split was random. On a self-reported prosocial behavior questionnaire, groups did not differ before the project, and afterward participants averaged 3.37 against 2.77 in the comparison group. The study covers one project in one faculty and does not estimate the effect of the law's requirement across the higher education system.",
+        "keyOutcomes": [
+          {
+            "metric": "Self-reported prosocial behavior score after the project",
+            "effect": "3.37 for participants versus 2.77 for the comparison group; no difference at baseline",
+            "source": "Sandrea Toledo and Reyes 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Lisette Sandrea Toledo and Luz Maritza Reyes",
+            "year": 2010,
+            "title": "Proyectos de aprendizaje de servicio-comunitario y su influencia en las conductas prosociales de estudiantes universitarios",
+            "methodology": "quasi-experimental",
+            "journal": "Revista de Pedagogía",
+            "url": "https://ve.scielo.org/scielo.php?pid=S0798-97922010000200007&script=sci_arttext",
+            "keyFinding": "Among 100 senior bioanalysis students at the Universidad del Zulia, the 50 who did a service learning project under the community service law scored 3.37 on a prosocial behavior questionnaire afterward, against 2.77 for the 50 who did no service project, with no difference between groups before the project."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ing.ula.ve/scmecanica/descargas/reglamento/leySC_Est_educ_sup.pdf",
+            "label": "Universidad de Los Andes",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.ciens.ucv.ve/coordinacion-academica/departamento-de-servicio-comunitario/",
+            "label": "Universidad Central de Venezuela",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/venezuela-round2.json"
+        }
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "paraguay-proyecto-pr-l1097-2016",
+      "why": "Could not open the study: the full Econometría Consultores 2024 evaluation report was not found online, and the only public summary (a one-sentence mention in an Econometría column) states neither the design nor any estimate."
+    },
+    {
+      "id": "peru-compromisos-de-desempeno-2014",
+      "why": "Could not open the study: the MINEDU repository copy of the 2023 randomized evaluation (Carbajal and Campos Flores) returned 403 and a web application firewall block to curl, the browser and a web fetch, and no other copy was found; recheck from a browser on a Peruvian network before upgrading."
+    },
+    {
+      "id": "peru-plan-nacional-de-infraestructura-educativa-pnie-2017",
+      "why": "No effect estimate: the 2025 MINEDU final evaluation, as the search and the group d review describe it (the PDF is blocked here too), counts sites whose infrastructure gap closed against plan targets with no comparison group and does not isolate the plan's effect."
+    }
+  ]
+}
