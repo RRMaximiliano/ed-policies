@@ -17,10 +17,11 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataPath = process.argv[2] ?? join(root, 'src', 'data', 'policies.json');
 
 const COUNTRIES = [
-  'argentina', 'bolivia', 'brazil', 'chile', 'colombia', 'costa-rica', 'cuba',
-  'dominican-republic', 'ecuador', 'el-salvador', 'guatemala', 'haiti',
-  'honduras', 'mexico', 'nicaragua', 'panama', 'paraguay', 'peru', 'uruguay',
-  'venezuela', 'jamaica',
+  'argentina', 'bahamas', 'barbados', 'belize', 'bolivia', 'brazil', 'chile',
+  'colombia', 'costa-rica', 'cuba', 'dominican-republic', 'ecuador',
+  'el-salvador', 'guatemala', 'guyana', 'haiti', 'honduras', 'jamaica',
+  'mexico', 'nicaragua', 'panama', 'paraguay', 'peru', 'suriname',
+  'trinidad-and-tobago', 'uruguay', 'venezuela',
 ];
 
 const POLICY_TYPES = [
