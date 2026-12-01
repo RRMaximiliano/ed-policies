@@ -14,8 +14,8 @@
 //     an ended entry; a current law text, 2025 or 2026 operating rules, a current
 //     program page or the ministry's latest annual report for an active one).
 //     Its URL check must have at least one passing expected string.
-// Every cited URL must be in the URL check log with status 200, or the script
-// throws. A row without yearUrl or statusUrl is not emitted: it goes to
+// Every cited URL must be in the URL check log with status 200 and not marked
+// `blocked` (a bot-check page), or the script throws. A row without yearUrl or statusUrl is not emitted: it goes to
 // held/<country>.json with the missing fields and its note.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -30,6 +30,15 @@ const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const capSlug = (s, max = 48) => (s.length <= max ? s : s.slice(0, max + 1).replace(/-[^-]*$/, ''));
 
+// The URL check log entry for a cited URL. It must exist with status 200 and must
+// not be a bot-check page.
+export function verified(log, url) {
+  const r = log[url];
+  if (!r || r.status !== 200) throw new Error(`not verified: ${url}`);
+  if (r.blocked) throw new Error(`blocked by a bot check (status 200 but not the page): ${url}`);
+  return r;
+}
+
 export async function author({ country, label, dup, drop, kept, gaps }) {
   const research = (sub) => path.join(ROOT, 'research/siteal', sub, `${country}.json`);
   const details = JSON.parse(await readFile(research('details'), 'utf8'));
@@ -37,11 +46,7 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   const byNid = new Map(details.records.map((r) => [r.nid, r]));
   const idFor = (row) => `${country}-${capSlug(slug(row.nameLocal ?? row.name))}-${row.yearStart}`;
 
-  function checked(url) {
-    const r = log[url];
-    if (!r || r.status !== 200) throw new Error(`not verified: ${url}`);
-    return r;
-  }
+  const checked = (url) => verified(log, url);
   const passing = (url) => Object.entries(checked(url).checks ?? {}).filter(([, ok]) => ok).map(([s]) => s);
   const source = (url) => ({ url, label: label(url), accessed: checked(url).fetchedAt });
   function sitealSource(nid) {

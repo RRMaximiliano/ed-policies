@@ -6,17 +6,19 @@
 // <requests.json> maps each URL to the strings expected on the page:
 //   { "https://dof.gob.mx/nota_detalle.php?...": ["Acuerdo 06/06/15", "2015"] }
 // Each URL is fetched with curl (one retry). The log entry records the HTTP status,
-// content type, date and, per expected string, whether it appeared. Matching
+// content type, date and, per expected string, whether it appeared. A 200 page that
+// is a bot check gets `blocked: true` (see isBotStub). Matching
 // ignores case, accents and whitespace, reads º and ° as "o" and curly quotes as
 // straight ones (see norm). PDF text comes from `pdftotext`.
 // Entries are merged into research/siteal/sources/<country>.json, sorted by URL;
 // rechecking a URL overwrites its entry.
 
-import { execFileSync } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { promisify } from 'node:util';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const USER_AGENT = 'Mozilla/5.0 (compatible; ed-policies-catalog/1.0)';
@@ -34,9 +36,9 @@ const today = () => new Date().toISOString().slice(0, 10);
 
 // curl rather than fetch: several government hosts send incomplete certificate
 // chains that curl completes from the system store and Node rejects.
-function curl(url, file) {
-  const out = execFileSync('curl', ['-sSL', '--connect-timeout', '20', '--max-time', '600', '-A', USER_AGENT, '-o', file,
-    '-w', '%{http_code}\t%{content_type}', url]).toString();
+async function curl(url, file) {
+  const { stdout: out } = await promisify(execFile)('curl', ['-sSL', '--connect-timeout', '20', '--max-time', '600', '-A', USER_AGENT, '-o', file,
+    '-w', '%{http_code}\t%{content_type}', url]);
   const [status, contentType] = out.split('\t');
   return { status: Number(status), contentType: contentType || null };
 }
@@ -87,22 +89,40 @@ export function htmlText(buf, contentType) {
     .replace(/<[^>]+>/g, ' '));
 }
 
-async function check(url, expected) {
+// A 200 response can be a bot check instead of the page: a Cloudflare "Just a
+// moment" interstitial, an "Access denied" page from a CDN, a captcha, or a tiny
+// page whose only content is a challenge script. Such a page proves nothing, so
+// the log marks it `blocked` and author.mjs refuses it.
+const STUB_TITLE = /just a moment|access denied|acceso denegado|acesso negado|attention required|security check|are you a robot|verify you are human|captcha|request rejected|forbidden|ddos-guard/i;
+const STUB_MARKER = /just a moment|access denied|acceso denegado|acesso negado|captcha|cf-chl|cf_chl|challenge-platform|_incapsula_resource|ddos-guard|verify you are human|please enable (javascript and )?cookies|the requested url was rejected/i;
+
+export function isBotStub(html, text) {
+  const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] ?? '';
+  if (STUB_TITLE.test(title)) return true;
+  const visible = text.replace(/\s+/g, ' ').trim().length;
+  // Long pages can carry a captcha on a contact form; only short ones count.
+  if (visible < 2000 && STUB_MARKER.test(html)) return true;
+  return visible < 200 && /<script/i.test(html);
+}
+
+export async function check(url, expected) {
   const dir = await mkdtemp(path.join(os.tmpdir(), 'siteal-'));
   const file = path.join(dir, 'body');
   try {
     let res;
     try {
-      res = curl(url, file);
+      res = await curl(url, file);
     } catch {
-      res = curl(url, file); // one retry
+      res = await curl(url, file); // one retry
     }
     const buf = await readFile(file).catch(() => Buffer.alloc(0));
     const isPdf = res.contentType?.includes('pdf') || buf.subarray(0, 5).toString() === '%PDF-';
     const text = isPdf ? execFileSync('pdftotext', [file, '-'], { maxBuffer: 1 << 28 }).toString('utf8') : htmlText(buf, res.contentType);
+    const blocked = !isPdf && res.status === 200 && isBotStub(decodeHtml(buf, res.contentType), text);
     const body = norm(text);
     return {
       status: res.status,
+      ...(blocked ? { blocked: true } : {}),
       contentType: res.contentType,
       fetchedAt: today(),
       checks: Object.fromEntries(expected.map((s) => [s, body.includes(norm(s))])),
@@ -135,7 +155,7 @@ async function main(args) {
     const r = await check(url, expected);
     log[url] = r;
     const failed = Object.entries(r.checks).filter(([, ok]) => !ok).map(([s]) => s);
-    console.log(`${r.status} ${url}${failed.length ? `  missing: ${failed.join(' | ')}` : ''}${r.error ? `  ${r.error}` : ''}`);
+    console.log(`${r.status}${r.blocked ? ' blocked' : ''} ${url}${failed.length ? `  missing: ${failed.join(' | ')}` : ''}${r.error ? `  ${r.error}` : ''}`);
   }
   const sorted = Object.fromEntries(Object.keys(log).sort().map((k) => [k, log[k]]));
   await writeFile(logFile, JSON.stringify(sorted, null, 2) + '\n');
