@@ -1,0 +1,370 @@
+[
+  {
+    "id": "guatemala-bono-especifico-por-bilinguismo-2007",
+    "source": "sample",
+    "field": "yearStart",
+    "from": 2007,
+    "to": 2004,
+    "evidenceUrl": "https://edu.mineduc.gob.gt/DIGEDUCA/documents/2014/preguntasFrecuentes/FAQ6.pdf",
+    "applied": true,
+    "why": "DIGEDUCA FAQ: Acuerdo Gubernativo 22-2004 sets up payment of the bonus; Acuerdo Ministerial 1449-2007 only approves procedures. The lead confirmed. The id becomes guatemala-bono-especifico-por-bilinguismo-2004."
+  },
+  {
+    "id": "guatemala-bono-especifico-por-bilinguismo-2007",
+    "source": "sample",
+    "field": "instrument.reference",
+    "from": "Acuerdo Ministerial 1449-2007",
+    "to": "Acuerdo Gubernativo 22-2004; procedures Acuerdo Ministerial 1449-2007",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/DIGEDUCA/documents/2014/preguntasFrecuentes/FAQ6.pdf",
+    "applied": true
+  },
+  {
+    "id": "guatemala-bono-especifico-por-bilinguismo-2007",
+    "source": "sample",
+    "field": "yearUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "https://edu.mineduc.gob.gt/DIGEDUCA/documents/2014/preguntasFrecuentes/FAQ6.pdf",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/DIGEDUCA/documents/2014/preguntasFrecuentes/FAQ6.pdf",
+    "applied": true,
+    "why": "The year source must show the creating instrument; the 2024 report shows only the 2007 procedures accord."
+  },
+  {
+    "id": "guatemala-estrategia-para-una-educacion-de-calidad-para-la-2012",
+    "source": "sample",
+    "field": "isActive",
+    "from": true,
+    "to": "held (statusUrl removed)",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "The 2024 report names only the programs that carry the strategy out (FID, PADEP/D). The lead rule says a strategy needs its own current evidence; none was found."
+  },
+  {
+    "id": "guatemala-programa-de-seguro-medico-escolar-2020",
+    "source": "sample",
+    "field": "summaryShort",
+    "from": "Bought private insurance that covered medical care, medicines and accident costs for public school students.",
+    "to": "Paid for insurance that covered accident costs, medical care for common illness, medicines and funeral aid for public preschool and primary school students.",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2020.pdf",
+    "applied": true,
+    "why": "Dropped \"private\" (lead: cite La Hora or drop). The GPT check reports that Acuerdo Gubernativo 44-2020 authorized a contract with a state entity, so a news quote is a weak basis for \"private\". The 2020 report describes the program for preschool and primary students only, so the scope narrows."
+  },
+  {
+    "id": "guatemala-programa-de-seguro-medico-escolar-2020",
+    "source": "sample",
+    "field": "affectedPopulations",
+    "from": [
+      "early-childhood",
+      "primary",
+      "secondary"
+    ],
+    "to": [
+      "early-childhood",
+      "primary"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2020.pdf",
+    "applied": true,
+    "why": "The 2020 report: \"programa de seguro médico escolar para estudiantes de nivel Preprimario y Primario\"."
+  },
+  {
+    "id": "guatemala-programa-de-seguro-medico-escolar-2020",
+    "source": "gpt",
+    "field": "_note",
+    "from": "private insurer",
+    "to": "state insurer (not recorded)",
+    "evidenceUrl": "https://legal.dca.gob.gt/GestionDocumento/DescargarPDFDocumento?idDocumento=57546",
+    "applied": false,
+    "why": "The gazette PDF is a scan without text, and infopublica.mineduc.gob.gt did not connect, so the state-insurer claim is not written into the note. The summary simply does not say private."
+  },
+  {
+    "id": "guatemala-plan-estrategico-de-educacion-2016-2020-2016",
+    "source": "sample",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_estrategico_de_educacion_2016-2020.pdf",
+    "to": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2020.pdf",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2020.pdf",
+    "applied": true,
+    "why": "Successor plan: the 2020 report is built on the Plan Estratégico de Educación 2020-2024."
+  },
+  {
+    "id": "guatemala-plan-de-implementacion-estrategica-de-educacion-2012",
+    "source": "sample",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/4021.pdf",
+    "to": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_estrategico_de_educacion_2016-2020.pdf",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_estrategico_de_educacion_2016-2020.pdf",
+    "applied": true,
+    "why": "Successor plan for 2016-2020; the lead rule prefers a successor over the titled term."
+  },
+  {
+    "id": "guatemala-plan-estrategico-institucional-2020-2024-2020",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_estrategico_institucional_2020-2024.pdf",
+    "to": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/diplan_inciso5_2025_version1_pei_2025-2029.pdf",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/diplan_inciso5_2025_version1_pei_2025-2029.pdf",
+    "applied": true,
+    "why": "Successor plan PEI 2025-2029."
+  },
+  {
+    "id": "guatemala-politicas-educativas-2010",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": [
+      "Politicas Educativas"
+    ],
+    "to": [
+      "se entrego la Novena Politica de Educacion Extraescolar o Paralela"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "The copied list and the generic phrase are not evidence. The ANE section of the 2024 report says policy work began in 2010 and a ninth policy (out-of-school education) was delivered on 12 August 2024, which extends the 2010 set. Kept active on that passage; the lead may hold it if a ninth policy is not enough."
+  },
+  {
+    "id": "guatemala-programa-nacional-de-educacion-alternativa-2017",
+    "source": "gpt",
+    "field": "summaryShort",
+    "from": "Offers primary and secondary education online and at a distance to people from age 13 who never attended or did not finish school, in Guatemala or abroad.",
+    "to": "Offers online and distance primary and secondary education, from age 13 for primary, 15 for lower and 17 for upper secondary, to people who never attended or did not finish school, in Guatemala or abroad.",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "The 2024 report gives the entry age by level."
+  },
+  {
+    "id": "guatemala-ley-de-educacion-especial-para-las-personas-con-2007",
+    "source": "gpt",
+    "field": "_note",
+    "from": "listed in legal framework",
+    "to": "body cites the law by name with a wrong decree number (57-2008)",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on the body passage, not the copied list; the law PDF confirms 58-2007."
+  },
+  {
+    "id": "guatemala-becas-para-estudiantes-con-discapacidad-2007",
+    "source": "gpt",
+    "field": "_note",
+    "from": null,
+    "to": "2007 agreement covered preschool and primary; amendments added secondary",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2019.pdf",
+    "applied": true,
+    "why": "Summary keeps the current scope (preschool, primary and secondary)."
+  },
+  {
+    "id": "guatemala-sistema-nacional-de-formacion-laboral-2018",
+    "source": "gpt",
+    "field": "_note",
+    "from": "The PDF SITEAL attaches is a different page of the gazette",
+    "to": "The scan carries AM 3386-2018 in the right column of page 1 and on page 2",
+    "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/sistema_nacional_de_formacion_laboral_-_acuerdo_ministerial_3386-2018.pdf",
+    "applied": true,
+    "why": "Note corrected; the scan has no text layer, so the year stays on the 2018 report."
+  },
+  {
+    "id": "guatemala-programa-de-apoyo-denominado-materiales-y-2019",
+    "source": "gpt",
+    "field": "_note",
+    "from": null,
+    "to": "teaching kits delivered before 2019; the 2019 agreement formally constitutes the program",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2017.pdf",
+    "applied": true,
+    "why": "yearStart stays 2019, the creating instrument year (lead rule). The 2017 report is added to sources."
+  },
+  {
+    "id": "guatemala-programa-social-bono-social-2012",
+    "source": "gpt",
+    "field": "_note",
+    "from": "renamed Bono Social in 2020",
+    "to": "later renamed Bono Social",
+    "evidenceUrl": "https://guatemala.gob.gt/programas-sociales-del-mides-cambian-de-nombre/",
+    "applied": false,
+    "why": "The page that dates the rename to Acuerdo Ministerial DS-150-2018 returned 403. SITEAL says 2020, so the note no longer gives a year. DUP 777 reason changed the same way."
+  },
+  {
+    "id": "guatemala-programa-de-salud-escolar-2024",
+    "source": "gpt",
+    "field": "_note",
+    "from": "Created 29 February 2024",
+    "to": "took effect on publication 1 March 2024",
+    "evidenceUrl": "https://aprendoencasayenclase.mineduc.gob.gt/wp-content/uploads/ACUERDO_GUBERNATIVO_36-2024.pdf",
+    "applied": false,
+    "why": "The agreement PDF returned 503. The year does not change either way."
+  },
+  {
+    "id": "guatemala-ley-organica-del-instituto-tecnico-de-1972",
+    "source": "gpt",
+    "field": "statusUrl",
+    "from": "https://intecap.edu.gt/historia/",
+    "to": "https://intecap.edu.gt/informacionpublica/pdf/planificacion/2026/Plan%20Operativo%20Anual%202026%20VF.pdf",
+    "evidenceUrl": "https://intecap.edu.gt/informacionpublica/pdf/planificacion/2026/Plan%20Operativo%20Anual%202026%20VF.pdf",
+    "applied": true,
+    "why": "GPT found the history page not about the law. INTECAP's 2026 operating plan states its functions under Decreto Ley 17-72 (lead rule: a 2024-2026 document that cites the law)."
+  },
+  {
+    "id": "guatemala-ley-de-educacion-nacional-1991",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "Ley de Educacion Nacional, Decreto Legislativo No. 12-91"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-ley-de-educacion-ambiental-2010",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "de conformidad con la Ley y la Politica Nacional de Educacion Ambiental"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-politica-nacional-de-educacion-ambiental-de-2017",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "de conformidad con la Ley y la Politica Nacional de Educacion Ambiental"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-acuerdo-gubernativo-22-2004-generalizacion-de-la-2004",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "elaborara el reglamento del Acuerdo Gubernativo No. 22-2004"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-sistema-nacional-de-formacion-laboral-2018",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "carreras implementadas en el marco del Sistema Nacional de Formacion Laboral"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-ley-de-alimentacion-escolar-2017",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "La Ley de Alimentacion Escolar, Decreto No. 16-2017"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-consejo-nacional-de-educacion-2008",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "El trabajo realizado por el CNE"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-acuerdo-gubernativo-526-2003-creacion-del-2003",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "Viceministra de Educacion Bilingue e Intercultural"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-acuerdo-gubernativo-168-2019-creacion-del-2019",
+    "source": "lead-rule",
+    "field": "statusExpect",
+    "from": "copied legal-framework list",
+    "to": [
+      "Viceministro de Educacion Extraescolar y Alternativa"
+    ],
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Status now rests on a program-specific passage in the 2024 report body (or the authorities page for a vice ministry), not on the copied Marco jurídico-político list."
+  },
+  {
+    "id": "guatemala-ley-de-promocion-educativa-contra-la-2002",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "held (statusUrl removed)",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Only in the copied list; no current consolidated text or 2024-2026 document that cites Decreto 81-2002 was found."
+  },
+  {
+    "id": "guatemala-politica-de-educacion-inclusiva-para-la-2008",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "held (statusUrl removed)",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Only in the copied list; the report's inclusive education sections do not name the policy."
+  },
+  {
+    "id": "guatemala-ley-contra-el-acoso-escolar-conocido-como-2022",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "held (statusUrl removed)",
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Only in the copied list; the latest news citing Decreto 19-2022 found is from May 2023."
+  },
+  {
+    "id": "guatemala-ley-de-administracion-de-edificios-escolares-1998",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": null,
+    "evidenceUrl": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "applied": true,
+    "why": "Already held for year; the copied list and an audit line do not show status, so statusUrl is removed too."
+  },
+  {
+    "id": "guatemala-ley-de-dignificacion-y-catalogacion-del-1961",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "https://www.prensalibre.com/guatemala/comunitario/mineduc-destinara-q38-millones-mensuales-a-nuevo-aumento-salarial-para-maestros/",
+    "evidenceUrl": "https://www.prensalibre.com/guatemala/comunitario/mineduc-destinara-q38-millones-mensuales-a-nuevo-aumento-salarial-para-maestros/",
+    "applied": true,
+    "why": "June 2026 article cites Decreto 1485 and the escalafón classes applied to the 2026 pay rise."
+  },
+  {
+    "id": "guatemala-ley-de-alfabetizacion-1986",
+    "source": "lead-rule",
+    "field": "statusUrl",
+    "from": "https://edu.mineduc.gob.gt/documents/memoriaLabores/Memoria_de_Labores_2024.pdf",
+    "to": "https://agn.gt/guatemala-avanza-en-la-reduccion-del-analfabetismo-durante-2025/",
+    "evidenceUrl": "https://agn.gt/guatemala-avanza-en-la-reduccion-del-analfabetismo-durante-2025/",
+    "applied": true,
+    "why": "AGN (August 2026) reports CONALFA, the committee the law creates, running the national literacy count. No 2024-2026 document that cites Decreto 43-86 by number was found."
+  }
+]
