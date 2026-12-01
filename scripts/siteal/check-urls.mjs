@@ -15,20 +15,12 @@ import { execFileSync } from 'node:child_process';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const USER_AGENT = 'Mozilla/5.0 (compatible; ed-policies-catalog/1.0)';
 
-const args = process.argv.slice(2);
-const country = args.includes('--country') ? args[args.indexOf('--country') + 1] : undefined;
-const requestsFile = args.find((a, j) => !a.startsWith('--') && args[j - 1] !== '--country');
-if (!country || !requestsFile) {
-  console.error('usage: check-urls.mjs --country <slug> <requests.json>');
-  process.exit(2);
-}
-
-const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').toLowerCase();
+export const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').toLowerCase();
 const today = () => new Date().toISOString().slice(0, 10);
 
 // curl rather than fetch: several government hosts send incomplete certificate
@@ -42,18 +34,27 @@ function curl(url, file) {
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
-// Visible text of an HTML page: charset from the header or meta tag, tags
-// dropped, entities decoded (&oacute; becomes ó through the NFD fold in norm).
-function htmlText(buf, contentType) {
+// Charset: the one the Content-Type header or a meta tag declares. A page that
+// declares none is read as UTF-8 and, when that gives U+FFFD replacement
+// characters, as windows-1252 (planalto.gov.br serves windows-1252 undeclared).
+export function decodeHtml(buf, contentType) {
   const head = buf.subarray(0, 4096).toString('latin1');
-  const charset = (contentType?.match(/charset=([\w-]+)/i) ?? head.match(/charset=["']?([\w-]+)/i))?.[1];
-  let html;
-  try {
-    html = new TextDecoder(charset ?? 'utf-8').decode(buf);
-  } catch {
-    html = buf.toString('utf8');
+  const declared = (contentType?.match(/charset=["']?([\w-]+)/i) ?? head.match(/<meta[^>]+charset=["']?([\w-]+)/i))?.[1];
+  if (declared) {
+    try {
+      return new TextDecoder(declared).decode(buf);
+    } catch {
+      // Unknown label: decode as if none were declared.
+    }
   }
-  return html
+  const utf8 = new TextDecoder('utf-8').decode(buf);
+  return utf8.includes('\uFFFD') ? new TextDecoder('windows-1252').decode(buf) : utf8;
+}
+
+// Visible text of an HTML page: tags dropped, entities decoded (&oacute; becomes
+// ó through the NFD fold in norm).
+export function htmlText(buf, contentType) {
+  return decodeHtml(buf, contentType)
     .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&#(x?)([0-9a-f]+);/gi, (_, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10)))
@@ -97,14 +98,25 @@ async function check(url, expected) {
   }
 }
 
-const logFile = path.join(ROOT, 'research/siteal/sources', `${country}.json`);
-const log = JSON.parse(await readFile(logFile, 'utf8').catch(() => '{}'));
-const requests = JSON.parse(await readFile(requestsFile, 'utf8'));
-for (const [url, expected] of Object.entries(requests)) {
-  const r = await check(url, expected);
-  log[url] = r;
-  const failed = Object.entries(r.checks).filter(([, ok]) => !ok).map(([s]) => s);
-  console.log(`${r.status} ${url}${failed.length ? `  missing: ${failed.join(' | ')}` : ''}${r.error ? `  ${r.error}` : ''}`);
+async function main(args) {
+  const country = args.includes('--country') ? args[args.indexOf('--country') + 1] : undefined;
+  const requestsFile = args.find((a, j) => !a.startsWith('--') && args[j - 1] !== '--country');
+  if (!country || !requestsFile) {
+    console.error('usage: check-urls.mjs --country <slug> <requests.json>');
+    process.exitCode = 2;
+    return;
+  }
+  const logFile = path.join(ROOT, 'research/siteal/sources', `${country}.json`);
+  const log = JSON.parse(await readFile(logFile, 'utf8').catch(() => '{}'));
+  const requests = JSON.parse(await readFile(requestsFile, 'utf8'));
+  for (const [url, expected] of Object.entries(requests)) {
+    const r = await check(url, expected);
+    log[url] = r;
+    const failed = Object.entries(r.checks).filter(([, ok]) => !ok).map(([s]) => s);
+    console.log(`${r.status} ${url}${failed.length ? `  missing: ${failed.join(' | ')}` : ''}${r.error ? `  ${r.error}` : ''}`);
+  }
+  const sorted = Object.fromEntries(Object.keys(log).sort().map((k) => [k, log[k]]));
+  await writeFile(logFile, JSON.stringify(sorted, null, 2) + '\n');
 }
-const sorted = Object.fromEntries(Object.keys(log).sort().map((k) => [k, log[k]]));
-await writeFile(logFile, JSON.stringify(sorted, null, 2) + '\n');
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main(process.argv.slice(2));
