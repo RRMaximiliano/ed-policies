@@ -229,3 +229,22 @@ reuse terms.
   100 characters for long Spanish names.
 - The SITEAL country map in `raw/accion.json` has 19 countries. Haiti and Jamaica are
   not in SITEAL.
+
+## Round 2 (December 2026): held rows, the Caribbean, second reads
+
+- **Held rows.** A second search for the missing year or status source recovered 148
+  of the 413 held rows (Wayback captures count as sources when they hold the page).
+  The other 265 stay in `held/<country>.json` with notes on what was searched.
+- **Countries SITEAL does not cover.** Jamaica, Haiti, Barbados, The Bahamas,
+  Suriname, Trinidad and Tobago, Guyana and Belize have authoring tables with gap rows
+  only. author.mjs reads `details/<country>.json`; for these countries that file is a
+  local stub, `{ "fetchedAt": "<date>", "records": [] }` (gitignored like the rest).
+- **Row status.** A row may set `status` when a source says so: `pilot`, `regional`
+  or `scaled-down` for an active row, `approved` (signed or enacted, not yet running)
+  for an inactive one. Without it, active rows are `national` and inactive ones `ended`.
+- **Second reads.** Every new entry was read against its sources by a second model;
+  results are in `summary-pass/<country>-round2.json`, which also give each entry its
+  `lastChecked`. Summary corrections went through apply-summaries.mjs; record fixes
+  through the authoring tables.
+- **Refresh keeps review fields.** `merge.mjs --refresh` carries over evidenceQuality,
+  evidenceSearch, relatedDocumented and (when the content is unchanged) lastChecked.

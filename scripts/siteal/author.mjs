@@ -3,7 +3,7 @@
 // rows; author() writes triage, entries, gaps and held for that country.
 //
 // Row shape (kept SITEAL records in `kept`, national policies SITEAL lacks in `gaps`):
-//   { nid?, name, nameLocal, acronym?, instrument, yearStart, yearEnd?, active,
+//   { nid?, name, nameLocal, acronym?, instrument, yearStart, yearEnd?, active, status?,
 //     types, pops, summary, urls?, yearUrl?, yearExpect?, statusUrl?, statusExpect?,
 //     note? }
 //
@@ -45,6 +45,18 @@ const DATE_WORDS = new Set(`enero febrero marzo abril mayo junio julio agosto se
 // True when a string names something (a name, an acronym, an instrument number)
 // rather than only a year, a year range or a date. A page that has the year proves
 // little; another document from the same period has it too.
+
+// implementationStatus: 'national' while active and 'ended' once not, unless the row
+// sets `status` because a source says so: 'pilot', 'regional' or 'scaled-down' for an
+// active row, 'approved' (signed or enacted, not yet running) for an inactive one.
+const ACTIVE_STATUSES = new Set(['pilot', 'regional', 'scaled-down', 'national']);
+export function statusFor(row) {
+  if (row.status === undefined) return row.active ? 'national' : 'ended';
+  if (row.active && ACTIVE_STATUSES.has(row.status)) return row.status;
+  if (!row.active && (row.status === 'approved' || row.status === 'ended')) return row.status;
+  throw new Error(`status "${row.status}" does not fit active=${row.active}: ${row.name}`);
+}
+
 export function namesDocument(s) {
   const rest = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
     .replace(/\b\d{1,4}[/.-]\d{1,2}[/.-]\d{1,4}\b/g, ' ')
@@ -139,7 +151,7 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
       yearStart: row.yearStart,
       ...(row.yearEnd ? { yearEnd: row.yearEnd } : {}),
       isActive: row.active,
-      implementationStatus: row.active ? 'national' : 'ended',
+      implementationStatus: statusFor(row),
       policyTypes: row.types,
       affectedPopulations: row.pops,
       summaryShort: row.summary,
