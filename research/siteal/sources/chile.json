@@ -217,6 +217,25 @@
       "Año de término: Permanente": true
     }
   },
+  "https://bonologroescolar.ministeriodesarrollosocial.gob.cl/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Reglamento Bono Logro Escolar": true,
+      "Bono Logro Escolar": true
+    }
+  },
+  "https://bonologroescolar.ministeriodesarrollosocial.gob.cl/documentos/Reglamento_Bono_Logro_Escolar.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "Decreto 24": true,
+      "BONO POR ESFUERZO, ESTABLECIDO EN EL ARTÍCULO 20 DE LA LEY N° 20.595": true,
+      "5° año de Educación Básica y IV año de Educación Media": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1006043": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -314,6 +333,16 @@
       "Transferencia por Deberes": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1052199": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-01",
+    "checks": {
+      "\"compuesto\":\"Decreto-24\"": true,
+      "\"fecha_promulgacion\":\"2013-05-23\"": true,
+      "BONO POR ESFUERZO, ESTABLECIDO EN EL ARTÍCULO 20 DE LA LEY N° 20.595": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1053422": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -322,7 +351,8 @@
       "\"fecha_promulgacion\":\"2010-07-20\"": true,
       "\"derogado\":false": true,
       "LICEOS BICENTENARIO DE EXCELENCIA": true,
-      "\"compuesto\":\"Resolución-443\"": true
+      "\"compuesto\":\"Resolución-443\"": true,
+      "Ley N° 20.407, de Presupuestos del Sector Público para el año 2010": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1057032": {
@@ -515,7 +545,8 @@
       "\"derogado\":false": true,
       "PERÍODO 2021": true,
       "\"compuesto\":\"Decreto-48\"": true,
-      "\"fecha_promulgacion\":\"2021-04-16\"": true
+      "\"fecha_promulgacion\":\"2021-04-16\"": true,
+      "para evaluar el Plan de Evaluaciones 2016-2020": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1165023": {
@@ -637,7 +668,8 @@
       "\"derogado\":false": true,
       "Maestros de Maestros": true,
       "\"compuesto\":\"LEY-19715\"": true,
-      "\"fecha_promulgacion\":\"2001-01-25\"": true
+      "\"fecha_promulgacion\":\"2001-01-25\"": true,
+      "Programa de Apoyo a la Docencia": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=210495": {
@@ -851,7 +883,8 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "ACTUALIZACIÓN POLÍTICA DE NIÑOS, NIÑAS Y ESTUDIANTES EXTRANJEROS": true,
-      "Ministerio de Educación 2024": true
+      "Ministerio de Educación 2024": true,
+      "la actualización de la Política Nacional de Estudiantes Extranjeros 2018-2022": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/chile_-_sac-2020-2023_vf.pdf": {
@@ -887,7 +920,8 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "PLAN DE ASEGURAMIENTO DE LA CALIDAD DE LA EDUCACIÓN 2024-2027": true,
-      "JUNIO 2024": true
+      "JUNIO 2024": true,
+      "El Plan SAC 2020-2023 precede al que aquí se presenta": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_de_aseguramiento_de_la_calidad_escolar_2016-2019.pdf": {
@@ -953,6 +987,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1006043": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -961,6 +996,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1012570": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -969,6 +1005,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1022346": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -977,6 +1014,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1025226": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -985,6 +1023,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1026882": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -993,6 +1032,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1028635": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1001,6 +1041,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1030087": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1009,14 +1050,23 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1040157": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
       "Ley Chile": true
     }
   },
+  "https://www.bcn.cl/leychile/navegar?idNorma=1052199": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-01",
+    "checks": {}
+  },
   "https://www.bcn.cl/leychile/navegar?idNorma=1053422": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1025,6 +1075,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1057032": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1033,6 +1084,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1072890": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1041,6 +1093,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1077040": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1049,6 +1102,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1077041": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1057,6 +1111,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1080237": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1065,6 +1120,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1087343": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1073,6 +1129,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1088775": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1081,6 +1138,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1088963": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1089,6 +1147,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1094644": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1097,6 +1156,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1118991": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1105,6 +1165,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1119253": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1113,6 +1174,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1123513": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1121,6 +1183,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1127100": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1129,6 +1192,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1130870": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1137,6 +1201,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1149334": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1145,6 +1210,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1160953": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1153,6 +1219,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1165023": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1161,6 +1228,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1197193": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1169,6 +1237,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=120356": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1177,6 +1246,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1207635": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1185,6 +1255,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1215055": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1193,6 +1264,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1222799": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1201,6 +1273,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1226344": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1209,6 +1282,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1226950": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1217,6 +1291,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=180817": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1225,6 +1300,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=210495": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1233,6 +1309,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=210675": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1241,6 +1318,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=226283": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1249,6 +1327,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=239034": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1257,6 +1336,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=255323": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1265,6 +1345,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=258379": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1273,6 +1354,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=28281": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1281,6 +1363,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=28904": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1289,6 +1372,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=30325": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1297,6 +1381,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=30330": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1305,6 +1390,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=30437": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1313,6 +1399,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=30654": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1321,6 +1408,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=30777": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1329,6 +1417,7 @@
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=3621": {
     "status": 200,
+    "blocked": true,
     "contentType": "text/html",
     "fetchedAt": "2026-12-01",
     "checks": {
@@ -1588,7 +1677,8 @@
     "checks": {
       "PROYECTO DE LEY DE PRESUPUESTOS PARA EL AÑO 2027": true,
       "Plan de Reactivación": true,
-      "Fondo de Apoyo a la Educación Pública": true
+      "Fondo de Apoyo a la Educación Pública": true,
+      "Fondo para la Reactivación Educativa": true
     }
   }
 }
