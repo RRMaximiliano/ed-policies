@@ -10,12 +10,12 @@ expansion contract (operator decisions, inclusion rule, field rules).
 | Path | What it is | Written by |
 | --- | --- | --- |
 | `raw/accion.json` | Full SITEAL API listing (`/api/v1/accion`), sorted by nid, with `fetchedAt` and a map from SITEAL country ids to repo country slugs | `scripts/siteal/fetch.mjs --snapshot` |
-| `details/<country>.json` | Parsed detail pages for the country's base_type 1, 2 and 27 records: title, description, subject tags, document type, issuing agency, year, last-modified year, end year, in-force flag, PDF and file links | `scripts/siteal/fetch.mjs --country <slug>` |
+| `details/<country>.json` | Parsed detail pages for the country's base_type 1, 2 and 27 records: title, description, subject tags, document type, issuing agency, year, last-modified year, end year, in-force flag, PDF and file links, and the date each record was fetched. Ignored by git | `scripts/siteal/fetch.mjs --country <slug>` |
 | `triage/<country>.json` | One row per candidate nid: `keep`, `drop` (with `category` and `reason`) or `duplicate` (with `duplicateOf`) | authoring script |
-| `entries/<country>.json` | One listed entry per kept nid, with `provenance.siteal` | authoring script |
+| `entries/<country>.json` | One listed entry per kept nid, with `provenance.siteal: [nid]` | authoring script |
 | `gaps/<country>.json` | National policies SITEAL lacks, as listed entries without `provenance.siteal` | authoring script |
-| `held/<country>.json` | Kept rows that lack a year source or a status source: `{ nid or id, name, missing, note }` | authoring script |
-| `sources/<country>.json` | Every URL checked while enriching: HTTP status, content type, date, and whether expected strings appeared in the page | `scripts/siteal/check-urls.mjs` |
+| `held/<country>.json` | Kept rows that lack a year source or a status source: `{ nid (SITEAL rows only), id, name, missing, note }` | authoring script |
+| `sources/<country>.json` | Every URL checked while enriching: HTTP status, `blocked: true` when a 200 page is a bot check, content type, date, and whether each expected string appeared in the page | `scripts/siteal/check-urls.mjs` |
 | `authoring/<country>.mjs` | The hand-written table behind triage, entries, gaps and held. It passes its rows to `scripts/siteal/author.mjs` | hand-written |
 
 Fields that start with `_` in entries and gaps are research notes. `merge.mjs`
@@ -53,10 +53,17 @@ makes that call and records it in `_note`.
 - **Program name and decree name.** When a decree creates a program with its own name,
   `nameLocal` is the program name and `instrument.reference` names the decree. When the
   instrument does not use the program name, the entry takes the instrument's title.
-- **Every URL is checked.** Both URLs must be in `sources/<country>.json` with status
-  200. The year source must have a passing expected string that contains `yearStart`,
-  and the status source must have at least one passing expected string. Otherwise the
-  authoring script stops.
+- **Every URL is checked, and each row names its own proof.** Both URLs must be in
+  `sources/<country>.json` with status 200 and without `blocked`. A row with `yearUrl`
+  also has `yearExpect`, and a row with `statusUrl` also has `statusExpect`: the strings
+  on that page that prove this row, written exactly as they were sent to
+  `check-urls.mjs`. Every one of them must have passed on that URL. A string another
+  row checked on the same page does not count, which matters for shared pages such as
+  an annual report or a constitution. One `yearExpect` string must contain
+  `yearStart`, and one must name the document: a name, an acronym or an instrument
+  number. A year, a year range or a date alone does not name it, because another
+  document from the same period has the same year. The authoring script collects
+  every failure, names each row, and stops.
 
 A row without `yearUrl` or `statusUrl` is held. It is not written to entries or gaps,
 and `held/<country>.json` records which source is missing and what was found. A held
@@ -69,15 +76,35 @@ add it to the row and rerun the authoring script, and the row is published. `mer
 1. `node scripts/siteal/fetch.mjs --snapshot` (once; about 25 seconds, 20 requests).
 2. `node scripts/siteal/fetch.mjs --country <slug>` (about one request per second;
    Mexico's 90 records took 95 to 103 seconds). The slug is the repo `Country` value,
-   for example `dominican-republic`.
+   for example `dominican-republic`. A rerun merges into the existing file: a request
+   that fails keeps the record an earlier run wrote and is listed in `failures` with
+   `keptEarlier: true`. `--retry-failures` fetches only the nids that have no record or
+   are listed in `failures`.
 3. Check every URL you will cite: write a JSON file that maps each URL to the strings
    you expect on the page (the year, the program name, the repeal clause), then run
    `node scripts/siteal/check-urls.mjs --country <slug> <file>`. It records the result
    in `sources/<slug>.json`. Run it in the foreground: a large PDF can take minutes.
+   Rechecking a URL replaces its entry, so send every string any row needs on that URL.
+   Matching ignores case, accents and whitespace, reads º and ° as "o", reads curly
+   quotes as straight ones and reads Unicode dashes as hyphens. A page with no
+   declared charset is read as UTF-8, or as windows-1252 when UTF-8 gives replacement
+   characters. A 200 page that is a bot check (a "Just a moment" or "Access denied"
+   page, a captcha, a tiny page with a challenge script) is logged with
+   `blocked: true`, and the authoring script refuses it. Find another copy of that
+   document.
 4. Triage and enrich: copy `authoring/mexico.mjs` to `authoring/<slug>.mjs`, replace
    the `label` function and the `DUP`, `DROP`, `K` (kept records) and `G` (gaps)
    tables, and run `node research/siteal/authoring/<slug>.mjs`. It writes `triage`,
-   `entries`, `gaps` and `held`.
+   `entries`, `gaps` and `held`. A row with a URL carries its expected strings next
+   to it:
+
+   ```js
+   { nid: 4249, name: 'General Law on Higher Education', yearStart: 2021,
+     yearUrl: 'https://www.diputados.gob.mx/LeyesBiblio/ref/lges.htm',
+     yearExpect: ['Ley General de Educación Superior', '20-04-2021'],
+     statusUrl: 'https://www.diputados.gob.mx/LeyesBiblio/ref/lges.htm',
+     statusExpect: ['20-04-2021'], ... }
+   ```
 5. Merge into a scratch copy and validate it with the schema branch's validator:
 
    ```sh
@@ -89,11 +116,21 @@ add it to the row and rerun the authoring script, and the row is published. `mer
 6. When the schema with `entryType` is on the base branch, run the merge without
    `--target`. It is idempotent: a second run changes nothing.
 
+The tests for these scripts run with `node --test scripts/siteal/test/`.
+
 ### How the merge behaves
 
-- Incoming entries match existing ones by `provenance.siteal`, then by `id`.
-- An existing documented entry is never changed, except that a triage `duplicate`
-  row adds its nid as `provenance.siteal`.
+- `provenance.siteal` is a sorted array of unique nids, because one policy can have
+  more than one SITEAL record (a law and its program record). The validator rejects a
+  nid that two entries share. `scripts/siteal/migrate-provenance.mjs [files]` turns the
+  old single number into an array. It ran on `src/data/policies.json`. Run it on
+  entries or gaps files written before the change, or rerun the authoring script.
+- Incoming entries match existing ones on any shared nid, then by `id`.
+- A triage `duplicate` row appends its nid to the entry it names, whether that entry
+  is existing or incoming, documented or listed. Mexico's nid 2893 joins ENAPI (2578)
+  this way. When the entry it names is held, the summary line counts it instead of
+  printing a warning.
+- An existing documented entry is never changed otherwise.
 - An existing listed entry is kept as is. `--refresh` replaces it with the incoming
   version (its `id` can change if the start year changed).
 - With `--refresh`, the country's pipeline owns its listed entries: a listed entry of
