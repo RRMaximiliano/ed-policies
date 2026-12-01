@@ -32,6 +32,25 @@ const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const capSlug = (s, max = 48) => (s.length <= max ? s : s.slice(0, max + 1).replace(/-[^-]*$/, ''));
 
+// Words that only date a string: months (Spanish, Portuguese, English) and the
+// filler around a date ("13 de febrero de 1959", "ejercicio fiscal 2020").
+const DATE_WORDS = new Set(`enero febrero marzo abril mayo junio julio agosto septiembre setiembre octubre
+  noviembre diciembre janeiro fevereiro marco maio junho julho setembro outubro novembro dezembro january
+  february march april may june july august september october november december de del do da dos das el la
+  los las en em a al y e of in the ano anos year years ejercicio exercicio fiscal`.split(/\s+/));
+
+// True when a string names something (a name, an acronym, an instrument number)
+// rather than only a year, a year range or a date. A page that has the year proves
+// little; another document from the same period has it too.
+export function namesDocument(s) {
+  const rest = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/\b\d{1,4}[/.-]\d{1,2}[/.-]\d{1,4}\b/g, ' ')
+    .replace(/\b(1[89]|20)\d\d\b/g, ' ')
+    .replace(/\b\d{1,2}\b/g, ' ')
+    .replace(/[a-z]+/g, (w) => (DATE_WORDS.has(w) ? ' ' : w));
+  return /[a-z0-9]/.test(rest);
+}
+
 const who = (row) => (row.nid ? `nid ${row.nid} (${row.name})` : row.name);
 
 // The source gate for one row. A row without yearUrl or statusUrl is held (listed in
@@ -39,7 +58,8 @@ const who = (row) => (row.nid ? `nid ${row.nid} (${row.name})` : row.name);
 // name its own proof on that page: yearExpect for yearUrl and statusExpect for
 // statusUrl, each string checked and passed in the log entry for that URL. Another
 // row's string on a shared page (an annual report, a constitution) does not count.
-// One yearExpect string must contain yearStart. Returns { missing, errors }.
+// One yearExpect string must contain yearStart and one must name the document
+// (see namesDocument). Returns { missing, errors }.
 export function gateRow(row, log) {
   const missing = [];
   const errors = [];
@@ -67,6 +87,9 @@ export function gateRow(row, log) {
     if (failed.length) errors.push(`${who(row)}: ${expectField} not found on ${url}: ${failed.map((s) => JSON.stringify(s)).join(', ')}`);
     if (urlField === 'yearUrl' && !expect.some((s) => s.includes(String(row.yearStart)))) {
       errors.push(`${who(row)}: no yearExpect string contains yearStart ${row.yearStart}`);
+    }
+    if (urlField === 'yearUrl' && !expect.some(namesDocument)) {
+      errors.push(`${who(row)}: yearExpect needs a string that names the document (a name, acronym or instrument number), not only a year or date`);
     }
   }
   return { missing, errors };
