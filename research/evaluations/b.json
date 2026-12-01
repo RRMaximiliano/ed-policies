@@ -640,11 +640,13 @@
           "journal": "Journal of Public Economics",
           "url": "https://repositorio.utdt.edu/server/api/core/bitstreams/d67677f3-c0d5-4ca6-a97b-332a5ee0ed20/content",
           "methodology": "difference-in-differences",
-          "keyFinding": "Following the 1992–1994 transfer of federal secondary schools in Argentina, test scores improved on average, with gains concentrated in schools in non-poor municipalities and well-managed provinces.",
+          "keyFinding": "For Argentine secondary schools, the preferred specification estimated gains of 0.52 mathematics points and 0.69 Spanish points per year of exposure, with gains concentrated in non-poor municipalities and well-managed provinces (Table 3).",
           "evidenceQuote": "the effect was positive for schools located in non-poor municipalities and in well-managed provinces",
-          "doi": "10.1016/j.jpubeco.2008.05.004"
+          "doi": "10.1016/j.jpubeco.2008.05.004",
+          "sampleSize": 3350
         }
-      ]
+      ],
+      "note": "Sample size is the number of schools in the preferred specification."
     },
     {
       "id": "argentina-universidades-nacionales-su-regimen-1984",
@@ -722,14 +724,14 @@
           "year": 2018,
           "title": "Information, Market Incentives, and Student Performance: Evidence from a Regression Discontinuity Design in Brazil",
           "journal": "Journal of Human Resources",
-          "url": "https://ideas.repec.org/a/uwp/jhriss/v53y2018i2p414-444.html",
+          "url": "https://www.econstor.eu/bitstream/10419/93270/1/dp7941.pdf",
           "methodology": "regression-discontinuity",
-          "keyFinding": "Around the ENEM school score-disclosure threshold, publication had different effects on subsequent student performance in public and private schools.",
-          "evidenceQuote": "the impact of test score disclosure on student performance differs between public and private schools",
+          "keyFinding": "In metropolitan São Paulo, private schools near the 2005 ENEM publication cutoff that had their scores released scored 0.2 to 0.7 standard deviations higher on the 2007 exam, while the study detected no gain for public schools.",
+          "evidenceQuote": "only increases average test scores in private schools",
           "doi": "10.3368/jhr.53.2.0115-6868R1"
         }
       ],
-      "note": "The study identifies the effect of school score disclosure, a specific use of ENEM."
+      "note": "The linked discussion paper supports the numerical range. The bibliographic citation is for its journal version."
     },
     {
       "id": "brazil-exame-nacional-para-certificacao-de-competencias-2002",
@@ -1256,7 +1258,7 @@
       "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
       "verdict": "FOUND",
       "proposedEvidence": "emerging",
-      "reason": "A state-level difference-in-differences study examines schools converted under the federal initiative.",
+      "reason": "The national and Santa Catarina studies exploit staggered adoption and examine different outcomes.",
       "studies": [
         {
           "authors": [
@@ -1271,6 +1273,21 @@
           "methodology": "difference-in-differences",
           "keyFinding": "In Santa Catarina, conversion to civic-military management was associated with 6.3% lower upper-secondary Ideb, and estimated effects at elementary levels were not statistically significant.",
           "evidenceQuote": "com impacto negativo de 6,3% na comparação com as escolas de características semelhantes"
+        },
+        {
+          "authors": [
+            "Vitória Lissa Mendes Rocha",
+            "Ingrid Machado Mendonça",
+            "Matheus Ferreira dos Reis",
+            "Pedro Luiz Soares"
+          ],
+          "year": 2024,
+          "title": "Avaliação do impacto do Programa Nacional das Escolas Cívico-Militares (Pecim) nos indicadores educacionais",
+          "journal": "Seminário sobre a Economia Mineira, Cedeplar/UFMG",
+          "url": "https://diamantina.cedeplar.ufmg.br/portal/download/diamantina-2024/D20_463.pdf",
+          "methodology": "difference-in-differences",
+          "keyFinding": "Using Brazil’s school census, the working paper reports improved progression indicators for the upper years of elementary school and for secondary school after Pecim implementation.",
+          "evidenceQuote": "Os principais resultados indicaram melhorias nos indicadores educacionais para os anos finais do ensino fundamental e para o ensino médio."
         }
       ]
     },
@@ -1319,6 +1336,355 @@
           "evidenceQuote": "foi constatado o dobro do efeito observado para o Brasil",
           "doi": "10.1590/1806-9479.2023.278422"
         }
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-assistencia-estudantil-2010",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "The evidence includes propensity-score matching on observed student characteristics and a descriptive comparison at different federal universities.",
+      "studies": [
+        {
+          "authors": [
+            "Geórgia Dantas Macedo",
+            "Swamy de Paula Lima Soares"
+          ],
+          "year": 2020,
+          "title": "Avaliação da eficácia do Programa Nacional de Assistência Estudantil para permanência de cotistas na Universidade Federal da Paraíba",
+          "journal": "Avaliação: Revista da Avaliação da Educação Superior (Campinas)",
+          "doi": "10.1590/S1414-4077/S1414-40772020000200011",
+          "url": "https://doi.org/10.1590/S1414-4077/S1414-40772020000200011",
+          "methodology": "descriptive",
+          "sampleSize": 422,
+          "keyFinding": "Among quota-admitted students at the Federal University of Paraíba, 3% of aid recipients versus 21% of nonrecipients had suspended or canceled enrollment.",
+          "evidenceQuote": "apenas 3% (três por cento) dos discentes assistidos pela assistência estudantil estão com matrículas trancadas ou canceladas"
+        },
+        {
+          "authors": [
+            "Gabriel Costeira Machado",
+            "Cristiano Aguiar de Oliveira",
+            "Tiarajú Alves de Freitas"
+          ],
+          "year": 2020,
+          "title": "Avaliação do impacto dos benefícios de assistência estudantil sobre o desempenho acadêmico: o caso da Universidade Federal do Rio Grande",
+          "journal": "Planejamento e Políticas Públicas",
+          "url": "https://ipea.gov.br/ppp/index.php/PPP/article/view/1091",
+          "methodology": "matching",
+          "keyFinding": "Among Federal University of Rio Grande students matched on observable characteristics, PNAES aid recipients had better academic performance.",
+          "evidenceQuote": "Os resultados mostraram um impacto positivo do recebimento dos benefícios sobre o desempenho dos alunos.",
+          "doi": "10.38116/ppp55art2"
+        },
+        {
+          "authors": [
+            "Davi Barcelos de Aquino Moura",
+            "Josué Souza Magalhães",
+            "Ana Carolina Giuberti",
+            "Renato Nunes de Lima Seixas"
+          ],
+          "year": 2025,
+          "title": "Impacto do Programa Nacional de Assistência Estudantil (PNAES) na Permanência e no Desempenho Acadêmico dos Estudantes da UFES",
+          "journal": "Encontro Nacional de Economia, ANPEC",
+          "url": "https://www.anpec.org.br/sul/2025/submissao/files_I/i2-c41c0eacd3b86762207177a1acef7ced.pdf",
+          "methodology": "matching",
+          "sampleSize": 4554,
+          "keyFinding": "Among Federal University of Espírito Santo students, matching estimates put dropout probability about 5.3 percentage points lower and graduation probability 8.3 points higher for recipients of the local PNAES cash aid.",
+          "evidenceQuote": "aproximadamente 5,3 pontos percentuais, em média, na probabilidade de evasão dos estudantes"
+        }
+      ],
+      "note": "For the UFES study, sample size refers to students in the long-run analysis before matching."
+    },
+    {
+      "id": "brazil-programa-nacional-de-fomento-a-equidade-na-2025",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Programa Nacional de Fomento à Equidade na Formação de Professores da Educação Básica\" Parfor Equidade (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Fomento à Equidade na Formação de Professores da Educação Básica\" OR \"National Program to Promote Equity in Basic Education Teacher Training\") 2025 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-inclusao-de-jovens-2005",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Programa Nacional de Inclusão de Jovens\" ProJovem Projovem original 2005 (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (ProJovem, 2005)\") ProJovem (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"Programa Nacional de Inclusão de Jovens\" OR \"ProJovem\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (ProJovem, 2005)\") ProJovem (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (ProJovem, 2005)\") ProJovem (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Projovem 2005 original avaliação impacto emprego escolaridade comparação controle Brasil 2005 2007"
+      ],
+      "note": "The original 2005 program’s monitoring reports give participant completion rates. They do not estimate a change relative to what participants would have achieved otherwise."
+    },
+    {
+      "id": "brazil-programa-nacional-de-inclusao-de-jovens-2008",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Programa Nacional de Inclusão de Jovens\" Projovem Projovem Urbano 2008 (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (Projovem, 2008)\") Projovem (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"Programa Nacional de Inclusão de Jovens\" OR \"Projovem\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (Projovem, 2008)\") Projovem (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Inclusão de Jovens\" OR \"National Youth Inclusion Program (Projovem, 2008)\") Projovem (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Projovem Urbano avaliação impacto emprego renda escolaridade 2008 2012 estudo controle Brasil diferenças em diferenças"
+      ],
+      "note": "The national dropout study models predictors among ProJovem Urbano participants, with no group unexposed to the program or estimate of learning gains from enrollment."
+    },
+    {
+      "id": "brazil-programa-nacional-de-integracao-da-educacao-2005",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"PROEJA\" PROEJA (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"PROEJA\" OR \"PROEJA\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"PROEJA\" OR \"National Program for Integrating Vocational Education with Basic Education for Youth and Adults\") PROEJA (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: PROEJA impacto egressos emprego renda concluintes institutos federais estudo outcomes"
+      ]
+    },
+    {
+      "id": "brazil-programa-nacional-de-renda-minima-vinculada-a-2001",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Bolsa Escola\" Bolsa Escola federal (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Bolsa Escola\" OR \"Bolsa Escola (National Minimum Income Program Linked to Education)\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil \"Bolsa Escola\" (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Bolsa Escola\" OR \"Bolsa Escola (National Minimum Income Program Linked to Education)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Bolsa Escola\" OR \"Bolsa Escola (National Minimum Income Program Linked to Education)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: \"Bolsa Escola\" federal Brazil 2001 education attendance causality Bourguignon Ferreira Leite Glewwe Kassouf Cardoso Souza"
+      ],
+      "note": "The 3ie study uses an ex ante microsimulation. Other leads pool the 2001 federal transfer with Bolsa Família or examine local predecessor programs using pre-2001 data."
+    },
+    {
+      "id": "brazil-programa-nacional-de-tecnologia-educacional-1997",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Programa Nacional de Tecnologia Educacional\" ProInfo (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Tecnologia Educacional\" OR \"National Educational Technology Program\") ProInfo (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"Programa Nacional de Tecnologia Educacional\" OR \"ProInfo\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Tecnologia Educacional\" OR \"National Educational Technology Program\") ProInfo (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Programa Nacional de Tecnologia Educacional\" OR \"National Educational Technology Program\") ProInfo (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: ProInfo impact Brazil \"Programa Nacional de Tecnologia Educacional\" avaliação impacto desempenho escolas equipamentos"
+      ],
+      "note": "Studies of Broadband in Schools and other digital inclusion initiatives estimate effects of separate programs. ProInfo reports focused on implementing computer labs."
+    },
+    {
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "One observational article compares national textbook spending and the trend in Ideb.",
+      "studies": [
+        {
+          "authors": [
+            "Douglas Fraga Silveira",
+            "Diogo Onofre Gomes de Souza",
+            "Maria do Rocio Fontoura Teixeira"
+          ],
+          "year": 2025,
+          "title": "Investimento em livro didático versus desempenho no índice de desenvolvimento da Educação Básica",
+          "journal": "Revista Brasileira de Pós-Graduação",
+          "url": "https://rbpg.capes.gov.br/rbpg/article/view/2384",
+          "methodology": "descriptive",
+          "keyFinding": "The national series for 2005–2021 showed no clear relationship between spending on PNLD textbooks and student performance measured by Ideb.",
+          "evidenceQuote": "os resultados não apontam evidências de relação entre o desempenho dos alunos e o investimento em livro didático",
+          "doi": "10.21713/rbpg.v20i41.2384"
+        }
+      ]
+    },
+    {
+      "id": "brazil-rede-certifica-2024",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Rede Certifica\" 902/2024 (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) \"Rede Certifica\" 902/2024 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "brazil-rede-federal-de-educacao-profissional-cientifica-2008",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "One quasi-experimental study combines matching and difference-in-differences to study the early effects of new federal institutes.",
+      "studies": [
+        {
+          "authors": [
+            "Dinorá Baldo de Faveri",
+            "Francis Carlo Petterini",
+            "Marcelo Ponte Barbosa"
+          ],
+          "year": 2018,
+          "title": "Uma avaliação do impacto da política de expansão dos institutos federais nas economias dos municípios brasileiros",
+          "journal": "Planejamento e Políticas Públicas",
+          "url": "https://ipea.gov.br/ppp/index.php/PPP/article/download/742/464/3862",
+          "methodology": "difference-in-differences",
+          "sampleSize": 297,
+          "keyFinding": "The study estimated that small Brazilian municipalities receiving new federal institute campuses had an approximately 28% larger increase in GDP per capita over the decade (Table 2).",
+          "evidenceQuote": "um impacto da ordem de 28% de aumento no PIB per capita"
+        }
+      ],
+      "note": "The study evaluates campus openings during a rollout that started before the 2008 law. It does not isolate the legal reorganization."
+    },
+    {
+      "id": "brazil-reforma-do-ensino-medio-lei-13-415-2017-2017",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Reforma do Ensino Médio (Lei 13.415/2017)\" Novo Ensino Médio EMTI (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Reforma do Ensino Médio (Lei 13.415/2017)\" OR \"Secondary Education Reform Law (2017)\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil \"Reforma do Ensino Médio (Lei 13.415/2017)\" (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Reforma do Ensino Médio (Lei 13.415/2017)\" OR \"Secondary Education Reform Law (2017)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Reforma do Ensino Médio (Lei 13.415/2017)\" OR \"Secondary Education Reform Law (2017)\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Brazil Lei 13415 2017 EMTI federal high school reform \"impacto\" full time 2017 ensino médio Borba"
+      ],
+      "note": "Studies of individual state full-time models, or documentary reviews of the 2017 law, did not estimate outcome changes attributable to this federal reform."
+    },
+    {
+      "id": "brazil-reforma-do-ensino-medio-lei-14-945-2024-2024",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Reforma do Ensino Médio (Lei 14.945/2024)\" Novo Ensino Médio 2024 14.945/2024 (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Reforma do Ensino Médio (Lei 14.945/2024)\" OR \"Secondary Education Reform Law (2024)\") 14.945/2024 (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto)  (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br OR site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve OR site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "brazil-sistema-de-avaliacao-da-educacao-basica-1990",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Sistema de Avaliação da Educação Básica\" Saeb Saeb Prova Brasil Anresc (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Sistema de Avaliação da Educação Básica\" OR \"Basic Education Assessment System\") Saeb (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"Sistema de Avaliação da Educação Básica\" OR \"Saeb\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Sistema de Avaliação da Educação Básica\" OR \"Basic Education Assessment System\") Saeb (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Sistema de Avaliação da Educação Básica\" OR \"Basic Education Assessment System\") Saeb (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: Brazil Prova Brasil impacts student learning introduction school accountability regression discontinuity Saeb divulgação resultados thresholds"
+      ],
+      "note": "Many studies use Saeb scores to measure other interventions. The search did not locate an evaluation of introducing Saeb itself."
+    },
+    {
+      "id": "brazil-sistema-de-selecao-unificada-2010",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "One peer-reviewed study identifies changes in who enrolls as institutions adopt Sisu at different times.",
+      "studies": [
+        {
+          "authors": [
+            "Cecilia Machado",
+            "Christiane Szerman"
+          ],
+          "year": 2021,
+          "title": "Centralized college admissions and student composition",
+          "journal": "Economics of Education Review",
+          "url": "https://chriszerman.github.io/cszerman/SISU_Machado_Szerman.pdf",
+          "methodology": "difference-in-differences",
+          "sampleSize": 62491,
+          "keyFinding": "Programs adopting Sisu saw a 1.2-percentage-point decline in the share of women and a 2.9-percentage-point rise in the share of entrants from out of state.",
+          "evidenceQuote": "institutions under the centralized assignment attract students from other locations and with higher test scores",
+          "doi": "10.1016/j.econedurev.2021.102184"
+        }
+      ],
+      "note": "Sample size counts program-year cells in the analytic data. The migration model has fewer cells because of missing observations."
+    },
+    {
+      "id": "brazil-sistema-nacional-de-avaliacao-da-educacao-2004",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Brasil \"Sistema Nacional de Avaliação da Educação Superior\" SINAES ENADE (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados)",
+        "Web index: (Brazil OR Brasil) (\"Sistema Nacional de Avaliação da Educação Superior\" OR \"National Higher Education Evaluation System\") SINAES (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Brasil (\"Sistema Nacional de Avaliação da Educação Superior\" OR \"SINAES\") (\"avaliação de impacto\" OR efeito OR impacto OR desempenho OR resultados) (site:ipea.gov.br OR site:gov.br OR site:scielo.br OR site:repositorio.ipea.gov.br)",
+        "Web index: (Brazil OR Brasil) (\"Sistema Nacional de Avaliação da Educação Superior\" OR \"National Higher Education Evaluation System\") SINAES (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: (Brazil OR Brasil) (\"Sistema Nacional de Avaliação da Educação Superior\" OR \"National Higher Education Evaluation System\") SINAES (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: SINAES ENADE impact on institutions Brazil \"efeito\" avaliação higher education quality programs regression"
+      ],
+      "note": "Studies using ENADE scores as outcomes, or describing changes in the regulatory system, did not estimate the effects of SINAES."
+    },
+    {
+      "id": "brazil-sistema-universidade-aberta-do-brasil-2006",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "Two observational comparisons examine gains in local teacher qualifications and differences in test performance by course modality.",
+      "studies": [
+        {
+          "authors": [
+            "Felipe César Marques",
+            "Marina Silva da Cunha"
+          ],
+          "year": 2024,
+          "title": "The effectiveness of distance higher education in Brazil: the case of licentiate degree courses",
+          "journal": "Economia Aplicada",
+          "url": "https://revistas.usp.br/ecoa/en/article/view/178161",
+          "methodology": "matching",
+          "keyFinding": "For Brazilian teaching-degree students in the 2017 ENADE, the study found that estimated performance effects for distance education, including Universidade Aberta do Brasil courses, ranged from null to negative across fields.",
+          "evidenceQuote": "The results of the research vary, essentially, between null and negative impacts for distance education",
+          "doi": "10.11606/1980-5330/ea178161"
+        },
+        {
+          "authors": [
+            "Dayane da Silva Rodrigues de Souza",
+            "Luciano Menezes Bezerra Sampaio",
+            "Raquel Menezes Bezerra Sampaio"
+          ],
+          "year": 2025,
+          "title": "Efeitos da Universidade Aberta do Brasil na educação superior de professores da rede pública brasileira",
+          "journal": "Encontro Nacional de Economia, ANPEC",
+          "url": "https://www.anpec.org.br/encontro/2025/submissao/files_I/i13-c5df4c4096af0fea582a8c333e176167.pdf",
+          "methodology": "difference-in-differences",
+          "keyFinding": "Municipalities adopting the Universidade Aberta do Brasil increased the share of public school teachers with degrees relative to comparable municipalities, particularly for teaching degrees.",
+          "evidenceQuote": "The effects were more pronounced for teaching degree formation"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-aristas-evaluacion-nacional-de-logros-educativos-2017",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Aristas, Evaluación Nacional de Logros Educativos\" INEEd (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Aristas, Evaluación Nacional de Logros Educativos\" OR \"Aristas National Assessment of Learning\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"Aristas, Evaluación Nacional de Logros Educativos\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"Aristas, Evaluación Nacional de Logros Educativos\" OR \"Aristas National Assessment of Learning\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"Aristas, Evaluación Nacional de Logros Educativos\" OR \"Aristas National Assessment of Learning\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)",
+        "Web index: \"Aristas\" impact evaluation assessment result feedback INEEd test Aristas Uruguay intervention effect schools"
+      ],
+      "note": "Aristas reports measure performance and context. The search did not locate an outcome study of exposure to the national assessment."
+    },
+    {
+      "id": "uruguay-asignaciones-familiares-plan-de-equidad-2007",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "The report exploits the AFAM-PE eligibility threshold to estimate effects on school attendance and other household outcomes.",
+      "studies": [
+        {
+          "authors": [
+            "Marcelo Bérgolo",
+            "Andrés Dean",
+            "Ivone Perazzo",
+            "Andrea Vigorito"
+          ],
+          "year": 2016,
+          "title": "Evaluación cuantitativa del impacto de Asignaciones Familiares-Plan de Equidad",
+          "journal": "Instituto de Economía, Universidad de la República",
+          "url": "https://socialprotection.org/sites/default/files/publications_files/vigorito-et-al-informe-evaluacion-afam--2016.pdf",
+          "methodology": "regression-discontinuity",
+          "sampleSize": 3431,
+          "keyFinding": "The report detected no overall effect on attendance or grade delay for children aged 6 to 17, and reported about 2% higher attendance for adolescents aged 13 to 17 in linked administrative records.",
+          "evidenceQuote": "Los resultados indican un efecto positivo en la asistencia escolar del 2%."
+        }
+      ],
+      "note": "Sample size is the number of responding households in the follow-up survey. Administrative-record analyses use different samples."
+    },
+    {
+      "id": "uruguay-beca-carlos-quijano-2006",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Beca Carlos Quijano\" BCQ (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Beca Carlos Quijano\" OR \"Carlos Quijano Scholarship\") BCQ (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay (\"Beca Carlos Quijano\" OR \"BCQ\") (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"Beca Carlos Quijano\" OR \"Carlos Quijano Scholarship\") BCQ (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"Beca Carlos Quijano\" OR \"Carlos Quijano Scholarship\") BCQ (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
+      ]
+    },
+    {
+      "id": "uruguay-beca-docente-acreditado-2022",
+      "verdict": "NONE_FOUND",
+      "searched": [
+        "Web index: Uruguay \"Beca Docente Acreditado\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal)",
+        "Web index: Uruguay (\"Beca Docente Acreditado\" OR \"Docente Acreditado Scholarship\") (\"impact evaluation\" OR effect OR \"difference in differences\" OR \"regression discontinuity\" OR outcomes)",
+        "Web index: Uruguay \"Beca Docente Acreditado\" (\"evaluación de impacto\" OR efecto OR impacto OR resultados OR impacto causal) (site:ineed.edu.uy OR site:anep.edu.uy OR site:gub.uy OR site:colibri.udelar.edu.uy OR site:scielo.edu.uy)",
+        "Web index: Uruguay (\"Beca Docente Acreditado\" OR \"Docente Acreditado Scholarship\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:scholar.google.com OR site:ideas.repec.org OR site:nber.org OR site:scielo.org OR site:scielo.br OR site:scielo.org.ar OR site:scielo.edu.uy OR site:scielo.org.ve)",
+        "Web index: Uruguay (\"Beca Docente Acreditado\" OR \"Docente Acreditado Scholarship\") (impact OR effect OR evaluation OR avaliação OR evaluación OR impacto) (site:developmentevidence.3ieimpact.org OR site:3ieimpact.org OR site:povertyactionlab.org OR site:publications.iadb.org OR site:openknowledge.worldbank.org OR site:documents.worldbank.org)"
       ]
     }
   ]
