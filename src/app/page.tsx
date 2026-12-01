@@ -52,8 +52,6 @@ function PolicyBrowser() {
   const { policies, totalCount, stats } = usePolicies(allPolicies, filters);
   const filterOptions = useFilterOptions(allPolicies);
 
-  useUrlSync({ sort, setSort, sortTouched, setSortTouched });
-
   const effectiveSort: PolicySortState = useMemo(() => {
     if (sortTouched) {
       return sort;
@@ -117,6 +115,17 @@ function PolicyBrowser() {
 
   return (
     <>
+      {/* useSearchParams has no value at build time, so only this null child
+          waits for the browser; the hero, filters and first rows prerender. */}
+      <Suspense fallback={null}>
+        <UrlSync
+          sort={sort}
+          setSort={setSort}
+          sortTouched={sortTouched}
+          setSortTouched={setSortTouched}
+        />
+      </Suspense>
+
       <Hero
         totalPolicies={totalCount}
         countryCounts={filterOptions.countryCounts}
@@ -208,6 +217,11 @@ function PolicyBrowser() {
       />
     </>
   );
+}
+
+function UrlSync(props: Parameters<typeof useUrlSync>[0]) {
+  useUrlSync(props);
+  return null;
 }
 
 function NoResults({ onClearFilters }: { onClearFilters: () => void }) {
@@ -337,9 +351,5 @@ function compareBySortKey(a: Policy, b: Policy, key: PolicySortState['key']) {
 }
 
 export default function Home() {
-  return (
-    <Suspense fallback={<div className="meta shell-wide py-24 text-muted-foreground">Loading</div>}>
-      <PolicyBrowser />
-    </Suspense>
-  );
+  return <PolicyBrowser />;
 }
