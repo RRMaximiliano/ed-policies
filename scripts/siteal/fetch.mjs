@@ -6,12 +6,15 @@
 //     plus a map from SITEAL country ids to country slugs (read from one detail
 //     page per country, because the API has no country endpoint).
 //
-//   node scripts/siteal/fetch.mjs --country mexico
+//   node scripts/siteal/fetch.mjs --country mexico [--retry-failures]
 //     Reads the snapshot, fetches the detail page of every record of that
 //     country with base_type 1 (program), 2 (law or decree) or 27 (strategy or
-//     plan), and writes research/siteal/details/<country>.json sorted by nid.
+//     plan), and merges the results into research/siteal/details/<country>.json,
+//     sorted by nid. A failed request keeps the record an earlier run wrote.
+//     --retry-failures fetches only the nids with no record or listed in
+//     `failures`.
 //
-// Requests are sequential with a short delay and one retry. Reruns overwrite.
+// Requests are sequential with a short delay and one retry.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -161,8 +164,13 @@ async function snapshot() {
   console.log(`wrote ${path.relative(ROOT, file)}: ${nodes.length} records, ${Object.keys(countries).length} countries`);
 }
 
-async function details(country) {
-  const raw = JSON.parse(await readFile(path.join(OUT, 'raw/accion.json'), 'utf8'));
+// Merges into an existing details file: a nid that fetches replaces its record, a
+// nid that fails keeps its earlier record and is listed in `failures` with
+// `keptEarlier: true`, so a flaky rerun never loses good records. With
+// retryFailures, only nids that have no record or are listed in `failures` are
+// fetched. Records of nids that left the snapshot's target list are dropped.
+export async function details(country, { retryFailures = false, getPage = get, outDir = OUT, delayMs = DELAY_MS } = {}) {
+  const raw = JSON.parse(await readFile(path.join(outDir, 'raw/accion.json'), 'utf8'));
   const entry = Object.entries(raw.countries).find(([, c]) => c.repo === country || c.siteal === country);
   if (!entry) throw new Error(`unknown country "${country}"; run --snapshot first`);
   const countryId = Number(entry[0]);
@@ -171,16 +179,23 @@ async function details(country) {
     .filter((n) => n.country === countryId && KEEP_BASE_TYPES.includes(n.base_type))
     .sort((a, b) => a.nid - b.nid);
 
-  const records = [];
+  const file = path.join(outDir, `details/${country}.json`);
+  const existing = JSON.parse(await readFile(file, 'utf8').catch(() => 'null'));
+  if (retryFailures && !existing) throw new Error(`--retry-failures needs an existing ${path.relative(ROOT, file)}`);
+  const byNid = new Map((existing?.records ?? []).map((r) => [r.nid, r]));
+  const failedBefore = new Set((existing?.failures ?? []).map((f) => f.nid));
+  const toFetch = retryFailures ? targets.filter((n) => !byNid.has(n.nid) || failedBefore.has(n.nid)) : targets;
+
   const failures = [];
   const started = Date.now();
-  for (const n of targets) {
-    await sleep(DELAY_MS);
+  for (const n of toFetch) {
+    await sleep(delayMs);
     try {
-      const parsed = parseDetail(await get(n.url));
-      records.push({
+      const parsed = parseDetail(await getPage(n.url));
+      byNid.set(n.nid, {
         nid: n.nid,
         url: n.url,
+        fetchedAt: today(),
         baseType: n.base_type,
         active: n.active,
         apiYearPublication: n.year_publication ?? null,
@@ -190,13 +205,16 @@ async function details(country) {
       });
       process.stdout.write('.');
     } catch (err) {
-      failures.push({ nid: n.nid, url: n.url, error: err.message });
+      failures.push({ nid: n.nid, url: n.url, error: err.message, ...(byNid.has(n.nid) ? { keptEarlier: true } : {}) });
       process.stdout.write('x');
     }
   }
   process.stdout.write('\n');
 
-  const file = path.join(OUT, `details/${country}.json`);
+  const targetNids = new Set(targets.map((n) => n.nid));
+  const dropped = [...byNid.keys()].filter((nid) => !targetNids.has(nid));
+  const records = targets.map((n) => byNid.get(n.nid)).filter(Boolean);
+
   await writeJson(file, {
     country,
     sitealCountryId: countryId,
@@ -208,8 +226,10 @@ async function details(country) {
     records,
   });
   const secs = ((Date.now() - started) / 1000).toFixed(0);
+  const kept = failures.filter((f) => f.keptEarlier).length;
   console.log(
-    `wrote ${path.relative(ROOT, file)}: ${records.length} records, ${failures.length} failures, ${targets.length} requests, ${secs}s`,
+    `wrote ${path.relative(ROOT, file)}: ${records.length} records, ${toFetch.length} requests, ` +
+      `${failures.length} failures (${kept} kept an earlier record), ${dropped.length} dropped (not in snapshot), ${secs}s`,
   );
   if (failures.length) process.exitCode = 1;
 }
@@ -217,12 +237,12 @@ async function details(country) {
 async function main(args) {
   const ci = args.indexOf('--country');
   if (!args.includes('--snapshot') && ci < 0) {
-    console.error('usage: fetch.mjs --snapshot | --country <slug>');
+    console.error('usage: fetch.mjs --snapshot | --country <slug> [--retry-failures]');
     process.exitCode = 2;
     return;
   }
   if (args.includes('--snapshot')) await snapshot();
-  if (ci >= 0) await details(args[ci + 1]);
+  if (ci >= 0) await details(args[ci + 1], { retryFailures: args.includes('--retry-failures') });
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) await main(process.argv.slice(2));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main(process.argv.slice(2));

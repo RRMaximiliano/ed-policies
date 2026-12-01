@@ -52,7 +52,7 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   function sitealSource(nid) {
     const r = byNid.get(nid);
     if (!r) throw new Error(`no SITEAL detail for ${nid}`);
-    return { url: r.url, label: 'SITEAL (IIEP-UNESCO)', accessed: details.fetchedAt };
+    return { url: r.url, label: 'SITEAL (IIEP-UNESCO)', accessed: r.fetchedAt ?? details.fetchedAt };
   }
 
   // A row is held when it lacks either URL; a URL that is present must pass.
