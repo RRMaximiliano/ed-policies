@@ -1,0 +1,79 @@
+{
+  "commit": "913231ad",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01T20:30:00Z",
+  "results": [
+    {
+      "id": "chile-beca-de-apoyo-a-la-retencion-escolar-2000",
+      "verdict": "OK",
+      "current": "Pays a renewable grant to existing secondary school recipients at risk of dropping out to help them stay in school.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": null,
+          "correct": "Decreto 312 de 2022 (Mineduc)",
+          "evidenceUrl": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/513%20-%20Beca%20de%20Apoyo%20a%20la%20Retenci%C3%B3n%20Escolar%20%28Programa%20de%20Educaci%C3%B3n%20Media%29.html",
+          "note": "BIPS 2025 monitoring sheet: 'CREADO_LEY_O_DECRETO Si LEY_O_DECRETO Decreto N° 312 del 2022 del Ministerio de Educación'. It is the governing instrument; the program dates from 2000."
+        }
+      ],
+      "note": "BIPS 2025: restricted to renewing recipients because no places were open for new cohorts. See recordProblems for the governing decree."
+    },
+    {
+      "id": "chile-conectividad-para-la-educacion-2030-2020",
+      "verdict": "OK",
+      "current": "Provides free internet service to publicly funded schools through contracts with telecommunications providers.",
+      "note": "SUBTEL Resolución 02 de 2020 approved the first competition; Centro de Innovación says the initiative runs to 2029."
+    },
+    {
+      "id": "chile-decreto-97-que-reglamenta-el-programa-de-becas-2013",
+      "verdict": "OK",
+      "current": "Regulates the state higher education scholarships that pay all or part of tuition, and sets each scholarship's target students and requirements.",
+      "note": "BCN consolidated text updated September 2025."
+    },
+    {
+      "id": "chile-estrategia-nacional-de-formacion-tecnico-2020",
+      "verdict": "OK",
+      "current": "Set three axes for technical and vocational training: student and worker pathways, the workplace as a learning space, and stronger system capacities.",
+      "note": "Three axes confirmed. yearEnd 2026 is right: Mineduc presented the update on 29 January 2026 (https://www.mineduc.cl/?p=42532), although the document is dated December 2025."
+    },
+    {
+      "id": "chile-fondo-de-apoyo-a-la-educacion-publica-2015",
+      "verdict": "OK",
+      "current": "Transfers funds to municipal and local public school providers under performance agreements to cover deficits and improve public school management.",
+      "note": "DIPRES 2024 evaluation: transfers under agreements with public providers to reduce financial gaps; 2027 budget bill line."
+    },
+    {
+      "id": "chile-modalidad-educativa-conozca-a-su-hijo-1993",
+      "verdict": "OK",
+      "current": "Runs weekly parent groups, led by a trained monitor, where mothers and fathers share experiences on raising and educating their young children.",
+      "note": "DIPRES evaluation: weekly two-hour group sessions led by trained community monitors."
+    },
+    {
+      "id": "chile-plan-nacional-de-escritura-2020",
+      "verdict": "OK",
+      "current": "Promotes frequent writing practice and motivation to write among students in the school system.",
+      "note": "Matches SITEAL's description of the plan document ('fomentar la motivación y la práctica frecuente de la escritura'); BIPS 2023 adds materials and training for subsidized schools."
+    },
+    {
+      "id": "chile-plan-nacional-docente-2024",
+      "verdict": "OK",
+      "current": "Sets short, medium and long term initiatives to improve the training, working conditions and professional development of educators, teachers and principals.",
+      "note": "SITEAL and the plan: short, medium and long term initiatives for educators, teachers and principals."
+    },
+    {
+      "id": "chile-programa-enlaces-1992",
+      "verdict": "OK",
+      "current": "Brought computers, internet access and teacher training in digital tools to public and subsidized schools.",
+      "note": "DIPRES: regional expansion from 1992; Centro de Innovación created in 2018 on Enlaces' base."
+    },
+    {
+      "id": "chile-proyecto-biblioteca-migrante-2018",
+      "verdict": "OVERSTATES",
+      "current": "Sends school libraries a book collection on migration and guides for literary conversations between national and foreign students.",
+      "proposedSummary": "Gives schools with many migrant students in selected communes a book collection on migration and runs literary conversations between national and foreign students for two years.",
+      "evidenceUrl": "https://www.cultura.gob.cl/wp-content/uploads/2025/12/memoria-plan-de-lectura_cm_marzo26-1.pdf",
+      "evidenceQuote": "se ejecuta por dos años consecutivos en establecimientos escolares que cuentan con alta matrícula de estudiantes migrantes",
+      "note": "'Sends school libraries' implies all schools; the program targets schools with high migrant enrollment in communes each region selects."
+    }
+  ]
+}
