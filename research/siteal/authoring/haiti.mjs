@@ -215,7 +215,7 @@ export const G = [
   { name: 'Promoting a More Equitable, Sustainable and Safer Education Project', nameLocal: 'Projet Promouvoir une éducation plus équitable, durable et sûre', acronym: 'PROMESSE', yearStart: 2021, active: true,
     instrument: { type: 'program', reference: 'World Bank project P174707, restructured with additional financing in 2022' },
     types: ['access', 'infrastructure', 'governance'], pops: ['primary', 'low-income'],
-    summary: 'Supports ministry planning and learning assessment, tuition waivers in eligible schools, and safer school infrastructure.',
+    summary: 'Supports ministry planning and learning assessment, grants and subsidies to targeted public and non-public primary schools, and safer school infrastructure.',
     yearUrl: `${WB}099305110202231216/pdf/P17470700963c80c90abbb0b5e04121a2a5.pdf`, yearExpect: ['P174707', '25-Jun-2021'],
     statusUrl: 'https://financesone.worldbank.org/countries/Haiti', statusExpect: ['Promoting a more Equitable, Sustainable and Safer Education', 'Jun 02, 2026'],
     urls: [`${WB}099020225162033690/pdf/P174707-7237341f-7391-4caf-9f06-cc53ec38ccfc.pdf`,
