@@ -1,0 +1,874 @@
+{
+  "base": "ef6f9f42",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "argentina-auh",
+      "entry": {
+        "id": "argentina-auh",
+        "entryType": "documented",
+        "name": "Asignación Universal por Hijo",
+        "acronym": "AUH",
+        "country": "argentina",
+        "yearStart": 2009,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Argentina's universal child allowance providing monthly payments to informal workers' families conditional on school attendance and health requirements.",
+        "summaryLong": "The Asignación Universal por Hijo (Universal Child Allowance) extends Argentina's family allowance system to children of unemployed workers, informal workers, and domestic workers. The program provides monthly payments per child (up to 5 children) conditional on school attendance and vaccination compliance. It covers approximately 4 million children and represents one of the largest social protection programs in Argentina.",
+        "objectives": [
+          "Extend social protection to informal sector workers",
+          "Reduce child poverty and inequality",
+          "Increase school attendance and retention",
+          "Ensure access to health care"
+        ],
+        "mechanisms": "Monthly cash transfer per child (up to 5) to families in informal employment or unemployed. 80% paid monthly, 20% upon proof of school attendance and health compliance. Benefits indexed to inflation.",
+        "coverage": "Approximately 4 million children",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two difference-in-differences evaluation studies find education gains concentrated among adolescents. Secondary attendance among eligible 15 to 17 year olds rose by 3.9 percentage points, led by boys. Intra-year dropout fell among eligible adolescent girls, and primary completion rose for some over-age groups. No effects appear for children aged 6 to 11.",
+        "keyOutcomes": [
+          {
+            "metric": "Secondary school attendance, ages 15 to 17",
+            "effect": "+3.9 percentage points among eligible children, led by boys",
+            "source": "Edo, Marchionni and Garganta 2017"
+          },
+          {
+            "metric": "Intra-year dropout",
+            "effect": "Fell for eligible girls aged 12 to 17; no effect for boys or children aged 6 to 11",
+            "source": "Edo and Marchionni 2019"
+          },
+          {
+            "metric": "Primary school completion",
+            "effect": "Rose for some over-age eligible groups",
+            "source": "Edo and Marchionni 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Edo, María & Marchionni, Mariana",
+            "year": 2019,
+            "title": "The impact of a conditional cash transfer programme on education outcomes beyond school attendance in Argentina",
+            "methodology": "difference-in-differences",
+            "journal": "Journal of Development Effectiveness",
+            "doi": "10.1080/19439342.2019.1666898",
+            "keyFinding": "AUH lowered intra-year dropout and raised primary school completion among eligible children, with effects that differ by age and gender. In the working paper version, dropout fell by almost 4 percentage points for eligible girls aged 12 to 14 and 7 points for girls aged 15 to 17, primary completion rose by 1.4 to 3 points for some over-age groups, and there were no effects for children aged 6 to 11."
+          },
+          {
+            "authors": "Edo, María, Marchionni, Mariana & Garganta, Santiago",
+            "year": 2017,
+            "title": "Compulsory education laws or incentives from CCT programs? Explaining the rise in secondary school attendance rate in Argentina",
+            "methodology": "difference-in-differences",
+            "journal": "Education Policy Analysis Archives",
+            "doi": "10.14507/epaa.25.2596",
+            "keyFinding": "AUH accounts for a 3.9 percentage point increase in the probability of attending secondary school among eligible children aged 15 to 17. The effect is led by boys and is larger in bigger families with less educated household heads."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Poder Ejecutivo Nacional",
+            "year": 2009,
+            "title": "Decreto 1602/2009. Subsistema no contributivo de Asignación Universal por Hijo para Protección Social",
+            "source": "Boletín Oficial de la República Argentina",
+            "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-1602-2009-159466"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            10
+          ]
+        }
+      },
+      "applied": [
+        "Evaluation study: corrected title, journal and DOI to the 2019 Journal of Development Effectiveness article (Crossref and OpenAlex); rewrote keyFinding from the article abstract and CEDLAS working paper 225 (dropout and primary completion, not a pooled 1.3-point attendance gain).",
+        "Added Edo, Marchionni and Garganta 2017 (EPAA, opened on OpenAlex), which the audit named as the source of the attendance result; it evaluates AUH by difference-in-differences.",
+        "keyOutcomes: replaced the 1.3-point attendance claim; dropped the Bustos and Villafañe enrollment outcome (that study covers income and labor) and the Gasparini and Cruces poverty outcome (not a cited evaluation study).",
+        "impactSummary rewritten to the two remaining evaluation studies.",
+        "evidenceQuality moderate -> emerging: two difference-in-differences evaluation studies by the same team.",
+        "keyReferences: replaced the ANSES 'Informe de Gestión' (title not locatable) with Decreto 1602/2009, opened on argentina.gob.ar."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences.0",
+          "why": "Audit proposed the ANSES 2021 statistics report PDF; anses.gob.ar returned 403 to every fetch, so I could not open it. Used the creating decree instead."
+        }
+      ]
+    },
+    {
+      "id": "argentina-conectar-igualdad",
+      "entry": {
+        "id": "argentina-conectar-igualdad",
+        "entryType": "documented",
+        "name": "Conectar Igualdad",
+        "country": "argentina",
+        "yearStart": 2010,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Argentina's one-laptop-per-child program distributing over 5 million netbooks to secondary students and teachers in public schools.",
+        "summaryLong": "Conectar Igualdad was Argentina's large-scale digital inclusion program that distributed netbooks to all students and teachers in public secondary schools, special education schools, and teacher training institutes. Created by Decree 459/2010, the program distributed over 5 million devices by 2015. The program also included teacher training, digital content development, and infrastructure improvements for connectivity. In 2018 Decree 386/2018 created Plan Aprender Conectados and changed the program's purpose to equipping schools for that plan, which ended the one-to-one netbook model. Decree 11/2022 repealed the founding decrees and created a new program under the same name.",
+        "objectives": [
+          "Reduce the digital divide between public and private school students",
+          "Integrate technology into teaching and learning",
+          "Improve educational quality through digital tools",
+          "Develop 21st century skills"
+        ],
+        "mechanisms": "Distribution of netbooks to all secondary students and teachers in public schools. Teacher training in technology integration. Development of digital educational content. Investment in school connectivity infrastructure.",
+        "coverage": "Over 5 million netbooks distributed (2010-2015)",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One evaluation study, a propensity score matching analysis of PISA 2012 data, finds that 15-year-olds who received a Conectar Igualdad computer had statistically significantly higher average achievement than matched nonparticipants. The comparison rests on observed characteristics, so unmeasured differences between the groups may explain part of the gap. A UNICEF review of device programs describes uneven integration of the netbooks into classroom teaching.",
+        "keyOutcomes": [
+          {
+            "metric": "Academic achievement (PISA 2012)",
+            "effect": "Higher average scores for recipients than for matched nonparticipants",
+            "source": "Alderete and Formichella 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Alderete, María Verónica & Formichella, María Marta",
+            "year": 2016,
+            "title": "Efecto de las TIC en el rendimiento educativo: el Programa Conectar Igualdad en la Argentina",
+            "methodology": "propensity-score",
+            "journal": "Revista de la CEPAL",
+            "doi": "10.18356/c7045fd1-es",
+            "keyFinding": "Using PISA 2012 data on Argentine 15-year-olds and propensity score matching, students who received a Conectar Igualdad computer show statistically significant differences in average academic achievement relative to comparable nonparticipants."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Vacchieri, Ariana",
+            "year": 2013,
+            "title": "Estado del arte sobre la gestión de las políticas de integración de computadoras y dispositivos móviles en los sistemas educativos",
+            "source": "UNICEF Argentina"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            88
+          ]
+        }
+      },
+      "applied": [
+        "yearEnd 2015 -> 2018: Decree 386/2018 (opened) created Plan Aprender Conectados and changed the program's purpose from one-to-one netbooks to school equipment. The entry is about the 2010 one-to-one program, so I treat 2018 as its end; status stays ended. summaryLong names Aprender Conectados and the 2022 relaunch under the same name (Decree 11/2022, opened), which repealed Decree 459/2010.",
+        "Evaluation study: corrected title, journal (Revista de la CEPAL), DOI 10.18356/c7045fd1-es and methodology (propensity-score); keyFinding rewritten from the abstract on OpenAlex.",
+        "keyOutcomes: dropped the computer-access outcome (not estimated by Alderete and Formichella), replaced the Benítez Larghi learning outcome (not a cited study) with the PISA 2012 achievement result, dropped the Vacchieri outcome (a reference, not an evaluation study).",
+        "impactSummary rewritten to the matched comparison and its limitation; the classroom-integration sentence now attributes the point to the UNICEF review.",
+        "evidenceQuality stays emerging."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations.0 (CEPAL repository)",
+          "why": "repositorio.cepal.org returned 403; confirmed the title, authors, journal and abstract through the DOI record on OpenAlex instead."
+        }
+      ]
+    },
+    {
+      "id": "argentina-ley-financiamiento-educativo",
+      "entry": {
+        "id": "argentina-ley-financiamiento-educativo",
+        "entryType": "documented",
+        "name": "Education Financing Law",
+        "nameLocal": "Ley de Financiamiento Educativo (Ley 26.075)",
+        "country": "argentina",
+        "yearStart": 2005,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "A 2005 law that committed Argentina's national and provincial governments to raise consolidated spending on education, science and technology to 6 percent of GDP by 2010, with annual intermediate targets and a 60-40 split of the effort between provinces and the nation.",
+        "summaryLong": [
+          "Law 26.075, sanctioned in December 2005, established a binding schedule for increasing consolidated public investment in education, science and technology to 6 percent of GDP by 2010, with intermediate targets of 4.7 percent in 2006, 5.0 percent in 2007, 5.3 percent in 2008 and 5.6 percent in 2009. It assigned 60 percent of the additional effort to the provinces and the City of Buenos Aires and 40 percent to the national government, and created a specific earmarked allocation within federal tax co-participation (Article 7) to fund the provincial share. Article 9 of the 2006 National Education Law (Ley 26.206) set a separate floor of 6 percent of GDP for education alone once the 2005 targets were met. The spending schedule ran to 2010, but the earmark in Article 7 is still renewed each year: the 2026 budget law (Ley 27.798) kept it in force for fiscal 2026, while the same law repealed Article 9 of Law 26.206 from fiscal 2026. Whether the 2010 target was met depends on the GDP series. CIPPEC found the target met under the old series but about 5 percent of GDP in 2010 under the rebased series, and the Observatorio Argentinos por la Educación reports that 6 percent was reached only in 2013 (still including science and technology) and 2015 (education alone)."
+        ],
+        "objectives": [
+          "Raise consolidated education, science and technology spending to 6 percent of GDP by 2010",
+          "Define co-responsibility between the national government and the provinces for financing education",
+          "Fund priorities such as universal initial education for 5 year olds, extended school days and teacher salary improvements",
+          "Reduce salary and investment inequalities across provinces"
+        ],
+        "mechanisms": "The law set annual spending targets as shares of GDP, allocated the incremental effort 40 percent to the nation and 60 percent to subnational governments, and created an earmarked education allocation (afectacion especifica) within the federal tax co-participation regime so that provincial increases were partly automatic. It also created the Programa Nacional de Compensacion Salarial Docente to reduce teacher pay gaps across provinces, and required bilateral agreements between the national ministry and each province setting goals for coverage and investment.",
+        "coverage": "Economy-wide financing rule covering the entire education system. Consolidated education spending rose from about 4 percent of GDP in 2005 to around 5.5 to 6 percent of GDP by the early 2010s, with the 6 percent target first met in 2013.",
+        "evidenceQuality": "low",
+        "impactSummary": "There is no causal evaluation of the law. Descriptive monitoring by CIPPEC finds that consolidated education, science and technology spending rose by about 31 percent relative to GDP between 2005 and 2010, but that under the rebased GDP series it reached about 5 percent in 2010, short of the 6 percent target. The Observatorio Argentinos por la Educación reports that the 6 percent goal was met only in 2013 and 2015, with different spending definitions in each year, and that a sizable shortfall against the legal targets accumulated over time.",
+        "keyOutcomes": [
+          {
+            "metric": "Consolidated public spending on education as a share of GDP",
+            "effect": "Reached 6 percent only in 2013 (education, science and technology) and 2015 (education alone)",
+            "source": "Narodowski, Catri and Nistal 2023"
+          },
+          {
+            "metric": "Spending on education, science and technology, 2005 to 2010",
+            "effect": "From 3.8 to 5 percent of GDP under the rebased GDP series (4.6 to 6 percent under the old series)",
+            "source": "Bezem, Mezzadra and Rivas 2014"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Congreso de la Nacion Argentina",
+            "year": 2005,
+            "title": "Ley 26.075 de Financiamiento Educativo",
+            "source": "Argentina.gob.ar",
+            "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26075-112976"
+          },
+          {
+            "authors": "Congreso de la Nación Argentina",
+            "year": 2026,
+            "title": "Ley 27.798. Presupuesto General de la Administración Nacional para el Ejercicio 2026",
+            "source": "Boletín Oficial de la República Argentina",
+            "url": "https://www.boletinoficial.gov.ar/detalleAviso/primera/337027/20260102"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            30
+          ]
+        },
+        "evaluations": [
+          {
+            "authors": "Narodowski, Mariano, Catri, Gabriela & Nistal, Martín",
+            "year": 2023,
+            "title": "Lo prometido es deuda (educativa). La impotencia para alcanzar el 6% del PBI para educación",
+            "methodology": "descriptive",
+            "journal": "Observatorio Argentinos por la Educación",
+            "url": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/02/Lo-prometido-es-deuda-educativa.-La-impotencia-para-alcanzar-el-6-por-ciento-del-PBI-para-educacion..pdf",
+            "keyFinding": "Between 2006 and 2020 consolidated spending reached 6 percent of GDP only in 2013, when the target still included science and technology, and in 2015, for education alone. The shortfall against the legal targets accumulated over the period."
+          },
+          {
+            "authors": "Bezem, Pablo, Mezzadra, Florencia & Rivas, Axel",
+            "year": 2014,
+            "title": "¿Se cumplió la Ley de Financiamiento Educativo?",
+            "methodology": "descriptive",
+            "journal": "CIPPEC",
+            "url": "https://www.cippec.org/wp-content/uploads/2017/03/1331.pdf",
+            "keyFinding": "Under the old GDP series, spending on education, science and technology went from 4.6 percent of GDP in 2005 to the 6 percent target in 2010. Under the rebased series it went from 3.8 to 5 percent, the same 31 percent relative increase but short of the target."
+          }
+        ]
+      },
+      "applied": [
+        "summaryLong: Article 7 earmark renewed for fiscal 2026 by Ley 27.798 Article 13, and Article 9 of Law 26.206 repealed from fiscal 2026 by Article 30(a) (both read in the Boletín Oficial). Replaced 'targets broadly met during 2006-2010' with what CIPPEC 2014 and the 2023 Observatorio report say about the old and rebased GDP series. Status unchanged (active, national) because Article 7 is still in force.",
+        "keyOutcomes: source now names Narodowski, Catri and Nistal 2023; effect states 2013 and 2015 with their different definitions, as the report does.",
+        "impactSummary rewritten to the two monitoring reports.",
+        "keyReferences: added the named authors of the 2023 Observatorio report; corrected the CIPPEC brief to Bezem, Mezzadra and Rivas, June 2014, with the PDF url; added Ley 27.798.",
+        "evidenceQuality stays low (descriptive monitoring only).",
+        "Moved the two monitoring reports (Narodowski, Catri and Nistal 2023; Bezem, Mezzadra and Rivas 2014) from keyReferences to evaluations as descriptive studies, so the keyOutcomes trace to evaluation studies and the low rating rests on listed studies. Operator may prefer them as references; then keyOutcomes would need to go and the rating would fall to none."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "argentina-plan-fines",
+      "entry": {
+        "id": "argentina-plan-fines",
+        "entryType": "documented",
+        "name": "Plan for the Completion of Primary and Secondary Studies",
+        "nameLocal": "Plan de Finalización de Estudios Primarios y Secundarios",
+        "acronym": "FinEs",
+        "country": "argentina",
+        "yearStart": 2008,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "A national program launched in 2008 that allows young people and adults who left school to complete primary or secondary education through flexible, tutored study arrangements in community sites, workplaces and schools.",
+        "summaryLong": "Plan FinEs was created by the national Ministry of Education in 2008 (Resolution CFE 66/08) to address the large stock of adults without complete schooling. A first stage targeted adults who had finished the last year of secondary school but owed subjects, allowing them to graduate through tutorias and flexible examination. A second stage (FinEs 2) extended the model to people who had never completed primary or secondary school, delivering shortened, modular trajectories in thousands of decentralized sites including union halls, community organizations, municipalities and workplaces. The program became one of the largest second-chance education efforts in Latin America, and in Buenos Aires province it came to represent the bulk of adult secondary enrollment.",
+        "objectives": [
+          "Enable adults and out-of-school youth to complete primary and secondary education",
+          "Bring schooling opportunities to community and workplace settings outside traditional schools",
+          "Reduce the stock of adults without secondary credentials, a requirement for many jobs and benefit programs",
+          "Articulate national and provincial governments in adult education delivery"
+        ],
+        "mechanisms": "The program operates through agreements between the national ministry, provinces and local organizations that host decentralized study sites (sedes). Students follow shortened modular curricula with tutor teachers hired for the program, attend a few sessions per week, and take exams to certify completed levels. Stage I serves adults who owe subjects from completed secondary studies, while Stage II offers full primary or secondary trajectories, often articulated with social programs that require school completion.",
+        "coverage": "Large scale national coverage with fluctuating enrollment, for example about 631,000 enrolled across lines in 2010, about 165,000 students in FinEs 2 secondary in 2011, and about 308,000 persons assisted in 2017, with more than 5,000 sites operating around 2010.",
+        "evidenceQuality": "low",
+        "impactSummary": "No rigorous causal impact evaluation has been published. Available studies are quantitative-descriptive reconstructions of enrollment and graduation and qualitative work on implementation quality. They document very large enrollment and hundreds of thousands of graduates, alongside debates about instructional time and certification standards relative to regular adult schools.",
+        "keyOutcomes": [],
+        "evaluations": [
+          {
+            "authors": "Romina De Luca",
+            "year": 2022,
+            "title": "Plan de Finalización de Estudios Primarios y Secundarios (Plan Fines): una aproximación a su evolución cuantitativa, 2008-2018",
+            "methodology": "descriptive",
+            "journal": "Espacios en Blanco. Revista de Educación",
+            "url": "https://ojs2.fch.unicen.edu.ar/ojs-3.1.0/index.php/espacios-en-blanco/article/view/1188",
+            "keyFinding": "Reconstructs enrollment and graduation flows over the program's first decade, showing mass enrollment with hundreds of thousands of participants per year and substantial but uneven graduation",
+            "doi": "10.37177/UNICEN/EB32-337"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "De Luca, Romina, Nistal, Martín & Orlicki, Eugenia",
+            "year": 2023,
+            "title": "Terminalidad extendida: secundaria de jóvenes y adultos",
+            "source": "Observatorio Argentinos por la Educación",
+            "url": "https://argentinosporlaeducacion.org/wp-content/uploads/2023/09/Terminalidad-extendida-Secundaria-de-Jovenes-y-Adultos.pdf"
+          },
+          {
+            "authors": "Consejo Federal de Educación",
+            "year": 2008,
+            "title": "Resolución CFE Nº 66/08, Plan FinEs",
+            "source": "Consejo Federal de Educación",
+            "url": "https://cfe.educacion.gob.ar/resoluciones/res08/66-08.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            59
+          ]
+        }
+      },
+      "applied": [
+        "Evaluation study De Luca 2022: added DOI 10.37177/UNICEN/EB32-337 and the journal's own article url (both read on the Espacios en Blanco page).",
+        "keyReferences: named the authors of the 2023 Observatorio report (De Luca, Nistal and Orlicki, from the report page); attributed Resolución CFE 66/08 to the Consejo Federal de Educación with the CFE PDF url (opened, dated 28 October 2008).",
+        "Record fields, rating (low) and findings unchanged; the audit marked the record OK."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "argentina-preschool-expansion",
+      "entry": {
+        "id": "argentina-preschool-expansion",
+        "entryType": "documented",
+        "name": "Pre-Primary School Construction Program",
+        "nameLocal": "Expansión de la educación inicial mediante construcción de aulas de preescolar",
+        "country": "argentina",
+        "yearStart": 1993,
+        "yearEnd": 1999,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "early-childhood",
+          "infrastructure"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "A federal infrastructure program that built preschool classrooms across Argentina between 1993 and 1999, creating roughly 186,000 new pre-primary places, prioritizing departments with low baseline enrollment and high poverty. It underpins some of the most cited evidence worldwide on preschool effects.",
+        "summaryLong": "Following the 1993 Federal Education Law, which made one year of pre-primary education compulsory, the federal government financed a large construction program of preschool classrooms between 1993 and 1999. Construction was targeted toward departments with low initial preschool enrollment and higher poverty, generating about 186,000 additional pre-primary places. The rollout's variation across regions and cohorts allowed researchers to credibly estimate the causal effects of preschool attendance.",
+        "objectives": [
+          "Expand the supply of pre-primary classrooms to meet the new compulsory preschool year",
+          "Prioritize underserved departments with low enrollment and high poverty",
+          "Raise preschool attendance among 3 to 5 year olds",
+          "Improve school readiness for primary education"
+        ],
+        "mechanisms": "The national government financed the construction of preschool classrooms and facilities, allocating new rooms disproportionately to departments with low baseline pre-primary enrollment rates and higher poverty. The expanded supply increased preschool attendance, which researchers exploited through differences across cohorts and regions to estimate impacts on later schooling outcomes and maternal labor supply.",
+        "coverage": "Approximately 186,000 new pre-primary school places created between 1993 and 1999 across Argentine provinces.",
+        "evidenceQuality": "high",
+        "impactSummary": "Multiple quasi-experimental studies published in leading journals find substantial positive effects. One year of pre-primary school increased third grade test scores by about 0.23 standard deviations and improved measures of attention, effort, participation and discipline. The classroom expansion also raised preschool attendance and maternal employment. Recent NBER work documents positive long-run effects of the expansion.",
+        "keyOutcomes": [
+          {
+            "metric": "Third grade test scores",
+            "effect": "One year of pre-primary attendance increased average scores by 8 percent of the mean, about 0.23 standard deviations",
+            "source": "Berlinski, Galiani and Gertler 2009"
+          },
+          {
+            "metric": "Non-cognitive behaviors in third grade (attention, effort, participation, discipline)",
+            "effect": "Positive effects of preschool attendance on student self-control measures",
+            "source": "Berlinski, Galiani and Gertler 2009"
+          },
+          {
+            "metric": "Preschool attendance and maternal employment",
+            "effect": "Classroom construction raised pre-primary attendance and increased maternal labor supply",
+            "source": "Berlinski and Galiani 2007"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Samuel Berlinski, Sebastian Galiani, Paul Gertler",
+            "year": 2009,
+            "title": "The effect of pre-primary education on primary school performance",
+            "methodology": "quasi-experimental",
+            "journal": "Journal of Public Economics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047272708001308",
+            "keyFinding": "One year of pre-primary school increased third grade test scores by about 0.23 standard deviations and improved behavioral outcomes",
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          },
+          {
+            "authors": "Samuel Berlinski, Sebastian Galiani",
+            "year": 2007,
+            "title": "The effect of a large expansion of pre-primary school facilities on preschool attendance and maternal employment",
+            "methodology": "quasi-experimental",
+            "journal": "Labour Economics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S092753710700005X",
+            "keyFinding": "The construction program increased preschool attendance and raised maternal employment",
+            "doi": "10.1016/j.labeco.2007.01.003"
+          },
+          {
+            "authors": "Samuel Berlinski, Guillermo Cruces, Sebastian Galiani, Paul Gertler, Fabian Enrique Gonzalez",
+            "year": 2025,
+            "title": "Long-run Effects of Universal Pre-Primary Education Expansion: Evidence from Argentina",
+            "methodology": "quasi-experimental",
+            "journal": "NBER Working Paper 34552",
+            "url": "https://www.nber.org/papers/w34552",
+            "keyFinding": "The universal pre-primary expansion produced positive long-run effects on educational and labor market outcomes",
+            "doi": "10.3386/w34552"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Samuel Berlinski, Sebastian Galiani, Paul Gertler",
+            "year": 2009,
+            "title": "The effect of pre-primary education on primary school performance",
+            "source": "Journal of Public Economics",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047272708001308",
+            "doi": "10.1016/j.jpubeco.2008.09.002"
+          }
+        ]
+      },
+      "applied": [
+        "Added DOIs to the three evaluation studies and the duplicate reference (each confirmed on Crossref: title, authors, venue, year).",
+        "NBER w34552: corrected author order to the paper's (Berlinski, Cruces, Galiani, Gertler, Gonzalez) and added Gonzalez's middle name.",
+        "Record, findings and rating (high) unchanged; the audit marked the record OK."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "argentina-progresar",
+      "entry": {
+        "id": "argentina-progresar",
+        "entryType": "documented",
+        "name": "Progresar",
+        "nameLocal": "Becas Progresar",
+        "country": "argentina",
+        "yearStart": 2014,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct",
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Argentina's scholarship program supporting 1.4 million vulnerable young people to complete secondary and higher education.",
+        "summaryLong": "Progresar was created in 2014 to encourage educational completion among young Argentines facing employment deficits. The program provides scholarships at obligatory (secondary), superior (higher education), and vocational training levels. When the World Bank approved a loan to support it in February 2023, Progresar reached 1.4 million vulnerable young people. According to that announcement, only half of Argentine students finish secondary on time (one-third for vulnerable students), and only 29 of every 100 higher education entrants graduate.",
+        "objectives": [
+          "Improve educational completion rates",
+          "Increase employability of vulnerable youth",
+          "Reduce secondary school dropout",
+          "Expand higher education access"
+        ],
+        "mechanisms": "Monthly scholarships to young people from vulnerable households, conditional on enrollment and academic progress. Different tracks for obligatory education, higher education (including nursing), and vocational training. Online application system.",
+        "coverage": "1.4 million vulnerable young people in February 2023 (World Bank); 800,000+ accessed benefits in 2024",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One evaluation study, a panel model with fixed effects comparing eligible and ineligible young people aged 18 to 24, finds that eligibility raised the probability of moving into formal salaried employment by 4.1 percentage points, mainly among those coming from inactivity. Eligible women were 6.2 percentage points more likely to enter formal employment without other job quality deficits. No evaluation study in this record measures educational outcomes directly.",
+        "keyOutcomes": [
+          {
+            "metric": "Transition to formal salaried employment (eligible youth)",
+            "effect": "+4.1 percentage points, mainly from inactivity",
+            "source": "Jiménez-Martínez and Jiménez-Martínez 2019"
+          },
+          {
+            "metric": "Women's transition to formal employment without other job quality deficits",
+            "effect": "+6.2 percentage points",
+            "source": "Jiménez-Martínez and Jiménez-Martínez 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Jiménez-Martínez, Mónica & Jiménez-Martínez, Maribel",
+            "year": 2019,
+            "title": "Effects of Argentine Students' Support Program on Labor Transitions and Job Quality of Young People",
+            "methodology": "quasi-experimental",
+            "journal": "Ensayos de Economía",
+            "keyFinding": "Eligibility for Progresar raised the probability of moving into formal salaried employment by 4.1 percentage points, mainly for young people coming from inactivity. Eligible women were 6.2 percentage points more likely to enter formal employment without other quality deficits.",
+            "doi": "10.15446/ede.v29n54.78313",
+            "url": "https://revistas.unal.edu.co/index.php/ede/article/download/78313/72460?inline=1"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2023,
+            "title": "World Bank Provides US$450 Million to Improve Education and Promote Inclusive, Sustainable Urban Development",
+            "source": "World Bank press release",
+            "url": "https://www.worldbank.org/en/news/press-release/2023/02/24/450-millones-para-educacion-y-desarrollo-urbano-inclusivo"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2275
+          ]
+        }
+      },
+      "applied": [
+        "Evaluation study: authors corrected from 'Ferraris' to Mónica and Maribel Jiménez-Martínez (order from Crossref and the article), full title, DOI and url; keyFinding restated from the abstract (eligibility effects, women's outcome is formal employment without other deficits).",
+        "keyOutcomes: sources now name the study; women's metric corrected.",
+        "coverage and summaryLong: dated the 1.4 million figure to the February 2023 World Bank announcement (opened); the completion statistics come from the same release.",
+        "impactSummary: states the eligibility comparison and that no study here measures education outcomes.",
+        "evidenceQuality moderate -> emerging: one fixed-effects study of labor outcomes.",
+        "keyReferences: replaced the project brief title with the 2023 press release and its url."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "argentina-salta-diagnostic-feedback-performance-management",
+      "entry": {
+        "id": "argentina-salta-diagnostic-feedback-performance-management",
+        "entryType": "documented",
+        "name": "Diagnostic Feedback and Performance Management in Salta",
+        "nameLocal": "Retroalimentación diagnóstica y gestión del desempeño en Salta",
+        "country": "argentina",
+        "jurisdiction": "Salta",
+        "yearStart": 2015,
+        "yearEnd": 2016,
+        "isActive": false,
+        "implementationStatus": "pilot",
+        "policyTypes": [
+          "governance",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "teachers"
+        ],
+        "summaryShort": "Salta experiment combining student diagnostic feedback for schools with management tools and training for principals and supervisors.",
+        "summaryLong": "The Salta diagnostic feedback and performance-management intervention tested whether assessment information alone, or information plus management capacity, could improve public primary school outcomes. Schools received reports on students' math and reading performance; a second treatment group also received online tools and training to help principals and supervisors create and monitor school improvement plans. Students were first assessed at the end of 2014, and schools received reports and workshops in the 2015 and 2016 school years; later outcomes were tracked through 2018.",
+        "objectives": [
+          "Help principals use student assessment information",
+          "Strengthen school-management capacity",
+          "Reduce grade repetition and overage",
+          "Improve instruction and school climate"
+        ],
+        "mechanisms": "The diagnostic-feedback group received math and reading assessment reports. The performance-management group received those reports plus tools and training for principals and supervisors to develop and monitor progress against school improvement plans.",
+        "coverage": "Experiment in 396 public primary schools in Salta, Argentina",
+        "evidenceQuality": "moderate",
+        "impactSummary": "The randomized evaluation found that diagnostic feedback alone had null or adverse effects on student performance in school, while feedback combined with performance-management tools and training reduced grade repetition, especially among cohorts with greater exposure.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade repetition",
+            "effect": "Performance-management treatment reduced repetition by 1.5 percentage points relative to control and 3.5 percentage points relative to diagnostic feedback alone",
+            "source": "de Hoyos et al. 2024"
+          },
+          {
+            "metric": "Diagnostic feedback alone",
+            "effect": "Higher repetition and overage rates than control after two years",
+            "source": "de Hoyos et al. 2024"
+          },
+          {
+            "metric": "Achievement",
+            "effect": "No statistically significant achievement effects, though small-to-moderate effects could not be ruled out",
+            "source": "de Hoyos et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "de Hoyos, Rafael; Djaker, Sharnic; Ganimian, Alejandro J.; Holland, Peter A.",
+            "year": 2024,
+            "title": "The impact of combining performance-management tools and training with diagnostic feedback in public schools: Experimental evidence from Argentina",
+            "methodology": "rct",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2024.102518",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0272775724000128",
+            "keyFinding": "Diagnostic feedback alone did not improve outcomes, but combining feedback with performance-management tools and training reduced grade repetition."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2024,
+            "title": "Operationalizing Impact: Education-Focused Impact Evaluations Funded by the World Bank",
+            "source": "World Bank compendium",
+            "url": "https://www.worldbank.org/en/topic/education/publication/impact-evaluations"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart 2018 -> 2015 and yearEnd 2020 -> 2016: the paper (Ganimian's PDF) says students were assessed at the end of 2014 with reports delivered at the start of 2015, and workshops ran in 2015 and 2016. Added the timeline to summaryLong. Status stays ended pilot.",
+        "evidenceQuality high -> moderate: one well-designed randomized experiment, which CONTRIBUTING.md rates moderate.",
+        "Evaluation study, keyOutcomes and impactSummary unchanged (audit verified them)."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "bolivia-asep-education-law",
+      "entry": {
+        "id": "bolivia-asep-education-law",
+        "entryType": "documented",
+        "name": "Avelino Siñani-Elizardo Pérez Education Law",
+        "nameLocal": "Ley de la Educación No 070 Avelino Siñani-Elizardo Pérez",
+        "acronym": "ASEP",
+        "country": "bolivia",
+        "yearStart": 2010,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "governance",
+          "indigenous-ed",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "all",
+          "indigenous",
+          "teachers"
+        ],
+        "summaryShort": "Bolivia's framework education law of December 2010, which reorganized the entire education system around decolonizing, intracultural, intercultural, plurilingual, community based and productive education aligned with the plurinational state.",
+        "summaryLong": "Law No 070, enacted on 20 December 2010, replaced the 1994 education reform law and refounded the Bolivian education system as the Sistema Educativo Plurinacional. The law declares education a fundamental right that the state must guarantee at all levels in a universal, free, integral and intercultural way without discrimination, and it is named after Avelino Siñani and Elizardo Pérez, founders of the indigenous school of Warisata in the 1930s. It organizes the system into regular education, alternative and special education, and higher education for professional training, and mandates that schooling be intracultural, intercultural and plurilingual, recognizing indigenous languages alongside Spanish.",
+        "objectives": [
+          "Establish education as a universal, free and compulsory right guaranteed by the state",
+          "Decolonize education and root curricula in Bolivia's indigenous cultures, languages and knowledge",
+          "Link schooling to productive and community life through a sociocommunity productive education model",
+          "Consolidate the plurinational state by promoting intracultural, intercultural and plurilingual education at all levels"
+        ],
+        "mechanisms": "The law restructures governance of the whole education system under state and social oversight, creates the plurinational education system with its three subsystems, and mandates new curricular bases that combine universal knowledge with indigenous knowledge systems. Implementation proceeded through a new national base curriculum and regionalized curricula rolled out in stages starting in 2013, complementary in-service teacher training, and the introduction of a technical humanistic upper secondary degree. Indigenous education councils participate in curriculum development for their peoples.",
+        "coverage": "The law governs the entire Bolivian education system, covering all students in regular, alternative and special, and higher education, which means several million students and the whole teaching force.",
+        "evidenceQuality": "none",
+        "impactSummary": "There is no rigorous impact evaluation of the law or of its sociocommunity productive education model. Available literature is legal, descriptive and qualitative, discussing implementation, the decolonization agenda and tensions between national curricula and local indigenous curricula. Its causal effects on learning, attainment or equity have not been measured.",
+        "keyOutcomes": [],
+        "keyReferences": [
+          {
+            "authors": "Plurinational State of Bolivia",
+            "year": 2010,
+            "title": "Ley de la Educación No 070 Avelino Siñani-Elizardo Pérez",
+            "source": "Gaceta Oficial de Bolivia via Lexivox",
+            "url": "https://www.lexivox.org/norms/BO-L-N70.html"
+          },
+          {
+            "authors": "UNESCO Institute for Lifelong Learning",
+            "year": 2010,
+            "title": "Bolivia: Education Law Avelino Siñani-Elizardo Pérez, issued in 2010",
+            "source": "UNESCO UIL",
+            "url": "https://www.uil.unesco.org/en/articles/bolivia-education-law-avelino-sinani-elizardo-perez-issued-2010"
+          },
+          {
+            "authors": "SITEAL, IIEP UNESCO",
+            "year": 2010,
+            "title": "Ley 70/2010. Ley de Educación Avelino Siñani-Elizardo Pérez",
+            "source": "SITEAL policy database",
+            "url": "https://siteal.iiep.unesco.org/bdnp/92/ley-702010-ley-educacion-avelino-sinani-elizardo-perez"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            92
+          ]
+        }
+      },
+      "applied": [
+        "keyReferences.2 (SITEAL record): year 2019 -> 2010; the SITEAL page gives 2010 as the year of publication.",
+        "Record, rating (none) unchanged; the audit marked the record OK."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences.1",
+          "why": "PENDING-UIL"
+        }
+      ]
+    },
+    {
+      "id": "bolivia-bono-juancito-pinto",
+      "entry": {
+        "id": "bolivia-bono-juancito-pinto",
+        "entryType": "documented",
+        "name": "Juancito Pinto School Grant",
+        "nameLocal": "Bono Juancito Pinto",
+        "acronym": "BJP",
+        "country": "bolivia",
+        "yearStart": 2006,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "low-income",
+          "rural"
+        ],
+        "summaryShort": "An annual cash transfer, 200 bolivianos until 2025 and 300 from 2026, paid to students in Bolivian public schools, conditional on enrollment and regular attendance, created in 2006 to promote school entry, retention and completion.",
+        "summaryLong": "The Bono Juancito Pinto was introduced by the government of Evo Morales in October 2006 (Supreme Decree 28899) as a yearly cash payment to children enrolled in public schools, with the explicit objective of improving enrollment, retention and completion rates. It initially covered the first five grades of primary school and was progressively expanded so that by 2014 it reached all grades of public primary and secondary education. From 2006 through 2025 the benefit was a flat 200 bolivianos per student per year, roughly 29 US dollars; from 2026 it is 300 bolivianos (Supreme Decrees 5516 and 5712). It is delivered at school pay points with support from the armed forces and financed largely with transfers from state owned enterprises, especially the oil and gas company YPFB. It is one of the largest social programs in Bolivia by number of beneficiaries and has been paid every year since 2006.",
+        "objectives": [
+          "Increase enrollment in public primary and secondary schools",
+          "Reduce dropout and promote school year completion",
+          "Lower the direct costs of schooling for poor households",
+          "Discourage child labor by compensating part of the opportunity cost of schooling"
+        ],
+        "mechanisms": "Each year the government issues a supreme decree authorizing the payment, financed mainly by contributions from public enterprises. Students enrolled in public schools who have attended regularly during the school year receive a single payment (200 bolivianos through 2025, 300 from 2026), usually handed over at the school in the presence of a parent or guardian, with the armed forces supporting logistics and payment in remote areas. School directors certify enrollment and attendance, which constitutes the conditionality.",
+        "coverage": "In 2023 the program paid 2,297,296 students, about 99.7 percent of the target population of 2.34 million, with a budget of 477 million bolivianos funded by 28 public enterprises.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One quasi-experimental evaluation study, which combines propensity score matching with difference-in-differences around the 2012 expansion to grade nine, finds that the transfer raised enrollment by about 5 percentage points in the national sample. The effect is concentrated among rural children and girls, with no significant effect for urban children or boys. The transfer had no sizeable effect on child labor, which the authors attribute to its small size relative to the opportunity cost of older children's time. There is no experimental evaluation.",
+        "keyOutcomes": [
+          {
+            "metric": "School enrollment at the grade nine expansion",
+            "effect": "+5.2 percentage points in the national sample; +10.8 rural, +8.2 girls; no significant effect for urban children or boys",
+            "source": "Canelas and Niño-Zarazúa 2019"
+          },
+          {
+            "metric": "Child labor",
+            "effect": "No significant effect on work participation or hours worked",
+            "source": "Canelas and Niño-Zarazúa 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Carla Canelas and Miguel Niño-Zarazúa",
+            "year": 2019,
+            "title": "Schooling and Labor Market Impacts of Bolivia's Bono Juancito Pinto Program",
+            "methodology": "difference-in-differences",
+            "journal": "Population and Development Review",
+            "doi": "10.1111/padr.12270",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1111/padr.12270",
+            "keyFinding": "Using kernel propensity score matching with difference-in-differences around the expansion to grade nine, the transfer raised enrollment by 5.2 percentage points in the national sample (2,472 observations), with larger effects for rural children and girls, and had no sizeable effect on child labor."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Carla Canelas and Miguel Niño-Zarazúa",
+            "year": 2018,
+            "title": "Schooling and labour market impacts of Bolivia's Bono Juancito Pinto",
+            "source": "UNU-WIDER Working Paper 2018/36",
+            "url": "https://www.wider.unu.edu/publication/schooling-and-labour-market-impacts-bolivia%E2%80%99s-bono-juancito-pinto",
+            "doi": "10.35188/UNU-WIDER/2018/478-0"
+          },
+          {
+            "authors": "Government of Bolivia",
+            "year": 2023,
+            "title": "Decreto Supremo No 5031, authorizing the 2023 payment of the Bono Juancito Pinto",
+            "source": "Gaceta Oficial de Bolivia via Lexivox",
+            "url": "https://www.lexivox.org/norms/BO-DS-N5031.html"
+          },
+          {
+            "authors": "Government of Bolivia",
+            "year": 2026,
+            "title": "Decreto Supremo No 5712, setting the 2026 Bono Juancito Pinto at 300 bolivianos",
+            "source": "Gaceta Oficial del Estado Plurinacional de Bolivia",
+            "url": "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/281359"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            595
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong, summaryShort, mechanisms: dated the 200-boliviano amount to 2006-2025 and added the 2026 increase to 300 bolivianos (Supreme Decree 5712, which cites Article 9 of DS 5516; opened in the Gaceta Oficial). Added the founding decree number (DS 28899, cited in DS 5712).",
+        "Evaluation study: methodology quasi-experimental -> difference-in-differences; keyFinding rewritten to the 5.2-point enrollment effect with subgroups. Wiley blocked the journal PDF, so I read the numbers in the UNU-WIDER working paper version (Table 4: 0.052, rural 0.108, girls 0.082, N 2,472; Tables 5 and 6: no significant labor effects); the audit reports the same 0.052 and N for the published table.",
+        "keyOutcomes and impactSummary rewritten to the study; dropped the uncited 'other analyses' poverty sentence.",
+        "keyReferences: added DOI to the working paper (read on its PDF) and the 2026 decree.",
+        "evidenceQuality moderate -> emerging: one quasi-experimental study."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "bolivia-indigenous-education",
+      "entry": {
+        "id": "bolivia-indigenous-education",
+        "entryType": "documented",
+        "name": "Indigenous Education Reform",
+        "nameLocal": "Educación intercultural bilingüe e intracultural, intercultural y plurilingüe",
+        "country": "bolivia",
+        "yearStart": 1994,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "indigenous-ed",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "indigenous"
+        ],
+        "summaryShort": "Bolivia's indigenous-centered education reform emphasizing community participation, bilingual instruction, and decolonization of education.",
+        "summaryLong": "Bolivia has undertaken significant education reforms centered on indigenous rights and intercultural education. The 1994 Education Reform (Law 1565) made intercultural bilingual education national policy; from 1998 to 2003 a project trained teachers in it at teacher training institutes, and from 1997 Educational Councils of Indigenous Peoples (CEPOs) took part in shaping education policy. In December 2010 the Avelino Siñani - Elizardo Pérez Law (Law 070) replaced the 1994 framework with intra-cultural, intercultural, and plurilingual education, with strong community and indigenous participation in educational governance. The reform is unique in Latin America for its emphasis on decolonization and indigenous epistemologies.",
+        "objectives": [
+          "Recognize and value indigenous knowledge systems",
+          "Provide education in indigenous languages",
+          "Enable community participation in education",
+          "Decolonize education content and practices"
+        ],
+        "mechanisms": "Mandatory instruction in indigenous languages. Community education councils (CEPOs) for indigenous participation. Curriculum incorporating indigenous knowledge. Training of indigenous and intercultural teachers. Decolonization as cross-cutting theme.",
+        "coverage": "All public schools, with special emphasis on indigenous communities",
+        "evidenceQuality": "low",
+        "impactSummary": "Qualitative and historical accounts of the 1994 reform describe indigenous participation through the CEPOs and the introduction of intercultural bilingual teaching, with implementation that varied by region. No evaluation study in this record measures effects on learning, enrollment or participation.",
+        "keyOutcomes": [
+          {
+            "metric": "Community participation",
+            "effect": "CEPOs active in indigenous areas",
+            "source": "Nucinkis 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Nucinkis, Nicole",
+            "year": 2006,
+            "title": "La EIB en Bolivia",
+            "methodology": "qualitative",
+            "journal": "Chapter in La EIB en América Latina bajo examen. La Paz: Banco Mundial, GTZ and Plural Editores",
+            "keyFinding": "Bolivia's bottom-up approach to indigenous education reform has achieved significant community engagement."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "López, Luis Enrique",
+            "year": 2009,
+            "title": "Interculturalidad, educación y política en América Latina: perspectivas desde el Sur. Pistas para una investigación comprometida y dialogal",
+            "source": "Chapter in Luis Enrique López (ed.), Interculturalidad, educación y ciudadanía: perspectivas latinoamericanas. FUNPROEIB Andes and Plural Editores",
+            "url": "https://hum.unsa.edu.ar/cursoextension/3.2.LuisEnriqueLopezetal-solamentepp427-454.pdf"
+          },
+          {
+            "authors": "Ministerio de Educación de Bolivia",
+            "year": 2017,
+            "title": "Documento de trabajo. Pueblos indígena originario campesinos y afrobolivianos",
+            "source": "Ministerio de Educación, Encuentro Pedagógico del Sistema Educativo Plurinacional",
+            "url": "https://www.minedu.gob.bo/files/publicaciones/minedu/EncuentroPedagogico/dt-pueblo.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "nameLocal: changed from the Law 070 title (which has its own record, bolivia-asep-education-law) to the broader intercultural bilingual education title, because the entry keeps its 1994 start. Status stays active and national: the approach continues under Law 070. summaryLong now says Law 070 replaced the 1994 framework in December 2010.",
+        "summaryLong: added the 1994 reform (Law 1565), the 1998-2003 teacher training project and the 1997 CEPOs, as read on page 6 of the ministry's Documento de trabajo por pueblo (scanned page, read as an image).",
+        "keyOutcomes: dropped 'UNESCO 2019' (no such source in the record) and the López 2009 teacher-training outcome (López is a reference, and the ministry document that supports the claim is not an evaluation study; the claim moved to summaryLong).",
+        "Evaluation study Nucinkis 2006: journal field now names the volume, La EIB en América Latina bajo examen (La Paz: Banco Mundial, GTZ and Plural), as cited in the FUNPROEIB 2024 book.",
+        "keyReferences: López 2009 is a chapter in a volume he edited (title and publisher read on the UNSa copy); added the ministry document.",
+        "impactSummary rewritten: qualitative accounts only, no measured effects.",
+        "evidenceQuality emerging -> low: one qualitative account."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations.0.journal (editors and pages)",
+          "why": "The audit gives editors López and Rojas and pages 25-110. The FUNPROEIB reference list I read gives only the volume title and publishers, so I did not add editors or pages."
+        },
+        {
+          "field": "keyReferences.1.year",
+          "why": "The ministry document shows no publication date. I used 2017, the creation date in the PDF metadata; the operator may want a better date."
+        }
+      ]
+    }
+  ]
+}
