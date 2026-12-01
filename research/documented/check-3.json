@@ -1,0 +1,648 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "ecuador-bilingual-education",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Approximately 200,000 students enrolled",
+              "source": "MINEDUC Ecuador 2019"
+            },
+            "correct": "Replace with a dated official enrollment count and its defined school population.",
+            "evidenceUrl": "https://educacionbilingue.gob.ec/?page_id=13722",
+            "note": "MINEDUC Ecuador 2019 does not identify a report or table for the approximate figure."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Language preservation",
+              "effect": "Maintained instruction in indigenous languages",
+              "source": "UNESCO 2019"
+            },
+            "correct": "Describe Indigenous-language instruction as a design feature and cite UNICEF.",
+            "evidenceUrl": "https://www.unicef.org/lac/la-educacion-intercultural-bilingue-eib-en-ecuador",
+            "note": "The source describes the model rather than measuring language retention."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Learning outcomes",
+              "effect": "Gap with mainstream system persists",
+              "source": "INEVAL 2018"
+            },
+            "correct": "Use the verified three-school descriptive study with its limited scope or remove the claim.",
+            "evidenceUrl": "https://evaluaciones.evaluacion.gob.ec/BI/aprendizajes-educacion-intercultural/",
+            "note": "Neither a national comparison nor a narrowing gap was verified."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Resultados Educativos: Sistema de Educación Intercultural Bilingüe",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://evaluaciones.evaluacion.gob.ec/BI/aprendizajes-educacion-intercultural/",
+          "note": "Searched the exact title, INEVAL's information bank and historical Ser Bachiller results. The closest verified INEVAL research studies learning in three intercultural bilingual institutions and does not estimate a national gap trend. Policy status: The ministry's MOSEIB history gives the 1988 institutional start. SEIBE continues to issue national school and curriculum directives. https://educacionbilingue.gob.ec/?page_id=13722"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La Educación Intercultural Bilingüe en Ecuador",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "UNICEF",
+            "url": "https://www.unicef.org/lac/la-educacion-intercultural-bilingue-eib-en-ecuador"
+          },
+          "evidenceUrl": "https://www.unicef.org/lac/la-educacion-intercultural-bilingue-eib-en-ecuador",
+          "note": "UNICEF LAC hosts the matching title. The 2019 Crossref title is a separate academic article. UNICEF's page describes the language-of-instruction policy."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The verified INEVAL work is descriptive and covers three institutions."
+      }
+    },
+    {
+      "id": "ecuador-bono-desarrollo-humano",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 1998,
+            "correct": 2003,
+            "evidenceUrl": "https://publications.iadb.org/en/como-funciona-el-bono-de-desarrollo-humano-mejores-practicas-en-la-implementacion-de-programas-de",
+            "note": "The predecessor Bono Solidario began in 1998."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Cognitive development",
+              "effect": "Improved for poorest quintile children",
+              "source": "Paxson & Schady 2010"
+            },
+            "correct": "Modest positive development effects concentrated among the poorest young children in the rural experiment.",
+            "evidenceUrl": "https://doi.org/10.1086/655458",
+            "note": "The journal abstract supports concentration among the poorest children, without the poorest-quintile claim."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "Modest positive effects",
+              "source": "Schady & Araujo 2008"
+            },
+            "correct": "Link and add Schady and Araujo (2008) to the evidence list.",
+            "evidenceUrl": "https://doi.org/10.1353/eco.0.0004",
+            "note": "The paper supports a positive enrollment result. It is absent from the record's sources."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Consumption",
+              "effect": "Increased, particularly food consumption",
+              "source": "Ponce & Bedi 2010"
+            },
+            "correct": "Remove or cite a study directly estimating household food and total consumption.",
+            "evidenceUrl": "https://ftp.iza.org/dp3658.pdf",
+            "note": "Ponce and Bedi's paper estimates cognitive achievement and does not substantiate the listed consumption effect."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Does Money Matter? The Effects of Cash Transfers on Child Development in Rural Ecuador",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "keyFinding": "Randomized phase-in produced modest gains across developmental measures among the poorest young children in rural Ecuador."
+          },
+          "evidenceUrl": "https://www.princeton.edu/~ceps/workingpapers/145paxson.pdf",
+          "note": "Publisher confirms citation and randomized design. The reported 0.177 vocabulary coefficient in Table 4 is a baseline-expenditure interaction with a standard error of 0.148. It is not the average program effect on vocabulary for a defined poorest quintile. Policy status: ECLAC and the IDB identify the named program as operating from 2003. Ecuador's finance ministry continued to report transfers in 2026. https://dds.cepal.org/bpsnc/programa?id=15"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Bono de Desarrollo Humano - Informe Anual",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.desarrollohumano.gob.ec/mies-invirtio-cerca-de-usd-250-millones-para-atender-a-alrededor-de-400-mil-familias-vulnerables-en-los-distritos-de-la-zona-5-durante-el-2020/",
+          "note": "Searched the exact report title and MIES rendición de cuentas records. Found a zonal 2020 release and broader accountability reporting, with no stand-alone annual report under the cited title."
+        }
+      ],
+      "evidence": {
+        "current": "moderate"
+      }
+    },
+    {
+      "id": "ecuador-teacher-reform",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2009,
+            "correct": 2011,
+            "evidenceUrl": "https://www.gob.ec/sites/default/files/regulations/2023-07/Documento_Ley-Organica-Educacion-Intercultural.pdf",
+            "note": "The LOEI codified reforms in 2011. Earlier evaluation and recruitment measures belong in the policy history."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Teacher retirements",
+              "effect": "40,000 teachers retired following reform",
+              "source": "Luna & Martinez 2021"
+            },
+            "correct": "Remove the retirement count pending a source, period, and definition.",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2019/02/resultados-programa-de-jubilados-mineduc.pdf",
+            "note": "The named working paper and the claimed count could not be verified."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Teacher experience",
+              "effect": "50% had <5 years experience by 2016",
+              "source": "Luna & Martinez 2021"
+            },
+            "correct": "Remove the experience share pending a verifiable teacher workforce table.",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2019/02/resultados-programa-de-jubilados-mineduc.pdf",
+            "note": "The cited working paper could not be found."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Teacher salaries",
+              "effect": "Improved with career restructuring",
+              "source": "MINEDUC Ecuador 2018"
+            },
+            "correct": "Describe the statutory salary scale or cite the ministry study for a dated descriptive change.",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2019/02/resultados-programa-de-jubilados-mineduc.pdf",
+            "note": "The ministry study provides salary history. A before-after change does not isolate the reform's effect."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher Workforce Changes Following Ecuador's Education Reform",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2019/02/resultados-programa-de-jubilados-mineduc.pdf",
+          "note": "Searched exact title and author pair, Crossref, education ministry retirement reports and the published Bruns and Schneider reform history. The ministry has a different retirement-program study. Policy status: The nationwide LOEI was published in 2011 and remains in force as amended. https://www.gob.ec/sites/default/files/regulations/2023-07/Documento_Ley-Organica-Educacion-Intercultural.pdf"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Carrera Educativa en Ecuador",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.gob.ec/sites/default/files/regulations/2023-07/Documento_Ley-Organica-Educacion-Intercultural.pdf",
+          "note": "Searched the exact title in ministry records and the legal archive. The LOEI and 2018 consolidated law provide direct sources for career structure."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "A ministry retirement-program study and published reform history offer descriptive evidence. The purported 2021 working paper could not be verified."
+      }
+    },
+    {
+      "id": "ecuador-unidades-milenio",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Mathematics achievement, upper secondary",
+              "effect": "Positive impact of about 0.5 standard deviations relative to other public schools",
+              "source": "Ponce 2019"
+            },
+            "correct": "Report the 2016 estimate for the matched specification alongside the null wait-list result and cite Ponce and Drouet (2017).",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf#page=24",
+            "note": "The effect is specification- and year-dependent."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Language achievement",
+              "effect": "No measurable impact",
+              "source": "Ponce 2019"
+            },
+            "correct": "No significant result in the evaluated comparisons. Cite Ponce and Drouet (2017).",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf#page=24",
+            "note": "Replace the 2019 sole-author attribution."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School enrollment",
+              "effect": "No measurable impact",
+              "source": "Ponce 2019"
+            },
+            "correct": "No significant result in the evaluated comparisons. Cite Ponce and Drouet (2017).",
+            "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf#page=24",
+            "note": "Replace the 2019 sole-author attribution."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación de Impacto del Programa de Escuelas del Milenio",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Juan Ponce and Marcelo Drouet",
+            "year": 2017,
+            "journal": "Ecuador Ministry of Education Policy Document No. 01-2017",
+            "url": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf",
+            "methodology": "difference-in-differences",
+            "keyFinding": "Matching plus differences-in-differences finds a positive mathematics estimate for 2016 and no significant enrollment or 2015 test effects. The smaller wait-list design finds no significant achievement or enrollment effects."
+          },
+          "evidenceUrl": "https://educacion.gob.ec/wp-content/uploads/downloads/2017/08/Evaluacion-de-Impacto-del-Programa-de-Escuelas-del-Milenio.pdf",
+          "note": "Policy document 01-2017 identifies two authors. Matching plus differences-in-differences and the smaller wait-list comparison yield different 2016 math results. Policy status: The institutional page and 2025 chronology document operating schools and retrenchment of the original construction plan. The first school opened in 2008. https://educacion.gob.ec/unidades-educativas-del-milenio-pag/"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Evaluación de Impacto sobre logro y matrícula del programa: Unidades Educativas del Milenio",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Marcelo Sebastián Drouet Arias",
+            "year": 2019,
+            "url": "https://repositorio.flacsoandes.edu.ec/bitstream/10469/15903/8/TFLACSO-2019MSDA.pdf"
+          },
+          "evidenceUrl": "https://repositorio.flacsoandes.edu.ec/bitstream/10469/15903/8/TFLACSO-2019MSDA.pdf",
+          "note": "The FLACSO repository PDF identifies the thesis author, advisor and date."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Ecuador: Cronología de las escuelas del milenio (2007-2025)",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://otra-educacion.blogspot.com/2020/01/cronologia-de-las-escuelas-del-milenio.html",
+          "note": "The 2020 post was updated in January 2025. It documents the first opening and later retrenchment."
+        },
+        {
+          "index": 2,
+          "kind": "reference",
+          "title": "Unidades Educativas del Milenio, institutional page",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://educacion.gob.ec/unidades-educativas-del-milenio-pag/",
+          "note": "The official institutional page identifies the program. Treat 2023 as an access year unless a publication date can be sourced."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One main quasi-experimental evaluation shows a math effect in one specification and no significant result in the smaller wait-list comparison. The related thesis is not independent confirmation."
+      }
+    },
+    {
+      "id": "el-salvador-comunidades-solidarias",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2016,
+            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
+            "note": "End date of the original program in ECLAC's series. The follow-on strategy began in 2017."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
+            "note": "Catalog the evaluated original program."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
+            "note": "ECLAC records a transition to a successor strategy."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "School entry (CCT from birth)",
+              "effect": "+8 percentage points",
+              "source": "Barham et al. 2018"
+            },
+            "correct": "Use the age-five enrollment and attainment results from Sánchez Chico et al. (2018).",
+            "evidenceUrl": "https://doi.org/10.18235/0001167",
+            "note": "The Barham citation and pooled school-entry figure could not be verified."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Health visits",
+              "effect": "Increased utilization",
+              "source": "de Brauw & Peterman 2011"
+            },
+            "correct": "Replace with the study's maternal skilled birth attendance and hospital delivery outcomes, with a linked citation.",
+            "evidenceUrl": "https://cgspace.cgiar.org/items/e1c6bac1-443a-43b0-89fe-f479eeb6456f",
+            "note": "De Brauw and Peterman study prenatal and postnatal care plus delivery outcomes. A generic increase in visits obscures the endpoint."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Nutrition",
+              "effect": "Improved dietary diversity",
+              "source": "de Brauw & Peterman 2011"
+            },
+            "correct": "Remove until an outcome-specific source is identified.",
+            "evidenceUrl": "https://cgspace.cgiar.org/items/e1c6bac1-443a-43b0-89fe-f479eeb6456f",
+            "note": "The cited maternal study does not evaluate dietary diversity."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Long-Term Effects of Conditional Cash Transfers: Evidence from a Randomized Experiment in Central America",
+          "verdict": "NOT_FOUND",
+          "corrected": {
+            "authors": "Ana Sánchez Chico, Karen Macours, John A. Maluccio and Marco Stampini",
+            "title": "Six Years of Comunidades Solidarias Rurales: Impacts on School Entry of an Ongoing Conditional Cash Transfer Program in El Salvador",
+            "journal": "IDB Working Paper",
+            "doi": "10.18235/0001167",
+            "url": "https://doi.org/10.18235/0001167",
+            "methodology": "regression-discontinuity",
+            "keyFinding": "Exposure since birth increased enrollment and early grade attainment for children age five near the rollout eligibility cutoff, with smaller effects at age six."
+          },
+          "evidenceUrl": "https://doi.org/10.18235/0001167",
+          "note": "Searched the exact study title, Barham's publication list, Economica and IDB. Barham's randomized early-exposure work was in Nicaragua. The matching Salvadoran finding is from Sánchez Chico, Macours, Maluccio and Stampini (2018), an IDB regression discontinuity study. Policy status: ECLAC dates the original Red Solidaria/Comunidades Solidarias series to 2005–2016. It describes a transition to Familias SosteniblES in 2017. Later budget entries bearing the old label warrant distinguishing the original evaluation cohort from successor activity. https://dds.cepal.org/bpsnc/programa.php?id=16"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Comunidades Solidarias - Informe de Gestión",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://dds.cepal.org/bpsnc/programa.php?id=16",
+          "note": "Searched exact title, FISDL management and budget documents, and the ECLAC bibliography. ECLAC identifies a 2010 FISDL operational report. A 2019 report matching the catalog title could not be identified."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "The actual school-entry and maternal-health papers provide separate, substantive regression discontinuity evaluations. The RCT label and the attributed Barham paper need correction."
+      }
+    },
+    {
+      "id": "el-salvador-educo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Student absences",
+              "effect": "Reduced in EDUCO schools, attributed to enhanced community and parental involvement",
+              "source": "Jimenez and Sawada 1999"
+            },
+            "correct": "Reduced student absences in the instrumental-variable comparison. Describe parental involvement as the authors' interpretation.",
+            "evidenceUrl": "https://doi.org/10.1093/wber/13.3.415",
+            "note": "The comparison estimates participation in EDUCO and does not separately identify the mechanism."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Do Community-Managed Schools Work? An Evaluation of El Salvador's EDUCO Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1093/wber/13.3.415",
+            "methodology": "instrumental-variables"
+          },
+          "evidenceUrl": "https://doi.org/10.1093/wber/13.3.415",
+          "note": "Publisher verifies language and absence findings. The design is quasi-experimental, with municipal EDUCO and traditional-school shares used as instruments. Policy status: The interview-based history traces the 1991 program and wind-down. The World Bank note independently confirms the 1991 start. Historical sources describe the 2009 decision and later payroll transfer, which are distinct milestones. https://drum.lib.umd.edu/items/cf217a5f-d5e5-4fbc-a4aa-973e60333ae4"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "EDUCO: A Community-Managed Education Program in Rural El Salvador (1991-2003)",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Darlyn Meza, José L. Guzmán and Lorena De Varela",
+            "doi": "10.1596/10355"
+          },
+          "evidenceUrl": "https://documents.worldbank.org/curated/en/152771468746340775/pdf/307310ENGLISH0en0breve0Educo.pdf",
+          "note": "The cover identifies three authors and the World Bank's June 2004 en breve series."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "A Comparative Analysis of School-Based Management in Central America",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/978-0-8213-6525-0"
+          },
+          "evidenceUrl": "https://doi.org/10.1596/978-0-8213-6525-0",
+          "note": "World Bank working paper 72 compares community school management programs in Central America."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One observational IV evaluation is cited. The comparative management report does not supply a second independent causal design."
+      }
+    },
+    {
+      "id": "el-salvador-remote-tutoring",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2020,
+            "correct": 2021,
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+            "note": "Fieldwork began with the October–November 2021 baseline. The report does not support a 2020 pilot start."
+          },
+          {
+            "field": "yearEnd",
+            "current": 2021,
+            "correct": 2022,
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+            "note": "Use the 2021–22 study window. The paper describes the eight-week pilot and post-treatment follow-up."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Math learning",
+              "effect": "+0.24 standard deviations",
+              "source": "Angrist et al. 2022"
+            },
+            "correct": "Report the assignment and treatment-on-the-treated estimates separately and cite Zoido et al. (2022).",
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+            "note": "The catalog attributes the result to another study."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Cost-effectiveness",
+              "effect": "Highly cost-effective ($10-20 per student)",
+              "source": "Angrist et al. 2022"
+            },
+            "correct": "Use the Salvadoran trial's cost for eight sessions and cite Zoido et al. (2022).",
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+            "note": "The reported cost differs from the catalog range."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Engagement",
+              "effect": "High participation rates",
+              "source": "Angrist et al. 2022"
+            },
+            "correct": "Report observed take-up with its denominator or remove the qualitative claim.",
+            "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+            "note": "The paper reports participation counts and documents incomplete take-up."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Building Resilient Education Systems: Evidence from Large-Scale Randomized Trials in Five Countries",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Pablo Zoido, Iván Flores, Felipe J. Hevia, Miguel Székely and Eleno Castro",
+            "title": "Tutorías remotas con medios de baja tecnología para acelerar los aprendizajes: evidencia para El Salvador",
+            "journal": "IDB Working Paper",
+            "doi": "10.18235/0004690",
+            "url": "https://doi.org/10.18235/0004690",
+            "keyFinding": "Assignment increased math scores by 0.12 standard deviations. The study reports 0.23 standard deviations for its treatment-on-the-treated estimate and a cost of USD 38 per student for eight sessions."
+          },
+          "evidenceUrl": "https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf",
+          "note": "NBER Working Paper 31208 is dated 2023 and covers India, Kenya, Nepal, the Philippines and Uganda. Use the El Salvador trial instead. The follow-up analysis includes 2,636 students ages 9–14 across three departments. See the discussion of estimands and costs. Policy status: The evaluated intervention was a limited pilot after a late-2021 baseline, documented in a 2022 paper. https://publications.iadb.org/publications/spanish/document/Tutorias-remotas-con-medios-de-baja-tecnologia-para-acelerar-los-aprendizajes--evidencia-para-El-Salvador.pdf"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Acting Now to Protect the Human Capital of Our Children",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Acting Now to Protect the Human Capital of Our Children: The Costs of and Response to COVID-19 Pandemic’s Impact on the Education Sector in Latin America and the Caribbean",
+            "doi": "10.1596/35276"
+          },
+          "evidenceUrl": "https://doi.org/10.1596/35276",
+          "note": "The World Bank report provides regional COVID-19 context and predates the pilot."
+        }
+      ],
+      "evidence": {
+        "current": "moderate"
+      }
+    },
+    {
+      "id": "familias-en-accion",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2023,
+            "evidenceUrl": "https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm",
+            "note": "The 2025 order records the agency's confirmation that Decree 1960 of 2023 ended this program."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm",
+            "note": "Renta Ciudadana operates as the successor."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm",
+            "note": "Renta Ciudadana operates as the successor."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Secondary school attendance",
+              "effect": "+5-7 percentage points",
+              "source": "Attanasio et al. 2010"
+            },
+            "correct": "School participation among children aged 14–17 increased. Use the paper's published study title and estimand.",
+            "evidenceUrl": "https://doi.org/10.1086/648188",
+            "note": "The study reports ages and school participation rather than a secondary-school attendance estimand."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Child labor",
+              "effect": "Significant reduction, especially in rural areas",
+              "source": "Attanasio et al. 2010"
+            },
+            "correct": "Domestic work fell most in relatively more urbanized parts of rural municipalities. Income-generating work showed no significant change.",
+            "evidenceUrl": "https://doi.org/10.1086/648188",
+            "note": "The catalog reverses the geography and obscures which work decreased."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Consumption",
+              "effect": "+15% increase in food consumption",
+              "source": "Attanasio & Mesnard 2006"
+            },
+            "correct": "Qualify as an increase in total household consumption concentrated in food spending, and add the paper to the source list.",
+            "evidenceUrl": "https://doi.org/10.1111/j.1475-5890.2006.00041.x",
+            "note": "The commonly cited average applies to total consumption. The paper reports food by category."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Child Education and Work Choices in the Presence of a Conditional Cash Transfer Programme in Rural Colombia",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Children’s Schooling and Work in the Presence of a Conditional Cash Transfer Program in Rural Colombia",
+            "doi": "10.1086/648188",
+            "methodology": "difference-in-differences",
+            "keyFinding": "School participation rose for adolescents aged 14–17, with a smaller increase for younger children. Domestic work fell mainly in more urbanized parts of the sample and income-generating work did not significantly change."
+          },
+          "evidenceUrl": "https://doi.org/10.1086/648188",
+          "note": "The journal version has a different title and DOI from the catalog. The paper estimates difference-in-differences. Work results are concentrated in domestic work in relatively more urbanized parts of rural municipalities, with no detectable effect on income-generating work. Policy status: Decree 1960 of 2023 ended the former program. The Constitutional Court distinguishes 2023 Familias en Acción obligations from Renta Ciudadana in 2024. https://www.corteconstitucional.gov.co/Relatoria/autos/2025/A419-25.htm"
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Evaluación de Impacto de Familias en Acción",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Evaluación de impacto del programa Más Familias en Acción",
+            "year": 2019,
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf"
+          },
+          "evidenceUrl": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Evaluacion_Impacto_FEA_Informe_Resultado.pdf",
+          "note": "DNP archives the 2019 report on the redesigned Más Familias en Acción program rather than an identifiable 2020 report under the catalog title."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The cited RCT is a difference-in-differences evaluation. Additional direct evidence from separate studies spans quasi-experimental designs, including the DNP evaluation and regression discontinuity research. Establish the rating with the relevant studies listed."
+      }
+    }
+  ]
+}
