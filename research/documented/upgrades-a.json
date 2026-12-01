@@ -1,0 +1,1859 @@
+{
+  "base": "3ad02492",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "chile-beca-vocacion-de-profesor-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-beca-vocacion-de-profesor-2011",
+        "entryType": "documented",
+        "name": "Teaching Vocation Scholarship",
+        "nameLocal": "Beca Vocación de Profesor",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "teachers"
+        ],
+        "summaryShort": "Pays tuition for eligible teacher training students, including degree holders and professionals entering teaching, in exchange for service in publicly funded schools.",
+        "summaryLong": "The Teaching Vocation Scholarship (BVP), run by the Ministry of Education since 2011, pays tuition and the enrollment fee for students who enter accredited teacher education programs (pedagogy, early childhood education and special education) with high admission test scores or a high class rank, and for degree holders and professionals who take a teaching qualification. It does not consider family income. After graduating, recipients must work in schools that receive public funding. At launch, universities that joined the program also had to stop admitting students below a minimum admission score to their teacher education programs, so the program combined a pull for high scorers with a floor that kept low scorers out.",
+        "objectives": [
+          "Give people entering university incentives to train as teachers",
+          "Give new teachers incentives to work in publicly funded schools",
+          "Draw students with high admission scores into teacher education"
+        ],
+        "mechanisms": "The ministry pays the scholarship to the higher education institution, covering the annual tuition and the enrollment fee, with extra benefits for the highest scorers. First-year students qualify through their score on the national admission test or their class rank; a separate track with 500 places serves degree holders and professionals. Recipients commit to working in publicly funded schools after they qualify.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One regression discontinuity study, a 2025 master's thesis, compares 2011 applicants just above and below the 600-point eligibility cutoff. Eligibility raised enrollment in participating teacher education programs by 3.7 percentage points over an 8.7 percent baseline, about 42 percent, and the effect was twice as large for low-income students, most of whom would otherwise not have enrolled in higher education. A difference-in-differences comparison in the same thesis finds that the gap between teachers from participating and non-participating programs widened after the policy by 0.11 standard deviations in teacher value added and 0.12 standard deviations on the national teacher evaluation. The study covers the program's early cohorts and has not been peer reviewed.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment in teacher education at the 600-point cutoff",
+            "effect": "Up 3.7 percentage points over an 8.7 percent baseline (about 42 percent), twice as large for low-income students",
+            "source": "Pal 2025"
+          },
+          {
+            "metric": "Quality of teachers from participating programs",
+            "effect": "Gap with other programs widened by 0.11 standard deviations in teacher value added and 0.12 on the national teacher evaluation",
+            "source": "Pal 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Juan Martín Pal",
+            "year": 2025,
+            "title": "Reclutando Docentes: el Caso de la Beca Vocación de Profesor",
+            "methodology": "regression-discontinuity",
+            "journal": "Master's thesis in economics, Universidad Nacional de La Plata",
+            "url": "https://www.me.econo.unlp.edu.ar/wp-content/uploads/Pal_tesis_final.pdf",
+            "keyFinding": "Among 2011 applicants at the 600-point cutoff, eligibility raised enrollment in participating teacher education programs by 3.7 percentage points over an 8.7 percent baseline (about 42 percent), with twice the effect for low-income students; a difference-in-differences analysis finds teachers from participating programs gained 0.11 standard deviations in value added and 0.12 on the national teacher evaluation after the policy."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_148888.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/2224-beca-vocacion-de-profesor",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed Pal 2025 from the thesis PDF; corrected the baseline enrollment from 8.6 to 8.7 percent and added the teacher quality results"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No beneficiary count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-19-410-1995",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-19-410-1995",
+        "entryType": "documented",
+        "name": "Teacher Performance Bonus System (SNED) Law",
+        "nameLocal": "Ley 19.410",
+        "acronym": "SNED",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 19.410, art. 16"
+        },
+        "yearStart": 1995,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "assessment"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Creates the national performance evaluation system for subsidized schools (SNED), which pays a bonus to teachers in the best-performing schools, and amends the Teachers' Statute.",
+        "summaryLong": "Law 19.410 of 1995 amended the Teachers' Statute and created, from 1996, a performance subsidy for publicly subsidized schools together with the national system that picks the schools that receive it (SNED). Every two years the system scores schools on six factors set in the law: effectiveness (results relative to the population served), improvement over time, initiative, working conditions and operation, equality of opportunity, and participation of teachers and parents. Schools compete within groups of similar schools. Under the current text, the top-scoring schools covering up to 25 percent of each region's enrollment receive the full subsidy, and the next schools, up to 35 percent of enrollment, receive 60 percent of it.",
+        "objectives": [
+          "Reward subsidized schools with excellent performance, judged relative to the students they serve",
+          "Pay the reward to the teachers of those schools as a collective bonus",
+          "Recognize improvement, innovation, equal opportunity and community participation, not only results"
+        ],
+        "mechanisms": "The Ministry of Education scores subsidized schools every two years with a points system that a regulation builds from the six legal factors. The subsidy is a monthly amount per student paid quarterly to school owners, who must pass all of it to teachers: 90 percent is split among all teachers in proportion to their weekly hours, and 10 percent goes to teachers the school singles out for outstanding work. Teachers with a deficient rating are excluded. Technical-vocational schools run under Decree Law 3166 receive an equivalent increase in their funding.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two quasi-experimental studies answer different questions. Comparing subsidized schools with matched fee-paying private schools, which are outside the tournament, Contreras and Rau find that introducing the bonus raised school performance, mostly in schools with a high chance of winning. Mizala and Urquiola use the award cutoff in a regression discontinuity design across five rounds and find no consistent effect of winning on enrollment, tuition or the socioeconomic makeup of students, so families do not appear to respond to the award as a signal of quality. Both studies cover the program's early rounds.",
+        "keyOutcomes": [
+          {
+            "metric": "School performance",
+            "effect": "Positive and significant effect of introducing the bonus tournament, largest in schools very likely to win",
+            "source": "Contreras and Rau 2012"
+          },
+          {
+            "metric": "Enrollment, tuition and student composition of award winners",
+            "effect": "No consistent effect of winning an award across five rounds",
+            "source": "Mizala and Urquiola 2009"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dante Contreras and Tomás Rau",
+            "year": 2012,
+            "title": "Tournament Incentives for Teachers: Evidence from a Scaled-Up Intervention in Chile",
+            "methodology": "difference-in-differences",
+            "journal": "Economic Development and Cultural Change",
+            "doi": "10.1086/666955",
+            "url": "https://ideas.repec.org/a/ucp/ecdecc/doi10.1086-666955.html",
+            "keyFinding": "Comparing public and private subsidized schools with matched fee-paying private schools, introducing the group bonus tournament had a positive and significant effect on school performance, concentrated in schools very likely to win."
+          },
+          {
+            "authors": "Alejandra Mizala and Miguel Urquiola",
+            "year": 2009,
+            "title": "School Markets: The Impact of Information Approximating Schools' Effectiveness",
+            "methodology": "regression-discontinuity",
+            "journal": "Documento de Trabajo 239, Centro de Economía Aplicada, Universidad de Chile",
+            "url": "https://cea-uchile.cl/wp-content/uploads/2020/07/239_MizalaUrquiola-07-08-09.pdf",
+            "keyFinding": "Across five rounds of SNED, schools just above the award cutoff showed no consistent difference in enrollment, tuition or student socioeconomic composition compared with schools just below it."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=30777",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Duplicate check: not a duplicate of chile-teacher-evaluation (that is the 2004 individual teacher evaluation, Evaluación Docente; this is the 1995 school-level bonus)",
+        "Confirmed both studies (Contreras and Rau abstract on IDEAS; Mizala and Urquiola working paper PDF). Cited the 2009 working paper I read; a version was published in the Journal of Development Economics in 2013 (doi 10.1016/j.jdeveco.2013.03.003)",
+        "Rated emerging, not the search's moderate: two quasi-experimental studies on different outcomes, one on performance and one on market response"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of awarded schools or teachers in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-de-calidad-y-equidad-de-la-educacion-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-de-calidad-y-equidad-de-la-educacion-2011",
+        "entryType": "documented",
+        "name": "Quality and Equity in Education Law",
+        "nameLocal": "Ley de Calidad y Equidad de la Educación",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 20.501"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Changes the Teachers' Statute so municipal school principals are chosen through merit-based public competitions and get more power over staff, and adds teacher pay and retirement incentives.",
+        "summaryLong": "Law 20.501 of 2011 changed the Teachers' Statute and other rules for municipal schools. Principal vacancies must be filled through public competitions: a selection committee made up of the head of the municipal education department, a member or representative of the Senior Public Service Council and a teacher from another municipal school, drawn by lot, interviews preselected candidates and sends the school owner a shortlist of three to five, from which the owner appoints the principal. Principals sign a public five-year performance agreement with annual goals and get more authority over their staff. The law also adds teacher pay and retirement incentives.",
+        "objectives": [
+          "Select municipal school principals on merit through open and transparent competitions",
+          "Give principals more authority over their teaching staff, tied to performance agreements",
+          "Improve teacher pay and support the retirement of older teachers"
+        ],
+        "mechanisms": "Each vacancy is advertised with a job profile. External search firms registered with the Civil Service may preselect candidates; the selection committee interviews them and sends a list of three to five to the school owner, who appoints one or declares the competition void. The new principal signs a public performance agreement with annual goals and indicators, lasting five years, and can be asked to step down if results fall below the agreed minimums.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One difference-in-differences study evaluates the change in principal selection. Muñoz and Prem estimate each principal's contribution to students' course grades and compare new appointments in public schools under the reformed process with new appointments in private schools. Public schools appointed more effective principals and their students' outcomes improved; the 2022 working paper version puts the gain at 0.06 standard deviations of principal effectiveness and finds similar results using only differences in the timing of adoption across public schools. The study does not evaluate the law's pay and retirement provisions.",
+        "keyOutcomes": [
+          {
+            "metric": "Effectiveness of newly appointed principals (value added on student course grades)",
+            "effect": "Rose after the reform; 0.06 standard deviations in the 2022 working paper version",
+            "source": "Muñoz and Prem 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Pablo Muñoz and Mounu Prem",
+            "year": 2024,
+            "title": "Managers' Productivity and Recruitment in the Public Sector",
+            "methodology": "difference-in-differences",
+            "journal": "American Economic Journal: Economic Policy",
+            "doi": "10.1257/pol.20220732",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/pol.20220732",
+            "keyFinding": "Comparing new principal appointments in public schools under the reformed selection process with appointments in private schools, public schools appointed more effective principals and their students' outcomes improved; the working paper version estimates a 0.06 standard deviation gain in principal effectiveness."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Pablo Muñoz and Mounu Prem",
+            "year": 2022,
+            "title": "Managers' Productivity and Recruitment in the Public Sector: The Case of School Principals",
+            "source": "Toulouse School of Economics Working Paper 1303",
+            "url": "https://www.tse-fr.eu/sites/default/files/TSE/documents/doc/wp/2022/wp_tse_1303.pdf"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1022346",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=60439",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the study from the AEJ abstract and the TSE working paper, which names Law 20.501 as the reform studied; added the 0.06 standard deviation estimate from the working paper"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of competitions or schools in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011",
+        "entryType": "documented",
+        "name": "Quality Assurance System Law (School Education)",
+        "nameLocal": "Ley del Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvularia, Básica y Media y su Fiscalización",
+        "acronym": "SAC",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 20.529"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "assessment",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Creates the national quality assurance system for preschool to secondary education, with an Education Quality Agency that tests and ranks schools and an Education Superintendency that inspects them.",
+        "summaryLong": "Law 20.529 of 2011 creates the national system for assuring the quality of preschool, primary and secondary education. It works through standards, indicators, census tests, external evaluation, inspection and public information, and it splits functions the ministry used to hold: the new Education Quality Agency evaluates learning and school management and classifies schools, and the new Education Superintendency checks compliance with the rules and the use of public funds and can fine or sanction school owners. The National Education Council approves the main instruments. Schools are placed in four performance categories (high, medium, medium-low and insufficient); those rated insufficient receive closer support and monitoring, and schools that stay insufficient for four consecutive ratings can lose official recognition.",
+        "objectives": [
+          "Assure quality education at every level",
+          "Assure equity, so all students have the same chance of receiving a quality education",
+          "Drive continuous improvement of student learning by building schools' capacity",
+          "Hold schools and other actors in the school system accountable"
+        ],
+        "mechanisms": "The Education Quality Agency runs the SIMCE tests and other indicators and combines them into an index that places each school in one of four categories. The category sets the support and supervision a school receives: schools rated insufficient must prepare improvement plans and receive technical visits and periodic monitoring. The Superintendency handles complaints, inspects schools and sanctions owners who break the rules. Schools that remain insufficient for four consecutive ratings can lose official recognition.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only study found is descriptive. Rojas follows the 633 primary schools rated insufficient in 2016 and the 338 secondary schools rated insufficient in 2017: by 2019, 437 primary schools (69 percent) and 212 secondary schools (62 percent) had moved up a category, while 120 primary and 107 secondary schools stayed insufficient. Without a comparison group these movements cannot be credited to the system's support, since schools with low scores tend to score higher on later measurements anyway. Ratings stopped after 2019, so the closure stage was never applied.",
+        "keyOutcomes": [
+          {
+            "metric": "Schools leaving the insufficient category",
+            "effect": "69 percent of primary schools rated insufficient in 2016 and 62 percent of secondary schools rated insufficient in 2017 moved up by 2019 (no comparison group)",
+            "source": "Rojas 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Armando Rojas J.",
+            "year": 2026,
+            "title": "Entre la mejora y el cierre: el Sistema de Aseguramiento de la Calidad y las trayectorias de las escuelas en riesgo en Chile",
+            "methodology": "descriptive",
+            "journal": "Universidad del Desarrollo, Facultad de Educación",
+            "url": "https://educacion.udd.cl/files/2026/05/sistema-de-aseguramiento-de-la-calidad.pdf",
+            "keyFinding": "Of 633 primary schools rated insufficient in 2016, 437 (69 percent) moved up a category by 2019 and 120 stayed insufficient; of 338 secondary schools rated insufficient in 2017, 212 (62 percent) moved up and 107 stayed insufficient. There is no comparison group."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/125/ley-205292011-sistema-nacional-aseguramiento-calidad-educacion-parvularia-basica-media-su",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1028635",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            125
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Duplicate check: not a duplicate of chile-voucher-system (that is the 1981 voucher financing; this is the 2011 quality assurance institutions)",
+        "Confirmed the Rojas paper and replaced the search's keyFinding with the counts it reports"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of schools covered in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-que-crea-corporacion-denominada-junta-1970",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-que-crea-corporacion-denominada-junta-1970",
+        "entryType": "documented",
+        "name": "Law Creating the National Board of Kindergartens (JUNJI)",
+        "nameLocal": "Ley que crea corporación denominada Junta Nacional de Jardines Infantiles",
+        "acronym": "JUNJI",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 17.301"
+        },
+        "yearStart": 1970,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Creates the National Board of Kindergartens (JUNJI), a public body that creates, plans, coordinates and promotes nurseries and kindergartens.",
+        "summaryLong": "Law 17.301 of 1970 creates the National Board of Kindergartens (JUNJI), an autonomous public corporation, decentralized in its functions and linked to the government through the Ministry of Education. JUNJI is charged with creating and planning, coordinating, promoting and supervising the organization and operation of its own nurseries and kindergartens and of other centers the law places under it. It runs public nursery (sala cuna) and kindergarten levels for children from a few months old to school age.",
+        "objectives": [
+          "Create and plan nurseries and kindergartens across the country",
+          "Coordinate, promote and supervise how kindergartens are organized and run",
+          "Make sure kindergartens work properly and meet quality standards for the care and education of young children"
+        ],
+        "mechanisms": "JUNJI is governed by a national council chaired by the Minister of Education and run by an executive vice president, with a technical committee that proposes rules for guidance, evaluation and supervision. It runs centers directly and oversees others. The law required JUNJI to approve a national plan for creating kindergartens. Its centers group children by age, from the younger nursery level (from about three months) to the upper middle level (up to about four years).",
+        "evidenceQuality": "low",
+        "impactSummary": "One longitudinal study with a comparison group evaluates JUNJI centers. Seguel and coauthors followed 427 children in 41 JUNJI centers and 184 children of similar socioeconomic background who did not attend nursery, testing them yearly with the Battelle Developmental Inventory. Using propensity score matching and regression, about 80 percent of children developed normally whether they attended JUNJI or stayed at home, and starting attendance at age 3 appeared to have a positive effect. The quality of teaching with infants and family attitudes toward learning explained most of children's development. The design relies on matching on observed traits, and both groups lost children over the years.",
+        "keyOutcomes": [
+          {
+            "metric": "Child development (Battelle Developmental Inventory)",
+            "effect": "About 80 percent developed normally in both JUNJI and home-care groups; starting at age 3 associated with better development",
+            "source": "Seguel et al. 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ximena Seguel, Marta Edwards, Marta Hurtado, Javiera Bañados, Magdalena Covarrubias, Alejandra Wormald, Astrid de Amesti, Margarita Chadwick, Héctor Galaz and Alejandra Sánchez",
+            "year": 2012,
+            "title": "¿Qué Efecto Tiene Asistir a Sala Cuna y Jardín Infantil Desde los Tres Meses Hasta los Cuatro Años de Edad? Estudio Longitudinal en la Junta Nacional de Jardines Infantiles",
+            "methodology": "propensity-score",
+            "journal": "Psykhe",
+            "doi": "10.7764/psykhe.21.2.547",
+            "url": "https://www.redalyc.org/pdf/967/96725078008.pdf",
+            "keyFinding": "In a sample of 427 children in 41 JUNJI centers and 184 comparison children at home, about 80 percent developed normally in both groups; starting attendance at age 3 appeared to have a positive effect on development."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/131/ley-173011970-creacion-corporacion-denominada-junta-nacional-jardines-infantiles-junji",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28904",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            131
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the Psykhe article from the full text; author order follows the article (Seguel first), corrected the spelling Worlmald to Wormald",
+        "Mapped methodology matching to propensity-score",
+        "Rated low, not the search's emerging: one study that rests on matching on observed traits with attrition"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No enrollment count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-que-crea-el-sistema-de-desarrollo-2016",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-que-crea-el-sistema-de-desarrollo-2016",
+        "entryType": "documented",
+        "name": "Teacher Professional Development System Law",
+        "nameLocal": "Ley que crea el Sistema de Desarrollo Profesional Docente y modifica otras normas",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 20.903"
+        },
+        "yearStart": 2016,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "teachers"
+        ],
+        "summaryShort": "Creates a teacher career with stages tied to pay, induction and mentoring for new teachers, more non-teaching hours, and stricter entry rules for teacher training programs.",
+        "summaryLong": "Law 20.903 of 2016 creates the Teacher Professional Development System through a new title of the Teachers' Statute. It applies to teachers in publicly funded schools and to technical and management staff in municipal education departments. The system has two parts: a recognition and promotion system, in which teachers move up career stages after an evaluation of their experience and their subject and teaching knowledge, with pay rising at each stage; and a training support system. Three stages lead to the expected level of professional development, and two more are voluntary for teachers who want to go further. The law also adds induction and mentoring for new teachers, more non-teaching hours, and stricter entry rules for teacher training programs.",
+        "objectives": [
+          "Recognize and promote teachers' progress to an expected level of professional development",
+          "Offer an attractive career so that teachers keep teaching in the classroom",
+          "Improve teachers' work by updating their subject and teaching knowledge and through collaboration with colleagues"
+        ],
+        "mechanisms": "Teachers are placed in one of five stages (Initial, Early, Advanced, Expert I and Expert II) according to their years of experience and the results of an evaluation of their teaching and a subject knowledge test; each stage carries a higher pay allowance. Teachers entered the new system in groups, starting in 2016. New teachers receive induction with a mentor, and the share of contract hours set aside for non-teaching work rises.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One difference-in-differences study uses the phased roll-out, comparing students of teachers evaluated under the new system in 2016 with students of teachers evaluated from 2018 on, across more than 500,000 student-teacher-year matches. The 2022 working paper finds precisely estimated null effects on SIMCE math and language scores. A later version accepted at the Journal of Labor Economics reports no significant average gain but positive effects among teachers facing the strongest incentives. The study covers the career-stage incentives, not induction, mentoring or the entry rules for teacher training.",
+        "keyOutcomes": [
+          {
+            "metric": "Student SIMCE math and language scores",
+            "effect": "Precisely estimated null average effect",
+            "source": "Araya-Córdova et al. 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Patricio Araya-Córdova, Dante Contreras, Jorge Rodríguez and Paulina Sepúlveda",
+            "year": 2022,
+            "title": "Getting Teachers Back to School: Teacher Incentives and Student Outcomes",
+            "methodology": "difference-in-differences",
+            "journal": "Serie Documentos de Trabajo 530, Departamento de Economía, Universidad de Chile",
+            "url": "https://econ.uchile.cl/uploads/publicacion/6da7f9e29954e22deff380eb11eddf206ae66a62.pdf",
+            "keyFinding": "Using the gradual roll-out of the 2016 teacher career system and over 500,000 student-teacher-year matches, the study finds precisely estimated null effects on students' SIMCE math and language scores."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Human Development Lab, Universidad de los Andes",
+            "year": 2026,
+            "title": "Jorge Rodríguez publishes a paper on teacher incentives and student achievement at the Journal of Labor Economics",
+            "source": "Universidad de los Andes",
+            "url": "https://hdl.uandes.cl/noticias/260514_news/"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4517/programa-asignacion-desempeno-colectivo-adeco",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1087343",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=60439",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2937
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Duplicate check: not a duplicate of chile-teacher-evaluation (the 2004 evaluation system; this 2016 law builds a career and pay ladder on top of it)",
+        "Could not open the search's Dropbox copy of the 2025 version; cited the 2022 working paper I read instead and dropped the 0.10 and 0.08 standard deviation figures I could not verify. Described the accepted JOLE version only from the university news item"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No teacher count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-que-establece-normas-para-el-financiamiento-2005",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-que-establece-normas-para-el-financiamiento-2005",
+        "entryType": "documented",
+        "name": "State-Guaranteed Student Loan (CAE)",
+        "nameLocal": "Ley que establece normas para el financiamiento de estudios de educación superior",
+        "acronym": "CAE",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 20.027"
+        },
+        "yearStart": 2005,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Creates a student loan for higher education at accredited institutions, lent by banks and guaranteed by the State and the institutions.",
+        "summaryLong": "Law 20.027 of 2005 creates the State-Guaranteed Credit (CAE), a loan for undergraduate study at accredited higher education institutions that join the system. Banks lend the money; the State guarantees up to 90 percent of capital and interest, and the institution where the student enrolls also guarantees the loan, so it must repay the lender if the student drops out. A public commission runs the system. Among students who meet the academic requirements, the guarantee goes first to those from lower-income families. Today the loan is set in UF at a 2 percent rate, and graduates who are behind can reschedule and ask to cap payments at 10 percent of income.",
+        "objectives": [
+          "Finance higher education for students who need it, through bank loans backed by the State",
+          "Give priority to students from lower-income families among those who meet the academic requirements",
+          "Define and evaluate policies for higher education financing instruments"
+        ],
+        "mechanisms": "The Comisión Ingresa administers the system. Banks grant the loans, the State guarantees up to 90 percent of capital and interest, and the accredited institution guarantees the loan while the student studies. Allocation favors students with less favorable socioeconomic conditions. Borrowers can ask to reduce installments to 10 percent of income or to suspend payment while unemployed.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two studies find that the loan raises enrollment. Solis uses the admission test score that makes students eligible for either this loan or the university solidarity fund in a regression discontinuity design: loan eligibility doubled immediate college enrollment, raised the chance of ever enrolling by 50 percent, and closed the income gap in enrollment and years of college. Rau, Rojas and Urzúa estimate a model of schooling decisions on administrative data and find that the loan raised enrollment by 24 percent and cut first-year dropout, but beneficiaries earned up to 6.4 percent less than similar nonbeneficiaries, which the authors link to selection and to institutions' incentives to retain students. Solis's estimates pool the two loan programs.",
+        "keyOutcomes": [
+          {
+            "metric": "Immediate college enrollment",
+            "effect": "Doubled for students just eligible for a loan (CAE or solidarity fund)",
+            "source": "Solis 2017"
+          },
+          {
+            "metric": "Probability of ever enrolling",
+            "effect": "Up 50 percent at the eligibility threshold",
+            "source": "Solis 2017"
+          },
+          {
+            "metric": "First-year dropout",
+            "effect": "Down 6.8 percent at universities and 64.3 percent at technical and professional institutes",
+            "source": "Rau, Rojas and Urzúa 2014"
+          },
+          {
+            "metric": "Earnings",
+            "effect": "Beneficiaries earned up to 6.4 percent less than nonbeneficiaries",
+            "source": "Rau, Rojas and Urzúa 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Alex Solis",
+            "year": 2017,
+            "title": "Credit Access and College Enrollment",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Political Economy",
+            "doi": "10.1086/690829",
+            "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690829.html",
+            "keyFinding": "Among Chilean applicants near the admission test score that gives eligibility for the State-Guaranteed Credit or the university solidarity fund, loan eligibility doubled immediate college enrollment, raised the probability of ever enrolling by 50 percent, and closed the income gap in enrollment and years of college."
+          },
+          {
+            "authors": "Tomás Rau, Eugenio Rojas and Sergio Urzúa",
+            "year": 2014,
+            "title": "Loans for Higher Education: Does the Dream Come True?",
+            "methodology": "quasi-experimental",
+            "journal": "Working paper, January 2014 draft (NBER Working Paper 19138)",
+            "doi": "10.3386/w19138",
+            "url": "https://economics.ucr.edu/wp-content/uploads/2019/10/Urzua-paper-for-1-19-14-job-talk-seminar.pdf",
+            "keyFinding": "A sequential schooling model estimated on administrative data finds the State-Guaranteed Loan raised the probability of enrolling in higher education by 24 percent and reduced first-year dropout (6.8 percent at universities, 64.3 percent at technical and professional institutes), while beneficiaries earned up to 6.4 percent less than nonbeneficiaries."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/9583-credito-con-garantia-estatal-cae",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=239034",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed Solis 2017 (JPE abstract on IDEAS) and Rau, Rojas and Urzúa (author draft PDF); added effect sizes from the papers",
+        "Mapped the structural model of Rau et al. to quasi-experimental, the closest enum value"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No borrower count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-que-modifica-la-ley-18-591-y-establece-1994",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-que-modifica-la-ley-18-591-y-establece-1994",
+        "entryType": "documented",
+        "name": "Solidarity University Credit Funds Law",
+        "nameLocal": "Ley que modifica la Ley 18.591 y establece normas sobre fondos solidarios de crédito universitario",
+        "acronym": "FSCU",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 19.287"
+        },
+        "yearStart": 1994,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Sets up a solidarity credit fund at each traditional university that lends tuition to students, with repayment tied to the graduate's income.",
+        "summaryLong": "Law 19.287 of 1994 amends Law 18.591 to set up a solidarity university credit fund at each university that receives direct public funding, the traditional universities of the Council of Rectors (CRUCH). Each fund belongs to its university and is financed by the annual budget law, voluntary contributions from graduates and donations; budget money is shared among the funds according to the socioeconomic makeup of each university's students. The law also creates a single system for accrediting students' socioeconomic status. Repayment depends on income: graduates pay a share of what they earn, and those with very low income owe nothing that year.",
+        "objectives": [
+          "Lend tuition to students at traditional universities who cannot pay it",
+          "Tie repayment to the graduate's income",
+          "Allocate public money according to how many low-income students each university serves"
+        ],
+        "mechanisms": "Students apply through the Ministry of Education's student benefits process. The credit is set in UTM at a 2 percent annual rate and covers all or part of the reference tuition: the full amount for students in the 60 percent most vulnerable households and between half and all of it for those between 60 and 80 percent; applicants also need a minimum average admission test score. Repayment starts two years after graduation at 5 percent of the previous year's income, and debtors whose average monthly income is below six UTM make no annual payment.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "The one study is Solis's regression discontinuity design at the admission test score that makes students eligible for either this fund or the State-Guaranteed Credit. Loan eligibility doubled immediate college enrollment, raised the probability of ever enrolling by 50 percent, and closed the gap in enrollment and years of college between richer and poorer students. The estimate pools the two loan programs, so it does not isolate the solidarity fund, which only finances study at traditional universities.",
+        "keyOutcomes": [
+          {
+            "metric": "Immediate college enrollment",
+            "effect": "Doubled for students just eligible for a loan (solidarity fund or CAE)",
+            "source": "Solis 2017"
+          },
+          {
+            "metric": "Income gap in enrollment and years of college",
+            "effect": "Effectively closed by loan eligibility",
+            "source": "Solis 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Alex Solis",
+            "year": 2017,
+            "title": "Credit Access and College Enrollment",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Political Economy",
+            "doi": "10.1086/690829",
+            "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-690829.html",
+            "keyFinding": "Among Chilean applicants near the admission test score that gives eligibility for the State-Guaranteed Credit or the university solidarity fund, loan eligibility doubled immediate college enrollment, raised the probability of ever enrolling by 50 percent, and closed the income gap in enrollment and years of college."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/2251-fondo-solidario-de-credito-universitario",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=30654",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed Solis 2017 from the JPE abstract, which studies two loan programs available above the same test threshold; stated in impactSummary that the estimate pools them"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No borrower count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-liceos-bicentenario-de-excelencia-2010",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-liceos-bicentenario-de-excelencia-2010",
+        "entryType": "documented",
+        "name": "Liceos Bicentenario de Excelencia",
+        "nameLocal": "Liceos Bicentenario de Excelencia",
+        "country": "chile",
+        "instrument": {
+          "type": "program",
+          "reference": "Ley 20.407 (Presupuestos 2010), asignación Liceos Bicentenario de Excelencia; Resolución 443 de 2010 (criterios de selección)"
+        },
+        "yearStart": 2010,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "infrastructure",
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Selects public and subsidized high schools to become high-performing schools and funds their infrastructure, equipment and pedagogical support.",
+        "summaryLong": "Liceos Bicentenario de Excelencia began with a 2010 budget line that funds replacement, repair and expansion of buildings, equipment and furniture for schools selected to become high-performing secondary schools. Owners of public and subsidized schools apply with one of three kinds of project: opening a new school of high academic demand, converting an existing school to a new demanding educational project, or expanding a school that has already shown good results. The Ministry of Education selects projects against published criteria, and selected schools receive infrastructure, equipment and pedagogical support. Since the national school admission system (SAE) took over admissions, oversubscribed Liceos Bicentenario fill their places through its random tie-breaking.",
+        "objectives": [
+          "Open or convert public and subsidized secondary schools into schools of high academic demand",
+          "Expand places in schools that have already shown good results",
+          "Fund the buildings and equipment these schools need"
+        ],
+        "mechanisms": "The ministry calls for projects, and school owners apply under the new, converted or expanded categories. Selected projects receive budget transfers for construction, repair, equipment and furniture, along with pedagogical support from the ministry. Students apply through the national admission system; when a school has more applicants than places, the system's random tie-breaking decides who gets in.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study uses the random tie-breaking of the admission system in the 2018 and 2019 rounds, comparing applicants offered a place at their first-choice oversubscribed Liceo Bicentenario with applicants who were not. An offer raised tenth-grade SIMCE reading and math scores by about 0.2 standard deviations on average in both cohorts and in academic and technical schools, except technical-track math in 2023. Results on the university admission test were mixed, school grade and class-rank scores fell by about 0.12 to 0.14 standard deviations, and grade repetition rose 4 to 5 percentage points in academic schools in 2019. The estimates apply to oversubscribed schools and measure attending one compared with the school a student would otherwise attend, not the effect of the funding itself.",
+        "keyOutcomes": [
+          {
+            "metric": "Tenth-grade SIMCE reading and math",
+            "effect": "About 0.2 standard deviations higher with a first-choice offer, except technical-track math in 2023",
+            "source": "Jervis, Meghir and Mizala 2025"
+          },
+          {
+            "metric": "School grades and class-rank scores (NEM and Ranking)",
+            "effect": "About 0.12 to 0.14 standard deviations lower",
+            "source": "Jervis, Meghir and Mizala 2025"
+          },
+          {
+            "metric": "Grade repetition (academic track)",
+            "effect": "Up 4 to 5 percentage points in 2019",
+            "source": "Jervis, Meghir and Mizala 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Pamela Jervis, Costas Meghir and Alejandra Mizala",
+            "year": 2025,
+            "title": "Evaluación de impacto programa Liceos Bicentenario de Excelencia en resultados académicos y socioemocionalidad de estudiantes en Chile",
+            "methodology": "quasi-experimental",
+            "journal": "Dirección de Presupuestos, Fondo de Evaluación de Impacto",
+            "url": "https://www.dipres.gob.cl/597/articles-383677_r_ejecutivo_institucional.pdf",
+            "keyFinding": "Using the admission system's random tie-breaking for the 2018 and 2019 application rounds, a first-choice offer at an oversubscribed Liceo Bicentenario raised tenth-grade SIMCE reading and math scores by about 0.2 standard deviations (except technical-track math in 2023), lowered school grade and class-rank scores by about 0.12 to 0.14 standard deviations, and had mixed effects on university admission test scores."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1053422",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-430883_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the DIPRES evaluation; corrected the cohorts (SAE application rounds 2018 and 2019, entering seventh grade or first year of secondary in 2019 and 2020) and added the negative grade, class-rank and repetition results",
+        "Kept methodology quasi-experimental: identification comes from the admission system's lottery tie-breaker, not a designed trial, and the estimate compares schools, not funding"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of schools in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-de-acompanamiento-y-acceso-efectivo-a-2014",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-de-acompanamiento-y-acceso-efectivo-a-2014",
+        "entryType": "documented",
+        "name": "Access and Support Program for Higher Education (PACE)",
+        "nameLocal": "Programa de Acompañamiento y Acceso Efectivo a la Educación Superior",
+        "acronym": "PACE",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2014,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Prepares students in their final two years at participating high schools and lets eligible graduates apply for reserved places and receive support if admitted to partner institutions.",
+        "summaryLong": "PACE, run by the Ministry of Education since 2014, works with public secondary schools that serve vulnerable students. Students in their last two years at participating schools take part in activities that prepare them for higher education. Students who finish near the top of their school's class ranking and take the admission tests can claim places reserved for PACE at partner higher education institutions, and those who enroll receive academic leveling and psychosocial support during the first year to help them stay.",
+        "objectives": [
+          "Help students from public secondary schools enter higher education",
+          "Help them complete their higher education"
+        ],
+        "mechanisms": "Participation is automatic for students at PACE schools; there is no application. Partner institutions offer places reserved for PACE students on top of regular admission. Eligibility depends on class rank (originally the top 15 percent of the school's graduates; for the 2026 admission process, the top 25 percent or a high ranking score) and on taking the required admission tests. In higher education, partner institutions provide academic leveling and psychosocial support in the first year.",
+        "evidenceQuality": "moderate",
+        "impactSummary": "Both studies use the 2016 expansion, in which 64 of 220 eligible schools were randomly chosen to join PACE. The government evaluation found no change in overall higher education enrollment, but university enrollment rose by 3 percentage points and enrollment at professional institutes fell by 3 points; students also entered programs with about 3 percent higher expected earnings and were 1.4 points more likely to enter one of the ten top-ranked universities. Carlana, Miglino and Tincani follow these students into the labor market and, combining the experiment with the class-rank cutoff, find positive labor market effects for the average targeted student, especially women, but higher dropout and worse labor market outcomes for students who were only just eligible.",
+        "keyOutcomes": [
+          {
+            "metric": "Overall higher education enrollment",
+            "effect": "No significant change",
+            "source": "Cooper et al. 2019"
+          },
+          {
+            "metric": "University enrollment",
+            "effect": "Up 3 percentage points, with professional institute enrollment down 3 points",
+            "source": "Cooper et al. 2019"
+          },
+          {
+            "metric": "Labor market outcomes",
+            "effect": "Positive for the average targeted student, especially women; negative for marginally eligible students, who also dropped out more",
+            "source": "Carlana, Miglino and Tincani 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ryan Cooper, Javier Guevara, Mario Rivera, Antonia Sanhueza and Michela Tincani",
+            "year": 2019,
+            "title": "Evaluación de impacto del programa PACE",
+            "methodology": "rct",
+            "journal": "Dirección de Presupuestos, Ministerio de Hacienda",
+            "url": "https://www.dipres.gob.cl/597/articles-189322_informe_final.pdf",
+            "keyFinding": "In the 2016 school-level randomization (64 of 220 eligible schools), PACE had no effect on overall higher education enrollment but raised university enrollment by 3 percentage points, lowered professional institute enrollment by 3 points, raised the expected earnings of the chosen program by about 3 percent and raised entry to the ten top-ranked universities by 1.4 points."
+          },
+          {
+            "authors": "Michela Carlana, Enrico Miglino and Michela M. Tincani",
+            "year": 2024,
+            "title": "How Far Can Inclusion Go? The Long-term Impacts of Preferential College Admissions",
+            "methodology": "rct",
+            "journal": "NBER Working Paper 32525",
+            "doi": "10.3386/w32525",
+            "url": "https://nber.org/system/files/working_papers/w32525/w32525.pdf",
+            "keyFinding": "Using the randomized expansion of PACE and the admission cutoff, the program had positive labor market effects for the average targeted student, especially women, driven by the selectivity of the colleges attended; marginally eligible students had higher dropout and negative labor market outcomes."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_147037.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/36618-programa-de-acceso-a-la-educacion-superior-pace",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the DIPRES evaluation from the report and added the program-quality results",
+        "Could not open the CEPR page the search cited (blocked); cited the NBER Working Paper 32525 version I read, which lists Carlana, Miglino and Tincani as authors (Sara Chiuri is thanked as a research assistant). The search's claim of no significant average labor market improvement comes from a later revision I could not read; the NBER version reports positive average effects, so I used that"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of schools or students in the sources opened beyond the 2016 experiment"
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-de-alimentacion-escolar-1964",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-de-alimentacion-escolar-1964",
+        "entryType": "documented",
+        "name": "School Feeding Program",
+        "nameLocal": "Programa de Alimentación Escolar",
+        "acronym": "PAE",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1964,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Serves daily breakfasts, lunches and snacks to vulnerable students in public and subsidized schools, from preschool to secondary and adult education.",
+        "summaryLong": "The School Feeding Program (PAE), run by JUNAEB, has served meals in Chilean schools since 1964. It provides breakfasts, lunches, snacks, afternoon meals and dinners during the school year to students in social, economic, psychological or biological disadvantage who attend preschool, primary, secondary or adult education in municipal schools, schools run by the local public education services, or subsidized private schools that join the program. JUNAEB assigns rations to each school and the school decides which students receive them. Private companies prepare and serve the meals under contract. The program also feeds children in JUNJI centers, JUNAEB residences and state residential care, and gives gluten-free food baskets to students with celiac disease.",
+        "objectives": [
+          "Cover part of the daily nutritional needs of vulnerable students",
+          "Help students enroll and stay in school, reducing absenteeism and dropout"
+        ],
+        "mechanisms": "JUNAEB contracts private caterers and assigns a number of rations to each participating school; school staff choose which students receive them. Service covers school days and extracurricular activities, including winter and summer breaks. In the period McEwan studied, schools with higher vulnerability scores received higher-calorie meals.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One regression discontinuity study evaluates the program's targeting rule. McEwan compares rural public schools just above and below the vulnerability score that assigned higher-calorie meals and finds no effect, across a range of specifications and samples, on enrollment, attendance, age at first-grade entry, grade repetition or fourth-grade test scores. The study measures the effect of more calories for schools near the cutoff, not the effect of receiving school meals at all, and the author suggests the program should focus on the nutritional content of meals rather than calories.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment, attendance, repetition and fourth-grade test scores",
+            "effect": "No effect of higher-calorie meals at the targeting cutoff",
+            "source": "McEwan 2013"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Patrick J. McEwan",
+            "year": 2013,
+            "title": "The impact of Chile's school feeding program on education outcomes",
+            "methodology": "regression-discontinuity",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2012.08.006",
+            "url": "https://ideas.repec.org/a/eee/ecoedu/v32y2013icp122-139.html",
+            "keyFinding": "In rural public schools near the cutoff that assigned higher-calorie meals, additional calories had no effect on enrollment, attendance, first-grade entry age, grade repetition or fourth-grade test scores across a range of specifications and samples."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/145/programa-alimentacion-escolar-pae",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/2095-programa-de-alimentacion-escolar-pae",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_144689.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-430891_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            145,
+            2388
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Duplicate check: no documented Chile school feeding entry exists",
+        "Confirmed McEwan 2013 from the abstract"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No ration or student count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-educativo-alternativo-de-atencion-del-1990",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-educativo-alternativo-de-atencion-del-1990",
+        "entryType": "documented",
+        "name": "Alternative Early Childhood Education Program (JUNJI)",
+        "nameLocal": "Programa Educativo Alternativo de Atención del Párvulo",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1990,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Runs preschool services for vulnerable children under six with no access to regular kindergartens, through workplace, indigenous, community (PMI) and cultural center (CECI) modalities.",
+        "summaryLong": "JUNJI's alternative early childhood program, running since 1990, serves children under six in vulnerable conditions who have no access to a regular kindergarten, mostly in rural areas or places where demand is low or temporary. It works through several modalities: workplace centers, programs for Indigenous peoples, the community-run Program for Improving Child Care (PMI), and cultural centers for young children (CECI). Families take an active part, and groups work under early childhood technicians or community agents in spaces that communities set up under agreements with JUNJI.",
+        "objectives": [
+          "Give children up to age 6 in areas with low or temporary demand access to quality early education",
+          "Reach vulnerable children who have no place in a regular kindergarten",
+          "Involve families as key actors in their children's education"
+        ],
+        "mechanisms": "Communities and local organizations sign agreements with JUNJI and provide the space; JUNJI funds and supervises the service. In the PMI modality, created in 1993 under the Ministry of Education and moved to JUNJI in 2007, community organizations run educational projects with community agents rather than specialized staff. Other modalities serve children of working parents, Indigenous communities and cultural centers.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only evaluation covers the PMI modality. As part of a 2012 government program review, evaluators tested 74 children in 8 PMI groups chosen on purpose, not at random, with JUNJI's pedagogical assessment instrument: 23.1 percent reached the expected general learning levels, compared with 80.2 percent of children in JUNJI's Jardín Familiar program tested in 2010. The evaluators say the sample is not representative and that a representative study is needed to confirm the result. No study covers the other modalities.",
+        "keyOutcomes": [
+          {
+            "metric": "Children reaching expected learning levels (PMI groups)",
+            "effect": "23.1 percent in a purposive sample of 74 children, against 80.2 percent in Jardín Familiar in 2010",
+            "source": "Salas, Barría and Reveco 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Víctor Salas Opazo, Carla Barría Cisterna and Ofelia Reveco Vergara",
+            "year": 2012,
+            "title": "Programa de Mejoramiento de Atención a la Infancia (PMI): Evaluación de Programas Gubernamentales, resumen ejecutivo",
+            "methodology": "descriptive",
+            "journal": "Dirección de Presupuestos, Evaluación de Programas Gubernamentales",
+            "url": "https://www.dipres.gob.cl/597/articles-141204_r_ejecutivo_institucional.pdf",
+            "keyFinding": "In a purposive, non-representative sample of 74 children in 8 PMI groups, 23.1 percent reached the expected general learning levels on JUNJI's assessment instrument, compared with 80.2 percent of children in the Jardín Familiar program assessed in 2010."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4035/programa-educativo-alternativo-atencion-parvulo",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_147034.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-386867_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1057,
+            4035
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the DIPRES review; added the sample size (74 children) and the evaluators' own caveat. The study covers only the PMI modality, stated in impactSummary"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No enrollment count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-habilidades-para-la-vida-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-habilidades-para-la-vida-1998",
+        "entryType": "documented",
+        "name": "Skills for Life",
+        "nameLocal": "Programa Habilidades para la Vida",
+        "acronym": "HPV",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1998,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "inclusive-ed"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Funds local teams that run psychosocial promotion, screening and prevention work with students from prekindergarten to the last year of secondary school and their school communities in publicly funded schools.",
+        "summaryLong": "Skills for Life, run by JUNAEB since 1998, funds local teams, mostly municipal, that do psychosocial work in publicly funded schools. Teams run promotion activities with whole school communities, screen students for psychosocial risk, and run prevention work with students at risk and their families and teachers. The program has three cycles: HPV 1 from prekindergarten to fourth grade, focused on adjusting to school; HPV 2 from fifth to eighth grade, focused on school climate and wellbeing; and HPV 3 from seventh grade to the end of secondary school, for students at psychosocial risk.",
+        "objectives": [
+          "Help children adjust successfully to school in the early grades",
+          "Build social, cognitive and emotional skills and raise wellbeing and school performance",
+          "Detect and prevent psychosocial risk so that students complete their schooling"
+        ],
+        "mechanisms": "JUNAEB funds projects run by municipalities, municipal corporations, local public education services and nonprofits, chosen through public calls. The teams work in municipal and priority subsidized schools with universal promotion activities for students, parents and teachers, screening for psychosocial risk, and preventive workshops for students identified as at risk, with referral to specialized care when needed. The program also supports school communities hit by disasters or emergencies.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One randomized experiment evaluates the workshops for second graders. De Chaisemartin and Navarrete randomly assigned 172 second-grade classes in Santiago-area municipalities to receive the program's workshops in the first or second semester, which lets them estimate effects on eligible students and on their classmates. They find no effect on eligible students' disruptive behavior, mental health or academic achievement, and so no spillovers to classmates, and suggest that very disruptive students may undermine the workshops. The study covers one component over a short period.",
+        "keyOutcomes": [
+          {
+            "metric": "Disruptive behavior, mental health and achievement of eligible second graders",
+            "effect": "No effect",
+            "source": "de Chaisemartin and Navarrete 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Clément de Chaisemartin and Nicolás Navarrete H.",
+            "year": 2020,
+            "title": "The direct and spillover effects of a nationwide socio-emotional learning program for disruptive students",
+            "methodology": "rct",
+            "journal": "arXiv working paper 2004.08126",
+            "url": "https://www.povertyactionlab.org/sites/default/files/research-paper/5355_The-Direct-and-Spillover-Effects-of-a-Nationwide_Socio-emotional-Learning_Program-forDisruptive_Students-Chaisemartin-Navarrete_April2020.pdf",
+            "keyFinding": "Randomizing 172 second-grade classes to receive Skills for Life workshops in the first or second semester, the study finds no effect on eligible students' disruptiveness, mental health or academic achievement, and no spillovers on classmates."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4044/programa-habilidades-vida",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/2080-programa-habilidades-para-la-vida-hpv",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_144390.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-430892_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4044
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the RCT from the working paper PDF",
+        "Rated emerging, not the search's moderate: one RCT that randomizes only the semester of delivery, covers one component in one area and measures short-run outcomes"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No count of schools or students in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-yo-elijo-mi-pc-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-yo-elijo-mi-pc-2009",
+        "entryType": "documented",
+        "name": "I Choose My PC (now ICT Access Grant)",
+        "nameLocal": "Programa Yo Elijo Mi PC",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2009,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Gives laptops with software and internet access to eligible public school seventh graders and equivalent cohorts and to eligible special education and vulnerable subsidized private school students.",
+        "summaryLong": "I Choose My PC, run by JUNAEB since 2009, gives a computer kit to seventh graders in publicly funded schools. From 2016 students in municipal schools received kits through a sister program, Me Conecto para Aprender, and the two were later merged into the ICT Access Grant (Beca TIC). The kit includes a laptop, educational software and a year of mobile internet. In the years evaluated (2015 to 2017), eligible students in the first priority group of the national vulnerability system were ranked by their grade average in fourth and fifth grade, and those above a cutoff set by the number of kits available received one.",
+        "objectives": [
+          "Narrow the digital gap between students from different income levels",
+          "Give seventh graders ICT tools suited to study: hardware, software, digital content and connectivity"
+        ],
+        "mechanisms": "JUNAEB buys the kits from private suppliers and hands them out at the school year's delivery events. The grant has no application and no appeal. Today seventh graders in public schools, students in seventh grade of special education and adults in the equivalent level qualify, together with vulnerable students at eligible subsidized private schools, as long as they have not received a computer from the earlier programs.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One regression discontinuity study by the Budget Office compares students just above and below the grade-average cutoff in the 2015 to 2017 cohorts. At the 95 percent confidence level it finds no effect on grades or attendance from seventh grade to tenth grade, and none on responsibility, motivation, persistence or use of technology for study. The 2015 cohort, which included municipal schools, gives the same null result for Me Conecto para Aprender. The estimates apply to students near the cutoff and predate the pandemic.",
+        "keyOutcomes": [
+          {
+            "metric": "Grades and attendance from seventh to tenth grade",
+            "effect": "No statistically significant effect",
+            "source": "DIPRES 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dirección de Presupuestos",
+            "year": 2022,
+            "title": "Evaluación de impacto del programa Yo Elijo mi PC",
+            "methodology": "regression-discontinuity",
+            "journal": "Dirección de Presupuestos, Departamento de Evaluación y Transparencia Fiscal",
+            "url": "https://www.dipres.gob.cl/597/articles-266614_r_ejecutivo_institucional.pdf",
+            "keyFinding": "For students near the grade-average cutoff in the 2015 to 2017 cohorts, the computer kit had no statistically significant effect at the 95 percent level on grades or attendance from seventh to tenth grade, or on noncognitive skills and use of technology for study."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/151/programa-yo-elijo-mi-pc",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_146328.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.chileatiende.gob.cl/fichas/10502-beca-de-acceso-a-tecnologia-informacion-y-comunicacion-tic",
+            "label": "ChileAtiende",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            151
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the DIPRES evaluation and added the noncognitive and Me Conecto para Aprender results"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No kit count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-crea-la-red-nacional-de-cuido-y-desarrollo-2014",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-crea-la-red-nacional-de-cuido-y-desarrollo-2014",
+        "entryType": "documented",
+        "name": "National Child Care and Development Network (REDCUDI) law",
+        "nameLocal": "Crea la Red Nacional de Cuido y Desarrollo Infantil",
+        "acronym": "REDCUDI",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 9220 de 24/03/2014"
+        },
+        "yearStart": 2014,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Creates a public child care network funded through solidarity, prioritizing younger and lower-income children and allowing coverage of adolescents with disabilities.",
+        "summaryLong": "Law 9220 of 2014 creates the National Child Care and Development Network (REDCUDI), a system of child care and development services with public access, universal coverage and solidarity funding. The network links public and private providers to strengthen and expand integrated care for young children, giving priority to younger and lower-income children, and can cover adolescents with disabilities. The law sets up the network's technical secretariat and an interinstitutional technical commission and defines its funding. It formalized a national child care program started in 2010, which several public agencies run with their own eligibility rules, through direct services and vouchers.",
+        "objectives": [
+          "Provide child care and development services with public access, universal coverage and solidarity funding",
+          "Link public and private providers to expand integrated care for young children",
+          "Help mothers and fathers enter work or study"
+        ],
+        "mechanisms": "Several public agencies deliver services under the network, each with its own targeting: one uses the national social information file and poverty score, another a family form scoring socioeconomic, educational and health conditions. Services range from all-day and half-day centers to vouchers for private care centers. The law creates a technical secretariat and an interinstitutional technical commission to coordinate the agencies.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study uses national household surveys from 2011 to 2020 and matches women aged 18 to 45 in households with young children on observed traits. Public child care is associated with 4.6 percentage points higher labor force participation, 2.3 points higher enrollment in education and less time spent on care work. Results differ by agency: one agency's services are associated with 17.6 points higher participation and 9 points higher enrollment in education, while the other agency's all-day urban services show no significant association. The study measures mothers' outcomes, not children's, rests on matching on observed traits, and includes years before the 2014 law.",
+        "keyOutcomes": [
+          {
+            "metric": "Women's labor force participation",
+            "effect": "4.6 percentage points higher with public child care; 17.6 points for one agency, not significant for the other",
+            "source": "Mata 2024"
+          },
+          {
+            "metric": "Women's enrollment in education",
+            "effect": "2.3 percentage points higher with public child care",
+            "source": "Mata 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Catherine Mata",
+            "year": 2024,
+            "title": "Public Child Care Provision: Unraveling the Consequences of Implementation Variations for Women's Time Allocation",
+            "methodology": "propensity-score",
+            "journal": "The World Bank Economic Review",
+            "doi": "10.1093/wber/lhae004",
+            "url": "https://documents1.worldbank.org/curated/en/099630410292433232/pdf/IDU152e8e6d71b39214df91afc41fce04d509fb1.pdf",
+            "keyFinding": "Matching women aged 18 to 45 in households with young children in the 2011 to 2020 household surveys, public child care is associated with 4.6 percentage points higher labor force participation and 2.3 points higher education enrollment, with large differences between implementing agencies."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/952/ley-92202014-red-nacional-cuido-desarrollo-infantil",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=77044&version=148296",
+            "label": "SINALEVI (Procuraduría General de la República)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            952
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed Mata 2024 from the article PDF and added effect sizes",
+        "Mapped matching to propensity-score (the main estimates use cell matching with a propensity score check)",
+        "Rated low, not the search's emerging: one study on observed-trait matching with cross-sectional data"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No enrollment count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-creacion-de-la-direccion-nacional-de-centros-de-2010",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-creacion-de-la-direccion-nacional-de-centros-de-2010",
+        "entryType": "documented",
+        "name": "National Directorate of CEN-CINAI law",
+        "nameLocal": "Creación de la Dirección Nacional de Centros de Educación y Nutrición y de Centros Infantiles de Atención Integral",
+        "acronym": "CEN-CINAI",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 8809 de 28/04/2010"
+        },
+        "yearStart": 2010,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Creates a national directorate to run the CEN-CINAI centers, which give nutrition and child care services.",
+        "summaryLong": "Law 8809 of 2010 creates the National Directorate of CEN-CINAI, attached to the Ministry of Health, to run the network of education and nutrition centers (CEN) and integrated child care centers (CINAI). The network gives nutrition and child care services to children from low-income families through food distribution to families, milk for the home, meals served at the centers, and daytime care and protection, and it monitors children's growth and development.",
+        "objectives": [
+          "Improve the nutrition of children from low-income families",
+          "Provide care and protection so that children grow and develop fully",
+          "Monitor children's growth and development and act when malnutrition is found"
+        ],
+        "mechanisms": "The directorate runs the CEN and CINAI centers. Children enroll in one or more services: food distribution to families, milk distribution for the home, meals served at the centers, and daytime care and protection. Staff measure children's weight, height and development regularly and follow up children found to be malnourished.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only study is the directorate's own analysis of children found to be malnourished between 2017 and 2020, comparing their status when detected with later follow-ups. Among undernourished children, 62.9 percent of those under five (weight for height) and 55 percent of those over five (body mass index) had normal nutritional status at the first follow-up, while obesity improved more slowly. There is no comparison group, so recovery cannot be separated from what would have happened without the services, and valid records fall sharply after the first follow-up.",
+        "keyOutcomes": [
+          {
+            "metric": "Undernourished children with normal status at first follow-up",
+            "effect": "62.9 percent of under-fives (weight for height) and 55 percent of over-fives (body mass index); no comparison group",
+            "source": "Dirección Nacional de CEN-CINAI 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dirección Nacional de CEN-CINAI",
+            "year": 2022,
+            "title": "Informe de caracterización, análisis y efecto del estado nutricional y nivel del desarrollo de la población detectada con malnutrición en la Dirección Nacional de CEN-CINAI, periodo 2017-2020",
+            "methodology": "descriptive",
+            "journal": "Dirección Nacional de CEN-CINAI, Dirección Técnica",
+            "url": "https://www.cen-cinai.go.cr/wp-content/uploads/2022/12/Informe-caracterizacion-analisis-y-efecto-ENU-y-DES-2017-a-2020-04.08.2022-.pdf",
+            "keyFinding": "Among children detected as undernourished, 62.9 percent of those under five (weight for height) and 55 percent of those over five (body mass index) had normal nutritional status at the first follow-up; obesity improved more slowly. There is no comparison group."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=68020&version=80847",
+            "label": "SINALEVI (Procuraduría General de la República)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the directorate's report and added the over-five result and the obesity and attrition caveats"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "The report counts children with malnutrition only, not total enrollment"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-creacion-del-fondo-nacional-de-becas-1997",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-creacion-del-fondo-nacional-de-becas-1997",
+        "entryType": "documented",
+        "name": "National Scholarship Fund (FONABE) law",
+        "nameLocal": "Creación del Fondo Nacional de Becas",
+        "acronym": "FONABE",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 7658 de 11/02/1997"
+        },
+        "yearStart": 1997,
+        "yearEnd": 2020,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Created a scholarship fund attached to the Education Ministry that granted scholarships to low-income students.",
+        "summaryLong": "Law 7658 of 1997 created the National Scholarship Fund (FONABE), a deconcentrated body attached to the Ministry of Public Education, to grant scholarships to low-income students for study in Costa Rica or abroad, based on personal merit, socioeconomic condition and academic performance. School boards acted as the fund's local representatives, informing families and channeling applications. After secondary school scholarships moved in 2009 to the Avancemos transfer run by the Joint Institute for Social Aid (IMAS), the fund's main program was scholarships for primary school students in poor households. The law stopped being in force in 2020.",
+        "objectives": [
+          "Grant scholarships to students from low-income families",
+          "Prevent dropout among poor primary school students",
+          "Reduce grade lag among poor primary school students"
+        ],
+        "mechanisms": "Families applied through their school's board, which sent applications to the fund. The fund selected recipients on socioeconomic condition, merit and academic performance and paid the scholarship as a cash transfer, with money from the social development fund (FODESAF).",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One evaluation, commissioned through the social development fund, compares primary school scholarship recipients with similar nonrecipients in household survey data, using propensity score matching with difference in differences on a 2010 and 2011 panel, and matching alone on 2014 data. It finds no statistically significant positive effect on attendance or grade lag, which the authors link partly to near universal primary enrollment and low primary dropout in Costa Rica. They also report that 42 percent of primary scholarships went to households that were not poor. The study covers only primary scholarships.",
+        "keyOutcomes": [
+          {
+            "metric": "School attendance and grade lag (primary)",
+            "effect": "No statistically significant positive effect",
+            "source": "Mata, Sánchez and Trejos 2016"
+          },
+          {
+            "metric": "Targeting",
+            "effect": "42 percent of primary scholarships went to households that were not poor",
+            "source": "Mata, Sánchez and Trejos 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Catherine Mata, Carmen Sánchez and Juan Diego Trejos",
+            "year": 2016,
+            "title": "Evaluación de impacto: Programa de Becas para Estudio a cargo del Fondo Nacional de Becas",
+            "methodology": "propensity-score",
+            "journal": "FODESAF and IICE, Universidad de Costa Rica",
+            "url": "https://web.archive.org/web/20230119211357/https://fodesaf.go.cr/acerca_del_fodesaf/transparencia/estudios_iice/Evaluacion%20de%20impacto%20programa%20de%20becas%20para%20estudio%20a%20cargo%20del%20Fondo%20nacional%20de%20becas%202014.pdf",
+            "keyFinding": "Comparing primary scholarship recipients with matched nonrecipients (propensity score matching with difference in differences on 2010-2011 panel data, and matching on 2014 data), the study finds no statistically significant positive effect on attendance or grade lag."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4550/ley-76581997-ley-creacion-fondo-nacional-becas",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=26131&version=122595",
+            "label": "SINALEVI (Procuraduría General de la República)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            223,
+            4550
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "The FODESAF host blocks automated access; opened and cited the Internet Archive copy of the same PDF",
+        "Confirmed the null result and added the targeting finding and the scope limit (primary only)"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No recipient count in the sources opened"
+        },
+        {
+          "field": "summaryShort",
+          "why": "Kept as listed; it is accurate"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-ley-organica-del-instituto-nacional-de-1983",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-ley-organica-del-instituto-nacional-de-1983",
+        "entryType": "documented",
+        "name": "Organic Law of the National Learning Institute (INA)",
+        "nameLocal": "Ley Orgánica del Instituto Nacional de Aprendizaje",
+        "acronym": "INA",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 6868 de 06/05/1983"
+        },
+        "yearStart": 1983,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Sets the National Learning Institute’s governance and funding and charges it with coordinating vocational training, certifying skills and supporting employment and enterprise.",
+        "summaryLong": "Law 6868 of 1983 is the organic law of the National Learning Institute (INA), the public body in charge of vocational training in Costa Rica. It sets INA's governance and funding and charges it with promoting and developing vocational training, coordinating training, certifying workers' skills, and supporting employment, entrepreneurship and business development. INA also grants scholarships to trainees, including people in social disadvantage.",
+        "objectives": [
+          "Promote and develop vocational training in the country",
+          "Strengthen transferable skills so people can find, keep and improve quality jobs",
+          "Foster entrepreneurship and business development"
+        ],
+        "mechanisms": "INA designs and delivers training programs and courses, certifies skills, and supports employers and entrepreneurs. Trainees in social disadvantage can receive INA scholarships while they study. INA's planning unit runs follow-up surveys of graduates to measure job placement.",
+        "evidenceQuality": "low",
+        "impactSummary": "The available study is INA's own follow-up survey of a random sample of 925 graduates from 2024 who were socially disadvantaged and not working when they enrolled, weighted to represent 6,055 people. Within six months of finishing, 36.7 percent had found work and 54.4 percent of those worked in a field related to their training; most of the rest were unemployed or still studying. The study has no comparison group, so it describes outcomes rather than estimating what the training changed, and it covers one group of graduates in one year.",
+        "keyOutcomes": [
+          {
+            "metric": "Employment within six months (disadvantaged graduates not working at enrollment)",
+            "effect": "36.7 percent employed, 54.4 percent of them in a field related to their training; no comparison group",
+            "source": "Solano Campos 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Marietta Solano Campos",
+            "year": 2026,
+            "title": "Evaluación de Impacto de la Formación Profesional de la Población en Desventaja Social egresada del año 2024",
+            "methodology": "descriptive",
+            "journal": "Instituto Nacional de Aprendizaje, Unidad de Planificación y Evaluación",
+            "url": "https://www.ina.ac.cr/transparencia/Documentos%20compartidos/Planes%20Institucionales/Estudio_Investigaciones/Evaluacion_Estadistica/2025/2025-Evaluacion_Impacto_DS_egresados_2024.pdf",
+            "keyFinding": "In a random sample of 925 socially disadvantaged 2024 graduates who were not working at enrollment, weighted to 6,055 people, 36.7 percent found work within six months and 54.4 percent of those worked in a field related to their training. There is no comparison group."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4549/ley-68681983-ley-organica-instituto-nacional-aprendizaje-ina",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=11208&version=142854",
+            "label": "SINALEVI (Procuraduría General de la República)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4549
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed INA's 2026 report and added the sample design; noted it has no comparison group despite its title"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No total trainee count in the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-liceos-rurales-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-liceos-rurales-2009",
+        "entryType": "documented",
+        "name": "Rural Secondary Schools",
+        "nameLocal": "Liceos Rurales",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "program",
+          "reference": "Acuerdo 05-52-09 del Consejo Superior de Educación"
+        },
+        "yearStart": 2009,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "rural",
+          "indigenous"
+        ],
+        "summaryShort": "Offers lower and upper secondary education in remote communities through rural schools with a community project component, and provides for eligible Telesecundarias to convert.",
+        "summaryLong": "Liceos Rurales, approved by the Higher Council of Education in 2009, offer lower and upper secondary education (third cycle and diversified education) in remote communities, including hard-to-reach areas, Indigenous territories, coastal and farming areas. Their curriculum combines academic subjects with personal and social development and socio-productive courses tied to a community project, with a more flexible study plan than regular academic high schools. Eligible telesecundaria schools can convert into Liceos Rurales. They make up 16.4 percent of public secondary schools but enroll about 3 percent of secondary students.",
+        "objectives": [
+          "Let young people in remote communities complete secondary school",
+          "Help students develop skills for life",
+          "Keep students in school and support the development of their communities"
+        ],
+        "mechanisms": "The Ministry of Public Education opens Liceos Rurales in communities without a regular secondary school, often small schools with few teachers. The study plan splits time between academic lessons and socio-productive and personal-social courses, and each school runs a community project.",
+        "evidenceQuality": "low",
+        "impactSummary": "The one study is a descriptive analysis for the 2025 State of Education report that compares administrative indicators between Liceos Rurales and other public secondary schools. The report states that Liceos Rurales have lower failure rates, and in 2022 the share of students failing was 26.9 percent in Liceos Rurales against 30.8 percent elsewhere. Its own table, however, shows higher failure shares in Liceos Rurales from 2014 to 2017 and lower shares from 2018 on, years affected by a teachers' strike and the pandemic. The comparison does not adjust for differences between students or schools.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of students failing",
+            "effect": "26.9 percent in Liceos Rurales against 30.8 percent in other public secondary schools in 2022; higher in Liceos Rurales from 2014 to 2017 (unadjusted)",
+            "source": "Conejo et al. 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "L. Diego Conejo B., Luis Andrés Loría-Calderón, Juan Carlos Zamora Ureña and Cristina Navarro Rodríguez",
+            "year": 2025,
+            "title": "Oportunidades de acceso y logro en Escuelas Unidocentes y Liceos Rurales de Costa Rica: una propuesta para su fortalecimiento",
+            "methodology": "descriptive",
+            "journal": "CONARE, Programa Estado de la Nación, Décimo Informe Estado de la Educación",
+            "url": "https://repositorio.conare.ac.cr/server/api/core/bitstreams/48351bb1-56b9-4021-8979-50673c64a09b/content",
+            "keyFinding": "Ministry records show 26.9 percent of Liceos Rurales students failing in 2022 against 30.8 percent in other public secondary schools; in 2014 to 2017 the failing share was higher in Liceos Rurales. The comparison is unadjusted."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5053/liceos-rurales",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mep.go.cr/sites/default/files/2024-04/compendioMEP2023.pdf",
+            "label": "Ministerio de Educación Pública (MEP)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.mep.go.cr/sites/default/files/2026-05/INF-214-SRG-ViceministraAdm2022-2026.pdf",
+            "label": "Ministerio de Educación Pública (MEP)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5053
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the report. Its Cuadro 8 contradicts its text: the text says other schools had higher failure rates in every year, but the table's failing column is higher in Liceos Rurales in 2014 to 2017; the text's 2014 figures (3.1 against 9.7 percent) come from the table's conditional-failure (aplazados) column. Reported the table, not the text"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "The report gives shares (16.4 percent of public secondary schools, 3 percent of enrollment), used in summaryLong, but no counts"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-ley-de-formacion-profesional-1993",
+      "upgrade": true,
+      "entry": {
+        "id": "el-salvador-ley-de-formacion-profesional-1993",
+        "entryType": "documented",
+        "name": "Vocational Training Law (INSAFORP)",
+        "nameLocal": "Ley de Formación Profesional",
+        "country": "el-salvador",
+        "instrument": {
+          "type": "law",
+          "reference": "Decreto Legislativo 554, D.O. 143, Tomo 320, 29/07/1993"
+        },
+        "yearStart": 1993,
+        "yearEnd": 2023,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Created the Salvadoran Vocational Training Institute (INSAFORP) to direct the national vocational training system until a 2023 law repealed it and created INCAF.",
+        "summaryLong": "The Vocational Training Law of 1993 created the Salvadoran Vocational Training Institute (INSAFORP), with legal personality and economic and administrative autonomy, to direct and coordinate the national vocational training system and to train and qualify the workforce. INSAFORP ran programs such as the National Continuing Training Program, which trained employed workers through courses with training centers in coordination with their employers. A 2023 law repealed the 1993 law and created INCAF in its place.",
+        "objectives": [
+          "Direct and coordinate the national vocational training system",
+          "Train and qualify the country's workforce",
+          "Set a legal framework for developing workers' professional skills"
+        ],
+        "mechanisms": "INSAFORP coordinated training delivered by training centers. Under the continuing training program, companies enrolled their employed workers in technical courses; the 2011 evaluation surveyed participating companies, trainees and training centers.",
+        "evidenceQuality": "low",
+        "impactSummary": "The one evaluation, commissioned by INSAFORP, covers workers trained in 2008 and 2009 in the technical area of the National Continuing Training Program. Using propensity score matching on sex, age, occupation and schooling, it compares 538 trained workers with 490 similar workers from the 2009 household survey and reports average monthly pay of US$595 for trained workers in 2010 against US$400 for the comparison group in 2009, a 48 percent difference. The comparison mixes years, matches on only four traits and has no baseline, as the report itself notes, so the gap cannot be read as the effect of training.",
+        "keyOutcomes": [
+          {
+            "metric": "Monthly pay of trained workers",
+            "effect": "US$595 in 2010 against US$400 for a matched household survey group in 2009 (different years, no baseline)",
+            "source": "INSAFORP 2011"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Instituto Salvadoreño de Formación Profesional",
+            "year": 2011,
+            "title": "Informe de Evaluación de Impacto para el Programa Nacional de Formación Continua Área Técnica",
+            "methodology": "propensity-score",
+            "journal": "INSAFORP, hosted by ILO/Cinterfor",
+            "url": "https://guia.oitcinterfor.org/sites/default/files/experiencias/El_Salvador_Inf_eval_imp_fcat_Insaforp.pdf",
+            "keyFinding": "Workers trained in 2008 and 2009 earned on average US$595.10 a month in 2010, against US$399.60 in 2009 for a comparison group matched on sex, age, occupation and schooling from the household survey. There was no baseline."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/1128/decreto-5541993-ley-formacion-profesional",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/100EA274-AEDC-4F78-BEAE-FEC6B39EDE23.pdf",
+            "label": "Asamblea Legislativa de El Salvador",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            1128
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the INSAFORP report; mapped matching to propensity-score",
+        "Rated low, not the search's emerging: matching on four traits, outcomes from different years and no baseline"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No trainee count for the institute in the sources opened"
+        },
+        {
+          "field": "mechanisms",
+          "why": "Did not state INSAFORP's funding source; the sources opened do not give it"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-programa-presidencial-de-dotacion-de-uniformes-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "el-salvador-programa-presidencial-de-dotacion-de-uniformes-2009",
+        "entryType": "documented",
+        "name": "Presidential Program for School Uniforms, Shoes and Supplies",
+        "nameLocal": "Programa Presidencial de Dotación de Uniformes, Zapatos y Útiles Escolares",
+        "country": "el-salvador",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2009,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Gives students in public schools, from early education to upper secondary, uniforms, shoes and a school supplies package each year.",
+        "summaryLong": "The Presidential Program for School Uniforms, Shoes and Supplies, started in 2009, gives every student enrolled in public and subsidized schools in all 14 departments two uniforms, a pair of shoes and a package of school supplies each year, from early education to upper secondary. It seeks to support equitable access and keep students in school, and it buys the goods from local micro and small businesses to support local economies.",
+        "objectives": [
+          "Support equitable access to school",
+          "Keep students enrolled",
+          "Support local micro and small businesses through public purchasing"
+        ],
+        "mechanisms": "Every student enrolled in a public or subsidized school receives the package once a year, with no targeting. The goods are bought from local micro and small businesses, so the program also works as a source of demand for local producers.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study, an undergraduate economics thesis, links school census data for 2015 to 2018 with package spending by school and estimates a school fixed effects regression of dropout on package spending and enrollment. It reports that 1 percent more spending on packages is associated with 0.23 percent less dropout. Because spending per school rises almost one for one with enrollment (correlation 0.99), the estimate is hard to separate from school size, and it is a correlation, not a causal estimate.",
+        "keyOutcomes": [
+          {
+            "metric": "School dropout",
+            "effect": "1 percent more package spending associated with 0.23 percent less dropout (correlational)",
+            "source": "Marroquín, Sánchez and Villalta 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Mario Orlando Marroquín Reyes, Alba Graciel Sánchez Aguilar and María José Villalta Valenzuela",
+            "year": 2019,
+            "title": "Evaluación de Proyecto Social en el Ramo de la Educación, a Partir de un Enfoque Estructuralista: Paquetes Escolares 2015-2018",
+            "methodology": "descriptive",
+            "journal": "Undergraduate thesis in economics, Universidad Centroamericana José Simeón Cañas",
+            "url": "https://www.uca.edu.sv/economia/wp-content/uploads/015-EVALUACI%C3%93N-DE-PROYECTO-SOCIAL-EN-EL-RAMO-DE-LA-EDUCACI%C3%93N.pdf",
+            "keyFinding": "In a school-level panel for 2015 to 2018 with school fixed effects, 1 percent more package spending was associated with 0.23 percent lower dropout; spending and enrollment are almost perfectly correlated (0.99)."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/745/programa-presidencial-dotacion-uniformes-zapatos-utiles-escolares",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/programa_presidencial_de_dotacion_de_uniformes_zapatos_y_utiles_escolares.pdf",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://transparencia.gob.sv/descarga_archivo.php?id=NjUzOTI3",
+            "label": "MINEDUCYT (Portal de Transparencia)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            745
+          ]
+        }
+      },
+      "applied": [
+        "Upgraded to documented from the listed entry",
+        "Confirmed the thesis; mapped correlational to descriptive and added the collinearity caveat from its own correlation table"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No student count in the sources opened"
+        },
+        {
+          "field": "mechanisms",
+          "why": "Did not describe who buys the goods (ministry or school boards); the sources opened do not say"
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "why": "The only study (MINEDUC and OEI 2010, Las bibliotecas escolares en Chile) describes library use and opinions; it says outright that it cannot link CRA libraries to SIMCE results and estimates no effect"
+    },
+    {
+      "id": "chile-ley-aula-segura-2018",
+      "why": "The study (Tenorio, Bravo, Quesille and Aparicio 2026) is known only from a UDD press release about a seminar presentation; no report or paper could be found or opened, and the reported figure (22.5 percent of expelled students did not return) has no comparison with expulsions before the law"
+    },
+    {
+      "id": "el-salvador-programa-de-alimentacion-y-salud-escolar-1984",
+      "why": "The only study is an undergraduate thesis with interviews of 18 people at one school; it reports perceptions of motivation and estimates no effect"
+    },
+    {
+      "id": "honduras-ley-de-alimentacion-escolar-2016",
+      "why": "The WFP evaluation of the decentralized school feeding model (Lovón, Cuartas and Pastrana 2021) states that there is no quantitative evidence of effects on nutrition or education; the 223 kcal figure is the nutritional content of the fresh ration, not an effect"
+    }
+  ]
+}
