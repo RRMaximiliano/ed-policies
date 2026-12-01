@@ -109,7 +109,8 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   const details = JSON.parse(await readFile(research('details'), 'utf8'));
   const log = JSON.parse(await readFile(research('sources'), 'utf8'));
   const byNid = new Map(details.records.map((r) => [r.nid, r]));
-  const idFor = (row) => `${country}-${capSlug(slug(row.nameLocal ?? row.name))}-${row.yearStart}`;
+  const slugMax = Math.min(48, 64 - country.length - 6);
+  const idFor = (row) => `${country}-${capSlug(slug(row.nameLocal ?? row.name), slugMax)}-${row.yearStart}`;
 
   const checked = (url) => verified(log, url);
   const source = (url) => ({ url, label: label(url), accessed: checked(url).fetchedAt });
