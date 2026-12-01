@@ -1,0 +1,657 @@
+{
+  "commit": "8fc067a4",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-01T15:01:39Z",
+  "results": [
+    {
+      "id": "chile-jornada-escolar-completa",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2010,
+            "correct": null,
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The rollout period examined in the studies ended around 2010. The full-day regime remains in law."
+          },
+          {
+            "field": "isActive",
+            "current": false,
+            "correct": true,
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The July 2026 version of the subsidy law still specifies the full-day regime."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "ended",
+            "correct": "national",
+            "evidenceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01",
+            "note": "The regime applies nationally to subsidized schools under statutory conditions."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Adult labor income",
+              "effect": "+10%",
+              "source": "Berthelon et al. 2019"
+            },
+            "correct": {
+              "metric": "Earnings in young adulthood",
+              "effect": "Increased with exposure to full-day schooling",
+              "source": "Dominguez and Ruffini 2023"
+            },
+            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "note": "The published study is a replacement source for this outcome. Its appendix distinguishes earnings measures and specifications."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Intergenerational mobility",
+              "effect": "+8.6%",
+              "source": "Cáceres & Muñoz 2022"
+            },
+            "correct": null,
+            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "note": "Searches for Cáceres and Muñoz, Jornada Escolar Completa and mobility did not locate a paper supporting this estimate. The earnings paper does not measure intergenerational mobility."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teen pregnancy",
+              "effect": "-5% reduction",
+              "source": "Berthelon & Kruger 2011"
+            },
+            "correct": {
+              "metric": "Adolescent motherhood",
+              "effect": "Lower probability among adolescents from poor households and in urban areas with greater access to full-day schools",
+              "source": "Berthelon and Kruger 2011"
+            },
+            "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S0047272710001210",
+            "note": "Add the Journal of Public Economics study. The published abstract identifies the subgroup and measures motherhood."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Long-term studies show significant positive effects on adult outcomes. Students exposed to JEC had 10% higher labor income as adults and 8.6% higher intergenerational mobility. Effects on test scores were more modest but positive for disadvantaged students.",
+            "correct": "Quasi-experimental studies find higher earnings in young adulthood, lower adolescent motherhood in some groups, and modest gains in high-school test scores.",
+            "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+            "note": "Remove the unsupported mobility and earnings figures and revise the test-score subgroup claim using Bellei."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of the Full-day School Program on Adult Labor Market Outcomes",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://journals.uwpress.wisc.edu/content/58/4/1385",
+          "note": "Exact-title, author and journal searches did not locate the cited Berthelon article. Dominguez and Ruffini (2023), Long-Term Gains from Longer School Days, Journal of Human Resources, is a verified replacement for the earnings claim. Berthelon and Kruger (2011) study adolescent motherhood and crime."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Does lengthening the school day increase students' academic achievement?",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "title": "Does lengthening the school day increase students’ academic achievement? Results from a natural experiment in Chile",
+            "methodology": "difference-in-differences",
+            "keyFinding": "High-school test scores improved modestly, with stronger evidence in language than mathematics. Exploratory results suggest larger gains for rural and public-school students and students higher in the achievement distribution."
+          },
+          "evidenceUrl": "https://doi.org/10.1016/j.econedurev.2009.01.008",
+          "note": "The publisher abstract identifies rural students, public-school students and students higher in the achievement distribution as groups with larger gains."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "La reforma educacional chilena",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juan Eduardo García-Huidobro (ed.)",
+            "year": 1999,
+            "url": "https://editorialpopular.com/libros/la-reforma-educional-chilena/"
+          },
+          "evidenceUrl": "https://catalogo.academia.cl/cgi-bin/koha/opac-detail.pl?biblionumber=13832",
+          "note": "The book catalogs and DIPRES bibliography identify the 1999 edition. The volume covers the early education reform."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "The corrected evidence base includes several quasi-experimental studies of the rollout with positive effects on different outcomes. The earnings study and the adolescent motherhood study should be cited directly. Status source: https://www.bcn.cl/leychile/Navegar?idNorma=127911&idParte=8602439&idVersion=2026-07-01"
+      }
+    },
+    {
+      "id": "chile-ley-inclusion",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Quality gap (poor vs. non-poor)",
+              "effect": "-16% reduction",
+              "source": "Neilson 2021"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.christopher-neilson.com/portfolio-SEP/",
+            "note": "The cited Neilson paper concerns the 2008 SEP law."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Socioeconomic segregation",
+              "effect": "Early signs of reduction",
+              "source": "Valenzuela & Montecinos 2017"
+            },
+            "correct": {
+              "metric": "Socioeconomic segregation",
+              "effect": "Segregation declined during the implementation of the Inclusion Law and SAE. A recent fixed-effects study examines their joint contribution.",
+              "source": "CIAE, ¿Pueden las políticas integradoras revertir la segregación escolar?"
+            },
+            "evidenceUrl": "https://ciae.uchile.cl/biblioteca/documentos/pueden-las-politicas-integradoras-revertir-la-segregacion-escolar-evidencia-del-sistema-educativo-de-chile",
+            "note": "The 2017 Valenzuela and Montecinos chapter discusses expected effects. Cite the direct 2026 analysis."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Private school enrollment",
+              "effect": "Stable, some conversion to non-profit",
+              "source": "MINEDUC 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.bcn.cl/leychile/N?i=1078172",
+            "note": "The statute verifies the nonprofit condition. An identified MINEDUC series is needed to substantiate stable private enrollment and conversions."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evidence suggests the reform has begun to reduce quality gaps between students from different socioeconomic backgrounds. The gap in school quality between poor and non-poor students decreased by 16%. Full effects will take time to materialize as the reform continues implementation.",
+            "correct": "Recent work examines how the law and centralized admissions jointly relate to declining school segregation. The cited research on targeted vouchers evaluates SEP.",
+            "evidenceUrl": "https://ciae.uchile.cl/biblioteca/documentos/pueden-las-politicas-integradoras-revertir-la-segregacion-escolar-evidencia-del-sistema-educativo-de-chile",
+            "note": "Remove the misattributed estimate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Targeted Vouchers, Competition Among Schools, and the Academic Achievement of Poor Students",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "methodology": "quasi-experimental",
+            "keyFinding": "The 2008 targeted voucher encouraged private voucher schools to improve quality, especially in poorer neighborhoods."
+          },
+          "evidenceUrl": "https://www.christopher-neilson.com/portfolio-SEP/",
+          "note": "Move or remove this item. The design combines variation in exposure to the 2008 reform with a structural model of competition and demand."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Models of regulation, education policies, and changes in the education system: a long-term analysis of the Chilean case",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2023,
+            "doi": "10.1007/s10833-021-09435-1",
+            "journal": "Journal of Educational Change"
+          },
+          "evidenceUrl": "https://link.springer.com/article/10.1007/s10833-021-09435-1",
+          "note": "Published online in 2021 and assigned to the 2023 issue. The article analyzes the history of Chilean regulatory reforms."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The listed voucher study belongs to SEP. The direct CIAE analysis of the Inclusion Law and SAE uses fixed effects and gives emerging evidence on their joint relationship with segregation. Status source: https://www.bcn.cl/leychile/N?i=1078172"
+      }
+    },
+    {
+      "id": "chile-nueva-educacion-publica",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Dropout rate",
+              "effect": "-20% (1.9% to 1.5%) 2022-2024",
+              "source": "MINEDUC 2024"
+            },
+            "correct": {
+              "metric": "School disengagement rate in SLEP schools",
+              "effect": "Fell from 1.95% in 2023 to 1.68% in 2024 in official monitoring",
+              "source": "Dirección de Educación Pública, Balance de avances y desafíos 2024"
+            },
+            "evidenceUrl": "https://educacionpublica.gob.cl/wp-content/uploads/2025/04/AvancesyDesafiosSEP2024_070425-1.pdf#page=7",
+            "note": "DEP reports a descriptive comparison for these years. Cite the dependency and source."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Infrastructure investment",
+              "effect": "$26.6 billion CLP in SLEP (2024)",
+              "source": "MINEDUC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://s3.amazonaws.com/gobcl-prod/public_files/Campa%C3%B1as/Cuenta-P%C3%BAblica-2025/Cuentas-ministeriales/09._Ministerio_de_Educacion.pdf#page=42",
+            "note": "The exact investment amount and its scope were not located in the cited evaluation or identified MINEDUC balance. Use a budget execution table if retaining a figure."
+          },
+          {
+            "field": "impactSummary",
+            "current": "External evaluation by Universidad de Chile (2024) identified implementation challenges including financing tensions, weak inter-institutional collaboration, and limited DEP capacity. Dropout rates fell 20% (1.9% to 1.5%) between 2022-2024. Infrastructure investment of $26.6 billion CLP in 2024. Reform represents major research opportunity on education governance.",
+            "correct": "The external evaluation identifies financing and coordination challenges during SLEP installation and recommends changes. Official monitoring separately reports school disengagement rates.",
+            "evidenceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+            "note": "The cited evaluation is an implementation assessment. The original outcomes need revised provenance."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Evaluación externa de la política de Nueva Educación Pública",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "CIAE and Centro de Sistemas Públicos, Universidad de Chile",
+            "title": "Evaluación externa de la política de Nueva Educación Pública sobre la correcta instalación y traspaso de los SLEP",
+            "methodology": "descriptive",
+            "url": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+            "keyFinding": "The mixed-methods implementation study found financing and inter-institutional coordination challenges and proposed standards for school transfer and SLEP installation."
+          },
+          "evidenceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/21160/Resumen%20ejecutivo-Evaluaci%C3%B3n%20externa%20NEP.pdf?sequence=1",
+          "note": "CIAE and Centro de Sistemas Públicos used documents, administrative indicators and interviews. The schema has no mixed-methods tag. Descriptive best captures this process evaluation."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Análisis Nueva Educación Pública en Chile",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Educación 2020 and Fundación Friedrich Ebert en Chile",
+            "title": "Nueva educación pública en Chile: propuestas para la implementación de los servicios locales de educación",
+            "url": "https://collections.fes.de/publikationen/ident/fes/21290"
+          },
+          "evidenceUrl": "https://collections.fes.de/publikationen/ident/fes/21290",
+          "note": "The publisher record lists both organizations and the full title. It analyzes implementation and makes recommendations."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The Universidad de Chile evaluation is mixed-methods implementation research. Ministry monitoring and the FES proposals provide descriptive evidence. Status source: https://www.mineduc.cl/informe-2025-del-consejo-de-evaluacion-releva-avances-en-la-implementacion-de-los-slep-y-entrega-recomendaciones-para-su-consolidacion/"
+      }
+    },
+    {
+      "id": "chile-p900",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Central Role of Noise in Evaluating Interventions That Use Test Scores to Rank Schools",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.aeaweb.org/articles?id=10.1257/0002828054825529",
+          "note": "The paper uses score cutoffs to address mean reversion and finds positive gains substantially smaller than naive comparisons. The fourth-grade outcome is supported."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa de Escuelas de Sectores Pobres (P-900), informe final de evaluacion",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2001,
+            "title": "Programa de Escuelas de Sectores Pobres (P-900): Informe final"
+          },
+          "evidenceUrl": "https://www.dipres.gob.cl/597/w3-propertyvalue-23076.html",
+          "note": "DIPRES lists its evaluation under 2001 and the executive summary covers 1997–2000. The file is the cited final report."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "El programa de las 900 escuelas",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.cepchile.cl/investigacion/el-programa-de-las-900-escuelas/",
+          "note": "The 1990 CEP brief describes the program at launch and the support provided to participating schools."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "One rigorous regression-discontinuity study supports the positive test-score result. The DIPRES evaluation and CEP account provide program and monitoring context. The 2007 supervision report documents the final listed P-900 cohort. An explicit closure instrument was not located. Status source: https://www.dipres.gob.cl/597/articles-141083_informe_final.pdf#page=32"
+      }
+    },
+    {
+      "id": "chile-papas-al-dia",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Reducing Parent-School Information Gaps and Improving Education Outcomes: Evidence from High-Frequency Text Messages",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://publications.iadb.org/en/reducing-parent-school-information-gaps-and-improving-education-outcomes-evidence-high-frequency",
+          "note": "The same 2021 study was circulated by IDB and NBER. Students from participating schools were randomly assigned to the parent SMS intervention. The paper supports school outcomes and information gaps, and IDB reports the attendance-threshold estimate for the first school year."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Parents up to Date to Improve Children's School Performance",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://behavioral.iadb.org/en/our-projects/parents-date-improve-childrens-school-performance",
+          "note": "IDB project summary confirms the 2014–2015 randomized field intervention and specifies that the attendance result concerns the first five months."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "One well-designed randomized experiment supports moderate evidence. The NBER and IDB papers and the journal article are versions of the same experiment. Status source: https://behavioral.iadb.org/en/our-projects/parents-date-improve-childrens-school-performance"
+      }
+    },
+    {
+      "id": "chile-sep",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Academic achievement of poor students (SIMCE test scores)",
+              "effect": "Test scores among the poorest students increased after SEP and the achievement gap between the richest 60 percent and poorest 40 percent narrowed significantly",
+              "source": "Neilson 2021"
+            },
+            "correct": {
+              "metric": "Academic achievement of low-income students",
+              "effect": "Achievement improved under SEP. The studies distinguish score changes, differences by school poverty and structural estimates of school quality.",
+              "source": "Correa, Parro and Reyes 2014; Mizala and Torche 2017; Neilson"
+            },
+            "evidenceUrl": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf",
+            "note": "Tie the precise subgroup or contrast to the table and version used. The revised Neilson abstract emphasizes school quality and competitive incentives."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effects of Vouchers on School Results: Evidence from Chile's Targeted Voucher Program",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.journals.uchicago.edu/doi/10.1086/679282",
+          "note": "The journal abstract confirms the difference-in-differences and market-level analyses and positive standardized test-score result."
+        },
+        {
+          "index": 1,
+          "kind": "evaluation",
+          "title": "Means-Tested School Vouchers and Educational Achievement: Evidence from Chile's Universal Voucher System",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "journal": "The ANNALS of the American Academy of Political and Social Science",
+            "doi": "10.1177/0002716217732033",
+            "methodology": "quasi-experimental",
+            "keyFinding": "Time-distributed fixed-effects models find positive math and language effects, especially for private voucher schools serving poorer students."
+          },
+          "evidenceUrl": "https://doi.org/10.1177/0002716217732033",
+          "note": "The authors label the primary specification time-distributed fixed effects. They interpret mechanisms in the discussion without separately identifying their contributions."
+        },
+        {
+          "index": 2,
+          "kind": "evaluation",
+          "title": "Targeted Vouchers, Competition Among Schools, and the Academic Achievement of Poor Students",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2025,
+            "journal": "Working paper",
+            "url": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf"
+          },
+          "evidenceUrl": "https://www.christopher-neilson.com/work/documents/Neilson_JMP/Neilson_SEPVouchers_April_2025.pdf",
+          "note": "The stable author PDF is a revised version. The author lists the article as forthcoming in Econometrica in 2026. Cite the dated PDF when relying on working-paper estimates. The structural model tests competition as a mechanism."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Ley 20.248, Establece Ley de Subvencion Escolar Preferencial",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=269001",
+          "note": "The current statute establishes the additional voucher and agreement conditions."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Evaluación Subvención Escolar Preferencial, informe final",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.dipres.gob.cl/597/articles-308400_informe_final.pdf",
+          "note": "The official March 2023 final report documents design, implementation and coverage."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "reason": "Several studies use independent designs and find achievement or school-quality improvements. They differ in their interpretations of the mechanisms. Status source: https://www.bcn.cl/leychile/navegar?idNorma=269001"
+      }
+    },
+    {
+      "id": "chile-teacher-evaluation",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2023,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "Law 21.625 consolidated the parallel systems under the Sistema de Reconocimiento in 2023. The Docentemás site supports the unified system."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The 2004 assessment system with the listed instruments was superseded."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "national",
+            "correct": "ended",
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The national successor operates under a different statutory framework and instruments."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Evaluation coverage",
+              "effect": "Near-universal among public school teachers",
+              "source": "CPEIP 2020"
+            },
+            "correct": null,
+            "evidenceUrl": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf",
+            "note": "The standards document provides a framework for practice rather than a coverage denominator."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Correlation with student outcomes",
+              "effect": "Evaluation results predict student achievement",
+              "source": "Taut et al. 2016"
+            },
+            "correct": {
+              "metric": "Association with student learning gains",
+              "effect": "Generally positive but sometimes weak associations across evaluation measures and achievement gains",
+              "source": "Taut et al. 2016"
+            },
+            "evidenceUrl": "https://doi.org/10.1080/0969594X.2014.961406",
+            "note": "This is a validity study using linked assessment data."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Teacher dismissal",
+              "effect": "Rare, most struggling teachers receive support",
+              "source": "MINEDUC 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.cpeip.cl/vigencia-ley-21625/",
+            "note": "The 2019 source is underspecified and the claim concerns the superseded assessment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher Performance and Student Learning: Evidence from Chile's Docentemás Program",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Sandy Taut, Edgar Valencia, Diego Palacios, María V. Santelices, Daniela Jiménez and Jorge Manzi",
+            "title": "Teacher performance and student learning: linking evidence from two national assessment programmes",
+            "journal": "Assessment in Education: Principles, Policy & Practice",
+            "doi": "10.1080/0969594X.2014.961406",
+            "methodology": "descriptive",
+            "keyFinding": "Linked administrative data show generally positive, sometimes weak, associations between teacher evaluation measures and students’ value-added test-score gains."
+          },
+          "evidenceUrl": "https://doi.org/10.1080/0969594X.2014.961406",
+          "note": "The issue year is 2016. The study compares teaching measures with estimated achievement growth using multilevel models."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Evaluación Docente: Marco para la Buena Enseñanza",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "year": 2021,
+            "title": "Estándares de la Profesión Docente: Marco para la Buena Enseñanza",
+            "url": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf"
+          },
+          "evidenceUrl": "https://caf.cpeip.cl/wp-content/uploads/2022/06/Nuevo-Marco-de-la-Buena-Ensenanza-CPEIP-2021.pdf",
+          "note": "CPEIP published this edition in 2021. It describes teaching standards."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The verified study is correlational validation research. Activity continues under the unified successor. The dates proposed here treat the old DocenteMás system as the named policy. Status source: https://www.cpeip.cl/vigencia-ley-21625/"
+      }
+    },
+    {
+      "id": "chile-volunteer-tutoring",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2000,
+            "correct": 2010,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "Use the documented trial dates if retaining its evaluation as the basis of a program record. No single operating program beginning in 2000 was identified."
+          },
+          {
+            "field": "yearEnd",
+            "current": null,
+            "correct": 2010,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "The trial was a short intervention in 2010. The active Letra Libre program dates from 2020 and is a separate program."
+          },
+          {
+            "field": "isActive",
+            "current": true,
+            "correct": false,
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "This correction narrows the record to the intervention with identified evidence. Volunteer tutoring as a category remains active."
+          },
+          {
+            "field": "implementationStatus",
+            "current": "regional",
+            "correct": "pilot",
+            "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+            "note": "The evaluated intervention was a trial in Greater Santiago and Biobío."
+          },
+          {
+            "field": "mechanisms",
+            "current": "One-on-one tutoring sessions (typically 30-45 minutes, 2-3 times weekly). Trained volunteer tutors (often university students). Structured literacy activities and materials. Targeting students identified through school assessments.",
+            "correct": "College student volunteers provided short-term small-group reading tutoring to fourth graders in participating schools.",
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "The study evaluates small groups. Reconcile the record scope if retaining a general description of active one-to-one programs."
+          },
+          {
+            "field": "keyOutcomes[0]",
+            "current": {
+              "metric": "Reading achievement",
+              "effect": "Positive effects on literacy skills",
+              "source": "Rosas et al. 2011"
+            },
+            "correct": {
+              "metric": "Short-term reading achievement",
+              "effect": "Small short-term effects on reading outcomes in the evaluated pilot",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Use the identifiable randomized evaluation."
+          },
+          {
+            "field": "keyOutcomes[1]",
+            "current": {
+              "metric": "Dropout",
+              "effect": "Reduced dropout rates for tutored students",
+              "source": "Cabezas et al. 2011"
+            },
+            "correct": {
+              "metric": "Dropout",
+              "effect": "Lower dropout in administrative follow-up",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Update the citation to the follow-up paper."
+          },
+          {
+            "field": "keyOutcomes[2]",
+            "current": {
+              "metric": "Graduation",
+              "effect": "Improved high school completion",
+              "source": "Cabezas et al. 2011"
+            },
+            "correct": {
+              "metric": "Timely school progression",
+              "effect": "Improved on-time progression and completion",
+              "source": "Cabezas, Cuesta and Gallego 2021"
+            },
+            "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "note": "Use the follow-up and specify the distinction between timely graduation and eventual attainment."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Effect of a Tutoring Program on the School Outcomes of Chilean Students",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "authors": "Verónica Cabezas, José Ignacio Cuesta and Francisco A. Gallego",
+            "year": 2021,
+            "title": "Does Short-Term School Tutoring have Medium-Term Effects? Experimental Evidence from Chile",
+            "journal": "Pontificia Universidad Católica de Chile, Instituto de Economía, Documento de Trabajo 565",
+            "url": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+            "methodology": "rct",
+            "keyFinding": "Random assignment to short-term small-group reading tutoring reduced dropout and improved timely school progression, attendance, grades and test scores in administrative follow-up."
+          },
+          "evidenceUrl": "https://economia.uc.cl/wp-content/uploads/2022/08/dt-565.pdf",
+          "note": "The cited title did not surface. The same authors have a 2011 short-run draft and a 2021 follow-up of the 2010 randomized trial. The long-run outcomes attributed to 2011 identify the follow-up."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Volunteer Tutoring for Reading: Evidence from Chile",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.povertyactionlab.org/evaluation/medium-term-educational-effects-short-term-literacy-tutoring-chile",
+          "note": "Exact-title and Spanish searches for Ricardo Rosas, tutoría and lectura did not locate the source. The Cabezas trial provides an identifiable reading result."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "reason": "A well-designed Chilean RCT follows the same 2010 cohort for up to eight years. Current providers run related tutoring. Evidence from the trial pertains to its own program. Status source: https://www.letralibre.cl/"
+      }
+    }
+  ]
+}
