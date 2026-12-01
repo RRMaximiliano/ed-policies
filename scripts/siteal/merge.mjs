@@ -64,9 +64,12 @@ const withNid = (p, nid) => ({
 // otherwise it is dropped and the validator asks for a new check.
 const REVIEW_FIELDS = ['evidenceQuality', 'evidenceSearch', 'relatedDocumented'];
 
+const NOT_CONTENT = new Set(['lastChecked', ...REVIEW_FIELDS]);
+
 function content(p) {
-  const { lastChecked: _l, evidenceQuality: _e, evidenceSearch: _s, relatedDocumented: _r, sources, ...rest } = p;
-  return JSON.stringify({ ...rest, sources: (sources ?? []).map(({ accessed: _a, ...src }) => src) });
+  const rest = Object.fromEntries(Object.entries(p).filter(([k]) => !NOT_CONTENT.has(k) && k !== 'sources'));
+  const sources = (p.sources ?? []).map((src) => Object.fromEntries(Object.entries(src).filter(([k]) => k !== 'accessed')));
+  return JSON.stringify({ ...rest, sources });
 }
 
 export function carryReview(existing, entry) {
