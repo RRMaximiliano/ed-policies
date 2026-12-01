@@ -1,0 +1,81 @@
+[
+  {
+    "id": "peru-beca-18",
+    "entryType": "documented",
+    "name": "Beca 18",
+    "nameLocal": "Programa Nacional de Becas \"Beca 18\"",
+    "country": "peru",
+    "instrument": { "type": "program", "reference": "D.S. 017-2011-ED" },
+    "yearStart": 2012,
+    "yearEnd": null,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": ["higher-ed-access", "financing"],
+    "affectedPopulations": ["tertiary", "low-income"],
+    "summaryShort": "Scholarships for low-income students, covering tuition, books and living costs.",
+    "sources": [{ "url": "https://www.pronabec.gob.pe/beca-18/", "label": "PRONABEC", "accessed": "2026-12-01" }],
+    "summaryLong": "x",
+    "objectives": ["x"],
+    "mechanisms": "x",
+    "evidenceQuality": "moderate",
+    "impactSummary": "x",
+    "keyOutcomes": [],
+    "evaluations": [
+      {
+        "authors": "Bertrán, Ana and Núñez, José",
+        "year": 2020,
+        "title": "Línea de base\nsegunda parte",
+        "methodology": "regression-discontinuity",
+        "journal": "Economía",
+        "doi": "10.1000/xyz",
+        "keyFinding": "Raised enrollment by 20 percentage points."
+      },
+      {
+        "authors": "Doe, J.",
+        "year": 2022,
+        "title": "Follow-up",
+        "methodology": "rct",
+        "url": "https://example.test/paper",
+        "keyFinding": "No effect on dropout."
+      }
+    ]
+  },
+  {
+    "id": "chile-sin-estudios",
+    "entryType": "documented",
+    "name": "Sin estudios",
+    "country": "chile",
+    "yearStart": 2001,
+    "isActive": false,
+    "yearEnd": 2005,
+    "implementationStatus": "ended",
+    "policyTypes": ["curriculum"],
+    "affectedPopulations": ["primary"],
+    "summaryShort": "Never evaluated.",
+    "summaryLong": "x",
+    "objectives": [],
+    "mechanisms": "x",
+    "evidenceQuality": "none",
+    "impactSummary": "x",
+    "keyOutcomes": []
+  },
+  {
+    "id": "brazil-ceara-lei-1",
+    "entryType": "listed",
+    "name": "Ceará literacy law",
+    "country": "brazil",
+    "jurisdiction": "Ceará",
+    "instrument": { "type": "law" },
+    "yearStart": 2007,
+    "isActive": true,
+    "implementationStatus": "regional",
+    "policyTypes": ["curriculum"],
+    "affectedPopulations": ["primary"],
+    "summaryShort": "Sets literacy goals by age 7.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      { "url": "https://ceara.test/lei", "label": "Lei", "accessed": "2026-11-01" },
+      { "url": "https://ceara.test/second", "label": "Second", "accessed": "2026-11-01" }
+    ]
+  }
+]
