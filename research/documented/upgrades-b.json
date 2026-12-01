@@ -2066,6 +2066,794 @@
           "why": "No national count of beneficiary families was taken from the sources opened"
         }
       ]
+    },
+    {
+      "id": "brazil-rede-federal-de-educacao-profissional-cientifica-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-rede-federal-de-educacao-profissional-cientifica-2008",
+        "entryType": "documented",
+        "name": "Federal Institutes of Education, Science and Technology law",
+        "nameLocal": "Rede Federal de Educação Profissional, Científica e Tecnológica",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei 11.892/2008"
+        },
+        "yearStart": 2008,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary"
+        ],
+        "summaryShort": "Creates the Federal Institutes of Education, Science and Technology and joins them with other federal technical schools in a national network.",
+        "summaryLong": "Law 11.892 of 2008 created the Federal Network of Professional, Scientific and Technological Education under the Ministry of Education. The network joins the new Federal Institutes of Education, Science and Technology, which the law created mostly by transforming or merging existing federal technical schools and centers, with the Federal Technological University of Paraná, technical schools tied to federal universities and, since 2012, Colégio Pedro II. The institutes are multi-campus institutions that offer basic, vocational and higher education, are treated like federal universities for regulation and evaluation, and can create courses and certify professional skills. The law came during a federal expansion of technical campuses into smaller cities that ran from 2004 to 2016.",
+        "objectives": [
+          "Provide technical secondary education, mainly through integrated courses, for primary school graduates and youth and adult learners",
+          "Offer initial and continuing training for workers",
+          "Offer higher education, including technology degrees and teaching degrees for basic education",
+          "Carry out applied research and extension linked to local and regional development"
+        ],
+        "mechanisms": "Each institute must reserve at least 50 percent of its places for technical secondary education and at least 20 percent for teaching degrees and teacher training programs, measured in student equivalents. Institutes operate several campuses each and have autonomy to open and close courses within their territory.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study combines propensity score matching with difference-in-differences across the 2000 and 2010 censuses for 134 municipalities that received new federal institute campuses. It finds higher HDI and a larger share of employees with higher education in treated municipalities, a GDP per capita increase about 28 percent larger over the decade in municipalities under 70,000 inhabitants, and average formal wages about 10 percent higher where campuses had opened earlier; it finds no effect on income per capita or formal employment. The study evaluates campus openings during an expansion that began in 2004, before the law, so it does not isolate the 2008 reorganization; more than half of the campuses studied opened in 2008 and 2009.",
+        "keyOutcomes": [
+          {
+            "metric": "GDP per capita, municipalities under 70,000 inhabitants",
+            "effect": "About 28 percent larger increase from 2000 to 2010 where a campus opened",
+            "source": "Faveri, Petterini and Barbosa 2018"
+          },
+          {
+            "metric": "Average formal wage",
+            "effect": "About 10 percent higher where campuses opened between 2004 and 2007",
+            "source": "Faveri, Petterini and Barbosa 2018"
+          },
+          {
+            "metric": "Income per capita and formal employment",
+            "effect": "No effect",
+            "source": "Faveri, Petterini and Barbosa 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dinorá Baldo de Faveri, Francis Carlo Petterini and Marcelo Ponte Barbosa",
+            "year": 2018,
+            "title": "Uma avaliação do impacto da política de expansão dos institutos federais nas economias dos municípios brasileiros",
+            "methodology": "difference-in-differences",
+            "journal": "Planejamento e Políticas Públicas",
+            "url": "https://ipea.gov.br/ppp/index.php/PPP/article/download/742/464/3862",
+            "keyFinding": "Comparing 134 municipalities that received new federal institute campuses with matched municipalities between 2000 and 2010, small municipalities saw GDP per capita grow about 28 percent more, with positive effects on HDI and higher-education employment and none on income per capita."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2008,
+            "title": "Lei nº 11.892, de 29 de dezembro de 2008",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/3527/ley-118922008-establece-red-federal-educacion-profesional-cientifica-tecnologica-crea",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3527
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Faveri, Petterini and Barbosa 2018 from the IPEA full text",
+        "Loose fit kept: the study evaluates the opening of federal institute campuses, the institutions this law created; impactSummary says it covers an expansion that began before the law and does not isolate the reorganization",
+        "Wrote summaryLong, objectives and mechanisms from Law 11.892 as amended",
+        "Rated emerging: one quasi-experimental study"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No current count of campuses or students was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-sistema-de-selecao-unificada-2010",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-sistema-de-selecao-unificada-2010",
+        "entryType": "documented",
+        "name": "Unified Selection System",
+        "nameLocal": "Sistema de Seleção Unificada",
+        "acronym": "Sisu",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Portaria Normativa MEC 2/2010"
+        },
+        "yearStart": 2010,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Selects applicants for places at participating public higher education institutions using their best weighted score from the last three ENEM editions and applying reserved-place rules.",
+        "summaryLong": "The Ministry of Education created the Unified Selection System (Sisu) in January 2010 (Portaria Normativa 2/2010) as an online platform that allocates applicants to places at participating public, tuition-free higher education institutions using their ENEM scores. Adoption is voluntary: each institution decides whether to offer places through Sisu and how many in each program. Registration is free, and places reserved under affirmative action rules are filled in separate competitions.",
+        "objectives": [
+          "Select applicants for places at public higher education institutions through a single national online system",
+          "Use ENEM scores as the common admission criterion",
+          "Apply reserved-place rules for affirmative action candidates"
+        ],
+        "mechanisms": "Sisu runs at the start of each semester. Applicants who took ENEM register online during a window of a few days and rank up to two program and institution choices; the system shows provisional cutoff scores and lets applicants change their choices until it closes. A deferred acceptance algorithm then assigns each applicant to the most preferred program for which their score qualifies.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Machado and Szerman use the staggered adoption of Sisu by programs between 2010 and 2017 and compare entrants within programs before and after adoption. After centralization, the share of women among entrants fell 1.2 percentage points (2.3 percent), entrants were slightly older, the share from out of state rose 2.9 percentage points (20.4 percent of the baseline), and entrants scored about a third of a standard deviation higher on ENEM; there were no significant changes by race or public high school background. The study measures who enrolls, not completion or later outcomes.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of women among entrants",
+            "effect": "1.2 percentage points lower (2.3 percent) after adoption",
+            "source": "Machado and Szerman 2021"
+          },
+          {
+            "metric": "Share of out-of-state entrants",
+            "effect": "2.9 percentage points higher (20.4 percent of the baseline rate)",
+            "source": "Machado and Szerman 2021"
+          },
+          {
+            "metric": "Entrants' ENEM scores",
+            "effect": "About one third of a standard deviation higher",
+            "source": "Machado and Szerman 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Cecilia Machado and Christiane Szerman",
+            "year": 2021,
+            "title": "Centralized college admissions and student composition",
+            "methodology": "difference-in-differences",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2021.102184",
+            "url": "https://chriszerman.github.io/cszerman/SISU_Machado_Szerman.pdf",
+            "keyFinding": "Exploiting staggered program adoption from 2010 to 2017, Sisu lowered the share of women among entrants by 1.2 percentage points, raised the share of out-of-state entrants by 2.9 points and drew entrants with higher ENEM scores."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.br/mec/pt-br/sisu",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/mec/pt-br/media/sesu/pdf/SISUPortariaNormativa2.pdf",
+            "label": "Ministério da Educação",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed Machado and Szerman 2021 from the authors' full-text version and the Crossref record",
+        "Wrote summaryLong and mechanisms from the paper's description of Sisu; the Ministry of Education pages returned a bot check and could not be read",
+        "Rated emerging: one strong quasi-experimental study"
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences",
+          "why": "Portaria Normativa 2/2010 and the Ministry of Education Sisu page could not be opened (bot check)"
+        },
+        {
+          "field": "coverage",
+          "why": "No count of participating institutions or places was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "brazil-sistema-universidade-aberta-do-brasil-2006",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-sistema-universidade-aberta-do-brasil-2006",
+        "entryType": "documented",
+        "name": "Open University of Brazil System",
+        "nameLocal": "Sistema Universidade Aberta do Brasil",
+        "acronym": "UAB",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 5.800/2006"
+        },
+        "yearStart": 2006,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "higher-ed-access",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "teachers"
+        ],
+        "summaryShort": "Offers distance higher education through public universities and local study centers, with priority for training basic education teachers.",
+        "summaryLong": "Decree 5.800 of 2006 created the Open University of Brazil System (UAB) to expand public higher education and spread it into the interior through distance learning. Public higher education institutions offer distance courses under agreements with the Ministry of Education, and states and municipalities maintain in-person support centers (polos) that host the face-to-face parts of the courses. Priority goes to teaching degrees and to initial and continuing training for basic education teachers. Souza, Sampaio and Sampaio report that 890 support centers opened between 2007 and 2018.",
+        "objectives": [
+          "Offer, as a priority, teaching degrees and initial and continuing training for basic education teachers",
+          "Widen access to public higher education",
+          "Reduce regional inequalities in the supply of higher education",
+          "Build a national system of distance higher education"
+        ],
+        "mechanisms": "The Ministry of Education signs agreements with accredited public universities to offer the courses and with states and municipalities that maintain the support centers, which must have the infrastructure and staff for in-person stages. Courses are matched to centers through public calls issued by the ministry. Funding comes from the Ministry of Education and FNDE budgets.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A staggered difference-in-differences study compares municipalities that opened a UAB center in 2007, 2008 or 2009 with similar municipalities that never did, using data from 2005 to 2019. The share of public basic education teachers with a higher degree rose 1.68 percentage points more in UAB municipalities, and 2.43 points for teaching degrees, with effects driven by the 2007 cohort. A matching study of 2017 ENADE scores finds that students in UAB teaching-degree courses scored the same as or lower than comparable in-person students depending on the field, with negative effects in mathematics, Portuguese and other languages, chemistry, visual arts and philosophy. The first study is a conference paper; the second measures course results rather than access.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of public school teachers with a higher degree",
+            "effect": "1.68 percentage points higher in municipalities with a UAB center",
+            "source": "Souza, Sampaio and Sampaio 2025"
+          },
+          {
+            "metric": "Share of public school teachers with a teaching degree",
+            "effect": "2.43 percentage points higher",
+            "source": "Souza, Sampaio and Sampaio 2025"
+          },
+          {
+            "metric": "ENADE 2017 scores, UAB teaching-degree students",
+            "effect": "Null or negative compared with in-person students, depending on the field",
+            "source": "Marques and Cunha 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dayane da Silva Rodrigues de Souza, Luciano Menezes Bezerra Sampaio and Raquel Menezes Bezerra Sampaio",
+            "year": 2025,
+            "title": "Efeitos da Universidade Aberta do Brasil na educação superior de professores da rede pública brasileira",
+            "methodology": "difference-in-differences",
+            "journal": "Encontro Nacional de Economia, ANPEC",
+            "url": "https://www.anpec.org.br/encontro/2025/submissao/files_I/i13-c5df4c4096af0fea582a8c333e176167.pdf",
+            "keyFinding": "Municipalities that opened UAB centers in 2007 to 2009 saw the share of public basic education teachers with a higher degree rise 1.68 percentage points more than in similar municipalities, and 2.43 points for teaching degrees."
+          },
+          {
+            "authors": "Felipe César Marques and Marina Silva da Cunha",
+            "year": 2024,
+            "title": "A efetividade da educação superior a distância no Brasil: o caso das licenciaturas",
+            "methodology": "propensity-score",
+            "journal": "Economia Aplicada",
+            "doi": "10.11606/1980-5330/ea178161",
+            "url": "https://revistas.usp.br/ecoa/en/article/view/178161",
+            "keyFinding": "Using propensity score methods on 2017 ENADE scores, students in UAB distance teaching-degree courses scored the same as or lower than comparable in-person students, with negative effects in several fields."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2006,
+            "title": "Decreto nº 5.800, de 8 de junho de 2006",
+            "source": "Planalto",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5800.htm"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/decreto/d5800.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed both studies from full text (ANPEC PDF; Economia Aplicada PDF, including its UAB-only sample in Table 6)",
+        "Not a duplicate of brazil-prouni: ProUni gives private-university scholarships, UAB is public distance education",
+        "Wrote summaryLong, objectives and mechanisms from Decree 5.800",
+        "Rated emerging: one quasi-experimental conference paper and one matching study"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "Left unset; the support-center count is reported in summaryLong"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-asignaciones-familiares-plan-de-equidad-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-asignaciones-familiares-plan-de-equidad-2007",
+        "entryType": "documented",
+        "name": "Family Allowances, Equity Plan",
+        "nameLocal": "Asignaciones Familiares - Plan de Equidad",
+        "acronym": "AFAM-PE",
+        "country": "uruguay",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley Nº 18.227 de 22/12/2007"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "cct"
+        ],
+        "affectedPopulations": [
+          "low-income",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Pays monthly allowances for children and adolescents in vulnerable households or full-time institutional care, with health checkups and school attendance generally required.",
+        "summaryLong": "Law 18.227 of 2007 created, from January 2008, the Family Allowances of the Equity Plan (AFAM-PE): monthly cash benefits paid by the Social Security Bank (BPS) for children and adolescents who live in households in socioeconomic vulnerability or are in full-time care at INAU or institutions under agreement with it. Vulnerability is set by a statistical index of income, housing, household composition, members' characteristics and health. Benefits can start from a confirmed pregnancy and run to age 14, to 16 when a child could not finish primary school for justified reasons, and to 18 for those studying beyond primary school.",
+        "objectives": [
+          "Support the income of vulnerable households with children and adolescents",
+          "Keep children and adolescents enrolled and attending school",
+          "Encourage regular health checkups for children"
+        ],
+        "mechanisms": "The monthly amount per child falls as the number of children in the household rises, following an equivalence scale with exponent 0.6, and adds a supplement for those in secondary education and higher amounts for children with disabilities. To receive and keep the benefit, households must prove their income and composition, the child's enrollment and regular attendance at a school, and periodic health checkups. The mother has preference as the person who collects the benefit.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "A regression discontinuity evaluation at the eligibility threshold of the vulnerability index finds no effect on school attendance or grade delay for children aged 6 to 17 in its household survey. Linking program records with secondary education records, it finds attendance about 2 percent higher for adolescents aged 13 to 17. It finds no effects on children's health checkups or nutrition or on mothers' fertility, and some evidence of more informal work among applicants, mostly women. Estimates apply to households near the threshold.",
+        "keyOutcomes": [
+          {
+            "metric": "School attendance and grade delay, ages 6 to 17",
+            "effect": "No detected effect",
+            "source": "Bérgolo et al. 2016"
+          },
+          {
+            "metric": "Secondary school attendance, ages 13 to 17 (administrative records)",
+            "effect": "About 2 percent higher",
+            "source": "Bérgolo et al. 2016"
+          },
+          {
+            "metric": "Child health checkups and nutrition",
+            "effect": "No detected effect",
+            "source": "Bérgolo et al. 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Marcelo Bérgolo, Andrés Dean, Ivone Perazzo and Andrea Vigorito",
+            "year": 2016,
+            "title": "Evaluación cuantitativa del impacto de Asignaciones Familiares-Plan de Equidad",
+            "methodology": "regression-discontinuity",
+            "journal": "Instituto de Economía, Universidad de la República",
+            "url": "https://socialprotection.org/sites/default/files/publications_files/vigorito-et-al-informe-evaluacion-afam--2016.pdf",
+            "keyFinding": "At the eligibility threshold, AFAM-PE had no detected effect on attendance or grade delay for children aged 6 to 17 in survey data, and raised attendance about 2 percent for adolescents aged 13 to 17 in linked administrative records."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Poder Legislativo",
+            "year": 2007,
+            "title": "Ley Nº 18.227 de 22/12/2007",
+            "source": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "url": "https://www.impo.com.uy/bases/leyes/18227-2007"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/4178/plan-equidad-ley-182272007-asignaciones-familiares",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.impo.com.uy/bases/leyes/18227-2007",
+            "label": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://medios.presidencia.gub.uy/legal/2026/proyectos/02/presidencia_347_MEMORIAS%202025%20-%20Tomo%20II.pdf",
+            "label": "Presidencia de la República",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4178
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Bérgolo, Dean, Perazzo and Vigorito from the full report (final comments section)",
+        "Wrote summaryLong, objectives and mechanisms from Law 18.227 as amended; the school-retention objective is stated in the report",
+        "Rated emerging: one quasi-experimental evaluation"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No current beneficiary count was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-centros-maria-espinola-2020",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-centros-maria-espinola-2020",
+        "entryType": "documented",
+        "name": "María Espínola Centers",
+        "nameLocal": "Centros María Espínola",
+        "acronym": "CME",
+        "country": "uruguay",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2020,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum",
+          "extended-day"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Expands full-time lower secondary education for students in vulnerable communities through selected public schools run by the secondary and technical education directorates.",
+        "summaryLong": "The María Espínola centers are an ANEP model for lower secondary education (educación media básica) aimed at students in the most vulnerable situations, run in public secondary schools (liceos) and technical schools of the secondary and technical-professional directorates. According to INEEd, they began operating in 2021 with 12 centers and 1,742 students and reached 59 centers with 9,029 students in 2025. The model has eight components: an eight-hour school day, management built on institutional projects, a flexible curriculum tied to each context, better working conditions for teachers, family participation, links with the community, meals as a space for socialization and learning, and teacher professional development.",
+        "objectives": [
+          "Reduce inequity within the education system and improve learning, with a focus on the most vulnerable students",
+          "Improve the learning, school trajectories and completion of lower secondary students in vulnerable situations",
+          "Strengthen students' attachment to and permanence in school through a longer school day"
+        ],
+        "mechanisms": "Selected public liceos and technical schools extend the school day to eight hours and add workshops and other curricular activities, meals, support staff for school management, self-assessment and improvement plans. Teachers get better working conditions and professional development. The first two cohorts of centers were concentrated in the two most vulnerable quintiles of ANEP's socioeconomic index.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "INEEd's evaluation (2022 to 2025) compares María Espínola centers with 69 comparison centers chosen in 2023, using administrative data, teacher surveys, Aristas tests and interviews. Difference-in-differences estimates for 2025 Aristas reading and mathematics against 2022, 2023 and 2024 baselines show no significant differences, with or without controls and by type of center. Promotion rates were similar in both groups at around 80 percent, and between 2024 and 2025 retention of ninth graders in public education was almost 4 percentage points lower in María Espínola centers. INEEd notes that most features of the model were also present in comparison centers and that implementation varied, which limits what the evaluation can detect, and the earliest cohorts have no test measurement before the program.",
+        "keyOutcomes": [
+          {
+            "metric": "Aristas reading and mathematics",
+            "effect": "No statistically significant difference from comparison centers between 2022, 2023 or 2024 and 2025",
+            "source": "Carbajal et al. 2026"
+          },
+          {
+            "metric": "Promotion rate",
+            "effect": "Around 80 percent in both groups; trends during implementation favored comparison centers",
+            "source": "Carbajal et al. 2026"
+          },
+          {
+            "metric": "Ninth-grade retention in public education, 2024 to 2025",
+            "effect": "Almost 4 percentage points lower than in comparison centers",
+            "source": "Carbajal et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Fedora Carbajal, Meliza González, Carmen Haretche, Sofía Mannise and Ivana Pequeño",
+            "year": 2026,
+            "title": "Evaluación de los centros María Espínola",
+            "methodology": "difference-in-differences",
+            "journal": "Instituto Nacional de Evaluación Educativa (INEEd)",
+            "url": "https://www.ineed.edu.uy/images/publicaciones/informes/Evaluacion-centros-Maria-Espinola.pdf",
+            "keyFinding": "Comparing María Espínola centers with 69 comparison centers from 2022 to 2025, INEEd found no significant difference in changes in Aristas reading or mathematics and similar promotion rates."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://pcentrales.anep.edu.uy/sites/default/files/2025-12/Mapeo%20de%20Oferta%20y%20Dispositivos%20de%20la%20ANEP_Informe%202025.pdf",
+            "label": "ANEP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.ineed.edu.uy/images/publicaciones/informes/Evaluacion-centros-Maria-Espinola.pdf",
+            "label": "INEEd",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed the INEEd evaluation from the full report (followed the report link on the INEEd results page the search gave)",
+        "Wrote summaryLong, objectives and mechanisms from the INEEd report, which describes the model's objectives and eight components; added the report to sources",
+        "Rated emerging: one quasi-experimental evaluation with null results and a weak contrast with comparison centers"
+      ],
+      "skipped": [
+        {
+          "field": "yearStart",
+          "why": "INEEd says the centers began operating in 2021; kept the listed 2020 since only the year field is in question and the brief keeps listed fields, flag for a check against ANEP"
+        },
+        {
+          "field": "coverage",
+          "why": "Left unset; the 2025 center and student counts are in summaryLong"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-formacion-profesional-basica-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-formacion-profesional-basica-2007",
+        "entryType": "documented",
+        "name": "Basic Vocational Training",
+        "nameLocal": "Formación Profesional Básica",
+        "acronym": "FPB",
+        "country": "uruguay",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2007,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Offers primary graduates and students with interrupted lower secondary schooling a vocational route to finish lower secondary education, with entry from age 14 through 21.",
+        "summaryLong": "Formación Profesional Básica (FPB), Plan 2007, is a route to complete lower secondary education run by ANEP's technical-professional education branch (CETP, now DGETP) for students who finished primary school but not lower secondary. It combines general lower secondary subjects with a specific vocational component, and completing it allows students to continue to upper secondary. ANEP's 2013 survey of programs lists students over 15 as its target population, and an FPB Comunitario variant was designed to reach young people unlikely to enroll in formal schools. INEEd reports that FPB enrollment in 2020 was more than 12 times its 2008 level.",
+        "objectives": [
+          "Help students over 15 who want to keep studying complete compulsory lower secondary education",
+          "Give students a specific vocational training component",
+          "Reach young people who would otherwise be unlikely to enter formal schools (FPB Comunitario)"
+        ],
+        "mechanisms": "Courses are taught in technical schools by technical teachers, subject teachers, educators and labor literacy teachers, with educators who link the school with local social services and the productive sector. Students enter with primary school completed and lower secondary not completed. FPB is run directly by ANEP, not through agreements with civil society organizations.",
+        "evidenceQuality": "low",
+        "impactSummary": "INEEd's 2021 evaluation, prepared with IECON, states that differences between student populations and the data available do not allow an impact evaluation. Using administrative records, it finds that among students over 15 in 2019, FPB had higher promotion (61 versus 54 percent) and lower repetition (19 versus 27 percent) than the technological basic cycle, with equal dropout; for younger students the two routes had similar results. In matched comparisons of Aristas Media 2018 scores, FPB students did as well as other public options in reading and scored somewhat higher in mathematics than technological basic cycle students and somewhat lower than general secondary students.",
+        "keyOutcomes": [
+          {
+            "metric": "Promotion rate, students over 15 (2019)",
+            "effect": "61 percent in FPB versus 54 percent in the technological basic cycle",
+            "source": "INEEd 2021"
+          },
+          {
+            "metric": "Repetition rate, students over 15 (2019)",
+            "effect": "19 percent in FPB versus 27 percent in the technological basic cycle",
+            "source": "INEEd 2021"
+          },
+          {
+            "metric": "Aristas Media 2018 mathematics, matched comparison",
+            "effect": "About 13 points above the technological basic cycle and 16.7 points below general secondary; no difference in reading",
+            "source": "INEEd 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Instituto Nacional de Evaluación Educativa",
+            "year": 2021,
+            "title": "Evaluación del Plan de Formación Profesional Básica 2007. Resumen ejecutivo",
+            "methodology": "descriptive",
+            "journal": "Instituto Nacional de Evaluación Educativa (INEEd)",
+            "url": "https://www.ineed.edu.uy/images/publicaciones/fpb/2021/Evaluacion-FPB-ResumenEjecutivo.pdf",
+            "keyFinding": "Among lower secondary students over 15 in 2019, promotion was 61 percent in FPB versus 54 percent in the technological basic cycle and repetition 19 versus 27 percent; INEEd states the data do not allow an impact evaluation."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://observatorio.anep.edu.uy/sites/default/files/arch/RelevamientoProgramasProyectos_2013.PDF",
+            "label": "ANEP",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://pcentrales.anep.edu.uy/sites/default/files/2025-12/Mapeo%20de%20Oferta%20y%20Dispositivos%20de%20la%20ANEP_Informe%202025.pdf",
+            "label": "ANEP",
+            "accessed": "2026-12-01"
+          }
+        ]
+      },
+      "applied": [
+        "Confirmed the INEEd executive summary from full text; kept as descriptive since INEEd itself says it is not an impact evaluation",
+        "Wrote summaryLong, objectives and mechanisms from ANEP's 2013 program survey and the INEEd summary",
+        "Rated low: one descriptive evaluation"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "Only the growth ratio (2020 versus 2008) was found; no enrollment count was taken from the sources opened"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-ley-de-acciones-afirmativas-para-2013",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-ley-de-acciones-afirmativas-para-2013",
+        "entryType": "documented",
+        "name": "Afro-descendant Affirmative Action Law",
+        "nameLocal": "Ley de acciones afirmativas para afrodescendientes en las áreas educativa y laboral",
+        "country": "uruguay",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley Nº 19.122 de 21/08/2013"
+        },
+        "yearStart": 2013,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Reserves 8 percent of public job openings for people of African descent, sets quotas in student aid and vocational training, and declares Afro-descendant heritage in curricula to be of general interest.",
+        "summaryLong": "Law 19.122 of 2013 recognizes that Uruguay's Afro-descendant population has historically suffered racism, discrimination and stigmatization, and declares affirmative action for this population in the public and private sectors to be of general interest. Public bodies must fill 8 percent of each year's job openings with Afro-descendant people who meet the requirements, INEFOP must reserve at least 8 percent of places in its training programs, national and departmental scholarship and student support systems must include quotas for Afro-descendant people, and the Carlos Quijano graduate scholarship must assign at least 30 percent of its fund to them. The law also declares of general interest that education and teacher training programs include the history, contributions and culture of Afro-descendant communities.",
+        "objectives": [
+          "Help repair the effects of historical discrimination against the Afro-descendant population",
+          "Promote racial equity through affirmative action in education and employment",
+          "Include the legacy and history of Afro-descendant communities in education and teacher training programs"
+        ],
+        "mechanisms": "A three-member commission of the Ministry of Social Development (which chairs it), the Ministry of Labor and the Ministry of Education and Culture carries out the law, advised by a council of three civil society organizations. Public bodies must report their affirmative actions periodically to the honorary commission against racism and discrimination. Scholarship programs such as the secondary-school BAE grants and Compromiso Educativo apply the quota when selecting beneficiaries.",
+        "evidenceQuality": "low",
+        "impactSummary": "The 2019 government evaluation compiles administrative data before and after the law, without a comparison group. The share of BAE secondary scholarships awarded to Afro-descendant students was at most 5 percent in 2011 to 2013 and rose to 21 percent by 2018, and Afro-descendant students received 13 to 23 percent of Compromiso Educativo awards between 2015 and 2018. The report also counts public jobs filled under the quota from 2014 to 2017. These are counts of awards, not effects on enrollment, completion or learning.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of BAE secondary scholarships to Afro-descendant students",
+            "effect": "Rose from 1 percent in 2012 to 21 percent in 2018",
+            "source": "MIDES 2019"
+          },
+          {
+            "metric": "Share of Compromiso Educativo awards to Afro-descendant students",
+            "effect": "Between 13 and 23 percent in 2015 to 2018",
+            "source": "MIDES 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Ministerio de Desarrollo Social",
+            "year": 2019,
+            "title": "Evaluación de la Ley 19.122. Afrodescendientes, normas para favorecer su participación en las áreas educativa y laboral",
+            "methodology": "descriptive",
+            "journal": "Ministerio de Desarrollo Social",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1710.pdf",
+            "keyFinding": "The share of BAE secondary scholarships awarded to Afro-descendant students rose from 1 percent in 2012 to 21 percent in 2018, after the quota took effect."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Poder Legislativo",
+            "year": 2013,
+            "title": "Ley Nº 19.122 de 21/08/2013",
+            "source": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "url": "https://www.impo.com.uy/bases/leyes/19122-2013"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/5135/ley-191222013-disposiciones-fin-favorecer-participacion-areas-educativa-laboral",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.impo.com.uy/bases/leyes/19122-2013",
+            "label": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            5135
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed the 2019 MIDES evaluation from full text (Tables 1 and 2 of the education chapter)",
+        "Wrote summaryLong, objectives and mechanisms from Law 19.122",
+        "Rated low: one descriptive before-and-after compilation"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "uruguay-ley-de-educacion-inicial-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-ley-de-educacion-inicial-1998",
+        "entryType": "documented",
+        "name": "Initial Education Law",
+        "nameLocal": "Ley de Educación Inicial",
+        "country": "uruguay",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley Nº 17.015 de 20/10/1998"
+        },
+        "yearStart": 1998,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Defines early education for children under six, declares free public provision of social interest and directs ANEP to implement compulsory schooling at five and expand access at four.",
+        "summaryLong": "Law 17.015 of 1998 defines initial education as education for children under six that supports their integral development through systematic, institution-based experiences, sets its general goals, and declares free public provision of social interest. It directed ANEP to make attendance at age five compulsory within four years and, once coverage at five was reached, to extend public provision at age four until it was universal. Resources for classrooms, furniture, teaching materials and new posts were to come through the education budget. The law followed an expansion of public preschool places that ANEP began in the mid-1990s.",
+        "objectives": [
+          "Foster children's thinking, cognitive skills, imagination and ways of expressing themselves",
+          "Support sensorimotor maturation, social and emotional growth and growing autonomy",
+          "Develop children's capacity to learn"
+        ],
+        "mechanisms": "ANEP was to adopt the measures needed to make age five compulsory, report to the General Assembly the school year in which the requirement would start, and then expand public places for four-year-olds. Parliament was to approve the funds for building classrooms, buying furniture and materials and creating teaching posts.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Both studies evaluate the expansion of public preschool places that began in the mid-1990s and continued under the law, not the law's mandate itself. Berlinski, Galiani and Manacorda compare siblings with different preschool attendance and find small early gains that grow with age: by 15, children who attended had 0.8 more years of schooling and were 27 percentage points more likely to be enrolled, with similar instrumental variables estimates. Nollenberger and Perazzo use regional differences in new places and find that the expansion raised attendance among four- and five-year-olds, mostly for children of less-educated mothers, partly displaced private enrollment, and had no effect on mothers' employment. One is a peer-reviewed article and the other a working paper.",
+        "keyOutcomes": [
+          {
+            "metric": "Years of education by age 15",
+            "effect": "0.8 more years for children who attended preschool, compared with their siblings",
+            "source": "Berlinski, Galiani and Manacorda 2008"
+          },
+          {
+            "metric": "School enrollment at age 15",
+            "effect": "27 percentage points more likely",
+            "source": "Berlinski, Galiani and Manacorda 2008"
+          },
+          {
+            "metric": "Preschool attendance at ages 4 and 5",
+            "effect": "Increased with the expansion, mainly among children of less-educated mothers",
+            "source": "Nollenberger and Perazzo 2016"
+          },
+          {
+            "metric": "Mothers' employment",
+            "effect": "No detected effect",
+            "source": "Nollenberger and Perazzo 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Samuel Berlinski, Sebastian Galiani and Marco Manacorda",
+            "year": 2008,
+            "title": "Giving children a better start: Preschool attendance and school-age profiles",
+            "methodology": "quasi-experimental",
+            "journal": "Journal of Public Economics",
+            "doi": "10.1016/j.jpubeco.2007.10.007",
+            "url": "https://ideas.repec.org/a/eee/pubeco/v92y2008i5-6p1416-1440.html",
+            "keyFinding": "Comparing siblings during Uruguay's rapid expansion of preschool places, children who attended preschool had accumulated 0.8 more years of education and were 27 percentage points more likely to be in school by age 15, with similar instrumental variables estimates."
+          },
+          {
+            "authors": "Natalia Nollenberger and Ivone Perazzo",
+            "year": 2016,
+            "title": "Efectos de la provisión universal de educación pre-escolar sobre la asistencia y la participación laboral femenina. Evidencia para el caso uruguayo",
+            "methodology": "difference-in-differences",
+            "journal": "Instituto de Economía, Universidad de la República, DT 04/2016",
+            "url": "https://ideas.repec.org/p/ulr/wpaper/dt-04-16.html",
+            "keyFinding": "Using regional differences in new public preschool places in the mid-1990s, the expansion raised attendance at ages four and five, mainly among children of less-educated mothers, with no effect on their mothers' labor market outcomes."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Poder Legislativo",
+            "year": 1998,
+            "title": "Ley Nº 17.015 de 20/10/1998",
+            "source": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "url": "https://www.impo.com.uy/bases/leyes/17015-1998"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/545/ley-170151998-normas-referentes-educacion-inicial",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.impo.com.uy/bases/leyes/17015-1998",
+            "label": "IMPO (Registro Nacional de Leyes y Decretos)",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            545
+          ]
+        }
+      },
+      "applied": [
+        "Confirmed Berlinski, Galiani and Manacorda from the journal abstract on IDEAS (the LSE PDF link in the search returns 404) and the Crossref record",
+        "Confirmed Nollenberger and Perazzo from the abstract on IDEAS; the Udelar repository timed out",
+        "Loose fit kept: both studies evaluate the preschool expansion that the law codified and extended; impactSummary says they do not evaluate the mandate itself",
+        "Rated emerging rather than the search's moderate: two quasi-experimental studies of the expansion, one a working paper, neither isolating the law",
+        "Wrote summaryLong, objectives and mechanisms from Law 17.015"
+      ],
+      "skipped": [
+        {
+          "field": "coverage",
+          "why": "No enrollment figures were taken from the sources opened"
+        }
+      ]
     }
   ],
   "declined": [
