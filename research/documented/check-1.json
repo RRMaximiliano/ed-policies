@@ -1148,6 +1148,586 @@
         "current": "moderate",
         "reason": "The record includes multiple quasi-experimental analyses of FUNDEF. Its later FUNDEB phases should be described separately because the same studies do not estimate those effects. The 1996 start refers to FUNDEF, which operated nationally from 1998 and was superseded by FUNDEB. Constitutional Amendment 108 made FUNDEB permanent in 2020 and FNDE publishes 2026 national distributions. (https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/financiamento/fundeb/2026)"
       }
+    },
+    {
+      "id": "brazil-ideb",
+      "record": {
+        "verdict": "OK",
+        "problems": []
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Indice de Desenvolvimento da Educacao Basica (Ideb)",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www2.unifap.br/gpcem/files/2011/09/IDEB-_Texto_para_discuss%C3%A3o26.pdf",
+          "note": "The 2007 INEP paper is by Reynaldo Fernandes. It defines the indicator as combining proficiency and school progression."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "Achieving World-Class Education in Brazil: The Next Agenda",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.1596/978-0-8213-8854-9"
+          },
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/993851468014439962/pdf/656590REPLACEM0hieving0world0class0.pdf",
+          "note": "The World Bank book's recommended citation uses 2012, consistent with the record, and its discussion supports the description of the indicator."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The cited sources describe the index and its use. They provide limited evidence on the effects of introducing it. INEP introduced the indicator in 2007. Its current national results archive includes the 2025 round, published in 2026. (https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados)"
+      }
+    },
+    {
+      "id": "brazil-mais-educacao",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearEnd",
+            "current": 2017,
+            "correct": 2016,
+            "evidenceUrl": "https://portal.mec.gov.br/docman/dezembro-2016-pdf/53071-novo-mais-educacao-perguntas-frequentes-pdf/file",
+            "note": "The Ministry announced the replacement and opened adhesion in 2016. Some remaining program balances were spent in 2017 during the transition."
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Math test scores",
+              "effect": "No effect or negative",
+              "source": "Gandra & Gomes 2018"
+            },
+            "correct": {
+              "metric": "Math test scores",
+              "effect": "Estimates were negative in most evaluated grade and exposure groups.",
+              "source": "Gandra 2017"
+            },
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Portuguese test scores",
+              "effect": "No effect or negative",
+              "source": "Gandra & Gomes 2018"
+            },
+            "correct": {
+              "metric": "Portuguese test scores",
+              "effect": "Estimates were negative in most evaluated grade and exposure groups.",
+              "source": "Gandra 2017"
+            },
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School climate",
+              "effect": "Mixed results, some improvement in student engagement",
+              "source": "Leclerc & Moll 2012"
+            },
+            "correct": null,
+            "evidenceUrl": "https://portal.mec.gov.br/index.php?Itemid=30192&alias=15842-manual-operacional-de-educacao-integral-2014&category_slug=junho-2014-pdf&option=com_docman&view=download",
+            "note": "The cited manual specifies program rules. The record does not list the Leclerc and Moll source, and the Gandra thesis does not establish this school-climate result."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Rigorous evaluations found no positive effect or even negative effects on standardized test scores. The program may have disrupted regular instruction time. Implementation quality varied significantly across schools.",
+            "correct": "Available studies find little evidence of learning benefits. Some estimates for mathematics or Portuguese are negative. Remove the claim about disruption of regular instruction unless it is supported by a process study.",
+            "evidenceUrl": "https://documents1.worldbank.org/curated/en/316291468185036423/pdf/WPS7644.pdf"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "emerging",
+            "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content",
+            "note": "The corrected citation is one quasi-experimental thesis. The World Bank and IPEA evaluations are relevant additional studies and should be cited and independently assessed before retaining moderate."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Impact Evaluation of the Mais Educação Program",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Juliana Mara de Fátima Viana Gandra",
+            "year": 2017,
+            "title": "O impacto da educação em tempo integral no desempenho escolar: uma avaliação do Programa Mais Educação",
+            "journal": "Master's thesis, Universidade Federal de Viçosa",
+            "url": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content"
+          },
+          "evidenceUrl": "https://locus.ufv.br/server/api/core/bitstreams/292fa2a0-55d8-4376-af02-a78bba8e3112/content",
+          "note": "The likely source is Juliana Gandra's UFV thesis, also presented at ABEP. A transliterated title in the catalog conflates this thesis with the separate Oliveira and Terra IPEA working paper. The thesis uses matching and differences-in-differences. Its results are predominantly negative."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Manual Operacional de Educação Integral",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://portal.mec.gov.br/index.php?Itemid=30192&alias=15842-manual-operacional-de-educacao-integral-2014&category_slug=junho-2014-pdf&option=com_docman&view=download",
+          "note": "The Ministry's 2014 operational manual confirms eligible activities, design and implementation requirements."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "emerging",
+        "reason": "The corrected citation is one quasi-experimental thesis. The World Bank and IPEA evaluations are relevant additional studies and should be cited and independently assessed before retaining moderate. The original federal program was created in 2007, first implemented in 2008 and superseded by Novo Mais Educação in 2016 for the 2017 cycle. (https://portal.mec.gov.br/docman/dezembro-2016-pdf/53071-novo-mais-educacao-perguntas-frequentes-pdf/file)"
+      }
+    },
+    {
+      "id": "brazil-novo-mais-educacao",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Early literacy",
+              "effect": "Positive effects in participating schools",
+              "source": "MEC 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.portaldeperiodicos.idp.edu.br/redea/article/view/6391",
+            "note": "The evidence that could be verified does not support a general early-literacy gain. Costa Coitinho's matched analysis finds more consistently positive results for later grades, and another analysis reports null or negative results for those grades. Cite methods and cohorts separately if adding either."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Focus",
+              "effect": "Shifted from diverse activities to academic support",
+              "source": "Xerxenevsky 2017"
+            },
+            "correct": {
+              "metric": "Program focus",
+              "effect": "Gave Portuguese and mathematics tutoring priority while retaining some arts, culture, sport and leisure activities.",
+              "source": "Ministério da Educação, Portaria 1.144/2016"
+            },
+            "evidenceUrl": "https://portal.mec.gov.br/docman/outubro-2016-pdf/49131-port-1144mais-educ-pdf/file"
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Coverage",
+              "effect": "Approximately 25,000 schools before discontinuation",
+              "source": "MEC 2019"
+            },
+            "correct": {
+              "metric": "2017 administrative coverage",
+              "effect": "The federal government's 2018 message to Congress reports 36,100 participating schools in 2017.",
+              "source": "Mensagem ao Congresso Nacional 2018"
+            },
+            "evidenceUrl": "https://www.gov.br/secretariageral/pt-br/centrais-de-conteudo/biblioteca-da-pr/galeria-dos-ex-presidentes/michel-miguel-elias-temer-lulia/mensagens-presidenciais/mensagem-ao-congresso-nacional-2018.pdf/@@download/file#page=159",
+            "note": "The report dates this coverage figure. The catalog's 25,000 figure has no verified source."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early evaluations suggest more positive effects than the original Mais Educação, particularly for early-grade literacy. The program was discontinued in 2019 amid broader education policy changes. Limited time for comprehensive impact assessment.",
+            "correct": "The program prioritized Portuguese and mathematics. Studies report differing score effects across grade groups and samples. Cite the two evaluations directly and specify each result.",
+            "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2024.103150"
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Novo Mais Educação - Relatório de Avaliação",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://doi.org/10.1016/j.ijedudev.2024.103150",
+          "note": "The MEC publications, FNDE, journal and exact-title searches did not locate the stated 2019 evaluation report. Verified alternatives are Costa Coitinho (2022) and Full-time education: Assessment of the impact on learning of the Brazilian program Novo Mais Educação (2024). Their results differ by grade and design."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "From Mais Educação to Novo Mais Educação: Lessons from Brazil's Extended Day Programs",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://portal.mec.gov.br/docman/outubro-2016-pdf/49131-port-1144mais-educ-pdf/file",
+          "note": "The exact title and author searches did not locate this 2017 policy brief. The retrieved Xerxenevsky research concerns the original Mais Educação program. The official 2016 order verifies the successor's focus and is a suitable reference."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "reason": "Independent observational evaluations exist and could support emerging after replacing the unverifiable citations. The direction differs by study and sample. Ministry order 1.144 created the program in October 2016. Its first school-year implementation was in 2017, and the independent evaluation dates operation through 2019. (https://www.portaldeperiodicos.idp.edu.br/redea/article/view/6391)"
+      }
+    },
+    {
+      "id": "brazil-pe-de-meia",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Dropout rate reduction",
+              "effect": "-15% in served regions (preliminary 2024)",
+              "source": "MEC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://agenciagov.ebc.com.br/noticias/202606/ensino-medio-publico-avanca-e-reprovacao-cai-62-em-tres-anos",
+            "note": "MEC, TCU and exact-claim searches did not verify the 2024 15% regional reduction. The ministry reports national descriptive trends, which do not isolate the program effect."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Attendance increase",
+              "effect": "+25% in some Northeast schools",
+              "source": "MEC 2024"
+            },
+            "correct": null,
+            "evidenceUrl": "https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/2261/2026/Plen%C3%A1rio",
+            "note": "MEC and TCU searches did not identify the 25% claim, its schools or its baseline. The TCU decision requests an assessment."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Early Ministry of Education data (2024) indicates 15% reduction in dropout rates in served regions and 25% increase in attendance in some schools, particularly in the Northeast. Enem participation increased 18%. Program too new for rigorous evaluation. Significant research opportunity for PhD students.",
+            "correct": "Report school-abandonment trends as descriptive changes. Published ex-ante projections and later descriptive analyses should be attributed and distinguished from observed causal effects.",
+            "evidenceUrl": "https://pesquisa.apps.tcu.gov.br/doc/acordao-completo/2261/2026/Plen%C3%A1rio",
+            "note": "The 18% Enem figure also has no traceable source in the entry."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Pé-de-Meia was established by Law 14,818 in January 2024 to combat high school dropout in Brazil. The program provides monthly incentives plus annual bonuses to public high school students from low-income families (registered in CadÚnico and Bolsa Família). Students can receive up to R$5,600 during high school, with an additional R$3,000 locked savings released upon graduation. In 2024, the program reached 3.9 million students (54% of public secondary enrollment).",
+            "correct": "Use the official four components: enrollment, attendance, annual completion and an ENEM bonus. Date any coverage count and specify whether it counts current-year beneficiaries or cumulative recipients.",
+            "evidenceUrl": "https://www.gov.br/mec/pt-br/assuntos/pe-de-meia"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "emerging",
+            "correct": "low",
+            "evidenceUrl": "https://www.gov.br/mec/pt-br/assuntos/pe-de-meia",
+            "note": "The entry has administrative and descriptive evidence. The 2026 projections and trend analyses found during the audit do not establish a causal effect for the exact results cited."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Pé-de-Meia Program Profile",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://dds.cepal.org/bpsnc/programa?id=261",
+          "note": "The ECLAC profile exists. Its metadata begins in 2023, the date of the precursor legal measure. The January 2024 law and payment rollout support the catalog start date. The profile documents design and coverage, not the two quantitative outcomes."
+        }
+      ],
+      "evidence": {
+        "current": "emerging",
+        "proposed": "low",
+        "reason": "The entry has administrative and descriptive evidence. The 2026 projections and trend analyses found during the audit do not establish a causal effect for the exact results cited. Law 14.818 created the national program in January 2024. Caixa publishes a 2026 payment calendar. (https://www.gov.br/mec/pt-br/assuntos/pe-de-meia)"
+      }
+    },
+    {
+      "id": "brazil-pedagogical-innovation-project",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2016,
+            "correct": 2015,
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "The paper distinguishes 2014 launch and 2015 delivery. Use implementation year consistently with the corresponding records. The randomized cohort began delivery in 2016."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Implementation heterogeneity",
+              "effect": "Effects concentrated where teachers were most affected and project implementation was highest",
+              "source": "Piza et al. 2024"
+            },
+            "correct": {
+              "metric": "Implementation heterogeneity",
+              "effect": "Treatment estimates were strongest in grade 6, where staff exposure and uptake were greater.",
+              "source": "Piza et al. 2024"
+            },
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "Avoid giving fidelity itself a causal interpretation within treatment."
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "moderate",
+            "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+            "note": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "Teacher-led innovations to improve education outcomes: Experimental evidence from Brazil",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf",
+          "note": "The published randomized study confirms consistent learning and progression gains in grade 6. It documents delays in earmarked grants, so do not assign the effect to on-time grant delivery."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Teacher-led innovations to improve education outcomes: Experimental evidence from Brazil",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0047272724000598",
+          "note": "Duplicate citation of evaluation 0. The journal abstract confirms the grade-specific finding."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "moderate",
+        "reason": "The randomized evidence comes from one randomized cohort. Publication as a working paper and journal article does not provide a second evaluation. The state launched PIP in 2014, with first school delivery in 2015. The trial studies the 2016 cohort of the completed regional initiative. (https://matteo-ruzzante.com/assets/pdf/Ruzzante_JPubE_2024.pdf)"
+      }
+    },
+    {
+      "id": "brazil-pnae",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Coverage",
+              "effect": "45 million students reached",
+              "source": "FNDE 2022"
+            },
+            "correct": {
+              "metric": "Administrative coverage",
+              "effect": "Approximately 40 million students supported nationally in the period covered by the 2024 TCU audit.",
+              "source": "Tribunal de Contas da União 2025 audit release"
+            },
+            "evidenceUrl": "https://portal.tcu.gov.br/imprensa/noticias/programa-nacional-de-alimentacao-escolar-precisa-melhorar-controle-interno-de-recursos",
+            "note": "The claimed FNDE 2022 figure of 45 million was not substantiated. The audit describes coverage and not an impact estimate."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Local procurement",
+              "effect": "30% minimum from family farms",
+              "source": "FNDE 2022"
+            },
+            "correct": {
+              "metric": "Minimum share of federal PNAE funds for family-farm procurement",
+              "effect": "45% from January 2026, up from 30% under the previous rule.",
+              "source": "Law 15.226/2025"
+            },
+            "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15226.htm",
+            "note": "This is a statutory allocation rule. Add the law to the references."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "School attendance",
+              "effect": "Positive association with meal provision",
+              "source": "Gelli et al. 2019"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+            "note": "The cited report could not be located as written. WFP's verified publications summarize international evidence and describe Brazilian program design, but this attendance claim needs a Brazil-specific analysis."
+          },
+          {
+            "field": "summaryLong",
+            "current": "PNAE is one of the oldest and largest school feeding programs in the world, providing free meals to all students in Brazil's public education system. Since 2009, the program mandates that at least 30% of food must be purchased from local family farmers, creating a link between school nutrition and local agricultural development. The program covers approximately 45 million students across all grades in public schools.",
+            "correct": "Date the 30% rule to the earlier law and report the increase to 45% starting January 2026. Distinguish public school coverage from outcomes.",
+            "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15226.htm"
+          },
+          {
+            "field": "impactSummary",
+            "current": "Studies show positive effects on school attendance and reduced hunger. The local procurement requirement has benefited family farmers. Nutritional impacts vary by implementation quality. Limited rigorous evidence on learning outcomes.",
+            "correct": "Describe PNAE's school meals and family-farm procurement. The record does not provide a Brazil-specific attendance effect or a credible hunger estimate.",
+            "evidenceUrl": "https://portal.tcu.gov.br/imprensa/noticias/programa-nacional-de-alimentacao-escolar-precisa-melhorar-controle-interno-de-recursos"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "moderate",
+            "correct": "low",
+            "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+            "note": "The verified sources provide implementation and descriptive evidence. The record has no verified impact evaluation supporting the moderate rating."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The State of School Feeding Worldwide",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.wfp.org/publications/state-school-feeding-worldwide",
+          "note": "Exact-title, WFP archive and Gelli publication searches identified WFP institutional editions for 2013 and 2020, but no 2019 report by Gelli et al. The identified WFP reports can support program description, not a causal evaluation of PNAE attendance."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Programa Nacional de Alimentação Escolar - Relatório de Gestão",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "title": "Relatório de Gestão 2022",
+            "url": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2022"
+          },
+          "evidenceUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao-1/relatorio-de-gestao-2022",
+          "note": "The FNDE management report covers the whole agency. PNAE is a section."
+        }
+      ],
+      "evidence": {
+        "current": "moderate",
+        "proposed": "low",
+        "reason": "The verified sources provide implementation and descriptive evidence. The record has no verified impact evaluation supporting the moderate rating. FNDE dates the origin to the 1955 school-meal campaign. The PNAE name came later. The 2026 implementing resolution confirms national operation. (https://www.gov.br/mda/pt-br/noticias/2026/10/nova-resolucao-do-pnae-traz-novas-regras-para-fortalecer-a-agricultura-familiar-e-amplia-oportunidades-de-comercializacao/)"
+      }
+    },
+    {
+      "id": "brazil-prouni",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "summaryLong",
+            "current": "ProUni was created by the government of President Luiz Inacio Lula da Silva through Law No. 11.096 of January 13, 2005. It offers full scholarships to students with per capita family income up to 1.5 minimum wages and partial (50 percent) scholarships to students with income up to 3 minimum wages, to study at private universities and colleges. Candidates must have attended public high school or held a full scholarship at a private school, and are selected based on their scores in the national secondary exam ENEM; quotas apply for Afro-Brazilian, indigenous, and disabled candidates. Participating private institutions receive exemptions from several federal taxes. Between 2005 and 2024 the program awarded more than 3.5 million scholarships, and around half of beneficiaries have been Black or mixed-race Brazilians.",
+            "correct": "Explain that the 2022 amendments allow applicants from private secondary schools with partial or no scholarship, subject to the current priorities and other eligibility rules.",
+            "evidenceUrl": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/07/prouni-abre-periodo-de-inscricoes-para-o-2o-semestre-de-2026/",
+            "note": "The record gives the original eligibility restriction."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Despite its scale, ProUni has no published rigorous counterfactual impact evaluation. Available evidence is descriptive and survey-based, indicating high beneficiary satisfaction, labor market insertion of graduates, and a strong racial inclusion profile, with about half of scholarship holders identifying as Black or mixed race. Causal effects on attainment, earnings, or equity remain unquantified.",
+            "correct": "Distinguish graduate surveys from later matched evaluations of ENADE scores and working-paper analyses of access. The listed Felicetti survey estimates associations among graduates.",
+            "evidenceUrl": "https://doi.org/10.11606/1980-5330/ea161118",
+            "note": "A published matched comparison evaluates ENADE scores. The categorical claim that only descriptive and survey evidence exists is misleading."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "University for All Programs (ProUni): Engagement, Satisfaction, and Employability",
+          "verdict": "FINDING_FIX",
+          "corrected": {
+            "doi": "10.5539/ies.v10n8p29",
+            "keyFinding": "Among surveyed ProUni graduates, satisfaction with their training, employment in the field of study and income were associated. The graduate-only survey has no comparison group."
+          },
+          "evidenceUrl": "https://ccsenet.org/journal/index.php/ies/article/view/66435",
+          "note": "The study is a descriptive graduate survey. Its conclusion is about associations between respondents' satisfaction and employability. It cannot estimate whether receiving a scholarship caused employment."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Half of govt university scholarship beneficiaries are blacks",
+          "verdict": "VERIFIED",
+          "evidenceUrl": "https://agenciabrasil.ebc.com.br/en/educacao/noticia/2014-05/govt-scholarships-paid-university-help-promote-racial-inclusion",
+          "note": "The 2014 EBC release supports historical representation. It is not a source for current cumulative coverage."
+        },
+        {
+          "index": 1,
+          "kind": "reference",
+          "title": "University for All Programs (ProUni): Engagement, Satisfaction, and Employability",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "doi": "10.5539/ies.v10n8p29"
+          },
+          "evidenceUrl": "https://ccsenet.org/journal/index.php/ies/article/view/66435",
+          "note": "Duplicate of evaluation 0."
+        }
+      ],
+      "evidence": {
+        "current": "low",
+        "reason": "The current citations are descriptive. Add and assess the published ENADE evaluation separately before raising the rating. The program originated in a 2004 provisional measure and was instituted by Law 11.096 in 2005. The federal program advertised applications for the second semester of 2026. (https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/07/prouni-abre-periodo-de-inscricoes-para-o-2o-semestre-de-2026/)"
+      }
+    },
+    {
+      "id": "chile-crece-contigo",
+      "record": {
+        "verdict": "FIX",
+        "problems": [
+          {
+            "field": "yearStart",
+            "current": 2006,
+            "correct": 2007,
+            "evidenceUrl": "https://www.minsal.cl/presidenta-bachelet-encabezo-el-10-aniversario-del-programa-chile-crece-contigo/",
+            "note": "The program was announced in 2006. Ministry history dates initial operation to 2007."
+          },
+          {
+            "field": "summaryLong",
+            "current": "Chile Crece Contigo is a comprehensive intersectoral social protection system for early childhood that accompanies children from gestation through preschool. The program provides universal services through the public health system (prenatal care, developmental screenings) with additional targeted support for vulnerable families, including priority access to childcare, home visits, and educational materials. It represents a systematic approach to early childhood development as a national priority.",
+            "correct": "Update the scope to the current Chile Crece Más system, which follows children beyond preschool and integrates additional targeted services.",
+            "evidenceUrl": "https://www.chileatiende.gob.cl/fichas/2161-chile-crece-mas-ex-chile-crece-contigo"
+          },
+          {
+            "field": "keyOutcomes.0",
+            "current": {
+              "metric": "Childcare coverage",
+              "effect": "+130% expansion",
+              "source": "Bentancor 2013"
+            },
+            "correct": null,
+            "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf",
+            "note": "Bentancor 2013 is not listed. Identify the geography, years, and type of childcare places before retaining the expansion percentage."
+          },
+          {
+            "field": "keyOutcomes.1",
+            "current": {
+              "metric": "Female labor force participation",
+              "effect": "+14 percentage points",
+              "source": "Encina & Martínez 2009"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.undp.org/es/chile/publicaciones/chile-crece-contigo-el-efecto-de-la-implementacion-de-salas-cunas-publicas-en-participacion-laboral-femenina",
+            "note": "Encina and Martínez are not listed. Their childcare-supply study does not establish a general 14 percentage-point gain in female labor force participation."
+          },
+          {
+            "field": "keyOutcomes.2",
+            "current": {
+              "metric": "Child development",
+              "effect": "Improved cognitive and socio-emotional scores",
+              "source": "Behrman et al. 2013"
+            },
+            "correct": null,
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+            "note": "The cited Behrman working paper was not verified. A related study estimates the effects of attending childcare centers, a different exposure."
+          },
+          {
+            "field": "impactSummary",
+            "current": "Evaluations show significant expansion in childcare coverage (130% increase) and positive effects on child development and maternal employment. The program increased female labor force participation by 14 percentage points among eligible mothers.",
+            "correct": "Discuss evidence for each part of the system. Clarke et al. study prenatal health outcomes and report modest improvements in some measures. Child development and maternal labor supply claims need verified studies of the relevant component.",
+            "evidenceUrl": "https://doi.org/10.1007/s00148-019-00761-6"
+          },
+          {
+            "field": "evidenceQuality",
+            "current": "high",
+            "correct": "emerging",
+            "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+            "note": "The lone listed evaluation is unverifiable. Clarke et al. provide quasi-experimental evidence for prenatal outcomes. Add that evaluation and keep the rating scoped to the verified outcomes."
+          }
+        ]
+      },
+      "studies": [
+        {
+          "index": 0,
+          "kind": "evaluation",
+          "title": "The Impact of Chile Crece Contigo (ChCC) on Child Development and Daycare Choices",
+          "verdict": "NOT_FOUND",
+          "evidenceUrl": "https://www.journals.uchicago.edu/doi/abs/10.1086/664790",
+          "note": "Exact-title, RePEc, Behrman and University of Chile searches did not locate a 2013 paper with this title. The related published public-childcare centers study by Noboa-Hidalgo and Urzúa is a different treatment and has no Behrman authorship."
+        },
+        {
+          "index": 0,
+          "kind": "reference",
+          "title": "Chile Crece Contigo: el desafío de la protección social a la infancia",
+          "verdict": "CITATION_FIX",
+          "corrected": {
+            "authors": "Paula Bedregal, Andrea Torres and Camila Carvallo",
+            "year": 2014,
+            "journal": "Programa de las Naciones Unidas para el Desarrollo",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf"
+          },
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/1908.pdf",
+          "note": "The signed text is a December 2014 PNUD working paper. It describes the system's design and rollout and reviews evaluation evidence."
+        }
+      ],
+      "evidence": {
+        "current": "high",
+        "proposed": "emerging",
+        "reason": "The lone listed evaluation is unverifiable. Clarke et al. provide quasi-experimental evidence for prenatal outcomes. Add that evaluation and keep the rating scoped to the verified outcomes. Chile began implementation in 2007 and institutionalized the system in 2009. The active national successor brand is Chile Crece Más. (https://www.chileatiende.gob.cl/fichas/2161-chile-crece-mas-ex-chile-crece-contigo)"
+      }
     }
   ]
 }
