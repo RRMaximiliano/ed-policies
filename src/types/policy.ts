@@ -160,7 +160,7 @@ export const EVIDENCE_QUALITY_LABELS: Record<EvidenceQuality, string> = {
   moderate: 'Moderate',
   emerging: 'Emerging',
   low: 'Low',
-  none: 'Not yet evaluated',
+  none: 'No evaluation found',
   'not-reviewed': 'Not reviewed',
 };
 
@@ -169,7 +169,7 @@ export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
   moderate: 'At least one well-designed RCT or multiple high-quality quasi-experimental studies',
   emerging: 'Promising evidence from quasi-experimental studies or early-stage RCTs',
   low: 'Limited evidence, primarily descriptive or correlational studies',
-  none: 'No systematic evaluation yet',
+  none: 'Someone searched and found no evaluation study that estimates an effect',
   'not-reviewed': 'Listed from official sources. Nobody has searched for evaluation studies yet',
 };
 

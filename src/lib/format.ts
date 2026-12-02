@@ -27,3 +27,22 @@ const countFormat = new Intl.NumberFormat('en-US');
 export function formatCount(n: number) {
   return countFormat.format(n);
 }
+
+// Folds case, accents, punctuation and spacing, so "Education Act, 2026" and
+// "Education act 2026" compare equal.
+function foldName(name: string) {
+  return name
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** The local-language name, or undefined when it only repeats the English name. */
+export function distinctNameLocal(policy: Pick<Policy, 'name' | 'nameLocal'>) {
+  const local = policy.nameLocal?.trim();
+  if (!local || foldName(local) === foldName(policy.name)) return undefined;
+  return local;
+}
