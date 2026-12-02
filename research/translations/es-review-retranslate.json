@@ -1,0 +1,102 @@
+{
+  "base": "11a2dc89",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "note": "Second read of the Spanish fields updated after the English corrections in commit 17c46841, against the corrected English.",
+  "results": [
+    {
+      "id": "argentina-auh",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-preschool-expansion",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "why": "The relative clause \"y cuyo despliegue sustenta\" did not attach to anything after a list of verbs; split into two sentences with the same content."
+        }
+      ]
+    },
+    {
+      "id": "bolivia-indigenous-education",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-cotas",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-politica-nacional-de-formacao-de-profissionais-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-sep",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-programa-de-articulacion-del-sena-con-la-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-reglamento-del-servicio-comunal-estudiantil-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "familias-en-accion",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-alimentacion-escolar",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-praf",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-escuelas-de-calidad-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-gran-cruzada-nacional-de-alfabetizacion-heroes-y-1980",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-programa-de-alfabetizacion-y-educacion-basica-de-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-beca-universal",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-proyecto-de-reforma-educativa-con-enfasis-en-la-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-qali-warma",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-second-basic-education-improvement-program-2nd-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-uruguay-crece-contigo-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-canaima-educativo",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-con-rango-valor-y-fuerza-de-ley-del-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-fundacion-del-estado-para-la-orquesta-nacional-1979",
+      "verdict": "OK"
+    }
+  ]
+}
