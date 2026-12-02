@@ -50757,7 +50757,7 @@
   },
   {
     "id": "colombia-programa-de-articulacion-del-sena-con-la-2003",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "SENA articulation with upper secondary education",
     "nameLocal": "Programa de Articulación del SENA con la Educación Media",
     "country": "colombia",
@@ -50774,7 +50774,6 @@
       "secondary"
     ],
     "summaryShort": "Lets upper secondary students take SENA technical training in their schools and earn a technical certificate alongside the high school diploma.",
-    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/4686/programa-articulacion-educacion-media",
@@ -50798,9 +50797,51 @@
       ]
     },
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/colombia-round2.json"
-    }
+      "date": "2026-12-02",
+      "log": "research/documented/upgrades-k.json"
+    },
+    "summaryLong": "The program links upper secondary schools with the National Learning Service (SENA) so that students in grades 10 and 11 take SENA technical training alongside their academic studies and can finish school with both the high school diploma and a SENA technical certificate. It grew out of agreements between SENA and the Ministry of Education dating from 1985 and was consolidated in 2003 as the articulation of SENA with technical upper secondary education. In 2007 it opened to academic schools, in 2010 it became Articulación con la Media, starting again in grade 10, and in 2018 it took the name Articulación con la Media, Doble Titulación, with a larger role for the Ministry of Education. About 1.7 million students enrolled between 2015 and 2022; in 2022 new enrollees equaled 42 percent of grade 10 students and 36 percent of upper secondary schools took part.",
+    "objectives": [
+      "Let upper secondary students earn a SENA technical certificate alongside the high school diploma",
+      "Help graduates continue to technical or technological programs at SENA with credit for what they learned",
+      "Prepare graduates to enter work directly"
+    ],
+    "mechanisms": "Training runs over grades 10 and 11 on the school calendar, outside regular class hours or within a full school day, in a classroom stage followed by a practical stage. In academic schools a SENA instructor teaches all the technical training; in technical schools the SENA instructor teaches 45 percent and the school's technical teacher 55 percent; in private schools the school's teacher teaches it all and SENA follows up. Education secretariats, SENA regional offices and training centers, and the schools share the operation under SENA's operating manual.",
+    "evidenceQuality": "emerging",
+    "impactSummary": "A 2023 evaluation for the National Planning Department compared schools that joined the program with schools that had not, across grade 10 cohorts from 2014 to 2020, using school and year fixed effects and a check with a staggered-adoption estimator (Castro et al. 2023). Offering the program raised the share of grade 10 students reaching grade 11 by 0.8 to 1.3 percentage points and entry to higher education by 1.6 to 1.7 points, about 3 percent, through technical and technological institutions only; entry to universities and Saber 11 scores did not change in the main models. The estimates are the effect of offering the program, since about two thirds of students in participating schools enrolled, and schools chose to join, so the design rests on parallel trends, which the tests do not reject for the education outcomes. The report also finds gains in formal employment and wages, but the trend tests for those outcomes reject parallel trends at the 5 percent level.",
+    "keyOutcomes": [
+      {
+        "metric": "Grade 10 students reaching grade 11",
+        "effect": "+0.8 percentage points (student level) to +1.3 points (school level)",
+        "source": "Castro et al. 2023"
+      },
+      {
+        "metric": "Entry to higher education at any time",
+        "effect": "+1.6 to +1.7 percentage points, about 3 to 4 percent",
+        "source": "Castro et al. 2023"
+      },
+      {
+        "metric": "Entry to higher education right after grade 11",
+        "effect": "+1.5 to +1.8 percentage points, about 7 percent",
+        "source": "Castro et al. 2023"
+      },
+      {
+        "metric": "First entry to a university, and Saber 11 scores",
+        "effect": "No significant change",
+        "source": "Castro et al. 2023"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Felipe Castro, Darío Maldonado, María Angélica Ospina and Fabio Sánchez",
+        "year": 2023,
+        "title": "Evaluación de impacto y operaciones del Programa de Doble Titulación: informe de resultados",
+        "methodology": "difference-in-differences",
+        "journal": "Departamento Nacional de Planeación (Unión Temporal Ipsos and Universidad de los Andes), Producto 4, versión 4",
+        "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/Eval_Doble_Titulacion_Informe_Resultados.pdf",
+        "keyFinding": "Across Colombian grade 10 cohorts from 2014 to 2020, offering dual certification in a school raised the probability of reaching grade 11 by 0.8 to 1.3 percentage points and of entering higher education by 1.6 to 1.7 points, all through technical and technological institutions, with no change in university entry or Saber 11 scores."
+      }
+    ]
   },
   {
     "id": "colombia-programa-jovenes-en-accion-2012",
@@ -64553,7 +64594,7 @@
   },
   {
     "id": "brazil-pacto-nacional-pela-alfabetizacao-na-idade-certa-2012",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "National Pact for Literacy at the Right Age",
     "nameLocal": "Pacto Nacional pela Alfabetização na Idade Certa",
     "acronym": "PNAIC",
@@ -64575,7 +64616,6 @@
       "teachers"
     ],
     "summaryShort": "Trained and paid grants to literacy teachers, supplied materials and assessed children so that all would read and write by age eight.",
-    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://www.gov.br/mme/pt-br/arquivos/do-31-10-2013-s1.pdf",
@@ -64590,8 +64630,51 @@
     ],
     "lastChecked": {
       "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/brazil-round4.json"
-    }
+      "log": "research/documented/upgrades-k.json"
+    },
+    "summaryLong": "Brazil's Ministry of Education launched the National Pact for Literacy at the Right Age (PNAIC) in 2012 through Portaria 867, with the goal that every child read and write by age eight, the end of grade 3. The pact had four axes: teacher training, teaching materials, assessment, and management with social mobilization. Under the training axis, public universities trained study advisors, who then led an in-person course for literacy teachers of 120 hours a year over two years. Participating teachers received a monthly grant of R$200, and coordinators in the states, the Federal District and the municipalities organized local delivery. The program started with a budget of R$2.6 billion and ran until 2018. Grade 3 literacy was measured by the National Literacy Assessment (ANA).",
+    "objectives": [
+      "Make sure all children can read and write by age eight, at the end of grade 3 of primary school",
+      "Train literacy teachers in the first years of primary school through continuing education courses run by public universities",
+      "Supply teaching materials and assess literacy so that progress can be tracked"
+    ],
+    "mechanisms": "Public universities ran 200-hour yearly courses for study advisors, who led two years of 120-hour yearly in-person courses for literacy teachers. Teachers received a monthly grant of R$200 while taking part; study advisors and state and municipal coordinators received R$765, and university coordinators, supervisors and trainers between R$1,100 and R$1,500. Teachers who completed the course to a satisfactory standard were recorded as recommended. The ministry supplied teaching materials and the ANA measured grade 3 literacy.",
+    "evidenceQuality": "low",
+    "impactSummary": "One INEP discussion paper measures participation by the share of a school's grade 3 literacy teachers who completed the course (Pieri and Santos 2022). Comparing schools between 2011 and 2013, a 10 percentage point higher share was associated with an IDEB 0.08 standard deviations higher and a grade 1 to 5 promotion rate 0.10 standard deviations higher, with no significant change in grade 5 Prova Brasil scores in the table. In the 2014 ANA, the same increase was associated with scores 0.23 standard deviations higher in mathematics and in language, which the authors call a correlation because teachers chose to take part and participants were better qualified than non-participants. The difference-in-differences has one year before the program and no test of earlier trends, and the text and table disagree on whether the mathematics result is significant, so the evidence is rated low.",
+    "keyOutcomes": [
+      {
+        "metric": "IDEB, early primary grades, per 10 points more trained teachers",
+        "effect": "+0.08 standard deviations, 2011 to 2013",
+        "source": "Pieri and Santos 2022"
+      },
+      {
+        "metric": "Promotion rate, grades 1 to 5, per 10 points more trained teachers",
+        "effect": "+0.10 standard deviations, 2011 to 2013",
+        "source": "Pieri and Santos 2022"
+      },
+      {
+        "metric": "Grade 5 Prova Brasil mathematics and Portuguese",
+        "effect": "No significant change in the table",
+        "source": "Pieri and Santos 2022"
+      },
+      {
+        "metric": "ANA 2014 scores, per 10 points more trained teachers (association with controls)",
+        "effect": "+0.23 standard deviations in mathematics and in language",
+        "source": "Pieri and Santos 2022"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Renan Gomes de Pieri and Alexandre André dos Santos",
+        "year": 2022,
+        "title": "Avaliação econômica do Pacto Nacional pela Alfabetização na Idade Certa",
+        "methodology": "difference-in-differences",
+        "journal": "INEP, Série Documental, Textos para Discussão 49",
+        "doi": "10.24109/1414-0640.td.2021.49",
+        "url": "https://eaesp.fgv.br/sites/default/files/legacy/u949/renangomesdepieri_avaliacao_economica_do_pacto_nacional_pela_alfabetizacao_na_idade_certa.pdf",
+        "keyFinding": "Across Brazilian schools observed in 2011 and 2013, a 10 percentage point higher share of grade 3 literacy teachers who completed PNAIC training was associated with an IDEB 0.08 standard deviations higher and a grade 1 to 5 promotion rate 0.10 standard deviations higher, with no significant change in grade 5 test scores; in a 2014 cross-section with controls, the same increase was associated with ANA scores 0.23 standard deviations higher."
+      }
+    ]
   },
   {
     "id": "brazil-programa-de-apoio-a-formacao-superior-e-2005",
@@ -64651,7 +64734,7 @@
   },
   {
     "id": "brazil-programa-de-apoio-a-planos-de-reestruturacao-e-2007",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Program to Support Restructuring and Expansion Plans of Federal Universities",
     "nameLocal": "Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais",
     "acronym": "REUNI",
@@ -64672,7 +64755,6 @@
       "tertiary"
     ],
     "summaryShort": "Gave federal universities up to 20 percent more funding for five-year plans to expand undergraduate places, cut dropout and raise students per teacher.",
-    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/1386/programa-apoyo-planes-reestructuracion-ampliacion-universidades-federales-decreto-60962007",
@@ -64697,8 +64779,81 @@
     },
     "lastChecked": {
       "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/brazil-round4.json"
-    }
+      "log": "research/documented/upgrades-k.json"
+    },
+    "summaryLong": "Decree 6.096 of April 2007 created REUNI to widen access to and retention in undergraduate education by making better use of the buildings and staff of federal universities. Each university that joined submitted a restructuring plan approved by its governing council; once the Ministry of Education approved it, an agreement fixed the extra funds and tied each transfer to completing the stages of the plan. The funds could pay for construction and equipment, goods and services for new academic arrangements, and running and staff costs, the last capped at 20 percent of the university's running and staff spending over five years. The global target was to raise the average completion rate of in-person undergraduate courses to 90 percent and the ratio of undergraduates to teachers to 18 within five years of each plan's start. Fifty-three federal universities joined.",
+    "objectives": [
+      "Widen access to and retention in undergraduate education at federal universities by making better use of their buildings and staff",
+      "Raise the average completion rate of in-person undergraduate courses to 90 percent and the ratio of undergraduates per teacher to 18 within five years",
+      "Reduce dropout, fill idle places and add entry places, especially in evening courses",
+      "Revise academic structures and teaching methods and expand student inclusion and assistance policies"
+    ],
+    "mechanisms": "A federal university could apply at any time with a restructuring plan and an estimate of the extra funds it needed to meet its targets. If the Ministry of Education approved the proposal, an agreement set the additional funds and linked each transfer to completing the plan's stages, subject to the ministry's budget. Extra running and staff funds were capped at 20 percent of the university's running and staff spending in the plan's first year, over five years.",
+    "evidenceQuality": "low",
+    "impactSummary": "Three studies compare federal universities before and after REUNI without a comparison group, so they cannot separate the program from other changes in higher education in the same years. Across the 53 participating universities, the average undergraduate completion rate fell from 63.8 percent in 2008 to 55.9 percent in 2012, far from the 90 percent target (Moura and Passos 2019). In 35 universities with full data, graduate program ratings and faculty qualifications were higher in 2009 to 2015 than in 2002 to 2008, while the undergraduate success rate and students per teacher did not differ (Paula and Almeida 2020). At the Federal University of Ceará, enrollment was 20.4 percent higher after REUNI but the number of graduates per year did not change (Andriola and Araújo 2021).",
+    "keyOutcomes": [
+      {
+        "metric": "Average undergraduate completion rate, 53 participating universities",
+        "effect": "Fell from 63.8 percent in 2008 to 55.9 percent in 2012 (target 90 percent)",
+        "source": "Moura and Passos 2019"
+      },
+      {
+        "metric": "Undergraduate success rate and students per teacher, 35 universities",
+        "effect": "No significant difference between 2002 to 2008 and 2009 to 2015",
+        "source": "Paula and Almeida 2020"
+      },
+      {
+        "metric": "Graduate program rating and faculty qualification index, 35 universities",
+        "effect": "Higher in 2009 to 2015 than in 2002 to 2008",
+        "source": "Paula and Almeida 2020"
+      },
+      {
+        "metric": "Undergraduate graduates per year, Federal University of Ceará",
+        "effect": "Mean of 2,743 before and 2,765 after, no significant difference, while enrollment rose 20.4 percent",
+        "source": "Andriola and Araújo 2021"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Mara Águida Porfírio Moura and Guiomar de Oliveira Passos",
+        "year": 2019,
+        "title": "A taxa de conclusão de curso da graduação nas universidades federais antes e depois do REUNI: as vicissitudes da implementação da política",
+        "methodology": "descriptive",
+        "journal": "Avaliação: Revista da Avaliação da Educação Superior",
+        "doi": "10.1590/S1414-40772019000200010",
+        "url": "https://www.scielo.br/j/aval/a/zzhx8RPqGh4yMyhKpJvrLVc/",
+        "keyFinding": "Across the 53 federal universities in REUNI, the average undergraduate completion rate fell from 63.8 percent in 2008 to 55.9 percent in 2012, it fell in every region, and only one university reached the 90 percent target in 2012."
+      },
+      {
+        "authors": "Camila Henriques de Paula and Fernanda Maria de Almeida",
+        "year": 2020,
+        "title": "O programa Reuni e o desempenho das Ifes brasileiras",
+        "methodology": "descriptive",
+        "journal": "Ensaio: Avaliação e Políticas Públicas em Educação",
+        "doi": "10.1590/S0104-40362020002801869",
+        "url": "https://www.scielo.br/j/ensaio/a/5pvgF4sGMQsn89ZYSYfWHsh/?lang=pt",
+        "keyFinding": "In 35 federal universities with full data, paired tests found higher cost per student, graduate program ratings and faculty qualification in 2009 to 2015 than in 2002 to 2008, but no difference in the undergraduate success rate or students per teacher."
+      },
+      {
+        "authors": "Wagner Bandeira Andriola and Adriana Castro Araújo",
+        "year": 2021,
+        "title": "Avaliação dos impactos do Programa de Apoio a Planos de Expansão e Reestruturação das Universidades Federais Brasileiras",
+        "methodology": "descriptive",
+        "journal": "Revista Brasileira de Estudos Pedagógicos",
+        "doi": "10.24109/2176-6681.rbep.102i261.4462",
+        "url": "https://www.scielo.br/j/rbeped/a/ZsJ6KBdkPCtVHLRhtTkM4Mm/?lang=pt",
+        "keyFinding": "At the Federal University of Ceará, comparing 2003 to 2008 with 2010 to 2016, enrollment, courses, places and graduate students rose, but the mean number of undergraduate graduates per year did not change (2,743 and 2,765)."
+      }
+    ],
+    "keyReferences": [
+      {
+        "authors": "Presidência da República",
+        "year": 2007,
+        "title": "Decreto nº 6.096, de 24 de abril de 2007",
+        "source": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm"
+      }
+    ]
   },
   {
     "id": "brazil-programa-idiomas-sem-fronteiras-2014",
@@ -68181,7 +68336,7 @@
   },
   {
     "id": "peru-ley-de-promocion-de-la-inversion-en-la-educacion-1996",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Law Promoting Investment in Education",
     "nameLocal": "Ley de Promoción de la Inversión en la Educación",
     "country": "peru",
@@ -68199,8 +68354,7 @@
     "affectedPopulations": [
       "all"
     ],
-    "summaryShort": "Allows private individuals and organizations, including for-profit providers, to establish and operate private schools.",
-    "evidenceQuality": "not-reviewed",
+    "summaryShort": "Lets individuals and companies found and run private schools and other education institutions, with or without profit, and gives a tax credit for reinvested income.",
     "sources": [
       {
         "url": "https://tc.gob.pe/jurisprudencia/2024/03555-2017-AA.htm",
@@ -68220,8 +68374,54 @@
     ],
     "lastChecked": {
       "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/peru-round4.json"
-    }
+      "log": "research/documented/upgrades-k.json"
+    },
+    "summaryLong": "Decreto Legislativo 882 of November 1996, the Law Promoting Investment in Education, sets conditions and guarantees to promote investment in education services, with the stated purpose of modernizing the education system and expanding supply and coverage. It gives every person or company the right to found, promote, run and manage private education institutions at any level, with or without profit, under any legal form including companies, and lets owners set their curriculum within national guidelines, fees, admissions, staffing and governance. Private institutions pay income tax under the general regime, and those that reinvest income in infrastructure and teaching equipment receive a tax credit of 30 percent of the amount reinvested. The Ministry of Education registers private schools and supervises the quality of education. The 2014 University Law repealed most of the decree for universities, but it still governs private schools.",
+    "objectives": [
+      "Promote private investment in education to complement free public schools",
+      "Contribute to modernizing the education system and expanding supply and coverage",
+      "Guarantee the right to found, run and transfer private education institutions, with or without profit"
+    ],
+    "mechanisms": "Owners organize a private institution under civil or company law, register a school with the Ministry of Education or obtain authorization for a higher institute, and set its curriculum within national guidelines, fees, admissions and staff rules under private labor law. Institutions pay income tax under the general regime; reinvesting income in infrastructure or teaching equipment earns a tax credit of 30 percent. The ministry supervises quality and alone can order a closure.",
+    "evidenceQuality": "low",
+    "impactSummary": "One study compares birth cohorts that reached secondary school after the decree with older cohorts, across provinces with more or fewer private secondary schools before it, since those provinces later saw the largest private expansion (Rentería 2022). Greater exposure was associated with lower secondary completion (7.7 percentage points per additional baseline private secondary school per 1,000 children aged 12 to 17, at full exposure) and 8.3 percent lower hourly wages, and cohorts too old to be exposed show no effect. The study estimates the effect of exposure to the private school expansion that followed deregulation, not of the decree's provisions, and the expansion coincided with economic growth, other laws on private schools and weak supervision of new schools, which the design can only partly separate. These figures come from the open 2022 thesis version; the published 2023 article could not be opened, and the abstracts indexed for it describe the effect on access differently, so the evidence is rated low.",
+    "keyOutcomes": [
+      {
+        "metric": "Secondary school completion",
+        "effect": "-7.7 percentage points per additional baseline private secondary school per 1,000 children aged 12 to 17, at full exposure",
+        "source": "Rentería 2022"
+      },
+      {
+        "metric": "Real hourly wages",
+        "effect": "-8.3 percent, same exposure measure",
+        "source": "Rentería 2022"
+      },
+      {
+        "metric": "Placebo: cohorts that finished secondary school before 1996",
+        "effect": "No significant effect",
+        "source": "Rentería 2022"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "José María Rentería",
+        "year": 2022,
+        "title": "The collateral effects of private school expansion in a deregulated market: Peru, 1996-2019",
+        "methodology": "difference-in-differences",
+        "journal": "Chapter 3 of the doctoral thesis On the Peruvian educational problem, Université Paris 1 Panthéon-Sorbonne; a revised version appeared in International Journal of Educational Development 102 (2023), doi 10.1016/j.ijedudev.2023.102855",
+        "url": "https://ecm.univ-paris1.fr/nuxeo/nxfile/default/d8d71a1b-3321-45a8-86ac-bee9a4db221c/file%3Acontent/2022-09%20RENTERIA%20On%20-%20version%20de%20diffusion.pdf",
+        "keyFinding": "Across Peruvian birth cohorts and provinces of birth, more exposure to the private secondary school expansion after Decreto Legislativo 882 was associated with lower secondary completion (7.7 percentage points per unit of treatment intensity) and 8.3 percent lower hourly wages, with no effect for cohorts too old to be exposed."
+      }
+    ],
+    "keyReferences": [
+      {
+        "authors": "Presidencia de la República del Perú",
+        "year": 1996,
+        "title": "Decreto Legislativo Nº 882, Ley de Promoción de la Inversión en la Educación",
+        "source": "Ministerio de Educación (gob.pe)",
+        "url": "https://www.gob.pe/institucion/minedu/normas-legales/118067-882"
+      }
+    ]
   },
   {
     "id": "peru-plan-de-cierre-de-brecha-digital-2022",
@@ -69954,7 +70154,7 @@
   },
   {
     "id": "uruguay-programa-aulas-comunitarias-2007",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Community Classrooms Program",
     "nameLocal": "Programa Aulas Comunitarias",
     "acronym": "PAC",
@@ -69975,7 +70175,6 @@
       "low-income"
     ],
     "summaryShort": "Funded civil society organizations to run classrooms that helped adolescents who had left lower secondary school return to education.",
-    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/561/programa-aulas-comunitarias",
@@ -70005,8 +70204,51 @@
     },
     "lastChecked": {
       "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/uruguay-round4.json"
-    }
+      "log": "research/documented/upgrades-k.json"
+    },
+    "summaryLong": "The Community Classrooms Program (PAC) started in 2007 as a joint program of the Council of Secondary Education (CES) of ANEP and the Ministry of Social Development (MIDES), with civil society organizations selected by public call running the classrooms. It served adolescents aged 13 to 17 who had finished primary school but never enrolled in lower secondary school, or who had failed or left its first year. The classrooms, 25 by 2013 and most in Montevideo and Canelones, offered three modes: mode A, the first year of lower secondary school taught in the classroom in two semester modules; mode B, a preparatory course in language, mathematics and study skills for those who had never attended; and mode C, follow-up of students after they moved on to a regular secondary or technical school. The program ended in 2021.",
+    "objectives": [
+      "Promote the educational inclusion of adolescents aged 13 to 17 who have left lower secondary education",
+      "Offer a formal option to complete the first year of lower secondary school within public education",
+      "Ease a gradual entry to the first year for students who need a longer, more personal process",
+      "Follow students who move on to the second year in a regular secondary or technical school"
+    ],
+    "mechanisms": "Civil society organizations chosen by public call run each classroom under the Council of Secondary Education and MIDES, with a team that works on students' social situation as well as their studies and links them to health, food and family services. In mode A students pass each subject through continuous assessment and a final special test, then move to a regular school with support from a reference teacher of the Council (mode C).",
+    "evidenceQuality": "low",
+    "impactSummary": "A 2014 MIDES evaluation matched mode A students who had been enrolled in lower secondary school the year before, and whose families received the Equity Plan family allowance, with similar students repeating the first year in a regular school, on sex, age, region and a vulnerability index (Moreno et al. 2014). Matched PAC students passed the year far more often (45.8 percentage points more in 2010 and 29.2 in 2011), dropped out during the year less (29.8 and 20.0 points less) and were more likely to enroll in secondary school the next year (7.8 to 21.9 points), but two years later enrollment did not differ. The authors warn that the program grades students differently from regular schools, so pass rates are not directly comparable, and matching on four characteristics leaves out motivation and other unobserved differences. The comparison covers only about half of mode A students, those enrolled in lower secondary the year before.",
+    "keyOutcomes": [
+      {
+        "metric": "Passing the school year",
+        "effect": "+45.8 percentage points (2010), +29.2 (2011)",
+        "source": "Moreno et al. 2014"
+      },
+      {
+        "metric": "Dropping out during the year",
+        "effect": "-29.8 percentage points (2010), -20.0 (2011)",
+        "source": "Moreno et al. 2014"
+      },
+      {
+        "metric": "Enrollment in lower secondary the following year",
+        "effect": "+21.9 percentage points (2010), +7.8 (2011), +14.6 (2012)",
+        "source": "Moreno et al. 2014"
+      },
+      {
+        "metric": "Enrollment two years later",
+        "effect": "+4.4 percentage points (2010), -4.6 (2011), about zero (2012)",
+        "source": "Moreno et al. 2014"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Martín Moreno, Virginia Rojo, Javier Chiossi, Thomas Evans, Meliza González and Lucía Olivera",
+        "year": 2014,
+        "title": "Informe final de evaluación del Programa Aulas Comunitarias (PAC)",
+        "methodology": "propensity-score",
+        "journal": "MIDES, Dirección Nacional de Evaluación y Monitoreo, Documento de trabajo 29",
+        "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1145.pdf",
+        "keyFinding": "Among Uruguayan adolescents who had failed or left the first year of lower secondary school, mode A PAC students matched with peers repeating in a regular school passed the year 45.8 (2010) and 29.2 (2011) percentage points more often and dropped out less, with higher enrollment the next year but no difference two years later."
+      }
+    ]
   },
   {
     "id": "uruguay-programa-educativo-de-verano-1996",
