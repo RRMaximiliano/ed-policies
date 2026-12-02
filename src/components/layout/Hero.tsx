@@ -66,6 +66,10 @@ export function Hero({
       {updated && (
         <p className="mt-3 text-[0.8125rem] text-muted-foreground [grid-area:updated]">
           {t.hero.updated(formatDate(updated, t))}{' '}
+          <Link href={localizeHref(t.lang, '/changes')} className={lineLink}>
+            {t.hero.whatChanged}
+          </Link>
+          <span aria-hidden> · </span>
           <Link href={localizeHref(t.lang, '/about#how-entries-are-checked')} className={lineLink}>
             {t.hero.howChecked}
           </Link>

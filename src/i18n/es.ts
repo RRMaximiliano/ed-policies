@@ -215,6 +215,7 @@ export const es: Dictionary = {
     updated: (date) => `Actualizado el ${date}.`,
     howChecked: 'Cómo se verifican las entradas',
     download: 'Descargar los datos (CSV, JSON)',
+    whatChanged: 'Qué cambió',
   },
 
   sample: {

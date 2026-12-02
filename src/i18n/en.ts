@@ -126,6 +126,7 @@ export const en = {
     updated: (date: string) => `Updated ${date}.`,
     howChecked: 'How entries are checked',
     download: 'Download the data (CSV, JSON)',
+    whatChanged: 'What changed',
   },
 
   sample: {
