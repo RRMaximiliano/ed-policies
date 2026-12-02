@@ -1,6 +1,7 @@
 'use client';
 
 import { PolicySortKey, PolicySortState } from '@/types/policy';
+import { useT } from '@/i18n/context';
 
 export function SortSelect({
   sort,
@@ -9,9 +10,10 @@ export function SortSelect({
   sort: PolicySortState;
   onSortChange: (sort: PolicySortState) => void;
 }) {
+  const t = useT();
   return (
     <label className="flex items-center gap-2">
-      <span className="meta text-muted-foreground">Sort</span>
+      <span className="meta text-muted-foreground">{t.sort.label}</span>
       <select
         value={`${sort.key}:${sort.direction}`}
         onChange={(event) => {
@@ -23,15 +25,11 @@ export function SortSelect({
         }}
         className="h-9 cursor-pointer border-0 border-b border-border bg-transparent pr-1 text-sm text-foreground transition-colors duration-150 ease-out hover:border-muted-foreground"
       >
-        <option value="relevance:desc">Relevance</option>
-        <option value="evidence:desc">Evidence strongest first</option>
-        <option value="evidence:asc">Evidence weakest first</option>
-        <option value="studies:desc">Most studies</option>
-        <option value="studies:asc">Fewest studies</option>
-        <option value="year:desc">Newest start year</option>
-        <option value="year:asc">Oldest start year</option>
-        <option value="country:asc">Country A-Z</option>
-        <option value="name:asc">Policy A-Z</option>
+        {Object.entries(t.sort.options).map(([value, label]) => (
+          <option key={value} value={value}>
+            {label}
+          </option>
+        ))}
       </select>
     </label>
   );

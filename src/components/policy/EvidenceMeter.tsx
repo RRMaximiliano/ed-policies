@@ -1,17 +1,21 @@
-import { EVIDENCE_QUALITY_LABELS, EvidenceQuality } from '@/types/policy';
+import { EvidenceQuality } from '@/types/policy';
 import { EVIDENCE_METER, evidencePhrase } from '@/lib/evidence';
+import type { Dictionary } from '@/i18n/en';
 
 const SEGMENT = { width: 5, height: 10, gap: 2 };
 const METER_WIDTH = SEGMENT.width * 4 + SEGMENT.gap * 3;
 
 // The rating as a four-segment meter plus its label in sentence case. Resets
 // the mono `meta` voice it often sits inside, since the label is Archivo.
+// Takes the dictionary as a prop because server pages and client views both use it.
 export function EvidenceMeter({
   quality,
+  t,
   phrase = false,
   className = '',
 }: {
   quality: EvidenceQuality;
+  t: Dictionary;
   /** "High evidence" instead of "High". */
   phrase?: boolean;
   className?: string;
@@ -53,7 +57,7 @@ export function EvidenceMeter({
           );
         })}
       </svg>
-      {phrase ? evidencePhrase(quality) : EVIDENCE_QUALITY_LABELS[quality]}
+      {phrase ? evidencePhrase(quality, t) : t.labels.evidence[quality]}
     </span>
   );
 }

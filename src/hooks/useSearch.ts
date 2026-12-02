@@ -4,11 +4,13 @@ import { useEffect, useMemo, useState } from 'react';
 import Fuse, { IFuseOptions } from 'fuse.js';
 import { PolicyIndexEntry, PolicySearchText } from '@/types/policy';
 import { fetchSearchText } from '@/lib/data';
+import { useT } from '@/i18n/context';
+import type { Lang } from '@/i18n/paths';
 
 type SearchTextById = Record<string, PolicySearchText>;
 
-// The long-text keys read from search-text.json, which loads on the first
-// query. Until it arrives, search matches the short fields only.
+// The long-text keys read from search-text.json (in the page's language), which
+// loads on the first query. Until it arrives, search matches the short fields only.
 function fuseOptions(text: SearchTextById | null): IFuseOptions<PolicyIndexEntry> {
   const long = (field: keyof PolicySearchText) => (policy: PolicyIndexEntry) =>
     text?.[policy.id]?.[field] ?? '';
@@ -32,7 +34,8 @@ function fuseOptions(text: SearchTextById | null): IFuseOptions<PolicyIndexEntry
 }
 
 export function useSearch(policies: PolicyIndexEntry[], query: string): PolicyIndexEntry[] {
-  const searchText = useSearchText(query.trim() !== '');
+  const { lang } = useT();
+  const searchText = useSearchText(lang, query.trim() !== '');
   const fuse = useMemo(
     () => new Fuse(policies, fuseOptions(searchText)),
     [policies, searchText]
@@ -48,14 +51,14 @@ export function useSearch(policies: PolicyIndexEntry[], query: string): PolicyIn
   }, [fuse, query, policies]);
 }
 
-function useSearchText(needed: boolean): SearchTextById | null {
+function useSearchText(lang: Lang, needed: boolean): SearchTextById | null {
   const [text, setText] = useState<SearchTextById | null>(null);
 
   useEffect(() => {
     if (!needed || text) return;
     let cancelled = false;
     // On failure search keeps the short fields until the query is cleared and typed again.
-    fetchSearchText()
+    fetchSearchText(lang)
       .then((loaded) => {
         if (!cancelled) setText(loaded);
       })
@@ -63,7 +66,7 @@ function useSearchText(needed: boolean): SearchTextById | null {
     return () => {
       cancelled = true;
     };
-  }, [needed, text]);
+  }, [lang, needed, text]);
 
   return text;
 }

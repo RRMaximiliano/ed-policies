@@ -15,7 +15,8 @@
     "validate": "node scripts/validate-policies.mjs",
     "check-design": "node scripts/check-design.mjs",
     "recheck": "node scripts/recheck-sources.mjs",
-    "verify": "npm run validate && npm run check-design && npm run typecheck && npm run lint",
+    "check-translations": "node scripts/check-translations.mjs --allow-missing",
+    "verify": "npm run validate && npm run check-translations && npm run check-design && npm run typecheck && npm run lint",
     "export-data": "node scripts/export-data.mjs",
     "test": "node --test scripts/siteal/test/ scripts/documented/test/ scripts/test/"
   },

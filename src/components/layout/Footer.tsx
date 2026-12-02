@@ -1,40 +1,45 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import { localizeHref } from '@/i18n/paths';
+import type { Dictionary } from '@/i18n/en';
 
 const GITHUB_URL = 'https://github.com/RRMaximiliano/ed-policies';
 
-const SOURCES = [
-  { label: 'IADB Publications', href: 'https://publications.iadb.org/' },
-  { label: 'J-PAL Evaluations', href: 'https://www.povertyactionlab.org/' },
-  { label: 'World Bank Documents', href: 'https://documents.worldbank.org/' },
-  { label: 'VoxDev Research', href: 'https://voxdev.org/topic/education' },
-];
-
-export function Footer() {
+// A server component: the root layout of each language passes its dictionary.
+export function Footer({ t }: { t: Dictionary }) {
+  const href = (path: string) => localizeHref(t.lang, path);
   return (
     <footer className="mt-24 border-t border-border">
       <div className="shell-wide grid gap-10 py-12 md:grid-cols-12 md:gap-8">
         <div className="md:col-span-6">
-          <Link href="/" className="font-display text-xl leading-none text-foreground">
-            Ed Policies
+          <Link href={href('/')} className="font-display text-xl leading-none text-foreground">
+            {t.site.brand}
           </Link>
-          <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">
-            A catalog of education policies implemented across Latin America and the Caribbean,
-            with evaluation evidence where research exists.
-          </p>
+          <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">{t.footer.description}</p>
+          {t.footer.translation && (
+            <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">
+              {t.footer.translation.text}{' '}
+              <Link
+                href={href('/about#language')}
+                className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+              >
+                {t.footer.translation.link}
+              </Link>
+            </p>
+          )}
         </div>
 
-        <FooterList title="Site" className="md:col-span-3">
-          <FooterLink href="/">Browse policies</FooterLink>
-          <FooterLink href="/about">About and methodology</FooterLink>
-          <FooterLink href="/contribute">Contribute</FooterLink>
+        <FooterList title={t.footer.site} className="md:col-span-3">
+          <FooterLink href={href('/')}>{t.footer.browse}</FooterLink>
+          <FooterLink href={href('/about')}>{t.footer.about}</FooterLink>
+          <FooterLink href={href('/contribute')}>{t.footer.contribute}</FooterLink>
           <FooterLink href={GITHUB_URL} external>
-            GitHub
+            {t.footer.github}
           </FooterLink>
         </FooterList>
 
-        <FooterList title="Sources" className="md:col-span-3">
-          {SOURCES.map((source) => (
+        <FooterList title={t.footer.sourcesTitle} className="md:col-span-3">
+          {t.footer.sources.map((source) => (
             <FooterLink key={source.href} href={source.href} external>
               {source.label}
             </FooterLink>
@@ -44,7 +49,7 @@ export function Footer() {
 
       <div className="shell-wide">
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 border-t border-border py-5 text-muted-foreground">
-          <span>Data CC BY 4.0, code MIT</span>
+          <span>{t.footer.license}</span>
           <span aria-hidden>·</span>
           <a
             href={`${GITHUB_URL}/blob/main/src/data/policies.json`}
@@ -52,7 +57,7 @@ export function Footer() {
             rel="noopener noreferrer"
             className="transition-colors duration-150 ease-out hover:text-foreground"
           >
-            Data: policies.json on GitHub
+            {t.footer.dataLink}
           </a>
         </p>
       </div>

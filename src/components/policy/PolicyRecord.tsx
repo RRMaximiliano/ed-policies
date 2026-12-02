@@ -1,24 +1,20 @@
 import Link from 'next/link';
-import {
-  Policy,
-  DocumentedPolicy,
-  Source,
-  COUNTRY_LABELS,
-  POLICY_TYPE_LABELS,
-  AFFECTED_POPULATION_LABELS,
-  EVIDENCE_QUALITY_DESCRIPTIONS,
-  IMPLEMENTATION_STATUS_LABELS,
-  INSTRUMENT_TYPE_LABELS,
-  STUDY_METHODOLOGY_LABELS,
-} from '@/types/policy';
+import { DocumentedPolicy, PolicyView, Source } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { distinctNameLocal, formatDate, formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
+import { localizeHref } from '@/i18n/paths';
+import type { Dictionary } from '@/i18n/en';
 import { ArrowUpRight } from 'lucide-react';
 
 interface PolicyRecordProps {
-  policy: Policy;
+  policy: PolicyView;
+  /**
+   * The page's dictionary. A prop, not useT(), because the record page renders
+   * this on the server and the home dialog on the client.
+   */
+  t: Dictionary;
   /**
    * Name of the documented entry a listed entry points to (relatedDocumented).
    * The caller resolves it, so this component never imports the full catalog:
@@ -39,30 +35,34 @@ type SectionHeadingTag = 'h2' | 'h3';
 
 export function PolicyRecord({
   policy,
+  t,
   relatedName,
   headingLevel = 'h2',
   taxonomyClassName = '',
 }: PolicyRecordProps) {
   const Heading = headingLevel;
   const sectionHeading: SectionHeadingTag = headingLevel === 'h1' ? 'h2' : 'h3';
+  const href = (path: string) => localizeHref(t.lang, path);
+  // Text that is still English on a page in another language.
+  const textLang = policy.untranslated ? 'en' : undefined;
 
   const taxonomy = (
     <dl className={`mt-12 border-t border-border ${taxonomyClassName}`}>
-      <FactRow label="Categories">
+      <FactRow label={t.record.categories}>
         {policy.policyTypes.map((type, idx) => (
           <span key={type}>
             {idx > 0 && ', '}
             <Link
-              href={`/topics/${type}`}
+              href={href(`/topics/${type}`)}
               className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
             >
-              {POLICY_TYPE_LABELS[type]}
+              {t.labels.policyType[type]}
             </Link>
           </span>
         ))}
       </FactRow>
-      <FactRow label="Target populations">
-        {policy.affectedPopulations.map((pop) => AFFECTED_POPULATION_LABELS[pop]).join(', ')}
+      <FactRow label={t.record.populations}>
+        {policy.affectedPopulations.map((pop) => t.labels.population[pop]).join(', ')}
       </FactRow>
     </dl>
   );
@@ -70,19 +70,19 @@ export function PolicyRecord({
   const sources = (
     <>
       {policy.sources && policy.sources.length > 0 && (
-        <Section title="Sources" as={sectionHeading}>
-          <SourceList sources={policy.sources} />
+        <Section title={t.record.sources} as={sectionHeading}>
+          <SourceList sources={policy.sources} t={t} />
         </Section>
       )}
       <p className="mt-6 max-w-[65ch] text-sm text-muted-foreground">
-        Checked against its sources on {formatDate(policy.lastChecked.date)} (
+        {t.record.checked.before(formatDate(policy.lastChecked.date, t))}
         <a
           href={`${REPO_URL}/blob/main/${policy.lastChecked.log}`}
           className="text-accent underline-offset-4 hover:underline"
         >
-          check log
+          {t.record.checked.link}
         </a>
-        ).
+        {t.record.checked.after}
       </p>
     </>
   );
@@ -97,13 +97,13 @@ export function PolicyRecord({
     <div className="break-words">
       <header>
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
-          <EvidenceMeter quality={policy.evidenceQuality} phrase />
+          <EvidenceMeter quality={policy.evidenceQuality} t={t} phrase />
           <span aria-hidden>·</span>
-          <span>{IMPLEMENTATION_STATUS_LABELS[policy.implementationStatus]}</span>
+          <span>{t.labels.status[policy.implementationStatus]}</span>
           {policy.isActive && (
             <>
               <span aria-hidden>·</span>
-              <span>Active</span>
+              <span>{t.record.active}</span>
             </>
           )}
         </p>
@@ -115,7 +115,7 @@ export function PolicyRecord({
         </Heading>
         {nameLocal && <p className="mt-2 italic text-muted-foreground">{nameLocal}</p>}
         <p className="meta mt-5 flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
-          <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
+          <span className="text-foreground">{t.labels.country[policy.country]}</span>
           {policy.jurisdiction && (
             <>
               <span aria-hidden>·</span>
@@ -123,62 +123,73 @@ export function PolicyRecord({
             </>
           )}
           <span aria-hidden>·</span>
-          <span>{formatYears(policy)}</span>
+          <span>{formatYears(policy, t)}</span>
         </p>
         {policy.instrument && (
           <p className="meta mt-1 text-muted-foreground">
-            {INSTRUMENT_TYPE_LABELS[policy.instrument.type]}
+            {t.labels.instrument[policy.instrument.type]}
             {policy.instrument.reference && <>, {policy.instrument.reference}</>}
           </p>
         )}
         {policy.coverage && (
-          <p className="mt-2 max-w-[65ch] text-sm text-muted-foreground">{policy.coverage}</p>
+          <p lang={textLang} className="mt-2 max-w-[65ch] text-sm text-muted-foreground">
+            {policy.coverage}
+          </p>
+        )}
+        {policy.untranslated && t.record.untranslated && (
+          <p className="mt-4 max-w-[65ch] text-sm text-muted-foreground">
+            {t.record.untranslated}
+          </p>
         )}
       </header>
 
       {policy.entryType === 'documented' ? (
         <>
-          <DocumentedBody policy={policy} as={sectionHeading} taxonomy={taxonomy} />
+          <DocumentedBody policy={policy} t={t} textLang={textLang} as={sectionHeading} taxonomy={taxonomy} />
           {sources}
         </>
       ) : (
         <>
-          <Section title="Summary" as={sectionHeading}>
-            <p className="max-w-[65ch] text-foreground">{policy.summaryShort}</p>
+          <Section title={t.record.summary} as={sectionHeading}>
+            <p lang={textLang} className="max-w-[65ch] text-foreground">
+              {policy.summaryShort}
+            </p>
           </Section>
           {taxonomy}
           {sources}
           {policy.evidenceSearch && (
             <p className="mt-8 max-w-[65ch] text-muted-foreground">
-              Searched for evaluation studies on {formatDate(policy.evidenceSearch.searchedAt)}{' '}
-              and found none ({policy.evidenceSearch.searches} searches,{' '}
+              {t.record.searched.before(
+                formatDate(policy.evidenceSearch.searchedAt, t),
+                policy.evidenceSearch.searches
+              )}
               <a
                 href={`${REPO_URL}/blob/main/${policy.evidenceSearch.log}`}
                 className="text-accent underline-offset-4 hover:underline"
               >
-                search log
+                {t.record.searched.link}
               </a>
-              ).
+              {t.record.searched.after}
             </p>
           )}
           {related && (
             <p className="mt-8 max-w-[65ch] text-muted-foreground">
-              Evaluation evidence for this policy is on{' '}
+              {t.record.relatedEvidence.before}
               <Link
-                href={`/policies/${related.id}`}
+                href={href(`/policies/${related.id}`)}
                 className="text-accent underline-offset-4 hover:underline"
               >
                 {related.name}
               </Link>
-              .
+              {t.record.relatedEvidence.after}
             </p>
           )}
           <p className={`${policy.evidenceSearch || related ? 'mt-3' : 'mt-8'} max-w-[65ch] text-muted-foreground`}>
-            Know of an evaluation study of this policy?{' '}
-            <Link href="/contribute" className="text-accent underline-offset-4 hover:underline">
-              Add it to the catalog
+            {t.record.addStudy.before}
+            <Link href={href('/contribute')} className="text-accent underline-offset-4 hover:underline">
+              {t.record.addStudy.link}
             </Link>
-            .
+            {t.record.addStudy.after}
           </p>
         </>
       )}
@@ -188,10 +199,14 @@ export function PolicyRecord({
 
 function DocumentedBody({
   policy,
+  t,
+  textLang,
   as,
   taxonomy,
 }: {
   policy: DocumentedPolicy;
+  t: Dictionary;
+  textLang: 'en' | undefined;
   as: SectionHeadingTag;
   taxonomy: React.ReactNode;
 }) {
@@ -200,12 +215,14 @@ function DocumentedBody({
 
   return (
     <>
-      <Section title="Summary" as={as}>
-        <p className="max-w-[65ch] text-foreground">{policy.summaryLong}</p>
+      <Section title={t.record.summary} as={as}>
+        <p lang={textLang} className="max-w-[65ch] text-foreground">
+          {policy.summaryLong}
+        </p>
       </Section>
 
-      <Section title="Objectives" as={as}>
-        <ol className="max-w-[65ch] space-y-2">
+      <Section title={t.record.objectives} as={as}>
+        <ol lang={textLang} className="max-w-[65ch] space-y-2">
           {policy.objectives.map((objective, idx) => (
             <li key={idx} className="grid grid-cols-[2rem_1fr]">
               <span className="meta pt-1 text-muted-foreground">{idx + 1}.</span>
@@ -215,26 +232,30 @@ function DocumentedBody({
         </ol>
       </Section>
 
-      <Section title="Mechanisms" as={as}>
-        <p className="max-w-[65ch]">{policy.mechanisms}</p>
+      <Section title={t.record.mechanisms} as={as}>
+        <p lang={textLang} className="max-w-[65ch]">
+          {policy.mechanisms}
+        </p>
       </Section>
 
       {taxonomy}
 
       <Section
-        title="Evidence and impact"
+        title={t.record.evidence}
         as={as}
         aside={
-          <EvidenceMeter quality={policy.evidenceQuality} />
+          <EvidenceMeter quality={policy.evidenceQuality} t={t} />
         }
       >
         <p className="max-w-[65ch] text-sm text-muted-foreground">
-          {EVIDENCE_QUALITY_DESCRIPTIONS[policy.evidenceQuality]}
+          {t.labels.evidenceDescription[policy.evidenceQuality]}
         </p>
-        <p className="mt-4 max-w-[65ch]">{policy.impactSummary}</p>
+        <p lang={textLang} className="mt-4 max-w-[65ch]">
+          {policy.impactSummary}
+        </p>
 
         {policy.keyOutcomes.length > 0 && (
-          <dl className="mt-8 border-t border-border">
+          <dl lang={textLang} className="mt-8 border-t border-border">
             {policy.keyOutcomes.map((outcome, idx) => (
               <div
                 key={idx}
@@ -253,7 +274,7 @@ function DocumentedBody({
         )}
       </Section>
 
-      <Section title="Evaluation studies" as={as}>
+      <Section title={t.record.studies} as={as}>
         {evaluations.length > 0 ? (
           <ol className="space-y-8">
             {evaluations.map((study, idx) => (
@@ -266,9 +287,9 @@ function DocumentedBody({
                     {study.journal && <>, {study.journal}</>}
                   </p>
                   <p className="meta mt-2 text-muted-foreground">
-                    {STUDY_METHODOLOGY_LABELS[study.methodology]}
+                    {t.labels.method[study.methodology]}
                   </p>
-                  <blockquote className="mt-3 max-w-[60ch] pl-6 text-muted-foreground">
+                  <blockquote lang={textLang} className="mt-3 max-w-[60ch] pl-6 text-muted-foreground">
                     &ldquo;{study.keyFinding}&rdquo;
                   </blockquote>
                   {(study.doi || study.url) && (
@@ -278,7 +299,7 @@ function DocumentedBody({
                       rel="noopener noreferrer"
                       className="meta mt-3 inline-block break-all normal-case text-accent underline-offset-4 hover:underline"
                     >
-                      {study.doi ? `doi:${study.doi}` : 'View source'}
+                      {study.doi ? `doi:${study.doi}` : t.record.viewSource}
                     </a>
                   )}
                 </div>
@@ -287,17 +308,14 @@ function DocumentedBody({
           </ol>
         ) : (
           <div className="max-w-[65ch]">
-            <p className="text-foreground">No evaluation studies yet.</p>
-            <p className="mt-1 text-muted-foreground">
-              We found no evaluation study that estimates its effect. The catalog lists it because
-              it happened, which also makes it a candidate for future research.
-            </p>
+            <p className="text-foreground">{t.record.noStudies}</p>
+            <p className="mt-1 text-muted-foreground">{t.record.noStudiesBody}</p>
           </div>
         )}
       </Section>
 
       {references.length > 0 && (
-        <Section title="Key references" as={as}>
+        <Section title={t.record.references} as={as}>
           <ul className="max-w-[65ch] space-y-3">
             {references.map((ref, idx) => (
               <li key={idx} className="pl-6 -indent-6 text-sm text-muted-foreground">
@@ -309,7 +327,7 @@ function DocumentedBody({
                     rel="noopener noreferrer"
                     className="ml-1.5 text-accent underline-offset-4 hover:underline"
                   >
-                    Source
+                    {t.common.source}
                   </a>
                 )}
               </li>
@@ -343,7 +361,7 @@ function Section({
   );
 }
 
-function SourceList({ sources }: { sources: Source[] }) {
+function SourceList({ sources, t }: { sources: Source[]; t: Dictionary }) {
   return (
     <ul className="max-w-[65ch] border-t border-border">
       {sources.map((source) => (
@@ -360,7 +378,7 @@ function SourceList({ sources }: { sources: Source[] }) {
             {source.label}
             <ArrowUpRight className="h-3.5 w-3.5 shrink-0 self-center text-muted-foreground" aria-hidden />
           </a>
-          <span className="meta text-muted-foreground">Accessed {source.accessed}</span>
+          <span className="meta text-muted-foreground">{t.common.accessed(source.accessed)}</span>
         </li>
       ))}
     </ul>

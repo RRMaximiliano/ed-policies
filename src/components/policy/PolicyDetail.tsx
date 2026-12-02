@@ -2,22 +2,26 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Policy, PolicyIndexEntry } from '@/types/policy';
+import { PolicyIndexEntry, PolicyView } from '@/types/policy';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { fetchPolicyRecord, loadedPolicyRecord } from '@/lib/data';
-import { policyIndex } from '@/data/policyIndex';
+import { useT } from '@/i18n/context';
+import { localizeHref } from '@/i18n/paths';
 import { ArrowRight } from 'lucide-react';
 
 interface PolicyDetailProps {
   policy: PolicyIndexEntry | null;
+  /** The page's index, to name the documented entry a listed one points to. */
+  index: PolicyIndexEntry[];
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }
 
-export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) {
+export function PolicyDetail({ policy, index, open, onOpenChange }: PolicyDetailProps) {
+  const t = useT();
   if (!policy) return null;
 
   return (
@@ -27,14 +31,14 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
         <ScrollArea className="max-h-[90vh] overflow-x-hidden">
           <div className="px-6 pb-10 pt-8 md:px-10">
             {/* Content mounts on each open, so a failed load retries on the next one. */}
-            <LoadedRecord key={policy.id} entry={policy} />
+            <LoadedRecord key={policy.id} entry={policy} index={index} />
           </div>
           <div className="border-t border-border px-6 py-4 md:px-10">
             <Link
-              href={`/policies/${policy.id}`}
+              href={localizeHref(t.lang, `/policies/${policy.id}`)}
               className="inline-flex items-center gap-1.5 text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
-              Open the policy page
+              {t.dialog.openPage}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden />
             </Link>
           </div>
@@ -45,16 +49,17 @@ export function PolicyDetail({ policy, open, onOpenChange }: PolicyDetailProps) 
 }
 
 // The home page carries only the index; the full record loads from
-// /data/policies/<id>.json when the dialog opens.
-function LoadedRecord({ entry }: { entry: PolicyIndexEntry }) {
-  const [record, setRecord] = useState<Policy | 'failed' | undefined>(() =>
-    loadedPolicyRecord(entry.id)
+// /data/policies/<id>.json (/data/es/... in Spanish) when the dialog opens.
+function LoadedRecord({ entry, index }: { entry: PolicyIndexEntry; index: PolicyIndexEntry[] }) {
+  const t = useT();
+  const [record, setRecord] = useState<PolicyView | 'failed' | undefined>(() =>
+    loadedPolicyRecord(entry.id, t.lang)
   );
 
   useEffect(() => {
     if (record) return;
     let cancelled = false;
-    fetchPolicyRecord(entry.id).then(
+    fetchPolicyRecord(entry.id, t.lang).then(
       (policy) => {
         if (!cancelled) setRecord(policy);
       },
@@ -65,12 +70,12 @@ function LoadedRecord({ entry }: { entry: PolicyIndexEntry }) {
     return () => {
       cancelled = true;
     };
-  }, [entry.id, record]);
+  }, [entry.id, record, t.lang]);
 
   if (record && record !== 'failed') {
     const relatedId = record.entryType === 'listed' ? record.relatedDocumented : undefined;
-    const relatedName = relatedId ? policyIndex.find((p) => p.id === relatedId)?.name : undefined;
-    return <PolicyRecord policy={record} relatedName={relatedName} headingLevel="h2" />;
+    const relatedName = relatedId ? index.find((p) => p.id === relatedId)?.name : undefined;
+    return <PolicyRecord policy={record} t={t} relatedName={relatedName} headingLevel="h2" />;
   }
 
   return (
@@ -79,9 +84,7 @@ function LoadedRecord({ entry }: { entry: PolicyIndexEntry }) {
         <PolicyName name={entry.name} />
       </h2>
       <p className="meta mt-4 text-muted-foreground" role="status">
-        {record === 'failed'
-          ? 'The record did not load. Open the policy page instead.'
-          : 'Loading the record'}
+        {record === 'failed' ? t.dialog.failed : t.dialog.loading}
       </p>
     </div>
   );

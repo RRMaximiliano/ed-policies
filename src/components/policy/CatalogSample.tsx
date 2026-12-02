@@ -1,10 +1,11 @@
 'use client';
 
 import { useState, useSyncExternalStore } from 'react';
-import { COUNTRY_LABELS, PolicyIndexEntry } from '@/types/policy';
+import { PolicyIndexEntry } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { formatCount, formatPlace, formatYears, studyCountLabel } from '@/lib/format';
+import { formatCount, formatPlace, formatYears } from '@/lib/format';
+import { useT } from '@/i18n/context';
 
 const noSubscribe = () => () => {};
 
@@ -21,6 +22,7 @@ export function CatalogSample({
 }) {
   // False while prerendering and hydrating, true after: the draw happens only
   // in the browser, so the prerendered page and the first client render match.
+  const t = useT();
   const mounted = useSyncExternalStore(noSubscribe, () => true, () => false);
   const [index, setIndex] = useState(() => Math.floor(Math.random() * policies.length));
 
@@ -35,11 +37,11 @@ export function CatalogSample({
   };
 
   return (
-    <section aria-label="A policy with evaluation studies, picked at random" className="shell-wide mb-10">
+    <section aria-label={t.sample.label} className="shell-wide mb-10">
       <div className="min-h-[9.5rem] border-y border-border py-5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
           <p className="text-[0.8125rem] text-muted-foreground">
-            One of {formatCount(policies.length)} policies with evaluation studies, picked at random.
+            {t.sample.intro(formatCount(policies.length, t))}
           </p>
           <button
             type="button"
@@ -47,7 +49,7 @@ export function CatalogSample({
             disabled={!mounted}
             className="meta text-muted-foreground underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:underline disabled:invisible"
           >
-            Show another
+            {t.sample.another}
           </button>
         </div>
         {mounted && (
@@ -56,7 +58,7 @@ export function CatalogSample({
               type="button"
               onClick={() => onOpen(policy)}
               className="group text-left"
-              aria-label={`Quick view of ${policy.name}`}
+              aria-label={t.browser.quickView(policy.name)}
             >
               <span className="font-display text-[1.375rem] leading-tight text-foreground transition-colors duration-150 ease-out group-hover:text-accent">
                 <PolicyName name={policy.name} />
@@ -65,14 +67,14 @@ export function CatalogSample({
             <p className="mt-1 max-w-[70ch] text-[0.9375rem] text-muted-foreground">{policy.summaryShort}</p>
             <p className="meta mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
               <span className="text-foreground">
-                {formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+                {formatPlace(t.labels.country[policy.country], policy.jurisdiction)}
               </span>
               <span aria-hidden>·</span>
-              <span>{formatYears(policy)}</span>
+              <span>{formatYears(policy, t)}</span>
               <span aria-hidden>·</span>
-              <EvidenceMeter quality={policy.evidenceQuality} />
+              <EvidenceMeter quality={policy.evidenceQuality} t={t} />
               <span aria-hidden>·</span>
-              <span>{studyCountLabel(policy.studyCount ?? 0)}</span>
+              <span>{t.common.studies(policy.studyCount ?? 0)}</span>
             </p>
           </div>
         )}
