@@ -35,6 +35,16 @@
       "La Resolucion es solo aplicable en el curso escolar 2019-2020": true
     }
   },
+  "https://dialnet.unirioja.es/descarga/articulo/10459265.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Resolución 47/2022": false,
+      "curso académico 2024-2025": false
+    },
+    "error": "curl: (28) Failed to connect to dialnet.unirioja.es port 443 after 20006 ms: Timeout was reached"
+  },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11161.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -180,6 +190,25 @@
       "RESOLUCIÓN No. 16 /2021": true
     }
   },
+  "https://t.me/UCLVCU/2234": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Resolución 47/2022 en su artículo 241": false,
+      "oferta de asignaturas electivas para el curso escolar 2025-2026": false
+    }
+  },
+  "https://t.me/s/UCLVCU?before=2243": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Resolución 47/2022 en su artículo 241": true,
+      "oferta de asignaturas electivas para el curso escolar 2025-2026": true
+    }
+  },
   "https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2025-ex101.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -187,6 +216,15 @@
     "checks": {
       "circulos infantiles o casitas infantiles": true,
       "Tercer Perfeccionamiento del Sistema Nacional de Educacion": true
+    }
+  },
+  "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "los planes de escuelas Minas, Topes, Tarará (1961-1974)": true,
+      "escuelas formadoras de maestros primarios (1974- 1998)": true
     }
   },
   "https://www.granma.cu/cuba/2017-05-22/breves-apuntes-sobre-el-nivel-medio-22-05-2017-10-05-57": {
@@ -206,6 +244,24 @@
     "checks": {
       "Resolución 58/2021 del Ministerio de Educación": true,
       "apertura y su funcionamiento": true
+    }
+  },
+  "https://www.ipscuba.net/sociedad/biopoliticas-lgbtiq-en-cuba-cambios-que-no-pueden-esperar/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "se pospusiera la implementación de la Resolución 16/2021": true,
+      "actualizada en el 2022, pero aún sin implementarse en la actualidad": true
+    }
+  },
+  "https://www.medigraphic.com/cgi-bin/new/resumen.cgi?IDARTICULO=121868": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "47/22": true,
+      "Reglamento organizativo del proceso docente": true
     }
   },
   "https://www.mes.gob.cu/documentos/": {

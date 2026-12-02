@@ -19,7 +19,7 @@ export const EVIDENCE_METER: Record<EvidenceQuality, EvidenceMeterStyle> = {
   'not-reviewed': { filled: 0, fillClass: '', empty: 'tick' },
 };
 
-// "High evidence", but "Not yet evaluated" and "Not reviewed" stand alone.
+// "High evidence", but "No evaluation found" and "Not reviewed" stand alone.
 export function evidencePhrase(quality: EvidenceQuality) {
   const label = EVIDENCE_QUALITY_LABELS[quality];
   return quality === 'none' || quality === 'not-reviewed' ? label : `${label} evidence`;

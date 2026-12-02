@@ -1,5 +1,6 @@
 // Country type - countries the catalog covers. A country can have no policies yet.
 export type Country =
+  | 'antigua-and-barbuda'
   | 'argentina'
   | 'bahamas'
   | 'barbados'
@@ -10,9 +11,11 @@ export type Country =
   | 'colombia'
   | 'costa-rica'
   | 'cuba'
+  | 'dominica'
   | 'dominican-republic'
   | 'ecuador'
   | 'el-salvador'
+  | 'grenada'
   | 'guatemala'
   | 'guyana'
   | 'haiti'
@@ -23,12 +26,16 @@ export type Country =
   | 'panama'
   | 'paraguay'
   | 'peru'
+  | 'saint-kitts-and-nevis'
+  | 'saint-lucia'
+  | 'saint-vincent-and-the-grenadines'
   | 'suriname'
   | 'trinidad-and-tobago'
   | 'uruguay'
   | 'venezuela';
 
 export const COUNTRY_LABELS: Record<Country, string> = {
+  'antigua-and-barbuda': 'Antigua and Barbuda',
   argentina: 'Argentina',
   bahamas: 'The Bahamas',
   barbados: 'Barbados',
@@ -39,9 +46,11 @@ export const COUNTRY_LABELS: Record<Country, string> = {
   colombia: 'Colombia',
   'costa-rica': 'Costa Rica',
   cuba: 'Cuba',
+  dominica: 'Dominica',
   'dominican-republic': 'Dominican Republic',
   ecuador: 'Ecuador',
   'el-salvador': 'El Salvador',
+  grenada: 'Grenada',
   guatemala: 'Guatemala',
   guyana: 'Guyana',
   haiti: 'Haiti',
@@ -52,6 +61,9 @@ export const COUNTRY_LABELS: Record<Country, string> = {
   panama: 'Panama',
   paraguay: 'Paraguay',
   peru: 'Peru',
+  'saint-kitts-and-nevis': 'Saint Kitts and Nevis',
+  'saint-lucia': 'Saint Lucia',
+  'saint-vincent-and-the-grenadines': 'Saint Vincent and the Grenadines',
   suriname: 'Suriname',
   'trinidad-and-tobago': 'Trinidad and Tobago',
   uruguay: 'Uruguay',
@@ -160,7 +172,7 @@ export const EVIDENCE_QUALITY_LABELS: Record<EvidenceQuality, string> = {
   moderate: 'Moderate',
   emerging: 'Emerging',
   low: 'Low',
-  none: 'Not yet evaluated',
+  none: 'No evaluation found',
   'not-reviewed': 'Not reviewed',
 };
 
@@ -169,7 +181,7 @@ export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
   moderate: 'At least one well-designed RCT or multiple high-quality quasi-experimental studies',
   emerging: 'Promising evidence from quasi-experimental studies or early-stage RCTs',
   low: 'Limited evidence, primarily descriptive or correlational studies',
-  none: 'No systematic evaluation yet',
+  none: 'Someone searched and found no evaluation study that estimates an effect',
   'not-reviewed': 'Listed from official sources. Nobody has searched for evaluation studies yet',
 };
 

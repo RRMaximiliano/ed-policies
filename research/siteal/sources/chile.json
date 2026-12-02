@@ -1,4 +1,13 @@
 {
+  "https://academy.itu.int/research-advocacy-and-convening-platforms/gcbi/repository-national-digital-skills-strategies": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Launched in 2019; ongoing": true,
+      "Plan Nacional de Lenguajes Digitales (National Digital Languages Plan)": true
+    }
+  },
   "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18542/EV14-0006.pdf": {
     "status": 0,
     "contentType": null,
@@ -273,6 +282,24 @@
       "5° año de Educación Básica y IV año de Educación Media": true
     }
   },
+  "https://dpptierradelfuego.dpp.gob.cl/2022/10/25/presidente-gabriel-boric-anuncio-el-plan-de-fortalecimiento-de-la-educacionrural-gabriela-mistral/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "25 de Octubre de 2022": true,
+      "Plan de Fortalecimiento de la Educación Rural": true
+    }
+  },
+  "https://educacion.uc.cl/actualidad/noticias/como-ensenar-programacion-y-pensamiento-computacional/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "desarrolló el Plan Nacional de Lenguajes Digitales": false,
+      "en el 2019, el Ministerio de Educación": false
+    }
+  },
   "https://educacionsuperior.mineduc.cl/wp-content/uploads/sites/49/2020/12/Estrategia-FTP.pdf": {
     "status": 0,
     "contentType": null,
@@ -386,6 +413,16 @@
       "\"fecha_publicacion\":\"2011-06-29\"": true,
       "\"derogado\":false": true,
       "REINSERCIÓN ESCOLAR": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1027578": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "\"compuesto\":\"Decreto-114\"": true,
+      "\"fecha_promulgacion\":\"2011-03-01\"": true,
+      "Programa de Apoyo Compartido": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1028635": {
@@ -947,6 +984,16 @@
       "Establécese el siguiente mecanismo de selección directiva": true
     }
   },
+  "https://oei.org.ar/caeu/wp-content/uploads/2018/05/Anexo-4-Informe-EPJA-Planes-y-programas-OEI-PIA-2015.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Campaña de Alfabetización Contigo Aprendo": true,
+      "Futuras acciones para la Alfabetización en Chile": true,
+      "se llevó a cabo entre los años 2003 a 2009 y 2011": true
+    }
+  },
   "https://parvularia.mineduc.cl/wp-content/uploads/2026/02/PBM-LEC.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -984,6 +1031,16 @@
     "checks": {
       "Equipamiento para establecimientos de Educación Media Técnico Profesional": false,
       "Cuenta Pública 2025": false
+    }
+  },
+  "https://serviciomigraciones.cl/wp-content/uploads/2025/08/Avances-Politica-Migratoria-Chile-2024-2025.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Implementación de jornadas de contexto en todas las regiones del país": true,
+      "Seguimiento al plan de acción ministerial": true,
+      "estructura de la Política de niños, niñas y estudiantes extranjeros": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11009.pdf": {
@@ -1130,6 +1187,33 @@
       "Plan Contigo Aprendo": false
     },
     "error": "curl: (28) Failed to connect to valparaiso.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://web.archive.org/web/20240201171549/https://www.gob.cl/noticias/ministerio-de-educacion-lanza-plan-nacional-de-lenguajes-digitales/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Ministerio de Educación lanza plan nacional de Lenguajes Digitales": true,
+      "SEPTIEMBRE DE 2019": true
+    }
+  },
+  "https://web.archive.org/web/20260226221140/https://www.mineduc.cl/mineduc-y-junaeb-preparan-inicio-del-ano-educativo-2026-con-entrega-de-utiles-y-textos-escolares/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "fortalecimiento de las líneas Leo Primero y Sumo Primero": true,
+      "inicio del año educativo 2026": true
+    }
+  },
+  "https://web.archive.org/web/20261009122512/https://educacionsuperior.mineduc.cl/2022/08/25/plan-de-fortalecimiento-para-los-centros-de-formacion-tecnica-estatales-periodo-2022-2026/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Balance del Plan de Fortalecimiento de los CFT Estatales": true,
+      "acciones impulsadas durante este período": true
+    }
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1006043": {
     "status": 200,
@@ -1724,10 +1808,12 @@
   "https://www.dipres.gob.cl/597/articles-310473_doc_pdf.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-02",
     "checks": {
       "2021": true,
-      "PLAN NACIONAL LEO PRIMERO Y SUMO PRIMERO": true
+      "PLAN NACIONAL LEO PRIMERO Y SUMO PRIMERO": true,
+      "Año de inicio: 2019": true,
+      "el programa se encuentra en proceso de cierre": true
     }
   },
   "https://www.dipres.gob.cl/597/articles-341567_r_ejecutivo_institucional.pdf": {
@@ -1755,6 +1841,15 @@
     "checks": {
       "PROYECTO DE LEY DE PRESUPUESTOS AÑO 2026": true,
       "Programas Alternativos de Enseñanza Pre-Escolar": true
+    }
+  },
+  "https://www.dipres.gob.cl/597/articles-406579_doc_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "ajustar la implementación del Plan SAC 2024-2027": true,
+      "consolidación de las Mesas Regionales SAC": true
     }
   },
   "https://www.dipres.gob.cl/597/articles-419503_doc_pdf.pdf": {
@@ -1872,6 +1967,17 @@
       "Fondo para la Reactivación Educativa": true
     }
   },
+  "https://www.dipres.gob.cl/598/articles-335151_Minuta_Monitoreo_Proceso_2023.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Programas que se retiran del proceso de monitoreo 2023": true,
+      "Plan Nacional Leo Primero y Sumo Primero Descontinuado": true,
+      "Plan Nacional Leo Primero y": true,
+      "Descontinuado": true
+    }
+  },
   "https://www.gob.cl/noticias/ministerio-de-educacion-lanza-plan-nacional-de-lenguajes-digitales/": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -1898,6 +2004,12 @@
       "se crea a mediados del 2018 tomando como base la institucionalidad": true,
       "Enlaces": true
     }
+  },
+  "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=MxUtJqW2ED70JPZnk%2FMN0Q%3D%3D": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {}
   },
   "https://www.mineduc.cl/consejo-asesor-entrego-la-presidenta-bachelet-la-estrategia-nacional-formacion-tecnico-profesional-2018-2030/": {
     "status": 0,
@@ -1954,6 +2066,15 @@
     "checks": {
       "2020": true,
       "Estrategia Nacional de Formación Técnico Profesional": true
+    }
+  },
+  "https://www.tecnicoprofesional.mineduc.cl/wp-content/uploads/2024/09/Consultas-a-Bases-Administrativas_Equipamiento-EMTP-2024.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "PARA LA PRESENTACIÓN DE PROYECTOS DE EQUIPAMIENTO PARA ESTABLECIMIENTOS DE EDUCACIÓN MEDIA TÉCNICO PROFESIONAL": true,
+      "RESOLUCIÓN EXENTA N°7026 DE SEPTIEMBRE DE 2024": true
     }
   },
   "https://www.tecnicoprofesional.mineduc.cl/wp-content/uploads/2026/02/Estrategia-Nacional-de-Educacion-y-Formacion-TP.pdf": {

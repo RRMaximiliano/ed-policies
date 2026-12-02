@@ -255,7 +255,7 @@ const G = [
     types: ["governance", "curriculum", "teacher-reform"],
     pops: ["all"],
     summary: "Sets goals for improving school curricula, literacy, numeracy, teacher development and access to postsecondary education.",
-    note: "The ministry copy is an August 2009 update. A first approval instrument, a calendar term in the title, and a closure or successor were not verified.",
+    note: "The UNESCO copy is a ministerial update dated August 2009. The 2008-2009 budget debate and later UNESCO sector profiles did not date the first approval, identify a calendar term in the title or expressly link a successor to this plan.",
   },
   {
     name: "National School Breakfast Programme",

@@ -26,6 +26,12 @@
       "Plan Nacional de Alfabetización Digital": true
     }
   },
+  "https://dges.edu.uy/sites/default/files/news/Rendicin_Quinquenal_CES_2015_2020.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {}
+  },
   "https://documentos.diputados.gub.uy/docs/L49/Original/03393.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -33,6 +39,15 @@
     "checks": {
       "supresión de la unidad ejecutora 005 Dirección Centros MEC": false,
       "alfabetización digital, con vencimiento al 31 de diciembre del 2020": false
+    }
+  },
+  "https://fhce.edu.uy/oded/wp-content/uploads/sites/3/2025/04/Impulso-y-Freno-Bordoli-Martinis_compressed.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "las aulas comunitarias terminan de cerrarse": true,
+      "proceso de sustitución por la Propuesta 2016": true
     }
   },
   "https://inau.gub.uy/sites/default/files/2026-08/BASES%20CAIF%20TIPO%20C%20Barrio%20P%C3%A9rez%20Castellanos.pdf": {
@@ -86,6 +101,15 @@
     "checks": {
       "Estatuto del Funcionario Docente": true,
       "20 de diciembre de 1993": true
+    }
+  },
+  "https://observatorio.anep.edu.uy/sites/default/files/arch/MapeoOfertaDispositivos2023.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Plan Educativo Cultural de la Administración Nacional de Educación Pública": true,
+      "se crea por resolución del CODICEN el 7 de abril de 2021": true
     }
   },
   "https://observatorio.anep.edu.uy/sites/default/files/arch/RelevamientoProgramasProyectos_2013.PDF": {
@@ -164,6 +188,15 @@
       "aprender@dgeip.edu.uy": true
     }
   },
+  "https://www.anep.edu.uy/codicen/educativo-cultural/programas-proyectos": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Memoria Plan Educativo-Cultural 2021-2024": true,
+      "Programas y proyectos 2024": true
+    }
+  },
   "https://www.anep.edu.uy/sites/default/files/images/2025/resoluciones/202501/AAA0250272269.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -233,10 +266,20 @@
   "https://www.anep.edu.uy/sites/default/files/images/Archivos/publicaciones-direcciones/plan-educativo/programas/Memoria%20Plan%20Educativo-Cultural%202021-2024.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-02",
     "checks": {
-      "Plan Educativo-Cultural": true,
-      "Desde 2021, la ANEP nomina": true
+      "3482/024": true,
+      "decidió crear una Asesoría Educativo-Cultural": true,
+      "el Plan Educativo-Cultural en el período 2021-2024": true
+    }
+  },
+  "https://www.anep.edu.uy/sites/default/files/images/Archivos/publicaciones-direcciones/secretaria-administrativa/circulares/2025/Circular%204-25.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "institucionalizar la tarea ya desarrollada por el Plan Educativo-Cultural": false,
+      "Crear la Asesoría Educativo Cultural dependiente del CODICEN": false
     }
   },
   "https://www.anep.edu.uy/sites/default/files/images/te-programas/2023/finales/Orientaciones%20-%20Educaci%C3%B3n%20en%20Sexualidad%202024v.pdf": {
@@ -829,6 +872,14 @@
       "2016": true,
       "Resolución N° 1152/016": true,
       "3773/OC-UR": true
+    }
+  },
+  "https://www.ineed.edu.uy/images/pdf/panorama-programas-ed.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Programa Educativo de Verano (PEV). Comenzó a funcionar en 1996": true
     }
   },
   "https://www.ineed.edu.uy/institucional/plan-estrategico/": {

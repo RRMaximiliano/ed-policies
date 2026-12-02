@@ -13,7 +13,8 @@ import {
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
-import { formatPlace, formatYears, studyCount } from '@/lib/format';
+import { distinctNameLocal, formatPlace, formatYears, studyCount } from '@/lib/format';
+import { relatedPolicies } from '@/lib/related';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { ArrowRight } from 'lucide-react';
 
@@ -54,24 +55,7 @@ export default async function PolicyPage({
   const policy = allPolicies.find((p) => p.id === id);
   if (!policy) notFound();
 
-  // Related: same instrument first (other countries preferred for contrast),
-  // then same country. Max 4.
-  const primaryType = policy.policyTypes[0];
-  const sameType = allPolicies.filter(
-    (p) => p.id !== policy.id && p.policyTypes.includes(primaryType)
-  );
-  const related = [
-    ...sameType.filter((p) => p.country !== policy.country),
-    ...sameType.filter((p) => p.country === policy.country),
-    ...allPolicies.filter(
-      (p) =>
-        p.id !== policy.id &&
-        p.country === policy.country &&
-        !p.policyTypes.includes(primaryType)
-    ),
-  ]
-    .filter((p, i, arr) => arr.findIndex((q) => q.id === p.id) === i)
-    .slice(0, 4);
+  const related = relatedPolicies(policy, allPolicies);
 
   const studies = studyCount(policy);
   const place = formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction);
@@ -79,7 +63,7 @@ export default async function PolicyPage({
   const common = {
     '@context': 'https://schema.org',
     name: policy.name,
-    alternateName: policy.nameLocal,
+    alternateName: distinctNameLocal(policy),
     description: policy.summaryShort,
     url: `${SITE_URL}/policies/${policy.id}`,
     isBasedOn: policy.sources?.map((source) => source.url),

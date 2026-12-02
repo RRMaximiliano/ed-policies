@@ -9,7 +9,7 @@ expansion contract (operator decisions, inclusion rule, field rules).
 
 | Path | What it is | Written by |
 | --- | --- | --- |
-| `raw/accion.json` | Full SITEAL API listing (`/api/v1/accion`), sorted by nid, with `fetchedAt` and a map from SITEAL country ids to repo country slugs | `scripts/siteal/fetch.mjs --snapshot` |
+| `raw/accion.json` | Full SITEAL API listing (`/api/v1/accion`), sorted by nid, with `fetchedAt` and a map from SITEAL country ids to repo country slugs. Local only (gitignored since December 2026, like `details/`): recreate it with `--snapshot` | `scripts/siteal/fetch.mjs --snapshot` |
 | `details/<country>.json` | Parsed detail pages for the country's base_type 1, 2 and 27 records: title, description, subject tags, document type, issuing agency, year, last-modified year, end year, in-force flag, PDF and file links, and the date each record was fetched. Ignored by git | `scripts/siteal/fetch.mjs --country <slug>` |
 | `triage/<country>.json` | One row per candidate nid: `keep`, `drop` (with `category` and `reason`) or `duplicate` (with `duplicateOf`) | authoring script |
 | `entries/<country>.json` | One listed entry per kept nid, with `provenance.siteal: [nid]` | authoring script |
