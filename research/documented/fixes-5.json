@@ -1,0 +1,75 @@
+{
+  "base": "f2af110c",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "results": [
+    {
+      "id": "mexico-la-escuela-es-nuestra",
+      "entry": {
+        "id": "mexico-la-escuela-es-nuestra",
+        "entryType": "documented",
+        "name": "The School is Ours",
+        "nameLocal": "La Escuela es Nuestra",
+        "acronym": "LEEN",
+        "country": "mexico",
+        "yearStart": 2019,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "infrastructure",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural",
+          "indigenous",
+          "low-income"
+        ],
+        "summaryShort": "Flagship federal program since 2019 that transfers cash grants directly to parent-led school committees to fund infrastructure, maintenance, and equipment in public basic education schools, prioritizing marginalized and indigenous communities.",
+        "summaryLong": "La Escuela es Nuestra was launched in October 2019 by the government of President Andres Manuel Lopez Obrador as its main school infrastructure program. It delivers grants directly to school assemblies and committees of parents (Comites Escolares de Administracion Participativa), bypassing intermediaries, so that communities themselves decide and execute spending on construction, maintenance, and equipment. After the 2022 cancellation of the Full-Time Schools Program, LEEN absorbed components for extended hours and food services in some schools. Federal audits by the Auditoria Superior de la Federacion have criticized weak documentation, monitoring, and evaluation mechanisms, and the program has no rigorous impact evaluation.",
+        "objectives": [
+          "Improve the physical infrastructure and equipment of public basic education schools",
+          "Channel federal resources directly to school communities without intermediaries",
+          "Prioritize schools in highly marginalized, rural, and indigenous localities",
+          "Strengthen parent and community participation in school management"
+        ],
+        "mechanisms": "Schools form a participatory administration committee composed of parents and community members. The federal government deposits a grant, originally at least 150,000 pesos per school depending on enrollment size, directly into a committee account. The committee decides spending priorities, contracts works, and reports back to the school assembly. Since 2022 some schools can also use funds for extended schedules and food services, components inherited from the cancelled Full-Time Schools Program.",
+        "coverage": "Since 2019 the program has provided 404,588 grants to more than 187,000 public schools according to Education Ministry data reported in 2026, with a planned investment of 113 billion pesos for the 2025-2026 fiscal year.",
+        "evidenceQuality": "none",
+        "impactSummary": "No rigorous impact evaluation exists. Evidence is limited to government diagnostics and federal audit reports. The Auditoria Superior de la Federacion found that the education ministry could not document works completed in most beneficiary schools in 2021, and observers note the operating rules lack monitoring and evaluation mechanisms, so effects on learning or infrastructure quality are unknown.",
+        "keyOutcomes": [],
+        "keyReferences": [
+          {
+            "authors": "Secretaria de Educacion Publica",
+            "year": 2023,
+            "title": "Diagnostico del Programa La Escuela Es Nuestra",
+            "source": "SEP, Government of Mexico",
+            "url": "https://laescuelaesnuestra.sep.gob.mx/storage/recursos/NORMATIVIDAD/MIR/6A1Vdpn9h0-Diagn%C3%B3stico%20PLEEN_2023-2024.pdf"
+          },
+          {
+            "authors": "Mexico News Daily",
+            "year": 2026,
+            "title": "Sheinbaum pledges 350 billion pesos for school construction by 2030",
+            "source": "Mexico News Daily",
+            "url": "https://mexiconewsdaily.com/news/sheinbaum-education-infrastructure/"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            4084
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/documented/check-3.json"
+        }
+      },
+      "applied": [
+        "evidenceQuality: low to none. The entry lists no evaluation studies and its impactSummary says no rigorous impact evaluation exists; its references are a ministry diagnostic and a news report, neither of which estimates an effect. Under CONTRIBUTING.md, low needs at least one descriptive or correlational study."
+      ],
+      "skipped": []
+    }
+  ]
+}

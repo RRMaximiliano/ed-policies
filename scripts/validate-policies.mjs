@@ -240,6 +240,10 @@ function validateDocumented(p, err) {
   if (!EVIDENCE_RATINGS.includes(p.evidenceQuality)) {
     err(`evidenceQuality "${p.evidenceQuality}" must be one of: ${EVIDENCE_RATINGS.join(', ')}`);
   }
+  // A rating rests on studies: even "low" needs one descriptive study (CONTRIBUTING.md).
+  if (p.evidenceQuality !== 'none' && (!Array.isArray(p.evaluations) || p.evaluations.length === 0)) {
+    err(`evidenceQuality "${p.evidenceQuality}" needs at least one study in evaluations; with none, the rating is "none"`);
+  }
 
   if (!Array.isArray(p.objectives) || p.objectives.length === 0 || !p.objectives.every(isNonEmptyString)) {
     err('objectives must be a non-empty array of strings');
