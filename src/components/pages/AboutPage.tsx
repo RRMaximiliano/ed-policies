@@ -160,7 +160,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </p>
         </ReadingSection>
 
-        <ReadingSection title={a.downloadsTitle}>
+        <ReadingSection title={a.downloadsTitle} id="downloads">
           <p>{a.downloadsBody}</p>
           <ul className="mt-6 border-t border-border">
             {downloads.map((item) => (

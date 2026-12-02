@@ -214,6 +214,7 @@ export const es: Dictionary = {
     withStudies: 'Con estudios',
     updated: (date) => `Actualizado el ${date}.`,
     howChecked: 'Cómo se verifican las entradas',
+    download: 'Descargar los datos (CSV, JSON)',
   },
 
   sample: {

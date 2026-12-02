@@ -20,6 +20,9 @@ interface HeroProps {
 const countLink =
   'whitespace-nowrap [letter-spacing:inherit] [text-transform:inherit] underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent';
 
+// The links on the "Updated" line under the counts.
+const lineLink = 'underline underline-offset-4 hover:text-accent';
+
 export function Hero({
   totalPolicies,
   countryCounts,
@@ -63,11 +66,12 @@ export function Hero({
       {updated && (
         <p className="mt-3 text-[0.8125rem] text-muted-foreground [grid-area:updated]">
           {t.hero.updated(formatDate(updated, t))}{' '}
-          <Link
-            href={localizeHref(t.lang, '/about#how-entries-are-checked')}
-            className="underline underline-offset-4 hover:text-accent"
-          >
+          <Link href={localizeHref(t.lang, '/about#how-entries-are-checked')} className={lineLink}>
             {t.hero.howChecked}
+          </Link>
+          <span aria-hidden> · </span>
+          <Link href={localizeHref(t.lang, '/about#downloads')} className={lineLink}>
+            {t.hero.download}
           </Link>
         </p>
       )}
