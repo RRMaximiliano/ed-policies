@@ -1,0 +1,34 @@
+{
+  "commit": "1aca21e6",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02T06:00:00Z",
+  "results": [
+    {
+      "id": "cuba-escuelas-para-maestros-primarios-plan-minas-1962",
+      "verdict": "OK",
+      "current": "Replaced the normal schools with primary teacher schools on a five-year plan taught at Minas del Frío, Topes de Collantes and Tarará.",
+      "note": "MINED history: in 1962, with the closing of the normal schools, primary teacher schools were created on the five-year Minas-Topes-Tarará plan. Eumed study: the model ran to 1974."
+    },
+    {
+      "id": "cuba-programa-de-educacion-integral-en-sexualidad-con-2021",
+      "verdict": "OK",
+      "current": "Approved an updated national sexuality education program covering gender, sexual rights and reproductive rights. The ministry postponed implementation.",
+      "recordProblems": [
+        {
+          "field": "summaryShort",
+          "current": "Approved an updated national sexuality education program covering gender, sexual rights and reproductive rights. The ministry postponed implementation.",
+          "correct": "Approved an updated national sexuality education program covering gender, sexual rights and reproductive rights, whose rollout the ministry postponed and had not begun by 2026.",
+          "evidenceUrl": "https://www.ipscuba.net/sociedad/biopoliticas-lgbtiq-en-cuba-cambios-que-no-pueden-esperar/",
+          "note": "Two sentences; the brief asks for one. IPS Cuba: 'la Resolución 16 del 2021 (actualizada en el 2022, pero aún sin implementarse en la actualidad)'. Added that string to statusExpect."
+        }
+      ],
+      "note": "Flagged approved status: IPS Cuba (2026) says implementation was postponed and the resolution, updated in 2022, is still not implemented. Approved with isActive false fits. Resolution text on SITEAL (host unreachable here) per recorded checks."
+    },
+    {
+      "id": "cuba-resolucion-47-2022-reglamento-organizativo-del-2022",
+      "verdict": "OK",
+      "current": "Regulates university students' progress from enrollment to graduation and how undergraduate teaching is planned, organized, run and checked.",
+      "note": "SITEAL host unreachable from here; recorded checks stand. UCLV's official channel applies article 241 of Resolución 47/2022 to the 2025-2026 electives."
+    }
+  ]
+}
