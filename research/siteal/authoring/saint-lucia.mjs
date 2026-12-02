@@ -203,6 +203,18 @@ const G = [
     summary: "Sets a framework for identifying support needs and providing inclusive education for learners with disabilities and special educational needs.",
     note: "The 2025 national review describes a 2024 policy, but the government's December 2025 submission to the UN still calls it a draft. The public draft has a blank effective date. Adoption and implementation remain unverified.",
   },
+  {
+    name: "Windward Islands Sector Transformation for Learning Enhancement (Saint Lucia)",
+    nameLocal: "Windward Islands Sector Transformation for Learning Enhancement",
+    acronym: "WISTLE",
+    instrument: { type: "program", reference: "World Bank project P508559, Saint Lucia component" },
+    yearStart: 2025, active: true,
+    types: ["digital-inclusion","teacher-reform","governance"], pops: ["secondary","teachers"],
+    summary: "Trains Saint Lucian teachers to use education technology, equips classrooms with it and connects schools to the education management information system.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", yearExpect: ["Windward Islands Sector Transformation for Learning Enhancement","13-Jun-2025","Enhanced Resilience and Management for Inclusive and Quality Education in Saint Lucia"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", statusExpect: ["Jun 23, 2026","Two PIUs are in place in Saint Lucia"],
+    note: "The listing covers the national component implemented by Saint Lucia's ministry under a regional World Bank project. The 2026 implementation report says its project unit is in place and lists a condensed curriculum, teacher training and the information system as next steps.",
+  },
 ];
 
 await author({

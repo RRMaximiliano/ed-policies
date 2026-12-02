@@ -175,6 +175,18 @@ const G = [
     statusUrl: schoolImprovementProcurement, statusExpect: ["School Improvement Project - Phase 1","Feb 23, 2026","Sandy Bay Secondary School"],
     note: "CDB approved the package in December 2020. Its 2026 procurement notice covers one of the school rebuilds in the same project.",
   },
+  {
+    name: "Windward Islands Sector Transformation for Learning Enhancement (Saint Vincent and the Grenadines)",
+    nameLocal: "Windward Islands Sector Transformation for Learning Enhancement",
+    acronym: "WISTLE",
+    instrument: { type: "program", reference: "World Bank project P508559, Saint Vincent and the Grenadines component" },
+    yearStart: 2025, active: true,
+    types: ["digital-inclusion","teacher-reform","governance"], pops: ["secondary","teachers"],
+    summary: "Trains teachers to use education technology, equips classrooms with it, pilots a smart classroom and connects schools to the education management information system.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", yearExpect: ["Windward Islands Sector Transformation for Learning Enhancement","13-Jun-2025","Technology Integration for Enhanced Education in Saint Vincent and the Grenadines"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", statusExpect: ["Jun 23, 2026","EMIS, a smart classroom pilot, and"],
+    note: "The listing covers the national component implemented by the ministry under a regional World Bank project. The 2026 implementation report says its project unit is in place and lists the information system, a smart classroom pilot and internet connectivity as next steps.",
+  },
 ];
 
 await author({
