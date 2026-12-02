@@ -7,8 +7,7 @@
 // translation's `name`, or the English `name` while there is no current
 // translation (the page still shows the official `nameLocal` under it); elsewhere
 // the official name (`nameLocal`) when there is one, else the English `name`.
-// Study titles, authors, sources, coverage and instrument references stay as
-// written.
+// Study titles, authors, sources and instrument references stay as written.
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -44,6 +43,7 @@ export function localizePolicy(policy, translation) {
   if (!current) return { ...policy, name, untranslated: true };
 
   const record = { ...policy, name, summaryShort: current.summaryShort };
+  if (policy.coverage) record.coverage = current.coverage;
   if (policy.entryType === 'documented') {
     record.summaryLong = current.summaryLong;
     record.objectives = current.objectives;

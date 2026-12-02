@@ -5,11 +5,12 @@
 //   node scripts/check-translations.mjs --stamp [--lang es] --country peru
 //
 // Translations live in src/data/translations/<lang>/<country>.json as
-//   { "<policy id>": { source, name?, summaryShort, summaryLong?, objectives?,
+//   { "<policy id>": { source, name?, summaryShort, coverage?, summaryLong?, objectives?,
 //     mechanisms?, impactSummary?, keyOutcomes?: [{ metric, effect }],
 //     keyFindings?: [string] } }
 // one object per catalog entry of that country. Documented entries carry every
-// review field; listed entries carry summaryShort only. keyFindings follows the
+// review field; listed entries carry summaryShort only. `coverage` is present
+// exactly when the English entry has a coverage line. keyFindings follows the
 // order of the entry's evaluations. `name` is given for countries whose official
 // language is Spanish (the policy's Spanish name in citation form); elsewhere the
 // site shows the official original-language name, so `name` is absent.
@@ -45,6 +46,7 @@ const DOCUMENTED_TEXT = ['summaryLong', 'mechanisms', 'impactSummary'];
 export function englishText(p) {
   const text = { summaryShort: p.summaryShort };
   if (SPANISH_SPEAKING.has(p.country)) text.name = p.name;
+  if (p.coverage) text.coverage = p.coverage;
   if (p.entryType === 'documented') {
     for (const f of DOCUMENTED_TEXT) text[f] = p[f];
     text.objectives = p.objectives ?? [];

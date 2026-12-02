@@ -27,6 +27,12 @@ test('dropped numbers, dashes and stale sources are errors', () => {
   assert.match(errs, /drops number\(s\) 12\.5, 3,000/);
 });
 
+test('a coverage line is translated exactly when the English has one', () => {
+  const withCoverage = { ...caribbean, coverage: '2.7 million families' };
+  assert.match(checkEntry(withCoverage, ok(withCoverage, { summaryShort: 'Sube 12.5% a 3,000.' })).join(), /coverage must be a non-empty string/);
+  assert.deepEqual(checkEntry(withCoverage, ok(withCoverage, { summaryShort: 'Sube 12.5% a 3,000.', coverage: '2.7 millones de familias' })), []);
+});
+
 test('documented translations need every review field with matching array lengths', () => {
   const full = ok(documented, {
     name: 'Ley', summaryShort: 'Sube 12.5% a 3,000.', summaryLong: 'Largo 2019.', mechanisms: 'M.', impactSummary: 'Sube 0.2 DE.',
