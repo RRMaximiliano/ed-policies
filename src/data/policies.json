@@ -48851,7 +48851,7 @@
   },
   {
     "id": "peru-compromisos-de-desempeno-2014",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Performance Commitments",
     "nameLocal": "Compromisos de Desempeño",
     "country": "peru",
@@ -48870,7 +48870,6 @@
       "all"
     ],
     "summaryShort": "Transfers extra funds to regional education offices and local education units that meet targets on school management indicators.",
-    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://www.gob.pe/77883-ministerio-de-educacion-compromisos-por-desempeno-2014-2024",
@@ -48884,9 +48883,46 @@
       }
     ],
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/peru-round2.json"
-    }
+      "date": "2026-12-02",
+      "log": "research/documented/upgrades-i.json"
+    },
+    "summaryLong": "Compromisos de Desempeño is a performance-based funding tool that Peru's Ministry of Education has used since 2014. Each year the ministry sets a list of commitments for the decentralized education offices, the regional education directorates (DRE) and local education units (UGEL), measured by indicators along the delivery of the education service, such as approving enrollment registers on time, paying schools' basic services or tracking students who may drop out. Offices that meet their targets in the first three reporting periods receive extra monetary transfers; missing the targets of the fourth period reduces the next year's incentive. In 2022 the tool had 10 commitments measured by 21 indicators in four periods. A new edition is approved each year; the 2026 edition was set by Resolución Ministerial 057-2026-MINEDU.",
+    "objectives": [
+      "Motivate regional and local education offices to meet targets tied to the provision of education services",
+      "Improve school management processes such as enrollment, basic services and the follow-up of students at risk of leaving school",
+      "Link part of the offices' funding to measured performance"
+    ],
+    "mechanisms": "The ministry approves the commitments, indicators, targets and amounts each year. Regional directorates and local education units report on the indicators in four periods; meeting the targets in the first three periods releases monetary transfers to the office, and failing the fourth period's targets lowers the following year's incentive. The ministry's monitoring and evaluation unit measures compliance from administrative systems such as SIAGIE.",
+    "evidenceQuality": "emerging",
+    "impactSummary": "Because the tool has covered every local education unit since 2014, the ministry's 2022 evaluation randomly assigned three extra indicators to half of the units and compared them with units that did not have to meet them (Carbajal and Campos 2023). Adding an indicator raised the chance of meeting it, by 27.2 percentage points for approved enrollment registers and 17.0 points for secondary students staying enrolled, while gains in the measured value were smaller (3.6 and 0.6 points). The study measures management indicators, not learning, and it tests adding indicators to the scheme rather than the scheme against no scheme; the ministry calls for a second phase to confirm the results.",
+    "keyOutcomes": [
+      {
+        "metric": "Meeting the target on approved enrollment registers",
+        "effect": "+27.2 percentage points; value achieved +3.6 points",
+        "source": "Carbajal and Campos 2023"
+      },
+      {
+        "metric": "Meeting the target on secondary students staying enrolled",
+        "effect": "+17.0 percentage points; value achieved +0.6 points",
+        "source": "Carbajal and Campos 2023"
+      },
+      {
+        "metric": "Meeting any of the three added targets",
+        "effect": "+7.9 percentage points; average value achieved +3.8 points",
+        "source": "Carbajal and Campos 2023"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Martín Carbajal and Antonio Campos",
+        "year": 2023,
+        "title": "Evaluación de impacto de Compromisos de Desempeño: incentivos monetarios para la mejora de la gestión educativa local",
+        "methodology": "rct",
+        "journal": "Ministerio de Educación del Perú, Unidad de Seguimiento y Evaluación",
+        "url": "https://web.archive.org/web/20240328235321/http://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/8853/Evaluaci%C3%B3n%20de%20impacto%20de%20compromisos%20de%20desempe%C3%B1o%20incentivos%20monetarios%20para%20la%20mejora%20de%20la%20gesti%C3%B3n%20educativa%20local.pdf",
+        "keyFinding": "In a 2022 experiment that randomly gave half of Peru's local education units three extra incentive indicators, including an indicator raised the probability of meeting it (27.2 points for approved enrollment registers, 17.0 points for secondary student continuity) with smaller gains in the value achieved (3.6 and 0.6 points)."
+      }
+    ]
   },
   {
     "id": "peru-decreto-legislativo-1375-2018",
