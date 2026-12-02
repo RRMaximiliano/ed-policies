@@ -7,6 +7,8 @@ function label(url) {
   if (host === "parliament.gov.gy" || host.endsWith(".parliament.gov.gy")) return "Parliament of Guyana";
   if (host === "education.gov.gy" || host.endsWith(".education.gov.gy")) return "Ministry of Education";
   if (host === "dpi.gov.gy" || host.endsWith(".dpi.gov.gy")) return "Department of Public Information";
+  if (host === "finance.gov.gy") return "Ministry of Finance";
+  if (host === "web.archive.org" && url.includes("https://education.gov.gy/")) return "Ministry of Education (Internet Archive copy)";
   if (host === "portal.gov.gy" || host.endsWith(".portal.gov.gy")) return "Government of Guyana";
   if (host === "nac.gov.gy" || host.endsWith(".nac.gov.gy")) return "National Accreditation Council";
   if (host === "worldbank.org" || host.endsWith(".worldbank.org")) return "World Bank";
@@ -130,21 +132,21 @@ const G = [
     summary: "Creates the council that coordinates technical and vocational training, develops curricula and supports competency-based qualifications.",
     yearUrl: "https://portal.gov.gy/agencies/council-for-technical-and-vocational-education-and-training",
     yearExpect: ["Technical and Vocational Education and Training Act 2004 (Act No. 11 of 2004)"],
-    note: "The government agency profile identifies the creating act. A current consolidation or dated recent citation is needed to confirm the law’s status.",
+    note: "The government agency profile identifies Act No. 11 of 2004. The legislature’s bill history and the 2025 TVET policy launch confirm the institutions and reforms, but the retrieved texts do not verify the 2004 act’s current operative provisions.",
   },
   {
     name: "National School Feeding Programme",
     nameLocal: "National School Feeding Programme",
-    instrument: { type: "program" },
-    yearStart: 2006,
+    instrument: { type: "program", reference: "Ministry of Education Circular No. 1 of 2010" },
+    yearStart: 2010,
     active: true,
     types: ["school-feeding"],
     pops: ["primary", "early-childhood", "rural"],
     summary: "Provides school meals through several feeding programmes, including in hinterland communities.",
     statusUrl: "https://dpi.gov.gy/govt-expanding-national-school-feeding-programme-min-parag/",
     statusExpect: ["January 18, 2026", "National School Feeding"],
-    urls: ["https://dpi.gov.gy/education-ministrys-school-feeding-programme-pushes-to-achieve-sdgs/"],
-    note: "The ministry dates the hinterland component to 2006 and describes a separate 2005 component. The start date of the national umbrella programme is unverified.",
+    urls: ["https://finance.gov.gy/wp-content/uploads/2021/08/mid_year_2010.pdf"],
+    yearUrl: "https://web.archive.org/web/20250516151931/https://education.gov.gy/web2/index.php/circulars/archive-1/7669-2010-01-28-circular-1-of-2010-national-school-feeding-programme-2010",    yearExpect: ["Circular 1 of 2010 - National School Feeding programme 2010", "Ministry of Education Guyana"],    note: "The archived ministry circular, signed 21 January 2010, says the named national programme begins in February 2010. It treats the earlier hinterland feeding schemes separately. The 2010 Finance Ministry midyear report confirms the national rollout.",
   },
   {
     name: "Improving Teacher Education Project",

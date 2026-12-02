@@ -56,7 +56,7 @@ const G = [
   {
     name: "University Act",
     nameLocal: "Universiteitswet",
-    instrument: { type: "law", reference: "G.B. 1966 No. 78" },
+    instrument: { type: "law", reference: "G.B. 1966 No. 78, amended by S.B. 1982 No. 139" },
     yearStart: 1966,
     active: true,
     types: ["higher-ed-access", "governance"],
@@ -64,7 +64,7 @@ const G = [
     summary: "Provides the statutory basis for the university and its academic functions.",
     yearUrl: "https://www.dna.sr/media/dfolbeeb/26-2009-pres-rep-sur-aanb-initiatiefvoorstellen-wet-accredidatie-hoger-onderwijs-adekus-wet-2026-en-wet-hoger-onderwijs.pdf",
     yearExpect: ["G.B. 1966 no. 78 Universiteitswet"],
-    note: "The 2026 explanatory memorandum identifies the existing law and proposes to repeal it. A current enacted text or independent recent application of its provisions was not verified.",
+    statusUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf",    statusExpect: ["De thans nog geldende Universiteitswet", "zoals gewijzigd bij (S.B. 1982 no. 139)"],    note: "The explanatory memorandum submitted to the National Assembly in October 2026 expressly describes the 1966 act as still in force. Article 40 of the proposal would repeal the act as amended in 1982. The Staatsblad archive search identified no enacted replacement.",
   },
   {
     name: "National Accreditation Body Act",

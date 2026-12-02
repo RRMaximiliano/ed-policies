@@ -7,6 +7,7 @@ function label(url) {
   if (host === "ttparliament.org" || host.endsWith(".ttparliament.org")) return "Parliament of Trinidad and Tobago";
   if (host === "finance.gov.tt" || host.endsWith(".finance.gov.tt")) return "Ministry of Finance";
   if (host === "moe.gov.tt" || host.endsWith(".moe.gov.tt")) return "Ministry of Education";
+  if (host === "web.archive.org" && url.includes("https://www.moe.gov.tt/")) return "Ministry of Education (Internet Archive copy)";
   if (host === "mtest.gov.tt" || host.endsWith(".mtest.gov.tt")) return "Ministry of Tertiary Education and Skills Training";
   if (host === "employtt.gov.tt" || host.endsWith(".employtt.gov.tt")) return "Ministry of Labour (EmployTT)";
   if (host === "iadb.org" || host.endsWith(".iadb.org")) return "Inter-American Development Bank";
@@ -239,7 +240,7 @@ const G = [
     summary: "Sets registration and monitoring procedures for home schooling and assigns support responsibilities to the Ministry of Education.",
     yearUrl: "https://storage.moe.gov.tt/wpdevelopment/2023/09/Education-Policy-2023-2027.pdf",
     yearExpect: ["Home Schooling Policy which was approved by Cabinet in April 2023"],
-    note: "The 2023 sector plan records separate Cabinet approval and includes the policy in Appendix A. A current source confirming the policy remains operative is needed.",
+    statusUrl: "https://web.archive.org/web/20260903205452/https://www.moe.gov.tt/home-schooling-policy-2023-2027/",    statusExpect: ["Home Schooling Policy 2023-2027", "Registration Process", "Online Registration Form"],    note: "The September 2026 Internet Archive capture shows the ministry’s dedicated policy page with registration procedures and access to the application form.",
   },
   {
     name: "Policy for registration of private schools",
