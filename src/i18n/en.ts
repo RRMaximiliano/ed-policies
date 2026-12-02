@@ -1,0 +1,325 @@
+import {
+  AFFECTED_POPULATION_LABELS,
+  COUNTRY_LABELS,
+  EVIDENCE_QUALITY_DESCRIPTIONS,
+  EVIDENCE_QUALITY_LABELS,
+  IMPLEMENTATION_STATUS_LABELS,
+  INSTRUMENT_TYPE_LABELS,
+  POLICY_TYPE_LABELS,
+  STUDY_METHODOLOGY_LABELS,
+  type EvidenceQuality,
+} from '@/types/policy';
+import type { Lang } from './paths';
+
+// Every string a reader sees on the English site. es.ts has the same shape
+// (typed as Dictionary), so a key missing there fails typecheck. Copy rules
+// (CLAUDE.md): sentence case, plain verbs, "and" not "&", no em or en dashes.
+
+const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
+
+export const en = {
+  lang: 'en' as Lang,
+  /** BCP 47 tag for Intl number and date formats. */
+  locale: 'en-US',
+  /** Open Graph locale. */
+  ogLocale: 'en_US',
+
+  site: {
+    name: 'Latin America Education Policy Database',
+    brand: 'Ed Policies',
+    region: 'Latin America and the Caribbean',
+    description:
+      'A catalog of education policies implemented across Latin America and the Caribbean, evaluated or not, with evidence ratings and evaluation studies where research exists.',
+    ogDescription:
+      'Education policies from Latin America and the Caribbean. Search by country, policy type, or evidence rating.',
+    twitterDescription:
+      'Education policies from Latin America and the Caribbean, with evidence ratings where research exists.',
+    datasetDescription:
+      'A catalog of education policies implemented across Latin America and the Caribbean, with evidence ratings and evaluation studies where research exists.',
+    keywords: [
+      'education policy',
+      'Latin America',
+      'policy evaluation',
+      'conditional cash transfers',
+      'school feeding',
+      'education research',
+    ],
+  },
+
+  common: {
+    close: 'Close',
+    loading: 'Loading',
+    allPolicies: 'All policies',
+    source: 'Source',
+    accessed: (date: string) => `Accessed ${date}`,
+    /** "+2" after a shortened list. */
+    more: (n: number) => `+${n}`,
+    policies: (n: number) => plural(n, 'policy', 'policies'),
+    studies: (n: number) => `${n} ${plural(n, 'study', 'studies')}`,
+    /** The end of the year span of an active policy: "2019-Present". */
+    present: 'Present',
+    contributePolicy: 'Contribute a policy',
+  },
+
+  nav: {
+    label: 'Main',
+    browse: 'Browse',
+    about: 'About',
+    contribute: 'Contribute',
+    github: 'GitHub',
+    menu: 'Menu',
+    openMenu: 'Open menu',
+    /** The link to the other language, written in that language. */
+    otherLanguage: 'Español',
+    otherLanguageLabel: 'Ver esta página en español',
+  },
+
+  footer: {
+    description:
+      'A catalog of education policies implemented across Latin America and the Caribbean, with evaluation evidence where research exists.',
+    site: 'Site',
+    browse: 'Browse policies',
+    about: 'About and methodology',
+    contribute: 'Contribute',
+    github: 'GitHub',
+    sourcesTitle: 'Sources',
+    sources: [
+      { label: 'IADB Publications', href: 'https://publications.iadb.org/' },
+      { label: 'J-PAL Evaluations', href: 'https://www.povertyactionlab.org/' },
+      { label: 'World Bank Documents', href: 'https://documents.worldbank.org/' },
+      { label: 'VoxDev Research', href: 'https://voxdev.org/topic/education' },
+    ],
+    license: 'Data CC BY 4.0, code MIT',
+    dataLink: 'Data: policies.json on GitHub',
+    /** How the text in this language was made. Null where nothing was translated. */
+    translation: null as null | { text: string; link: string },
+  },
+
+  labels: {
+    country: COUNTRY_LABELS,
+    policyType: POLICY_TYPE_LABELS,
+    population: AFFECTED_POPULATION_LABELS,
+    status: IMPLEMENTATION_STATUS_LABELS,
+    evidence: EVIDENCE_QUALITY_LABELS,
+    evidenceDescription: EVIDENCE_QUALITY_DESCRIPTIONS,
+    /** "High evidence", but "No evaluation found" and "Not reviewed" stand alone. */
+    evidencePhrase: {
+      high: 'High evidence',
+      moderate: 'Moderate evidence',
+      emerging: 'Emerging evidence',
+      low: 'Low evidence',
+      none: EVIDENCE_QUALITY_LABELS.none,
+      'not-reviewed': EVIDENCE_QUALITY_LABELS['not-reviewed'],
+    } as Record<EvidenceQuality, string>,
+    instrument: INSTRUMENT_TYPE_LABELS,
+    method: STUDY_METHODOLOGY_LABELS,
+  },
+
+  hero: {
+    title: 'Education policies of Latin America and the Caribbean',
+    lede: (policies: string, countries: number) =>
+      `A catalog of ${policies} education policies from ${countries} countries, evaluated or not. Where research exists, a policy has an evidence rating and a list of evaluation studies.`,
+    policies: 'Policies',
+    countries: 'Countries',
+    active: 'Active',
+    withStudies: 'With studies',
+    updated: (date: string) => `Updated ${date}.`,
+    howChecked: 'How entries are checked',
+  },
+
+  sample: {
+    label: 'A policy with evaluation studies, picked at random',
+    intro: (n: string) => `One of ${n} policies with evaluation studies, picked at random.`,
+    another: 'Show another',
+  },
+
+  browser: {
+    heading: 'Policies',
+    showing: 'Showing',
+    of: 'of',
+    shown: 'shown',
+    showMore: (n: number) => `Show ${n} more`,
+    quickView: (name: string) => `Quick view of ${name}`,
+    noResults: 'No matching policies',
+    noResultsHint: 'Remove a filter or clear them all.',
+    clearFilters: 'Clear all filters',
+    byTopic: 'Browse by topic',
+    byCountry: 'Browse by country',
+  },
+
+  filters: {
+    label: 'Filters',
+    title: 'Filters',
+    sheetTitle: 'Filter policies',
+    country: 'Country',
+    policyType: 'Policy type',
+    evidence: 'Evidence',
+    addFilter: (label: string) => `Add ${label.toLowerCase()} filter`,
+    activeOnly: 'Active only',
+    more: 'More filters',
+    filteredBy: 'Filtered by',
+    removeFilter: (label: string) => `Remove ${label} filter`,
+    clearAll: 'Clear all',
+    status: 'Status',
+    evidenceQuality: 'Evidence quality',
+    instrument: 'Instrument',
+    population: 'Target population',
+  },
+
+  search: {
+    label: 'Search policies',
+    placeholder: 'Search by name, country, or acronym',
+    clear: 'Clear search',
+    shortcut: 'Ctrl K',
+  },
+
+  sort: {
+    label: 'Sort',
+    options: {
+      'relevance:desc': 'Relevance',
+      'evidence:desc': 'Evidence strongest first',
+      'evidence:asc': 'Evidence weakest first',
+      'studies:desc': 'Most studies',
+      'studies:asc': 'Fewest studies',
+      'year:desc': 'Newest start year',
+      'year:asc': 'Oldest start year',
+      'country:asc': 'Country A-Z',
+      'name:asc': 'Policy A-Z',
+    },
+  },
+
+  views: {
+    label: 'Result view',
+    table: 'Table',
+    cards: 'Cards',
+    timeline: 'Timeline',
+  },
+
+  table: {
+    compare: 'Compare',
+    policy: 'Policy',
+    country: 'Country',
+    years: 'Years',
+    evidence: 'Evidence',
+    studies: 'Studies',
+    type: 'Type',
+    target: 'Target',
+    openDetails: (name: string) => `Open details for ${name}`,
+    addToCompare: (name: string) => `Add ${name} to comparison`,
+    removeFromCompare: (name: string) => `Remove ${name} from comparison`,
+  },
+
+  timeline: {
+    decade: (decade: number) => `${decade}s`,
+  },
+
+  tray: {
+    label: 'Comparison',
+    count: (n: number, limit: number) => `Compare ${n}/${limit}`,
+    clear: 'Clear',
+    open: 'Open comparison',
+    needOneMore: 'Select one more policy',
+  },
+
+  dialog: {
+    openPage: 'Open the policy page',
+    failed: 'The record did not load. Open the policy page instead.',
+    loading: 'Loading the record',
+  },
+
+  palette: {
+    title: 'Search policies',
+    description: 'Find a policy by name, country, or acronym',
+    placeholder: 'Search policies by name, country, or acronym',
+    empty: 'No matching policies',
+    search: 'Search',
+    searchFor: (q: string) => `Search for "${q}" in all policies`,
+    matching: 'Matching policies',
+    policies: 'Policies',
+    actions: 'Actions',
+    clearFilters: 'Clear all filters',
+    about: 'About and methodology',
+  },
+
+  map: {
+    label: 'Policies per country. Select a country to filter the list; arrow keys move between countries.',
+    caption: 'Policies per country',
+    count: (country: string, n: number) => `${country}, ${n} ${plural(n, 'policy', 'policies')}`,
+  },
+
+  record: {
+    active: 'Active',
+    categories: 'Categories',
+    populations: 'Target populations',
+    sources: 'Sources',
+    checked: { before: (date: string) => `Checked against its sources on ${date} (`, link: 'check log', after: ').' },
+    summary: 'Summary',
+    searched: {
+      before: (date: string, searches: number) =>
+        `Searched for evaluation studies on ${date} and found none (${searches} searches, `,
+      link: 'search log',
+      after: ').',
+    },
+    relatedEvidence: { before: 'Evaluation evidence for this policy is on ', after: '.' },
+    addStudy: { before: 'Know of an evaluation study of this policy? ', link: 'Add it to the catalog', after: '.' },
+    objectives: 'Objectives',
+    mechanisms: 'Mechanisms',
+    evidence: 'Evidence and impact',
+    studies: 'Evaluation studies',
+    viewSource: 'View source',
+    noStudies: 'No evaluation studies yet.',
+    noStudiesBody:
+      'We found no evaluation study that estimates its effect. The catalog lists it because it happened, which also makes it a candidate for future research.',
+    references: 'Key references',
+    /** Shown on an entry whose text is not in this language yet. Null in English. */
+    untranslated: null as string | null,
+  },
+
+  comparePage: {
+    metaTitle: 'Compare policies',
+    metaDescription:
+      'Compare education policies from Latin America side by side: context, target populations, evidence rating, outcomes, and evaluation studies.',
+    back: 'Back to browser',
+    title: 'Policy comparison',
+    lede: (n: number) =>
+      n > 0
+        ? `Comparing ${n} ${plural(n, 'policy', 'policies')} by implementation context, target population, evidence strength, outcomes, and sources.`
+        : 'Compare policies by implementation context, target population, evidence strength, outcomes, and sources.',
+    loading: 'Loading the policies',
+    missing: (n: number) => `${n} of the requested policies did not load.`,
+    addOne: 'Add at least one more policy from the browser to compare.',
+    empty: 'No policies selected',
+    emptyBody:
+      'In the browser, check two to four policies, then open the comparison from the tray at the bottom of the page.',
+    browse: 'Browse policies',
+    field: 'Field',
+    rows: {
+      country: 'Country',
+      years: 'Years',
+      instrument: 'Instrument',
+      policyType: 'Policy type',
+      population: 'Target population',
+      summary: 'Summary',
+      evidence: 'Evidence rating',
+      outcomes: 'Key outcomes',
+      mechanism: 'Mechanism',
+      coverage: 'Coverage',
+      studies: 'Evaluation studies',
+      references: 'Key references',
+      sources: 'Sources',
+    },
+    impact: 'Impact',
+    notReviewed: 'Not reviewed',
+    notSpecified: 'Not specified',
+    noStudies: 'No evaluation studies yet',
+    noReferences: 'No key references listed',
+  },
+
+  meta: {
+    /** "<page> | <site name>" */
+    title: (page: string, site: string) => `${page} | ${site}`,
+    policyTitle: (name: string, place: string) => `${name} (${place})`,
+  },
+};
+
+export type Dictionary = typeof en;
