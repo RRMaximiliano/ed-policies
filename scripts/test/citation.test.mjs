@@ -24,6 +24,7 @@ test('CITATION.cff, .zenodo.json and src/lib/site.ts agree on the citation', asy
   // CITATION.cff takes the SPDX id (CC-BY-4.0), Zenodo its lowercase form (cc-by-4.0).
   assert.equal(cffField(cff, 'license').toLowerCase(), zenodo.license.toLowerCase());
   assert.equal(cffField(cff, 'repository-code'), siteConst(site, 'REPO_URL'));
+  assert.equal(cffField(cff, 'doi'), siteConst(site, 'CITATION_DOI'));
   assert.deepEqual(zenodo.creators.map((c) => c.name), [`${family}, ${given}`]);
   assert.equal(siteConst(site, 'CITATION_AUTHOR'), `${family}, ${given}`);
   assert.doesNotMatch(cff + JSON.stringify(zenodo), /@/, 'no email address');
