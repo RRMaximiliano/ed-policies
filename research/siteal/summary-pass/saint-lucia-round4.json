@@ -1,0 +1,84 @@
+{
+  "commit": "1aca21e6",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-01",
+  "results": [
+    {
+      "id": "saint-lucia-accreditation-act-2017",
+      "verdict": "OVERSTATES",
+      "current": "Establishes the National Accreditation Council and sets rules for registering tertiary institutions and accrediting tertiary programmes and awards.",
+      "proposedSummary": "Establishes the National Accreditation Council to oversee accreditation and quality assurance for tertiary institutions, programmes and awards.",
+      "evidenceUrl": "https://pmd.govt.lc/statutory-body/national-accreditation-council/",
+      "evidenceQuote": "The National Accreditation Council established as a corporate body under the Accreditation Act, Chapter 18.11, is responsible for matters related to accreditation and quality assurance.",
+      "note": "The Act text is not online (the NPC register lists it for sale); no source read shows a duty to register institutions, so the summary is limited to what the council profile states."
+    },
+    {
+      "id": "saint-lucia-education-act-1999",
+      "verdict": "OK",
+      "current": "Sets rules for compulsory attendance, public and private schools, special education, early childhood services and technical and vocational education.",
+      "note": "Consolidated text as at 31 December 2022 has Parts on compulsory attendance, early childhood services, special education and TVET."
+    },
+    {
+      "id": "saint-lucia-education-sector-development-plan-2015-2020-2015",
+      "verdict": "OK",
+      "current": "Set priorities for learning achievement, access, educational quality and infrastructure from early childhood to tertiary education."
+    },
+    {
+      "id": "saint-lucia-education-suspension-and-abolition-of-corporal-2019",
+      "verdict": "OK",
+      "current": "Suspends corporal punishment in public and assisted schools for one year and abolishes it in those schools from May 2020.",
+      "note": "Paragraph 2(b): abolished from 1 May 2020."
+    },
+    {
+      "id": "saint-lucia-ict-in-education-policy-and-strategy-for-saint-2019",
+      "verdict": "OK",
+      "current": "Set priorities for school connectivity, digital learning resources, teacher training and the use of technology in education management."
+    },
+    {
+      "id": "saint-lucia-oecs-skills-and-innovation-project-2024",
+      "verdict": "OK",
+      "current": "Supports Saint Lucian postsecondary institutions in teaching technical and transferable skills and funds joint innovation projects with employers."
+    },
+    {
+      "id": "saint-lucia-saint-lucia-human-capital-resilience-project-2020",
+      "verdict": "OK",
+      "current": "Supported vocational skills and certification through training standards, teacher development and closer alignment between programmes and labour market needs."
+    },
+    {
+      "id": "saint-lucia-st-lucia-education-quality-improvement-project-2016",
+      "verdict": "OK",
+      "current": "Supports changes to education services so schools can meet a wider range of learning needs.",
+      "note": "Summary follows the CDB overview (\"responsive to the needs of diverse learners\"). Status rests only on the CDB card."
+    },
+    {
+      "id": "saint-lucia-st-lucia-oecs-education-development-project-2002",
+      "verdict": "OK",
+      "current": "Expanded access to secondary education, supported teaching and learning, and strengthened the Ministry of Education's planning and management."
+    },
+    {
+      "id": "saint-lucia-st-lucia-school-feeding-programme-1983",
+      "verdict": "UNDERSTATES",
+      "current": "Provides meals to pupils in public primary schools, with priority for children in need.",
+      "proposedSummary": "Provides meals five days a week to primary and some secondary students, targeted at children from households facing financial difficulty.",
+      "evidenceUrl": "https://gcnf.org/wp-content/uploads/2024/07/Saint-Lucia_2024_Report_R2.pdf",
+      "evidenceQuote": "Secondary School 799 ... Targeted towards children in households that were facing financial difficulties",
+      "recordProblems": [
+        {
+          "field": "affectedPopulations",
+          "current": [
+            "primary",
+            "low-income"
+          ],
+          "correct": [
+            "primary",
+            "secondary",
+            "low-income"
+          ],
+          "evidenceUrl": "https://gcnf.org/wp-content/uploads/2024/07/Saint-Lucia_2024_Report_R2.pdf",
+          "note": "The 2024 survey counts 7,358 primary and 799 secondary or vocational students fed. Applied in the authoring table."
+        }
+      ],
+      "note": "The summary limited the programme to public primary schools; the survey shows secondary coverage and household targeting."
+    }
+  ]
+}
