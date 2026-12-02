@@ -65,8 +65,11 @@
   "https://digitallibrary.un.org/nanna/record/4093738/files/E_C.12_PRY_5-ES.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-02",
     "checks": {
+      "Decreto N.° 6162/2011": true,
+      "Esta ley se encuentra reglamentada": true,
+      "el MEC transfiere recursos a las instituciones educativas de gestión oficial": true,
       "por Ley 4088/2010 se declara gratuita y obligatoria la educación inicial y media": true
     }
   },
@@ -151,6 +154,16 @@
       "28 de enero de 2022": true
     }
   },
+  "https://informacionpublica.paraguay.gov.py/public/2025/1740418989_1_89.7691963-2024-RAMIREZ.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "correspondiente al año lectiao 2025": true,
+      "1725/2001": true,
+      "Que establece el Estatuto del Educador": true
+    }
+  },
   "https://informacionpublica.paraguay.gov.py/public/2025/1741090231_1_89.867MEMODGAFN3392.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -214,6 +227,15 @@
       "Mayo de 2009": false
     },
     "error": "curl: (6) Could not resolve host: observatorio.org.py"
+  },
+  "https://ojs.mec.gov.py/index.php/rpe/article/download/104/194/708?inline=1": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "En el año 2009": true,
+      "MEC elaboró un Plan Estratégico en base al Plan Nacional de Educación 2024": true
+    }
   },
   "https://search.worldbank.org/api/v2/projects?id=P007923&format=json&fl=id,project_name,boardapprovaldate,closingdate,status": {
     "status": 200,
@@ -737,6 +759,15 @@
     "checks": {
       "PR-L1097/2016": false,
       "extended school day": false
+    }
+  },
+  "https://www.incoop.gov.py/?p=13312": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "1 de agosto de 2024": true,
+      "presentación de avances para la implementación de la Ley 6.999/22": true
     }
   },
   "https://www.ip.gov.py/ip/2021/09/14/becal-6-anos-generando-capital-humano-avanzado-para-el-paraguay/": {
