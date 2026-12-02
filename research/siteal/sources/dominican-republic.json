@@ -593,6 +593,15 @@
       "En 2002 el Ministerio de Trabajo de Republica Dominicana puso": false
     }
   },
+  "https://siteal.iiep.unesco.org/bdnp/3965/resolucion-1322013-establece-gratuidad-educacion-media-personas-jovenes-adultas-prepara": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Resolución 132/2013": true,
+      "Establece la gratuidad": true
+    }
+  },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/1.-politica-de-formacion-docente-integral-de-calidad-y-equidad.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -773,6 +782,16 @@
     },
     "error": "curl: (28) SSL connection timeout"
   },
+  "https://www.minerd.gob.do/transparencia/media/oficina-de-libre-acceso-a-la-informacion-publica-oai/indice-de-documentos/JGh-indice-de-documentos-disponibles-a-diciembre-2021pdf.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "132-2013": false,
+      "Establece la gratuidad": false
+    },
+    "error": "curl: (28) SSL connection timeout"
+  },
   "https://www.minerd.gob.do/transparencia/media/plan-estrategico-institucional-pei/memorias-institucionales/1AO-memoria-institucional-minerd-2024-v20pdf.pdf": {
     "status": 0,
     "contentType": null,
@@ -826,6 +845,16 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "en conformidad con la Ordenanza 04/2018": true
+    }
+  },
+  "https://www.ministeriodeeducacion.gob.do/servicios/padres-y-alumnos/prepara-educacion-secundaria-de-personas-jovenes-y-adultas": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-02",
+    "checks": {
+      "Prepara": true,
+      "Costo del servicio": true,
+      "Gratis.": true
     }
   },
   "https://www.oecd.org/content/dam/oecd/es/publications/reports/2022/12/multi-dimensional-review-of-the-dominican-republic_eef3788b/8044a9c9-es.pdf": {
