@@ -1,9 +1,10 @@
 'use client';
 
 import { useMemo } from 'react';
-import { COUNTRY_LABELS, PolicyIndexEntry } from '@/types/policy';
+import { PolicyIndexEntry } from '@/types/policy';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { formatPlace } from '@/lib/format';
+import { useT } from '@/i18n/context';
 
 // Chronological view grouped by decade. Reads as a history of reform waves:
 // CCTs clustering in the early 2000s, digital programs around 2010, and so on.
@@ -14,9 +15,10 @@ export function PolicyTimelineView({
   policies: PolicyIndexEntry[];
   onPolicyClick: (policy: PolicyIndexEntry) => void;
 }) {
+  const t = useT();
   const decades = useMemo(() => {
     const sorted = [...policies].sort(
-      (a, b) => a.yearStart - b.yearStart || a.name.localeCompare(b.name)
+      (a, b) => a.yearStart - b.yearStart || a.name.localeCompare(b.name, t.lang)
     );
     const groups = new Map<number, PolicyIndexEntry[]>();
     for (const policy of sorted) {
@@ -26,7 +28,7 @@ export function PolicyTimelineView({
       groups.set(decade, bucket);
     }
     return [...groups.entries()];
-  }, [policies]);
+  }, [policies, t.lang]);
 
   return (
     <div>
@@ -37,9 +39,9 @@ export function PolicyTimelineView({
         >
           <div className="mb-4 md:mb-0">
             <div className="md:sticky md:top-20">
-              <h3 className="text-[1.75rem] text-foreground">{decade}s</h3>
+              <h3 className="text-[1.75rem] text-foreground">{t.timeline.decade(decade)}</h3>
               <p className="meta mt-1 text-muted-foreground">
-                {group.length} {group.length === 1 ? 'policy' : 'policies'}
+                {group.length} {t.common.policies(group.length)}
               </p>
             </div>
           </div>
@@ -50,7 +52,7 @@ export function PolicyTimelineView({
                   type="button"
                   onClick={() => onPolicyClick(policy)}
                   className="group grid w-full grid-cols-[3.5rem_1fr] items-baseline gap-x-4 py-3 text-left"
-                  aria-label={`Quick view of ${policy.name}`}
+                  aria-label={t.browser.quickView(policy.name)}
                 >
                   <span className="meta text-muted-foreground">{policy.yearStart}</span>
                   <span className="min-w-0">
@@ -58,9 +60,9 @@ export function PolicyTimelineView({
                       {policy.name}
                     </span>
                     <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">
-                      <span>{formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}</span>
+                      <span>{formatPlace(t.labels.country[policy.country], policy.jurisdiction)}</span>
                       <span aria-hidden>·</span>
-                      <EvidenceMeter quality={policy.evidenceQuality} />
+                      <EvidenceMeter quality={policy.evidenceQuality} t={t} />
                     </span>
                   </span>
                 </button>

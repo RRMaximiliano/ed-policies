@@ -1,17 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import {
-  AFFECTED_POPULATION_LABELS,
-  COUNTRY_LABELS,
-  POLICY_TYPE_LABELS,
-  PolicyIndexEntry,
-  PolicySortKey,
-  PolicySortState,
-} from '@/types/policy';
+import { PolicyIndexEntry, PolicySortKey, PolicySortState } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { formatPlace, formatYears, studyCountLabel } from '@/lib/format';
+import { formatPlace, formatYears } from '@/lib/format';
+import { localizeHref } from '@/i18n/paths';
+import { useT } from '@/i18n/context';
+import type { Dictionary } from '@/i18n/en';
 import { ArrowDown, ArrowUp, ArrowUpDown } from 'lucide-react';
 
 interface PolicyResultsTableProps {
@@ -26,14 +22,14 @@ interface PolicyResultsTableProps {
 
 const sortableColumns: Array<{
   key: PolicySortKey;
-  label: string;
+  label: keyof Dictionary['table'];
   className?: string;
 }> = [
-  { key: 'name', label: 'Policy', className: 'min-w-[16rem]' },
-  { key: 'country', label: 'Country' },
-  { key: 'year', label: 'Years' },
-  { key: 'evidence', label: 'Evidence' },
-  { key: 'studies', label: 'Studies' },
+  { key: 'name', label: 'policy', className: 'min-w-[16rem]' },
+  { key: 'country', label: 'country' },
+  { key: 'year', label: 'years' },
+  { key: 'evidence', label: 'evidence' },
+  { key: 'studies', label: 'studies' },
 ];
 
 export function PolicyResultsTable({
@@ -45,13 +41,17 @@ export function PolicyResultsTable({
   compareLimit = 4,
   onToggleCompare,
 }: PolicyResultsTableProps) {
+  const t = useT();
+  const typeList = (policy: PolicyIndexEntry) =>
+    formatList(policy.policyTypes.map((type) => t.labels.policyType[type]), t);
+
   return (
     <>
       <table className="hidden w-full border-collapse text-left lg:table">
         <thead className="meta text-2xs text-muted-foreground">
           <tr className="border-b border-border">
             <th className="w-10 py-3 pr-3 font-normal">
-              <span className="sr-only">Compare</span>
+              <span className="sr-only">{t.table.compare}</span>
             </th>
             {sortableColumns.map((column) => (
               <th
@@ -66,15 +66,15 @@ export function PolicyResultsTable({
                 className={`px-3 py-3 font-normal ${column.className || ''}`}
               >
                 <SortHeader
-                  label={column.label}
+                  label={t.table[column.label] as string}
                   sortKey={column.key}
                   sort={sort}
                   onSortChange={onSortChange}
                 />
               </th>
             ))}
-            <th className="min-w-[10rem] px-3 py-3 font-normal">Type</th>
-            <th className="hidden min-w-[10rem] py-3 pl-3 font-normal xl:table-cell">Target</th>
+            <th className="min-w-[10rem] px-3 py-3 font-normal">{t.table.type}</th>
+            <th className="hidden min-w-[10rem] py-3 pl-3 font-normal xl:table-cell">{t.table.target}</th>
           </tr>
         </thead>
         <tbody>
@@ -97,7 +97,7 @@ export function PolicyResultsTable({
                 className={`group cursor-pointer border-b border-border align-baseline transition-colors duration-150 ease-out ${
                   isSelected ? 'bg-accent/[0.06]' : 'hover:bg-foreground/[0.035]'
                 }`}
-                aria-label={`Open details for ${policy.name}`}
+                aria-label={t.table.openDetails(policy.name)}
               >
                 <td className="py-4 pr-3">
                   <CompareControl
@@ -109,7 +109,7 @@ export function PolicyResultsTable({
                 </td>
                 <td className="px-3 py-4">
                   <Link
-                    href={`/policies/${policy.id}`}
+                    href={localizeHref(t.lang, `/policies/${policy.id}`)}
                     onClick={(event) => event.stopPropagation()}
                     className="font-display text-[1.25rem] leading-snug text-foreground transition-colors duration-150 ease-out [overflow-wrap:anywhere] group-hover:text-accent"
                   >
@@ -122,26 +122,23 @@ export function PolicyResultsTable({
                   )}
                 </td>
                 <td className="meta px-3 py-4 text-foreground">
-                  {COUNTRY_LABELS[policy.country]}
+                  {t.labels.country[policy.country]}
                   {policy.jurisdiction && (
                     <span className="block text-muted-foreground">{policy.jurisdiction}</span>
                   )}
                 </td>
                 <td className="meta whitespace-nowrap px-3 py-4 text-muted-foreground">
-                  {formatYears(policy)}
+                  {formatYears(policy, t)}
                 </td>
                 <td className="px-3 py-4">
-                  <EvidenceMeter quality={policy.evidenceQuality} />
+                  <EvidenceMeter quality={policy.evidenceQuality} t={t} />
                 </td>
                 <td className="meta px-3 py-4 text-foreground">{policy.studyCount ?? '-'}</td>
-                <td className="px-3 py-4 text-sm text-muted-foreground">
-                  {formatList(policy.policyTypes.map((type) => POLICY_TYPE_LABELS[type]))}
-                </td>
+                <td className="px-3 py-4 text-sm text-muted-foreground">{typeList(policy)}</td>
                 <td className="hidden py-4 pl-3 text-sm text-muted-foreground xl:table-cell">
                   {formatList(
-                    policy.affectedPopulations.map(
-                      (population) => AFFECTED_POPULATION_LABELS[population]
-                    )
+                    policy.affectedPopulations.map((population) => t.labels.population[population]),
+                    t
                   )}
                 </td>
               </tr>
@@ -178,22 +175,20 @@ export function PolicyResultsTable({
                 )}
                 <span className="meta mt-2 flex flex-wrap gap-x-2 gap-y-1 text-muted-foreground">
                   <span className="text-foreground">
-                    {formatPlace(COUNTRY_LABELS[policy.country], policy.jurisdiction)}
+                    {formatPlace(t.labels.country[policy.country], policy.jurisdiction)}
                   </span>
                   <span aria-hidden>·</span>
-                  <span>{formatYears(policy)}</span>
+                  <span>{formatYears(policy, t)}</span>
                   <span aria-hidden>·</span>
-                  <EvidenceMeter quality={policy.evidenceQuality} />
+                  <EvidenceMeter quality={policy.evidenceQuality} t={t} />
                   {studies !== null && (
                     <>
                       <span aria-hidden>·</span>
-                      <span>{studyCountLabel(studies)}</span>
+                      <span>{t.common.studies(studies)}</span>
                     </>
                   )}
                 </span>
-                <span className="mt-2 block text-sm text-muted-foreground">
-                  {formatList(policy.policyTypes.map((type) => POLICY_TYPE_LABELS[type]))}
-                </span>
+                <span className="mt-2 block text-sm text-muted-foreground">{typeList(policy)}</span>
               </button>
               <div className="pt-1.5">
                 <CompareControl
@@ -258,6 +253,7 @@ function CompareControl({
   disabled: boolean;
   onToggleCompare: (policy: PolicyIndexEntry) => void;
 }) {
+  const t = useT();
   // Quiet until the row is hovered, focused, or checked.
   return (
     <input
@@ -269,15 +265,15 @@ function CompareControl({
       className={`h-4 w-4 cursor-pointer accent-accent transition-opacity duration-150 ease-out disabled:cursor-not-allowed ${
         checked ? '' : 'opacity-80 group-hover:opacity-100 focus-visible:opacity-100 disabled:opacity-30'
       }`}
-      aria-label={`${checked ? 'Remove' : 'Add'} ${policy.name} ${checked ? 'from' : 'to'} comparison`}
+      aria-label={checked ? t.table.removeFromCompare(policy.name) : t.table.addToCompare(policy.name)}
     />
   );
 }
 
-function formatList(values: string[], max = 2) {
+function formatList(values: string[], t: Dictionary, max = 2) {
   if (values.length <= max) {
     return values.join(', ');
   }
 
-  return `${values.slice(0, max).join(', ')} +${values.length - max}`;
+  return `${values.slice(0, max).join(', ')} ${t.common.more(values.length - max)}`;
 }

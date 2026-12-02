@@ -342,6 +342,14 @@ export interface ListedPolicy extends PolicyBase {
 export type Policy = DocumentedPolicy | ListedPolicy;
 
 /**
+ * An entry as a page in one language shows it. On a Spanish page the text
+ * fields come from the entry's translation when it is current
+ * (scripts/lib/localize.mjs); otherwise they stay English and `untranslated`
+ * is true, so the page can say so. Never set on English pages.
+ */
+export type PolicyView = Policy & { untranslated?: boolean };
+
+/**
  * The fields the home page browser needs, built from policies.json by
  * scripts/build-policy-index.mjs (keep its INDEX_FIELDS in step). studyCount is
  * null for a listed policy, as studyCount() in src/lib/format.ts.

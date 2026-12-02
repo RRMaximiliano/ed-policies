@@ -17,6 +17,11 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   trailingSlash: false,
+  // English and Spanish are two root layouts (app/(en), app/(es)), so the 404
+  // page has no layout above it; app/global-not-found.tsx renders its own shell.
+  experimental: {
+    globalNotFound: true,
+  },
 };
 
 export default nextConfig;
