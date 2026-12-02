@@ -308,7 +308,7 @@ const G = [
     summary: "Creates a National Training Authority and sets rules for registering and accrediting providers, certifying trainers and financing vocational training.",
     yearUrl: "https://agm.gov.bz/uploads/laws/6aac65ffae076_Act_No._17_of_2026_Technical_and_Vocational_Education_and_Training_Act__2006.pdf",
     yearExpect: ["TECHNICAL AND VOCATIONAL EDUCATION AND TRAINING ACT, 2026", "16th September, 2026"],
-    note: "Assented to and gazetted in September 2026. Section 1(2) requires a separate commencement order. No such order was found in the Attorney General’s statutory instrument index.",
+    note: "The National Assembly records Act No. 17 of 2026 and the signed act requires a separate commencement order. Searches of the National Assembly, Attorney General and National Training Authority materials did not identify that order or an official commencement date.",
   },
 ];
 
