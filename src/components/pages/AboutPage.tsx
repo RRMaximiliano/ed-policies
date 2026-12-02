@@ -8,11 +8,11 @@ import { allPolicies } from '@/data/catalog';
 import {
   BASE_PATH,
   CITATION_AUTHOR,
+  CITATION_DOI,
   CITATION_VERSION,
   CITATION_YEAR,
   REPO_URL,
   SITE_NAME,
-  SITE_URL,
 } from '@/lib/site';
 import { formatCount } from '@/lib/format';
 import { getDictionary } from '@/i18n/dictionaries';
@@ -191,8 +191,15 @@ export function AboutPage({ lang }: { lang: Lang }) {
             {a.citeTitle}
           </h3>
           <p className="mt-2 text-foreground">
-            {CITATION_AUTHOR}. {CITATION_YEAR}. <em>{SITE_NAME}</em>. {a.version} {CITATION_VERSION}.{' '}
-            {SITE_URL}
+            {CITATION_AUTHOR}. {CITATION_YEAR}. <em>{SITE_NAME}</em>. {a.version} {CITATION_VERSION}. Zenodo.{' '}
+            <a
+              href={`https://doi.org/${CITATION_DOI}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent underline-offset-4 hover:underline"
+            >
+              https://doi.org/{CITATION_DOI}
+            </a>
           </p>
           <p className="mt-4">
             {a.citeOne.before}

@@ -15,3 +15,5 @@ export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const CITATION_AUTHOR = 'Rodriguez Ramirez, Rony Rodrigo Maximiliano';
 export const CITATION_VERSION = '2026.12';
 export const CITATION_YEAR = 2026;
+// Zenodo concept DOI: resolves to the newest version of the record.
+export const CITATION_DOI = '10.5281/zenodo.24763617';

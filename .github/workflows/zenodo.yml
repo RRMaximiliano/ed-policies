@@ -1,0 +1,31 @@
+name: Zenodo release
+
+# Adds each published GitHub release to the Zenodo record as a new version, which
+# mints a DOI for it (scripts/zenodo-release.sh). Needs the ZENODO_TOKEN secret.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to archive (for example v2027.01)
+        required: true
+      dry_run:
+        description: Do everything except publish, then delete the draft
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the release to Zenodo
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+        run: scripts/zenodo-release.sh "$TAG" $DRY_RUN
