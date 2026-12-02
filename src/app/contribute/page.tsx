@@ -137,10 +137,12 @@ export default function ContributePage() {
             <FieldValueGroup
               title="Countries"
               values={[
-                'argentina', 'bahamas', 'barbados', 'belize', 'bolivia', 'brazil', 'chile',
-                'colombia', 'costa-rica', 'cuba', 'dominican-republic', 'ecuador',
-                'el-salvador', 'guatemala', 'guyana', 'haiti', 'honduras', 'jamaica', 'mexico',
-                'nicaragua', 'panama', 'paraguay', 'peru', 'suriname', 'trinidad-and-tobago',
+                'antigua-and-barbuda', 'argentina', 'bahamas', 'barbados', 'belize',
+                'bolivia', 'brazil', 'chile', 'colombia', 'costa-rica', 'cuba', 'dominica',
+                'dominican-republic', 'ecuador', 'el-salvador', 'grenada', 'guatemala',
+                'guyana', 'haiti', 'honduras', 'jamaica', 'mexico', 'nicaragua', 'panama',
+                'paraguay', 'peru', 'saint-kitts-and-nevis', 'saint-lucia',
+                'saint-vincent-and-the-grenadines', 'suriname', 'trinidad-and-tobago',
                 'uruguay', 'venezuela',
               ]}
             />

@@ -26,7 +26,7 @@ Every policy has its own citable page (`/policies/<id>`). Every country has a pa
 | Category | Count |
 |----------|-------|
 | Policies | 1,127 (234 documented, 893 listed) |
-| Countries | 27 |
+| Countries | 33 (27 with policies) |
 | Policy types | 19 |
 | With evaluation studies | 221 |
 

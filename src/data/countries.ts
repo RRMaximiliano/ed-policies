@@ -5,6 +5,7 @@ export interface CountryMeta {
 }
 
 export const COUNTRY_META: Record<Country, CountryMeta> = {
+  'antigua-and-barbuda': { flag: '🇦🇬' },
   argentina: { flag: '🇦🇷' },
   bahamas: { flag: '🇧🇸' },
   barbados: { flag: '🇧🇧' },
@@ -15,9 +16,11 @@ export const COUNTRY_META: Record<Country, CountryMeta> = {
   colombia: { flag: '🇨🇴' },
   'costa-rica': { flag: '🇨🇷' },
   cuba: { flag: '🇨🇺' },
+  dominica: { flag: '🇩🇲' },
   'dominican-republic': { flag: '🇩🇴' },
   ecuador: { flag: '🇪🇨' },
   'el-salvador': { flag: '🇸🇻' },
+  grenada: { flag: '🇬🇩' },
   guatemala: { flag: '🇬🇹' },
   guyana: { flag: '🇬🇾' },
   haiti: { flag: '🇭🇹' },
@@ -28,6 +31,9 @@ export const COUNTRY_META: Record<Country, CountryMeta> = {
   panama: { flag: '🇵🇦' },
   paraguay: { flag: '🇵🇾' },
   peru: { flag: '🇵🇪' },
+  'saint-kitts-and-nevis': { flag: '🇰🇳' },
+  'saint-lucia': { flag: '🇱🇨' },
+  'saint-vincent-and-the-grenadines': { flag: '🇻🇨' },
   suriname: { flag: '🇸🇷' },
   'trinidad-and-tobago': { flag: '🇹🇹' },
   uruguay: { flag: '🇺🇾' },
