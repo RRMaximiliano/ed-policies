@@ -260,6 +260,8 @@ export const es: Dictionary = {
     placeholder: 'Buscar por nombre, país o sigla',
     clear: 'Borrar la búsqueda',
     shortcut: 'Ctrl K',
+    examplesLabel: 'Pruebe:',
+    examples: ['alimentación escolar', 'carrera docente', 'transferencias condicionadas', 'Jamaica'],
   },
 
   sort: {

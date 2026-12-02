@@ -151,6 +151,8 @@ export function FilterToolbar({
         </Sheet>
       </div>
 
+      <ExampleSearches onPick={setSearchQuery} />
+
       {hasActiveFilters() && (
         <div className="meta flex flex-wrap items-center gap-x-4 gap-y-2 text-muted-foreground">
           <span>{t.filters.filteredBy}</span>
@@ -205,6 +207,29 @@ export function FilterToolbar({
         </div>
       )}
     </section>
+  );
+}
+
+// A line of plain links under the search field. Each one puts its term in the
+// search field through the store, so the field, the URL and the results follow.
+function ExampleSearches({ onPick }: { onPick: (query: string) => void }) {
+  const t = useT();
+  return (
+    <p className="-mt-1 text-[0.8125rem] text-muted-foreground">
+      {t.search.examplesLabel}{' '}
+      {t.search.examples.map((term, index) => (
+        <span key={term}>
+          {index > 0 && ', '}
+          <button
+            type="button"
+            onClick={() => onPick(term)}
+            className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+          >
+            {term}
+          </button>
+        </span>
+      ))}
+    </p>
   );
 }
 

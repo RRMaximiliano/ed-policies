@@ -171,6 +171,9 @@ export const en = {
     placeholder: 'Search by name, country, or acronym',
     clear: 'Clear search',
     shortcut: 'Ctrl K',
+    /** The line under the search field; each term fills the field. */
+    examplesLabel: 'Try:',
+    examples: ['school feeding', 'teacher careers', 'cash transfers', 'Jamaica'],
   },
 
   sort: {
