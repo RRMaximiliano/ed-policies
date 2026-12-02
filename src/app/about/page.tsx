@@ -89,6 +89,7 @@ const CATEGORY_GLOSSES: Record<PolicyType, string> = {
 };
 
 const SOURCES = [
+  { name: 'SITEAL (IIEP-UNESCO)', url: 'https://siteal.iiep.unesco.org/' },
   { name: 'IADB Publications', url: 'https://publications.iadb.org/' },
   { name: 'World Bank Documents', url: 'https://documents.worldbank.org/' },
   { name: 'J-PAL Evaluations', url: 'https://www.povertyactionlab.org/' },
@@ -181,8 +182,16 @@ export default function AboutPage() {
 
         <ReadingSection title="Data sources">
           <p>
-            Policy details and evaluation studies come from peer-reviewed research and official
-            government documents, found through these collections:
+            For 19 Latin American countries, the starting list of national laws, programs and
+            plans comes from SITEAL, the education policy information system of UNESCO&apos;s
+            International Institute for Educational Planning (IIEP-UNESCO) in Buenos Aires. Each
+            entry drawn from it links to its SITEAL record. Summaries, years and status were
+            written and checked against official sources such as gazettes, ministries and
+            legislatures. Caribbean entries come from those official sources directly.
+          </p>
+          <p className="mt-4">
+            Evaluation studies come from peer-reviewed research and official reports, found
+            through these collections:
           </p>
           <ul className="mt-6 border-t border-border">
             {SOURCES.map((source) => (

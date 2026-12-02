@@ -150,6 +150,16 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to add a policy or correct an entry.
 
 ## Data sources
 
+For 19 Latin American countries, the starting list of national policies comes from
+[SITEAL](https://siteal.iiep.unesco.org/), the education policy information system of
+IIEP-UNESCO Buenos Aires; each entry drawn from it links to its SITEAL record and keeps
+its record number in `provenance.siteal`. Summaries, years and status are our own,
+written and checked against official sources. SITEAL's own texts are not redistributed
+(`research/siteal/details/` and `research/siteal/raw/` stay local and are gitignored).
+Caribbean entries come from official gazettes, ministries and project records.
+
+Evaluation studies were found through:
+
 - IADB Publications
 - World Bank Documents
 - J-PAL Evaluations
