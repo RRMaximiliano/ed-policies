@@ -16,6 +16,10 @@
 // --declined names a review of entries whose upgrade was declined. Each result with
 // outcome "none" (the only study estimates no effect) is marked like a NONE_FOUND result,
 // from the evaluations file the review names. Rerunning gives the same result.
+//
+// research/evaluations/hold.json lists ids never marked "none" even when a search found
+// no study it could read: entries where a cited evaluation exists but nobody could open
+// it. They stay not-reviewed until someone does.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -32,7 +36,7 @@ function mark(next, i, r, file, log, report) {
   }
 }
 
-export function markSearched(policies, file, log) {
+export function markSearched(policies, file, log, hold = new Set()) {
   const at = new Map(policies.map((p, i) => [p.id, i]));
   const next = policies.slice();
   const report = { marked: 0, linked: 0, skipped: [] };
@@ -50,7 +54,8 @@ export function markSearched(policies, file, log) {
     }
     if (r.verdict !== 'NONE_FOUND') continue;
     const i = at.get(r.id);
-    if (i === undefined) report.skipped.push(`${r.id}: not in the catalog`);
+    if (hold.has(r.id)) report.skipped.push(`${r.id}: held (research/evaluations/hold.json)`);
+    else if (i === undefined) report.skipped.push(`${r.id}: not in the catalog`);
     else mark(next, i, r, file, log, report);
   }
   return { policies: next, report };
@@ -83,9 +88,11 @@ async function main(argv) {
   const declined = argv.find((a) => a.startsWith('--declined='))?.slice('--declined='.length);
   const catalog = path.join(ROOT, 'src/data/policies.json');
   let policies = JSON.parse(await readFile(catalog, 'utf8'));
+  const holdFile = JSON.parse(await readFile(path.join(ROOT, 'research/evaluations/hold.json'), 'utf8').catch(() => '[]'));
+  const hold = new Set(holdFile.map((h) => h.id));
   for (const f of files) {
     const log = path.relative(ROOT, path.resolve(f));
-    const out = markSearched(policies, JSON.parse(await readFile(f, 'utf8')), log);
+    const out = markSearched(policies, JSON.parse(await readFile(f, 'utf8')), log, hold);
     policies = out.policies;
     print(log, out.report);
   }

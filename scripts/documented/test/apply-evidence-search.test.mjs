@@ -66,3 +66,11 @@ test('marks declined entries with outcome none from their evaluations file', () 
   assert.deepEqual(report.skipped, ['c: no searches recorded']);
   assert.equal(policies[2].evidenceQuality, 'not-reviewed');
 });
+
+test('leaves held ids not-reviewed even when their search found nothing', () => {
+  const { policies, report } = markSearched(catalog, file, 'research/evaluations/a.json', new Set(['a']));
+  assert.equal(report.marked, 0);
+  assert.equal(policies[0].evidenceQuality, 'not-reviewed');
+  assert.equal(policies[0].evidenceSearch, undefined);
+  assert.match(report.skipped[0], /^a: held/);
+});
