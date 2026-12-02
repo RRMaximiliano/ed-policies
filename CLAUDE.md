@@ -8,33 +8,62 @@ with no research is a first-class entry, never second-class.
 ## Commands
 
 - `npm run dev` - dev server (no basePath locally; prod serves under `/ed-policies`)
-- `npm run verify` - validate data + check-design + typecheck + lint (run before any commit; CI runs it)
+- `npm run verify` - validate data + check-translations + check-design + typecheck + lint
+  (run before any commit; CI runs it)
 - `npm run validate` - schema-check `src/data/policies.json` only (takes an optional path)
 - `npm run build` - static export to `out/` (one page per policy, country and topic)
-- `npm run data` - rebuild the home page index (`src/data/generated/policy-index.json`,
-  gitignored). `predev`, `prebuild` and `pretypecheck` run it; after editing
-  `policies.json` with the dev server running, run it again to refresh the home page.
+- `npm run data` - rebuild the generated data (`src/data/generated/`, gitignored): the
+  home page indexes and the Spanish catalog. `predev`, `prebuild` and `pretypecheck` run
+  it; after editing `policies.json` or a translation with the dev server running, run it
+  again to refresh the pages.
+- `npm run check-translations` - check `src/data/translations/es/` against the catalog
+  (`--allow-missing`: stale or malformed translations fail, untranslated entries do not)
 
 ## Architecture
 
 - **Data**: `src/data/policies.json` (one array) typed by `src/types/policy.ts`.
-  `Policy` is a union on `entryType`: `DocumentedPolicy | ListedPolicy`. All label maps
-  (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, `INSTRUMENT_TYPE_LABELS`, ...) live in the
-  types file. Read the JSON through `src/data/catalog.ts` (`allPolicies`), never by
-  importing `policies.json` directly.
-- **Home page data**: the home page never imports the catalog. It reads
-  `src/data/policyIndex.ts` (`policyIndex`, `EARLIEST_POLICY_YEAR`), a light index of
-  `PolicyIndexEntry` rows (table, cards, timeline, filters, counts, compare tray, Cmd+K,
-  precomputed `studyCount`) built by `scripts/build-policy-index.mjs`; its
-  `INDEX_FIELDS` must match `PolicyIndexEntry`. The same script writes
-  `generated/catalog-meta.json`, read as `CATALOG_UPDATED` (the latest check or
-  evaluation search on any entry) for the hero's "Updated" line. Two static route handlers under
-  `src/app/data/` emit the rest: `/data/policies/<id>.json` (one full record, fetched
-  when the dialog opens and by `/compare`) and `/data/search-text.json` (summaryLong,
-  objectives and impactSummary, fetched on the first search query so Fuse matches the
-  long text). Fetch them through `src/lib/data.ts`, which adds the basePath from
-  `NEXT_PUBLIC_BASE_PATH` (set in `next.config.ts`). Only a client component on the home
-  page or `/compare` must avoid `catalog.ts`; prerendered pages read it freely.
+  `Policy` is a union on `entryType`: `DocumentedPolicy | ListedPolicy`. The English
+  label maps (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, ...) live in the types file, but
+  components read labels from the dictionary (`t.labels.*`, see Languages). Read the
+  JSON through `src/data/catalog.ts` (`allPolicies`, or `catalogFor(lang)` and
+  `policyFor(lang, id)` for a page in a language), never by importing `policies.json`
+  directly.
+- **Home page data**: the home page never imports the catalog. It reads a light index
+  of `PolicyIndexEntry` rows (table, cards, timeline, filters, counts, compare tray,
+  Cmd+K, precomputed `studyCount`): `src/data/policyIndex.ts` in English,
+  `policyIndexEs.ts` in Spanish, each imported only by its home page
+  (`components/home/HomeEn.tsx`, `HomeEs.tsx`). `scripts/build-policy-index.mjs` builds
+  them; its `INDEX_FIELDS` must match `PolicyIndexEntry`. The same script writes
+  `generated/catalog-meta.json`, read through `src/data/catalogMeta.ts` as
+  `CATALOG_UPDATED` (the latest check or evaluation search on any entry, for the hero's
+  "Updated" line) and `EARLIEST_POLICY_YEAR`. Static route handlers under
+  `src/app/data/` emit the rest, per language (English under `/data/`, Spanish under
+  `/data/es/`): `policies/<id>.json` (one full record, fetched when the dialog opens
+  and by `/compare`) and `search-text.json` (summaryLong, objectives and
+  impactSummary, fetched on the first search query so Fuse matches the long text).
+  Fetch them through `src/lib/data.ts`, which takes the language and adds the basePath
+  from `NEXT_PUBLIC_BASE_PATH` (set in `next.config.ts`). Only a client component on the
+  home page or `/compare` must avoid `catalog.ts`; prerendered pages read it freely.
+- **Languages**: English at the root, Spanish mirrored under `/es` with the same ids and
+  slugs. `app/(en)` and `app/(es)/es` are two root layouts (`<html lang>` per language),
+  both rendering `components/layout/RootShell.tsx`; `app/global-not-found.tsx` is the
+  bilingual 404. Route files are thin: each page lives in `src/components/pages/` and
+  takes `lang`. Every reader-facing string comes from `src/i18n/`: `en.ts` (interface
+  text and label maps, read by client components with `useT()` from the provider each
+  root layout mounts) and `en-pages.ts` (prose only server pages read: About,
+  Contribute, topic descriptions, policy and country pages); `es.ts` and `es-pages.ts`
+  are typed against them, so a missing key fails typecheck. Server components call
+  `getDictionary(lang)`; components rendered on both sides (`PolicyRecord`,
+  `EvidenceMeter`, `PolicyIndexList`) take the dictionary as a prop `t`. Build links
+  with `localizeHref(t.lang, '/path')` from `src/i18n/paths.ts`, and metadata
+  alternates with `alternates(lang, path)` from `src/i18n/metadata.ts`. Policy text in
+  Spanish comes from `src/data/translations/es/<country>.json` (format in
+  `scripts/check-translations.mjs`); `scripts/lib/localize.mjs` uses a translation only
+  when it passes that check (current `source` hash, every field), else the entry keeps
+  its English text with `untranslated: true` (`PolicyView`), which the page marks
+  `lang="en"` with a note. Names: the translation's name in Spanish-speaking countries
+  (the English name while untranslated); elsewhere `nameLocal`, else `name`. Study
+  titles, sources, coverage and authors stay as written.
 - **Listed vs documented**: a documented entry has the full review (summaryLong,
   objectives, mechanisms, evidence rating, outcomes, studies). A listed entry has the
   instrument, year, one sentence, and sources, and its evidence is `not-reviewed`
@@ -55,9 +84,10 @@ with no research is a first-class entry, never second-class.
   script in the same commit.**
 - **Routes**: `/` (client-side browser: filters + table + dialog), `/policies/[id]`
   (static page per policy via `generateStaticParams`), `/countries/[country]`,
-  `/compare?policies=a,b` (client-side, fetches records), `/about`, `/contribute`,
-  `sitemap.ts`, and the static JSON under `/data/`.
-- **State**: `src/store/filterStore.ts` (Zustand, sessionStorage persist) +
+  `/topics/[type]`, `/compare?policies=a,b` (client-side, fetches records), `/about`,
+  `/contribute`, each again under `/es`; `sitemap.ts` (both languages, with
+  alternates), and the static JSON under `/data/`.
+- **State**: `src/store/filterStore.ts` (Zustand, not persisted) +
   `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`).
 - **Search**: `src/hooks/useSearch.ts` (Fuse.js); command palette is Cmd/Ctrl+K.
 - **Paging**: the home table and cards views mount 100 rows and show a "Show 100 more"
@@ -67,8 +97,9 @@ with no research is a first-class entry, never second-class.
   rows on static pages (country, topic, related policies). `layout/ReadingSection.tsx`
   is the heading-left, text-right section for About and Contribute. Evidence meter
   styling (`EVIDENCE_METER`) and `evidencePhrase` live only in `src/lib/evidence.ts`,
-  drawn by `components/policy/EvidenceMeter.tsx`; `formatYears`,
-  `formatPlace` and `studyCount` live in `src/lib/format.ts`.
+  drawn by `components/policy/EvidenceMeter.tsx`; `formatYears`, `formatCount`,
+  `formatDate`, `formatPlace` and `studyCount` live in `src/lib/format.ts` (the
+  language-dependent ones take the dictionary).
 
 ## Hard conventions
 
@@ -90,7 +121,7 @@ with no research is a first-class entry, never second-class.
   - Type: Piazzolla (`font-display`, weight 400-500, never bold) for headings and
     policy names; Archivo for text and UI; IBM Plex Mono through the `meta` utility
     for facts (country, years, status, counts, column headers, filter labels), never
-    for sentences. All three load with `next/font` in `layout.tsx`.
+    for sentences. All three load with `next/font` in `components/layout/RootShell.tsx`.
   - Shape: content sits on the paper. Hairline rules separate rows and sections; no
     boxed regions, no cards in cards, no shadows except dialog, sheet, popover and
     the compare tray. Square corners. An evidence level is a four-segment meter
@@ -100,7 +131,12 @@ with no research is a first-class entry, never second-class.
     icons on bullets, or side-bar callouts.
   - Copy: sentence case, plain verbs, "and" instead of "&" in prose, no em or en
     dashes (use hyphens or periods). "Policy" and "evaluation study" are the names.
+    Spanish follows the same rules in neutral Latin American Spanish ("y", never
+    "&"): "política" and "estudio de evaluación"; evidence levels Alta, Moderada,
+    Emergente, Baja, "No se encontró evaluación" and "Sin revisar". New copy goes in
+    both dictionaries, never inline in a component.
   - `scripts/check-design.mjs` (part of `npm run verify`) fails on `[#` color classes
-    under `src/` and on em or en dashes in `.ts`/`.tsx` files.
+    under `src/`, on em or en dashes in `.ts`/`.tsx` files, on "&" in the
+    dictionaries, and on English connectives left in the Spanish ones.
 - Default sort is year desc (recency), NOT evidence: do not reintroduce
   evidence-first defaults; they bury unevaluated policies.

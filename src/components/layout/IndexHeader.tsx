@@ -1,10 +1,11 @@
 import Link from 'next/link';
+import { localizeHref, type Lang } from '@/i18n/paths';
 
 // Shared pieces for the static index pages (country, topic, compare).
-export function BackLink({ href = '/', label = 'All policies' }: { href?: string; label?: string }) {
+export function BackLink({ lang, label, href = '/' }: { lang: Lang; label: string; href?: string }) {
   return (
     <Link
-      href={href}
+      href={localizeHref(lang, href)}
       className="meta text-muted-foreground transition-colors duration-150 ease-out hover:text-foreground"
     >
       <span aria-hidden>&larr; </span>

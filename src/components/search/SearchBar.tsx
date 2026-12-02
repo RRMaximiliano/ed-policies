@@ -4,8 +4,10 @@ import { useState, useEffect, useCallback, useRef } from 'react';
 import { useFilterStore } from '@/store/filterStore';
 import { Search, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { useT } from '@/i18n/context';
 
 export function SearchBar({ className }: { className?: string }) {
+  const t = useT();
   const setSearchQuery = useFilterStore((state) => state.setSearchQuery);
   const [localQuery, setLocalQuery] = useState(() => useFilterStore.getState().searchQuery);
   const localQueryRef = useRef(localQuery);
@@ -53,8 +55,8 @@ export function SearchBar({ className }: { className?: string }) {
       />
       <input
         type="search"
-        aria-label="Search policies"
-        placeholder="Search by name, country, or acronym"
+        aria-label={t.search.label}
+        placeholder={t.search.placeholder}
         value={localQuery}
         onChange={(e) => updateLocalQuery(e.target.value)}
         className="h-10 w-full border border-border bg-transparent pl-9 pr-20 text-sm text-foreground transition-colors duration-150 ease-out placeholder:text-muted-foreground hover:border-muted-foreground focus:border-foreground [&::-webkit-search-cancel-button]:hidden"
@@ -66,11 +68,11 @@ export function SearchBar({ className }: { className?: string }) {
           className="absolute right-2 top-1/2 -translate-y-1/2 p-1.5 text-muted-foreground transition-colors duration-150 ease-out hover:text-foreground"
         >
           <X className="h-4 w-4" aria-hidden />
-          <span className="sr-only">Clear search</span>
+          <span className="sr-only">{t.search.clear}</span>
         </button>
       ) : (
         <kbd className="meta pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 text-2xs text-muted-foreground sm:block">
-          Ctrl K
+          {t.search.shortcut}
         </kbd>
       )}
     </div>

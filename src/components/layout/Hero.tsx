@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { CountryMap } from '@/components/layout/CountryMap';
 import { formatCount, formatDate } from '@/lib/format';
+import { useT } from '@/i18n/context';
+import { localizeHref } from '@/i18n/paths';
 
 interface HeroProps {
   totalPolicies: number;
@@ -28,39 +30,42 @@ export function Hero({
   onShowActive,
   onShowEvaluated,
 }: HeroProps) {
+  const t = useT();
+  const count = (n: number) => formatCount(n, t);
   return (
     <section className="shell-wide grid gap-10 pb-12 pt-14 md:pb-16 md:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
       <div>
         <h1 className="max-w-[18ch] text-[clamp(2.5rem,6.5vw,4.25rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
-          Education policies of Latin America and the Caribbean
+          {t.hero.title}
         </h1>
         <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
-          A catalog of {formatCount(totalPolicies)} education policies from {countryCount} countries,
-          evaluated or not. Where research exists, a policy has an evidence rating and a list of
-          evaluation studies.
+          {t.hero.lede(count(totalPolicies), countryCount)}
         </p>
         <p className="meta mt-8 grid grid-cols-2 gap-y-1 text-[0.8125rem] text-muted-foreground sm:flex sm:flex-wrap sm:gap-x-3">
           <span className="whitespace-nowrap">
-            <span className="text-foreground">{formatCount(totalPolicies)}</span> Policies
+            <span className="text-foreground">{count(totalPolicies)}</span> {t.hero.policies}
           </span>
           <Separator />
           <a href="#browse-by-country" className={countLink}>
-            <span className="text-foreground">{countryCount}</span> Countries
+            <span className="text-foreground">{countryCount}</span> {t.hero.countries}
           </a>
           <Separator />
           <button type="button" onClick={onShowActive} className={`text-left ${countLink}`}>
-            <span className="text-foreground">{formatCount(activeCount)}</span> Active
+            <span className="text-foreground">{count(activeCount)}</span> {t.hero.active}
           </button>
           <Separator />
           <button type="button" onClick={onShowEvaluated} className={`text-left ${countLink}`}>
-            <span className="text-foreground">{formatCount(evaluatedCount)}</span> With studies
+            <span className="text-foreground">{count(evaluatedCount)}</span> {t.hero.withStudies}
           </button>
         </p>
         {updated && (
           <p className="mt-3 text-[0.8125rem] text-muted-foreground">
-            Updated {formatDate(updated)}.{' '}
-            <Link href="/about#how-entries-are-checked" className="underline underline-offset-4 hover:text-accent">
-              How entries are checked
+            {t.hero.updated(formatDate(updated, t))}{' '}
+            <Link
+              href={localizeHref(t.lang, '/about#how-entries-are-checked')}
+              className="underline underline-offset-4 hover:text-accent"
+            >
+              {t.hero.howChecked}
             </Link>
           </p>
         )}

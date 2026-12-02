@@ -2,11 +2,6 @@
 
 import { useFilterStore } from '@/store/filterStore';
 import {
-  COUNTRY_LABELS,
-  POLICY_TYPE_LABELS,
-  AFFECTED_POPULATION_LABELS,
-  EVIDENCE_QUALITY_LABELS,
-  INSTRUMENT_TYPE_LABELS,
   Country,
   PolicyType,
   AffectedPopulation,
@@ -17,6 +12,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { ChevronDown } from 'lucide-react';
 import { useState } from 'react';
+import { useT } from '@/i18n/context';
 
 interface FilterSidebarProps {
   countryCounts?: Map<string, number>;
@@ -51,6 +47,8 @@ export function FilterSidebar({
     getActiveFilterCount,
   } = useFilterStore();
 
+  const t = useT();
+  const { labels } = t;
   const filterCount = getActiveFilterCount();
 
   return (
@@ -58,7 +56,7 @@ export function FilterSidebar({
       {/* Header */}
       <div className="mb-6 flex items-baseline justify-between border-b border-border pb-4 pr-8">
         <p className="font-display text-2xl text-foreground">
-          Filters
+          {t.filters.title}
           {filterCount > 0 && (
             <span className="meta ml-2 align-middle text-accent">{filterCount}</span>
           )}
@@ -69,7 +67,7 @@ export function FilterSidebar({
             onClick={clearFilters}
             className="meta text-accent underline-offset-4 hover:underline"
           >
-            Clear all
+            {t.filters.clearAll}
           </button>
         )}
       </div>
@@ -77,7 +75,7 @@ export function FilterSidebar({
       <ScrollArea className="h-[calc(100vh-240px)]">
         <div className="space-y-6 pr-4">
           {/* Active Status */}
-          <FilterSection title="Status" defaultOpen>
+          <FilterSection title={t.filters.status} defaultOpen>
             <div className="flex items-center space-x-3">
               <Checkbox
                 id="active-only"
@@ -88,18 +86,18 @@ export function FilterSidebar({
                 htmlFor="active-only"
                 className="text-sm text-foreground cursor-pointer select-none"
               >
-                Active only
+                {t.filters.activeOnly}
               </label>
             </div>
           </FilterSection>
 
           {/* Evidence Quality */}
-          <FilterSection title="Evidence quality" defaultOpen>
-            {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
+          <FilterSection title={t.filters.evidenceQuality} defaultOpen>
+            {(Object.keys(labels.evidence) as EvidenceQuality[]).map((quality) => (
               <FilterCheckbox
                 key={quality}
                 id={`evidence-${quality}`}
-                label={EVIDENCE_QUALITY_LABELS[quality]}
+                label={labels.evidence[quality]}
                 checked={evidenceQuality.includes(quality)}
                 count={evidenceCounts?.get(quality)}
                 onChange={() => toggleEvidenceQuality(quality)}
@@ -108,12 +106,12 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Policy Types */}
-          <FilterSection title="Policy type" defaultOpen>
-            {(Object.keys(POLICY_TYPE_LABELS) as PolicyType[]).map((type) => (
+          <FilterSection title={t.filters.policyType} defaultOpen>
+            {(Object.keys(labels.policyType) as PolicyType[]).map((type) => (
               <FilterCheckbox
                 key={type}
                 id={`type-${type}`}
-                label={POLICY_TYPE_LABELS[type]}
+                label={labels.policyType[type]}
                 checked={policyTypes.includes(type)}
                 count={typeCounts?.get(type)}
                 onChange={() => togglePolicyType(type)}
@@ -122,12 +120,12 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Instrument types */}
-          <FilterSection title="Instrument">
-            {(Object.keys(INSTRUMENT_TYPE_LABELS) as InstrumentType[]).map((type) => (
+          <FilterSection title={t.filters.instrument}>
+            {(Object.keys(labels.instrument) as InstrumentType[]).map((type) => (
               <FilterCheckbox
                 key={type}
                 id={`instrument-${type}`}
-                label={INSTRUMENT_TYPE_LABELS[type]}
+                label={labels.instrument[type]}
                 checked={instrumentTypes.includes(type)}
                 count={instrumentCounts?.get(type)}
                 onChange={() => toggleInstrumentType(type)}
@@ -136,8 +134,8 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Countries */}
-          <FilterSection title="Country">
-            {(Object.keys(COUNTRY_LABELS) as Country[])
+          <FilterSection title={t.filters.country}>
+            {(Object.keys(labels.country) as Country[])
               // A country with no policies yet has nothing to filter to.
               .filter(
                 (country) =>
@@ -145,12 +143,12 @@ export function FilterSidebar({
                   (countryCounts.get(country) ?? 0) > 0 ||
                   countries.includes(country)
               )
-              .sort((a, b) => COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b]))
+              .sort((a, b) => labels.country[a].localeCompare(labels.country[b], t.lang))
               .map((country) => (
                 <FilterCheckbox
                   key={country}
                   id={`country-${country}`}
-                  label={COUNTRY_LABELS[country]}
+                  label={labels.country[country]}
                   checked={countries.includes(country)}
                   count={countryCounts?.get(country)}
                   onChange={() => toggleCountry(country)}
@@ -159,13 +157,13 @@ export function FilterSidebar({
           </FilterSection>
 
           {/* Affected Populations */}
-          <FilterSection title="Target population">
-            {(Object.keys(AFFECTED_POPULATION_LABELS) as AffectedPopulation[]).map(
+          <FilterSection title={t.filters.population}>
+            {(Object.keys(labels.population) as AffectedPopulation[]).map(
               (population) => (
                 <FilterCheckbox
                   key={population}
                   id={`pop-${population}`}
-                  label={AFFECTED_POPULATION_LABELS[population]}
+                  label={labels.population[population]}
                   checked={affectedPopulations.includes(population)}
                   count={populationCounts?.get(population)}
                   onChange={() => toggleAffectedPopulation(population)}

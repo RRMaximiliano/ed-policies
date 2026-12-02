@@ -4,7 +4,9 @@ import Link from 'next/link';
 import { KeyboardEvent, useRef, useState } from 'react';
 import mapData from '@/data/lac-map.json';
 import { useFilterStore } from '@/store/filterStore';
-import { COUNTRY_LABELS, Country } from '@/types/policy';
+import { Country } from '@/types/policy';
+import { useT } from '@/i18n/context';
+import { localizeHref } from '@/i18n/paths';
 
 // Paths come from scripts/build-map.mjs; rerun it after adding a country.
 const COUNTRY_PATHS = mapData.countries as Record<Country, string>;
@@ -24,11 +26,9 @@ function stepFill(count: number) {
   return STEPS.find((step) => count >= step.min)?.fill ?? 'fill-border';
 }
 
-function countLabel(country: Country, count: number) {
-  return `${COUNTRY_LABELS[country]}, ${count} ${count === 1 ? 'policy' : 'policies'}`;
-}
-
 export function CountryMap({ countryCounts }: { countryCounts: Map<string, number> }) {
+  const t = useT();
+  const countLabel = (country: Country, count: number) => t.map.count(t.labels.country[country], count);
   const selected = useFilterStore((state) => state.countries);
   const toggleCountry = useFilterStore((state) => state.toggleCountry);
   const [active, setActive] = useState<Country | null>(null);
@@ -39,7 +39,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
   const shown = active ?? (selected.length === 1 ? selected[0] : null);
   const outlined = active && !selected.includes(active) ? [...selected, active] : selected;
   const listed = MAPPED_COUNTRIES.filter((country) => countOf(country) > 0).sort((a, b) =>
-    COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b])
+    t.labels.country[a].localeCompare(t.labels.country[b], t.lang)
   );
   // One tab stop for the whole map; arrow keys move between countries in
   // alphabetical order, so Tab reaches the search field next.
@@ -72,7 +72,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
       <svg
         viewBox={mapData.viewBox}
         role="group"
-        aria-label="Policies per country. Select a country to filter the list; arrow keys move between countries."
+        aria-label={t.map.label}
         className="block h-auto w-full"
       >
         <path
@@ -146,7 +146,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
 
       <figcaption className="mt-3 flex flex-col gap-2">
         <span className="min-h-[1.5em] text-sm text-foreground">
-          {shown ? countLabel(shown, countOf(shown)) : 'Policies per country'}
+          {shown ? countLabel(shown, countOf(shown)) : t.map.caption}
         </span>
         <span className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground" aria-hidden>
           {[...STEPS].reverse().map((step) => (
@@ -163,7 +163,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
       <ul className="sr-only">
         {listed.map((country) => (
           <li key={country}>
-            <Link href={`/?countries=${country}`} tabIndex={-1}>
+            <Link href={localizeHref(t.lang, `/?countries=${country}`)} tabIndex={-1}>
               {countLabel(country, countOf(country))}
             </Link>
           </li>

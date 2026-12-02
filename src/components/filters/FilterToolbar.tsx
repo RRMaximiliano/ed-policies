@@ -11,17 +11,9 @@ import {
 } from '@/components/ui/sheet';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
 import { useFilterStore } from '@/store/filterStore';
-import {
-  AFFECTED_POPULATION_LABELS,
-  COUNTRY_LABELS,
-  EVIDENCE_QUALITY_LABELS,
-  INSTRUMENT_TYPE_LABELS,
-  POLICY_TYPE_LABELS,
-  Country,
-  EvidenceQuality,
-  PolicyType,
-} from '@/types/policy';
+import { Country, EvidenceQuality, PolicyType } from '@/types/policy';
 import { evidencePhrase } from '@/lib/evidence';
+import { useT } from '@/i18n/context';
 import { ChevronDown, X } from 'lucide-react';
 
 interface FilterToolbarProps {
@@ -59,67 +51,72 @@ export function FilterToolbar({
     getActiveFilterCount,
   } = useFilterStore();
 
+  const t = useT();
+  const { labels } = t;
   const activeFilterCount = getActiveFilterCount();
 
   const countryOptions = useMemo(
     () =>
-      (Object.keys(COUNTRY_LABELS) as Country[])
+      (Object.keys(labels.country) as Country[])
         .filter((country) => (countryCounts?.get(country) || 0) > 0)
-        .sort((a, b) => COUNTRY_LABELS[a].localeCompare(COUNTRY_LABELS[b])),
-    [countryCounts]
+        .sort((a, b) => labels.country[a].localeCompare(labels.country[b], t.lang)),
+    [countryCounts, labels, t.lang]
   );
 
   const typeOptions = useMemo(
     () =>
-      (Object.keys(POLICY_TYPE_LABELS) as PolicyType[])
+      (Object.keys(labels.policyType) as PolicyType[])
         .filter((type) => (typeCounts?.get(type) || 0) > 0)
-        .sort((a, b) => POLICY_TYPE_LABELS[a].localeCompare(POLICY_TYPE_LABELS[b])),
-    [typeCounts]
+        .sort((a, b) => labels.policyType[a].localeCompare(labels.policyType[b], t.lang)),
+    [typeCounts, labels, t.lang]
   );
 
   const evidenceOptions = useMemo(
     () =>
-      (Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).filter(
+      (Object.keys(labels.evidence) as EvidenceQuality[]).filter(
         (quality) => (evidenceCounts?.get(quality) || 0) > 0
       ),
-    [evidenceCounts]
+    [evidenceCounts, labels]
   );
 
   return (
-    <section aria-label="Filters" className="flex flex-col gap-3">
+    <section aria-label={t.filters.label} className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center gap-2">
         <SearchBar className="min-w-[16rem] flex-1 basis-full sm:basis-[18rem]" />
 
         <QuickSelect
-          label="Country"
+          label={t.filters.country}
+          addLabel={t.filters.addFilter(t.filters.country)}
           onChange={(value) => toggleCountry(value as Country)}
           options={countryOptions
             .filter((country) => !countries.includes(country))
             .map((country) => ({
               value: country,
-              label: COUNTRY_LABELS[country],
+              label: labels.country[country],
               count: countryCounts?.get(country),
             }))}
         />
         <QuickSelect
-          label="Policy type"
+          label={t.filters.policyType}
+          addLabel={t.filters.addFilter(t.filters.policyType)}
           onChange={(value) => togglePolicyType(value as PolicyType)}
           options={typeOptions
             .filter((type) => !policyTypes.includes(type))
             .map((type) => ({
               value: type,
-              label: POLICY_TYPE_LABELS[type],
+              label: labels.policyType[type],
               count: typeCounts?.get(type),
             }))}
         />
         <QuickSelect
-          label="Evidence"
+          label={t.filters.evidence}
+          addLabel={t.filters.addFilter(t.filters.evidence)}
           onChange={(value) => toggleEvidenceQuality(value as EvidenceQuality)}
           options={evidenceOptions
             .filter((quality) => !evidenceQuality.includes(quality))
             .map((quality) => ({
               value: quality,
-              label: EVIDENCE_QUALITY_LABELS[quality],
+              label: labels.evidence[quality],
               count: evidenceCounts?.get(quality),
             }))}
         />
@@ -129,18 +126,18 @@ export function FilterToolbar({
             checked={activeOnly}
             onCheckedChange={(checked) => setActiveOnly(checked === true)}
           />
-          Active only
+          {t.filters.activeOnly}
         </label>
 
         <Sheet>
           <SheetTrigger className="meta inline-flex h-10 items-center gap-1.5 px-2 text-foreground underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:underline">
-            More filters
+            {t.filters.more}
             {activeFilterCount > 0 && (
               <span className="text-accent">({activeFilterCount})</span>
             )}
           </SheetTrigger>
           <SheetContent side="right" className="w-[340px] max-w-[92vw] p-0 sm:w-[400px]">
-            <SheetTitle className="sr-only">Filter policies</SheetTitle>
+            <SheetTitle className="sr-only">{t.filters.sheetTitle}</SheetTitle>
             <div className="p-6">
               <FilterSidebar
                 countryCounts={countryCounts}
@@ -156,54 +153,54 @@ export function FilterToolbar({
 
       {hasActiveFilters() && (
         <div className="meta flex flex-wrap items-center gap-x-4 gap-y-2 text-muted-foreground">
-          <span>Filtered by</span>
+          <span>{t.filters.filteredBy}</span>
           {searchQuery && (
             <FilterChip label={`"${searchQuery}"`} onRemove={() => setSearchQuery('')} />
           )}
           {countries.map((country) => (
             <FilterChip
               key={country}
-              label={COUNTRY_LABELS[country]}
+              label={labels.country[country] ?? country}
               onRemove={() => toggleCountry(country)}
             />
           ))}
           {policyTypes.map((type) => (
             <FilterChip
               key={type}
-              label={POLICY_TYPE_LABELS[type]}
+              label={labels.policyType[type] ?? type}
               onRemove={() => togglePolicyType(type)}
             />
           ))}
           {evidenceQuality.map((quality) => (
             <FilterChip
               key={quality}
-              label={evidencePhrase(quality)}
+              label={evidencePhrase(quality, t) ?? quality}
               onRemove={() => toggleEvidenceQuality(quality)}
             />
           ))}
           {instrumentTypes.map((type) => (
             <FilterChip
               key={type}
-              label={INSTRUMENT_TYPE_LABELS[type]}
+              label={labels.instrument[type] ?? type}
               onRemove={() => toggleInstrumentType(type)}
             />
           ))}
           {affectedPopulations.map((population) => (
             <FilterChip
               key={population}
-              label={AFFECTED_POPULATION_LABELS[population]}
+              label={labels.population[population] ?? population}
               onRemove={() => toggleAffectedPopulation(population)}
             />
           ))}
           {activeOnly && (
-            <FilterChip label="Active only" onRemove={() => setActiveOnly(false)} />
+            <FilterChip label={t.filters.activeOnly} onRemove={() => setActiveOnly(false)} />
           )}
           <button
             type="button"
             onClick={clearFilters}
             className="text-accent underline-offset-4 hover:underline"
           >
-            Clear all
+            {t.filters.clearAll}
           </button>
         </div>
       )}
@@ -213,10 +210,12 @@ export function FilterToolbar({
 
 function QuickSelect({
   label,
+  addLabel,
   onChange,
   options,
 }: {
   label: string;
+  addLabel: string;
   onChange: (value: string) => void;
   options: Array<{ value: string; label: string; count?: number }>;
 }) {
@@ -224,7 +223,7 @@ function QuickSelect({
   // control resets to its label. Active filters show in the line below.
   return (
     <label className="relative min-w-[9.5rem] flex-1 sm:flex-none">
-      <span className="sr-only">Add {label.toLowerCase()} filter</span>
+      <span className="sr-only">{addLabel}</span>
       <select
         value=""
         onChange={(event) => event.target.value && onChange(event.target.value)}
@@ -247,6 +246,7 @@ function QuickSelect({
 }
 
 function FilterChip({ label, onRemove }: { label: string; onRemove: () => void }) {
+  const t = useT();
   return (
     <span className="inline-flex max-w-full items-center gap-1 text-foreground">
       <span className="truncate">{label}</span>
@@ -254,7 +254,7 @@ function FilterChip({ label, onRemove }: { label: string; onRemove: () => void }
         type="button"
         onClick={onRemove}
         className="p-0.5 text-muted-foreground transition-colors duration-150 ease-out hover:text-accent"
-        aria-label={`Remove ${label} filter`}
+        aria-label={t.filters.removeFilter(label)}
       >
         <X className="h-3.5 w-3.5" aria-hidden />
       </button>

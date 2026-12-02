@@ -7,7 +7,7 @@ import {
   EvidenceQuality,
   InstrumentType,
 } from '@/types/policy';
-import { EARLIEST_POLICY_YEAR } from '@/data/policyIndex';
+import { EARLIEST_POLICY_YEAR } from '@/data/catalogMeta';
 
 // "All years": the range opens at the oldest policy in the data, so no entry
 // is hidden by default however far back the catalog reaches.
