@@ -6,17 +6,25 @@
 // fetches a full record from /data/policies/<id>.json, and long-text search
 // fetches /data/search-text.json; both are route handlers under src/app/data.
 //
+// For each language in LANGS it also writes policies.<lang>.json, the catalog as
+// that language's pages show it (scripts/lib/localize.mjs: a current translation
+// or the English text marked untranslated), and policy-index.<lang>.json from it.
+// The /<lang> pages and the /data/<lang>/ route handlers read those.
+//
 // The output is gitignored and rebuilt by predev, prebuild and pretypecheck.
 // Keep INDEX_FIELDS in step with PolicyIndexEntry in src/types/policy.ts.
 
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadTranslations, localizeCatalog } from './lib/localize.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const input = join(root, 'src/data/policies.json');
-const output = join(root, 'src/data/generated/policy-index.json');
-const metaOutput = join(root, 'src/data/generated/catalog-meta.json');
+const generated = join(root, 'src/data/generated');
+
+/** Languages besides English. Each gets a localized catalog and index. */
+export const LANGS = ['es'];
 
 export const INDEX_FIELDS = [
   'id',
@@ -48,10 +56,12 @@ export function toIndexEntry(policy) {
 }
 
 // The latest date any entry was checked against its sources or searched for
-// evaluations: the date the catalog last changed for a reader.
+// evaluations (the date the catalog last changed for a reader), and the earliest
+// start year (where the year filter opens). Shared by every language.
 export function catalogMeta(policies) {
   const dates = policies.flatMap((p) => [p.lastChecked?.date, p.evidenceSearch?.searchedAt]).filter(Boolean);
-  return { updated: dates.sort().at(-1) ?? null };
+  const years = policies.map((p) => p.yearStart);
+  return { updated: dates.sort().at(-1) ?? null, earliestYear: years.length ? Math.min(...years) : null };
 }
 
 // Rewrite only on change so a running dev server does not reload for nothing.
@@ -62,11 +72,22 @@ function writeIfChanged(file, json) {
   return true;
 }
 
+function writeIndex(file, policies) {
+  const json = `${JSON.stringify(policies.map(toIndexEntry))}\n`;
+  if (writeIfChanged(join(generated, file), json)) console.log(`${file}: ${policies.length} entries, ${json.length} bytes`);
+}
+
 function main() {
   const policies = JSON.parse(readFileSync(input, 'utf8'));
-  const json = `${JSON.stringify(policies.map(toIndexEntry))}\n`;
-  if (writeIfChanged(output, json)) console.log(`policy index: ${policies.length} entries, ${json.length} bytes`);
-  writeIfChanged(metaOutput, `${JSON.stringify(catalogMeta(policies))}\n`);
+  writeIndex('policy-index.json', policies);
+  writeIfChanged(join(generated, 'catalog-meta.json'), `${JSON.stringify(catalogMeta(policies))}\n`);
+  for (const lang of LANGS) {
+    const { records, translated } = localizeCatalog(policies, loadTranslations(root, lang));
+    if (writeIfChanged(join(generated, `policies.${lang}.json`), `${JSON.stringify(records)}\n`)) {
+      console.log(`policies.${lang}.json: ${translated} of ${records.length} entries translated`);
+    }
+    writeIndex(`policy-index.${lang}.json`, records);
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) main();
