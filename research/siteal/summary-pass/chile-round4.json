@@ -1,0 +1,62 @@
+{
+  "commit": "1aca21e6",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02T06:00:00Z",
+  "results": [
+    {
+      "id": "chile-actualizacion-politica-de-ninos-ninas-y-2024",
+      "verdict": "OK",
+      "current": "Sets five strategic axes to guarantee access, permanence and progress in education for foreign and migrant children and students at all levels.",
+      "note": "SITEAL host unreachable from here; recorded checks show the document's 2024 imprint. SITEAL record and Mineduc January 2024 launch: five strategic axes for access, permanence and progress of foreign students. 2024-2025 migration policy report records implementation."
+    },
+    {
+      "id": "chile-campana-de-alfabetizacion-contigo-aprendo-2003",
+      "verdict": "OK",
+      "current": "Trained volunteer monitors to teach adults with little or no schooling to read, write and do basic arithmetic.",
+      "note": "OEI national report: campaign ran 2003 to 2009 and 2011 for youth and adults who were illiterate or had under four years of schooling, with a network of volunteer literacy monitors."
+    },
+    {
+      "id": "chile-plan-de-aseguramiento-de-la-calidad-de-la-2024",
+      "verdict": "OK",
+      "current": "Sets coordinated guidance, inspection and support actions of the quality assurance institutions for schools and their owners from 2024 to 2027.",
+      "note": "SITEAL record: coordinated guidance, inspection and support by the quality assurance institutions. Subsecretaría BGI 2025 reports adjusting the Plan SAC 2024-2027. Titled term runs to 2027."
+    },
+    {
+      "id": "chile-plan-de-fortalecimiento-para-los-centros-de-2022",
+      "verdict": "OK",
+      "current": "Sets actions from 2022 to 2026 to strengthen the governance, management and capacities of the 15 state technical training centers.",
+      "note": "Higher education undersecretariat page (October 2026 capture): plan for the fifteen state CFT for 2022-2026, with its balance. Titled term ends in 2026."
+    },
+    {
+      "id": "chile-plan-nacional-leo-primero-y-sumo-primero-2019",
+      "verdict": "OVERSTATES",
+      "current": "Provides reading and math textbooks, teacher guides and training to help students in grades 1 to 4 develop reading comprehension and solve everyday math problems.",
+      "proposedSummary": "Provided reading and math textbooks, classroom libraries and teacher training to help students in grades 1 to 4 of subsidized schools read with comprehension and master basic math.",
+      "evidenceUrl": "https://www.dipres.gob.cl/598/articles-335151_Minuta_Monitoreo_Proceso_2023.pdf",
+      "evidenceQuote": "Tabla 8: Programas que se retiran del proceso de monitoreo 2023 ... Plan Nacional Leo Primero y Sumo Primero ... Descontinuado",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": 2021,
+          "correct": 2019,
+          "evidenceUrl": "https://www.dipres.gob.cl/597/articles-310473_doc_pdf.pdf",
+          "note": "The entry's own year source says 'Año de inicio: 2019'; the 2021 ex ante calls it a reformulated program (Leo Primero began November 2018 and ran from 2019; Sumo Primero was added). The old yearExpect '2021' only matched a coverage table."
+        },
+        {
+          "field": "isActive / implementationStatus / yearEnd",
+          "current": "true / national / none",
+          "correct": "false / ended / 2023",
+          "evidenceUrl": "https://www.dipres.gob.cl/598/articles-335151_Minuta_Monitoreo_Proceso_2023.pdf",
+          "note": "DIPRES 2022 monitoring: 'el programa se encuentra en proceso de cierre' for 2023; the SES and DIPRES 2023 report lists it as discontinued. The 2026 Mineduc page shows only that textbook collections with these names continue inside the general textbook program, which is not the plan."
+        }
+      ],
+      "note": "Old id chile-plan-nacional-leo-primero-y-sumo-primero-2021. Flagged entry. The summary described a running program."
+    },
+    {
+      "id": "chile-proyectos-de-equipamiento-para-establecimientos-2007",
+      "verdict": "OK",
+      "current": "Funds equipment and teacher training for technical-vocational high schools in specialties key to the country's development.",
+      "note": "Revista de Educación 410 (2024): program implemented since 2007; 2024 competition under Res. Exenta 7026. SITEAL record: equipment and teacher training for key specialties."
+    }
+  ]
+}
