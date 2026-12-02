@@ -281,7 +281,9 @@ export default function AboutPage() {
             because listed entries do not carry a list of evaluation studies.
           </p>
           <p className="mt-4">
-            The data and the code are released under the MIT license.
+            The data is released under the Creative Commons Attribution 4.0 license (CC BY 4.0):
+            you can reuse it for any purpose if you credit the source. The code is released under
+            the MIT license.
           </p>
           <h3 className="mt-8 font-sans text-base font-medium tracking-normal text-foreground">
             How to cite

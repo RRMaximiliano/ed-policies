@@ -169,4 +169,4 @@ Evaluation studies were found through:
 
 ## License
 
-MIT
+The data (`src/data/policies.json`, the downloads and `research/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse it for any purpose with credit (see `LICENSE-DATA` and `CITATION.cff`). The code is licensed under MIT (see `LICENSE`).

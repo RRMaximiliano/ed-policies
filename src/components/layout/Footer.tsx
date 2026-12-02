@@ -44,7 +44,7 @@ export function Footer() {
 
       <div className="shell-wide">
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 border-t border-border py-5 text-muted-foreground">
-          <span>MIT license</span>
+          <span>Data CC BY 4.0, code MIT</span>
           <span aria-hidden>·</span>
           <a
             href={`${GITHUB_URL}/blob/main/src/data/policies.json`}

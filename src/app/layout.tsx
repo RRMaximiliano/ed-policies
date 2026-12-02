@@ -70,7 +70,7 @@ export default function RootLayout({
     description:
       'A catalog of education policies implemented across Latin America and the Caribbean, with evidence ratings and evaluation studies where research exists.',
     url: SITE_URL,
-    license: 'https://opensource.org/licenses/MIT',
+    license: 'https://creativecommons.org/licenses/by/4.0/',
     distribution: [
       {
         '@type': 'DataDownload',
