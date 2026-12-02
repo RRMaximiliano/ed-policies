@@ -1,0 +1,762 @@
+{
+  "base": "e02c2985",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "countries": [
+    "brazil",
+    "chile",
+    "colombia",
+    "venezuela",
+    "belize",
+    "haiti",
+    "jamaica",
+    "barbados",
+    "bahamas",
+    "suriname",
+    "trinidad-and-tobago",
+    "guyana",
+    "saint-vincent-and-the-grenadines"
+  ],
+  "results": [
+    {
+      "id": "bolsa-familia",
+      "verdict": "OK"
+    },
+    {
+      "id": "familias-en-accion",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-jornada-escolar-completa",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-voucher-system",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-cotas",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ser-pilo-paga",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "La matrícula en universidades privadas de alta calidad impulsó ese aumento y cerró la brecha socioeconómica de matrícula entre estudiantes de alto rendimiento.",
+          "after": "El aumento se debió a la matrícula en universidades privadas de alta calidad, y la elegibilidad cerró la brecha socioeconómica de matrícula entre estudiantes de alto rendimiento.",
+          "why": "The Spanish made private-college enrollment the subject that closed the gap; in the English, eligibility closed the gap and private colleges drove the enrollment rise."
+        }
+      ]
+    },
+    {
+      "id": "chile-crece-contigo",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-pnae",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-mais-educacao",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-inclusion",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "presentan 0.06 desviaciones estándar más que los gratuitos",
+          "after": "presentan 0.06 desviaciones estándar más de segregación local que los gratuitos",
+          "why": "The measured quantity (local segregation) was dropped, leaving \"0.06 SD more\" of nothing."
+        }
+      ]
+    },
+    {
+      "id": "colombia-tutoring",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[3]",
+          "before": "Ofrecer soluciones costo-efectivas",
+          "after": "Ofrecer refuerzo escolar costo-efectivo",
+          "why": "\"Remediation\" was dropped, leaving an empty \"solutions\"."
+        }
+      ]
+    },
+    {
+      "id": "chile-gratuidad",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-ceara-literacy",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-de-cero-a-siempre",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[0]",
+          "before": "Garantizar el desarrollo integrado de la primera infancia",
+          "after": "Garantizar el desarrollo integral de la primera infancia",
+          "why": "The policy's legal term (Ley 1804 de 2016) is \"desarrollo integral\"; \"desarrollo integrado\" is a calque."
+        },
+        {
+          "field": "objectives[3]",
+          "before": "Apoyo a las familias",
+          "after": "Apoyar a las familias",
+          "why": "Objectives are infinitives; this one was a noun phrase."
+        }
+      ]
+    },
+    {
+      "id": "colombia-jornada-unica",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-pae",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "aunque los desafíos con la calidad de la implementación, la seguridad alimentaria y la corrupción han afectado al programa.",
+          "after": "aunque los problemas de calidad de la implementación, de inocuidad de los alimentos y de corrupción han afectado al programa.",
+          "why": "\"Food safety\" is \"inocuidad alimentaria\"; \"seguridad alimentaria\" means food security, a different concept. Also removes the calque \"desafíos con\"."
+        },
+        {
+          "field": "impactSummary",
+          "before": "La corrupción y la calidad desigual han afectado",
+          "after": "Los casos de corrupción y la calidad desigual han afectado",
+          "why": "English says \"corruption cases\"; the Spanish generalized to corruption as such."
+        }
+      ]
+    },
+    {
+      "id": "chile-teacher-evaluation",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-generacion-e",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "redujo los puntajes de los estudiantes elegibles por necesidad económica",
+          "after": "redujo los puntajes en el examen al final de la educación media de los estudiantes elegibles por necesidad económica",
+          "why": "The outcome (exit-exam scores) was dropped, leaving unspecified \"scores\"."
+        }
+      ]
+    },
+    {
+      "id": "brazil-novo-mais-educacao",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-volunteer-tutoring",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-psugo",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-misiones-educativas",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-pe-de-meia",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-nueva-educacion-publica",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-path",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-papas-al-dia",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-pedagogical-innovation-project",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-ceara-classroom-observation-coaching",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-escuela-nueva",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Combina guías de ritmo propio, pedagogía activa, promoción flexible y participación comunitaria en un modelo rural multigrado de Vicky Colbert, Oscar Mogollón y Beryl Levinger de mediados de los 1970, adoptado como política rural en los 1980 y replicado fuera.",
+          "after": "Combina guías de ritmo propio, pedagogía activa, promoción flexible y participación comunitaria en un modelo rural multigrado de Colbert, Mogollón y Levinger (mediados de los años 1970), política rural nacional desde los años 1980 y replicado en otros países.",
+          "why": "\"Replicado fuera\" is incomplete Spanish for \"replicated internationally\"; \"de los 1970\" is unnatural; \"national\" was dropped. First names cut to stay within 260 characters."
+        },
+        {
+          "field": "summaryLong",
+          "before": "Escuela Nueva surgió en 1975 como una mejora en las escuelas unitarias rurales de un solo docente de Colombia, formalizando un modelo en el que uno o dos docentes administran varios grados simultáneamente utilizando guías estructuradas de autoinstrucciones, gobierno estudiantil, rincones de aprendizaje de aula, promoción flexible y fuerte participación comunitaria. Con el apoyo de la Federación de Cafeteros, el Banco Interamericano de Desarrollo y más tarde el Banco Mundial, el programa se expandió de escuelas piloto a aproximadamente 8,000 escuelas en 1986 y luego fue escalado como política nacional hacia unas 20,000 escuelas rurales. El modelo ha sido adaptado en numerosos países y es sostenido en Colombia por el Ministerio de Educación Nacional y por la Fundación Escuela Nueva Volvamos a la Gente, fundada por Vicky Colbert, cuya obra ha recibido reconocimiento internacional incluyendo el Premio Yidan.",
+          "after": "Escuela Nueva surgió en 1975 como una mejora de las escuelas rurales unitarias de un solo docente en Colombia. Formalizó un modelo en el que uno o dos docentes atienden varios grados a la vez con guías de autoaprendizaje estructuradas, gobierno estudiantil, rincones de aprendizaje en el aula, promoción flexible y una fuerte participación comunitaria. Con el apoyo de la Federación Nacional de Cafeteros, el Banco Interamericano de Desarrollo y más tarde el Banco Mundial, el programa pasó de escuelas piloto a unas 8,000 escuelas en 1986 y luego se extendió como política nacional a cerca de 20,000 escuelas rurales. El modelo se ha adaptado en numerosos países y en Colombia lo mantienen el Ministerio de Educación Nacional y la Fundación Escuela Nueva Volvamos a la Gente, creada por Vicky Colbert, cuyo trabajo ha recibido reconocimientos internacionales como el Premio Yidan.",
+          "why": "Literal translation with calques (\"fue escalado\", \"es sostenido por\", \"incluyendo\", \"guías de autoinstrucciones\", \"administran varios grados\"); the official name is Federación Nacional de Cafeteros. Meaning unchanged."
+        },
+        {
+          "field": "mechanisms",
+          "before": "para que los niños que pierden tiempo para cosechas puedan reanudarse sin repetir",
+          "after": "para que los niños que faltan a clases por las cosechas puedan retomar sus estudios sin repetir el grado",
+          "why": "\"Puedan reanudarse\" is ungrammatical (the children cannot \"resume themselves\") and \"pierden tiempo para cosechas\" is a calque."
+        },
+        {
+          "field": "keyFindings[1]",
+          "before": "las escuelas Escuela Nueva tuvieron",
+          "after": "las escuelas de Escuela Nueva tuvieron",
+          "why": "Missing preposition."
+        }
+      ]
+    },
+    {
+      "id": "colombia-todos-a-aprender",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "El Programa Todos a Aprender, el programa para la transformación de la calidad educativa, fue lanzado",
+          "after": "El Programa Todos a Aprender, formalmente Programa para la Transformación de la Calidad Educativa, fue lanzado",
+          "why": "\"Formally\" was dropped, so the formal program name read as a description."
+        },
+        {
+          "field": "summaryLong",
+          "before": "En virtud del artículo 125 de la Ley No 2294 de 2023, la Directiva Ministerial No 003 de 2023 la convirtió en PTA/FI 3.0, el Programa de Tutorías para el Aprendizaje y la Formación Integral, que una respuesta ministerial de noviembre de 2026 confirma que sigue funcionando.",
+          "after": "En virtud del artículo 125 de la Ley 2294 de 2023, la Directiva Ministerial 003 de 2023 lo convirtió en PTA/FI 3.0, el Programa de Tutorías para el Aprendizaje y la Formación Integral. Una respuesta del ministerio de noviembre de 2026 confirma que sigue en funcionamiento.",
+          "why": "Colombian citation form is \"Ley 2294 de 2023\" (\"No\" is not an abbreviation); \"la convirtió\" had the wrong gender for \"el programa\"; \"que ... confirma que\" was ungrammatical."
+        },
+        {
+          "field": "mechanisms",
+          "before": "y asigna a cada tutor, un docente destacado",
+          "after": "y asigna a cada una un tutor, un docente destacado",
+          "why": "\"Asigna a cada tutor\" reads as assigning each tutor (or assigning something to each tutor); the English says each school is assigned a tutor."
+        },
+        {
+          "field": "mechanisms",
+          "before": "modelan y observan las lecciones",
+          "after": "modelan y observan clases",
+          "why": "\"Lecciones\" is a calque of \"lessons\"; the Colombian term is \"clases\"."
+        },
+        {
+          "field": "mechanisms",
+          "before": "acordes con las normas nacionales",
+          "after": "acordes con los estándares nacionales",
+          "why": "\"National standards\" are \"estándares\" (estándares básicos de competencias), not \"normas\" (regulations)."
+        },
+        {
+          "field": "objectives[3]",
+          "before": "Cerrar las brechas rurales urbanas",
+          "after": "Cerrar las brechas entre zonas urbanas y rurales",
+          "why": "\"Brechas rurales urbanas\" is not grammatical Spanish."
+        },
+        {
+          "field": "keyOutcomes[0].metric",
+          "before": "Rendimiento de las pruebas Saber",
+          "after": "Rendimiento en las pruebas Saber",
+          "why": "Wrong preposition: the performance is students' performance on the tests, not the tests' performance."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-canaima-educativo",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-fundef-fundeb",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-prouni",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-ideb",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "El Ideb es un instrumento de medición y rendición de cuentas y no hay consenso",
+          "after": "El Ideb es un instrumento de medición y rendición de cuentas, no una intervención, y no hay consenso",
+          "why": "\"Rather than an intervention\" was dropped; it is the reason given for why no causal estimate exists."
+        }
+      ]
+    },
+    {
+      "id": "chile-sep",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Elevó sustancialmente en 2008 la subvención por estudiante prioritario (en situación de vulnerabilidad socioeconómica) en Chile, prohibió cobrarle y condicionó los fondos adicionales a planes de mejora escolar y convenios de rendición de cuentas.",
+          "after": "Paga desde 2008 en Chile una subvención sustancialmente mayor por cada estudiante prioritario (en situación de vulnerabilidad socioeconómica), prohíbe cobrarle y condiciona los fondos adicionales a planes de mejora escolar y convenios de rendición de cuentas.",
+          "why": "The English is present tense (the SEP is in force: \"pays\", \"bans\", \"conditions\"); the Spanish past tense presented it as a one-time 2008 change."
+        }
+      ]
+    },
+    {
+      "id": "chile-p900",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-computadores-para-educar-1999",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "fue creado por CONPES documento 3063 de 1999",
+          "after": "fue creado por el documento CONPES 3063 de 1999",
+          "why": "Citation form of a CONPES document is \"documento CONPES 3063\"."
+        },
+        {
+          "field": "keyOutcomes[4].effect",
+          "before": "después de cuatro años de exposición a la escuela y 21.4 por ciento después de ocho",
+          "after": "después de cuatro años de exposición de la escuela al programa y 21.4 por ciento después de ocho",
+          "why": "\"School exposure\" is the school's years in the program; \"exposición a la escuela\" says years of exposure to school."
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "En una evaluación aleatoria de dos años",
+          "after": "En una evaluación con asignación aleatoria de dos años",
+          "why": "\"Evaluación aleatoria\" says the evaluation itself was random; the English is a randomized evaluation."
+        }
+      ]
+    },
+    {
+      "id": "colombia-decreto-ley-1278-de-2002-2002",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "encuentran que los docentes evaluados elevan",
+          "after": "encuentran que los docentes seleccionados por concurso elevan",
+          "why": "\"Screened\" teachers are those selected by the entry exam; \"evaluados\" suggests performance-evaluated teachers."
+        },
+        {
+          "field": "mechanisms",
+          "before": "En la práctica, muchas vacantes se cubren con docentes temporales que no han aprobado el examen de ingreso.",
+          "after": "En la práctica, muchas vacantes se cubrieron con docentes provisionales que no habían aprobado el examen de ingreso.",
+          "why": "Tense shifted from past (\"were filled\") to a present-day claim; Colombian term for temporary teachers is \"docentes provisionales\"."
+        },
+        {
+          "field": "keyOutcomes[2].metric",
+          "before": "Inscripción y graduación en la universidad",
+          "after": "Matrícula y graduación universitarias",
+          "why": "Glossary: enrollment = matrícula; the impactSummary already uses \"matrícula\"."
+        }
+      ]
+    },
+    {
+      "id": "colombia-ley-119-de-1994-1994",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "mechanisms",
+          "before": "en persona, virtualmente o a distancia",
+          "after": "de forma presencial, virtual o a distancia",
+          "why": "Unnatural calque; the SENA term is \"presencial\"."
+        },
+        {
+          "field": "mechanisms",
+          "before": "Sus principales ingresos son una contribución mensual a las nóminas pagadas por los empleadores, incluidos los gobiernos nacionales y territoriales, y está dirigida por",
+          "after": "Su principal ingreso es un aporte mensual sobre la nómina que pagan los empleadores, incluidas la nación y las entidades territoriales, y está dirigido por",
+          "why": "The Spanish said a contribution \"to payrolls that are paid by employers\" rather than a payroll levy paid by employers; \"gobiernos nacionales\" is plural for the one nation; \"dirigida\" disagreed with \"el SENA\"."
+        }
+      ]
+    },
+    {
+      "id": "colombia-ley-60-de-1993-1993",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "Un estudio estima los costos y las fronteras de producción de la educación pública en 24 departamentos, en comparación con 1987 a 1993 y 1994 a 1999, período en que se aplicaron la Ley 60 y la Ley general de educación de 1994.",
+          "after": "Un estudio estima fronteras de costos y de producción de la educación pública en 24 departamentos y compara el período 1987 a 1993 con el de 1994 a 1999, en el que se aplicaron la Ley 60 y la Ley General de Educación de 1994.",
+          "why": "The Spanish said the study estimates costs (not cost frontiers) and garbled which periods are compared; the law's official name is Ley General de Educación."
+        }
+      ]
+    },
+    {
+      "id": "colombia-ley-715-de-2001-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-beca-vocacion-de-profesor-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-19-410-1995",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-de-calidad-y-equidad-de-la-educacion-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-que-crea-corporacion-denominada-junta-1970",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-que-crea-el-sistema-de-desarrollo-2016",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-que-establece-normas-para-el-financiamiento-2005",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-que-modifica-la-ley-18-591-y-establece-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-liceos-bicentenario-de-excelencia-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-de-acompanamiento-y-acceso-efectivo-a-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-de-alimentacion-escolar-1964",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-educativo-alternativo-de-atencion-del-1990",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-habilidades-para-la-vida-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-yo-elijo-mi-pc-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-exame-nacional-do-ensino-medio-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-fundo-de-financiamento-estudantil-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-do-piso-salarial-profissional-nacional-do-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-politica-nacional-de-formacao-de-profissionais-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-caminho-da-escola-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-crianca-feliz-2016",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-dinheiro-direto-na-escola-1995",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-das-escolas-civico-militares-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-de-acesso-ao-ensino-tecnico-e-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-de-apoio-ao-transporte-do-2004",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-de-assistencia-estudantil-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-de-renda-minima-vinculada-a-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-rede-federal-de-educacao-profissional-cientifica-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-sistema-de-selecao-unificada-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-sistema-universidade-aberta-do-brasil-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-fundacion-del-estado-para-la-orquesta-nacional-1979",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-bpc-na-escola-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-nacional-de-reestruturacao-e-aquisicao-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-modelos-educativos-flexibles-2006",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "certificadas las adoptan en sus escuelas",
+          "after": "certificadas los adoptan en sus escuelas",
+          "why": "\"Las\" pointed to the guidelines; in the English the secretariats adopt the models."
+        },
+        {
+          "field": "mechanisms",
+          "before": "en su proyecto de educación institucional",
+          "after": "en su proyecto educativo institucional",
+          "why": "The official Colombian term is Proyecto Educativo Institucional (PEI)."
+        }
+      ]
+    },
+    {
+      "id": "colombia-programa-de-articulacion-del-sena-con-la-2003",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "con escuelas que aún no lo habían hecho",
+          "after": "con escuelas que no lo habían hecho",
+          "why": "\"Aún\" (not yet) adds a not-yet-treated comparison the English does not state."
+        }
+      ]
+    },
+    {
+      "id": "colombia-programa-jovenes-en-accion-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "con una puntaje del Sisbén",
+          "after": "con un puntaje del Sisbén",
+          "why": "Gender agreement error."
+        },
+        {
+          "field": "summaryLong",
+          "before": "En 2017 los aprendices del SENA podrían recibir",
+          "after": "En 2017 los aprendices del SENA podían recibir",
+          "why": "Conditional \"podrían\" turns a fact about 2017 into a hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "colombia-proyecto-acceso-con-calidad-a-la-educacion-2002",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Fue dirigido por ICETEX, la agencia estatal de préstamos estudiantiles, que antes de ACCES financió solo la mitad de la matrícula, requirió el reembolso justo después de la graduación y cobró intereses no subsidiados.",
+          "after": "Lo administró el ICETEX, la entidad estatal de crédito educativo, que antes de ACCES financiaba solo la mitad de la matrícula, exigía el pago justo después de la graduación y cobraba intereses sin subsidio.",
+          "why": "The preterite made ICETEX's standing pre-ACCES rules read as one-off events; imperfect restores \"used to\". Calques removed."
+        },
+        {
+          "field": "summaryLong",
+          "before": "Bajo ACCES, los estudiantes de los dos estratos socioeconómicos más pobres podrían tomar prestado hasta el 75 por ciento de la matrícula a una tasa de interés real cero, sin garantía y un período de gracia de un año después de la graduación. Los estudiantes del estrato 3 podrían pedir prestado hasta el 50 por ciento a cero interés real.",
+          "after": "Con ACCES, los estudiantes de los dos estratos socioeconómicos más pobres podían financiar con crédito hasta el 75 por ciento de la matrícula a una tasa de interés real de cero, sin garantía y con un período de gracia de un año después de la graduación. Los estudiantes del estrato 3 podían financiar hasta el 50 por ciento a una tasa de interés real de cero.",
+          "why": "Conditional \"podrían\" made the loan terms hypothetical; \"tomar prestado\" and \"a cero interés real\" are calques."
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "Con datos nacionales y una comparación en torno a",
+          "after": "Con datos nacionales y una comparación de solicitantes de bajos ingresos en torno a",
+          "why": "The population (low-income applicants) was dropped."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-students-loan-fund-act-1971",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-projet-education-pour-tous-phase-i-2007",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Projet Éducation pour Tous",
+          "after": "Projet Éducation pour tous",
+          "why": "Official name is \"Projet Éducation pour tous\" (nameLocal, and the PSUGO entry); \"Tous\" was title-cased."
+        }
+      ]
+    },
+    {
+      "id": "haiti-projet-education-pour-tous-phase-ii-2011",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Projet Éducation pour Tous",
+          "after": "Projet Éducation pour tous",
+          "why": "Official name is \"Projet Éducation pour tous\" (nameLocal); \"Tous\" was title-cased."
+        }
+      ]
+    },
+    {
+      "id": "barbados-education-sector-enhancement-program-1998",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "El programa se amplió y reestructuró en 2005",
+          "after": "El programa se prorrogó y reestructuró en 2005",
+          "why": "\"Extended\" here is an extension in time (planned seven years from 1999, last disbursement 2009); \"se amplió\" reads as an expansion of scope."
+        }
+      ]
+    },
+    {
+      "id": "barbados-skills-for-the-future-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-national-school-breakfast-programme-2023",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-second-basic-education-improvement-program-2nd-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-second-basic-education-improvement-program-2nd-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-school-nutrition-programme-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-secondary-education-modernization-1999",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-guyana-early-childhood-education-project-2015",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "La comparación es simple:",
+          "after": "La comparación es rudimentaria:",
+          "why": "\"Crude\" is a caveat about an unadjusted comparison; \"simple\" softens it to a neutral description."
+        }
+      ]
+    },
+    {
+      "id": "guyana-guyana-education-for-all-fast-track-initiative-2004",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-guyana-education-sector-improvement-project-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-guyana-education-sector-program-project-2021",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-improving-teacher-education-project-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-education-quality-improvement-program-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-education-quality-improvement-program-eqip-ii-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-education-upliftment-project-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-decreto-97-que-reglamenta-el-programa-de-becas-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-modalidad-educativa-conozca-a-su-hijo-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-enlaces-1992",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-ley-de-servicio-comunitario-del-estudiante-de-2005",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-pacto-nacional-pela-alfabetizacao-na-idade-certa-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "porque los docentes decidían si participar y quienes participaron estaban mejor calificados.",
+          "after": "porque los docentes decidían si participar y quienes participaron tenían más formación que quienes no participaron.",
+          "why": "\"Mejor calificados\" can read as \"better rated\"; the English says participants were better qualified than non-participants, and the comparison group was dropped. This is the selection caveat behind the authors calling the result a correlation."
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-de-apoio-a-planos-de-reestruturacao-e-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-human-development-service-2017",
+      "verdict": "OK"
+    }
+  ],
+  "listedNameFixes": [
+    {
+      "id": "venezuela-decreto-con-rango-valor-y-fuerza-de-ley-del-2014",
+      "field": "name",
+      "before": "Ley del Instituto Nacional de Capacitación y Educación Socialista (2014)",
+      "after": "Decreto Ley del Instituto Nacional de Capacitación y Educación Socialista (2014)",
+      "why": "Listed-entry name check: nameLocal is \"Decreto con Rango, Valor y Fuerza de Ley ...\", a decree-law, as the 2008 entry's Spanish name already says; \"Ley\" mislabels the instrument."
+    },
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "field": "name",
+      "before": "Bibliotecas escolares CRA",
+      "after": "Bibliotecas Escolares CRA",
+      "why": "Listed-entry name check: the official program name (nameLocal) is \"Bibliotecas Escolares CRA\"."
+    }
+  ]
+}
