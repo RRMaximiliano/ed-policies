@@ -144,7 +144,9 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
         ))}
       </svg>
 
-      <figcaption className="mt-3 flex flex-col gap-2">
+      {/* Below lg the map is drawn small beside the hero counts, too narrow for
+          a caption and legend; the filter line names a selected country. */}
+      <figcaption className="mt-3 hidden flex-col gap-2 lg:flex">
         <span className="min-h-[1.5em] text-sm text-foreground">
           {shown ? countLabel(shown, countOf(shown)) : t.map.caption}
         </span>
