@@ -1,0 +1,1088 @@
+{
+  "base": "e02c2985",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "group": "2",
+  "countries": [
+    "mexico",
+    "uruguay",
+    "peru",
+    "argentina",
+    "ecuador",
+    "honduras",
+    "el-salvador",
+    "dominican-republic",
+    "bolivia",
+    "paraguay",
+    "guatemala",
+    "costa-rica",
+    "panama",
+    "nicaragua",
+    "cuba"
+  ],
+  "results": [
+    {
+      "id": "progresa-oportunidades-prospera",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-carrera-magisterial",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-intercultural-bilingual",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "encontraron poca evidencia de que la educación intercultural bilingüe esté asociada con mayores puntuaciones matemáticas",
+          "after": "encontraron evidencia débil de que la educación intercultural bilingüe se asocia con puntajes más altos en matemáticas",
+          "why": "\"weak evidence\" became \"poca evidencia\" (little evidence); restores the hedge as written"
+        }
+      ]
+    },
+    {
+      "id": "mexico-becas-benito-juarez",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[1].effect",
+          "before": "Efectos concentrados en municipios de baja marginalización",
+          "after": "Efectos concentrados en municipios de baja marginación",
+          "why": "Mexican official term is marginación, as used elsewhere in the entry"
+        }
+      ]
+    },
+    {
+      "id": "mexico-puebla-school-grants",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-poder-dropout-prevention",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-escuelas-tiempo-completo",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[1]",
+          "before": "La ampliación de la jornada escolar elemental",
+          "after": "La ampliación de la jornada escolar en primaria",
+          "why": "\"elemental\" is a calque of elementary school"
+        }
+      ]
+    },
+    {
+      "id": "mexico-la-escuela-es-nuestra",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-2013-education-reform",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Los docentes con plaza que reprobaron la evaluación tres veces podrían ser retirados",
+          "after": "Los docentes con plaza que reprobaran la evaluación tres veces podían ser retirados",
+          "why": "tense: past possibility, not conditional"
+        },
+        {
+          "field": "summaryLong",
+          "before": "López Obrador lo derogó",
+          "after": "López Obrador la derogó",
+          "why": "pronoun must agree with la reforma"
+        },
+        {
+          "field": "impactSummary",
+          "before": "produjo nuevos ingresos con mayores habilidades cognitivas",
+          "after": "produjo nuevos docentes con mayores habilidades cognitivas",
+          "why": "\"nuevos ingresos\" reads as new income"
+        },
+        {
+          "field": "objectives[0]",
+          "before": "reglas basadas en el mérito, basadas en exámenes para",
+          "after": "reglas basadas en el mérito y en exámenes para",
+          "why": "awkward repetition"
+        },
+        {
+          "field": "objectives[3]",
+          "before": "en la enseñanza básica y secundaria superior",
+          "after": "en la educación básica y media superior",
+          "why": "glossary: upper secondary is educación media superior in Mexico"
+        }
+      ]
+    },
+    {
+      "id": "mexico-telesecundaria",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "sirviendo a alrededor de 1.5 millones",
+          "after": "y atiende a alrededor de 1.5 millones",
+          "why": "gerund calque"
+        },
+        {
+          "field": "summaryLong",
+          "before": "más grandes y más largos del mundo",
+          "after": "más grandes y de mayor trayectoria del mundo",
+          "why": "\"longest-running\" is not \"más largos\""
+        },
+        {
+          "field": "mechanisms",
+          "before": "a través de los segmentos televisados, acompañando libros de trabajo y evaluaciones",
+          "after": "a través de los segmentos televisados, los cuadernos de trabajo que los acompañan y las evaluaciones",
+          "why": "mistranslation: \"accompanying workbooks\" is a noun phrase, not the teacher accompanying"
+        }
+      ]
+    },
+    {
+      "id": "mexico-decreto-que-crea-el-colegio-nacional-de-1978",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[0]",
+          "before": "Formación de profesionales",
+          "after": "Formar profesionales",
+          "why": "objectives are infinitives"
+        },
+        {
+          "field": "objectives[1]",
+          "before": "educación técnica secundaria superior",
+          "after": "educación media superior técnica",
+          "why": "glossary: upper secondary is educación media superior in Mexico"
+        }
+      ]
+    },
+    {
+      "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-de-estancias-infantiles-para-apoyar-a-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-escuelas-de-calidad-2001",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "y no se midió un efecto en escuelas indígenas",
+          "after": "y no hubo un efecto medible en escuelas indígenas",
+          "why": "\"no measurable effect\" became \"no effect was measured\""
+        }
+      ]
+    },
+    {
+      "id": "mexico-reforma-a-los-articulos-3o-y-31-constitucionales-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[1]",
+          "before": "plazas en la escuela secundaria superior",
+          "after": "plazas en la educación media superior",
+          "why": "glossary: upper secondary is educación media superior in Mexico"
+        }
+      ]
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-1993-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-2002-2002",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "mechanisms",
+          "before": "El Estado se vio obligado a proporcionar educación preescolar como parte de la educación básica y a los padres a matricular a sus hijos.",
+          "after": "El Estado quedó obligado a impartir educación preescolar como parte de la educación básica, y los padres, a matricular a sus hijos.",
+          "why": "\"se vio obligado\" means forced by circumstance; sentence was ungrammatical"
+        }
+      ]
+    },
+    {
+      "id": "mexico-programa-enciclomedia-2003",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "de los cursos quinto y sexto",
+          "after": "de los grados quinto y sexto",
+          "why": "grade is grado in Mexico"
+        },
+        {
+          "field": "summaryLong",
+          "before": "Las aulas estaban equipadas por fases",
+          "after": "Las aulas se equiparon por fases",
+          "why": "passive of state misreads the phased rollout"
+        },
+        {
+          "field": "mechanisms",
+          "before": "El Secretaría",
+          "after": "La Secretaría",
+          "why": "gender agreement"
+        }
+      ]
+    },
+    {
+      "id": "mexico-acuerdo-nacional-para-la-modernizacion-de-la-1992",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "iba desde cero en Hidalgo y más del 40 por ciento",
+          "after": "iba desde cero en Hidalgo hasta más del 40 por ciento",
+          "why": "range construction"
+        },
+        {
+          "field": "mechanisms",
+          "before": "el gobierno federal se hizo cargo de los planes de estudio nacionales",
+          "after": "el gobierno federal conservó la responsabilidad de los planes de estudio nacionales",
+          "why": "\"kept responsibility\" became \"took over\""
+        },
+        {
+          "field": "keyOutcomes[1].metric",
+          "before": "Disparidades entre Estados",
+          "after": "Disparidades entre estados",
+          "why": "sentence case"
+        }
+      ]
+    },
+    {
+      "id": "mexico-programa-construye-t-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-habilidades-digitales-para-todos-2009",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "mechanisms",
+          "before": "Con arreglo a las normas de funcionamiento anuales",
+          "after": "Con base en las reglas de operación anuales",
+          "why": "official Mexican term is reglas de operación"
+        }
+      ]
+    },
+    {
+      "id": "mexico-programa-nacional-de-becas-para-la-educacion-2001",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "sus estudios técnicos de grado o superiores",
+          "after": "sus estudios de licenciatura o de técnico superior universitario",
+          "why": "mistranslation of \"undergraduate or advanced technical studies\""
+        },
+        {
+          "field": "summaryLong",
+          "before": "con el aumento de la cantidad con el año de estudio",
+          "after": "con un monto que aumentaba según el año de estudio",
+          "why": "unnatural phrasing"
+        }
+      ]
+    },
+    {
+      "id": "plan-ceibal",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-preschool-attendance-nudges",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-escuelas-tiempo-completo",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "mejoraron sus resultados en unos 0.07 desviaciones",
+          "after": "mejoraron sus resultados en unas 0.07 desviaciones",
+          "why": "gender agreement"
+        },
+        {
+          "field": "impactSummary",
+          "before": "La evidencia es creíble y se basa en diseños no experimentales",
+          "after": "La evidencia es creíble, aunque se basa en diseños no experimentales",
+          "why": "English \"credible but rests on non-experimental designs\" is a caveat; \"y\" dropped it"
+        }
+      ]
+    },
+    {
+      "id": "uruguay-maestros-comunitarios",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-asignaciones-familiares-plan-de-equidad-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-centros-maria-espinola-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-formacion-profesional-basica-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-acciones-afirmativas-para-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-educacion-inicial-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-del-fondo-de-solidaridad-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-del-instituto-nacional-de-empleo-y-formacion-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-plan-caif-centros-de-atencion-a-la-infancia-y-la-1988",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-programa-de-escuelas-aprender-atencion-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-uruguay-crece-contigo-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-programa-aulas-comunitarias-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-juntos",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-qali-warma",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Decreto Supremo 010-2024-MIDIS lo renombró",
+          "after": "El Decreto Supremo 010-2024-MIDIS lo renombró",
+          "why": "missing article"
+        },
+        {
+          "field": "summaryLong",
+          "before": "y Decreto Supremo 006-2025-MIDIS aprobó",
+          "after": "y el Decreto Supremo 006-2025-MIDIS aprobó",
+          "why": "missing article"
+        },
+        {
+          "field": "summaryLong",
+          "before": "creado por Decreto Supremo 008-2025-MIDIS",
+          "after": "creado por el Decreto Supremo 008-2025-MIDIS",
+          "why": "missing article"
+        },
+        {
+          "field": "objectives[2]",
+          "before": "Apoyo a la asistencia a la escuela",
+          "after": "Apoyar la asistencia escolar",
+          "why": "objectives are infinitives"
+        }
+      ]
+    },
+    {
+      "id": "peru-educacion-intercultural",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "En un examen cualitativo regional de la educación bilingüe intercultural indígena en América Latina, incluido el Perú, se describe la ampliación de la oferta y el reconocimiento de políticas junto con una aplicación desigual.",
+          "after": "Una revisión cualitativa regional de la educación intercultural bilingüe indígena en América Latina, incluido el Perú, describe la ampliación de la oferta y el reconocimiento en las políticas, junto con una implementación desigual.",
+          "why": "term order (educación intercultural bilingüe), \"reconocimiento de políticas\" misread policy recognition; consistent with impactSummary"
+        }
+      ]
+    },
+    {
+      "id": "peru-teacher-reform",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-beca-18",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Al tiempo que aumenta el acceso, el programa enfrenta desafíos con la discriminación, retención e integración de estudiantes indígenas y rurales.",
+          "after": "Aunque amplía el acceso, el programa enfrenta dificultades de discriminación, permanencia e integración de los estudiantes indígenas y rurales.",
+          "why": "calque (\"desafíos con\"); retention is permanencia"
+        },
+        {
+          "field": "keyOutcomes[2].metric",
+          "before": "Discriminación denunciada",
+          "after": "Discriminación reportada",
+          "why": "\"denunciada\" implies a formal complaint; the survey measured self-reports"
+        },
+        {
+          "field": "keyOutcomes[2].effect",
+          "before": "citan el estatus de beca como la razón principal",
+          "after": "citan su condición de becario como la razón principal",
+          "why": "calque"
+        },
+        {
+          "field": "keyFindings[2]",
+          "before": "el 28 por ciento de los becarios denunció haber sido discriminados en el campus al menos una vez, y el 78 por ciento de ellos dio su estatus de becario",
+          "after": "el 28 por ciento de los becarios reportó haber sido discriminado en el campus al menos una vez, y el 78 por ciento de ellos dio su condición de becario",
+          "why": "\"denunció\" implies a formal complaint; agreement; calque"
+        }
+      ]
+    },
+    {
+      "id": "peru-mate-raymi",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "quechua chanka en Ayacucho rural, Apurímac y Huancavelica",
+          "after": "quechua chanka en zonas rurales de Ayacucho, Apurímac y Huancavelica",
+          "why": "\"rural\" applies to all three regions in the English"
+        }
+      ]
+    },
+    {
+      "id": "peru-coar",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-aprendo-en-casa",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[0]",
+          "before": "durante el cierre de las escuelas COVID-19",
+          "after": "durante el cierre de las escuelas por la COVID-19",
+          "why": "ungrammatical"
+        }
+      ]
+    },
+    {
+      "id": "peru-jornada-escolar-completa-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-que-modifica-la-ley-del-profesorado-en-lo-2007",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "mechanisms",
+          "before": "Los docentes ingresan en la carrera aprobando una evaluación de ingreso y necesitan nuevas evaluaciones",
+          "after": "Los docentes ingresaban en la carrera aprobando una evaluación de ingreso y necesitaban nuevas evaluaciones",
+          "why": "tense: the English describes a repealed regime in the past"
+        }
+      ]
+    },
+    {
+      "id": "peru-ley-universitaria-2014",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "en el que el SUNEDU evaluaba",
+          "after": "en el que la SUNEDU evaluaba",
+          "why": "gender agreement (la Superintendencia)"
+        }
+      ]
+    },
+    {
+      "id": "peru-programa-nacional-cuna-mas-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Comenzó desde cero en 2012, el servicio de visitas a domicilio llegó",
+          "after": "Creado desde cero en 2012, el servicio de visitas domiciliarias llegó",
+          "why": "ungrammatical run-on"
+        }
+      ]
+    },
+    {
+      "id": "peru-programa-nacional-de-becas-y-credito-educativo-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "incluyendo Beca 18, que tiene su propio catálogo,",
+          "after": "entre ellas Beca 18, que tiene su propia entrada en el catálogo,",
+          "why": "\"own catalog entry\" mistranslated as \"own catalog\""
+        },
+        {
+          "field": "keyOutcomes[0].effect",
+          "before": "Ningún efecto significativo hasta 2019 o 2020",
+          "after": "Ningún efecto significativo hasta 2019 ni en 2020",
+          "why": "\"through 2019 or in 2020\" read as a range"
+        }
+      ]
+    },
+    {
+      "id": "peru-compromisos-de-desempeno-2014",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[0].metric",
+          "before": "registros de inscripción aprobados",
+          "after": "registros de matrícula aprobados",
+          "why": "glossary: enrollment is matrícula; consistent with impactSummary"
+        },
+        {
+          "field": "objectives[2]",
+          "before": "a la medición del rendimiento",
+          "after": "al desempeño medido",
+          "why": "\"measured performance\" became \"the measurement of performance\""
+        }
+      ]
+    },
+    {
+      "id": "peru-programa-estrategico-logros-de-aprendizaje-2008",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[0]",
+          "before": "de las escuelas públicas iniciales, primarias y secundarias",
+          "after": "de las instituciones públicas de educación inicial, primaria y secundaria",
+          "why": "\"escuelas iniciales\" is not Peruvian usage"
+        },
+        {
+          "field": "objectives[1]",
+          "before": "mediante la formación continua de los docentes",
+          "after": "mediante el acompañamiento pedagógico en servicio",
+          "why": "\"in-service coaching\" became generic training; the entry's term is acompañamiento"
+        }
+      ]
+    },
+    {
+      "id": "peru-programas-no-escolarizados-de-educacion-inicial-1973",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "PRONOEI data de la década de 1970, y una norma técnica 2025",
+          "after": "Los PRONOEI datan de la década de 1970, y una norma técnica de 2025",
+          "why": "agreement and missing preposition"
+        },
+        {
+          "field": "objectives[0]",
+          "before": "Servir a niños",
+          "after": "Atender a niños",
+          "why": "calque of \"serve\""
+        },
+        {
+          "field": "objectives[1]",
+          "before": "Participación de las familias, las comunidades y los asociados locales",
+          "after": "Involucrar a las familias, las comunidades y los aliados locales",
+          "why": "objectives are infinitives"
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "un 15 por ciento mayor en el idioma",
+          "after": "un 15 por ciento mayor en lenguaje",
+          "why": "the subject is lenguaje, as in impactSummary"
+        }
+      ]
+    },
+    {
+      "id": "peru-ley-de-promocion-de-la-inversion-en-la-educacion-1996",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Decreto Legislativo 882 de noviembre de 1996, Ley",
+          "after": "El Decreto Legislativo 882 de noviembre de 1996, Ley",
+          "why": "missing article"
+        },
+        {
+          "field": "summaryLong",
+          "before": "establecer su currículo dentro de las directrices nacionales, honorarios, admisiones, personal y gobernanza",
+          "after": "fijar su currículo, dentro de los lineamientos nacionales, así como sus pensiones, admisiones, personal y gobierno institucional",
+          "why": "list read as if fees and staffing were within national guidelines; school fees are pensiones, not honorarios"
+        },
+        {
+          "field": "summaryLong",
+          "before": "pero todavía gobierna las escuelas privadas",
+          "after": "pero el decreto sigue rigiendo para las escuelas privadas",
+          "why": "subject read as the University Law"
+        }
+      ]
+    },
+    {
+      "id": "argentina-auh",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-conectar-igualdad",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-progresar",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-salta-diagnostic-feedback-performance-management",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-financiamiento-educativo",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "y en 2015, para educación sola.",
+          "after": "y en 2015, solo para educación.",
+          "why": "unnatural word order"
+        }
+      ]
+    },
+    {
+      "id": "argentina-preschool-expansion",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "y aportó datos a estudios muy citados sobre los efectos del preescolar.",
+          "after": "y sustenta parte de la evidencia más citada del mundo sobre los efectos del preescolar.",
+          "why": "\"underpins some of the most cited evidence worldwide\" was weakened to \"provided data to much-cited studies\""
+        },
+        {
+          "field": "summaryLong",
+          "before": "departamentos de baja matrícula preescolar inicial y mayor pobreza",
+          "after": "departamentos con baja matrícula preescolar de partida y mayor pobreza",
+          "why": "\"inicial\" reads as educación inicial, not baseline"
+        }
+      ]
+    },
+    {
+      "id": "argentina-plan-fines",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-centros-de-desarrollo-infantil-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-educacion-inicial-modificacion-ley-n-26-206-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-de-educacion-nacional-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-federal-de-educacion-1993",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[3].effect",
+          "before": "en 30 por cada 1,000 jóvenes",
+          "after": "en 30 por cada 1,000 mujeres adolescentes",
+          "why": "population: the rate is per 1,000 girls, \"jóvenes\" drops the sex"
+        },
+        {
+          "field": "keyFindings[2]",
+          "before": "en 30 por cada 1,000 jóvenes",
+          "after": "en 30 por cada 1,000 mujeres adolescentes",
+          "why": "population: the rate is per 1,000 girls, \"jóvenes\" drops the sex"
+        }
+      ]
+    },
+    {
+      "id": "argentina-proyecto-de-mejoramiento-de-la-educacion-rural-2005",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[2].effect",
+          "before": "la promoción en los grados",
+          "after": "La promoción en los grados",
+          "why": "sentence case"
+        }
+      ]
+    },
+    {
+      "id": "argentina-segundo-proyecto-de-mejoramiento-de-la-educacion-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-transferencias-de-escuelas-1992",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-bono-desarrollo-humano",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Aumenta la matrícula escolar mediante transferencias monetarias a familias pobres, según un ensayo aleatorio, y tiene efectos modestos en el desarrollo de los niños pequeños más pobres.",
+          "after": "Entrega transferencias monetarias a familias pobres, que en una evaluación aleatoria elevaron la matrícula escolar y tuvieron efectos modestos en el desarrollo de los niños pequeños más pobres.",
+          "why": "a past finding of one randomized evaluation became a general present-tense claim (\"aumenta\", \"tiene\")"
+        }
+      ]
+    },
+    {
+      "id": "ecuador-teacher-reform",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-bilingual-education",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-unidades-milenio",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-de-educacion-superior-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-programa-de-alimentacion-escolar-1999",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-bono-10000",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-proheco",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-praf",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Entregó vales educativos y de salud a hogares rurales pobres por matrícula primaria y controles de salud en la fase PRAF-II (2000-2005), evaluada por sorteo municipal, como primer gran programa de transferencias (1990-2009), sucedido por Bono 10,000 en 2010.",
+          "after": "Fue el primer gran programa de transferencias del país (1990-2009) y en su fase PRAF-II (2000-2005) dio vales a hogares rurales pobres condicionados a matrícula primaria y controles de salud, evaluada por sorteo municipal; lo sucedió el Bono 10,000 en 2010.",
+          "why": "telegraphic chain of appositions read as unnatural Spanish; \"por matrícula\" blurred the condition"
+        },
+        {
+          "field": "summaryLong",
+          "before": "La CEPAL registra el PRAF entre 1990-2009.",
+          "after": "La CEPAL registra el PRAF entre 1990 y 2009.",
+          "why": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-remote-tutoring",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-comunidades-solidarias",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-educo",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "La evidencia es preliminar y se basa en un solo estudio observacional.",
+          "after": "Como se basa en un solo estudio observacional, la evidencia es prometedora, pero no concluyente.",
+          "why": "\"promising rather than established\" became \"preliminary\", losing the positive half of the assessment"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-ley-de-formacion-profesional-1993",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "hasta que una ley de 2023 la derogó y creó el INCAF.",
+          "after": "hasta que una ley de 2023 derogó esa norma y creó el INCAF.",
+          "why": "\"la\" had no clear antecedent after the institute's name"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-programa-presidencial-de-dotacion-de-uniformes-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-plan-nacional-de-formacion-de-docentes-en-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-proyecto-de-mejoramiento-de-los-aprendizajes-de-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-progresando",
+      "verdict": "OK"
+    },
+    {
+      "id": "dr-teacher-wages",
+      "verdict": "OK"
+    },
+    {
+      "id": "dr-republica-digital",
+      "verdict": "OK"
+    },
+    {
+      "id": "dr-jornada-escolar-extendida",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-programa-construyendo-la-base-de-los-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-programa-de-ingles-por-inmersion-para-la-2005",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-programa-juventud-y-empleo-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-indigenous-education",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-bono-juancito-pinto",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-asep-education-law",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-yo-si-puedo",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "encarga la entrega a los municipios y dispone el uso de alimentos de producción local.",
+          "after": "encarga la entrega a los municipios y pide que las comidas usen alimentos de producción local.",
+          "why": "\"asks that meals use\" became \"dispone\" (mandates), a stronger claim"
+        }
+      ]
+    },
+    {
+      "id": "paraguay-tekopora",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-escuela-viva",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "a escuelas rurales, urbanas periféricas e indígenas en mayor riesgo mediante",
+          "after": "a las escuelas rurales, urbanas periféricas e indígenas más vulnerables mediante",
+          "why": "\"most vulnerable\" became \"at greater risk\", and the superlative was lost"
+        }
+      ]
+    },
+    {
+      "id": "paraguay-bilingual-education",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-de-alimentacion-escolar-y-control-sanitario-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-crea-el-servicio-nacional-de-promocion-1971",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-crea-el-sistema-nacional-de-formacion-y-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-establece-la-gratuidad-de-los-cursos-de-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-programa-nacional-de-becas-de-postgrado-en-el-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-proyecto-de-reforma-educativa-con-enfasis-en-la-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-alimentacion-escolar",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-digital-transformation",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-pronade",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-bilingual-intercultural",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-mi-familia-progresa-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-programa-de-hogares-comunitarios-1995",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-results-education",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-preschool-sms-covid",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-avancemos",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Paga subsidios mensuales condicionados a familias pobres para que los adolescentes sigan estudiando en vez de trabajar, mediante un programa nacional creado en 2006, a cargo del IMAS, que atendió a unos 274,000 estudiantes en 2023 y se consolidó por Ley 9617.",
+          "after": "Paga subsidios mensuales condicionados a familias pobres para que los adolescentes sigan estudiando en vez de trabajar; creado en 2006 y a cargo del IMAS, atendió a unos 274,000 estudiantes en 2023 y la Ley 9617 le dio base legal permanente.",
+          "why": "\"given a permanent legal basis\" became the vague \"se consolidó\"; the chain of relative clauses read poorly"
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-crea-la-red-nacional-de-cuido-y-desarrollo-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-creacion-de-la-direccion-nacional-de-centros-de-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-creacion-del-fondo-nacional-de-becas-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-organica-del-instituto-nacional-de-1983",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-liceos-rurales-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-beca-universal",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-jadenka",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-bilingue",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-71-de-2017-organica-del-instituto-tecnico-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-programa-red-de-oportunidades-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-yo-si-puedo",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-school-autonomy",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-red-proteccion-social",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "pese a resultados favorables.",
+          "after": "pese a sus sólidos resultados.",
+          "why": "\"despite strong results\" was weakened to \"favorable results\""
+        }
+      ]
+    },
+    {
+      "id": "nicaragua-gran-cruzada-nacional-de-alfabetizacion-heroes-y-1980",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "habían asistido a la escuela de niñas.",
+          "after": "habían asistido a la escuela en su infancia.",
+          "why": "\"la escuela de niñas\" reads as a girls' school; the English says they attended school as children"
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "habían asistido a la escuela de niñas.",
+          "after": "habían asistido a la escuela en su infancia.",
+          "why": "\"la escuela de niñas\" reads as a girls' school; the English says they attended school as children"
+        }
+      ]
+    },
+    {
+      "id": "nicaragua-programa-de-apoyo-al-sector-educativo-de-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-proyecto-alianza-para-la-calidad-educativa-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-proyecto-de-apoyo-a-la-estrategia-del-sector-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-programa-de-alfabetizacion-y-educacion-basica-de-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-education-system",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-literacy-campaign",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-circulos-infantiles-y-aulas-de-preescolar-1961",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-programa-educa-a-tu-hijo-1992",
+      "verdict": "OK"
+    }
+  ],
+  "listedNameFixes": [
+    {
+      "id": "costa-rica-regula-instituciones-de-ensenanza-superior-1980",
+      "field": "name",
+      "before": "Ley de instituciones de educación superior parauniversitaria",
+      "after": "Ley de instituciones de enseñanza superior parauniversitaria",
+      "why": "listed name: the law's official wording is enseñanza superior parauniversitaria"
+    }
+  ]
+}
