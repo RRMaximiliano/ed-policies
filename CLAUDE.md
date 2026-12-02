@@ -26,7 +26,9 @@ with no research is a first-class entry, never second-class.
   `src/data/policyIndex.ts` (`policyIndex`, `EARLIEST_POLICY_YEAR`), a light index of
   `PolicyIndexEntry` rows (table, cards, timeline, filters, counts, compare tray, Cmd+K,
   precomputed `studyCount`) built by `scripts/build-policy-index.mjs`; its
-  `INDEX_FIELDS` must match `PolicyIndexEntry`. Two static route handlers under
+  `INDEX_FIELDS` must match `PolicyIndexEntry`. The same script writes
+  `generated/catalog-meta.json`, read as `CATALOG_UPDATED` (the latest check or
+  evaluation search on any entry) for the hero's "Updated" line. Two static route handlers under
   `src/app/data/` emit the rest: `/data/policies/<id>.json` (one full record, fetched
   when the dialog opens and by `/compare`) and `/data/search-text.json` (summaryLong,
   objectives and impactSummary, fetched on the first search query so Fuse matches the

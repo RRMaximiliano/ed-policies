@@ -15,6 +15,7 @@ import { PolicyDetail } from '@/components/policy/PolicyDetail';
 import { CompareTray } from '@/components/policy/CompareTray';
 import { FilterToolbar } from '@/components/filters/FilterToolbar';
 import { CommandPalette } from '@/components/search/CommandPalette';
+import { CatalogSample } from '@/components/policy/CatalogSample';
 import {
   COUNTRY_LABELS,
   DEFAULT_POLICY_SORT,
@@ -23,13 +24,23 @@ import {
   PolicyIndexEntry,
   PolicySortState,
 } from '@/types/policy';
-import { policyIndex } from '@/data/policyIndex';
+import { CATALOG_UPDATED, policyIndex } from '@/data/policyIndex';
 import { formatCount } from '@/lib/format';
 
 const compareLimit = 4;
 // Rows the table and cards views mount at a time. At 1,500 entries mounting
 // every row costs about a second of main thread on a mid-range phone.
 const pageSize = 100;
+
+// The ratings a policy can have only with at least one evaluation study
+// (scripts/validate-policies.mjs enforces it), so this filter matches the
+// hero's "with studies" count.
+const RATED: EvidenceQuality[] = ['high', 'moderate', 'emerging', 'low'];
+const policiesWithStudies = policyIndex.filter((policy) => (policy.studyCount ?? 0) > 0);
+
+function scrollToResults() {
+  document.getElementById('results')?.scrollIntoView({ block: 'start' });
+}
 
 const evidenceRank: Record<EvidenceQuality, number> = {
   high: 5,
@@ -90,6 +101,18 @@ function PolicyBrowser() {
     filters.clearFilters();
   }, [filters]);
 
+  const handleShowEvaluated = useCallback(() => {
+    filters.clearFilters();
+    filters.setFilters({ evidenceQuality: RATED });
+    scrollToResults();
+  }, [filters]);
+
+  const handleShowActive = useCallback(() => {
+    filters.clearFilters();
+    filters.setActiveOnly(true);
+    scrollToResults();
+  }, [filters]);
+
   const handleSortChange = useCallback((nextSort: PolicySortState) => {
     setSortTouched(true);
     setSort(nextSort);
@@ -132,7 +155,12 @@ function PolicyBrowser() {
         countryCount={stats.countryCount}
         activeCount={stats.activeCount}
         evaluatedCount={stats.evaluatedCount}
+        updated={CATALOG_UPDATED}
+        onShowActive={handleShowActive}
+        onShowEvaluated={handleShowEvaluated}
       />
+
+      <CatalogSample policies={policiesWithStudies} onOpen={handlePolicyClick} />
 
       <div className="shell-wide">
         <FilterToolbar
@@ -143,7 +171,7 @@ function PolicyBrowser() {
           instrumentCounts={filterOptions.instrumentCounts}
         />
 
-        <section aria-labelledby="results-heading" className="mt-10">
+        <section id="results" aria-labelledby="results-heading" className="mt-10 scroll-mt-6">
           <h2 id="results-heading" className="sr-only">
             Policies
           </h2>
@@ -286,7 +314,7 @@ function IndexList({
   items: Array<{ href: string; label: string; count: number }>;
 }) {
   return (
-    <nav aria-label={title}>
+    <nav aria-label={title} id={title.toLowerCase().replace(/\s+/g, '-')} className="scroll-mt-6">
       <h2 className="text-[1.75rem] text-foreground">{title}</h2>
       <ul className="mt-4 border-t border-border sm:columns-2 sm:gap-x-8">
         {items.map((item) => (

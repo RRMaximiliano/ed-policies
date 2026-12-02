@@ -238,7 +238,7 @@ export default function AboutPage() {
           </ul>
         </ReadingSection>
 
-        <ReadingSection title="How entries are checked">
+        <ReadingSection title="How entries are checked" id="how-entries-are-checked">
           <p>Every entry is checked against the documents it cites.</p>
           <ul className="mt-6 border-t border-border">
             {CHECKS.map((check) => (

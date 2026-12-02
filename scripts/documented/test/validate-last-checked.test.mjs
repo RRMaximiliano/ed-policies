@@ -17,7 +17,7 @@ const listed = (id, extra = {}) => ({
   ...extra,
 });
 const documented = (id) => ({
-  ...listed(id), entryType: 'documented', evidenceQuality: 'low', summaryLong: 'Long.', objectives: ['x'],
+  ...listed(id), entryType: 'documented', evidenceQuality: 'none', summaryLong: 'Long.', objectives: ['x'],
   mechanisms: 'M.', impactSummary: 'I.', keyOutcomes: [],
 });
 
@@ -53,4 +53,11 @@ test('relatedDocumented must name a documented entry and sit on a listed one', a
   assert.match(toListed.out, /must name a documented entry/);
   const onDocumented = await validate(t, [{ ...documented('mexico-d-2019'), relatedDocumented: 'mexico-d-2019' }]);
   assert.match(onDocumented.out, /relatedDocumented belongs on a listed entry/);
+});
+
+test('a documented rating above none needs at least one study', async (t) => {
+  const unrated = await validate(t, [{ ...documented('mexico-d-2019'), evidenceQuality: 'low' }]);
+  assert.match(unrated.out, /evidenceQuality "low" needs at least one study in evaluations/);
+  const study = { authors: 'A', year: 2020, title: 'T', journal: 'J', url: 'https://example.org/t', methodology: 'descriptive', keyFinding: 'F.' };
+  assert.equal((await validate(t, [{ ...documented('mexico-d-2019'), evidenceQuality: 'low', evaluations: [study] }])).ok, true);
 });
