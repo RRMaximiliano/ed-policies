@@ -21,7 +21,8 @@ test('CITATION.cff, .zenodo.json and src/lib/site.ts agree on the citation', asy
   assert.equal(cffField(cff, 'version'), siteConst(site, 'CITATION_VERSION'));
   assert.equal(cffField(cff, 'date-released'), zenodo.publication_date);
   assert.equal(cffField(cff, 'date-released').slice(0, 4), siteConst(site, 'CITATION_YEAR'));
-  assert.equal(cffField(cff, 'license'), zenodo.license);
+  // CFF uses the SPDX id (CC-BY-4.0), Zenodo its lowercase form (cc-by-4.0).
+  assert.equal(cffField(cff, 'license').toLowerCase(), zenodo.license.toLowerCase());
   assert.equal(cffField(cff, 'repository-code'), siteConst(site, 'REPO_URL'));
   assert.deepEqual(zenodo.creators.map((c) => c.name), [`${family}, ${given}`]);
   assert.equal(siteConst(site, 'CITATION_AUTHOR'), `${family}, ${given}`);
