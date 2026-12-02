@@ -3,11 +3,12 @@
 // A translation is used only when it passes scripts/check-translations.mjs for
 // its entry: its `source` hash matches the current English text and every field
 // is present. Otherwise the entry keeps its English text and is marked
-// `untranslated`, so the page can say so. Names follow the site's rule: the
-// translation's `name` in Spanish-speaking countries; elsewhere, and for an entry
-// without a current translation, the official name (`nameLocal`) when there is
-// one, else the English `name`. Study titles, authors, sources, coverage and
-// instrument references stay as written.
+// `untranslated`, so the page can say so. Names: in Spanish-speaking countries the
+// translation's `name`, or the English `name` while there is no current
+// translation (the page still shows the official `nameLocal` under it); elsewhere
+// the official name (`nameLocal`) when there is one, else the English `name`.
+// Study titles, authors, sources, coverage and instrument references stay as
+// written.
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -32,7 +33,7 @@ export function isCurrent(policy, translation) {
 
 /** The name a Spanish page shows. `translation` is undefined unless it is current. */
 export function spanishName(policy, translation) {
-  if (translation && SPANISH_SPEAKING.has(policy.country)) return translation.name;
+  if (SPANISH_SPEAKING.has(policy.country)) return translation ? translation.name : policy.name;
   return policy.nameLocal?.trim() || policy.name;
 }
 

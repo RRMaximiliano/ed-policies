@@ -46,12 +46,13 @@ test('a documented translation fills every review field and keeps studies and ou
   assert.equal(es.evaluations[0].title, 'An Evaluation');
 });
 
-test('a stale translation falls back to the English text and the official name', () => {
+test('a stale translation falls back to the English text and name', () => {
   const stale = { ...stamped(listed, listedEs), source: '0000000000000000' };
   const es = localizePolicy(listed, stale);
   assert.equal(es.untranslated, true);
   assert.equal(es.summaryShort, listed.summaryShort);
-  assert.equal(es.name, 'Ley Docente');
+  assert.equal(es.name, 'Teacher Law');
+  assert.equal(es.nameLocal, 'Ley Docente');
 });
 
 test('an edit to the English after stamping makes the translation stale', () => {
@@ -70,6 +71,7 @@ test('an incomplete translation with a matching hash is not used', () => {
 });
 
 test('names: nameLocal outside Spanish-speaking countries, else the English name', () => {
+  assert.equal(spanishName(listed, undefined), 'Teacher Law');
   assert.equal(spanishName(brazil, undefined), 'Lei do Professor');
   assert.equal(spanishName(jamaica, undefined), 'Education Act');
   const brazilEs = localizePolicy(brazil, stamped(brazil, { summaryShort: 'Sube 12.5% a 3,000 docentes.' }));
