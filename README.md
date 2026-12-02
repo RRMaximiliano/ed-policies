@@ -10,7 +10,7 @@ Live site: https://www.rrmaximiliano.com/ed-policies/
 
 ## Overview
 
-The catalog holds 1,259 education policies from 33 countries (as of December 2026). 235 are documented entries with a full review and evidence rating. 1,024 are listed entries: the instrument, its year, one sentence on what it does, and sources. For 19 Latin American countries they are drawn from UNESCO IIEP's SITEAL database plus a gap search; for the 14 Caribbean countries SITEAL does not cover (Jamaica, Haiti, Barbados, The Bahamas, Suriname, Trinidad and Tobago, Guyana, Belize, Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines) they come from official gazettes, ministries and project records (see `research/siteal/README.md`). Every listed entry was read against its sources by a second model. 876 of the listed entries were searched for evaluation studies in December 2026 and no study estimating an effect was found; they show evidence "none" with a link to the search log (`research/evaluations/`). 11 more point to the documented entry that holds their evidence and 5 have a study nobody could open yet; the 132 entries added in the fourth round have not been searched yet. Every entry shows the date it was last checked against its sources and links the check log (`research/documented/` and `research/siteal/summary-pass/`). A documented entry records:
+The catalog holds 1,262 education policies from 33 countries (as of December 2026). 242 are documented entries with a full review and evidence rating. 1,020 are listed entries: the instrument, its year, one sentence on what it does, and sources. For 19 Latin American countries they are drawn from UNESCO IIEP's SITEAL database plus a gap search; for the 14 Caribbean countries SITEAL does not cover (Jamaica, Haiti, Barbados, The Bahamas, Suriname, Trinidad and Tobago, Guyana, Belize, Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines) they come from official gazettes, ministries and project records (see `research/siteal/README.md`). Every listed entry was read against its sources by a second model. Every listed entry was searched for evaluation studies in December 2026. For 1,001 of them no study estimating an effect was found; they show evidence "none" with a link to the search log (`research/evaluations/`). 13 more point to the documented entry that holds their evidence, and 6 have a cited or paywalled study nobody could open yet (`research/evaluations/hold.json` and `research/documented/declined-review*.json`). Every entry shows the date it was last checked against its sources and links the check log (`research/documented/` and `research/siteal/summary-pass/`). A documented entry records:
 
 - Policy mechanisms and objectives
 - Implementation status (approved, pilot, regional, national, scaled-down, ended)
@@ -25,10 +25,10 @@ Every policy has its own citable page (`/policies/<id>`). Every country has a pa
 
 | Category | Count |
 |----------|-------|
-| Policies | 1,259 (235 documented, 1,024 listed) |
+| Policies | 1,262 (242 documented, 1,020 listed) |
 | Countries | 33 |
 | Policy types | 19 |
-| With evaluation studies | 222 |
+| With evaluation studies | 229 |
 
 ### Policy types
 

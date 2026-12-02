@@ -267,6 +267,23 @@ const gaps = [
     statusExpect: ['Act No. 5 of 2024 Education (Amendment)', 'July 9, 2025'],
     urls: ['https://accreditation.gd/wp-content/uploads/2025/09/Cap86-EDUCATION-ACT.pdf'],
   },
+  {
+    name: 'Windward Islands Sector Transformation for Learning Enhancement (Grenada)',
+    nameLocal: 'Windward Islands Sector Transformation for Learning Enhancement',
+    instrument: { type: 'program', reference: 'World Bank project P508559, Grenada component' },
+    yearStart: 2025,
+    active: true,
+    types: ['curriculum', 'assessment', 'teacher-reform'],
+    pops: ['secondary', 'teachers'],
+    summary: 'Funds a curriculum pilot for Grenada’s Forms 1 and 2, a national assessment strategy, and training for teachers and school leaders.',
+    urls: ['https://documents1.worldbank.org/curated/en/099070325095514961/pdf/P508559-461e0732-1d4a-42fd-a49b-bb11efb7a37a.pdf'],
+    yearUrl: 'https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf',
+    yearExpect: ['Windward Islands Sector Transformation for Learning Enhancement', '13-Jun-2025', 'Enhanced Lower-Secondary Curriculum and Assessment Strategy in Grenada'],
+    statusUrl: 'https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf',
+    statusExpect: ['Jun 23, 2026', 'pooled procurement for curriculum and assessment in Dominica and Grenada'],
+    note: 'The listing covers the national component implemented by Grenada\'s ministry under a regional World Bank project. The 2026 implementation report records preparations for the rollout.',
+    acronym: 'WISTLE',
+  },
 ];
 
 await author({ country: 'grenada', label, dup: {}, drop: {}, kept: [], gaps });

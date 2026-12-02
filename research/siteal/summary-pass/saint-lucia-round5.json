@@ -1,0 +1,54 @@
+{
+  "commit": "e21c1fff",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-02",
+  "results": [
+    {
+      "id": "saint-lucia-windward-islands-sector-transformation-for-2025",
+      "verdict": "OVERSTATES",
+      "current": "Trains Saint Lucian teachers to use education technology, equips classrooms with it and connects schools to the education management information system.",
+      "proposedSummary": "Funds a condensed upper-primary and lower-secondary curriculum, an education technology pilot, teacher training and improvements to Saint Lucia’s education management information system.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/099070325095514961/pdf/P508559-461e0732-1d4a-42fd-a49b-bb11efb7a37a.pdf",
+      "evidenceQuote": "developing a condensed curriculum for upper-primary and lower-secondary",
+      "note": "Part 3 of the signed grant agreement specifies an upper-primary and lower-secondary curriculum, a pilot in selected primary and secondary schools, and education data system improvements. The implementation report records a project unit in place and preparations for rollout.",
+      "recordProblems": [
+        {
+          "field": "policyTypes",
+          "current": [
+            "digital-inclusion",
+            "teacher-reform",
+            "governance"
+          ],
+          "correct": [
+            "digital-inclusion",
+            "governance",
+            "curriculum"
+          ],
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099070325095514961/pdf/P508559-461e0732-1d4a-42fd-a49b-bb11efb7a37a.pdf",
+          "note": "The component funds development of a condensed curriculum and accompanying assessment framework. The three listed tags describe its curriculum, education technology and information system."
+        },
+        {
+          "field": "affectedPopulations",
+          "current": [
+            "secondary",
+            "teachers"
+          ],
+          "correct": [
+            "primary",
+            "secondary",
+            "teachers"
+          ],
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099070325095514961/pdf/P508559-461e0732-1d4a-42fd-a49b-bb11efb7a37a.pdf",
+          "note": "The curriculum and education technology pilot also cover upper-primary grades."
+        },
+        {
+          "field": "instrument.reference",
+          "current": "World Bank project P508559, Saint Lucia component",
+          "correct": "World Bank project P508559, Saint Lucia component (Grant TF0C8595)",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/099070325095514961/pdf/P508559-461e0732-1d4a-42fd-a49b-bb11efb7a37a.pdf",
+          "note": "Identifies the signed grant that assigns Parts 3 and 5 to Saint Lucia."
+        }
+      ]
+    }
+  ]
+}
