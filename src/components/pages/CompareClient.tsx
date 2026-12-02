@@ -247,7 +247,13 @@ function CompareMatrix({ policies }: { policies: PolicyView[] }) {
             <CompareRow
               label={rows.coverage}
               policies={policies}
-              render={(policy) => policy.coverage || t.comparePage.notSpecified}
+              render={(policy) =>
+                policy.coverage ? (
+                  <span lang={t.lang === 'en' ? undefined : 'en'}>{policy.coverage}</span>
+                ) : (
+                  t.comparePage.notSpecified
+                )
+              }
             />
           )}
           {hasDocumented && (

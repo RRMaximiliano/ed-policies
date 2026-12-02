@@ -43,8 +43,10 @@ export function PolicyRecord({
   const Heading = headingLevel;
   const sectionHeading: SectionHeadingTag = headingLevel === 'h1' ? 'h2' : 'h3';
   const href = (path: string) => localizeHref(t.lang, path);
-  // Text that is still English on a page in another language.
+  // Text that is still English on a page in another language. Coverage is not
+  // part of the translation format, so it is always English.
   const textLang = policy.untranslated ? 'en' : undefined;
+  const coverageLang = t.lang === 'en' ? undefined : 'en';
 
   const taxonomy = (
     <dl className={`mt-12 border-t border-border ${taxonomyClassName}`}>
@@ -132,10 +134,12 @@ export function PolicyRecord({
           </p>
         )}
         {policy.coverage && (
-          <p className="mt-2 max-w-[65ch] text-sm text-muted-foreground">{policy.coverage}</p>
+          <p lang={coverageLang} className="mt-2 max-w-[65ch] text-sm text-muted-foreground">
+            {policy.coverage}
+          </p>
         )}
         {policy.untranslated && t.record.untranslated && (
-          <p className="mt-6 max-w-[65ch] border-t border-border pt-3 text-sm text-muted-foreground">
+          <p className="mt-4 max-w-[65ch] text-sm text-muted-foreground">
             {t.record.untranslated}
           </p>
         )}

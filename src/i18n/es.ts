@@ -224,7 +224,7 @@ export const es: Dictionary = {
 
   browser: {
     heading: 'Políticas',
-    showing: 'Se muestran',
+    showing: 'Mostrando',
     of: 'de',
     shown: 'mostradas',
     showMore: (n) => `Mostrar ${n} más`,
