@@ -1,0 +1,182 @@
+// National policy authoring table. Run node research/siteal/authoring/saint-vincent-and-the-grenadines.mjs.
+import { author } from '../../../scripts/siteal/author.mjs';
+
+const schoolFeedingProgramme = "https://education.gov.vc/education/index.php/school-feeding-program";
+const schoolFeedingAudit = "https://audit.gov.vc/audit/images/stories/pdf_files/The_School_Feeding_Programme_Report.pdf";
+const schoolMealsCoalition = "https://www.gov.vc/index.php/media-center/3345-svg-joins-school-meals-coalition";
+const educationAct = "https://education.gov.vc/education/images/PDF/education_act_2006.pdf";
+const educationDevelopmentCompletion = "https://documents1.worldbank.org/curated/en/817181468302689190/pdf/ICR22390P086660Official0Use0Only090.pdf";
+const actsOf2005 = "https://assembly.gov.vc/assembly/images/Acts/2005.pdf";
+const actsOf2006 = "https://assembly.gov.vc/assembly/images/Acts/2006.pdf";
+const educationActMinistryPage = "https://education.gov.vc/education/index.php/publications/242-education-act-2006";
+const accreditationBoardProfile = "https://nabsvg.gov.vc/nabsvg/index.php/about-us";
+const studentLoanCompletion = "https://www.caribank.org/sites/default/files/publication-resources/Seventh%20Loan%20St.%20Vincent%20and%20the%20Grenadines%20%28redacted%29_0.pdf";
+const actsOf2010 = "https://assembly.gov.vc/assembly/images/Acts/2010.pdf";
+const sectorSkillsAgencyProfile = "https://education.gov.vc/education/index.php/ssda";
+const humanDevelopmentCompletion = "https://documents1.worldbank.org/curated/en/099110824132515498/pdf/P154253114d2760c01b62b17bc395248fac.pdf";
+const tvetProjectApproval = "https://www.caribank.org/newsroom/news-and-events/cdb-provides-additional-funding-tvet-development-project-st-vincent-and-grenadines";
+const tvetProjectStatus = "https://www.caribank.org/our-work/projects-map/technical-and-vocational-education-and-training-development-plus-add-loan-7-317-0";
+const nationalReportToUN = "https://digitallibrary.un.org/record/826528/files/A_HRC_WG.6_25_VCT_1-EN.pdf";
+const humanDevelopmentAgreementUpdate = "https://documents1.worldbank.org/curated/en/099125006302226021/pdf/P1542530c8e9010b20b63a00d5180f2e0a4.pdf";
+const schoolImprovementApproval = "https://www.caribank.org/newsroom/news-and-events/cdb-supporting-schools-improvement-project-st-vincent-and-grenadines-0";
+const schoolImprovementProcurement = "https://www.caribank.org/work-with-us/procurement/procurement-notices/school-improvement-project-phase-1-1";
+
+function label(url) {
+  const host = new URL(url).hostname;
+  if (host.endsWith('education.gov.vc')) return "Ministry of Education, Saint Vincent and the Grenadines";
+  if (host === 'assembly.gov.vc') return "House of Assembly, Saint Vincent and the Grenadines";
+  if (host === 'audit.gov.vc') return "Audit Office, Saint Vincent and the Grenadines";
+  if (host === 'nabsvg.gov.vc') return "National Accreditation Board, Saint Vincent and the Grenadines";
+  if (host.endsWith('gov.vc')) return "Government of Saint Vincent and the Grenadines";
+  if (host.endsWith('worldbank.org')) return "World Bank";
+  if (host.endsWith('caribank.org')) return "Caribbean Development Bank";
+  if (host === 'digitallibrary.un.org') return "Government of Saint Vincent and the Grenadines national report to the UN";
+  throw new Error(`Missing source label for ${url}`);
+}
+
+const G = [
+  {
+    name: "School Feeding Programme",
+    nameLocal: "School Feeding Programme",
+    instrument: { type: "program", reference: "Government Nutrition Support Programme, school feeding component" },
+    yearStart: 1984, active: true,
+    types: ["school-feeding"], pops: ["early-childhood","primary","low-income"],
+    summary: "Provides nutritional supplements to preschool and primary pupils, with an emphasis on disadvantaged children and those at risk of malnutrition.",
+    urls: [schoolFeedingAudit, schoolMealsCoalition],
+    yearUrl: schoolFeedingProgramme, yearExpect: ["The School Feeding Programme became operational in St. Vincent and the Grenadines on the 1st February 1984"],
+    statusUrl: schoolFeedingProgramme, statusExpect: ["To provide a nutritional supplement to children attending Primary and Pre-Schools"],
+    note: "The government assumed full responsibility after World Food Programme funding ended and kept school feeding as a component of the Nutrition Support Programme from 1997.",
+  },
+  {
+    name: "Education Act (1992)",
+    nameLocal: "Education Act, 1992",
+    instrument: { type: "law", reference: "Act No. 29 of 1992" },
+    yearStart: 1992, yearEnd: 2006, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Provided the statutory framework for education until the replacement Education Act repealed it in 2006.",
+    yearUrl: educationAct, yearExpect: ["Education Act, 1992","Act No. 29 of 1992"],
+    statusUrl: educationAct, statusExpect: ["The Education Act, 1992, is repealed","Date of commencement: 27th December, 2006"],
+  },
+  {
+    name: "OECS Education Development Project (Saint Vincent and the Grenadines)",
+    nameLocal: "St. Vincent and the Grenadines: OECS Education Development Project",
+    instrument: { type: "program", reference: "World Bank Project P086664" },
+    yearStart: 2004, yearEnd: 2011, active: false,
+    types: ["access","infrastructure","governance"], pops: ["secondary"],
+    summary: "Expanded access to secondary education, supported school-level improvements and student services, and strengthened management of schools and the education sector.",
+    yearUrl: educationDevelopmentCompletion, yearExpect: ["P086664","06/29/2004"],
+    statusUrl: educationDevelopmentCompletion, statusExpect: ["Closing: 12/30/2008 12/31/2011","The Project closing date was extended a second time"],
+    note: "This is Saint Vincent and the Grenadines' separate loan and credit operation. The completion report records the revised actual closing date.",
+  },
+  {
+    name: "Saint Vincent and the Grenadines Community College Act",
+    nameLocal: "SVG Community College Act",
+    instrument: { type: "law", reference: "Act No. 28 of 2005" },
+    yearStart: 2005, active: true,
+    types: ["higher-ed-access","governance","tvet"], pops: ["tertiary"],
+    summary: "Consolidates four previously separate divisions into an autonomous tertiary college and provides for its administration.",
+    yearUrl: actsOf2005, yearExpect: ["SVG Community College","29. 12. 05","of 2005"],
+    note: "The parliamentary register records assent on 29 December 2005. The college's history page failed the URL check, and a current consolidated act or a dated 2024 to 2026 citation is still needed.",
+  },
+  {
+    name: "Education Act (2006)",
+    nameLocal: "Education Act",
+    instrument: { type: "law", reference: "Act No. 34 of 2006, Cap. 202" },
+    yearStart: 2006, active: true,
+    types: ["governance","access"], pops: ["all"],
+    summary: "Regulates education from preschool to tertiary level, defines school categories and sets rules for compulsory attendance and school management.",
+    urls: [actsOf2006, educationActMinistryPage],
+    yearUrl: educationAct, yearExpect: ["EDUCATION ACT","Act No. 34 of 2006"],
+    statusUrl: educationAct, statusExpect: ["CHAPTER 202","An Act to repeal the Education Act, 1992"],
+    note: "The House of Assembly's acts register gives assent on 27 December 2006. The Ministry of Education publishes the revised Chapter 202 as the sector's regulatory framework.",
+  },
+  {
+    name: "Further and Higher Education (Accreditation) Act",
+    nameLocal: "Further and Higher Education (Accreditation) Act",
+    instrument: { type: "law", reference: "Act No. 35 of 2006" },
+    yearStart: 2006, active: true,
+    types: ["higher-ed-access","governance"], pops: ["tertiary"],
+    summary: "Establishes the National Accreditation Board and gives it powers to register and accredit tertiary institutions and programmes of study.",
+    yearUrl: accreditationBoardProfile, yearExpect: ["Further and Higher Education (Accreditation) Act Nos. 35 of 2006"],
+    note: "The parliamentary register shows assent on 27 December 2006. The Board's undated page describes the Act. A recent dated citation or current consolidated text is still needed.",
+  },
+  {
+    name: "Student Loan Scheme (seventh loan)",
+    nameLocal: "Student Loan Scheme - Seventh Loan",
+    instrument: { type: "program", reference: "Caribbean Development Bank Loan No. 15/SFR-OR-STV" },
+    yearStart: 2008, yearEnd: 2018, active: false,
+    types: ["higher-ed-access","financing"], pops: ["tertiary","low-income"],
+    summary: "Financed study loans for vocational, technical and tertiary education through the bank now known as the Bank of Saint Vincent and the Grenadines.",
+    yearUrl: studentLoanCompletion, yearExpect: ["In October 2008, the Caribbean Development Bank (CDB) approved a loan","STUDENT LOAN SCHEME - SEVENTH LOAN"],
+    statusUrl: studentLoanCompletion, statusExpect: ["The undisbursed amount was cancelled on September 10, 2018"],
+    note: "The end date is for the seventh CDB-financed operation. The local bank moved to financing student loans from its own resources.",
+  },
+  {
+    name: "Sector Skills Development Agency Act",
+    nameLocal: "Sector Skills Development Agency Act",
+    instrument: { type: "law", reference: "Act No. 19 of 2010" },
+    yearStart: 2010, active: true,
+    types: ["tvet","governance","assessment"], pops: ["secondary","tertiary"],
+    summary: "Establishes the national vocational training agency, which coordinates training standards, assessment and certification.",
+    urls: [humanDevelopmentCompletion],
+    yearUrl: actsOf2010, yearExpect: ["Sector Skills Development Agency Act","of 2010"],
+    statusUrl: sectorSkillsAgencyProfile, statusExpect: ["Established under the SSDA Act, 2010, it operates under the Ministry of Education"],
+    note: "The House of Assembly register records assent on 28 December 2010. The Ministry's agency page describes the agency's current functions under the Act.",
+  },
+  {
+    name: "One Laptop Per Child",
+    nameLocal: "One Laptop Per Child",
+    instrument: { type: "program", reference: "Ministry of Education One Laptop Per Child initiative" },
+    yearStart: 2011, active: true,
+    types: ["digital-inclusion"], pops: ["primary","secondary"],
+    summary: "Distributes computers to schoolchildren to increase access to digital learning.",
+    note: "The Ministry maintains an introductory page, and government material from 2011 documents early distribution. The official launch date and recent operational status still need verification.",
+  },
+  {
+    name: "Technical and Vocational Education and Training Development Project",
+    nameLocal: "Technical and Vocational Education and Training Development Project",
+    instrument: { type: "program", reference: "Caribbean Development Bank approval, 2011, and additional financing, March 2016" },
+    yearStart: 2011, active: true,
+    types: ["tvet","infrastructure","teacher-reform"], pops: ["secondary","tertiary","teachers"],
+    summary: "Upgrades vocational training facilities and equipment, trains instructors and assessors, and expands access to skills training.",
+    yearUrl: tvetProjectApproval, yearExpect: ["Technical and Vocational Education and Training (TVET) Development Project initially approved for funding in 2011"],
+    statusUrl: tvetProjectStatus, statusExpect: ["Technical and Vocational Education and Training Development, Plus Add Loan of $7 317","Status Under Implementation"],
+    note: "The lender dates initial approval to 2011. Its project map dates the additional loan to 2016 and records the expanded project as under implementation.",
+  },
+  {
+    name: "Education Sector Development Plan 2014-2019",
+    nameLocal: "Education Sector Development Plan 2014-2019",
+    instrument: { type: "plan", reference: "Ministry of Education sector plan" },
+    yearStart: 2014, yearEnd: 2019, active: false,
+    types: ["governance","access"], pops: ["all"],
+    summary: "Set sector priorities around the quality, relevance and equity of education and widened access and participation.",
+    statusUrl: nationalReportToUN, statusExpect: ["The Education Sector Development Plan (ESDP, 2014-2019)"],
+    note: "The government reported the named plan and its term to the UN in 2016. The approval year is still unverified because the original Planipolis PDF fails the URL checker and the national report only states the term.",
+  },
+  {
+    name: "Human Development Service Delivery Project (education components)",
+    nameLocal: "Human Development Service Delivery Project",
+    instrument: { type: "program", reference: "World Bank IDA Credit 6060-VC" },
+    yearStart: 2017, yearEnd: 2023, active: false,
+    types: ["teacher-reform","inclusive-ed","tvet"], pops: ["primary","secondary","teachers"],
+    summary: "Trained teachers and school leaders, piloted support for learners with special educational needs, and expanded access to vocational training and certification.",
+    yearUrl: humanDevelopmentAgreementUpdate, yearExpect: ["HUMAN DEVELOPMENT SERVICE DELIVERY PROJECT","APPROVED ON MAY 25, 2017"],
+    statusUrl: humanDevelopmentCompletion, statusExpect: ["Closing Date (Actual) 25-May-2017 31-Dec-2023"],
+    note: "The project also covered social protection and labour market systems. This entry describes the education and training components.",
+  },
+  {
+    name: "School Improvement Project (phase 1)",
+    nameLocal: "School Improvement Project - Phase 1",
+    instrument: { type: "program", reference: "Caribbean Development Bank board approval, 10 December 2020" },
+    yearStart: 2020, active: true,
+    types: ["infrastructure","inclusive-ed"], pops: ["primary","secondary"],
+    summary: "Rebuilds or upgrades schools, equips classrooms with learning technology and trains teachers to use it.",
+    yearUrl: schoolImprovementApproval, yearExpect: ["CDB Supporting Schools Improvement Project in St. Vincent and the Grenadines","Dec 11, 2020","Board of Directors approved CDB's support of the project"],
+    statusUrl: schoolImprovementProcurement, statusExpect: ["School Improvement Project - Phase 1","Feb 23, 2026","Sandy Bay Secondary School"],
+    note: "CDB approved the package in December 2020. Its 2026 procurement notice covers one of the school rebuilds in the same project.",
+  },
+];
+
+await author({
+  country: "saint-vincent-and-the-grenadines", label, dup: {}, drop: {}, kept: [], gaps: G,
+});
