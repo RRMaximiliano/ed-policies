@@ -13,7 +13,7 @@ import {
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { distinctNameLocal, formatYears } from '@/lib/format';
+import { distinctNameLocal, formatDate, formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -75,7 +75,7 @@ export function PolicyRecord({
         </Section>
       )}
       <p className="mt-6 max-w-[65ch] text-sm text-muted-foreground">
-        Checked against its sources on {formatSearchDate(policy.lastChecked.date)} (
+        Checked against its sources on {formatDate(policy.lastChecked.date)} (
         <a
           href={`${REPO_URL}/blob/main/${policy.lastChecked.log}`}
           className="text-accent underline-offset-4 hover:underline"
@@ -150,7 +150,7 @@ export function PolicyRecord({
           {sources}
           {policy.evidenceSearch && (
             <p className="mt-8 max-w-[65ch] text-muted-foreground">
-              Searched for evaluation studies on {formatSearchDate(policy.evidenceSearch.searchedAt)}{' '}
+              Searched for evaluation studies on {formatDate(policy.evidenceSearch.searchedAt)}{' '}
               and found none ({policy.evidenceSearch.searches} searches,{' '}
               <a
                 href={`${REPO_URL}/blob/main/${policy.evidenceSearch.log}`}
@@ -341,15 +341,6 @@ function Section({
       {children}
     </section>
   );
-}
-
-function formatSearchDate(iso: string) {
-  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    timeZone: 'UTC',
-  });
 }
 
 function SourceList({ sources }: { sources: Source[] }) {

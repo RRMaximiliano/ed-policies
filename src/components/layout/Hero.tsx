@@ -1,5 +1,6 @@
+import Link from 'next/link';
 import { CountryMap } from '@/components/layout/CountryMap';
-import { formatCount } from '@/lib/format';
+import { formatCount, formatDate } from '@/lib/format';
 
 interface HeroProps {
   totalPolicies: number;
@@ -7,7 +8,15 @@ interface HeroProps {
   countryCount: number;
   activeCount: number;
   evaluatedCount: number;
+  updated: string | null;
+  /** Filters the table to active policies. */
+  onShowActive: () => void;
+  /** Filters the table to policies with at least one evaluation study. */
+  onShowEvaluated: () => void;
 }
+
+const countLink =
+  'whitespace-nowrap [letter-spacing:inherit] [text-transform:inherit] underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent';
 
 export function Hero({
   totalPolicies,
@@ -15,41 +24,58 @@ export function Hero({
   countryCount,
   activeCount,
   evaluatedCount,
+  updated,
+  onShowActive,
+  onShowEvaluated,
 }: HeroProps) {
-  const counts = [
-    { value: totalPolicies, label: 'Policies' },
-    { value: countryCount, label: 'Countries' },
-    { value: activeCount, label: 'Active' },
-    { value: evaluatedCount, label: 'Evaluated' },
-  ];
-
   return (
     <section className="shell-wide grid gap-10 pb-12 pt-14 md:pb-16 md:pt-24 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-16">
       <div>
-        <h1 className="max-w-[14ch] text-[clamp(2.75rem,7vw,4.5rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
-          Education policies of Latin America
+        <h1 className="max-w-[18ch] text-[clamp(2.5rem,6.5vw,4.25rem)] leading-[1.02] tracking-[-0.025em] text-foreground">
+          Education policies of Latin America and the Caribbean
         </h1>
         <p className="mt-6 max-w-[60ch] text-lg text-muted-foreground">
-          A catalog of {formatCount(totalPolicies)} education policies from {countryCount} countries in Latin
-          America and the Caribbean, evaluated or not. Where research exists, a policy has an
-          evidence rating and a list of evaluation studies.
+          A catalog of {formatCount(totalPolicies)} education policies from {countryCount} countries,
+          evaluated or not. Where research exists, a policy has an evidence rating and a list of
+          evaluation studies.
         </p>
         <p className="meta mt-8 grid grid-cols-2 gap-y-1 text-[0.8125rem] text-muted-foreground sm:flex sm:flex-wrap sm:gap-x-3">
-          {counts.map((count, index) => (
-            <span key={count.label} className="whitespace-nowrap">
-              {index > 0 && (
-                <span aria-hidden className="mr-3 hidden sm:inline">
-                  ·
-                </span>
-              )}
-              <span className="text-foreground">{formatCount(count.value)}</span> {count.label}
-            </span>
-          ))}
+          <span className="whitespace-nowrap">
+            <span className="text-foreground">{formatCount(totalPolicies)}</span> Policies
+          </span>
+          <Separator />
+          <a href="#browse-by-country" className={countLink}>
+            <span className="text-foreground">{countryCount}</span> Countries
+          </a>
+          <Separator />
+          <button type="button" onClick={onShowActive} className={`text-left ${countLink}`}>
+            <span className="text-foreground">{formatCount(activeCount)}</span> Active
+          </button>
+          <Separator />
+          <button type="button" onClick={onShowEvaluated} className={`text-left ${countLink}`}>
+            <span className="text-foreground">{formatCount(evaluatedCount)}</span> With studies
+          </button>
         </p>
+        {updated && (
+          <p className="mt-3 text-[0.8125rem] text-muted-foreground">
+            Updated {formatDate(updated)}.{' '}
+            <Link href="/about#how-entries-are-checked" className="underline underline-offset-4 hover:text-accent">
+              How entries are checked
+            </Link>
+          </p>
+        )}
       </div>
       <div className="w-full max-w-[22rem] justify-self-center lg:justify-self-end">
         <CountryMap countryCounts={countryCounts} />
       </div>
     </section>
+  );
+}
+
+function Separator() {
+  return (
+    <span aria-hidden className="hidden sm:inline">
+      ·
+    </span>
   );
 }

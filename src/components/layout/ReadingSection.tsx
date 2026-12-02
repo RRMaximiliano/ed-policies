@@ -2,13 +2,16 @@
 // column and the text in the right one, over a hairline.
 export function ReadingSection({
   title,
+  id,
   children,
 }: {
   title: string;
+  /** Anchor for links into the section, e.g. "how-entries-are-checked". */
+  id?: string;
   children: React.ReactNode;
 }) {
   return (
-    <section className="grid gap-x-10 gap-y-4 border-t border-border pt-6 md:grid-cols-[11rem_minmax(0,1fr)]">
+    <section id={id} className="scroll-mt-24 grid gap-x-10 gap-y-4 border-t border-border pt-6 md:grid-cols-[11rem_minmax(0,1fr)]">
       <h2 className="text-[1.375rem] leading-tight text-foreground">{title}</h2>
       <div className="min-w-0 max-w-[65ch]">{children}</div>
     </section>

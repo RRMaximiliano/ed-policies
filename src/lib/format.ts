@@ -46,3 +46,13 @@ export function distinctNameLocal(policy: Pick<Policy, 'name' | 'nameLocal'>) {
   if (!local || foldName(local) === foldName(policy.name)) return undefined;
   return local;
 }
+
+/** An ISO date for display: "2026-12-02" becomes "December 2, 2026". */
+export function formatDate(iso: string) {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}

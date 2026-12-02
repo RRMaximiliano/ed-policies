@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const input = join(root, 'src/data/policies.json');
 const output = join(root, 'src/data/generated/policy-index.json');
+const metaOutput = join(root, 'src/data/generated/catalog-meta.json');
 
 export const INDEX_FIELDS = [
   'id',
@@ -46,14 +47,26 @@ export function toIndexEntry(policy) {
   return entry;
 }
 
+// The latest date any entry was checked against its sources or searched for
+// evaluations: the date the catalog last changed for a reader.
+export function catalogMeta(policies) {
+  const dates = policies.flatMap((p) => [p.lastChecked?.date, p.evidenceSearch?.searchedAt]).filter(Boolean);
+  return { updated: dates.sort().at(-1) ?? null };
+}
+
+// Rewrite only on change so a running dev server does not reload for nothing.
+function writeIfChanged(file, json) {
+  if (existsSync(file) && readFileSync(file, 'utf8') === json) return false;
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, json);
+  return true;
+}
+
 function main() {
   const policies = JSON.parse(readFileSync(input, 'utf8'));
   const json = `${JSON.stringify(policies.map(toIndexEntry))}\n`;
-  // Rewrite only on change so a running dev server does not reload for nothing.
-  if (existsSync(output) && readFileSync(output, 'utf8') === json) return;
-  mkdirSync(dirname(output), { recursive: true });
-  writeFileSync(output, json);
-  console.log(`policy index: ${policies.length} entries, ${json.length} bytes`);
+  if (writeIfChanged(output, json)) console.log(`policy index: ${policies.length} entries, ${json.length} bytes`);
+  writeIfChanged(metaOutput, `${JSON.stringify(catalogMeta(policies))}\n`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) main();
