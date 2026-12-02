@@ -6,8 +6,11 @@
 // Shapes come from Natural Earth 110m via world-atlas. Rerun after adding a
 // country to the Country type in src/types/policy.ts; the script fails if a
 // catalog country has no ISO code below. A country too small to have a 110m
-// polygon (Barbados) is drawn as a circle at its centroid, listed in MARKERS,
-// so the map component treats it like any other shape.
+// polygon (Barbados and the Eastern Caribbean states) is drawn as a circle at
+// its centroid, listed in MARKERS, so the map component treats it like any
+// other shape. Where centroids sit too close for circles of this size, a
+// marker moves a few units (MARKER_NUDGE); the script fails if any marker
+// still touches another marker or a country shape.
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -22,6 +25,7 @@ const outFile = new URL('src/data/lac-map.json', root);
 
 // ISO 3166-1 numeric codes, as world-atlas keys its features.
 const ISO_BY_SLUG = {
+  'antigua-and-barbuda': '028',
   argentina: '032',
   bahamas: '044',
   barbados: '052',
@@ -32,9 +36,11 @@ const ISO_BY_SLUG = {
   colombia: '170',
   'costa-rica': '188',
   cuba: '192',
+  dominica: '212',
   'dominican-republic': '214',
   ecuador: '218',
   'el-salvador': '222',
+  grenada: '308',
   guatemala: '320',
   guyana: '328',
   haiti: '332',
@@ -45,6 +51,9 @@ const ISO_BY_SLUG = {
   panama: '591',
   paraguay: '600',
   peru: '604',
+  'saint-kitts-and-nevis': '659',
+  'saint-lucia': '662',
+  'saint-vincent-and-the-grenadines': '670',
   suriname: '740',
   'trinidad-and-tobago': '780',
   uruguay: '858',
@@ -54,11 +63,33 @@ const ISO_BY_SLUG = {
 // Centroids, as [longitude, latitude], of catalog countries with no 110m
 // polygon in world-atlas.
 const MARKERS = {
+  'antigua-and-barbuda': [-61.8, 17.07],
   barbados: [-59.56, 13.18],
+  dominica: [-61.36, 15.42],
+  grenada: [-61.68, 12.12],
+  'saint-kitts-and-nevis': [-62.75, 17.3],
+  'saint-lucia': [-60.97, 13.9],
+  'saint-vincent-and-the-grenadines': [-61.2, 13.25],
 };
 
 // Marker radius in viewBox units, about the size of Trinidad at this scale.
 const MARKER_RADIUS = 2.5;
+
+// Smallest clear space, in viewBox units, between a marker and any other
+// marker or country shape.
+const MARKER_GAP = 1.5;
+
+// Offsets, as [dx, dy] in viewBox units, that pull apart markers whose
+// centroids are closer than two radii plus the gap. Each stays within about
+// three units (under 3px on the home page) of its centroid, so the arc of the
+// Lesser Antilles keeps its shape and needs no leader lines.
+const MARKER_NUDGE = {
+  'saint-kitts-and-nevis': [-1.5, -1],
+  'antigua-and-barbuda': [0.8, -0.3],
+  'saint-lucia': [0.6, -1.3],
+  'saint-vincent-and-the-grenadines': [0, 2],
+  grenada: [-1.8, 1.8],
+};
 
 // Neighbors drawn as unlabeled context: the United States, French Guiana (a
 // France polygon), Puerto Rico and the Falkland Islands.
@@ -93,6 +124,7 @@ const countryFeatures = catalogCountries.map((slug) => {
     {
       type: 'Feature',
       id: ISO_BY_SLUG[slug],
+      properties: { slug },
       geometry: { type: 'Point', coordinates: MARKERS[slug] },
     },
   ];
@@ -124,6 +156,17 @@ projection.clipExtent([
 
 const path = geoPath(projection).digits(1);
 
+const markerCenters = Object.fromEntries(
+  countryFeatures
+    .filter(([, f]) => f.geometry.type === 'Point')
+    .map(([slug, f]) => {
+      const [x, y] = projection(f.geometry.coordinates);
+      const [dx, dy] = MARKER_NUDGE[slug] ?? [0, 0];
+      return [slug, [round(x + dx), round(y + dy)]];
+    })
+);
+checkMarkerSpacing();
+
 const countries = Object.fromEntries(
   countryFeatures
     .map(([slug, f]) => [slug, f.geometry.type === 'Point' ? circle(f) : path(f)])
@@ -141,9 +184,55 @@ console.log(
 
 // A closed circle as path data, so a marker is a path like every country.
 function circle(f) {
-  const [x, y] = projection(f.geometry.coordinates).map((n) => Math.round(n * 10) / 10);
+  const [x, y] = markerCenters[f.properties.slug];
   const r = MARKER_RADIUS;
   return `M${x - r},${y}a${r},${r} 0 1,0 ${2 * r},0a${r},${r} 0 1,0 ${-2 * r},0Z`;
+}
+
+function round(n) {
+  return Math.round(n * 10) / 10;
+}
+
+// Fails the build if a marker overlaps another marker or comes within the gap
+// of a country shape's outline (projected, before clipping).
+function checkMarkerSpacing() {
+  const clear = MARKER_RADIUS + MARKER_GAP;
+  const markers = Object.entries(markerCenters);
+  for (const [i, [a, pa]] of markers.entries()) {
+    for (const [b, pb] of markers.slice(i + 1)) {
+      const d = Math.hypot(pa[0] - pb[0], pa[1] - pb[1]);
+      if (d < MARKER_RADIUS * 2 + MARKER_GAP) {
+        throw new Error(`Markers ${a} and ${b} are ${d.toFixed(1)} apart. Adjust MARKER_NUDGE.`);
+      }
+    }
+    for (const [slug, f] of countryFeatures) {
+      if (f.geometry.type === 'Point') continue;
+      const d = distanceToOutline(pa, f.geometry);
+      if (d < clear) {
+        throw new Error(`Marker ${a} is ${d.toFixed(1)} from ${slug}. Adjust MARKER_NUDGE.`);
+      }
+    }
+  }
+}
+
+function distanceToOutline(point, geometry) {
+  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
+  let best = Infinity;
+  for (const ring of polygons.flat()) {
+    const projected = ring.map((c) => projection(c));
+    for (let k = 1; k < projected.length; k += 1) {
+      best = Math.min(best, distanceToSegment(point, projected[k - 1], projected[k]));
+    }
+  }
+  return best;
+}
+
+function distanceToSegment([px, py], [ax, ay], [bx, by]) {
+  const dx = bx - ax;
+  const dy = by - ay;
+  const length = dx * dx + dy * dy;
+  const t = length === 0 ? 0 : Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / length));
+  return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
 }
 
 function readCatalogCountries() {
