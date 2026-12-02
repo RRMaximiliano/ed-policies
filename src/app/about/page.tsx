@@ -41,7 +41,7 @@ export const metadata = {
     'How the catalog rates evidence, which study methods it weighs most, where the data comes from, and its limits.',
 };
 
-const METHODS = [
+const METHODS: { title: string; acronym?: string; description: string }[] = [
   {
     title: 'Randomized controlled trials',
     acronym: 'RCTs',
@@ -62,6 +62,31 @@ const METHODS = [
     acronym: 'IV',
     description: 'Uses exogenous variation to estimate causal effects when randomization is not possible.',
   },
+  {
+    title: 'Matching',
+    acronym: 'PSM',
+    description:
+      'Compares participants with similar non-participants, often matched on a propensity score.',
+  },
+  {
+    title: 'Synthetic control',
+    acronym: 'SCM',
+    description:
+      'Builds a weighted mix of untreated places that tracks the treated one before the policy. Counted as quasi-experimental.',
+  },
+  {
+    title: 'Descriptive or correlational studies',
+    description:
+      'Report outcomes or associations without a comparison that isolates the effect. They support a low rating at most.',
+  },
+];
+
+const CHECKS = [
+  'A listed entry needs an official source for its year and another for its current status. An entry without both is held back until they are found.',
+  'A second model read every entry against its sources and flagged claims the sources did not support.',
+  'Documented entries were audited against the web in December 2026. Studies that were invented or misreported were removed, and ratings were lowered where the studies did not support them.',
+  'Every record shows the date it was last checked against its sources, with a link to the check log.',
+  'A monthly job rechecks every cited link and lists dated items that are due, such as a law waiting to take effect.',
 ];
 
 // Short glosses for each intervention type. Labels come from POLICY_TYPE_LABELS
@@ -119,7 +144,8 @@ export default function AboutPage() {
           <p>
             Each documented policy gets one of five ratings, based on how rigorous and consistent
             its evaluation studies are. A listed policy has its instrument, year, summary and
-            sources, and shows Not reviewed until someone searches for its evaluation studies.
+            sources. It shows Not reviewed until someone searches for its evaluation studies, and
+            No evaluation found if the search turns up none.
           </p>
           <dl className="mt-6 border-t border-border">
             {(Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[]).map((quality) => (
@@ -145,10 +171,12 @@ export default function AboutPage() {
           </p>
           <dl className="mt-6 border-t border-border">
             {METHODS.map((method) => (
-              <div key={method.acronym} className="border-b border-border py-3">
+              <div key={method.title} className="border-b border-border py-3">
                 <dt className="font-medium text-foreground">
                   {method.title}
-                  <span className="meta ml-2 text-muted-foreground">{method.acronym}</span>
+                  {method.acronym && (
+                    <span className="meta ml-2 text-muted-foreground">{method.acronym}</span>
+                  )}
                 </dt>
                 <dd className="mt-1 text-sm text-muted-foreground">{method.description}</dd>
               </div>
@@ -210,6 +238,17 @@ export default function AboutPage() {
           </ul>
         </ReadingSection>
 
+        <ReadingSection title="How entries are checked">
+          <p>Every entry is checked against the documents it cites.</p>
+          <ul className="mt-6 border-t border-border">
+            {CHECKS.map((check) => (
+              <li key={check} className="border-b border-border py-3 text-sm text-muted-foreground">
+                {check}
+              </li>
+            ))}
+          </ul>
+        </ReadingSection>
+
         <ReadingSection title="Download the data">
           <p>
             The catalog is free to download. The CSV files have one row per policy and one row
@@ -239,7 +278,7 @@ export default function AboutPage() {
           <p className="mt-6 text-sm text-muted-foreground">
             Codes such as country, policy type and evidence level match policies.json. List
             fields are separated by semicolons. The study count is empty for a listed policy,
-            because nobody has searched for its evaluation studies yet.
+            because listed entries do not carry a list of evaluation studies.
           </p>
           <p className="mt-4">
             The data and the code are released under the MIT license.

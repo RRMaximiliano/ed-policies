@@ -13,7 +13,7 @@ import {
 } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
-import { formatYears } from '@/lib/format';
+import { distinctNameLocal, formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
 import { ArrowUpRight } from 'lucide-react';
 
@@ -91,6 +91,8 @@ export function PolicyRecord({
     ? { id: policy.relatedDocumented, name: relatedName ?? policy.relatedDocumented }
     : undefined;
 
+  const nameLocal = distinctNameLocal(policy);
+
   return (
     <div className="break-words">
       <header>
@@ -111,9 +113,7 @@ export function PolicyRecord({
             <span className="ml-3 whitespace-nowrap text-muted-foreground">{policy.acronym}</span>
           )}
         </Heading>
-        {policy.nameLocal && (
-          <p className="mt-2 italic text-muted-foreground">{policy.nameLocal}</p>
-        )}
+        {nameLocal && <p className="mt-2 italic text-muted-foreground">{nameLocal}</p>}
         <p className="meta mt-5 flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
           <span className="text-foreground">{COUNTRY_LABELS[policy.country]}</span>
           {policy.jurisdiction && (
@@ -289,8 +289,8 @@ function DocumentedBody({
           <div className="max-w-[65ch]">
             <p className="text-foreground">No evaluation studies yet.</p>
             <p className="mt-1 text-muted-foreground">
-              This policy has no systematic evaluation. The catalog lists it because it happened,
-              which also makes it a candidate for future research.
+              We found no evaluation study that estimates its effect. The catalog lists it because
+              it happened, which also makes it a candidate for future research.
             </p>
           </div>
         )}

@@ -221,7 +221,7 @@ How far the policy actually reached, independent of whether it was evaluated:
 | `moderate` | At least one well-designed RCT or multiple high-quality quasi-experimental studies |
 | `emerging` | Promising evidence from quasi-experimental studies or early-stage RCTs |
 | `low` | Limited evidence, primarily descriptive or correlational studies |
-| `none` | Not yet evaluated. Someone searched and found no systematic evaluation |
+| `none` | No evaluation found. Someone searched and found no evaluation study that estimates an effect |
 | `not-reviewed` | Listed entries only. Nobody has searched for evaluation studies yet |
 
 A listed entry can be `none` (with `evidenceSearch`) or `not-reviewed`; a documented

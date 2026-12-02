@@ -15,7 +15,7 @@ The catalog holds 1,127 education policies from 27 countries (as of December 202
 - Policy mechanisms and objectives
 - Implementation status (approved, pilot, regional, national, scaled-down, ended)
 - Target populations and coverage
-- Evidence quality ratings (high, moderate, emerging, low, not yet evaluated)
+- Evidence quality ratings (high, moderate, emerging, low, no evaluation found)
 - Evaluation studies and key findings
 - Key references
 
