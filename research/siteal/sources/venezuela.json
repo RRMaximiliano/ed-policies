@@ -36,6 +36,52 @@
       "Decreto de Instrucción Pública, Gratuita y Obligatoria": true
     }
   },
+  "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D": {
+    "status": 200,
+    "contentType": "application/json;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "VE0042": true,
+      "1993-12-22": true,
+      "\"publc_sts_nm\": \"Cerrado\"": false,
+      "\"publc_sts_nm\":\"Cerrado\"": true
+    }
+  },
+  "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0090%22%7D": {
+    "status": 200,
+    "contentType": "application/json;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "VE0090": true,
+      "1993-11-10": true,
+      "\"publc_sts_nm\": \"Cerrado\"": false,
+      "\"publc_sts_nm\":\"Cerrado\"": true
+    }
+  },
+  "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D": {
+    "status": 200,
+    "contentType": "application/json;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "VE0138": true,
+      "2005-11-30": true,
+      "\"publc_sts_nm\": \"Cancelado\"": false,
+      "\"publc_sts_nm\":\"Cancelado\"": true
+    }
+  },
+  "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto Nº 1.587 de fecha 3 de febrero de 1974": true,
+      "Instituto Universitario Politécnico": true,
+      "Se deroga el Decreto Nº 1.587 de fecha 3 de febrero de 1974": true,
+      "Decreto Nº 115": true,
+      "26 de abril de 1999": true,
+      "Se crea la Universidad Nacional Experimental Politécnica": true
+    }
+  },
   "https://elsistema.org.ve/category/noticias/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -75,6 +121,15 @@
       "8 de julio de 2022": true
     }
   },
+  "https://espacio.digital.upel.edu.ve/index.php/TGM/article/download/917/777/2547": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto No.2176 de fecha 28 de Julio de 1983": true,
+      "Universidad Pedagógica Experimental Libertador": true
+    }
+  },
   "https://faolex.fao.org/docs/pdf/ven192715.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -94,6 +149,15 @@
       "Decreto de Instrucción Pública, Gratuita y Obligatoria": false
     },
     "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+  },
+  "https://loeu.opsu.gob.ve/descargar-reporte/": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "UNIVERSIDAD NACIONAL ABIERTA (GESTIÓN PÚBLICA)": true,
+      "UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA DE LA FUERZA ARMADA NACIONAL (GESTIÓN PÚBLICA)": true
+    }
   },
   "https://poz.unexpo.org/web/pdf/leyes_y_reglamentos/Gaceta_Oficial.pdf": {
     "status": 200,
@@ -195,6 +259,15 @@
       "retorno a la presencialidad": true
     }
   },
+  "https://sites.google.com/view/unacla/historia": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "el 27 de septiembre de 1977 por Decreto Presidencial Nº 2398": true,
+      "se crea la UNIVERSIDAD NACIONAL ABIERTA": true
+    }
+  },
   "https://studylib.es/doc/16847/decreto-de-instrucci%C3%B3n-p%C3%BAblica--gratuita-y-obligatoria": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -203,6 +276,34 @@
       "1870": false,
       "Decreto de Instrucción Pública, Gratuita y Obligatoria": false
     }
+  },
+  "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/30/72/2/75643527_ve20030722/75643527_ve20030722.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2.517, mediante el cual se crea la Universidad Bolivariana": true,
+      "22 de julio de 2003": true,
+      "Decreto N° 2.517 18 de julio de 2003": false,
+      "Decreto N° 2.517": true,
+      "18 de julio de 2003": true
+    }
+  },
+  "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/71/12/7/75643527_ve20071127/75643527_ve20071127.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto N° 5.704": true,
+      "denominará en lo adelante 'Misión Che Guevara'": true,
+      "Extraordinario 'Misión Che Guevara'": true
+    }
+  },
+  "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/80/91/2/75643527_ve20080912/75643527_ve20080912.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://unearte.edu.ve/wp-content/uploads/2025/07/Mision-Alma-Mater.pdf": {
     "status": 200,
@@ -422,6 +523,16 @@
       "la instrucción pública gratuita y obligatoria": true
     }
   },
+  "https://www.mincultura.gob.ve/noticias/estudiantes-y-docentes-de-la-ubv-comparten-proyectos-productivos-para-el-desarrollo/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Prensa MPPC (12/07/25)": true,
+      "Estudiantes de postgrado y profesores": true,
+      "Universidad Bolivariana de Venezuela": true
+    }
+  },
   "https://www.mppe.gob.ve/cada-familia-en-la-calidad-educativa": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -551,6 +662,26 @@
       "artículo 6º de la Ley Orgánica de Educación": true,
       "Decreto N° 6.650 de fecha 24 de marzo de 2009": true,
       "mediante el cual se crea la Misión Alma Mater": true
+    }
+  },
+  "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "4 de julio de 2024": true,
+      "líder en la formación de docentes": true,
+      "27 de junio de 1988": true,
+      "la consolidación incluyó al Instituto de Mejoramiento Profesional del Magisterio": true
+    }
+  },
+  "https://www.uv.es/~calvo/amerindias/numeros/n13.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 283, año1979": true,
+      "Régimen de Educación Intercultural Bilingüe": true
     }
   },
   "https://www.viceacademico.uc.edu.ve/leyes/universidades": {

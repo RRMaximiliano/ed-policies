@@ -25,6 +25,15 @@ const EPT_2003 = 'https://web.archive.org/web/20091214201851/http://www.oei.es/q
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "data.iadb.org") return "Inter-American Development Bank";
+  if (h === "tile.loc.gov") return "Gaceta Oficial (Library of Congress copy)";
+  if (h === "www.upel.edu.ve") return "Universidad Pedagógica Experimental Libertador";
+  if (h === "espacio.digital.upel.edu.ve") return "Universidad Pedagógica Experimental Libertador";
+  if (h === "www.mincultura.gob.ve") return "Ministerio del Poder Popular para la Cultura";
+  if (h === "docs.venezuela.justia.com") return "Gaceta Oficial (copy at Justia Venezuela)";
+  if (h === "loeu.opsu.gob.ve") return "Oficina de Planificación del Sector Universitario";
+  if (h === "sites.google.com") return "Universidad Nacional Abierta, Centro Local Aragua";
+  if (h === "www.uv.es") return "Amerindia (copy at Universitat de València)";
   if (h === "revistas.uptc.edu.co") return "Revista Historia de la Educación Latinoamericana";
   if (h === "www.idpucv.net") return "Instituto de Derecho Público, Universidad Central de Venezuela";
   if (h === "vlexvenezuela.com") return "Tribunal Supremo de Justicia (copy at vLex)";
@@ -43,6 +52,7 @@ function label(url) {
   if (h.endsWith('ula.ve')) return 'Universidad de Los Andes';
   if (h.endsWith('ucv.ve')) return 'Universidad Central de Venezuela';
   if (h.endsWith('unearte.edu.ve')) return 'Universidad Nacional Experimental de las Artes';
+  if (h === "www.gacetaoficialvenezuela.com") return "Gaceta Oficial (gazette index)";
   if (h === 'venezuela.justia.com') return 'Justia Venezuela';
   if (h === 'web.archive.org' && url.includes('oei.es')) return 'OEI (Internet Archive copy)';
   if (h === 'es.wikipedia.org') return 'Wikipedia';
@@ -100,14 +110,14 @@ const DROP = {
 // news for active rows. A row without either is held.
 const K = [
   { nid: 583, name: 'Organic Education Law (2009)', nameLocal: 'Ley Orgánica de Educación', acronym: 'LOE', instrument: { type: 'law', reference: 'Gaceta Oficial 5.929 Extraordinario, 15/08/2009' }, yearStart: 2009, active: true, types: ['governance'], pops: ['all'], summary: 'Sets the principles, rights and duties that govern education and the organization of the national education system, and repeals the 1980 Organic Education Law.', urls: ['https://www.mppe.gob.ve/marco-legal/'], yearUrl: LOE_2009, yearExpect: ['Ley Orgánica de Educación - 2009'], statusUrl: GO_43137, statusExpect: ['artículo 6º de la Ley Orgánica de Educación', '28 de mayo de 2025'], note: 'Status: Decree 5.130 of May 2025 cites article 6 of the Ley Orgánica de Educación as its legal basis; the ministry\'s legal framework page names the law as current.' },
-  { nid: 881, name: 'Simoncito Project (early childhood education)', nameLocal: 'Proyecto Simoncito', instrument: { type: 'program' }, yearStart: 2004, active: true, types: ['early-childhood'], pops: ['early-childhood'], summary: 'Expands early childhood education for children from birth to age six through Simoncito early education centers run by the Education Ministry.', statusUrl: 'https://www.mppe.gob.ve/noticias/2026/11/10/rehabilitan-centro-de-educaci%C3%B3n-inicial-kapadare-de-caracas/', statusExpect: ['Centro de Educación Inicial Nacional Simoncito', '10 de Noviembre de 2026'], note: "The 2002 presidential broadcast and 2003 OAS record predate the 2004 guide. Early education histories and Inter-American Development Bank cooperation references confirm the programme was operating but did not date a formal national approval." },
+  { nid: 881, name: 'Simoncito Project (early childhood education)', nameLocal: 'Proyecto Simoncito', instrument: { type: 'program' }, yearStart: 2004, active: true, types: ['early-childhood'], pops: ['early-childhood'], summary: 'Expands early childhood education for children from birth to age six through Simoncito early education centers run by the Education Ministry.', statusUrl: 'https://www.mppe.gob.ve/noticias/2026/11/10/rehabilitan-centro-de-educaci%C3%B3n-inicial-kapadare-de-caracas/', statusExpect: ['Centro de Educación Inicial Nacional Simoncito', '10 de Noviembre de 2026'], note: "The government’s 2002 broadcasts and the 2003 inter-American account describe the project before the 2004 guide. Recent ministry articles document Simoncito centers, while the first national authorization or a defensible first year for the project itself is still unverified." },
   { nid: 3321, name: 'Universities Law (1970)', nameLocal: 'Ley de Universidades', instrument: { type: 'law', reference: 'Gaceta Oficial 1.429 Extraordinario, 08/09/1970' }, yearStart: 1970, active: true, types: ['governance'], pops: ['tertiary'], summary: 'Defines university governance and organizational, academic, administrative and financial autonomy, with special rules for national experimental universities.', urls: ['https://www.ciencias.ula.ve/Ley/documentos/LeydeUniversidadesVigente.pdf'], yearUrl: 'https://venezuela.justia.com/federales/leyes/ley-de-universidades/gdoc', yearExpect: ['Número 1.429 Extraordinario', '8 de septiembre de 1970'], statusUrl: 'https://www.fundayacucho.gob.ve/noticias/62', statusExpect: ['Ley de Universidades de 1970', 'propuestas para fortalecer la Ley de Universidades'], note: 'Status: a Fundayacucho news item of November 2026 reports work on proposals to strengthen the 1970 Ley de Universidades, which is still the law in force. The 2010 Ley de Educación Universitaria was vetoed in January 2011 and never took effect.' },
-  { nid: 3342, name: 'Regulation on the Teaching Profession (Decree 1.011)', nameLocal: 'Reglamento del Ejercicio de la Profesión Docente', instrument: { type: 'decree', reference: 'Decreto 1.011, Gaceta Oficial 5.496 Extraordinario, 31/10/2000' }, yearStart: 2000, active: true, types: ['teacher-reform'], pops: ['teachers'], summary: 'Regulates the entry, promotion, transfer, pay, training, leave, discipline and retirement of teachers below the higher education level.', yearUrl: 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10214.pdf', yearExpect: ['Decreto N° 1.011', 'Gaceta Oficial N° 5.496 Extraordinario de fecha 31 de octubre de 2000'], note: "The Organic Education Law retains compatible prior provisions. A private legal library restores the decree text and cites case law. Recent official gazette and teacher professionalisation searches did not establish which provisions still apply." },
+  { nid: 3342, name: 'Regulation on the Teaching Profession (Decree 1.011)', nameLocal: 'Reglamento del Ejercicio de la Profesión Docente', instrument: { type: 'decree', reference: 'Decreto 1.011, Gaceta Oficial 5.496 Extraordinario, 31/10/2000' }, yearStart: 2000, active: true, types: ['teacher-reform'], pops: ['teachers'], summary: 'Regulates the entry, promotion, transfer, pay, training, leave, discipline and retirement of teachers below the higher education level.', yearUrl: 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10214.pdf', yearExpect: ['Decreto N° 1.011', 'Gaceta Oficial N° 5.496 Extraordinario de fecha 31 de octubre de 2000'], note: "The 2009 Organic Education Law preserves compatible earlier regulations. The decree text and subsequent case references do not establish which provisions of Decree 1.011 are still applied in recent operative rules." },
   { nid: 3343, name: 'Decree-law on the National Institute for Socialist Training and Education (2014)', nameLocal: 'Decreto con Rango, Valor y Fuerza de Ley del Instituto Nacional de Capacitación y Educación Socialista', acronym: 'INCES', instrument: { type: 'decree', reference: 'Decreto 1.414, Gaceta Oficial 6.155 Extraordinario, 19/11/2014' }, yearStart: 2014, active: true, types: ['tvet', 'adult-ed'], pops: ['secondary', 'all'], summary: 'Governs INCES, the national institute that trains workers and young apprentices for productive jobs, and repeals the 2008 decree-law that governed it.', urls: ['https://www.inces.gob.ve/que-es-el-inces/'], yearUrl: INCES_2014, yearExpect: ['Decreto Nº 1.414', '13 de noviembre de 2014'], statusUrl: GO_42951, statusExpect: ['6.155 Extraordinario de fecha 19 de noviembre de 2014', 'Se adscribe al Ministerio del Poder Popular para el Proceso Social de Trabajo'], note: 'Status: Decree 4.983 (Gaceta Oficial 42.951, 28/08/2024) moves INCES to the labor ministry under the terms of Decree 1.414; the INCES site of 2026 shows that attachment.' },
-  { nid: 3967, name: 'Education for All National Plan (2003)', nameLocal: 'Plan Nacional de Educación para Todos', instrument: { type: 'plan' }, yearStart: 2003, active: false, types: ['governance'], pops: ['all'], summary: 'Sets national goals and strategies to widen access to education for groups left out of the school system.', yearUrl: EPT_2003, yearExpect: ['Grupo técnico del Plan Nacional de Educación para Todos', 'Caracas, Agosto 2003'], note: "The plan dates to 2003 and sets a 2015 target horizon without putting that term in its title. UNESCO reporting and subsequent national education materials did not identify an express closure or replacement." },
+  { nid: 3967, name: 'Education for All National Plan (2003)', nameLocal: 'Plan Nacional de Educación para Todos', instrument: { type: 'plan' }, yearStart: 2003, active: false, types: ['governance'], pops: ['all'], summary: 'Sets national goals and strategies to widen access to education for groups left out of the school system.', yearUrl: EPT_2003, yearExpect: ['Grupo técnico del Plan Nacional de Educación para Todos', 'Caracas, Agosto 2003'], note: "The national plan proposes targets for 2015, which the worldwide Education for All monitoring report also uses. The Venezuelan plan does not state the term in its title, and the global report does not close or replace the national instrument." },
   { nid: 4066, name: 'Victoria Bicentenaria Plan', nameLocal: 'Plan Victoria Bicentenaria', instrument: { type: 'plan' }, yearStart: 2021, active: true, types: ['governance'], pops: ['early-childhood', 'primary', 'secondary'], summary: 'Sets the Education Ministry\'s ten-part plan for a safe return to in-person classes from 2021-2022, which the ministry still presented in 2024 as its current school policy.', urls: ['https://www.mppe.gob.ve/noticias/2024/02/06/inicia-exposici%C3%B3n-sobre-la-educaci%C3%B3n-venezolana-25-a%C3%B1os-de-trabajo-transformaci%C3%B3n-y-revoluci%C3%B3n/'], yearUrl: VICTORIA, yearExpect: ['Plan Victoria Bicentenaria', '2021 - 2022'], statusUrl: 'https://www.mppe.gob.ve/noticias/2024/05/25/mppe-impulsa-el-plan-nacional-preventivo-estudiantil-mi-escuela-segura/', statusExpect: ['25 de mayo de 2024', 'Esta iniciativa responde al Plan Victoria Bicentenaria'], note: 'MPPE identified the plan as current in February 2024 and implemented a school safety initiative under its first line of action in May 2024. Searches for a later source found no repeal or explicit replacement.' },
   { nid: 5083, name: 'Venezuelan Education Quality Observatory', nameLocal: 'Observatorio de la Calidad Educativa Venezolana', acronym: 'OCEV', instrument: { type: 'decree', reference: 'Resolución del Ministerio del Poder Popular para la Educación, Gaceta Oficial 42.737, 18/10/2023' }, yearStart: 2023, active: true, types: ['assessment'], pops: ['primary', 'secondary'], summary: 'Creates an Education Ministry observatory to study, monitor and evaluate basic education quality nationally and internationally and guide Venezuelan education policy.', urls: ['https://www.mppe.gob.ve/noticias/2022/10/28/otro-logro-lanzamiento-del-observatorio-de-la-calidad-educativa-venezolana/'], yearUrl: GO_42737, yearExpect: ['se crea el Observatorio de la Calidad Educativa Venezolana', '18 de octubre de 2023'], statusUrl: 'https://www.mppe.gob.ve/observatorio-de-la-calidad-educativa/', statusExpect: ['El Observatorio de La Calidad Educativa Venezolana'], note: 'The ministry launched the observatory in October 2022; the resolution that creates it was published in the gazette on 18/10/2023, so yearStart is 2023. The gazette site cut off the PDF download, so the row cites the Travieso Evans copy of the same issue.' },
-  { nid: 5271, name: 'Student Participation Law for Basic Education', nameLocal: 'Ley de Participación Estudiantil en el Subsistema de Educación Básica', instrument: { type: 'law', reference: 'Gaceta Oficial 6.737 Extraordinario, 23/02/2023' }, yearStart: 2023, active: true, types: ['governance'], pops: ['primary', 'secondary'], summary: 'Sets the means for basic education students to take part in running their schools and in defending the right to education.', yearUrl: GO_6737, yearExpect: ['Ley de Participación Estudiantil en el Subsistema', '23 de febrero de 2023'], note: "The full April 2026 gazette is unrelated to basic education student elections. Later ministry and gazette searches found student organisation activities and the 2023 law text, without a recent operative citation." },
+  { nid: 5271, name: 'Student Participation Law for Basic Education', nameLocal: 'Ley de Participación Estudiantil en el Subsistema de Educación Básica', instrument: { type: 'law', reference: 'Gaceta Oficial 6.737 Extraordinario, 23/02/2023' }, yearStart: 2023, active: true, types: ['governance'], pops: ['primary', 'secondary'], summary: 'Sets the means for basic education students to take part in running their schools and in defending the right to education.', yearUrl: GO_6737, yearExpect: ['Ley de Participación Estudiantil en el Subsistema', '23 de febrero de 2023'], note: "The 2023 gazette text is available, and a later civil society inventory lists the published law. Recent student organization announcements do not cite an operative provision, and a current consolidated law or an official implementation citation remains unverified." },
 ];
 
 // ---------- gaps (national policies SITEAL lacks) ----------
@@ -122,8 +132,24 @@ const G = [
   { name: 'School Feeding Program', nameLocal: 'Programa de Alimentación Escolar', acronym: 'PAE', instrument: { type: 'program', reference: 'Decreto 1.376, 18/06/1996, Gaceta Oficial 35.991 (Normas que rigen el Programa de Alimentación Escolar)' }, yearStart: 1996, active: true, types: ['school-feeding'], pops: ['early-childhood', 'primary', 'low-income'], summary: 'Provides school meals to improve child nutrition, building on a 1996 program that replaced Beca Alimentaria and targeted children from low-income households.', yearUrl: 'https://faolex.fao.org/docs/pdf/ven192715.pdf', yearExpect: ['NORMAS QUE RIGEN EL PROGRAMA DE ALIMENTACION ESCOLAR', 'Número 35.991', '18 de junio de 1996'], statusUrl: 'https://www.mppe.gob.ve/noticias/2026/09/17/programa-de-alimentaci%C3%B3n-escolar-incrementa-a-25-millones-de-platos/', statusExpect: ['Programa de Alimentación Escolar incrementa', '16 de Septiembre de 2026'], note: 'The 1996 decree states that the program replaces the Programa de Beca Alimentaria and has state governments take part in running it. Its article 14 repeals Decreto 453 of 1994, which a UCV thesis calls the rules for the Beca Alimentaria and the PAE; the same thesis says Caldera created the PAE in 1996, and no copy of Decreto 453 was found, so yearStart stays 1996. Populations follow article 2 of the 1996 decree (preschool, grades 1 to 6 and special education, low-income households); no current source on wider coverage was found.' },
   { name: 'Every Family a School (COVID-19 distance learning plan)', nameLocal: 'Plan Cada Familia una Escuela', instrument: { type: 'plan' }, yearStart: 2020, yearEnd: 2022, active: false, types: ['access'], pops: ['primary', 'secondary'], summary: 'Delivers school lessons at home through television, radio and social media during the COVID-19 school closures and the gradual return to in-person classes.', urls: ['https://www.mppe.gob.ve/cada-familia-en-la-calidad-educativa', 'https://primicia.com.ve/guayana/ciudad/definen-medidas-para-el-inicio-del-ano-escolar-2021-2022/'], yearUrl: VICTORIA, yearExpect: ['Plan Cada Familia una Escuela 2020-2021'], statusUrl: 'https://es.wikipedia.org/wiki/Cada_familia_una_escuela', statusExpect: ['Cada familia una escuela', '8 de julio de 2022'], note: 'Ended July 2022: the 2021-2022 school year opened with the plan still in use (Primicia, 23/09/2021), and its last broadcast was on 8 July 2022 (Wikipedia; no official closure notice found). The ministry page describes it as a program used during the pandemic. nameLocal is the name the ministry sources use.' },
   { name: 'National System of Youth and Children\'s Orchestras and Choirs (El Sistema)', nameLocal: 'Fundación del Estado para la Orquesta Nacional Juvenil de Venezuela', instrument: { type: 'program', reference: 'Decreto 3.093, 20/02/1979, Gaceta Oficial 31.681 (created the Fundación del Estado para la Orquesta Nacional Juvenil de Venezuela, later FESNOJIV, renamed Fundación Musical Simón Bolívar by Decreto 8.078 of 2011)' }, yearStart: 1979, active: true, types: ['access'], pops: ['primary', 'secondary'], summary: 'Teaches music to children and young people through orchestras and choirs in local centers called núcleos, run by a state foundation.', urls: ['https://elsistema.org.ve/wp-content/uploads/2023/05/Revista-SisTema-1-con-ajuste-bajo-peso_compressed.pdf'], yearUrl: 'https://elsistema.org.ve/historia/', yearExpect: ['decreto Nº 3.093', '20 de febrero de 1979'], statusUrl: 'https://elsistema.org.ve/category/noticias/', statusExpect: ['Núcleo Chacao de El Sistema', 'noviembre, 2026'], note: 'José Antonio Abreu founded the orchestras in 1975; yearStart is 1979, when Decree 3.093 created the state foundation that runs them. nameLocal is the foundation name the decree used, as El Sistema\'s own magazine gives it; the history page uses the later FESNOJIV name (from 1996) for 1979.' },
-  { name: 'Bolivarian Schools (full-day schools)', nameLocal: 'Escuelas Bolivarianas', instrument: { type: 'program', reference: 'Resolución 179 de 1999' }, yearStart: 1999, active: false, types: ['extended-day'], pops: ['early-childhood', 'primary'], summary: 'Turns public schools into full-day Bolivarian schools that offer a longer school day.', yearUrl: 'https://vlexvenezuela.com/vid/decision-n-3862-16-785582297', yearExpect: ['Resolución N° 179', '23 de septiembre de 1999', 'Escuelas Bolivarianas'], note: "The founding resolution is reproduced in a court decision. The Education Ministry’s 2025-2026 annual balance and individual school reports did not link school-level operations to current implementation of the national programme." },
-  { name: 'Vuelvan Caras Mission (job training)', nameLocal: 'Misión Vuelvan Caras', instrument: { type: 'program', reference: 'Decreto 3279, Gaceta Oficial 38.077' }, yearStart: 2004, active: false, types: ['tvet'], pops: ['all'], summary: 'Trains unemployed adults in trades and organizes them into cooperatives.', yearUrl: "https://www.gacetaoficialvenezuela.com/gaceta-oficial-de-venezuela-38077-del-miercoles-1-diciembre-2004", yearExpect: ["Decreto 3279, que autoriza la creacion de la Fundacion que se denominara «Mision Vuelvan Caras»", "1 diciembre 2004"], note: "The 2004 gazette register identifies Decreto 3279 authorizing the mission’s foundation. The June 2004 gazette records earlier preparation of the plan. The 2007 gazette records a partial reform of the foundation decree, with the end or transfer of the programme unresolved." },
+  { name: 'Bolivarian Schools (full-day schools)', nameLocal: 'Escuelas Bolivarianas', instrument: { type: 'program', reference: 'Resolución 179 de 1999' }, yearStart: 1999, active: false, types: ['extended-day'], pops: ['early-childhood', 'primary'], summary: 'Turns public schools into full-day Bolivarian schools that offer a longer school day.', yearUrl: 'https://vlexvenezuela.com/vid/decision-n-3862-16-785582297', yearExpect: ['Resolución N° 179', '23 de septiembre de 1999', 'Escuelas Bolivarianas'], note: "Judicial records establish the 1999 resolution. Ministry reports and school announcements refer to individual Bolivarian Schools. A current source applying the national full-day program or a closure document remains unverified." },
+  {
+    name: "Vuelvan Caras Mission (job training)",
+    nameLocal: "Misión Vuelvan Caras",
+    instrument: { type: "program", reference: "Decreto 3279, Gaceta Oficial 38.077" },
+    yearStart: 2004,
+    active: false,
+    types: ["tvet"],
+    pops: ["all"],
+    summary: "Trained unemployed adults in trades and supported their organization into cooperatives.",
+    yearUrl: "https://www.gacetaoficialvenezuela.com/gaceta-oficial-de-venezuela-38077-del-miercoles-1-diciembre-2004",
+    yearExpect: ["Decreto 3279, que autoriza la creacion de la Fundacion que se denominara «Mision Vuelvan Caras»", "1 diciembre 2004"],
+    note: "Decree 5704 renamed both the foundation and the extraordinary plan to Misión Che Guevara in November 2007. A new authorization for the successor foundation expressly repealed the old decrees in 2008. The end date follows the named training program.",
+    yearEnd: 2007,
+    statusUrl: "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/71/12/7/75643527_ve20071127/75643527_ve20071127.pdf",
+    statusExpect: ["Decreto N° 5.704", "denominará en lo adelante 'Misión Che Guevara'", "Extraordinario 'Misión Che Guevara'"],
+    urls: ["https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/80/91/2/75643527_ve20080912/75643527_ve20080912.pdf"],
+  },
   {
     name: "Free and Compulsory Public Instruction Decree",
     nameLocal: "Decreto de Instrucción Pública Gratuita y Obligatoria",
@@ -140,9 +166,9 @@ const G = [
     statusExpect: ["Se derogan los Decretos de 27 de junio de 1870", "ochocientos noventa y siete"],
     note: "Article 328 of the 1897 Public Instruction Code expressly repealed the 1870 decree.",
   },
-  { name: 'Simón Rodríguez Micromission (teacher training)', nameLocal: 'Micromisión Simón Rodríguez', instrument: { type: 'program' }, yearStart: 2016, active: false, types: ['teacher-reform'], pops: ['teachers'], summary: 'Trains teachers through graduate and specialization programs run by the Education Ministry.', note: "The Education Ministry’s 2015 report records teachers trained under the national Micromission, and UNEM gazettes recognise early cohorts. University and partner records did not verify the initial approval date or a formal transfer or closure." },
-  { name: 'Technical and Vocational Education Expansion Plan', nameLocal: 'Plan de Expansión de la Educación Técnica y Profesional', instrument: { type: 'plan' }, yearStart: 2023, active: true, types: ['tvet'], pops: ['secondary'], summary: 'Opens technical and vocational programs in more secondary schools across the country.', yearUrl: 'https://www.mppe.gob.ve/noticias/2023/09/28/inicia-el-plan-de-expansi%C3%B3n-de-la-educaci%C3%B3n-t%C3%A9cnica-y-profesional-en-venezuela/', yearExpect: ['Plan de Expansión de la Educación Técnica', '2023'], note: "Ministry and UNESCO materials document the 2023 launch and targets. The 2025-2026 ministry news and annual balance searches concern individual technical schools and projects, without establishing activity under this exact plan." },
-  { name: 'Mi Conuco Escolar national school garden plan', nameLocal: 'Plan Nacional Mi Conuco Escolar', instrument: { type: 'plan' }, yearStart: 2009, active: true, types: ['curriculum'], pops: ['primary', 'secondary'], summary: 'Has schools grow food in school gardens as part of agroecological education.', note: "The ministry reports April 2024 activity under the named plan. University reports and school calendar materials describe school gardens and Todas las Manos a la Siembra, without a dated approval or current confirmation for Mi Conuco Escolar itself." },
+  { name: 'Simón Rodríguez Micromission (teacher training)', nameLocal: 'Micromisión Simón Rodríguez', instrument: { type: 'program' }, yearStart: 2016, active: false, types: ['teacher-reform'], pops: ['teachers'], summary: 'Trains teachers through graduate and specialization programs run by the Education Ministry.', note: "The 2015 ministry account predates the 2016 gazette, which establishes specific training degrees within the existing Micromission. Neither dates the initial approval. Later teachers’ university documents still do not establish when the Micromission transferred or closed." },
+  { name: 'Technical and Vocational Education Expansion Plan', nameLocal: 'Plan de Expansión de la Educación Técnica y Profesional', instrument: { type: 'plan' }, yearStart: 2023, active: true, types: ['tvet'], pops: ['secondary'], summary: 'Opens technical and vocational programs in more secondary schools across the country.', yearUrl: 'https://www.mppe.gob.ve/noticias/2023/09/28/inicia-el-plan-de-expansi%C3%B3n-de-la-educaci%C3%B3n-t%C3%A9cnica-y-profesional-en-venezuela/', yearExpect: ['Plan de Expansión de la Educación Técnica', '2023'], note: "The ministry confirms a 2023 launch. The recent technical school articles and the UNESCO-UNEVOC profile do not identify ongoing activity or formal replacement under the exact expansion plan." },
+  { name: 'Mi Conuco Escolar national school garden plan', nameLocal: 'Plan Nacional Mi Conuco Escolar', instrument: { type: 'plan' }, yearStart: 2009, active: true, types: ['curriculum'], pops: ['primary', 'secondary'], summary: 'Has schools grow food in school gardens as part of agroecological education.', note: "The ministry names the plan in April 2024. School garden and calendar sources also use Todas las Manos a la Siembra, a separate label that does not establish the creation, continuation or closure of Mi Conuco Escolar." },
 
   // National policies and founding instruments through 1969.
   {
@@ -236,7 +262,12 @@ const G = [
     pops: ["teachers"],
     yearUrl: "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/2102/2145/4646",
     yearExpect: ["Instituto de Mejoramiento Profesional del Magisterio", "resolución número 2.237 del 17 de noviembre de 1950"],
-    note: "The specialist history identifies the founding resolution. The effect of incorporation into UPEL on the original instrument remains to be settled.",
+    yearEnd: 1988,
+    active: false,
+    summary: "Provided in-service professional education for teachers before becoming a constituent institute of the national teachers’ university.",
+    statusUrl: "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/",
+    statusExpect: ["27 de junio de 1988", "la consolidación incluyó al Instituto de Mejoramiento Profesional del Magisterio"],
+    note: "The UPEL rector identifies the institute as one of the bodies incorporated under the consolidation act. The institute continued as a UPEL constituent unit from 1988.",
   },
   {
     name: "Universities Law of 1953",
@@ -286,6 +317,143 @@ const G = [
     statusUrl: "https://www.viceacademico.uc.edu.ve/leyes/universidades",
     statusExpect: ["Gaceta Oficial No.1429, Extraordinario, del 8 de septiembre de 1970", "Las Universidades son autónomas", "Se deroga la Ley de Universidades del 2 de agosto de 1953"],
     note: "Round 6 second read: active. The 1970 Universities Law reformed Decree-Law 458 rather than replacing it (a history in Revista Historia de la Educación Latinoamericana: \"la Ley de Universidades de 1970, la cual reforma el decreto ley N° 458\"), and the republished 1970 text keeps the 1958 article repealing the 1953 law. Under the amending-law rule the decree-law stays in force in its 1970 text, which also appears separately in the catalog.",
+  },
+
+  // Round 7 additions
+  {
+    name: "Creation of the Armed Forces Polytechnic Institute",
+    nameLocal: "Instituto Universitario Politécnico de las Fuerzas Armadas Nacionales",
+    instrument: { type: "decree", reference: "Decreto 1587, Gaceta Oficial 30.321" },
+    yearStart: 1974,
+    yearEnd: 1999,
+    active: false,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Created a public polytechnic institute offering higher education to members of the armed forces and the wider community.",
+    yearUrl: "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf",
+    yearExpect: ["Decreto Nº 1.587 de fecha 3 de febrero de 1974", "Instituto Universitario Politécnico"],
+    statusUrl: "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf",
+    statusExpect: ["Se deroga el Decreto Nº 1.587 de fecha 3 de febrero de 1974"],
+    note: "Article 14 of the 1999 university creation decree identifies and expressly repeals the institute’s founding decree.",
+  },
+  {
+    name: "Creation of the National Open University",
+    nameLocal: "Universidad Nacional Abierta",
+    instrument: { type: "decree", reference: "Decreto 2398, Gaceta Oficial 31.328" },
+    yearStart: 1977,
+    active: true,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Creates a public university that offers degree programs through distance learning and a network of local centers.",
+    yearUrl: "https://sites.google.com/view/unacla/historia",
+    yearExpect: ["el 27 de septiembre de 1977 por Decreto Presidencial Nº 2398", "se crea la UNIVERSIDAD NACIONAL ABIERTA"],
+    statusUrl: "https://loeu.opsu.gob.ve/descargar-reporte/",
+    statusExpect: ["UNIVERSIDAD NACIONAL ABIERTA (GESTIÓN PÚBLICA)"],
+    note: "The university’s Aragua center history dates the creating decree. OPSU’s current admissions catalog lists its public degree programs.",
+  },
+  {
+    name: "Intercultural Bilingual Education Regime",
+    nameLocal: "Régimen de Educación Intercultural Bilingüe",
+    instrument: { type: "decree", reference: "Decreto 283" },
+    yearStart: 1979,
+    active: false,
+    types: ["indigenous-ed"],
+    pops: ["indigenous"],
+    summary: "Established an intercultural bilingual education regime for Indigenous communities.",
+    yearUrl: "https://www.uv.es/~calvo/amerindias/numeros/n13.pdf",
+    yearExpect: ["Decreto 283, año1979", "Régimen de Educación Intercultural Bilingüe"],
+    note: "A legal history dates the decree and describes Decree 1795 of 2002 as extending the regime. Subsequent statutes recognize intercultural bilingual education. The status of the original decree is unverified.",
+  },
+  {
+    name: "Creation of the Libertador Experimental Pedagogical University",
+    nameLocal: "Universidad Pedagógica Experimental Libertador",
+    instrument: { type: "decree", reference: "Decreto 2176, 28/07/1983" },
+    yearStart: 1983,
+    active: true,
+    types: ["teacher-reform", "higher-ed-access"],
+    pops: ["teachers", "tertiary"],
+    summary: "Establishes a national university specializing in teacher education, research and professional development.",
+    yearUrl: "https://espacio.digital.upel.edu.ve/index.php/TGM/article/download/917/777/2547",
+    yearExpect: ["Decreto No.2176 de fecha 28 de Julio de 1983", "Universidad Pedagógica Experimental Libertador"],
+    statusUrl: "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/",
+    statusExpect: ["4 de julio de 2024", "líder en la formación de docentes"],
+    note: "The university’s official history dates the consolidation of the constituent institutes to 1988. The university itself was created by the 1983 decree.",
+  },
+  {
+    name: "Youth Job Training Program",
+    nameLocal: "Capacitación Laboral para Jóvenes",
+    instrument: { type: "program", reference: "BID VE0042" },
+    yearStart: 1993,
+    active: false,
+    types: ["tvet"],
+    pops: ["all"],
+    summary: "Financed vocational training for young people.",
+    yearUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D",
+    yearExpect: ["VE0042", "1993-12-22"],
+    statusUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D",
+    statusExpect: ["VE0042", "\"publc_sts_nm\":\"Cerrado\""],
+    note: "The IDB project record confirms approval and closure. It gives no closure date.",
+  },
+  {
+    name: "Basic Education Modernization and Strengthening Program",
+    nameLocal: "Programa de Modernización y Fortalecimiento de la Educación Básica",
+    instrument: { type: "program", reference: "BID VE0090" },
+    yearStart: 1993,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary"],
+    summary: "Financed modernization and institutional strengthening in basic education.",
+    yearUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0090%22%7D",
+    yearExpect: ["VE0090", "1993-11-10"],
+    statusUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0090%22%7D",
+    statusExpect: ["VE0090", "\"publc_sts_nm\":\"Cerrado\""],
+    note: "The IDB project record confirms approval and closure. It gives no closure date.",
+  },
+  {
+    name: "Creation of the Armed Forces Experimental Polytechnic University",
+    nameLocal: "Universidad Nacional Experimental Politécnica de las Fuerzas Armadas Nacionales",
+    instrument: { type: "decree", reference: "Decreto 115, Gaceta Oficial 36.687" },
+    yearStart: 1999,
+    active: true,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Establishes an experimental public polytechnic university with its own legal personality and regional campuses.",
+    yearUrl: "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf",
+    yearExpect: ["Decreto Nº 115", "26 de abril de 1999", "Se crea la Universidad Nacional Experimental Politécnica"],
+    statusUrl: "https://loeu.opsu.gob.ve/descargar-reporte/",
+    statusExpect: ["UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA DE LA FUERZA ARMADA NACIONAL (GESTIÓN PÚBLICA)"],
+    note: "The 1999 decree names the founding institution in the plural. The university with the current name and acronym is in the current OPSU admissions catalog.",
+    acronym: "UNEFA",
+  },
+  {
+    name: "Creation of the Bolivarian University of Venezuela",
+    nameLocal: "Universidad Bolivariana de Venezuela",
+    instrument: { type: "decree", reference: "Decreto 2517, Gaceta Oficial 37.737" },
+    yearStart: 2003,
+    active: true,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Creates a national experimental public university with its own legal personality and authority to establish additional campuses.",
+    yearUrl: "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/30/72/2/75643527_ve20030722/75643527_ve20030722.pdf",
+    yearExpect: ["2.517, mediante el cual se crea la Universidad Bolivariana", "Decreto N° 2.517", "18 de julio de 2003"],
+    statusUrl: "https://www.mincultura.gob.ve/noticias/estudiantes-y-docentes-de-la-ubv-comparten-proyectos-productivos-para-el-desarrollo/",
+    statusExpect: ["Prensa MPPC (12/07/25)", "Estudiantes de postgrado y profesores", "Universidad Bolivariana de Venezuela"],
+    note: "The university has its own founding decree and mandate. The documented educational missions entry covers Misión Sucre, which used the university as a delivery partner.",
+  },
+  {
+    name: "Initial and Basic Education Expansion and Improvement Program",
+    nameLocal: "Programa de Ampliación y Mejoramiento de la Educación Inicial y Básica",
+    instrument: { type: "program", reference: "BID VE0138" },
+    yearStart: 2005,
+    active: false,
+    types: ["access", "early-childhood"],
+    pops: ["early-childhood", "primary"],
+    summary: "Proposed expanding access to early childhood and basic education through an IDB loan that was later canceled.",
+    yearUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D",
+    yearExpect: ["VE0138", "2005-11-30"],
+    statusUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D",
+    statusExpect: ["VE0138", "\"publc_sts_nm\":\"Cancelado\""],
+    note: "The IDB dates loan approval and records cancellation without a date. Implementation under this loan is unverified.",
   },
 ];
 
