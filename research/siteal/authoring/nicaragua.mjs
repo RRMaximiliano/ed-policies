@@ -31,6 +31,10 @@ const LEY_1162 = law('f2b77173ff1ca92b06258a160068d35f');
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.cepc.gob.es") return "Anuario Iberoamericano de Justicia Constitucional";
+  if (h === "www.unanleon.edu.ni") return "Universidad Nacional Autónoma de Nicaragua, León";
+  if (h === "webudem.edu.ni") return "Universidad de Managua";
+  if (h === "canal6.com.ni") return "Canal 6 Nicaragua (public broadcaster)";
   if (h === 'legislacion.asamblea.gob.ni') return 'Asamblea Nacional de Nicaragua, Legislación';
   if (h.endsWith('mined.gob.ni')) return 'MINED';
   if (h === 'executiveboard.wfp.org') return 'World Food Programme';
@@ -113,7 +117,7 @@ const K = [
   { nid: 2935, name: 'Educational Participation Law', nameLocal: 'Ley de Participación Educativa', instrument: { type: 'law', reference: 'Ley 413, La Gaceta 21/03/2002' }, yearStart: 2002, yearEnd: 2021, active: false, types: ['governance'], pops: ['primary', 'secondary'], summary: 'Regulates the participation of parents, teachers and students in education through school and municipal councils, and brings schools with autonomy agreements under this regime.', yearUrl: law('82695a02337432eb062570a10058108d'), yearExpect: ['Ley de Participación Educativa', '21 de marzo de 2002'], statusUrl: law('eafc33679a23188a062587580074c948'), statusExpect: ['Ley de Participación Educativa, aprobada el 7 de febrero de 2002 y publicada en La Gaceta', '22 de septiembre de 2021'], note: 'SITEAL titles it 2012; the gazette date is 21/03/2002. Repealed by Ley 1082 (La Gaceta 22/09/2021).' },
   { nid: 2948, name: 'Education Plan 2020', nameLocal: 'Plan de Educación 2020', instrument: { type: 'plan' }, yearStart: 2020, yearEnd: 2020, active: false, types: ['governance'], pops: ['all'], summary: 'Sets the Education Ministry\'s goals for the 2020 school year on quality in every level and modality, coverage with equity, education technology and school infrastructure.', yearUrl: SITEAL_FILE('10007.pdf'), yearExpect: ['PLAN DE EDUCACIÓN 2020'], statusUrl: SITEAL_FILE('10007.pdf'), statusExpect: ['PLAN DE EDUCACIÓN 2020', 'En el ciclo educativo 2020'], note: 'One-year plan for the 2020 school cycle (its own text); ended with that cycle under the titled-term rule. No successor plan for 2021, repeal or closure was found. SITEAL gives 2021 as its end year (Año de baja), which is a hint only.' },
   { nid: 2955, name: 'Higher Education Strategic Plan 2012-2021', nameLocal: 'Plan Estratégico de la Educación Superior 2012-2021', instrument: { type: 'plan' }, yearStart: 2012, yearEnd: 2021, active: false, types: ['governance'], pops: ['tertiary'], summary: 'Sets six areas of work for the universities of the National Council of Universities for 2012-2021, including quality, relevance, coverage and equity, research, and interculturality and gender.', yearUrl: SITEAL_FILE('plan_de_educacion_superior_2012-2021_0.pdf'), yearExpect: ['Plan Estratégico de la Educación Superior 2012-2021'], statusUrl: PLAN_EU, statusExpect: ['Marco Estratégico de la Educación Superior 2022-2030'], note: 'The SITEAL copy is the CNU version updated in February 2019. Ended: fixed term in its title; the CNU\'s Plan Nacional de Educación Universitaria 2023-2026 is built on its successor, the Marco Estratégico de la Educación Superior 2022-2030.' },
-  { nid: 4630, name: 'National University Education Plan 2023-2026', nameLocal: 'Plan Nacional de Educación Universitaria 2023-2026', acronym: 'PLAN-EU', instrument: { type: 'plan' }, yearStart: 2023, active: true, types: ['governance'], pops: ['tertiary'], summary: 'Sets the National Council of Universities\' goals for 2023-2026 for quality, inclusive, relevant and intercultural university education.', yearUrl: PLAN_EU, yearExpect: ['Plan Nacional de Educación Universitaria 2023-2026', 'PLAN-EU 2023-2026'], note: "UNAN-Managua reported implementation in 2024. The successor SETEC site identifies the institutional transfer under Ley 1252. Its published programme and the universities’ post-transfer planning materials did not confirm use or replacement of this specific plan." },
+  { nid: 4630, name: 'National University Education Plan 2023-2026', nameLocal: 'Plan Nacional de Educación Universitaria 2023-2026', acronym: 'PLAN-EU', instrument: { type: 'plan' }, yearStart: 2023, active: true, types: ['governance'], pops: ['tertiary'], summary: 'Sets the National Council of Universities\' goals for 2023-2026 for quality, inclusive, relevant and intercultural university education.', yearUrl: PLAN_EU, yearExpect: ['Plan Nacional de Educación Universitaria 2023-2026', 'PLAN-EU 2023-2026'], note: "UNAN-Managua reported implementation in 2024. The successor SETEC site identifies the institutional transfer under Ley 1252. Its published programme and the universities’ post-transfer planning materials did not confirm use or replacement of this specific plan. Round 9: The UNESCO university policy profile identifies the adopted plan and the original term. The 2025 Universidad de Managua strategy predates the CNU-to-SETEC transfer. The post-transfer university materials located did not establish central continuation or a dated supersession." },
   { nid: 4631, name: 'Integral School Nutrition Program', nameLocal: 'Programa Integral de Nutrición Escolar', acronym: 'PINE', instrument: { type: 'program' }, yearStart: 1994, active: true, types: ['school-feeding'], pops: ['early-childhood', 'primary', 'secondary'], summary: 'Gives a daily school meal in public and subsidized schools and runs school gardens, fish farming, school kiosks and food and nutrition education with families.', statusUrl: 'https://www.mined.gob.ni/mined-inicia-curso-virtual-sobre-educacion-alimentaria-y-huertos-escolares/', statusExpect: ['directora del Programa Integral de Nutrición Escolar (PINE)'], yearUrl: 'https://executiveboard.wfp.org/document_download/WFP-0000031320', yearExpect: ['Programa Integral de Nutrición Escolar (PINE)', 'se inició en septiembre de 1994'], note: 'A 1997 World Food Programme board document identifies PINE as a ministry-run component of project Nicaragua 4515 that began in September 1994. MINED\'s September 2026 report names the current PINE director and describes its components.' },
   { nid: 4826, name: 'National Education Strategy in All Modalities 2024-2026', nameLocal: 'Estrategia Nacional de Educación en todas sus Modalidades "Bendiciones y Victorias" 2024-2026', instrument: { type: 'plan' }, yearStart: 2024, active: true, types: ['governance', 'curriculum'], pops: ['all'], summary: 'Sets 16 priority areas for education at all levels for 2024-2026, including values, arts, inclusive special education, teacher training, coverage and school infrastructure.', yearUrl: 'https://www.mined.gob.ni/gobierno-de-nicaragua-presenta-nueva-estrategia-nacional-de-educacion/', yearExpect: ['Nueva Estrategia Nacional de Educación', 'periodo 2024- 2026'], statusUrl: 'https://www.mined.gob.ni/sistema-educativo-celebra-victorias-educativas-con-gala-nacional/', statusExpect: ['Estrategia Nacional de Educación, Bendiciones y Victorias'], note: 'Presented on 19/06/2024 by the National Education Commission; a MINED post of 23/11/2026 still cites it.' },
   { nid: 5256, name: 'Friendly Mathematics Learning Project for Primary Education (NICAMATE 2)', nameLocal: 'Proyecto de Aprendizaje Amigable de Matemática para Educación Primaria', acronym: 'NICAMATE 2', instrument: { type: 'program', reference: 'MINED and JICA technical cooperation project' }, yearStart: 2023, yearEnd: 2026, active: false, types: ['curriculum', 'teacher-reform'], pops: ['primary', 'teachers'], summary: 'Revises the primary mathematics curriculum, textbooks and teacher guides with JICA support so primary math uses the problem-solving method introduced in secondary school.', yearUrl: 'https://www.jica.go.jp/oda/project/202109480/index.html', yearExpect: ['Project for Mathematics Friendly Learning in Primary Education of Nicaragua', '2023年1月'], statusUrl: 'https://openjicareport.jica.go.jp/245/245_617.html', statusExpect: ['(NICAMATE 2) : informe final del proyecto', '2026.4'], note: 'SITEAL\'s 2025 is the date of a MINED bulletin. JICA gives the cooperation period as January 2023 to 31 March 2026, and its report library lists the NICAMATE 2 completion report and final report of April 2026.' },
@@ -534,7 +538,7 @@ const G = [
     summary: 'Provides bilingual schooling in Caribbean communities, beginning with Miskitu-speaking children and expanding to Mayangna and Creole-speaking children.',
     yearUrl: 'https://oei.int/wp-content/uploads/2012/10/la-educacion-de-jovenes-y-adultos-en-la-costa-caribe-nicaraguense.pdf',
     yearExpect: ['en 1984 con 215 niñas y niños miskitos', 'Programa de Educación Intercultural Bilingüe'],
-    note: 'OEI dates the first Miskitu cohort to 1984 and expansion to 1985. Current evidence covers the regional bilingual modality, but it has not established whether PEBI still operates as a distinct program or when it was absorbed.',
+    note: "OEI dates the first Miskitu cohort to 1984 and expansion to 1985. Current evidence covers the regional bilingual modality, but it has not established whether PEBI still operates as a distinct program or when it was absorbed. Round 9: The UNDP 2005 human development report describes PEBI and SEAR, and MINED’s 2024-2026 national strategy names SEAR. Neither establishes a date of absorption or current operation of PEBI as a distinct program.",
   },
   {
     name: 'National Training System (1986)',
@@ -683,7 +687,7 @@ const G = [
     statusUrl: MTEF_2026,
     statusExpect: ['los programas que reciben sus hijos, como merienda escolar, paquetes escolares'],
     urls: ['https://ondalocalni.com/media/uploads/2019/10/29/transparencia-acceso-informacion-publica-paquetes-escolares.pdf', 'https://www.bcn.gob.ni/sites/default/files/documentos/2.indicadores_sociales_08_2017_0.pdf'],
-    note: 'The central bank documents rural backpack distribution in 2008. The 2019 field study dates a broader group of education programs to 2007 but does not date creation of the kits program. The held ID uses 2007 as a search lead only.',
+    note: "The central bank documents rural backpack distribution in 2008. The 2019 field study dates a broader group of education programs to 2007 but does not date creation of the kits program. The held ID uses 2007 as a search lead only. Round 9: The 2011 government progress report and Canal 6’s 2026 retrospective report school-supply distribution from 2007. The 2019 field study dates the rollout of the specified school-kits distribution to 2010, and earlier surveys record backpacks before both dates. No creation instrument reconciled these milestones.",
   },
   {
     name: 'Nicaraguan Sign Language Law',
@@ -854,6 +858,68 @@ const G = [
     statusUrl: 'https://www.tecnacional.edu.ni/noticias/lanzan-programa-nacional-siempre-mas-alla-para-fortalecer-la-creatividad-innovacion-educacion-tecnica/',
     statusExpect: ['el lanzamiento conecto a los 74 Centros Tecnologico', 'Siempre Mas Alla'],
     note: 'INATEC documents the national launch and implementation activities in March 2026.',
+  },
+  {
+    name: "Ban on school charges for voluntary contributions",
+    nameLocal: "Acuerdo Ministerial 018-2007",
+    instrument: {"type": "decree", "reference": "Acuerdo Ministerial 018-2007, La Gaceta 76, 24/04/2007"},
+    yearStart: 2007,
+    active: true,
+    types: ["access", "financing"],
+    pops: ["primary", "secondary"],
+    summary: "Prohibits public schools from charging families under the label of voluntary contributions and directs school officials to enforce the ban.",
+    yearUrl: "https://www.leybook.com/doc/1918",
+    yearExpect: ["ACUERDO MINISTERIAL N°. 018-2007", "11 de enero de 2007", "aportes voluntarios"],
+    statusUrl: "https://canal6.com.ni/19-anos-de-educacon-gratuita-un-derecho-y-no-un-negocio/",
+    statusExpect: ["Acuerdo Ministerial N°. 018-2007", "gratuidad de la educación"],
+    note: "Round 9: The published accord names the January 2007 prohibition. The state broadcaster identifies the accord by number in its 2026 account of free public schooling. The agreement bans charges presented as voluntary contributions across public schools.",
+  },
+  {
+    name: "National Education Research and Innovation Policy and Agenda 2025-2027",
+    nameLocal: "Política y Agenda de Investigación e Innovación del Sistema Educativo Nacional 2025-2027",
+    instrument: {"type": "plan"},
+    yearStart: 2025,
+    active: true,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Sets national priorities for research and innovation across the education system, including educational practice, social and economic needs and production.",
+    yearUrl: "https://www.tecnacional.edu.ni/noticias/investigadores-educativos-impulsan-la-innovacion-y-el-conocimiento-desde-el-sistema-educativo-nacional/",
+    yearExpect: ["29.10.2025", "Aportes de la Política y Agenda de Investigación e Innovación al Sistema Educativo Nacional"],
+    statusUrl: "https://webudem.edu.ni/wp-content/uploads/2026/01/Proy.-Integracion-SIGAC-y-Norma-ISO-21001.pdf",
+    statusExpect: ["POLÍTICA Y AGENDA DE INVESTIGACIÓN E INNOVACIÓN DEL SISTEMA EDUCATIVO NACIONAL", "2025-2027"],
+    note: "Round 9: INATEC reported implementation in October 2025 after the national presentation in September 2025. The Universidad de Managua project prospectus identifies the priority area it follows under the 2025-2027 agenda.",
+  },
+  {
+    name: "Cádiz decree founding the University of León",
+    nameLocal: "Decreto CXVI de 10 de enero de 1812",
+    instrument: {"type": "decree", "reference": "Decreto CXVI de las Cortes Generales y Extraordinarias, 10 de enero de 1812"},
+    yearStart: 1812,
+    yearEnd: 1814,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Authorized the Seminary of León to become a university with the same powers as other universities in Spanish America.",
+    yearUrl: "https://www.unanleon.edu.ni/institucion/historia/",
+    yearExpect: ["Decreto CXVI, Cortes de Cádiz, 10 de enero de 1812", "Eríjase la Universidad de León con las mismas facultades"],
+    statusUrl: "https://www.cepc.gob.es/sites/default/files/2021-12/36397ivanescobarfernosaibjc16.pdf",
+    statusExpect: ["El 19 de octubre de 1814", "Universidad de León", "declarado sin valor la Constitución y las leyes promulgadas", "orden del 5 de mayo de 1815"],
+    note: "Round 9: The university reproduces the founding authorization. Escobar Fornos identifies the link between the 1814 annulment and the bishop’s request for confirmation, granted by royal order in May 1815. The university opened in 1816.",
+  },
+  {
+    name: "Founding of the Central University of Nicaragua in Managua",
+    nameLocal: "Créase en Managua la Universidad Central de Nicaragua",
+    instrument: {"type": "decree", "reference": "Decreto-Ley 1, La Gaceta 185, 29/08/1941"},
+    yearStart: 1941,
+    yearEnd: 1946,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established a university in Managua, brought existing schools of law, engineering and fine arts into it and created faculties in medicine, surgery and pharmacy.",
+    yearUrl: "https://www.leybook.com/doc/2441",
+    yearExpect: ["CRÉASE EN MANAGUA LA UNIVERSIDAD CENTRAL DE NICARAGUA", "24 de agosto de 1941"],
+    statusUrl: "https://sajurin.enriquebolanos.org/docs/2984.pdf",
+    statusExpect: ["la Central de Managua, fundada en 1941", "1946, respectivamente", "fueron clausuradas"],
+    note: "Round 9: The Gazette transcription gives the founding decree. Tünnermann Bernheim dates the government closure of this institution to 1946.",
   },
 ];
 
