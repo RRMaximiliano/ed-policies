@@ -76,6 +76,9 @@ const L = {
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'infojuridica.procuraduria-admon.gob.pa' && /[?&]numsec=(293|310|5217|7676|7768|14060)$/.test(url)) return 'Infojurídica (Procuraduría de la Administración)';
+  if (h === 'uphacialaluz.com') return 'Universidad de Panamá (Hacia la Luz)';
+  if (h === 'viceipup.up.ac.pa') return 'Scientia (Universidad de Panamá)';
   if (h === 'web.archive.org' && url.includes('gacetaoficial.gob.pa/')) return 'Gaceta Oficial (Internet Archive copy)';
   if (h === 'web.archive.org' && url.includes('iadb.org/')) return 'Inter-American Development Bank (Internet Archive copy)';
   if (h === 's3-legispan.asamblea.gob.pa') return 'Gaceta Oficial (Asamblea Nacional, Legispan)';
@@ -181,6 +184,102 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Historical gaps through 1969.
+  // The 1946 education law, 1951 habilitation institute law, 1963 private universities decree and 1965 IFARHU law already have catalog records.
+  {
+    name: "Organic Law of Public Instruction (1904)",
+    nameLocal: "Ley 11 de 1904",
+    instrument: {"type": "law", "reference": "Ley 11 de 23/03/1904, Gaceta Oficial 12"},
+    yearStart: 1904,
+    yearEnd: 1946,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "secondary"],
+    summary: "Placed public instruction under national direction and set rules for schools, teachers and compulsory school enrollment.",
+    yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=310",
+    yearExpect: ["23/03/1904", "Ley Orgánica de la Instrucción Pública"],
+    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7768",
+    statusExpect: ["Por medio de este texto legal quedó derogada toda disposición anterior", "24/09/1946"],
+    note: "Infojurídica records successive partial amendments and describes Law 47 of 1946 as the replacement for earlier education provisions.",
+  },
+  {
+    name: "Public Instruction Law (1907)",
+    nameLocal: "Ley 22 de 1907",
+    instrument: {"type": "law", "reference": "Ley 22 de 01/06/1907, Gaceta Oficial 456"},
+    yearStart: 1907,
+    yearEnd: 1946,
+    active: false,
+    types: ["governance"],
+    pops: ["primary", "secondary"],
+    summary: "Revised Panama’s public instruction framework and provided for the creation of the National Institute.",
+    urls: ["https://viceipup.up.ac.pa/Revistas/Scientia/2005/Vol%2020/No%202%20diciembre%202005.pdf"],
+    yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=293",
+    yearExpect: ["01/06/1907", "INSTRUCCION PUBLICA"],
+    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7768",
+    statusExpect: ["Por medio de este texto legal quedó derogada toda disposición anterior", "24/09/1946"],
+    note: "Infojurídica records that Law 22 amended Law 11 and that the 1946 organic education law displaced the prior education provisions.",
+  },
+  {
+    name: "University of Panama founding decree",
+    nameLocal: "Decreto 29 de 1935",
+    instrument: {"type": "decree", "reference": "Decreto 29 de 29/05/1935, Gaceta Oficial 7066"},
+    yearStart: 1935,
+    yearEnd: 1946,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established Panama’s national university and set rules for its organization and student admission.",
+    yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=5217",
+    yearExpect: ["29/05/1935", "POR EL CUAL SE CREA LA UNIVERSIDAD DE PANAMA"],
+    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
+    statusExpect: ["24/09/1946", "se denomina “Universidad de Panamá” a la Universidad oficial"],
+    note: "Law 48 replaced the founding decree’s organization of the institution with an autonomy framework.",
+  },
+  {
+    name: "Santiago Normal School",
+    nameLocal: "Escuela Normal de Santiago",
+    instrument: {"type": "program", "reference": "Escuela Normal de Santiago"},
+    yearStart: 1938,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a normal school in Santiago to train teachers.",
+    note: "Institutional histories place the opening in 1938. The creating authority and the date when this founding instrument took effect are still unverified.",
+  },
+  {
+    name: "University of Panama autonomy law",
+    nameLocal: "Ley 48 de 1946",
+    instrument: {"type": "law", "reference": "Ley 48 de 24/09/1946, Gaceta Oficial 10112"},
+    yearStart: 1946,
+    yearEnd: 1969,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established autonomous governance at the University of Panama and protected freedom of teaching and research.",
+    urls: ["https://uphacialaluz.com/2026/11/19/metamorfosis-juridica-de-la-universidad-de-panama/"],
+    yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
+    yearExpect: ["24/09/1946", "DE AUTONOMIA UNIVERSITARIA"],
+    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
+    statusExpect: ["03/06/1969", "POR EL CUAL SE REORGANIZA LA UNIVERSIDAD DE PANAMA"],
+    note: "Decree 144 implemented a new university governance structure in 1969, with the rector appointed by the executive.",
+  },
+  {
+    name: "University of Panama reorganization decree",
+    nameLocal: "Decreto de Gabinete 144 de 1969",
+    instrument: {"type": "decree", "reference": "Decreto de Gabinete 144 de 03/06/1969, Gaceta Oficial 16382"},
+    yearStart: 1969,
+    yearEnd: 1981,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Reorganized the University of Panama’s governing bodies and gave the executive responsibility for appointing its rector.",
+    urls: ["https://uphacialaluz.com/2026/11/19/metamorfosis-juridica-de-la-universidad-de-panama/"],
+    yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
+    yearExpect: ["03/06/1969", "POR EL CUAL SE REORGANIZA LA UNIVERSIDAD DE PANAMA"],
+    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
+    statusExpect: ["Este Decreto de Gabinete fue derogado por la Ley número 11 de 8 de junio de 1981"],
+    note: "Infojurídica records repeal by the 1981 University of Panama organic law.",
+  },
   { name: 'Panamanian Institute for Special Habilitation law (1951)', nameLocal: 'Ley 53 de 1951, por la cual se crea el Instituto Panameño de Habilitación Especial', acronym: 'IPHE', instrument: { type: 'law', reference: 'Ley 53 de 30 de noviembre de 1951, G.O. 11663' }, yearStart: 1951, active: true, types: ['inclusive-ed'], pops: ['all'], summary: 'Creates the autonomous Panamanian Institute for Special Habilitation, which runs special schools and provides disability support in inclusive schools.', urls: [], yearUrl: L.ley53_1951, yearExpect: ['Fecha(dd-mm-aaaa): 30-11-1951', 'Titulo: POR LA CUAL SE CREA EL INSTITUTO PANAMEÑO DE HABILITACION ESPECIAL', 'Gaceta Oficial: 11663'], statusUrl: 'https://www.iphe.gob.pa/revista-rendicion-de-cuentas-2025', statusExpect: ['Rendición de Cuentas 2025'], note: 'Active (lead, 2026-12-01): the institute this law creates reports its 2025 accountability; evidence of the law in effect today. Held: no 2024-2026 document found that cites this law. MEDUCA Memoria 2024 funds IPHE schools and IPHE\'s 2025 work plan shows the institute operating, but neither names the law, which was amended several times (Ley 27 de 1961, Ley 79 de 1978, Ley 23 de 1990) and has no consolidated text online.' },
   { name: 'National Vocational Training Institute law (1983)', nameLocal: 'Ley 18 de 1983, por la cual se crea el Instituto Nacional de Formación Profesional', acronym: 'INAFORP', instrument: { type: 'law', reference: 'Ley 18 de 29 de septiembre de 1983, G.O. 19912' }, yearStart: 1983, yearEnd: 2006, active: false, types: ['tvet'], pops: ['all'], summary: 'Created the National Vocational Training Institute (INAFORP), an autonomous state institute to train and upgrade workers, until Decreto Ley 8 de 2006 restructured it as INADEH.', urls: [], yearUrl: L.ley18_1983, yearExpect: ['Fecha(dd-mm-aaaa): 29-09-1983', 'Titulo: POR LA CUAL SE CREA EL INSTITUTO NACIONAL DE FORMACION PROFESIONAL', 'Gaceta Oficial: 19912'], statusUrl: INADEH, statusExpect: ['se crea mediante la Ley 18 de 1983', 'se restructura, mediante el Decreto Ley 8 en febrero del 2006'], note: 'INADEH\'s 2025 report says INAFORP was created by Ley 18 de 1983 and restructured by Decreto Ley 8 in February 2006. Separate entry from its successor INADEH (nid 1129).' },
   { name: 'Education reform law (1995)', nameLocal: 'Ley 34 de 1995, por la cual se derogan, modifican, adicionan y subrogan artículos de la Ley 47 de 1946, Orgánica de Educación', instrument: { type: 'law', reference: 'Ley 34 de 6 de julio de 1995, G.O. 22823' }, yearStart: 1995, active: true, types: ['governance'], pops: ['all'], summary: 'Repeals, amends, adds and replaces articles of the 1946 Organic Education Law.', urls: [], yearUrl: L.ley34_1995, yearExpect: ['Fecha(dd-mm-aaaa): 06-07-1995', 'Titulo: POR LA CUAL SE DEROGA, MODIFICAN, ADICIONAN Y SUBROGAN ARTICULOS DE LA LEY 47 DE 1946', 'Gaceta Oficial: 22823'], note: 'Held: Decree 305 consolidated the 1995 reform and intervening amendments in 2004. The Prosecutor’s register identifies a series of later amendments without a comprehensive current consolidated text.' },
