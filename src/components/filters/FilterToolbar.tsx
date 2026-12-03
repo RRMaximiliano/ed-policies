@@ -10,7 +10,7 @@ import {
   SheetTrigger,
 } from '@/components/ui/sheet';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
-import { useFilterStore } from '@/store/filterStore';
+import { DEFAULT_FILTERS, useFilterStore } from '@/store/filterStore';
 import { Country, EvidenceQuality, PolicyType } from '@/types/policy';
 import { evidencePhrase } from '@/lib/evidence';
 import { useT } from '@/i18n/context';
@@ -39,6 +39,7 @@ export function FilterToolbar({
     evidenceQuality,
     instrumentTypes,
     activeOnly,
+    yearRange,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
@@ -46,6 +47,7 @@ export function FilterToolbar({
     toggleInstrumentType,
     setSearchQuery,
     setActiveOnly,
+    setYearRange,
     clearFilters,
     hasActiveFilters,
     getActiveFilterCount,
@@ -54,6 +56,8 @@ export function FilterToolbar({
   const t = useT();
   const { labels } = t;
   const activeFilterCount = getActiveFilterCount();
+  const [allFrom, allTo] = DEFAULT_FILTERS.yearRange;
+  const yearsNarrowed = yearRange[0] !== allFrom || yearRange[1] !== allTo;
 
   const countryOptions = useMemo(
     () =>
@@ -196,6 +200,13 @@ export function FilterToolbar({
           ))}
           {activeOnly && (
             <FilterChip label={t.filters.activeOnly} onRemove={() => setActiveOnly(false)} />
+          )}
+          {/* Set by the year chart (lg up) or the URL; shown at every width. */}
+          {yearsNarrowed && (
+            <FilterChip
+              label={t.filters.startedIn(yearRange[0], yearRange[1])}
+              onRemove={() => setYearRange(DEFAULT_FILTERS.yearRange)}
+            />
           )}
           <button
             type="button"

@@ -251,6 +251,8 @@ export const es: Dictionary = {
     filteredBy: 'Filtrado por',
     removeFilter: (label) => `Quitar el filtro ${label}`,
     clearAll: 'Borrar todo',
+    startedIn: (start, end) =>
+      start === end ? `Comenzó en ${start}` : `Comenzó entre ${start} y ${end}`,
     status: 'Estado',
     evidenceQuality: 'Calidad de la evidencia',
     instrument: 'Instrumento',

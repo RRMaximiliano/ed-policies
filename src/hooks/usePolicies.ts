@@ -2,69 +2,16 @@
 
 import { useMemo } from 'react';
 import { PolicyIndexEntry, FilterState } from '@/types/policy';
+import { filterPolicies, startedIn } from '@/lib/filterPolicies';
 import { useSearch } from './useSearch';
-
-function filterPolicies(policies: PolicyIndexEntry[], filters: FilterState): PolicyIndexEntry[] {
-  return policies.filter((policy) => {
-    // Country filter
-    if (filters.countries.length > 0 && !filters.countries.includes(policy.country)) {
-      return false;
-    }
-
-    // Policy type filter (any match)
-    if (
-      filters.policyTypes.length > 0 &&
-      !filters.policyTypes.some((type) => policy.policyTypes.includes(type))
-    ) {
-      return false;
-    }
-
-    // Affected populations filter (any match)
-    if (
-      filters.affectedPopulations.length > 0 &&
-      !filters.affectedPopulations.some((pop) => policy.affectedPopulations.includes(pop))
-    ) {
-      return false;
-    }
-
-    // Evidence quality filter
-    if (
-      filters.evidenceQuality.length > 0 &&
-      !filters.evidenceQuality.includes(policy.evidenceQuality)
-    ) {
-      return false;
-    }
-
-    // Instrument type filter: a policy with no recorded instrument never matches
-    if (
-      filters.instrumentTypes.length > 0 &&
-      !(policy.instrument && filters.instrumentTypes.includes(policy.instrument.type))
-    ) {
-      return false;
-    }
-
-    // Active only filter
-    if (filters.activeOnly && !policy.isActive) {
-      return false;
-    }
-
-    // Year range filter
-    if (policy.yearStart > filters.yearRange[1]) {
-      return false;
-    }
-    if (policy.yearEnd && policy.yearEnd < filters.yearRange[0]) {
-      return false;
-    }
-
-    return true;
-  });
-}
 
 export function usePolicies(
   allPolicies: PolicyIndexEntry[],
   filters: FilterState
 ): {
   policies: PolicyIndexEntry[];
+  /** Every filter and the search except the year range: what the year chart counts. */
+  policiesAnyYear: PolicyIndexEntry[];
   totalCount: number;
   filteredCount: number;
   stats: {
@@ -74,14 +21,33 @@ export function usePolicies(
     highEvidenceCount: number;
   };
 } {
-  // First apply filters (excluding search)
-  const filteredByFilters = useMemo(() => {
-    const filtersWithoutSearch = { ...filters, searchQuery: '' };
-    return filterPolicies(allPolicies, filtersWithoutSearch);
-  }, [allPolicies, filters]);
-
-  // Then apply search
-  const searchedPolicies = useSearch(filteredByFilters, filters.searchQuery);
+  // The filters except search and years, then the search, then the years.
+  // Fuse keeps its own order, which the year step preserves. A year change
+  // leaves the first two steps (and Fuse's index) as they were.
+  const {
+    countries,
+    policyTypes,
+    affectedPopulations,
+    evidenceQuality,
+    instrumentTypes,
+    activeOnly,
+    yearRange,
+  } = filters;
+  const filteredByFilters = useMemo(
+    () =>
+      filterPolicies(
+        allPolicies,
+        // No year range: this step keeps every year.
+        { countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, activeOnly }
+      ),
+    [allPolicies, countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, activeOnly]
+  );
+  const policiesAnyYear = useSearch(filteredByFilters, filters.searchQuery);
+  const [from, to] = yearRange;
+  const searchedPolicies = useMemo(
+    () => policiesAnyYear.filter((policy) => startedIn(policy, [from, to])),
+    [policiesAnyYear, from, to]
+  );
 
   // Compute stats from all policies
   const stats = useMemo(() => {
@@ -101,6 +67,7 @@ export function usePolicies(
 
   return {
     policies: searchedPolicies,
+    policiesAnyYear,
     totalCount: allPolicies.length,
     filteredCount: searchedPolicies.length,
     stats,

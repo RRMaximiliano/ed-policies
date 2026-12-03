@@ -162,6 +162,9 @@ export const en = {
     filteredBy: 'Filtered by',
     removeFilter: (label: string) => `Remove ${label} filter`,
     clearAll: 'Clear all',
+    /** The chip for a start-year range. */
+    startedIn: (start: number, end: number) =>
+      start === end ? `Started in ${start}` : `Started ${start} to ${end}`,
     status: 'Status',
     evidenceQuality: 'Evidence quality',
     instrument: 'Instrument',
