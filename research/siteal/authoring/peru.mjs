@@ -42,6 +42,8 @@ function label(url) {
   const h = u.hostname;
   if (h === 'www.une.edu.pe' || u.pathname === '/une') return 'Universidad Nacional de Educación Enrique Guzmán y Valle';
   if (h === 'idbdocs.iadb.org') return 'Inter-American Development Bank';
+  if (h === 'repositorio.up.edu.pe') return 'Universidad del Pacífico';
+  if (h === 'www.datosperu.org') return 'Normas Legales de El Peruano (copy at datosperu.org)';
   if (h === "enlinea.unapiquitos.edu.pe") return "SUNEDU (copy at Universidad Nacional de la Amazonía Peruana)";
   if (h === "books.google.com") return "Official edition (Google Books catalog)";
   if (h === 'ugelsandia.gob.pe') return 'UGEL Sandia';
@@ -581,7 +583,7 @@ const G = [
     note: "Article 9 of Decreto Ley 17717, promulgated on 24 June 1969, expressly repealed Ley 14693. The congressional consolidation records the law, repealing decree and article together, and the original decree survives as a scan.",
     yearEnd: 1969,
     active: false,
-    summary: "Established free instruction in public schools from 1964 and set eligibility conditions for students beyond primary school.",
+    summary: "Made public education free from 1964 at every level from primary schools to state universities, suspended it for students who failed, and created full scholarships for top university students.",
     statusUrl: "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/411A452365FF5E54052580FA007178D2/%24FILE/ProcesoConsolidacionEspectroNormativoPeruano.pdf",
     statusExpect: ["14693", "17717", "Artículo 9"],
     urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/17717.pdf"],
