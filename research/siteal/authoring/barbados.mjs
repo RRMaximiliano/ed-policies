@@ -26,6 +26,7 @@ const sourceLabels = {
   "planipolis.iiep.unesco.org": "Barbados Ministry of Education (UNESCO IIEP Planipolis copy)",
   "globaldisabilityfund.org": "United Nations Global Disability Fund",
   "change.education.gov.bb": "Barbados Ministry of Educational Transformation",
+  "archive.org": "Laws of Barbados (Internet Archive copy)",
 };
 
 function label(url) {
@@ -370,9 +371,11 @@ const G = [
     types: ["governance", "inclusive-ed"],
     pops: ["all"],
     summary: "Sets goals for student learning, teacher development, leadership, school infrastructure and education technology.",
+    yearUrl: "https://mrd.gov.bb/attachments/Inclusive%20Education%20Policy%20Final%20Draft%20-%20Updated%20%2822.05.25%29.pdf",
+    yearExpect: ["The 2022-2027 Strategic Plan for the Ministry of Education, Technological & Vocational Training (2022)"],
     statusUrl: "https://documents1.worldbank.org/curated/en/099120425100012246/pdf/P511038-e90b6cdb-40ee-4d85-857d-884182974fbf.pdf",
     statusExpect: ["Initially developed for 2022-2027, it is currently being updated and extended until 2030"],
-    note: "The World Bank’s 2025 programme assessment confirms the plan anchors current reforms and that work was underway to extend it. The assessment and the 2026 World Bank approval announcement refer to the ministry’s plan but do not date its adoption. The original instrument or an approval record remains unverified.",
+    note: "The ministry expressly dates the strategic plan to 2022 in its 2025 draft inclusive education policy. The World Bank confirms that the plan guides the current transformation agenda and that work to extend it to 2030 was underway. The exact approval date is unavailable.",
   },
   {
     name: "Barbados Human Resource Development Strategy 2011-2016",
@@ -647,6 +650,23 @@ const G = [
     note: "The ministry's historical chronology identifies the 1858 Act and the next Education Act in 1878.",
   },
   {
+    name: "Education Act (1850)",
+    nameLocal: "An Act to provide for a more extensive and general Education of the People of this Island",
+    instrument: { type: "law", reference: "Act No. 218 of 24 October 1850" },
+    yearStart: 1850,
+    yearEnd: 1878,
+    active: false,
+    types: ["governance", "financing"],
+    pops: ["primary", "tertiary"],
+    summary: "Established an Education Committee to oversee public grants to schools and created scholarships at Codrington College.",
+    yearUrl: "https://archive.org/download/bub_gb_J-YaAAAAYAAJ/bub_gb_J-YaAAAAYAAJ_djvu.txt",
+    yearExpect: ["No. 218. 24 October 1850."],
+    statusUrl: "https://archive.org/download/lawsbarbados02barbgoog/lawsbarbados02barbgoog_djvu.txt",
+    statusExpect: ["The Education Act, 1878", "October, 1850.. The whole Act,", "No. 218."],
+    urls: ["https://archive.org/download/lawsbarbados01barbgoog/lawsbarbados01barbgoog_djvu.txt"],
+    note: "The 1858 amendment expressly repealed only four clauses. Section 79 and the Schedule to the Education Act of 9 December 1878 repealed Act No. 218 in full and transferred the Education Committee's powers to the new Education Board.",
+  },
+  {
     name: "Education Sectoral Plan 1993-2000",
     nameLocal: "Education Sectoral Plan 1993-2000",
     instrument: { type: "plan", reference: "Education sector of the National Development Plan 1993-2000" },
@@ -656,7 +676,11 @@ const G = [
     types: ["governance", "tvet"],
     pops: ["all"],
     summary: "Set a sector strategy to strengthen links between education and productive sectors.",
-    note: "Round 8 second read: held. The only checked source is a reference-list entry in the 2015 EFA national review (\"Barbados. Ministry of Education. (1993). Education Sectoral Plan 1993-2000\"), which dates the plan but says nothing about its content; the 2002-2012 strategic plan on Planipolis returned a bot check. The summary cannot be checked against any source until the plan or an account of it is found.",
+    yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2022/12/03204738/M-Barbados-Education-for-All-2015-National-Review.pdf",
+    yearExpect: ["(1993). Education Sectoral Plan 1993-2000"],
+    statusUrl: "https://planipolis.iiep.unesco.org/sites/default/files/ressources/barbados_strategic_plan_2002-2012.pdf",
+    statusExpect: ["Education Sectoral Plan 1993 – 2000", "strengthening the linkages between education and the productive sectors"],
+    note: "The ministry's 2015 national review separately dates publication to 1993. Its May 2002 strategic plan describes the earlier plan's education and work priorities and confirms the titled term. The successor drew on earlier initiatives without recording an extension of the plan itself.",
   },
   {
     name: "Tuition charges for Barbadian students at UWI",

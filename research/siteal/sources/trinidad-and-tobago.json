@@ -1,4 +1,20 @@
 {
+  "https://books.google.com/books?id=iMwoAAAAYAAJ&pg=PA163": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Laws of Trinidad and Tobago": true
+    }
+  },
+  "https://books.google.com/books?id=iMwoAAAAYAAJ&pg=PA163&hl=en&jscmd=SearchWithinVolume2&q=%22Secondary%20Education%22": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "No. 231 . AN ORDINANCE relating to": false
+    }
+  },
   "https://costaatt.edu.tt/about-us/about-costaatt/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -136,6 +152,26 @@
       "No. 6 of 1870 Education Ordinance": true
     }
   },
+  "https://laws.gov.tt/ttdll-web/revision/download/65969?type=amendment": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1870": false,
+      "Education": false
+    }
+  },
+  "https://laws.gov.tt/ttdll-web/revision/download/67767?type=amendment": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1906": true,
+      "Elementary Education": true,
+      "Local Managers of Government Schools": true,
+      "such religious denomination shall have the power": true
+    }
+  },
   "https://laws.gov.tt/ttdll-web/revision/download/67923?type=amendment": {
     "status": 200,
     "contentType": "application/octet-stream;charset=utf-8",
@@ -144,7 +180,9 @@
       "No. 13.-1909": true,
       "relating to Secondary Education": true,
       "nancE No. 6 of 1870": true,
-      "The Secondary Education Ordinance No. 231 is": true
+      "The Secondary Education Ordinance No. 231 is": true,
+      "The Secondary Education Ordinance No. 231 is hereby repealed.": true,
+      "6th April, 1909": true
     }
   },
   "https://laws.gov.tt/ttdll-web/revision/download/68807?type=amendment": {
@@ -245,7 +283,8 @@
       "Extent of": true,
       "The Secondary Education Ordinance, 1909": true,
       "The Secondary Education Ordinance, 1909 The whole.": true,
-      "on a day to be fixed by the Governor": false
+      "on a day to be fixed by the Governor": false,
+      "The Elementary Education Ordinance, 1906 The whole.": true
     }
   },
   "https://laws.gov.tt/ttdll-web2/revision/download/44100?type=act": {
@@ -356,12 +395,13 @@
   },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad_and_tobago_testnationalpolicyframework2015-2025.pdf": {
     "status": 200,
-    "contentType": "text/html; charset=utf-8",
+    "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "AUGUST 2015": false,
-      "FUTURE OF TERTIARY EDUCATION AND SKILLS TRAINING": false,
-      "TRINIDAD AND TOBAGO 2015-2025": false
+      "AUGUST 2015": true,
+      "FUTURE OF TERTIARY EDUCATION AND SKILLS TRAINING": true,
+      "TRINIDAD AND TOBAGO 2015-2025": true,
+      "TERTIARY EDUCATION AND SKILLS TRAINING 2015-2025": true
     }
   },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad_and_tobago_testnationalpolicyframework2015-2025.pdf?download=1": {
@@ -380,6 +420,14 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "All private schools operating in Trinidad and Tobago must be registered": true
+    }
+  },
+  "https://recruitment.moe.gov.tt/programme-coordinator/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Textbook Loan Programme (TLP)": true
     }
   },
   "https://sea.moe.gov.tt/": {
@@ -543,6 +591,14 @@
       "starting in 2001 the Common Entrance examination was replaced with a Secondary Entrance Assessment": true
     }
   },
+  "https://www.finance.gov.tt/wp-content/uploads/2013/11/pub16.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "From 2003, a textbook rental programme will be introduced": true
+    }
+  },
   "https://www.finance.gov.tt/wp-content/uploads/2013/11/pub36.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -666,6 +722,49 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "July 25, 2001, Cabinet agreed to the implementation of the Dollar for Dollar Education Plan": true
+    }
+  },
+  "https://www.ttparliament.org/wp-content/uploads/2022/01/hh20031013.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "in 2002 moved swiftly to complete a strategic plan for the period 2002—2006": true,
+      "sustainable policy development for the education sector": true
+    }
+  },
+  "https://www.ttparliament.org/wp-content/uploads/2022/01/hh20111125.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "I was a secondary school principal when the Textbook Rental Programme was": true
+    }
+  },
+  "https://www.ttparliament.org/wp-content/uploads/2022/01/hs20030318.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Strategic Plan 2002—2006": true
+    }
+  },
+  "https://www.ttparliament.org/wp-content/uploads/2022/01/hs20041025.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In 2002, approximately 50,000 secondary school children benefited from the Textbook Rental Programme": true,
+      "we began to replace book grants with the Textbook Rental Programme": true
+    }
+  },
+  "https://www.uil.unesco.org/sites/default/files/medias/fichiers/2023/06/trinidad-and-tobago-policy-on-tertiary-education-technical-vocational-education-and-training-and-lifelong-learning.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "hosting of national consultations": true,
+      "Draft Policy": true
     }
   }
 }

@@ -21,6 +21,7 @@ function label(url) {
   if (host === "library.caricom.org") return "CARICOM Library";
   if (host === "digitallibrary.un.org") return "Guyana report to the United Nations";
   if (host === "idbdocs.iadb.org") return "Inter-American Development Bank";
+  if (host === "nld.gov.gy") return "National Literacy Department";
   throw new Error(`Unknown source host: ${host}`);
 }
 
@@ -444,7 +445,7 @@ const G = [
     pops: ["all"],
     yearUrl: "https://parliament.gov.gy/documents/documents-laid/12317-sessional_paper_no._1_of_1968-educational_policy.pdf",
     yearExpect: ["EDUCATION POLICY", "1968"],
-    note: "The January 1968 government white paper announces a national reorganization. The 1969 World Bank appraisal documents implementation of secondary and teacher-training reforms, and the 1976 Act reorganized school ownership and control. Neither source identifies when the 1968 white paper as a whole was replaced or ended.",
+    note: "The January 1975 National Assembly debate still cites the 1968 White Paper on the dual-control question. The 1976 reorganisation changed school ownership, and the ministry's subsequent strategic plan distinguishes policy periods and lists plans from 1990 onward. These sources do not name the successor to the complete 1968 framework or date its replacement.",
   },
   {
     name: "Guyana Industrial Training Centre",
@@ -691,6 +692,40 @@ const G = [
     statusUrl: "https://en.education.gov.gy/news/press-release-nela-strengthens-school-leadership-through-national-orientation-sessions-for-recently-promoted-education-l",
     statusExpect: ["October 30, 2026", "The National Education Leadership Academy (NELA)"],
     note: "The ministry distinguishes the academy's December 2025 launch from the sector partnership that provided financing.",
+  },
+  // Round 9 held-item recoveries.
+  {
+    name: "Guyana Basic Education Teacher Training",
+    nameLocal: "Guyana Basic Education Teacher Training Programme",
+    acronym: "GBET",
+    instrument: { type: "program", reference: "Canadian International Development Agency project A020252001" },
+    yearStart: 1998,
+    yearEnd: 2011,
+    active: false,
+    types: ["teacher-reform", "access"],
+    pops: ["teachers", "rural"],
+    summary: "Supported in-service teacher training through distance education and prepared unqualified teachers in hinterland communities for formal teacher training.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/a856211f-af42-49ce-a139-485cd42dda3f/content",
+    yearExpect: ["In 1998 the Guyana Basic Education Teacher Training Programme (GBET) was established"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/602911468274767596/pdf/ICR25470ICR0Gu00Box377377B00PUBLIC0.pdf",
+    statusExpect: ["and GBET in 2011, respectively", "The GBET, initially financed by CIDA from 2002–2011"],
+    note: "The UNESCO teacher-education study dates establishment to 1998, consistent with Global Affairs Canada's project start date. The World Bank completion report dates the end of the CIDA project to 2011 and distinguishes the later cohorts funded separately.",
+  },
+  {
+    name: "National Literacy Programmes",
+    nameLocal: "New and Revised National Literacy Programmes",
+    instrument: { type: "program", reference: "Ministry of Education rollout announcement, August 2025" },
+    yearStart: 2025,
+    active: true,
+    types: ["curriculum", "teacher-reform"],
+    pops: ["early-childhood", "primary", "secondary"],
+    summary: "Provides structured reading instruction from nursery through secondary school, with small-group support for struggling readers.",
+    yearUrl: "https://en.education.gov.gy/news/historic-national-literacy-programmes-launched",
+    yearExpect: ["New and Revised National Literacy Programmes", "8 Aug 2025", "Literacy Support Teachers"],
+    statusUrl: "https://nld.gov.gy/?page_id=1053",
+    statusExpect: ["Adventures With Letters and Sounds"],
+    urls: ["https://en.education.gov.gy/news/minister-parag-attends-national-literacy-workshop-at-ncerd"],
+    note: "The launch announcement identifies the revised Adventures with Letters and Sounds materials. The National Literacy Department continues to publish programme materials, and the ministry reports benchmarking and training for literacy staff in November 2026.",
   },
 ];
 
