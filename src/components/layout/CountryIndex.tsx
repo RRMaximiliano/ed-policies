@@ -91,6 +91,17 @@ export function CountryIndex({
                       aria-current={isSelected ? 'true' : undefined}
                       aria-label={t.atlas.index.row(name, count, studies)}
                       onClick={(event) => {
+                        // Cmd, Ctrl, Shift or Alt click and the middle button
+                        // keep the browser's own handling (a new tab, window
+                        // or download).
+                        if (
+                          event.button !== 0 ||
+                          event.metaKey ||
+                          event.ctrlKey ||
+                          event.shiftKey ||
+                          event.altKey
+                        )
+                          return;
                         event.preventDefault();
                         onChoose(country);
                       }}
