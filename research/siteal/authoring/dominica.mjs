@@ -32,7 +32,7 @@ const gaps = [
     summary: "Replaced the elementary education law and made provision for secondary education.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/10/28/78/00093/UF00102878_00093.pdf",
     yearExpect: ["Education Ordinance, 1949", "No. 3 of 1949"],
-    note: "The UK return confirms the 1949 enactment. The 1997 Act repeals Chapter 103, but no revised-law table ties that chapter to Ordinance No. 3 of 1949.",
+    note: "The 1964 Dominica Herald still identifies No. 3 of 1949. A UWI legal comparison cites Chapter 103 and the 1997 Act expressly repeals that chapter. No revised-law table or cross-citation securely identifies Chapter 103 as No. 3 of 1949.",
   },
   {
     name: "Dominica Agricultural Scholarship Ordinance",
@@ -43,7 +43,7 @@ const gaps = [
     types: ["tvet", "financing"],
     pops: ["tertiary"],
     summary: "Provided for an agricultural scholarship.",
-    note: "The 1949 colonial return now supplies the ordinance title. A later scholarship law or history establishing repeal or replacement remains missing.",
+    note: "The UK’s 1949 UN return lists the ordinance by name. The legal yearbook and Dominica’s digitized laws did not supply the scholarship provisions or an instrument that repealed or replaced it.",
   },
   {
     name: 'Education Trust Fund Act',
@@ -137,19 +137,6 @@ const gaps = [
     note: 'The 2025 statutory rules directly amend the earlier regulations by defining two staff categories.',
   },
   {
-    name: 'Education (Council on Early Childhood Education) Order 2005',
-    nameLocal: 'Education (Council on Early Childhood Education) Order 2005',
-    instrument: { type: 'decree', reference: 'S.R.O. No. 14 of 2005' },
-    yearStart: 2005,
-    active: true,
-    types: ['early-childhood', 'governance'],
-    pops: ['early-childhood'],
-    summary: 'Specifies the membership and procedures of the Council on Early Childhood Education.',
-    yearUrl: 'https://education.gov.dm/images/documents/education_laws/Education%20Council%20on%20Early%20Childhood%20Education%20Order%202005%20SRO%2014%20of%202005.pdf',
-    yearExpect: ['Education (Council on Early Childhood Education) Order 2005', '14th July , 2005'],
-    note: "The ministry lists the 2005 order and the 2025 Gazette amends the separate early childhood education regulations. The Gazette does not identify the 2005 council order as its governing authority. A current text or dated citation is needed.",
-  },
-  {
     name: 'Accreditation Act 2006',
     nameLocal: 'Accreditation Act 2006',
     instrument: { type: 'law', reference: 'Act No. 13 of 2006' },
@@ -175,7 +162,7 @@ const gaps = [
     summary: 'Amends school attendance provisions and authorizes school searches in specified circumstances.',
     yearUrl: 'https://education.gov.dm/images/documents/education_laws/Education%20Amendment%20Act%202008%20Act%2010%20of%202008.pdf',
     yearExpect: ['Education (Amendment) Act, 2008', '27th November, 2008'],
-    note: "The 2026 GEM country study confirms the 2008 amendment to the 1997 Act. No current consolidation verifies its operative clauses.",
+    note: "The gazetted amendment and 2026 GEM study confirm the change. The SUMMA review lists the amendment in its legal inventory, but the available principal Act is the original version and does not verify the amended provisions in current force.",
   },
   {
     name: "Dominica Education Enhancement Project",
@@ -205,7 +192,7 @@ const gaps = [
     summary: 'Sets rules for school admissions, attendance, administration, staffing and school records.',
     yearUrl: 'https://www.dominica.gov.dm/laws/2011/Education%20Regulations%20No.7.pdf',
     yearExpect: ['Education Regulations', 'Gazetted 31st March, 2011'],
-    note: "The government serves the 2011 instrument. Later preschool regulations are a separate instrument and a current consolidation or dated legal citation remains missing.",
+    note: "The Ministry and ILO NATLEX provide the original regulation. SUMMA lists it, but does not date the operative text. The 2025 gazette amends separate early-childhood regulations and supplies no confirmation of the 2011 school framework’s current status.",
   },
   {
     name: 'Education Sector Plan of the Commonwealth of Dominica 2020-2025',
