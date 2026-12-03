@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { localizeHref } from '@/i18n/paths';
+import { AFFILIATION_URL } from '@/lib/site';
 import type { Dictionary } from '@/i18n/en';
 
 const GITHUB_URL = 'https://github.com/RRMaximiliano/ed-policies';
@@ -16,6 +17,18 @@ export function Footer({ t }: { t: Dictionary }) {
             {t.site.brand}
           </Link>
           <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">{t.footer.description}</p>
+          <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">
+            {t.footer.affiliation.before}
+            <a
+              href={AFFILIATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+            >
+              {t.footer.affiliation.link}
+            </a>
+            {t.footer.affiliation.after}
+          </p>
           {t.footer.translation && (
             <p className="mt-3 max-w-[48ch] text-sm text-muted-foreground">
               {t.footer.translation.text}{' '}

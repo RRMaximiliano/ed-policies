@@ -108,6 +108,12 @@ export const enPages = {
     whoTitle: 'Who it is for',
     whoBody:
       'Researchers who study education policy and development economics. Evaluators who design impact studies and look for evidence gaps. Policymakers who want to know what has been tried in the region and what the evaluation studies found.',
+    affiliationTitle: 'Affiliation',
+    affiliation: {
+      before: 'This project is affiliated with the ',
+      link: 'Education Lab for Latin America (ELLA)',
+      after: ' at the Harvard Graduate School of Education.',
+    },
     ratingsTitle: 'Evidence ratings',
     ratingsBody:
       'Each documented policy gets one of five ratings, based on how rigorous and consistent its evaluation studies are. A listed policy has its instrument, year, summary and sources. It shows Not reviewed until someone searches for its evaluation studies, and No evaluation found if the search turns up none.',

@@ -5,6 +5,9 @@ export const SITE_ORIGIN = 'https://www.rrmaximiliano.com';
 export const SITE_URL = `${SITE_ORIGIN}/ed-policies`;
 export const SITE_NAME = 'Latin America Education Policy Database';
 export const REPO_URL = 'https://github.com/RRMaximiliano/ed-policies';
+// The lab the project is affiliated with: the Education Lab for Latin America (ELLA)
+// at the Harvard Graduate School of Education.
+export const AFFILIATION_URL = 'https://ella.gse.harvard.edu/';
 
 // basePath from next.config.ts ('' in dev). Only for plain <a> links to files in
 // public/, such as the data downloads; next/link applies basePath itself.

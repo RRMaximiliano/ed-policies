@@ -7,6 +7,7 @@ import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSectio
 import { allPolicies } from '@/data/catalog';
 import {
   BASE_PATH,
+  AFFILIATION_URL,
   CITATION_AUTHOR,
   CITATION_DOI,
   CITATION_VERSION,
@@ -57,6 +58,21 @@ export function AboutPage({ lang }: { lang: Lang }) {
       <div className="space-y-16">
         <ReadingSection title={a.whoTitle}>
           <p>{a.whoBody}</p>
+        </ReadingSection>
+
+        <ReadingSection title={a.affiliationTitle}>
+          <p>
+            {a.affiliation.before}
+            <a
+              href={AFFILIATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+            >
+              {a.affiliation.link}
+            </a>
+            {a.affiliation.after}
+          </p>
         </ReadingSection>
 
         <ReadingSection title={a.ratingsTitle}>
