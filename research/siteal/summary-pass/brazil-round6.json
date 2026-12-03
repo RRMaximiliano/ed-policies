@@ -1,0 +1,161 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "brazil-campanha-nacional-de-aperfeicoamento-de-pessoal-1951",
+      "verdict": "WRONG",
+      "current": "Funds and evaluates postgraduate education and supports training for basic education teachers.",
+      "proposedSummary": "Set up a commission under the education minister to run a national campaign to train specialized higher-level personnel and promote postgraduate study centres.",
+      "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-publicacaooriginal-1-pe.html",
+      "evidenceQuote": "Institui uma Comissão para promover a Campanha Nacional de Aperfeiçoamento de pessoal de nível superior.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+          "correct": "Campanha Nacional de Aperfeiçoamento de Pessoal de Nível Superior",
+          "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-publicacaooriginal-1-pe.html",
+          "note": "The founding decree names the campaign, not the Coordenação (1964)."
+        },
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1990 / false / ended",
+          "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-norma-pe.html",
+          "note": "Situação: Revogada; Decreto nº 99678 de 8 de Novembro de 1990 (Revogação)."
+        },
+        {
+          "field": "instrument",
+          "current": "program; Decreto nº 29.741/1951; Lei nº 8.405/1992",
+          "correct": "decree; Decreto nº 29.741/1951",
+          "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-norma-pe.html",
+          "note": "Addendum rule for institutions: the row is the founding instrument, ended at its replacement."
+        }
+      ],
+      "note": "Old id brazil-coordenacao-de-aperfeicoamento-de-pessoal-de-1951. The old summary described today's CAPES foundation (teacher training from 2007) as if the 1951 decree did it. Modern CAPES (Lei 8.028/1990, Lei 8.405/1992) has no row; the lead may want one."
+    },
+    {
+      "id": "brazil-decreto-lei-n-869-1969",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1965-1988/del0869.htm",
+      "evidenceQuote": "Revogado pela Lei nº 8.663, de 1993",
+      "note": "Art. 5 creates the Comissão Nacional de Moral e Civismo.",
+      "current": "Required moral and civic education in schools at all levels and established a national commission for it."
+    },
+    {
+      "id": "brazil-decreto-n-7-566-1909",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/1930-1949/l0378.htm",
+      "evidenceQuote": "As Escolas de Aprendizes Artífices ... serão transformadas em lyceus",
+      "note": "Lei 378/1937 art. 37 transformed the schools; end 1937 holds.",
+      "current": "Created federal schools in state capitals to provide free primary and vocational instruction to artisan apprentices, giving preference to applicants with limited means."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-agricola-1946",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm",
+      "evidenceQuote": "Esta lei entrará em vigor no ano seguinte ao de sua publicação, revogadas as disposições em contrário.",
+      "note": "No express repeal. LDB 4.024/1961 is the successor general law (art. 47 lists industrial, agricultural and commercial technical courses) with a general repeal effective 1962. The LDB text does not name the decree-law; the Capanema laws' replacement by the 1961 LDB is standard in the literature (e.g. Lemos Junior, Rev. Diálogo Educacional 2025, on the industrial law), but no source quotes an express succession. Flag for the lead.",
+      "current": "Organized agricultural education into two cycles and provided for technical training, agricultural teaching and shorter vocational courses."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-comercial-1943",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm",
+      "evidenceQuote": "Art. 47. O ensino técnico de grau médio abrange os seguintes cursos: a) industrial; b) agrícola; c) comercial",
+      "note": "Same succession reasoning and caveat as the agricultural law. Planalto also cites Lei 3.384/1958.",
+      "current": "Organized commercial schooling into basic and technical cycles and established routes for continuing commercial training."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-industrial-1942",
+      "verdict": "OK",
+      "evidenceUrl": "https://periodicos.pucpr.br/dialogoeducacional/article/download/31750/27609/83165",
+      "evidenceQuote": "das leis orgânicas (1942) à LDB 4.024/1961",
+      "note": "Peer-reviewed history (2025) traces the industrial organic law to its replacement framework in the 1961 LDB; end 1962 (LDB art. 120).",
+      "current": "Organized industrial schooling into two cycles and set rules for industrial, technical, apprenticeship and teacher-training courses."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-normal-1946",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del8530.htm",
+      "evidenceQuote": "(Lei nº 4.024, de20.12.1961)",
+      "note": "Planalto heads the decree-law with a reference to Lei 4.024/1961, which supports the succession; LDB arts. 52 to 61 set the new normal-education regime.",
+      "current": "Organized primary teacher preparation into two cycles and provided for specialization and administrator training in education institutes."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-primario-1946",
+      "verdict": "OK",
+      "evidenceUrl": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8529-2-janeiro-1946-458442-norma-pe.html",
+      "evidenceQuote": "Não consta revogação expressa",
+      "note": "Successor general law reasoning as for the agricultural law (LDB 1961, primary education chapter, in force 1962).",
+      "current": "Set national rules for primary education and established a separate supplementary course for adolescents and adults."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-secundario-1942",
+      "verdict": "OK",
+      "evidenceUrl": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4244-9-abril-1942-414155-norma-pe.html",
+      "evidenceQuote": "Não consta revogação expressa",
+      "note": "The Câmara record lists Lei 3.293/1957 as an amendment ('Alteração'), not the partial repeal the row note mentions. Successor: LDB 1961 arts. 44 to 46, in force 1962.",
+      "current": "Organized secondary schooling into a four-year lower cycle and a three-year upper cycle with classical and scientific tracks."
+    },
+    {
+      "id": "brazil-movimento-brasileiro-de-alfabetizacao-1967",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l5379.htm",
+      "evidenceQuote": "Constituem atividades prioritárias permanentes, no Ministério da Educação e Cultura, a alfabetização funcional e, principalmente, a educação continuada de adolescentes e adultos.",
+      "note": "End 1985 at Decreto 91.980 (Fundação Educar) holds.",
+      "current": "Provided functional literacy and continuing education for adolescents and adults through a federally authorized foundation."
+    },
+    {
+      "id": "brazil-movimento-de-educacao-de-base-1961",
+      "verdict": "WRONG",
+      "current": "Provides literacy and basic education to young people and adults through a movement originally supported by the federal government and organized around radio schools.",
+      "proposedSummary": "Committed federal backing and budget funds to the bishops' Basic Education Movement for a 1961 to 1965 plan of radio schools in the North, Northeast and Center-West.",
+      "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-publicacaooriginal-1-pe.html",
+      "evidenceQuote": "O MEB executará um plano qüinqüenal 1961-1965 durante o qual instalará 15.000 (quinze mil) Escolas Radiofônicas",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1991 / false / ended",
+          "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-norma-pe.html",
+          "note": "Situação: Revogada; Decreto de 25 de Abril de 1991 (Revogação). The old status rested on MEB's own website, which shows the civil society organization, not the federal instrument."
+        }
+      ],
+      "note": "The summary described the CNBB organization's current work rather than the federal decree."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-comercial-1946",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del8621.htm",
+      "evidenceQuote": "Dispõe sôbre a criação do Serviço Nacional de Aprendizagem Comercial",
+      "note": "Planalto shows the decree-law in force with later references; the founding instrument still governs SENAC.",
+      "current": "Runs commercial apprenticeship schools and provides continuing and specialized training for adult commerce workers through the National Confederation of Commerce."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-industrial-1942",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del4048.htm",
+      "evidenceQuote": "Compete ao Serviço Nacional de Aprendizagem dos Industriários organizar e administrar, em todo o país, escolas de aprendizagem para industriários.",
+      "note": "Founding decree-law still in force (amended by Lei 12.594/2012).",
+      "current": "Runs industrial apprenticeship schools and offers continuing and specialized training for industrial workers through the National Confederation of Industry."
+    },
+    {
+      "id": "brazil-ministerio-dos-negocios-da-educacao-e-saude-1930",
+      "verdict": "RECOVERED",
+      "current": "Created a Ministry of Education and Public Health in charge of teaching, public health and hospital assistance and placed existing federal schools and services under it.",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/leis/1930-1949/l0378.htm",
+      "evidenceQuote": "O Ministerio da Educação e Saude Publica passa a denominar-se Ministerio da Educação e Saude.",
+      "note": "Landmark from the addendum list (1930 creation of the ministry). Decreto 19.402/1930; ended 1937 by Lei 378, the successor organic law that reorganized and renamed it."
+    },
+    {
+      "id": "brazil-estatuto-das-universidades-brasileiras-1931",
+      "verdict": "RECOVERED",
+      "current": "Made the university the preferred form of higher education and set the aims, governing bodies and administrative organization of Brazilian universities.",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19851.htm",
+      "evidenceQuote": "Revogado pelo Decreto nº 99.999, de 1991",
+      "note": "Landmark from the addendum list (1931 university statute). yearEnd is the express revocation (1991). The Câmara record says 'Não consta revogação expressa', which conflicts with Planalto; Planalto's consolidated text is preferred. Its regime was superseded in practice by the 1961 LDB and Lei 5.540/1968, which the lead may prefer if a source naming the succession turns up."
+    }
+  ]
+}
