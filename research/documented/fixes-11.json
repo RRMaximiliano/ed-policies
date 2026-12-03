@@ -1,0 +1,105 @@
+{
+  "base": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T18:00:00Z",
+  "results": [
+    {
+      "id": "barbados-education-sector-enhancement-program-1998",
+      "entry": {
+        "id": "barbados-education-sector-enhancement-program-1998",
+        "entryType": "documented",
+        "name": "Education Sector Enhancement Program",
+        "nameLocal": "Education Sector Enhancement Program",
+        "acronym": "ESEP",
+        "country": "barbados",
+        "instrument": {
+          "type": "program",
+          "reference": "BA0009, Loan 1154/OC-BA"
+        },
+        "yearStart": 1998,
+        "yearEnd": 2009,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Funded school technology, teacher training and changes to teaching and school management through the EduTech reform.",
+        "summaryLong": "The Education Sector Enhancement Program put into practice the reform agenda of Barbados's 1995 white paper on education, Each one matters, quality education for all. Financed by the IDB and the Caribbean Development Bank together with the government, it set out to rebuild public primary and secondary education over seven years from 1999: refurbishing schools, computerizing every primary and secondary school, training teachers and ministry staff, reforming the national curriculum around information technology, and strengthening the ministry. The program was extended and restructured in 2005, when about US$25 million was cancelled, and its last disbursement came in December 2009.",
+        "objectives": [
+          "Improve the relevance and effectiveness of the national curriculum",
+          "Improve the pedagogy and teaching practices of educators",
+          "Improve assessment in the education system",
+          "Make teaching methods and materials reflect the technological shift in the world economy"
+        ],
+        "mechanisms": "A program coordination unit in the Ministry of Education ran five components: refurbishment of school buildings; computers, software and networks for all public primary and secondary schools; training for teachers, ministry officers and teacher college tutors; curriculum reform supported by a Software Review Center and an Education Evaluation Centre at the University of the West Indies; and institutional strengthening, including an education management information system. Each school was given an information technology coordinator.",
+        "coverage": "All 93 public primary and secondary schools received computers and internet access; 57 of 77 targeted schools were refurbished by 2011; 2,821 teachers, education officers and college tutors received technology training",
+        "evidenceQuality": "low",
+        "impactSummary": "The evidence is observational. Pirog and Kioko estimated education production functions on primary school examination results while the reform was under way and found modest and mixed short-run changes in test scores. The IDB completion report cites an Education Evaluation Centre comparison of two five-year periods of examination results in which about half of public primary schools had fewer pupils in the lowest score band and most secondary schools had more CXC passes in mathematics and English. Neither source separates the program from other changes, and the completion report notes that the effect of computer access on achievement had not been studied.",
+        "keyOutcomes": [
+          {
+            "metric": "Primary school test scores",
+            "effect": "Modest and mixed short-run changes across specifications",
+            "source": "Pirog and Kioko 2010"
+          },
+          {
+            "metric": "Pupils scoring 0 to 30 on the secondary entrance exam",
+            "effect": "Fewer in 33 of 71 public primary schools in mathematics and 38 of 71 in English between two five-year periods",
+            "source": "Obidah et al. 2012"
+          },
+          {
+            "metric": "CXC passes in mathematics and English",
+            "effect": "Improved in 14 and 16 of 21 public secondary schools",
+            "source": "Obidah et al. 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Maureen A. Pirog and Sharon N. Kioko",
+            "year": 2010,
+            "title": "Evaluation of the Education Sector Enhancement Program in Barbados",
+            "methodology": "descriptive",
+            "journal": "International Public Management Journal 13(1), 72-99",
+            "doi": "10.1080/10967490903547357",
+            "keyFinding": "Drawing on the education production function literature and several specifications, the authors find modest and mixed short-run changes in primary school pupils' test scores during the reform, and discuss the management problems of coordinating two development banks, the ministry and fast-changing information technology."
+          },
+          {
+            "authors": "Jennifer Obidah, Sabine Aubourg-Rieble and Tania Vera",
+            "year": 2012,
+            "title": "Education Sector Enhancement Program (ESEP): Project Completion Report",
+            "methodology": "descriptive",
+            "journal": "Inter-American Development Bank, Project Completion Report BA0009",
+            "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-940148318-3024",
+            "keyFinding": "Citing an Education Evaluation Centre comparison of two five-year periods of examination data, with no comparison group, 33 of 71 public primary schools recorded fewer pupils scoring 0 to 30 in mathematics on the Barbados Secondary Schools Entrance Exam and 38 recorded fewer in English, while 14 and 16 of 21 secondary schools improved CXC passes in mathematics and English."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-940148318-3024",
+            "label": "Inter-American Development Bank",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.iadb.org/en/project/BA0009",
+            "label": "Inter-American Development Bank",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/documented/upgrades-e.json"
+        }
+      },
+      "applied": [
+        "yearEnd: none -> 2009. The entry names IDB loan BA0009 (1154/OC-BA) as its instrument; the IDB project completion report gives 'Current Date of Final Disbursement: December 19, 2009' and says the final disbursement date was December 2009. Source already in sources (EZSHARE-940148318-3024)."
+      ],
+      "skipped": [
+        "yearEnd 2011 from the October 2012 GIS Barbados release was not used: the release returns 403 to the URL checker and to a direct fetch, and the completion report shows the CDB-financed component still disbursing toward December 2012, so the government's 'completed last year' cannot be checked and would not be the closing year of the IDB operation the entry names."
+      ]
+    }
+  ]
+}
