@@ -230,10 +230,7 @@ const G = [
     summary: "Granted the University of San Carlos autonomy to organize its academic and administrative affairs.",
     yearUrl: "https://soy.usac.edu.gt/autonomia-universitaria-el-trayecto-hacia-una-universidad-para-el-pueblo/",
     yearExpect: ["Fue emitido el Decreto 12", "1944"],
-    note: "USAC’s institutional history traces regulation of the autonomy from Decree 12 to the first organic law, Decree 131. The end year concerns the founding decree’s governing framework.",
-    yearEnd: 1945,
-    statusUrl: "https://soy.usac.edu.gt/autonomia-universitaria-el-trayecto-hacia-una-universidad-para-el-pueblo/",
-    statusExpect: ["Fue emitido el Decreto 12, donde quedó regulada","el 31 de mayo de 1945, el Decreto 131 plasmó la Ley Orgánica"],
+    note: "USAC dates autonomy to Decree 12 and describes subsequent Organic Laws 131 and 325. Round 6 second read: USAC's autonomy infographic adds Decree 15 of 17/12/1944 (provisional economic autonomy) and the 1945 and 1947 organic laws, but no source says which instrument superseded Decree 12, so it stays held. Round 7 second read: the round 7 recovery cited the same USAC history page, which lists Decree 12 and Decree 131 in sequence but does not say that Decree 131 replaced or repealed Decree 12; a search for the repeal found none, so the row returns to held.",
   },
   {
     name: "University of San Carlos organic law (1945)",

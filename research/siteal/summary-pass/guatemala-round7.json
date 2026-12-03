@@ -1,0 +1,126 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "guatemala-comision-paritaria-para-la-reforma-educativa-1997",
+      "verdict": "OK",
+      "current": "Established a joint commission to design education reform under the peace accords.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/entities/publication/be2a000f-e395-4c5f-9ffd-89be0e76f9f5/full",
+      "evidenceQuote": "Comisión Paritaria",
+      "note": "Created 1997 under the peace accords; the UVG study dates the delivery of the reform design on 20 July 1998."
+    },
+    {
+      "id": "guatemala-decreto-numero-12-de-1944-1944",
+      "verdict": "OK",
+      "current": "Granted the University of San Carlos autonomy to organize its academic and administrative affairs.",
+      "evidenceUrl": "https://soy.usac.edu.gt/autonomia-universitaria-el-trayecto-hacia-una-universidad-para-el-pueblo/",
+      "evidenceQuote": "Fue emitido el Decreto 12, donde quedó regulada y, el 31 de mayo de 1945, el Decreto 131 plasmó la Ley Orgánica",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1945 (USAC history page)",
+          "correct": "held: no source names the instrument that replaced Decree 12",
+          "evidenceUrl": "https://soy.usac.edu.gt/autonomia-universitaria-el-trayecto-hacia-una-universidad-para-el-pueblo/",
+          "note": "statusUrl and yearEnd removed; row is held."
+        }
+      ],
+      "note": "Recovered from held by the round 7 model with the same USAC page the round 6 reader rejected. The page lists Decree 12 and Decree 131 in sequence but does not say Decree 131 replaced or repealed Decree 12; a search for the repeal found none. Moved back to held. Summary itself is fine."
+    },
+    {
+      "id": "guatemala-ley-de-escuelas-e-institutos-normales-con-2026",
+      "verdict": "OK",
+      "current": "Establishes rules for authorizing and operating specialized normal schools and institutes that provide initial teacher training.",
+      "evidenceUrl": "https://digeace.mineduc.gob.gt/creacion-de-las-escuelas-e-institutos-normales-con-especialidades-sector-privado-por-cooperativa-y-publico/",
+      "evidenceQuote": "Decreto Número 4-2026",
+      "note": "2026 law; its own text and the ministry page count as current."
+    },
+    {
+      "id": "guatemala-primer-proyecto-de-educacion-1968",
+      "verdict": "OK",
+      "current": "Financed secondary schools, a secondary teacher training school and expansion of an agricultural training institute.",
+      "evidenceUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P007182&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+      "evidenceQuote": "construction and equipment of (i) a new secondary teacher training school; (ii) additions to the existing Technical Institute of Agriculture; and (iii) 15 new general secondary schools",
+      "note": "Approval 26/11/1968 and closing 31/07/1975 match."
+    },
+    {
+      "id": "guatemala-primer-proyecto-de-educacion-basica-1983",
+      "verdict": "OK",
+      "current": "Supported a national textbook center, textbooks in Indigenous languages, primary classrooms and teacher training.",
+      "evidenceUrl": "http://documents.worldbank.org/curated/en/356641468031594297/pdf/multi-page.pdf",
+      "evidenceQuote": "441,000 bilingual textbooks were printed compared to 1.2 million planned at appraisal",
+      "note": "Approval 28/06/1983 and closing 31/12/1989 match. The completion report confirms the textbook center, bilingual textbooks, classrooms in poor urban areas of Guatemala City and teacher training."
+    },
+    {
+      "id": "guatemala-programa-academico-de-desarrollo-profesional-2009",
+      "verdict": "OK",
+      "current": "Provides university-based professional training for serving public preprimary and primary school teachers.",
+      "evidenceUrl": "https://agn.gt/dideduc-de-santa-rosa-presenta-informe-de-logros-y-gestion-institucional/",
+      "evidenceQuote": "Programa Académico de Desarrollo Profesional Docente (PADEP/D) atiende a 251 estudiantes del Profesorado",
+      "note": "AGN report of 4 November 2026 shows current cohorts."
+    },
+    {
+      "id": "guatemala-programa-de-prevencion-de-violencia-cuida-2025",
+      "verdict": "OK",
+      "current": "Organizes school violence prevention through peaceful conflict resolution, positive relationships and safe school practices.",
+      "evidenceUrl": "https://open.mineduc.gob.gt/mineduc/images/portal/documents/recursos/Protocolo_de_Identificacion_y_Referencia_de_Casos_de_Violencia_dentro_del_Sistema_Educativo_Nacional_2026.pdf",
+      "evidenceQuote": "Crear el Programa de prevención de violencia CUIDA"
+    },
+    {
+      "id": "guatemala-programa-de-proteccion-especial-de-estudiantes-2025",
+      "verdict": "OK",
+      "current": "Provides culturally and linguistically appropriate psychosocial support for students who experience violence or neglect.",
+      "evidenceUrl": "https://agn.gt/mineduc-crea-el-programa-de-proteccion-de-estudiantes-victimas-de-violencia-proesvi/",
+      "evidenceQuote": "Programa de Protección Especial de Estudiantes Víctimas de Violencia"
+    },
+    {
+      "id": "guatemala-programa-educacion-para-la-paz-y-vida-plena-2010",
+      "verdict": "OK",
+      "current": "Trains school communities to prevent violence and build peaceful coexistence and democratic participation in schools.",
+      "evidenceUrl": "https://asies.org.gt/wp-content/uploads/2025/11/Cultura_de_legalidad_y_de_paz_2025.pdf",
+      "evidenceQuote": "Como organizadores figuraron la Dirección General de Gestión de Calidad Educativa (DIGECADE) del Ministerio de Educación y el Programa Educación para la Paz y Vida Plena (EDUPAZ)",
+      "note": "Recovered from held by the round 7 model. The 2025 ASIES report shows the program co-organizing an April 2025 ministry workshop, an operative current mention. Recovery accepted. Not a duplicate of the listed Vivamos Juntos en Armonía values program (Acuerdo 2653-2014); the ministry lists both as separate instruments."
+    },
+    {
+      "id": "guatemala-programa-nacional-de-lectura-leamos-juntos-2013",
+      "verdict": "OK",
+      "current": "Requires daily reading time in schools and trains teachers and families to build reading comprehension, in Spanish and national languages.",
+      "evidenceUrl": "https://oei.int/wp-content/uploads/2026/05/estudio-regional-pnl-cerlalc-oei-final1.pdf",
+      "evidenceQuote": "En Guatemala opera el Programa Nacional de Lectura “Leamos Juntos”, bajo la gestión del Ministerio de Educación",
+      "note": "Recovered from held by the round 7 model. The 2026 CERLALC-OEI study describes the program as operating under Acuerdo Ministerial 0035-2013; the 2023 ministry report records its teacher workshops. Recovery accepted. The daily reading time rests on secondary reports of the agreement (30 minutes a day)."
+    },
+    {
+      "id": "guatemala-proyecto-de-reforma-de-la-educacion-basica-1997",
+      "verdict": "OK",
+      "current": "Expanded rural preschool and primary access through community-managed schools and supported bilingual and multigrade teaching.",
+      "evidenceUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P007223&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+      "evidenceQuote": "expanding the National Community-managed Program for Educational Development; (b) offering afternoon shifts in existing schools; and (c) expanding the \"Programa de la Nina.\"",
+      "note": "Approval 20/05/1997 and closing 30/06/2003 match. Loan financing, not a duplicate of the documented PRONADE entry."
+    },
+    {
+      "id": "guatemala-proyecto-de-universalizacion-de-la-educacion-2001",
+      "verdict": "OK",
+      "current": "Supported community-managed rural primary schools, scholarships for Indigenous girls, bilingual textbooks and multigrade teaching.",
+      "evidenceUrl": "http://documents.worldbank.org/curated/en/185601468038061963/pdf/ICR4780P0486521C0disclosed081181091.pdf",
+      "evidenceQuote": "by providing scholarships for indigenous girls in rural communities",
+      "note": "Approval 22/05/2001 and closing 31/12/2008 match."
+    },
+    {
+      "id": "guatemala-segundo-proyecto-de-educacion-1976",
+      "verdict": "OK",
+      "current": "Built and equipped secondary and agricultural training schools and financed training for teaching and administrative staff.",
+      "evidenceUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P007186&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+      "evidenceQuote": "extensive in-service and pre-service training programs for teaching and administrative staff",
+      "note": "Approval 17/02/1976 and closing 30/06/1983 match."
+    },
+    {
+      "id": "guatemala-segundo-proyecto-de-educacion-basica-1988",
+      "verdict": "OK",
+      "current": "Expanded rural primary school places, financed teaching materials and training, and introduced afternoon shifts.",
+      "evidenceUrl": "http://documents.worldbank.org/curated/en/405131468254936381/pdf/multi-page.pdf",
+      "evidenceQuote": "The Project contributed to increase school capacity through the construction of 504 new schools and introduced the afternoon shift",
+      "note": "Approval 06/12/1988 and closing 31/12/1998 match; the ICR says almost all new classrooms were rural."
+    }
+  ]
+}
