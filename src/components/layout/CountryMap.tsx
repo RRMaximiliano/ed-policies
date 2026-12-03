@@ -22,16 +22,54 @@ const STEPS = [
   { min: 1, label: '1-9', fill: 'fill-map-1' },
 ];
 
-function stepFill(count: number) {
+export function stepFill(count: number) {
   return STEPS.find((step) => count >= step.min)?.fill ?? 'fill-border';
 }
 
-export function CountryMap({ countryCounts }: { countryCounts: Map<string, number> }) {
+// Small island states are drawn as dots (scripts/build-map.mjs): a path that
+// starts with a circle arc. A highlighted dot gets a ring around its center,
+// since an outline on a dot is too small to see.
+function dotCenter(country: Country): [number, number] | null {
+  const match = /^M([\d.]+),([\d.]+)a([\d.]+),/.exec(COUNTRY_PATHS[country]);
+  return match ? [Number(match[1]) + Number(match[3]), Number(match[2])] : null;
+}
+
+interface CountryMapProps {
+  countryCounts: Map<string, number>;
+  /**
+   * 'small': the phone hero's map beside the counts, no caption; choosing a
+   * country toggles it in the filters. 'atlas': the desktop map beside the
+   * country index, with a caption and legend; the parent decides what a
+   * choice does and shares the highlighted country with the index.
+   */
+  variant?: 'small' | 'atlas';
+  /** Policies with evaluation studies per country, named in the atlas caption. */
+  studyCounts?: Map<string, number>;
+  /** The highlighted country, when the parent shares it with another control. */
+  active?: Country | null;
+  onActiveChange?: (country: Country | null) => void;
+  /** Replaces the default choice, which toggles the country in the filters. */
+  onChoose?: (country: Country) => void;
+  className?: string;
+}
+
+export function CountryMap({
+  countryCounts,
+  variant = 'small',
+  studyCounts,
+  active: sharedActive,
+  onActiveChange,
+  onChoose,
+  className = '',
+}: CountryMapProps) {
   const t = useT();
   const countLabel = (country: Country, count: number) => t.map.count(t.labels.country[country], count);
   const selected = useFilterStore((state) => state.countries);
   const toggleCountry = useFilterStore((state) => state.toggleCountry);
-  const [active, setActive] = useState<Country | null>(null);
+  const choose = onChoose ?? toggleCountry;
+  const [ownActive, setOwnActive] = useState<Country | null>(null);
+  const active = sharedActive === undefined ? ownActive : sharedActive;
+  const setActive = onActiveChange ?? setOwnActive;
   const [focusable, setFocusable] = useState<Country | null>(null);
   const paths = useRef(new Map<Country, SVGPathElement>());
 
@@ -42,13 +80,13 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
     t.labels.country[a].localeCompare(t.labels.country[b], t.lang)
   );
   // One tab stop for the whole map; arrow keys move between countries in
-  // alphabetical order, so Tab reaches the search field next.
+  // alphabetical order, so Tab reaches the next control after one stop.
   const tabStop = focusable ?? selected.find((country) => listed.includes(country)) ?? listed[0];
 
   function handleKeyDown(event: KeyboardEvent, country: Country) {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      toggleCountry(country);
+      choose(country);
       return;
     }
     const index = listed.indexOf(country);
@@ -68,7 +106,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
   }
 
   return (
-    <figure className="w-full">
+    <figure className={`w-full ${className}`}>
       <svg
         viewBox={mapData.viewBox}
         role="group"
@@ -85,7 +123,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
         {MAPPED_COUNTRIES.map((country) => {
           const count = countOf(country);
           const isSelected = selected.includes(country);
-          const faded = selected.length > 0 && !isSelected;
+          const faded = selected.length > 0 && !isSelected && country !== active;
           const fill = `${stepFill(count)} stroke-background transition-opacity duration-150 ease-out ${faded ? 'opacity-35' : ''}`;
 
           if (count === 0) {
@@ -119,7 +157,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
               className={`${fill} cursor-pointer`}
               strokeWidth={0.75}
               vectorEffect="non-scaling-stroke"
-              onClick={() => toggleCountry(country)}
+              onClick={() => choose(country)}
               onKeyDown={(event) => handleKeyDown(event, country)}
               onPointerEnter={() => setActive(country)}
               onPointerLeave={() => setActive(null)}
@@ -131,46 +169,77 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
             />
           );
         })}
-        {outlined.map((country) => (
-          <path
-            key={country}
-            d={COUNTRY_PATHS[country]}
-            aria-hidden
-            className="pointer-events-none fill-none stroke-foreground"
-            strokeWidth={country === active ? 2 : 1.5}
-            strokeLinejoin="round"
-            vectorEffect="non-scaling-stroke"
-          />
-        ))}
+        {outlined.map((country) => {
+          const dot = dotCenter(country);
+          const strokeWidth = country === active ? 2 : 1.5;
+          return dot ? (
+            <circle
+              key={country}
+              cx={dot[0]}
+              cy={dot[1]}
+              r={7}
+              aria-hidden
+              className="pointer-events-none fill-none stroke-foreground"
+              strokeWidth={strokeWidth}
+              vectorEffect="non-scaling-stroke"
+            />
+          ) : (
+            <path
+              key={country}
+              d={COUNTRY_PATHS[country]}
+              aria-hidden
+              className="pointer-events-none fill-none stroke-foreground"
+              strokeWidth={strokeWidth}
+              strokeLinejoin="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          );
+        })}
       </svg>
 
-      {/* Below lg the map is drawn small beside the hero counts, too narrow for
-          a caption and legend; the filter line names a selected country. */}
-      <figcaption className="mt-3 hidden flex-col gap-2 lg:flex">
-        <span className="min-h-[1.5em] text-sm text-foreground">
-          {shown ? countLabel(shown, countOf(shown)) : t.map.caption}
-        </span>
-        <span className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground" aria-hidden>
-          {[...STEPS].reverse().map((step) => (
-            <span key={step.label} className="inline-flex items-center gap-1.5">
-              <svg width="12" height="8" className="shrink-0">
-                <rect width="12" height="8" className={step.fill} />
-              </svg>
-              {step.label}
-            </span>
+      {variant === 'atlas' ? (
+        <figcaption className="mt-4 flex flex-col gap-2 border-t border-border pt-3">
+          {/* Two lines tall at all times, so the legend does not jump while
+              the pointer moves across the map. */}
+          <span className="min-h-[3.2em] text-sm text-foreground" aria-live="polite">
+            {shown ? (
+              <>
+                <span className="font-display text-lg">{t.labels.country[shown]}</span>
+                <span className="meta mt-0.5 block text-muted-foreground">
+                  {countOf(shown)} {t.common.policies(countOf(shown))}
+                  <span aria-hidden> · </span>
+                  {t.atlas.withStudies(studyCounts?.get(shown) ?? 0)}
+                </span>
+              </>
+            ) : (
+              <span className="text-muted-foreground">{t.atlas.mapHint}</span>
+            )}
+          </span>
+          <span className="meta flex flex-wrap items-center gap-x-3 gap-y-1 text-muted-foreground" aria-hidden>
+            <span className="basis-full">{t.map.caption}</span>
+            {[...STEPS].reverse().map((step) => (
+              <span key={step.label} className="inline-flex items-center gap-1.5">
+                <svg width="12" height="8" className="shrink-0">
+                  <rect width="12" height="8" className={step.fill} />
+                </svg>
+                {step.label}
+              </span>
+            ))}
+          </span>
+        </figcaption>
+      ) : (
+        // The small map has no caption, and no index beside it: this list
+        // gives screen readers each country as a link.
+        <ul className="sr-only">
+          {listed.map((country) => (
+            <li key={country}>
+              <Link href={localizeHref(t.lang, `/?countries=${country}`)} tabIndex={-1}>
+                {countLabel(country, countOf(country))}
+              </Link>
+            </li>
           ))}
-        </span>
-      </figcaption>
-
-      <ul className="sr-only">
-        {listed.map((country) => (
-          <li key={country}>
-            <Link href={localizeHref(t.lang, `/?countries=${country}`)} tabIndex={-1}>
-              {countLabel(country, countOf(country))}
-            </Link>
-          </li>
-        ))}
-      </ul>
+        </ul>
+      )}
     </figure>
   );
 }

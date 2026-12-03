@@ -129,6 +129,57 @@ export const en = {
     whatChanged: 'What changed',
   },
 
+  /** The home page's first screen from lg up: the map and the country index. */
+  atlas: {
+    start: {
+      before: 'Choose a country, or ',
+      link: (n: string) => `search all ${n} policies`,
+      after: '.',
+    },
+    incomplete:
+      'The catalog is not complete. A country with few entries may have policies that are not listed yet.',
+    mapHint: 'Point at a country to see its counts.',
+    withStudies: (n: number) => `${n} with evaluation studies`,
+    index: {
+      label: 'Countries and their policy counts. Choose one to list its policies.',
+      country: 'Country',
+      policies: 'Policies',
+      studies: 'With studies',
+      all: (n: number) => `All ${n} countries`,
+      row: (country: string, n: number, studies: number) =>
+        `${country}, ${n} ${plural(n, 'policy', 'policies')}, ${studies} with evaluation studies`,
+    },
+    selection: {
+      heading: (place: string) => `Policies from ${place}`,
+      allHeading: 'Policies from every country',
+      only: (place: string) => `Only policies from ${place} are listed.`,
+      back: 'Show all countries',
+      countryPage: (country: string) => `Open the ${country} page`,
+    },
+  },
+
+  /** The start-year chart under the atlas, from lg up. */
+  years: {
+    heading: 'Policies by start year',
+    note: 'Each bar counts the policies in the list below that started in a five-year period. Recent policies have few evaluation studies so far, because studies take years to publish, and the catalog is incomplete for every period.',
+    legendAll: 'Policies',
+    legendStudies: 'With evaluation studies',
+    period: 'Five-year periods, shorter at the ends',
+    help: 'Select a bar, or drag across bars, to list the policies that started in those years.',
+    keys: 'Arrow keys move between bars, Enter selects one, and Shift with an arrow key selects a range.',
+    range: (start: number, end: number) => (start === end ? String(start) : `${start} to ${end}`),
+    periodCounts: (period: string, total: string, evaluated: string, policyLabel: string) =>
+      `${period}: ${total} ${policyLabel}, ${evaluated} with evaluation studies`,
+    selected: (start: number, end: number) =>
+      start === end
+        ? `Listing policies that started in ${start}.`
+        : `Listing policies that started from ${start} to ${end}.`,
+    clear: 'Show all years',
+    from: 'From',
+    to: 'To',
+    controls: 'Start year',
+  },
+
   sample: {
     label: 'A policy with evaluation studies, picked at random',
     intro: (n: string) => `One of ${n} policies with evaluation studies, picked at random.`,

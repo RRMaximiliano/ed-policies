@@ -218,6 +218,55 @@ export const es: Dictionary = {
     whatChanged: 'Qué cambió',
   },
 
+  atlas: {
+    start: {
+      before: 'Elija un país o ',
+      link: (n) => `busque entre las ${n} políticas`,
+      after: '.',
+    },
+    incomplete:
+      'El catálogo no está completo. Un país con pocas entradas puede tener políticas que aún no figuran.',
+    mapHint: 'Pase el puntero sobre un país para ver sus cifras.',
+    withStudies: (n) => `${n} con estudios de evaluación`,
+    index: {
+      label: 'Países y su número de políticas. Elija uno para ver sus políticas.',
+      country: 'País',
+      policies: 'Políticas',
+      studies: 'Con estudios',
+      all: (n) => `Los ${n} países`,
+      row: (country, n, studies) =>
+        `${country}, ${n} ${plural(n, 'política', 'políticas')}, ${studies} con estudios de evaluación`,
+    },
+    selection: {
+      heading: (place) => `Políticas de ${place}`,
+      allHeading: 'Políticas de todos los países',
+      only: (place) => `Solo se muestran las políticas de ${place}.`,
+      back: 'Ver todos los países',
+      countryPage: (country) => `Abrir la página de ${country}`,
+    },
+  },
+
+  years: {
+    heading: 'Políticas por año de inicio',
+    note: 'Cada barra cuenta las políticas de la lista que comenzaron en un período de cinco años. Las políticas recientes tienen pocos estudios de evaluación por ahora, porque los estudios tardan años en publicarse, y el catálogo está incompleto en todos los períodos.',
+    legendAll: 'Políticas',
+    legendStudies: 'Con estudios de evaluación',
+    period: 'Períodos de cinco años, más cortos en los extremos',
+    help: 'Seleccione una barra, o arrastre sobre varias, para ver las políticas que comenzaron en esos años.',
+    keys: 'Las flechas pasan de una barra a otra, Intro selecciona una y Mayús con una flecha selecciona un rango.',
+    range: (start, end) => (start === end ? String(start) : `${start} a ${end}`),
+    periodCounts: (period, total, evaluated, policyLabel) =>
+      `${period}: ${total} ${policyLabel}, ${evaluated} con estudios de evaluación`,
+    selected: (start, end) =>
+      start === end
+        ? `Se muestran las políticas que comenzaron en ${start}.`
+        : `Se muestran las políticas que comenzaron entre ${start} y ${end}.`,
+    clear: 'Ver todos los años',
+    from: 'Desde',
+    to: 'Hasta',
+    controls: 'Año de inicio',
+  },
+
   sample: {
     label: 'Una política con estudios de evaluación, elegida al azar',
     intro: (n) => `Una de ${n} políticas con estudios de evaluación, elegida al azar.`,
