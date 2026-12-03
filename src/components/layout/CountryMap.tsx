@@ -45,9 +45,15 @@ interface CountryMapProps {
   variant?: 'small' | 'atlas';
   /** Policies with evaluation studies per country, named in the atlas caption. */
   studyCounts?: Map<string, number>;
-  /** The highlighted country, when the parent shares it with another control. */
-  active?: Country | null;
-  onActiveChange?: (country: Country | null) => void;
+  /**
+   * The country under the pointer and the one with keyboard focus, when the
+   * parent shares them with another control. Kept apart, so the pointer
+   * leaving the map never erases the focused country's outline.
+   */
+  hovered?: Country | null;
+  focused?: Country | null;
+  onHoverChange?: (country: Country | null) => void;
+  onFocusChange?: (country: Country | null) => void;
   /** Replaces the default choice, which toggles the country in the filters. */
   onChoose?: (country: Country) => void;
   className?: string;
@@ -57,8 +63,10 @@ export function CountryMap({
   countryCounts,
   variant = 'small',
   studyCounts,
-  active: sharedActive,
-  onActiveChange,
+  hovered: sharedHovered,
+  focused: sharedFocused,
+  onHoverChange,
+  onFocusChange,
   onChoose,
   className = '',
 }: CountryMapProps) {
@@ -67,15 +75,22 @@ export function CountryMap({
   const selected = useFilterStore((state) => state.countries);
   const toggleCountry = useFilterStore((state) => state.toggleCountry);
   const choose = onChoose ?? toggleCountry;
-  const [ownActive, setOwnActive] = useState<Country | null>(null);
-  const active = sharedActive === undefined ? ownActive : sharedActive;
-  const setActive = onActiveChange ?? setOwnActive;
+  const [ownHovered, setOwnHovered] = useState<Country | null>(null);
+  const [ownFocused, setOwnFocused] = useState<Country | null>(null);
+  const hovered = sharedHovered === undefined ? ownHovered : sharedHovered;
+  const focused = sharedFocused === undefined ? ownFocused : sharedFocused;
+  const setHovered = onHoverChange ?? setOwnHovered;
+  const setFocused = onFocusChange ?? setOwnFocused;
+  // The pointer wins while it is over a country; then focus shows again.
+  const active = hovered ?? focused;
   const [focusable, setFocusable] = useState<Country | null>(null);
   const paths = useRef(new Map<Country, SVGPathElement>());
 
   const countOf = (country: Country) => countryCounts.get(country) ?? 0;
   const shown = active ?? (selected.length === 1 ? selected[0] : null);
-  const outlined = active && !selected.includes(active) ? [...selected, active] : selected;
+  const outlined = [...new Set([...selected, focused, hovered])].filter(
+    (country): country is Country => country !== null
+  );
   const listed = MAPPED_COUNTRIES.filter((country) => countOf(country) > 0).sort((a, b) =>
     t.labels.country[a].localeCompare(t.labels.country[b], t.lang)
   );
@@ -123,7 +138,8 @@ export function CountryMap({
         {MAPPED_COUNTRIES.map((country) => {
           const count = countOf(country);
           const isSelected = selected.includes(country);
-          const faded = selected.length > 0 && !isSelected && country !== active;
+          const faded =
+            selected.length > 0 && !isSelected && country !== hovered && country !== focused;
           const fill = `${stepFill(count)} stroke-background transition-opacity duration-150 ease-out ${faded ? 'opacity-35' : ''}`;
 
           if (count === 0) {
@@ -159,19 +175,19 @@ export function CountryMap({
               vectorEffect="non-scaling-stroke"
               onClick={() => choose(country)}
               onKeyDown={(event) => handleKeyDown(event, country)}
-              onPointerEnter={() => setActive(country)}
-              onPointerLeave={() => setActive(null)}
+              onPointerEnter={() => setHovered(country)}
+              onPointerLeave={() => setHovered(null)}
               onFocus={() => {
-                setActive(country);
+                setFocused(country);
                 setFocusable(country);
               }}
-              onBlur={() => setActive(null)}
+              onBlur={() => setFocused(null)}
             />
           );
         })}
         {outlined.map((country) => {
           const dot = dotCenter(country);
-          const strokeWidth = country === active ? 2 : 1.5;
+          const strokeWidth = country === focused || country === hovered ? 2 : 1.5;
           return dot ? (
             <circle
               key={country}

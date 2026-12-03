@@ -52,9 +52,11 @@ function scrollToCatalog() {
 }
 
 // After a country is chosen on the atlas: the year chart, which has just
-// redrawn for that country, with the catalog right below it.
+// redrawn for that country, with the catalog right below it. Focus moves to
+// the chart's heading too, so Tab continues from where the page now is.
 function scrollToYears() {
   document.getElementById('years')?.scrollIntoView({ block: 'start' });
+  document.getElementById('years-heading')?.focus({ preventScroll: true });
 }
 
 const evidenceRank: Record<EvidenceQuality, number> = {

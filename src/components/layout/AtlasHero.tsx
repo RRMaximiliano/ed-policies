@@ -43,8 +43,10 @@ export function AtlasHero({
   onStartSearch,
 }: AtlasHeroProps) {
   const t = useT();
-  // The country under the pointer or focus, in the map or the index.
-  const [active, setActive] = useState<Country | null>(null);
+  // The country under the pointer and the one with keyboard focus, in the map
+  // or the index, kept apart so moving the mouse never erases where focus is.
+  const [hovered, setHovered] = useState<Country | null>(null);
+  const [focused, setFocused] = useState<Country | null>(null);
 
   return (
     <section aria-labelledby="atlas-title" className="shell-wide pb-14 pt-10">
@@ -76,8 +78,10 @@ export function AtlasHero({
             variant="atlas"
             countryCounts={countryCounts}
             studyCounts={studyCounts}
-            active={active}
-            onActiveChange={setActive}
+            hovered={hovered}
+            focused={focused}
+            onHoverChange={setHovered}
+            onFocusChange={setFocused}
             onChoose={onChoose}
           />
           <div className="text-[0.8125rem] text-muted-foreground">
@@ -107,8 +111,9 @@ export function AtlasHero({
           totalPolicies={totalPolicies}
           totalWithStudies={totalWithStudies}
           selected={selected}
-          active={active}
-          onActiveChange={setActive}
+          active={hovered ?? focused}
+          onHoverChange={setHovered}
+          onFocusChange={setFocused}
           onChoose={onChoose}
           onShowAll={onShowAll}
         />

@@ -144,7 +144,8 @@ export function YearChart({
     <section id="years" aria-labelledby="years-heading" className="shell-wide scroll-mt-6 pb-10">
       <div className="border-t border-border pt-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
-          <h2 id="years-heading" className="text-[1.75rem] text-foreground">
+          {/* Focusable from script only: choosing a country moves focus here. */}
+          <h2 id="years-heading" tabIndex={-1} className="text-[1.75rem] text-foreground">
             {t.years.heading}
           </h2>
           <p className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-muted-foreground">

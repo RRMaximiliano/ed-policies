@@ -12,8 +12,10 @@ interface CountryIndexProps {
   totalPolicies: number;
   totalWithStudies: number;
   selected: Country[];
+  /** The country under the pointer, or else the one with focus, in the map or here. */
   active: Country | null;
-  onActiveChange: (country: Country | null) => void;
+  onHoverChange: (country: Country | null) => void;
+  onFocusChange: (country: Country | null) => void;
   onChoose: (country: Country) => void;
   onShowAll: () => void;
 }
@@ -32,7 +34,8 @@ export function CountryIndex({
   totalWithStudies,
   selected,
   active,
-  onActiveChange,
+  onHoverChange,
+  onFocusChange,
   onChoose,
   onShowAll,
 }: CountryIndexProps) {
@@ -91,10 +94,10 @@ export function CountryIndex({
                         event.preventDefault();
                         onChoose(country);
                       }}
-                      onPointerEnter={() => onActiveChange(country)}
-                      onPointerLeave={() => onActiveChange(null)}
-                      onFocus={() => onActiveChange(country)}
-                      onBlur={() => onActiveChange(null)}
+                      onPointerEnter={() => onHoverChange(country)}
+                      onPointerLeave={() => onHoverChange(null)}
+                      onFocus={() => onFocusChange(country)}
+                      onBlur={() => onFocusChange(null)}
                       className={`${row} py-1 transition-colors duration-150 ease-out ${
                         isSelected
                           ? 'bg-accent/[0.06] text-accent'
