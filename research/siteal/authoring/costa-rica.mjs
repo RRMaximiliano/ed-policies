@@ -419,7 +419,7 @@ const G = [
     instrument: {"type": "law","reference": "Ley 53 de 12/08/1885"},
     yearStart: 1885, yearEnd: 2022, active: false,
     types: ["governance","access"], pops: ["all"],
-    summary: "Set the framework for public instruction and reorganized secondary and higher education.",
+    summary: "Set the general bases of public instruction at the start of the Mauro Fernández reform, until later education codes superseded it and Law 10285 repealed it in 2022.",
     yearUrl: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23244&param2=",
     yearExpect: ["Ley N° 53 de 12 de agosto de 1885","Ley Fundamental de Instrucción Pública"],
     statusUrl: "https://www.imprentanacional.go.cr/pub/2022/11/09/ALCA240_09_11_2022.pdf",
