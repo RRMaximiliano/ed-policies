@@ -1,6 +1,7 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const sourceLabels = {
+  "znsbahamas.com": "ZNS Bahamas (Broadcasting Corporation of The Bahamas)",
   "ufdcimages.uflib.ufl.edu": "Bahamas national higher education report (University of Florida copy)",
   "digitallibrary.un.org": "United Nations Digital Library",
   "cob.journals.publicknowledgeproject.org": "International Journal of Bahamian Studies",
@@ -555,9 +556,9 @@ const G = [
     summary: "Sets national high school graduation requirements covering academic achievement, attendance, community service and job readiness.",
     yearUrl: "https://76e8ca5c-b0d6-41c1-a80e-fa1785909945.filesusr.com/ugd/e822df_195b4cc6c7014716866aa45ee9d9ce1d.pdf",
     yearExpect: ["September 2014", "The Bahamas High School Diploma"],
-    statusUrl: "https://76e8ca5c-b0d6-41c1-a80e-fa1785909945.filesusr.com/ugd/e822df_195b4cc6c7014716866aa45ee9d9ce1d.pdf",
-    statusExpect: ["The Bahamas High School Diploma", "Job Readiness"],
-    note: "The ministry dates implementation to September 2014 and the first graduating class to 2017.",
+    statusUrl: "https://znsbahamas.com/government-plans-new-diploma-pathways-for-students/",
+    statusExpect: ["Published June 22, 2026", "The Bahamas High School Diploma is a program", "three new high school diploma pathways"],
+    note: "The ministry dates implementation to September 2014 and the first graduating class to 2017. Round 7 second read: the ministry brochure was revised in October 2023, so status rests on a June 2026 ZNS report of the minister adding diploma pathways.",
   },
 ];
 
