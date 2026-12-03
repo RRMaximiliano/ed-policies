@@ -192,7 +192,7 @@ const G = [
     pops: ["all"],
     yearUrl: "https://www.lexivox.org/norms/BO-DL-19300725.html",
     yearExpect: ["Estatuto sobre Educación Pública", "25 de julio de 1930"],
-    note: "The statute is digitized. The relationship between its university-autonomy clauses, later constitutional protection and the subsequent education statutes needs a verified disposition.",
+    note: "The statute is digitized. The relationship between its university-autonomy clauses, later constitutional protection and the subsequent education statutes needs a verified disposition. Round 6 second read: neither the 1952 Estatuto de Educación Nacional nor the 1955 Code names it, and UMSA's history dates a semi-autonomous period from 1930 to 1936 without naming a successor instrument; it stays held.",
   },
   {
     name: "Warisata Indigenous Community School",

@@ -1,0 +1,134 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967",
+      "verdict": "WRONG",
+      "current": "Provides professional development for teachers and supports pedagogical research and experimentation.",
+      "proposedSummary": "Created a teacher development and education research centre in the education ministry that took over existing training units and ran required upgrading courses and pedagogical research.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31",
+      "evidenceQuote": "Créase en el Ministerio de Educación Pública el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1990 / false / ended",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580",
+          "note": "Artículo 50°.- DEROGADO LEY 18956 Art. 20 D.O. 08.03.1990. The founding article was replaced by the ministry's organic law; the present CPEIP operates under Ley 18.956 and Ley 20.903."
+        },
+        {
+          "field": "yearUrl",
+          "current": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580 (current version, article 50 shows only DEROGADO)",
+          "correct": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31",
+          "note": "The original text carries the creating article."
+        }
+      ],
+      "note": "The old summary described today's CPEIP rather than the 1967 founding article."
+    },
+    {
+      "id": "chile-consejo-de-rectores-de-las-universidades-1954",
+      "verdict": "OVERSTATES",
+      "proposedSummary": "Coordinates the activities of member universities to improve the performance and quality of higher education and prepares yearly plans to coordinate their research.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512",
+      "evidenceQuote": "proponer a las entidades que lo integran, las iniciativas y soluciones destinadas a coordinar sus actividades en todos sus aspectos, para procurar un mejor rendimiento y calidad de la enseñanza superior",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://consejoderectores.cl/el-consejo/quienes-somos/",
+          "correct": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512",
+          "note": "The in-force consolidated statute (DFL 2 of 1985, not repealed in Ley Chile) is official status evidence and still rests on Ley 11.575 art. 36 letter c, so the founding article remains the basis and the row stays active."
+        }
+      ],
+      "note": "No source found for an advisory role to the ministry; the statute gives coordination and research-planning functions.",
+      "current": "Coordinates work among member universities and advises the education ministry on higher education."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-280-1931",
+      "verdict": "UNDERSTATES",
+      "proposedSummary": "Reorganized the University of Chile as an autonomous public-law corporation and set its faculties, rector and university council.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1040383",
+      "evidenceQuote": "La Universidad de Chile es persona jurídica de derecho público, goza de autonomía, y su representante legal es el Rector.",
+      "note": "Autonomy was the 1931 statute's key change. End 1971 holds: DFL 1 of 1971 art. 81 repealed DFL 280 except Title IV.",
+      "current": "Reorganized the University of Chile as a public institution with its own legal personality and defined its governing bodies."
+    },
+    {
+      "id": "chile-ley-3654-1920",
+      "verdict": "WRONG",
+      "current": "Required at least four years of primary schooling and made primary education provided by the state and municipalities free.",
+      "proposedSummary": "Makes primary education compulsory for children aged 7 to 15 and free when given by the state or municipalities, under the consolidated text fixed by Decreto 5291 of 1929.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446",
+      "evidenceQuote": "Todo niño, de uno u otro sexo y de siete a quince años cumplidos, está obligado a asistir a la escuela",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "1930 / false / ended",
+          "correct": "none / true / national",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446",
+          "note": "Decreto 5291 fixed the law's definitive text; it did not repeal it. Ley Chile lists Decreto 5291 as not repealed (latest version, amendments through DL 2327 of 1978), so the compiled-decree rule keeps the row active. Judgment call for the lead: no recent document applying it was sought, and the LGE (2009) governs primary schooling in practice."
+        }
+      ],
+      "note": "The old row ended the law at the publication of its own consolidated text."
+    },
+    {
+      "id": "chile-ley-general-de-instruccion-primaria-1860",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.museodelaeducacion.gob.cl/colecciones/construccion-del-estado-docente-en-chile-1860-1920/ley-de-educacion-primaria",
+      "evidenceQuote": "se aprobó 18 años después, el 26 de agosto de 1920",
+      "note": "The National Education Museum names Ley 3654 as the successor; end 1920 holds.",
+      "current": "Made public primary instruction free for girls and boys and established state direction and inspection of primary schools."
+    },
+    {
+      "id": "chile-reforma-educacional-1927",
+      "verdict": "OK",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=5652",
+      "evidenceQuote": "Esta norma ha sido derogada el 14-NOV-1928",
+      "note": "Promulgated 10 December 1927; Ley Chile dates the repeal to 14 November 1928.",
+      "current": "Put public education under the education ministry and set a common framework for preschool, primary, secondary and teacher education."
+    },
+    {
+      "id": "chile-universidad-de-chile-1842",
+      "verdict": "WRONG",
+      "current": "Provides public higher education through the national university established in 1842, which originally also oversaw public instruction.",
+      "proposedSummary": "Established the University of Chile as a body of faculties and gave it superintendence over public teaching across the country.",
+      "evidenceUrl": "https://uchile.cl/presentacion/senado-universitario/proceso-de-modificaciones-al-estatuto-vigente/estatuto/historia-del-estatuto-vigente",
+      "evidenceQuote": "El primer Estatuto, ley de la República que da origen a la Universidad de Chile en 1842, le confiere a la institución el rol de superintendencia de la enseñanza de todo el país.",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1879 / false / ended",
+          "evidenceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+          "note": "The official university history covers 1842-1879 and says the 1879 law replaced the old University Council with the Council of Public Instruction. Addendum rule: the row is the founding law, ended at its replacement."
+        },
+        {
+          "field": "instrument",
+          "current": "program; Ley de 19 de noviembre de 1842; DFL 3 de 2006",
+          "correct": "law; Ley de 19 de noviembre de 1842",
+          "evidenceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-92775.html",
+          "note": "The 2006 statute is not the founding instrument."
+        }
+      ],
+      "note": "The old row followed the present institution."
+    },
+    {
+      "id": "chile-universidad-tecnica-del-estado-1947",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.portal.usach.cl/historia-resumen",
+      "evidenceQuote": "El Decreto con Fuerza de Ley Nº 23 del 21 de marzo de 1981 ordenaba sustituir la denominación de Universidad Técnica del Estado por el de Universidad de Santiago de Chile.",
+      "note": "Decreto 1831 of 9 April 1947 organized the UTE; DFL 23 of 1981 renamed it and its regional campuses were separated.",
+      "current": "Combined state technical schools and institutes into a university for industrial and vocational higher education."
+    },
+    {
+      "id": "chile-ley-de-instruccion-secundaria-y-superior-1879",
+      "verdict": "RECOVERED",
+      "current": "Established a public instruction council to direct public secondary and higher education and supervise institutions at those levels.",
+      "evidenceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+      "evidenceQuote": "OTRAS UNIVERSIDADES EN EL PERIODO 1879-1931. Durante la vigencia de la Ley Orgánica de 1879",
+      "note": "Landmark from the addendum list. Ended 1931: the official university history dates the 1879 law's period of force to 1879-1931, closed by DFL 280 of 1931, the new university statute with a general repeal clause."
+    }
+  ]
+}

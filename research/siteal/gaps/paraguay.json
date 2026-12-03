@@ -45,12 +45,13 @@
     "acronym": "UNA",
     "country": "paraguay",
     "instrument": {
-      "type": "program",
-      "reference": "Ley de Enseñanza Secundaria y Superior de 1889; Estatuto de la Universidad Nacional de Asunción"
+      "type": "law",
+      "reference": "Ley de Enseñanza Secundaria y Superior de 24 de septiembre de 1889"
     },
     "yearStart": 1889,
-    "isActive": true,
-    "implementationStatus": "national",
+    "yearEnd": 1929,
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "higher-ed-access",
       "governance"
@@ -58,18 +59,23 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Provides public higher education through Paraguay’s first university, originally authorized to establish faculties of law, medicine and mathematics.",
+    "summaryShort": "Created the National University of Asunción with faculties of law, medicine and mathematics, under a law that also set up a council for secondary and higher education.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://www.una.py/la-una-la-primera",
         "label": "Universidad Nacional de Asunción",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.una.py/wp-content/uploads/2024/11/Guia-Academica-2023-01-01-2024.pdf",
+        "label": "Universidad Nacional de Asunción",
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.una.py/la-una-la-primera",
-    "_statusUrl": "https://www.una.py/la-una-la-primera",
-    "_note": "The founding law authorized all three faculties. The university’s history notes that the mathematics faculty did not open at the time. The row follows the institution across its later charters."
+    "_statusUrl": "https://www.una.py/wp-content/uploads/2024/11/Guia-Academica-2023-01-01-2024.pdf",
+    "_note": "Round 6 second read: the row records the 1889 founding law, not the present university. UNA's own chronology says Ley 1.048 of 25 June 1929 reformed the university regime (autonomy and legal personality); that law has its own row. The National Archive records that the 1889 law created both the Consejo Nacional de Enseñanza Secundaria y Superior and the university. The mathematics faculty did not open at the time."
   },
   {
     "id": "paraguay-ley-1-048-1929",
