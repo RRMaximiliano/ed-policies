@@ -245,8 +245,8 @@ const G = [
   },
   // Round 7 additions.
   {
-    name: "OECS Technical and Vocational Education Project (Saint Vincent and the Grenadines)",
-    nameLocal: "OECS Technical and Vocational Education Project",
+    name: "Regional Vocational and Technical Education Project (Saint Vincent and the Grenadines)",
+    nameLocal: "Regional Vocational and Technical Education Project",
     instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 46/SFR-ST.V" },
     yearStart: 1987,
     yearEnd: 1994,
