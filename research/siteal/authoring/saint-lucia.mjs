@@ -22,6 +22,8 @@ function label(url) {
   const host = new URL(url).hostname;
   if (host === 'archive.stlucia.gov.lc') return "Government of Saint Lucia archive";
   if (host === 'archive.org') return "British Board of Education, 1905 colonial education survey";
+  if (host === "web.archive.org") return "Saint Lucia Ministry of Education (Internet Archive copy)";
+  if (host === "slcsi.org.lc") return "Saint Lucia Coalition of Service Industries, gender analysis";
   if (host === "www.finance.gov.lc") return "Saint Lucia Ministry of Finance";
   if (host === "attorneygeneralchambers.com") return "Attorney General’s Chambers, Revised Laws of Saint Lucia";
   if (host === "uil.unesco.org") return "UNESCO Institute for Lifelong Learning";
@@ -54,7 +56,7 @@ const G = [
     summary: "Provided the statutory basis for rules governing primary schools.",
     yearUrl: colonialOrdinances,
     yearExpect: ["No. 22 of 1889", "The Education Ordinance, 1889."],
-    note: "The 1905 Board of Education report reproduces Ordinance No. 22 of 1889. The available revised Act establishes the 1977-to-1999 succession only.",
+    note: "The 1905 survey describes the 1901 school code as operating under the 1889 ordinance. The Attorney General’s revised laws and current Education Act revision papers establish the 1977-to-1999 succession, without identifying the ordinance that displaced No. 22 of 1889.",
   },
   {
     name: "Elementary Instruction Ordinance (1889)",
@@ -67,7 +69,7 @@ const G = [
     summary: "Regulated elementary instruction.",
     yearUrl: colonialOrdinances,
     yearExpect: ["THE ELEMENTARY INSTRUCTION ORDINANCE, 1889"],
-    note: "The 1905 Board of Education report reproduces the ordinance and describes the failed attempt to enforce it. A later repeal or replacement is still needed.",
+    note: "The 1905 survey confirms a separate ordinance requiring elementary instruction and describes a failed enforcement effort in 1898. The revised education statute does not identify repeal of the earlier compulsory-instruction law.",
   },
   {
     name: "Colonial Development and Welfare teacher training scheme",
@@ -80,7 +82,7 @@ const G = [
     summary: "Trained teachers and provided for their salaries and subsistence.",
     yearUrl: "https://digitallibrary.un.org/record/4072437/files/A_1277_Add.2-EN.pdf",
     yearExpect: ["April 1947", "Colonio.l Development"],
-    note: "The colonial return gives the approved April 1947 to March 1950 term. The later college histories document separate teacher training arrangements, with no closing account or record connecting them to this scheme.",
+    note: "The United Kingdom’s UN return records the April 1947 to March 1950 approved term and teachers in training. The later teacher-college histories and colonial grant material reviewed do not record actual closure or continuation of this scheme.",
   },
   {
     name: "Saint Lucia Teachers’ College",
@@ -195,6 +197,22 @@ const G = [
     yearExpect: ["Education Sector Development Plan 2009-2014 and Beyond", "Ministry of Education and Culture, 2009"],
   },
   {
+    name: "Early Childhood Policy",
+    nameLocal: "Early Childhood Policy",
+    instrument: { type: "plan", reference: "Cabinet approval, 2012" },
+    yearStart: 2012,
+    active: true,
+    types: ["early-childhood", "governance", "access"],
+    pops: ["early-childhood"],
+    summary: "Sets priorities for expanding early childhood services, improving care standards and training practitioners, and integrating government day care and preschools.",
+    yearUrl: "https://slcsi.org.lc/download/service_policy_documents/Gender-Analysis-Services-Sector-St-Lucia.pdf",
+    yearExpect: ["In 2012 an Early Childhood Policy was approved by the Cabinet of Ministers"],
+    statusUrl: "https://npc.govt.lc/files/documents/gazettes/2025/8/Gazette%20Monday%20August%2011%202025.pdf",
+    statusExpect: ["Monday August 11, 2025", "Develops, directs and administers plans and programmes to implement the St. Lucia Early Childhood Policy"],
+    urls: ["https://web.archive.org/web/20240723101747id_/https://www.education.gov.lc/download/200/policies/2758/national_education_for_all_report-2015stlucia_nationaleducationforallreport_2015.pdf"],
+    note: "The sector study distinguishes Cabinet approval in 2012 from the published 2013 edition. The Ministry’s Education for All report identifies the 2012 policy and the 2025 Gazette assigns responsibility for its implementation.",
+  },
+  {
     name: "Education Sector Development Plan 2015-2020",
     nameLocal: "Education Sector Development Plan 2015-2020",
     instrument: { type: "plan", reference: "Ministry of Education launch, 18 September 2015" },
@@ -245,7 +263,9 @@ const G = [
     types: ["tvet","governance"], pops: ["secondary","tertiary"],
     summary: "Set priorities for vocational education governance, access, workforce relevance and quality assurance.",
     statusUrl: socialProtectionPolicy, statusExpect: ["Saint Lucia National Technical and Vocational Education and Training (TVET) Policy & Strategy 2019 - 2025"],
-    note: "The published title gives the period and a 2021 government notice cites implementation. The independent year of formal approval remains unverified.",
+    note: "The 2020/21 budget address expressly dates Cabinet approval to 2019. The strategy’s titled period ended in 2025, and no extension was located.",
+    yearUrl: "https://www.finance.gov.lc/resources/download/2099",
+    yearExpect: ["TVET Policy and Strategy (2019-2025) which was approved by Cabinet in 2019"],
   },
   {
     name: "Suspension and abolition of corporal punishment in schools",
@@ -288,7 +308,7 @@ const G = [
     yearStart: 2024, active: false,
     types: ["inclusive-ed","governance"], pops: ["primary","secondary"],
     summary: "Sets a framework for identifying support needs and providing inclusive education for learners with disabilities and special educational needs.",
-    note: "The 2024 ministry release describes development of the policy. The 2025 UN submission still calls it a draft and an approval instrument remains unlocated.",
+    note: "The Ministry’s posted text is marked draft. The GPE programme document cites a 2024 policy, and the government’s UPR submission describes it as introduced in 2024 in one section and as draft in another. A final text or dated approval is still needed.",
   },
   {
     name: "Windward Islands Sector Transformation for Learning Enhancement (Saint Lucia)",
