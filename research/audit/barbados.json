@@ -190,8 +190,9 @@
       "name": "Education Sectoral Plan 1993-2000",
       "year": 1993,
       "kind": "plan",
-      "verdict": "added",
-      "id": "barbados-education-sectoral-plan-1993-2000-1993"
+      "verdict": "held",
+      "reason": "Round 8 second read: only a reference-list entry in the 2015 EFA review dates the plan; no checked source describes its content, approval or end, and the 2002-2012 strategic plan returned a bot check.",
+      "url": "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2022/12/03204738/M-Barbados-Education-for-All-2015-National-Review.pdf"
     },
     {
       "name": "Human Resources Project",
@@ -236,7 +237,8 @@
       "verdict": "present-wrong",
       "id": "barbados-education-sector-enhancement-program-1998",
       "problem": "The row has no end year. Barbados’ October 2012 government release says the programme as a whole was completed the previous year, after the IDB-financed component closed in 2009.",
-      "url": "https://gisbarbados.gov.bb/blog/idb-pleased-with-results-of-esep/"
+      "url": "https://gisbarbados.gov.bb/blog/idb-pleased-with-results-of-esep/",
+      "resolution": "Round 8 second read: fixed in research/documented/fixes-11.json. yearEnd set to 2009, the IDB operation's final disbursement (December 19, 2009) per its completion report. The 2011 completion year in the government release was not used: the release returns 403 to the checker and the completion report shows the CDB component still disbursing toward 2012."
     },
     {
       "name": "Ministry of Education Strategic Plan 2002-2012",
@@ -282,11 +284,11 @@
       "id": "barbados-skills-for-the-future-2012"
     },
     {
-      "name": "Tuition charges for Barbadian UWI undergraduates",
+      "name": "Tuition charges for Barbadian students at UWI",
       "year": 2013,
       "kind": "program",
       "verdict": "added",
-      "id": "barbados-university-of-the-west-indies-undergraduate-2013"
+      "id": "barbados-university-of-the-west-indies-tuition-fees-2013"
     },
     {
       "name": "Restoration of undergraduate tuition support",

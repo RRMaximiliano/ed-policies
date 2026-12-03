@@ -568,7 +568,7 @@ export const G = [
     active: true,
     types: ["governance", "tvet"],
     pops: ["all"],
-    summary: "Administers public vocational training centres, accredits private providers and organizes examinations for vocational qualifications.",
+    summary: "Created the national institute that runs public vocational training centres and accredits private ones; a 2018 law later made it the regulator of vocational training.",
     yearUrl: "https://infp.gouv.ht/historique-et-mission/",
     yearExpect: ["Créée en 1973", "Institut National de Formation Professionnelle"],
     statusUrl: "https://infp.gouv.ht/",
