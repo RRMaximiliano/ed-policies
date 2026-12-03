@@ -25,7 +25,8 @@ const sortableColumns: Array<{
   label: keyof Dictionary['table'];
   className?: string;
 }> = [
-  { key: 'name', label: 'policy', className: 'min-w-[16rem]' },
+  // Narrower at lg, so the Spanish headers and meters fit a 1024px screen.
+  { key: 'name', label: 'policy', className: 'min-w-[14rem] xl:min-w-[16rem]' },
   { key: 'country', label: 'country' },
   { key: 'year', label: 'years' },
   { key: 'evidence', label: 'evidence' },
