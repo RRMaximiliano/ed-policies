@@ -361,9 +361,8 @@
       "reference": "Ley 26 de 30/08/1994"
     },
     "yearStart": 1994,
-    "yearEnd": 2006,
-    "isActive": false,
-    "implementationStatus": "ended",
+    "isActive": true,
+    "implementationStatus": "national",
     "policyTypes": [
       "governance",
       "higher-ed-access"
@@ -371,23 +370,28 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Created the Autonomous University of Chiriquí.",
+    "summaryShort": "Creates the Autonomous University of Chiriquí, based in David, as reorganized by Law 4 of 2006.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
-        "url": "https://www.unachi.ac.pa/nosotros/base-legal",
-        "label": "Universidad Autónoma de Chiriquí",
+        "url": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2000/2006/LEY/Administrador%20Legispan_25466_2006_1_18_ASAMBLEA%20NACIONAL_4.pdf",
+        "label": "Gaceta Oficial (Asamblea Nacional, Legispan)",
         "accessed": "2026-12-03"
       },
       {
         "url": "https://www.unachi.ac.pa/assets/descargas/vadm/Manual_Prima_Antiguedad_2020.pdf",
         "label": "Universidad Autónoma de Chiriquí",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.unachi.ac.pa/nosotros/base-legal",
+        "label": "Universidad Autónoma de Chiriquí",
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.unachi.ac.pa/nosotros/base-legal",
-    "_statusUrl": "https://www.unachi.ac.pa/assets/descargas/vadm/Manual_Prima_Antiguedad_2020.pdf",
-    "_note": "The university names Law 4 as the successor reorganization of its founding framework."
+    "_statusUrl": "https://www.unachi.ac.pa/nosotros/base-legal",
+    "_note": "Article 93 of Law 4 of 2006 amends and adds articles to Law 26 of 1994 and repeals only contrary provisions, so Law 26 stays in force as amended (Law 4 was itself amended by Law 6 of 2016 and Law 292 of 2022). The university's current legal-basis page lists Law 26 and Law 4. Round 7 second read: was ended in 2006."
   },
   {
     "id": "panama-proyecto-de-educacion-basica-1996",
@@ -588,7 +592,7 @@
       "reference": "World Bank P106686"
     },
     "yearStart": 2008,
-    "yearEnd": 2014,
+    "yearEnd": 2009,
     "isActive": false,
     "implementationStatus": "ended",
     "policyTypes": [
@@ -600,18 +604,23 @@
       "primary",
       "secondary"
     ],
-    "summaryShort": "Financed improvements to teaching, curriculum and assessment and supported enrollment and retention in early childhood and basic education.",
+    "summaryShort": "Proposed to finance teaching quality, early childhood and basic education enrollment and ministry capacity, but the government canceled the loan in 2009 and no funds were disbursed.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P106686&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber",
         "label": "World Bank Projects and Operations",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "http://documents.worldbank.org/curated/en/718371474854706558/pdf/000020051-20140624161145.pdf",
+        "label": "World Bank Documents and Reports",
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P106686&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber",
-    "_statusUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P106686&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber",
-    "_note": "The World Bank project record gives the board approval date and identifies the project as closed with the recorded closing date."
+    "_statusUrl": "http://documents.worldbank.org/curated/en/718371474854706558/pdf/000020051-20140624161145.pdf",
+    "_note": "The World Bank project record gives the board approval date. The IEG review of the completion report says the loan became effective in December 2008 but was never implemented: the government canceled it in December 2009 with no funds disbursed. The API closing date (2014) is the original planned date. Round 7 second read."
   },
   {
     "id": "panama-ley-71-de-2017-organica-del-instituto-tecnico-2017",
