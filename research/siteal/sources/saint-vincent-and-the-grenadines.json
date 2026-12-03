@@ -2,10 +2,13 @@
   "https://assembly.gov.vc/assembly/images/Acts/2005.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "SVG Community College": true,
+      "01. 07. 06": true,
       "29. 12. 05": true,
+      "No. 28 of 2005": true,
+      "SVG Community College": true,
+      "SVG Community College Act": true,
       "of 2005": true
     }
   },
@@ -29,6 +32,17 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-02",
     "checks": {}
+  },
+  "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/3423.pdf?VersionId=6sBjUIQJjllF9ixu0W1FzDOLOLtcDNoj": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "St. Vincent 1937": true,
+      "The Education Ordinance": true,
+      "The Education Ordinance of St. Vincent 1937": false,
+      "is still the principal law relating to education": false
+    }
   },
   "https://digitallibrary.un.org/record/826528/files/A_HRC_WG.6_25_VCT_1-EN.pdf": {
     "status": 200,
@@ -169,12 +183,38 @@
       "2014 - 2019": false
     }
   },
+  "https://pmoffice.gov.vc/pmoffice/images/stories/Speeches/2015%20budget%20address%20-%20final.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Divisions for Nursing, Teacher": true,
+      "In 2005, our government established the SVG Community College": true
+    }
+  },
   "https://svgcc.vc/history/": {
     "status": 200,
     "blocked": true,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-02",
-    "checks": {}
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2009": false,
+      "Division of Teacher Education": false
+    }
+  },
+  "https://svgcc.vc/wp-content/uploads/2023/07/DTE-55th-anniversary-Magazine.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1964 with a cohort of 30 students.": true,
+      "In 1950 an experimental system began": true,
+      "The College, now the Division of": true,
+      "The St. Vincent Teachers’ College": true,
+      "gradually gotten rid of between 1984 and 1988": true,
+      "pupil-teacher centres on mainland": true,
+      "the now amalgamated St. Vincent": true
+    }
   },
   "https://upr-info.org/sites/default/files/documents/2016-04/a_hrc_wg.6_25_vct_1_e.pdf": {
     "status": 200,
