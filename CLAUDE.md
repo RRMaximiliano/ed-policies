@@ -36,7 +36,10 @@ with no research is a first-class entry, never second-class.
   them; its `INDEX_FIELDS` must match `PolicyIndexEntry`. The same script writes
   `generated/catalog-meta.json`, read through `src/data/catalogMeta.ts` as
   `CATALOG_UPDATED` (the latest check or evaluation search on any entry, for the hero's
-  "Updated" line) and `EARLIEST_POLICY_YEAR`. Static route handlers under
+  "Updated" line) and the year filter's bounds, `EARLIEST_POLICY_YEAR` (the oldest start
+  year) and `LATEST_POLICY_YEAR` (the latest start year, or the year of `CATALOG_UPDATED`
+  if later). The bounds never come from the clock, so the prerendered page hydrates in any
+  year and a saved `?yearStart=` link keeps its meaning. Static route handlers under
   `src/app/data/` emit the rest, per language (English under `/data/`, Spanish under
   `/data/es/`): `policies/<id>.json` (one full record, fetched when the dialog opens
   and by `/compare`) and `search-text.json` (summaryLong, objectives and
@@ -115,9 +118,11 @@ with no research is a first-class entry, never second-class.
   - Color: paper `#fafafa`, ink `#18181b`, muted `#52525b`, one cobalt accent
     `#1e43c8`, one hairline color (`--border`, `#d4d4d8`). Use token utilities only
     (`bg-background`, `text-foreground`, `text-muted-foreground`, `border-border`,
-    `text-accent`, `text-evidence-*`), never `[#hex]` classes. Cobalt is a fill only
-    on the compare tray; elsewhere it marks links on hover, the active view or sort,
-    selected rows, and focus rings.
+    `text-accent`, `text-evidence-*`), never `[#hex]` classes. Cobalt is a fill on the
+    compare tray and on the data marks of two charts, the country map (its five cobalt
+    shades, `--map-1` to `--map-5`) and the home page's year chart (the part of each bar
+    with evaluation studies), and nowhere else. Elsewhere it marks links on hover, the
+    active view or sort, selected rows, and focus rings.
   - Type: Piazzolla (`font-display`, weight 400-500, never bold) for headings and
     policy names; Archivo for text and UI; IBM Plex Mono through the `meta` utility
     for facts (country, years, status, counts, column headers, filter labels), never

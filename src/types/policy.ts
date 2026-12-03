@@ -387,6 +387,7 @@ export interface FilterState {
   evidenceQuality: EvidenceQuality[];
   instrumentTypes: InstrumentType[];
   activeOnly: boolean;
+  /** Start years, both ends included (src/lib/filterPolicies.ts). */
   yearRange: [number, number];
 }
 

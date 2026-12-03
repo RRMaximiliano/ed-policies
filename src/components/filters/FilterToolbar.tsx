@@ -10,7 +10,7 @@ import {
   SheetTrigger,
 } from '@/components/ui/sheet';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
-import { useFilterStore } from '@/store/filterStore';
+import { DEFAULT_FILTERS, useFilterStore } from '@/store/filterStore';
 import { Country, EvidenceQuality, PolicyType } from '@/types/policy';
 import { evidencePhrase } from '@/lib/evidence';
 import { useT } from '@/i18n/context';
@@ -39,6 +39,7 @@ export function FilterToolbar({
     evidenceQuality,
     instrumentTypes,
     activeOnly,
+    yearRange,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
@@ -46,6 +47,7 @@ export function FilterToolbar({
     toggleInstrumentType,
     setSearchQuery,
     setActiveOnly,
+    setYearRange,
     clearFilters,
     hasActiveFilters,
     getActiveFilterCount,
@@ -54,6 +56,8 @@ export function FilterToolbar({
   const t = useT();
   const { labels } = t;
   const activeFilterCount = getActiveFilterCount();
+  const [allFrom, allTo] = DEFAULT_FILTERS.yearRange;
+  const yearsNarrowed = yearRange[0] !== allFrom || yearRange[1] !== allTo;
 
   const countryOptions = useMemo(
     () =>
@@ -151,6 +155,8 @@ export function FilterToolbar({
         </Sheet>
       </div>
 
+      <ExampleSearches onPick={setSearchQuery} />
+
       {hasActiveFilters() && (
         <div className="meta flex flex-wrap items-center gap-x-4 gap-y-2 text-muted-foreground">
           <span>{t.filters.filteredBy}</span>
@@ -195,6 +201,13 @@ export function FilterToolbar({
           {activeOnly && (
             <FilterChip label={t.filters.activeOnly} onRemove={() => setActiveOnly(false)} />
           )}
+          {/* Set by the year chart (lg up) or the URL; shown at every width. */}
+          {yearsNarrowed && (
+            <FilterChip
+              label={t.filters.startedIn(yearRange[0], yearRange[1])}
+              onRemove={() => setYearRange(DEFAULT_FILTERS.yearRange)}
+            />
+          )}
           <button
             type="button"
             onClick={clearFilters}
@@ -205,6 +218,29 @@ export function FilterToolbar({
         </div>
       )}
     </section>
+  );
+}
+
+// A line of plain links under the search field. Each one puts its term in the
+// search field through the store, so the field, the URL and the results follow.
+function ExampleSearches({ onPick }: { onPick: (query: string) => void }) {
+  const t = useT();
+  return (
+    <p className="-mt-1 text-[0.8125rem] text-muted-foreground">
+      {t.search.examplesLabel}{' '}
+      {t.search.examples.map((term, index) => (
+        <span key={term}>
+          {index > 0 && ', '}
+          <button
+            type="button"
+            onClick={() => onPick(term)}
+            className="text-foreground underline decoration-border underline-offset-4 transition-colors duration-150 ease-out hover:text-accent hover:decoration-accent"
+          >
+            {term}
+          </button>
+        </span>
+      ))}
+    </p>
   );
 }
 

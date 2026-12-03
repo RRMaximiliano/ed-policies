@@ -56,7 +56,7 @@ export function PolicyTimelineView({
                 >
                   <span className="meta text-muted-foreground">{policy.yearStart}</span>
                   <span className="min-w-0">
-                    <span className="font-display text-[1.125rem] leading-snug text-foreground transition-colors duration-150 ease-out group-hover:text-accent">
+                    <span className="font-display text-[1.125rem] leading-snug text-foreground transition-colors duration-150 ease-out [overflow-wrap:anywhere] group-hover:text-accent">
                       {policy.name}
                     </span>
                     <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">

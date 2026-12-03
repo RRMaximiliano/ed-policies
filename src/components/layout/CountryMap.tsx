@@ -22,33 +22,86 @@ const STEPS = [
   { min: 1, label: '1-9', fill: 'fill-map-1' },
 ];
 
-function stepFill(count: number) {
+export function stepFill(count: number) {
   return STEPS.find((step) => count >= step.min)?.fill ?? 'fill-border';
 }
 
-export function CountryMap({ countryCounts }: { countryCounts: Map<string, number> }) {
+// Small island states are drawn as dots (scripts/build-map.mjs): a path that
+// starts with a circle arc. A highlighted dot gets a ring around its center,
+// since an outline on a dot is too small to see.
+function dotCenter(country: Country): [number, number] | null {
+  const match = /^M([\d.]+),([\d.]+)a([\d.]+),/.exec(COUNTRY_PATHS[country]);
+  return match ? [Number(match[1]) + Number(match[3]), Number(match[2])] : null;
+}
+
+interface CountryMapProps {
+  countryCounts: Map<string, number>;
+  /**
+   * 'small': the phone hero's map beside the counts, no caption; choosing a
+   * country toggles it in the filters. 'atlas': the desktop map beside the
+   * country index, with a caption and legend; the parent decides what a
+   * choice does and shares the highlighted country with the index.
+   */
+  variant?: 'small' | 'atlas';
+  /** Policies with evaluation studies per country, named in the atlas caption. */
+  studyCounts?: Map<string, number>;
+  /**
+   * The country under the pointer and the one with keyboard focus, when the
+   * parent shares them with another control. Kept apart, so the pointer
+   * leaving the map never erases the focused country's outline.
+   */
+  hovered?: Country | null;
+  focused?: Country | null;
+  onHoverChange?: (country: Country | null) => void;
+  onFocusChange?: (country: Country | null) => void;
+  /** Replaces the default choice, which toggles the country in the filters. */
+  onChoose?: (country: Country) => void;
+  className?: string;
+}
+
+export function CountryMap({
+  countryCounts,
+  variant = 'small',
+  studyCounts,
+  hovered: sharedHovered,
+  focused: sharedFocused,
+  onHoverChange,
+  onFocusChange,
+  onChoose,
+  className = '',
+}: CountryMapProps) {
   const t = useT();
   const countLabel = (country: Country, count: number) => t.map.count(t.labels.country[country], count);
   const selected = useFilterStore((state) => state.countries);
   const toggleCountry = useFilterStore((state) => state.toggleCountry);
-  const [active, setActive] = useState<Country | null>(null);
+  const choose = onChoose ?? toggleCountry;
+  const [ownHovered, setOwnHovered] = useState<Country | null>(null);
+  const [ownFocused, setOwnFocused] = useState<Country | null>(null);
+  const hovered = sharedHovered === undefined ? ownHovered : sharedHovered;
+  const focused = sharedFocused === undefined ? ownFocused : sharedFocused;
+  const setHovered = onHoverChange ?? setOwnHovered;
+  const setFocused = onFocusChange ?? setOwnFocused;
+  // The pointer wins while it is over a country; then focus shows again.
+  const active = hovered ?? focused;
   const [focusable, setFocusable] = useState<Country | null>(null);
   const paths = useRef(new Map<Country, SVGPathElement>());
 
   const countOf = (country: Country) => countryCounts.get(country) ?? 0;
   const shown = active ?? (selected.length === 1 ? selected[0] : null);
-  const outlined = active && !selected.includes(active) ? [...selected, active] : selected;
+  const outlined = [...new Set([...selected, focused, hovered])].filter(
+    (country): country is Country => country !== null
+  );
   const listed = MAPPED_COUNTRIES.filter((country) => countOf(country) > 0).sort((a, b) =>
     t.labels.country[a].localeCompare(t.labels.country[b], t.lang)
   );
   // One tab stop for the whole map; arrow keys move between countries in
-  // alphabetical order, so Tab reaches the search field next.
+  // alphabetical order, so Tab reaches the next control after one stop.
   const tabStop = focusable ?? selected.find((country) => listed.includes(country)) ?? listed[0];
 
   function handleKeyDown(event: KeyboardEvent, country: Country) {
     if (event.key === 'Enter' || event.key === ' ') {
       event.preventDefault();
-      toggleCountry(country);
+      choose(country);
       return;
     }
     const index = listed.indexOf(country);
@@ -68,7 +121,7 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
   }
 
   return (
-    <figure className="w-full">
+    <figure className={`w-full ${className}`}>
       <svg
         viewBox={mapData.viewBox}
         role="group"
@@ -85,7 +138,8 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
         {MAPPED_COUNTRIES.map((country) => {
           const count = countOf(country);
           const isSelected = selected.includes(country);
-          const faded = selected.length > 0 && !isSelected;
+          const faded =
+            selected.length > 0 && !isSelected && country !== hovered && country !== focused;
           const fill = `${stepFill(count)} stroke-background transition-opacity duration-150 ease-out ${faded ? 'opacity-35' : ''}`;
 
           if (count === 0) {
@@ -119,56 +173,89 @@ export function CountryMap({ countryCounts }: { countryCounts: Map<string, numbe
               className={`${fill} cursor-pointer`}
               strokeWidth={0.75}
               vectorEffect="non-scaling-stroke"
-              onClick={() => toggleCountry(country)}
+              onClick={() => choose(country)}
               onKeyDown={(event) => handleKeyDown(event, country)}
-              onPointerEnter={() => setActive(country)}
-              onPointerLeave={() => setActive(null)}
+              onPointerEnter={() => setHovered(country)}
+              onPointerLeave={() => setHovered(null)}
               onFocus={() => {
-                setActive(country);
+                setFocused(country);
                 setFocusable(country);
               }}
-              onBlur={() => setActive(null)}
+              onBlur={() => setFocused(null)}
             />
           );
         })}
-        {outlined.map((country) => (
-          <path
-            key={country}
-            d={COUNTRY_PATHS[country]}
-            aria-hidden
-            className="pointer-events-none fill-none stroke-foreground"
-            strokeWidth={country === active ? 2 : 1.5}
-            strokeLinejoin="round"
-            vectorEffect="non-scaling-stroke"
-          />
-        ))}
+        {outlined.map((country) => {
+          const dot = dotCenter(country);
+          const strokeWidth = country === focused || country === hovered ? 2 : 1.5;
+          return dot ? (
+            <circle
+              key={country}
+              cx={dot[0]}
+              cy={dot[1]}
+              r={7}
+              aria-hidden
+              className="pointer-events-none fill-none stroke-foreground"
+              strokeWidth={strokeWidth}
+              vectorEffect="non-scaling-stroke"
+            />
+          ) : (
+            <path
+              key={country}
+              d={COUNTRY_PATHS[country]}
+              aria-hidden
+              className="pointer-events-none fill-none stroke-foreground"
+              strokeWidth={strokeWidth}
+              strokeLinejoin="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          );
+        })}
       </svg>
 
-      <figcaption className="mt-3 flex flex-col gap-2">
-        <span className="min-h-[1.5em] text-sm text-foreground">
-          {shown ? countLabel(shown, countOf(shown)) : t.map.caption}
-        </span>
-        <span className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground" aria-hidden>
-          {[...STEPS].reverse().map((step) => (
-            <span key={step.label} className="inline-flex items-center gap-1.5">
-              <svg width="12" height="8" className="shrink-0">
-                <rect width="12" height="8" className={step.fill} />
-              </svg>
-              {step.label}
-            </span>
+      {variant === 'atlas' ? (
+        <figcaption className="mt-4 flex flex-col gap-2 border-t border-border pt-3">
+          {/* Two lines tall at all times, so the legend does not jump while
+              the pointer moves across the map. */}
+          <span className="min-h-[3.2em] text-sm text-foreground" aria-live="polite">
+            {shown ? (
+              <>
+                <span className="font-display text-lg">{t.labels.country[shown]}</span>
+                <span className="meta mt-0.5 block text-muted-foreground">
+                  {countOf(shown)} {t.common.policies(countOf(shown))}
+                  <span aria-hidden> · </span>
+                  {t.atlas.withStudies(studyCounts?.get(shown) ?? 0)}
+                </span>
+              </>
+            ) : (
+              <span className="text-muted-foreground">{t.atlas.mapHint}</span>
+            )}
+          </span>
+          <span className="meta flex flex-wrap items-center gap-x-3 gap-y-1 text-muted-foreground" aria-hidden>
+            <span className="basis-full">{t.map.caption}</span>
+            {[...STEPS].reverse().map((step) => (
+              <span key={step.label} className="inline-flex items-center gap-1.5">
+                <svg width="12" height="8" className="shrink-0">
+                  <rect width="12" height="8" className={step.fill} />
+                </svg>
+                {step.label}
+              </span>
+            ))}
+          </span>
+        </figcaption>
+      ) : (
+        // The small map has no caption, and no index beside it: this list
+        // gives screen readers each country as a link.
+        <ul className="sr-only">
+          {listed.map((country) => (
+            <li key={country}>
+              <Link href={localizeHref(t.lang, `/?countries=${country}`)} tabIndex={-1}>
+                {countLabel(country, countOf(country))}
+              </Link>
+            </li>
           ))}
-        </span>
-      </figcaption>
-
-      <ul className="sr-only">
-        {listed.map((country) => (
-          <li key={country}>
-            <Link href={localizeHref(t.lang, `/?countries=${country}`)} tabIndex={-1}>
-              {countLabel(country, countOf(country))}
-            </Link>
-          </li>
-        ))}
-      </ul>
+        </ul>
+      )}
     </figure>
   );
 }

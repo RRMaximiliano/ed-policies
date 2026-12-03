@@ -274,6 +274,15 @@ export const enPages = {
     questionsBody: 'Open an issue on GitHub with questions about contributing or for help with a submission.',
   },
 
+  changes: {
+    metaTitle: 'What changed',
+    metaDescription:
+      'Dated changes to the catalog of education policies of Latin America and the Caribbean, and to this site, newest first.',
+    title: 'What changed',
+    lede: 'Changes to the catalog and to this site, newest first. Each group is one merged pull request, linked to its description on GitHub.',
+    pullRequest: (n: number) => `Pull request ${n} on GitHub`,
+  },
+
   notFound: {
     title: 'Page not found',
     body: 'There is no page at this address. The policy may have moved, or the link may be mistyped.',

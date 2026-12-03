@@ -37,8 +37,8 @@ export function CatalogSample({
   };
 
   return (
-    <section aria-label={t.sample.label} className="shell-wide mb-10">
-      <div className="min-h-[9.5rem] border-y border-border py-5">
+    <section aria-label={t.sample.label} className="shell-wide mb-6 sm:mb-10">
+      <div className="min-h-[9.5rem] border-y border-border py-4 sm:py-5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
           <p className="text-[0.8125rem] text-muted-foreground">
             {t.sample.intro(formatCount(policies.length, t))}
@@ -64,7 +64,10 @@ export function CatalogSample({
                 <PolicyName name={policy.name} />
               </span>
             </button>
-            <p className="mt-1 max-w-[70ch] text-[0.9375rem] text-muted-foreground">{policy.summaryShort}</p>
+            {/* Two lines on phones, so the search field still reaches the first screen. */}
+            <p className="mt-1 line-clamp-2 max-w-[70ch] text-[0.9375rem] text-muted-foreground sm:line-clamp-none">
+              {policy.summaryShort}
+            </p>
             <p className="meta mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-muted-foreground">
               <span className="text-foreground">
                 {formatPlace(t.labels.country[policy.country], policy.jurisdiction)}
