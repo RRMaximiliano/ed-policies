@@ -34,6 +34,7 @@ function label(url) {
   if (host === 'audit.gov.vc') return "Audit Office, Saint Vincent and the Grenadines";
   if (host === 'nabsvg.gov.vc') return "National Accreditation Board, Saint Vincent and the Grenadines";
   if (host.endsWith('gov.vc')) return "Government of Saint Vincent and the Grenadines";
+  if (host === "uwispace.sta.uwi.edu") return "University of the West Indies library catalogue";
   if (host.endsWith('worldbank.org')) return "World Bank";
   if (host.endsWith('caribank.org')) return "Caribbean Development Bank";
   if (host === 'digitallibrary.un.org') return "Government of Saint Vincent and the Grenadines national report to the UN";
@@ -359,12 +360,12 @@ const G = [
     active: false,
     types: ["governance", "access"],
     pops: ["all"],
-    summary: "Set education priorities centred on universal access and equity across the education sector.",
-    yearUrl: "https://hakimwilliams.com/wp-content/uploads/2014/10/jules_williams_2015_edu_reform_caribbean_pub.pdf",
-    yearExpect: ["Education Sector Development Plan 2002–2007", "2002–2007 (Volume 1&2)"],
+    summary: "Set policy directions, targets and strategies to 2007 across ten education sub-sectors, from early childhood and schools to tertiary, teaching and libraries.",
+    yearUrl: "https://uwispace.sta.uwi.edu/items/99020c1c-77ba-4435-a641-7d1682cb891c/full",
+    yearExpect: ["Education Sector Development Plan 2002 to 2007", "2002-09", "Ministry of Education, Youth and Sports"],
     statusUrl: "https://hakimwilliams.com/wp-content/uploads/2014/10/jules_williams_2015_edu_reform_caribbean_pub.pdf",
     statusExpect: ["Education Sector Development Plan 2002–2007"],
-    note: "The policy census dates the document to 2002 and gives its 2002-2007 term. The 2014-2019 plan identifies it as the predecessor.",
+    note: "The University of the West Indies catalogue record dates the ministry's Volume 1 to September 2002 and summarizes it as policy directions, targets and strategies to 2007 across 10 sub-sectors. The titled term ended in 2007; the 2014-2019 plan identifies it as the predecessor.",
   },
   {
     name: "Basic Education Project II (Saint Vincent and the Grenadines)",
