@@ -1,0 +1,212 @@
+{
+  "base": "be93db5c",
+  "model": "claude-opus-5-5 (group r8-3)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 8 group 3: FOUND results from research/evaluations/r8-3.json (7).",
+  "results": [
+    {
+      "id": "costa-rica-programa-de-informatica-educativa-1988",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-programa-de-informatica-educativa-1988",
+        "entryType": "documented",
+        "name": "Educational Informatics Program",
+        "nameLocal": "Programa de Informática Educativa",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "program",
+          "reference": "MEP and Fundación Omar Dengo; Acuerdo del CSE, Acta 14-2002, artículo 4"
+        },
+        "yearStart": 1988,
+        "yearEnd": 2023,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Introduced computers and teacher training in public preschools and primary schools and later expanded digital learning to secondary schools.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://www.scielo.sa.cr/scielo.php?lng=en&nrm=iso&pid=S1409-47032025000300150&script=sci_arttext",
+            "label": "Actualidades Investigativas en Educación",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://mep.go.cr/sites/default/files/2023-09/dm-0561-04-2023-comunicaci%C3%B3n-fod-finalizaci%C3%B3n-pronie.pdf",
+            "label": "Ministerio de Educación Pública (MEP)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/costa-rica-round8.json"
+        },
+        "acronym": "PRONIE MEP-FOD",
+        "summaryLong": "The Educational Informatics Program began in 1988 as a joint effort of the Ministry of Public Education (MEP) and the Fundación Omar Dengo (FOD), a nonprofit foundation created in 1987 after President Óscar Arias promised a computer for every school. It followed a 1985 pilot laboratory with ten donated computers in a San José school. The first educational informatics laboratory (LIE) opened on 18 March 1988 in a school in Tilarán, and the program reached 57 schools in its first year, 107 in the second and 127 in the third. Each primary laboratory had a server and 19 networked computers, and a first group of tutors trained at the MIT Media Lab in the Logo programming environment. The approach was constructivist: children worked in pairs or trios on projects and learned to program.\n\nIn 1994 the MEP created a Department of Educational Informatics (Decree 23489) to run a secondary school program, and in 2002 the Higher Council of Education (Acta 14-2002, article 4) merged it with the FOD's preschool and primary program into a single National Educational Informatics Program (PRONIE MEP-FOD). By 2018 the program was active in 3,217 schools, 798 of them with only the laboratory model. In April 2023 the Council revoked article 4 of Acta 14-2002 and replaced the program with a National Technology Training Program, and the MEP did not renew its agreement with the FOD, which expired on 6 May 2023.",
+        "objectives": [
+          "Improve the quality of public education through teaching proposals supported by digital technologies used as learning tools",
+          "Develop logical and mathematical thinking, problem solving, creativity and teamwork from preschool and primary school onward",
+          "Support learning in the basic subjects of the curriculum",
+          "Narrow the digital divide in public schools across the country"
+        ],
+        "mechanisms": "The MEP and the FOD ran the program under an agreement: the FOD designed the teaching proposals, trained teachers and held the equipment bought under the agreement, and the MEP managed the laboratories in its schools. A school received a laboratory, and its classes took lessons there with an educational informatics teacher while the class's regular teacher stayed with the group. In the first primary laboratories one Spanish lesson and one mathematics lesson a week went to the laboratory; pupils worked in pairs or trios on projects, first in Logo and later in project-based learning guided by performance standards in three areas (productivity, citizenship and communication, and problem solving). Teachers received yearly training, and from 1992 the State Distance University (UNED) offered a degree in educational informatics. Secondary schools joined through the MEP's own program from 1995, merged into PRONIE in 2002.",
+        "impactSummary": "The only study with a comparison is a 2019 evaluation of the laboratories commissioned by the MEP. It surveyed students in 20 schools that had only the laboratory model, chosen without randomization, and did not compare schools with and without laboratories, because after many years of the program schools without any of its technology models differed too much; instead it related scores on performance-standard tasks to the number of years a student had been exposed to a laboratory. Among lower secondary students, each additional year of exposure was associated with a score about 0.55 points higher on a 100-point scale, an estimate whose 95 percent confidence interval includes zero (p = 0.055), from a model that kept the significant variables among 30 tried and controlled for students' attitudes toward the laboratories. The sixth-grade model, built the same way, did not keep years of exposure. The search found no study of the program's effect on learning in other subjects or on later outcomes.",
+        "keyOutcomes": [
+          {
+            "metric": "Score on educational informatics performance-standard tasks, lower secondary (2019)",
+            "effect": "About 0.55 points higher per additional year of laboratory exposure on a 100-point scale (95% CI -0.01 to 1.12, p = 0.055)",
+            "source": "Rojas Poveda et al. 2019"
+          },
+          {
+            "metric": "Score on educational informatics performance-standard tasks, sixth grade (2019)",
+            "effect": "Years of laboratory exposure not retained in the final model",
+            "source": "Rojas Poveda et al. 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Maritza Rojas Poveda, Cathalina García, Laura Barahona and Mauricio Sandoval",
+            "year": 2019,
+            "title": "Evaluación del proceso de implementación y los efectos de los Laboratorios de Informática Educativa del PRONIE, para mejorar su gestión: informe final de la evaluación",
+            "methodology": "descriptive",
+            "journal": "FLACSO Costa Rica for the Ministerio de Educación Pública",
+            "url": "https://www.mep.go.cr/sites/default/files/2023-09/ee31-if-1.pdf",
+            "keyFinding": "In a survey of students in 20 nonrandomly chosen schools that had only the laboratory model (about 450 lower secondary and 430 sixth-grade students), a multilevel regression found that each additional year of laboratory exposure was associated with a 0.55-point higher score on performance-standard tasks among lower secondary students (95% CI -0.01 to 1.12, p = 0.055), controlling for home assets, principal and teacher practices and students' attitudes. The sixth-grade model did not retain years of exposure. The evaluation had no baseline and no schools without laboratories."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "added acronym PRONIE MEP-FOD"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Fonseca-era Logo study (ERIC ED374990) describes how sixth graders solve one task, with no effect estimate"
+        }
+      ]
+    },
+    {
+      "id": "dominican-republic-segundo-prestamo-individual-para-el-2012",
+      "upgrade": true,
+      "entry": {
+        "id": "dominican-republic-segundo-prestamo-individual-para-el-2012",
+        "entryType": "documented",
+        "name": "Support for the Ten-Year Education Plan, second loan",
+        "nameLocal": "Segundo Préstamo Individual para el Apoyo al Plan Decenal de Educación",
+        "country": "dominican-republic",
+        "instrument": {
+          "type": "program",
+          "reference": "IDB operation DR-L1056 (2844/OC-DR)"
+        },
+        "yearStart": 2012,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "infrastructure",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Funded school buildings and instructional support to extend classroom time and improve literacy and mathematics in early primary grades.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1771763165-27",
+            "label": "Inter-American Development Bank",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/dominican-republic-round8.json"
+        },
+        "acronym": "APDE",
+        "summaryLong": "The second individual loan under the IDB's conditional credit line for the Ten-Year Education Plan was approved in November 2012 for US$50 million, with US$15 million in local counterpart funds; its contract took effect in July 2014 and it disbursed until July 2017. It continued the first loan of the line (DR-L1032, 2010) and supported the Ministry of Education's efforts to reduce overcrowding, lengthen effective class time and improve schools' performance, especially in reading, writing and mathematics in the first grades of primary school.\n\nIts infrastructure component adapted 70 primary schools to run the extended school day (Jornada Escolar Extendida), with kitchens, dining rooms, classrooms and other spaces, and financed merging school shifts under unified management teams; it also built nine basic education schools and 68 secondary classrooms in 17 high schools and equipped 51 secondary laboratories. Its quality component documented and monitored the literacy and mathematics models that three partner institutions (Centro Cultural Poveda, the Pontificia Universidad Católica Madre y Maestra and the Organization of Ibero-American States) ran in schools of 500 or more students, delivered 1,800 packages of learning resources to 300 schools and, according to its results matrix, trained 8,457 teachers and technical staff. Only 38 percent of the 70 schools had been adapted by the end of the first year of execution; 85 percent were ready by the end of 2016 and 95 percent in 2017.",
+        "objectives": [
+          "Improve the performance and efficiency of basic and secondary schools",
+          "Consolidate the policy to improve reading, writing and mathematics in the first cycle of basic education",
+          "Expand school infrastructure to reduce overcrowding and night shifts and to make room for the extended school day"
+        ],
+        "mechanisms": "The Ministry of Education carried out the loan. Under the infrastructure component the ministry identified schools' needs, adapted 70 schools for the extended school day, built new basic schools and secondary classrooms, and trained unified management teams where shifts were merged. Under the quality component, three partner institutions trained teachers in service, produced materials and organized classroom reading and mathematics corners in schools of 500 or more students, each with its own model, while the loan financed their documentation and monitoring, resource packages for schools, and tests of third and fourth graders. The loan also financed evaluations of learning, school climate and effective class time in the 70 extended-day schools.",
+        "impactSummary": "One evaluation compares the 70 schools the loan adapted for the extended school day with 85 comparison schools, using the same reading comprehension and mathematics tests in fourth grade and four subject tests in eighth grade in May 2015 and May 2017. Scores changed between the two rounds, but the change did not differ significantly between the loan schools and the comparison schools in either grade, so the authors could not attribute it to the intervention. The schools were not chosen at random, 27 comparison schools moved to the extended day during the study, many loan schools were finished only in 2016 or 2017, and the stakes of the eighth-grade tests changed between rounds (scores fell in three of four subjects in both groups), so the study says little about longer-term effects. The extended school day itself is evaluated in its own entry; this study separates the loan's investment from it, and finds higher 2017 fourth-grade mathematics scores in extended-day schools of either group.",
+        "keyOutcomes": [
+          {
+            "metric": "Fourth-grade reading comprehension and mathematics scores (2015 to 2017)",
+            "effect": "No statistically significant difference in change between loan schools and comparison schools (group by round interaction p = 0.75)",
+            "source": "Arboleda et al. 2017"
+          },
+          {
+            "metric": "Eighth-grade Spanish, mathematics, social science and natural science scores (2015 to 2017)",
+            "effect": "No statistically significant difference in change between loan schools and comparison schools in any subject (interaction p = 0.26 to 0.77)",
+            "source": "Arboleda et al. 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Joel Arboleda, Aida Hernández and Carlos Julio Romero",
+            "year": 2017,
+            "title": "Evaluación de impacto de las 70 escuelas del Programa Apoyo al Plan Decenal: informe final",
+            "methodology": "difference-in-differences",
+            "journal": "Comisión de Trabajo Ecuménico Dominicano for the Ministerio de Educación de la República Dominicana",
+            "url": "https://www.iadb.org/document.cfm?id=EZSHARE-1771763165-8",
+            "keyFinding": "Comparing the 70 schools adapted for the extended school day under the loan with 85 comparison schools chosen to be comparable but not at random (27 of which also moved to the extended day), with tests in May 2015 and May 2017 (about 4,800 fourth graders and 6,500 eighth graders tested in 2017), multilevel models found no statistically significant difference between the two groups in the change in fourth-grade reading comprehension and mathematics scores (p = 0.75) or in eighth-grade Spanish, mathematics, social science and natural science scores (p = 0.26 to 0.77). The authors note that many schools had been adapted only one school year or less before the second test."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Inter-American Development Bank",
+            "year": 2018,
+            "title": "Segundo Préstamo Individual para el Apoyo al Plan Decenal de Educación (DR-L1056 / 2844/OC-DR): Informe de Terminación de Proyecto (PCR)",
+            "source": "Inter-American Development Bank",
+            "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1771763165-27"
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "added acronym APDE and the completion report as a key reference"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Arboleda et al. 2017 school climate diagnosis (EZSHARE-1771763165-6) is a one-time 2016 survey of perceptions of students, parents, teachers and principals with no baseline; the completion report's evaluation of the partner institutions' schools (annex 2.A) sits behind an IDB sign-in"
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "costa-rica-programa-para-el-mejoramiento-de-la-calidad-de-1991",
+      "why": "No effect estimate: the 2001 World Bank completion report's Table 3 gives grade 7 to 9 dropout in seven targeted regions in 1992 and 2000 (for example 33.1 to 13.3 percent in Guápiles) with no comparison regions, grades 1 to 6 had mixed results, and its summary of the Université de Montréal evaluation of the secondary computing pilot prints no numbers, sample or comparison."
+    },
+    {
+      "id": "dominican-republic-proyecto-de-apoyo-al-pacto-nacional-para-2015",
+      "why": "No effect estimate: the 2023 completion report (para. 34) says the share of ISFODOSU applicants passing the teacher recruitment exam rose from 70 to 95 percent between project start and closing, a pass-rate trend with no comparison while entry rules for teacher training changed; the INAFOCAM impact evaluation it mentions was not found."
+    },
+    {
+      "id": "el-salvador-infraestructura-educativa-1998",
+      "why": "No effect estimate: the 2005 IDB completion report (section 2.1.2.2) says about 70 percent of the schools it rebuilt show average enrollment growth of 3.4 percent a year and rising institutional performance scores, with no comparison schools, and itself notes that the lack of outcome data makes the project's effects hard to measure."
+    },
+    {
+      "id": "haiti-appui-a-la-restructuration-du-secteur-de-l-2010",
+      "relatedId": "haiti-projet-education-pour-tous-phase-i-2007",
+      "why": "Related documented entry: the 2021 IDB completion report says the operation had no impact evaluation; its only outcome, grade 1 to 5 dropout falling from 15 percent (2011) to 3.4 percent in tuition-waiver schools, has no comparison, and the waivers were parallel financing of the Education for All tuition waiver program, whose randomized evaluation (Adelman and Holland) is on the documented phase I entry, which this entry should link to."
+    },
+    {
+      "id": "haiti-projet-de-reconstruction-scolaire-d-urgence-2009",
+      "why": "No effect estimate: the 2013 IEG review reports that the 11 rebuilt schools enrolled 92 percent of their pre-construction enrollment (2,994 pupils against a capacity of 3,550), an occupancy output with no comparison schools."
+    }
+  ]
+}
