@@ -45,6 +45,24 @@
     },
     "error": "curl: (28) Failed to connect to dialnet.unirioja.es port 443 after 20006 ms: Timeout was reached"
   },
+  "https://files.core.ac.uk/download/pdf/39002113.pdf": {
+    "status": 522,
+    "contentType": "text/plain; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El sistema educativo cubano en los noventa": false,
+      "período especial": false
+    }
+  },
+  "https://gem-report-education-profiles.unesco.org/es/america-latina-y-el-caribe/cuba/_actores-no-estatales-en-la-educacion.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "nacionalizó": true,
+      "preescolar": true
+    }
+  },
   "https://investigacion.utpl.edu.ec/sites/default/files/2023-12/La%20investigacio%CC%81n%20al%20servicio%20Tomo%20II%20interactivo%20%281%29.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -52,6 +70,24 @@
     "checks": {
       "Plan la Escuela al Campo": true,
       "forma piloto en 1966": true
+    }
+  },
+  "https://normlex.ilo.org/dyn/nrmlx_es/f?p=1000%3A13101%3A0%3A%3ANO%3A13101%3AP13101_COMMENT_ID%3A4013894": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "18 de marzo de 1999": false,
+      "la resolución citada ha sido derogada": false
+    }
+  },
+  "https://papers.uab.cat/article/download/v52-alvarez/pdf-es/6173": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El sistema educativo cubano en los noventa": true,
+      "Primera Ley Escolar": true
     }
   },
   "https://publicaciones.filo.uba.ar/sites/publicaciones.filo.uba.ar/files/Historia%20de%20la%20Educaci%C3%B3n%20Popular%20en%20Latinoam%C3%A9rica_interactivo.pdf": {
@@ -62,6 +98,21 @@
       "1 de febrero de 1962 nació la primera Facultad Obrera y Campesina": true
     }
   },
+  "https://recursos.educoas.org/sites/default/files/212.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "17/98, dictada el dieciséis de febrero de 1998": false,
+      "Reglamento de la Educación a Distancia": false,
+      "Reglamento de los Cursos Dirigidos": false,
+      "Resolución Ministerial 300/79": false,
+      "aprobar el Reglamento de la Educación a Distancia": false,
+      "octubre 4 de 1979": false,
+      "sustituir el nombre de Cursos Dirigidos": false
+    },
+    "error": "curl: (6) Could not resolve host: recursos.educoas.org"
+  },
   "https://repositorio.cepal.org/server/api/core/bitstreams/7cbadab9-c79f-4d2b-ad56-c1dc43e5522e/content": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -69,6 +120,17 @@
     "checks": {
       "a principios de 1961 el plan de educación": true,
       "Ana Betancourt": true
+    }
+  },
+  "https://repositorio.uam.es/bitstream/10486/693730/1/silva_ferro_mike_jonathan.pdf": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "16 de febrero 1998": false,
+      "Cursos Dirigidos": false,
+      "Resolución Ministerial No. 17/98": false
     }
   },
   "https://revistas.ucpejv.edu.cu/index.php/rOrb/article/download/3003/3421": {
@@ -80,6 +142,15 @@
       "se fundaron las Escuelas Normales": false
     },
     "error": "curl: (6) Could not resolve host: revistas.ucpejv.edu.cu"
+  },
+  "https://siteal.iiep.unesco.org/bdnp/252/desarrollo-educacion-informe-nacional-2004": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Desarrollo de la Educación": true,
+      "principales reformas e innovaciones": true
+    }
   },
   "https://siteal.iiep.unesco.org/pais/cuba": {
     "status": 200,
@@ -243,6 +314,16 @@
       "Ley sobre creación de Escuelas Normales en Cuba": true
     }
   },
+  "https://studylib.es/doc/3152663/resoluci%C3%B3n-no.-120": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2010-2011": false,
+      "Quedan derogadas la Resoluciones Ministeriales": false,
+      "la No. 17 de 16 de febrero de 1998": false
+    }
+  },
   "https://t.me/UCLVCU/2234": {
     "status": 200,
     "blocked": true,
@@ -271,6 +352,28 @@
       "orden 368": true
     }
   },
+  "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "No. 86 de 6 de julio de 1998": true,
+      "Quedan derogadas la Resoluciones": true,
+      "próximo curso escolar 2010-2011": true,
+      "la No. 17 de 16 de febrero de 1998": true,
+      "13 días del mes de julio de 2010": true,
+      "REGLAMENTO DE ORGANIZACIÓN DOCENTE DE LA EDUCACIÓN SUPERIOR": true
+    }
+  },
+  "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_094_2006.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Resolución No. 86/98": true,
+      "Reglamento sobre aspectos de la organización docente de los Centros de Educación Superior": true
+    }
+  },
   "https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2025-ex101.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -278,6 +381,34 @@
     "checks": {
       "circulos infantiles o casitas infantiles": true,
       "Tercer Perfeccionamiento del Sistema Nacional de Educacion": true
+    }
+  },
+  "https://www.cibercuba.com/s/gacetaoficial/resolucion-27-de-2003-de-aduana-general-de-la-republica": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Resolución No. 17/98": true,
+      "se puso en vigor el Reglamento de la Educación a Distancia": true
+    }
+  },
+  "https://www.directoriocubano.com/servicios/gaceta-oficial/2005/extraordinaria/30/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Resolución No. 86/98": true,
+      "cursos regulares de la Educación Superior": true
+    }
+  },
+  "https://www.directoriocubano.com/servicios/gaceta-oficial/2018/ordinaria/13/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "26 de abril de 2018": true,
+      "Quedan derogadas las resoluciones ministeriales No. 120": true,
+      "tres días de su publicación": true
     }
   },
   "https://www.eumed.net/libros-gratis/2013a/1295/trabajo-metodologico.html": {
