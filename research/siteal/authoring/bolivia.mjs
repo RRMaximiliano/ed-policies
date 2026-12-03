@@ -385,7 +385,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["all"],
-    summary: "Replaced university councils with departmental education councils and created inspector posts for schools.",
+    summary: "Expanded the 1872 freedom of teaching law and replaced university councils with government inspectors and departmental instruction councils that oversaw public schools.",
     yearUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
     yearExpect: ["Estatuto General de Enseñanza de 1874", "Consejos de Instrucción"],
     statusUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
