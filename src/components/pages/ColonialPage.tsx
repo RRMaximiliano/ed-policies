@@ -59,6 +59,9 @@ function filterCss(filters: Filter[]) {
   ].join('\n');
 }
 
+// "The Bahamas" sorts under B.
+const sortKey = (label: string) => label.replace(/^The /, '');
+
 const linkClass = 'text-accent underline-offset-4 hover:underline';
 
 export function ColonialPage({ lang }: { lang: Lang }) {
@@ -87,7 +90,7 @@ export function ColonialPage({ lang }: { lang: Lang }) {
       label: t.labels.country[country],
       count: rows.filter((row) => row.country === country).length,
     }))
-    .sort((a, b) => a.label.localeCompare(b.label, t.locale));
+    .sort((a, b) => sortKey(a.label).localeCompare(sortKey(b.label), t.locale));
 
   const centuries = new Map<number, ColonialRow[]>();
   for (const row of rows) {
@@ -96,7 +99,7 @@ export function ColonialPage({ lang }: { lang: Lang }) {
   }
 
   const independence = [...independenceFor(lang)].sort((a, b) =>
-    t.labels.country[a.country].localeCompare(t.labels.country[b.country], t.locale),
+    sortKey(t.labels.country[a.country]).localeCompare(sortKey(t.labels.country[b.country]), t.locale),
   );
 
   return (
@@ -232,7 +235,7 @@ function EntryHeading({ name, nameLocal, href }: { name: string; nameLocal?: str
   const title = <PolicyName name={name} />;
   return (
     <>
-      <h4 className="text-[1.375rem] leading-tight text-foreground">
+      <h4 className="font-display text-[1.375rem] leading-tight text-foreground">
         {href ? (
           <Link href={href} className="transition-colors duration-150 ease-out hover:text-accent">
             {title}
