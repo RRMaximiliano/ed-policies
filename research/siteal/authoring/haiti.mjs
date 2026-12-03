@@ -48,6 +48,8 @@ function label(url) {
   if (host === 'documents.charesso.org') return 'MENFP (curriculum framework)';
   if (host === 'docs.haitidocs.org' && url.endsWith('/bid-cpe-haiti-2011-evaluacion-2007-2011.pdf')) return 'Inter-American Development Bank (HaitiDocs copy)';
   if (host === 'opecfund.org') return 'OPEC Fund for International Development';
+  if (host === 'www.ius.education') return 'Institut Universitaire des Sciences';
+  if (host === 'www.apefe.org') return 'Association pour la promotion de l’éducation et de la formation à l’étranger';
   return 'République d’Haïti';
 }
 
@@ -70,7 +72,7 @@ export const G = [
     summary: "Regulated public instruction.",
     yearUrl: "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
     yearExpect: ["loi du 4 juillet 1820 sur l’instruction publique"],
-    note: "Haiti’s government report to UNESCO identifies the 1820 law but explicitly limits its analysis to laws after 1860. The checked histories did not identify the act that replaced the 1820 law.",
+    note: "The Library of Congress holds the contemporary text. Hannibal Price traces the 1820 school commissions into the public instruction law of 29 December 1848, a candidate successor. The accessible account compares institutional features without identifying a full replacement or repeal.",
   },
   {
     name: "Public Instruction Law (1860)", nameLocal: "Loi du 7 décembre 1860 sur l’instruction publique",
@@ -92,7 +94,7 @@ export const G = [
     summary: "Made primary schooling compulsory, required licenses for private schools and provided for normal schools for boys and girls.",
     yearUrl: "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
     yearExpect: ["loi du 18 octobre 1901","l’instruction primaire est obligatoire"],
-    note: "The government report to UNESCO discusses the 1901 law and 1960 compulsory attendance decree together. A later ministry circular quotes the 1901 law in its preamble, but that circular falls outside the current-evidence window and a full repeal or current operative application remains unverified.",
+    note: "The 1901 gazette identifies the law and its repeal of the 1860 law. The government’s UNESCO legal report and the available school administration guide did not establish a dated repeal or current operative application of the 1901 law.",
   },
   {
     name: "Reorganization of primary education (1919)", nameLocal: "Loi réorganisant l’enseignement primaire",
@@ -102,7 +104,7 @@ export const G = [
     summary: "Provided for primary schools for boys and girls in each commune and rural section.",
     yearUrl: "https://education.persee.fr/doc/revpe_2021-4111_1920_num_76_1_10354",
     yearExpect: ["30 août 1919","réorganisant l’enseignement primaire"],
-    note: "The contemporary journal distinguishes legislative adoption on 5 August from promulgation on 19 August 1919. The 1941 urban schooling law and 1978 merger are later reforms, but the checked sources did not establish replacement of the 1919 law across both urban and rural schooling.",
+    note: "The 1920 Revue pédagogique dates promulgation to 19 August 1919. St-Fort’s history distinguishes that reform from the later urban and rural changes under Dartigue but gives no system-wide repeal date.",
   },
   {
     name: "University of Haiti reorganization (1944)", nameLocal: "Décret-loi du 27 décembre 1944",
@@ -148,7 +150,7 @@ export const G = [
     summary: "Required parents and guardians to send children to school under penalty of sanction.",
     yearUrl: "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
     yearExpect: ["décret du 8 décembre 1960","sous peine de sanction"],
-    note: "Haiti’s government report to UNESCO discusses the 1960 decree alongside the earlier compulsory schooling law. It predates the current-evidence window. I found neither a recent operative citation for this decree nor a source that identifies its repeal.",
+    note: "The government’s UNESCO legal report identifies the 8 December 1960 decree. The 1982 education reform and recent administration materials did not identify it as repealed or currently operative.",
   },
   {
     name: "National Office for Literacy and Community Action (creation decree)", nameLocal: "Décret du 23 janvier 1969",
@@ -210,7 +212,7 @@ export const G = [
   },
   { name: 'Decree reorganizing vocational training', nameLocal: 'Décret réorganisant la formation professionnelle d’Haïti', yearStart: 1985,
     yearUrl: INFP, yearExpect: ['décret du 14 mars 1985', 'politique nationale de formation professionnelle'],
-    note: "INFP still cites Article 37 of the 1985 decree. The 2018 law assigns the institute regulatory authority, but neither the institute’s report nor the available descriptions establish how the later law treats the older decree.",
+    note: "Article 34 of the 2014 executive bill explicitly proposed repealing the 1985 decree. The INFP history dates the enacted successor to 2018 but gives no repeal clause. The enacted text is needed to verify whether Article 34 survived.",
   },
   { name: 'National School Meals Programme', nameLocal: 'Programme national de cantines scolaires', acronym: 'PNCS', yearStart: 1997, active: true,
     instrument: { type: 'program', reference: 'Programme national de cantines scolaires, established 25 July 1997' },
@@ -248,7 +250,7 @@ export const G = [
   },
   { name: 'National Action Strategy for Education for All', nameLocal: 'La stratégie nationale d’action pour l’éducation pour tous', yearStart: 2007,
     yearUrl: EFA_STRATEGY, yearExpect: ['La stratégie nationale d’action', 'septembre 2007'],
-    note: "The IDB country evaluation identifies the 2007 strategy and the later 2010-2015 Operational Plan. The World Bank education sector note treats the Operational Plan as part of the strategy, so the new plan alone cannot establish the date of replacement.",
+    note: "The signed strategy and UNESCO Planipolis establish the 2007 document. The World Bank treats the Operational Plan as part of the strategy, while the Decennial Plan and the GTEF retrospective do not date formal termination of the 2007 strategy.",
   },
   { name: 'Operational Plan to Rebuild Haiti’s Education System 2010-2015', nameLocal: 'Vers la refondation du système éducatif haïtien - Plan opérationnel 2010-2015', yearStart: 2011, yearEnd: 2015, active: false,
     instrument: { type: 'plan', reference: 'MENFP, Plan opérationnel 2010-2015' },
@@ -313,7 +315,7 @@ export const G = [
     note: 'The gazette records presidential promulgation on 6 September. The fund uses the Chamber voting date of 17 August to identify the same law.',
   },
   { name: 'Law regulating school fees', nameLocal: 'Loi portant régularisation des frais scolaires', yearStart: 2016,
-    yearUrl: "https://docs.haitidocs.org/cl-2017-loi-regularisation-frais-scolaires.pdf",    yearExpect: ["Loi portant regularisation des frais scolaires", "19 decembre 2016"],    note: "The gazette gives 19 December 2016 as promulgation. The 2026 school administration guide shows the law in its indexed text, but the public copy does not expose that passage through the URL checker. The August 2026 circular covers a different fee regime for public schools.",
+    yearUrl: "https://docs.haitidocs.org/cl-2017-loi-regularisation-frais-scolaires.pdf",    yearExpect: ["Loi portant regularisation des frais scolaires", "19 decembre 2016"],    note: "The January 2017 gazette gives promulgation on 19 December 2016. The ministry announced a 2026 school administration guide that reproduces operative private-school fee rules. The accessible guide mirror still did not expose those provisions to the URL checker, and government public-school fee circulars address a different regime.",
   },
   { name: 'Law reorganizing and modernizing technical and vocational training', nameLocal: 'Loi portant réorganisation et modernisation de la formation technique et professionnelle', yearStart: 2018, active: true,
     instrument: { type: 'law', reference: 'Loi de 2018 portant réorganisation et modernisation de la formation technique et professionnelle' },
@@ -351,8 +353,13 @@ export const G = [
     note: 'The governing council was appointed in late 2025 and installed in 2026, after the 2020 creating decree. The state university contests the sector reform.',
   },
   { name: 'Decree on compulsory undergraduate social service', nameLocal: 'Décret établissant un service social obligatoire pour les étudiants du premier cycle d’études universitaires', yearStart: 2020,
+    active: true, instrument: { type: 'decree', reference: 'Décret du 11 mars 2020, Le Moniteur du 30 juin 2020' },
+    types: ['governance'], pops: ['tertiary'],
+    summary: 'Requires students at covered public and private universities to complete at least 12 months of social service before collecting their first degree.',
     yearUrl: MONITEUR_2020, yearExpect: ['établissant un service social obligatoire', '11 mars 2020'],
-    note: "Le Moniteur supplies the decree. A recent PAHO report documents social-service preparation for health graduates, which predates the broader requirement. ANESRS and health ministry materials did not establish application of the 2020 decree to the covered universities.",
+    statusUrl: 'https://www.ius.education/recherche/rapport-ius-2023-2024',
+    statusExpect: ['La création et le fonctionnement de l’Institut Universitaire Supérieur', 'Un service social obligatoire pour les étudiants des universités bénéficiant du financement public', '2023-2024'],
+    note: "Le Moniteur supplies the decree. The IUS 2023-2024 institutional report identifies the decree as one of the legal instruments governing its operation. The summary describes the legal requirement.",
   },
   { name: 'Decennial Education and Training Plan 2020-2030', nameLocal: 'Plan décennal d’éducation et de formation 2020-2030', acronym: 'PDEF', yearStart: 2020, active: true,
     instrument: { type: 'plan', reference: 'MENFP, Plan décennal d’éducation et de formation 2020-2030' },
@@ -395,8 +402,14 @@ export const G = [
     statusUrl: GPE, statusExpect: ['Pacte de partenariat', 'assurer une réforme des programmes scolaires'],
   },
   { name: 'National policy for training teachers and education supervisors', nameLocal: 'Politique nationale de formation des enseignant(e)s et des personnels d’encadrement', yearStart: 2018,
+    active: true, instrument: { type: 'plan', reference: 'MENFP, Document d’orientations de la Politique nationale de formation des enseignant(e)s et des personnels d’encadrement' },
+    types: ['teacher-reform'], pops: ['teachers'],
+    summary: 'Sets national priorities for initial and continuing training of teachers and education supervisors.',
+    yearUrl: 'https://www.ibe.unesco.org/sites/default/files/medias/fichiers/2024/04/FINAL_Rapport%20d%27%C3%A9tat%202023.pdf',
+    yearExpect: ['UNESCO (2018, janvier). Document d’orientations', 'Politique nationale de formation des enseignant(e)s'],
     statusUrl: GPE_PACT, statusExpect: ['Politique Nationale de Formation des Enseignant(e)s et des Personnels d’Encadrement'],
-    note: "The policy text records a validation workshop on 10-11 January 2018 and says comments were incorporated later. The 2024 partnership compact mentions the policy, but the adoption date remains unverified.",
+    urls: ['https://www.apefe.org/wp-content/uploads/2025/04/HTOS1-PACERD-Evaluation-finale.pdf'],
+    note: "UNESCO, a co-publisher of the ministry policy, dates the document January 2018 in its bibliography. A project evaluation identifies the 2018 policy as its governing framework, and the 2024 partnership compact identifies the policy.",
   },
 
   // Historical and national policy additions from the all-period review.
@@ -454,7 +467,7 @@ export const G = [
     summary: "Authorizes Haitian Creole as a language of instruction and provides for its progressive teaching from preparatory school through university.",
     yearUrl: "https://www.axl-cefan.cstip.ulaval.ca/amsudant/haiti-loi-1979.htm",
     yearExpect: ["18 septembre 1979", "Loi autorisant"],
-    note: "The original gazette scan and Laval transcription establish the law. UNESCO identifies its legal role, but the new school administration guide’s public mirror does not expose checkable text, and the 2024 curriculum framework cites the 1982 decree instead.",
+    note: "The 2026 school administration guide reproduces the operative 1979 provisions. The ministry homepage announces that guide, but the accessible Scribd copy still hides the provision from the URL checker. The searchable 2024 curriculum framework cites the separate 1982 decree.",
   },
   {
     name: "Third Education Project",

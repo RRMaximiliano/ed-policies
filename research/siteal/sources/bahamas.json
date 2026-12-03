@@ -40,6 +40,15 @@
       "Bahamas General Certificate of Secondary Education": true
     }
   },
+  "https://digital.library.unt.edu/ark%3A/67531/metadc28409/m2/1/high_res_d/dissertation.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "no specific action was taken towards implementation": true,
+      "master plan for post-secondary education": true
+    }
+  },
   "https://digitallibrary.un.org/nanna/record/839450/files/A_2134_Add.10-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0": {
     "status": 200,
     "contentType": "application/pdf",
@@ -140,6 +149,14 @@
       "Universal Pre-Primary Education Initiative": true,
       "Parents have access to the preschool vouchers": true,
       "21/04/2026": true
+    }
+  },
+  "https://gem-report-education-profiles.unesco.org/node/1139.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2009-19 10-Year Education Plan": true
     }
   },
   "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2023/2023-0023/2023-0023.pdf": {
@@ -445,9 +462,12 @@
   },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/bahamas_aug_2009_20_year_education_plan.pdf": {
     "status": 200,
-    "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
-    "checks": {}
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "10 YEAR EDUCATION PLAN": false,
+      "UPDATED AUGUST 11th, 2009": false
+    }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P006065": {
     "status": 200,
@@ -652,6 +672,24 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-01",
     "checks": {}
+  },
+  "https://www.uil.unesco.org/en/articles/bahamas-10-year-education-plan": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "10 year Education Plan": true,
+      "issued in 2009": true
+    }
+  },
+  "https://www.uil.unesco.org/sites/default/files/medias/fichiers/2023/05/bahamas-bahamas-ministry-of-education-10-year-education-plan.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "10 YEAR EDUCATION PLAN": true,
+      "UPDATED AUGUST 11th, 2009": true
+    }
   },
   "https://www.unesco.org/education/edurights/media/docs/bab686ec3b9344f9e8d5053afb2d3b373d809bfb.pdf": {
     "status": 200,
