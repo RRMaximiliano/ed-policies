@@ -107,6 +107,12 @@ export const esPages: PagesDictionary = {
     whoTitle: 'Para quién es',
     whoBody:
       'Para investigadores de política educativa y economía del desarrollo. Para evaluadores que diseñan estudios de impacto y buscan vacíos de evidencia. Para responsables de políticas que quieren saber qué se ha probado en la región y qué encontraron los estudios de evaluación.',
+    affiliationTitle: 'Afiliación',
+    affiliation: {
+      before: 'Este proyecto está afiliado al ',
+      link: 'Education Lab for Latin America (ELLA)',
+      after: ' de la Escuela de Posgrado en Educación de Harvard.',
+    },
     ratingsTitle: 'Calificaciones de evidencia',
     ratingsBody:
       'Cada política documentada recibe una de cinco calificaciones, según qué tan rigurosos y consistentes son sus estudios de evaluación. Una política listada tiene su instrumento, año, resumen y fuentes. Aparece como Sin revisar hasta que alguien busca sus estudios de evaluación, y como No se encontró evaluación si la búsqueda no encuentra ninguno.',

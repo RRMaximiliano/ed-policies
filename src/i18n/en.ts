@@ -89,6 +89,11 @@ export const en = {
       { label: 'World Bank Documents', href: 'https://documents.worldbank.org/' },
       { label: 'VoxDev Research', href: 'https://voxdev.org/topic/education' },
     ],
+    affiliation: {
+      before: 'Affiliated with the ',
+      link: 'Education Lab for Latin America (ELLA)',
+      after: ' at the Harvard Graduate School of Education.',
+    },
     license: 'Data CC BY 4.0, code MIT',
     dataLink: 'Data: policies.json on GitHub',
     /** How the text in this language was made. Null where nothing was translated. */

@@ -82,6 +82,11 @@ export const es: Dictionary = {
       { label: 'Documentos del Banco Mundial', href: 'https://documents.worldbank.org/' },
       { label: 'Investigación de VoxDev', href: 'https://voxdev.org/topic/education' },
     ],
+    affiliation: {
+      before: 'Afiliado al ',
+      link: 'Education Lab for Latin America (ELLA)',
+      after: ' de la Escuela de Posgrado en Educación de Harvard.',
+    },
     license: 'Datos CC BY 4.0, código MIT',
     dataLink: 'Datos: policies.json en GitHub',
     translation: {
