@@ -1,0 +1,409 @@
+{
+  "base": "6272a74d",
+  "model": "claude-opus-5-5 (group r7-2)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 7 group 2: FOUND results from research/evaluations/r7-2.json (13). 4 upgraded, 9 declined.",
+  "results": [
+    {
+      "id": "haiti-decret-du-30-mars-1982-1982",
+      "upgrade": true,
+      "entry": {
+        "id": "haiti-decret-du-30-mars-1982-1982",
+        "entryType": "documented",
+        "name": "Bernard education reform decree",
+        "nameLocal": "Décret du 30 mars 1982",
+        "country": "haiti",
+        "instrument": {
+          "type": "decree",
+          "reference": "Décret du 30 mars 1982 organisant le système éducatif haïtien"
+        },
+        "yearStart": 1982,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "governance",
+          "curriculum",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Organizes basic education into three cycles and establishes Haitian Creole as a language of instruction and a subject in basic education.",
+        "sources": [
+          {
+            "url": "https://mit-ayiti.net/wp-content/uploads/2023/06/Decret-Organisant-le-Systeme-Educatif-Haitien-DEN-1982.pdf",
+            "label": "MIT-Ayiti (official document copy)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://documents.charesso.org/documents/redop0006-2024-menfp-cadre-orientation-curriculaire-2024-2054.pdf",
+            "label": "MENFP (curriculum framework)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/haiti-round7.json"
+        },
+        "summaryLong": "The decree of 30 March 1982 organized Haiti's education system around a ten-year fundamental school (école fondamentale) that replaced primary school and the first years of the lycées and collèges, in three cycles of four, three and three years, with options in the third cycle leading to general, technical or vocational training. It made Haitian Creole, recognized for schools by a 1979 law, a language of instruction and a subject throughout fundamental school, with French taught as a subject throughout and used for instruction from the sixth year. It applied to public and private schools alike and created a reform supervision committee, a curriculum committee, the National Pedagogical Institute (IPN) and regional education directorates.\n\nThe reform was applied one grade a year: by 1985/86 it had reached the sixth grade, when the ministry limited it to the first six grades. In June 1987 the minister announced a six-year basic cycle in place of the four and three year cycles, compulsory teaching of both Creole and French from the first year, and standardized examinations at the end of the first and second cycles.",
+        "objectives": [
+          "Organize the education system to offer equal chances to all and reflect Haitian culture",
+          "Give all children the same ten-year general education, leading to secondary school or to work",
+          "Teach in Creole from the start of school while teaching French, which becomes a language of instruction from the sixth year",
+          "Decentralize the management of the education ministry through regional directorates"
+        ],
+        "mechanisms": "The fundamental school runs ten years in three cycles (four, three and three years) and ends with the Diplôme d'Études Fondamentales, which gives access to new three-year lycées and collèges. Creole is the language of instruction and a subject throughout; French is a subject throughout, reinforced in the fifth year and a language of instruction from the sixth, and from the sixth year neither language may take less than 25 percent of weekly hours. The IPN and a curriculum committee write and supervise the new curricula, a supervision committee coordinates the reform, regional directorates manage schools, each school has a council of its teachers, and a central office runs examinations. According to the 1987 evaluation, reform classes also promoted pupils automatically from the first to the second year and from the third to the fourth, and kept pupils with the same teacher for two years.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only comparison of reform and traditional classes is the Ministry of Education's 1987 test of about 9,000 fourth and sixth graders, analyzed by an evaluation mission for the World Bank (Locher, Malan and Pierre-Jacques 1987). The evaluators conclude that within the sample, reform pupils scored below traditional pupils whatever the school type, subject or grade; in fourth grade mathematics they averaged 47.3 out of 100 against 55.7, while in sixth grade the averages were close (49.2 against 50.3). They also report that differences between departments and between urban, rural, church and lay schools were often larger than the gap between the two systems, that the sample was not representative, and that weaker pupils being channelled into reform classes, or the older age of traditional pupils, could explain the gap. Earlier ministry tests of reform classes alone (1982 to 1985) found that most pupils read Creole by the fourth grade but wrote it poorly and had not mastered French. The evidence is one uncontrolled comparison from the first years of the reform, so it is rated low.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics score, grade 4 (out of 100)",
+            "effect": "47.3 in reform classes against 55.7 in traditional classes",
+            "source": "Locher, Malan and Pierre-Jacques 1987"
+          },
+          {
+            "metric": "Mathematics score, grade 6 (out of 100)",
+            "effect": "49.2 in reform classes against 50.3 in traditional classes",
+            "source": "Locher, Malan and Pierre-Jacques 1987"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Uli Locher, Thierry Malan and Charles Pierre-Jacques",
+            "year": 1987,
+            "title": "Évaluation de la réforme éducative en Haïti: rapport final de la mission d'évaluation",
+            "methodology": "descriptive",
+            "journal": "World Bank Group Archives, folder G42609",
+            "url": "https://thedocs.worldbank.org/en/doc/336761615387223848-0240021987/original/WorldBankGroupArchivesFolderG42609.pdf",
+            "keyFinding": "In the Ministry of Education's 1987 tests of about 9,000 fourth and sixth graders, pupils in reform classes scored below pupils in traditional classes; in fourth grade mathematics they averaged 47.3 out of 100 (2,329 pupils) against 55.7 (4,406 pupils), and in sixth grade 49.2 against 50.3. The authors say the sample was not representative and that they cannot tell whether the gap comes from the reform, from weaker pupils being channelled into reform classes, or from the older age and repetition of pupils in traditional classes."
+          }
+        ]
+      },
+      "applied": [
+        "Read the 1987 evaluation in the World Bank archive scan: section 2.2 (the four studies of reform classes and their samples), section 2.2.3 (synthesis of the 1987 tests) and annex tables 2A and 2B (mathematics by department and reform status).",
+        "Read the decree itself (MIT-Ayiti copy): articles 1, 7, 8, 11, 16, 21 to 32 for the objectives, the ten-year fundamental school, the three cycles and the use of Creole and French.",
+        "Kept one study, marked descriptive: a direct test comparison of reform and traditional classes, which the authors say is unrepresentative and cannot separate the reform from selection or age.",
+        "The 1985/86 drop in repetition the report links to the reform was left out: it follows from the reform's automatic promotion rule and has no comparison.",
+        "Rated low: one descriptive comparison.",
+        "Kept summaryShort, isActive and the absence of yearEnd as listed."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "jamaica-grade-six-achievement-test-1999",
+      "upgrade": true,
+      "entry": {
+        "id": "jamaica-grade-six-achievement-test-1999",
+        "entryType": "documented",
+        "name": "Grade Six Achievement Test",
+        "nameLocal": "Grade Six Achievement Test",
+        "country": "jamaica",
+        "instrument": {
+          "type": "program",
+          "reference": "Grade Six Achievement Test (GSAT)"
+        },
+        "yearStart": 1999,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "assessment",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Used pupils’ grade six test results to allocate secondary school places until the Primary Exit Profile replaced it.",
+        "sources": [
+          {
+            "url": "https://jis.gov.jm/gsat-not-a-good-placement-mechanism-holness/",
+            "label": "Jamaica Information Service",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://jis.gov.jm/features/achievements-for-2018-government-increased-investment-in-education/",
+            "label": "Jamaica Information Service",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/jamaica-round7.json"
+        },
+        "summaryLong": "The Grade Six Achievement Test (GSAT) replaced the Common Entrance Examination in 1999 as the examination Jamaican pupils sat at the end of primary school, and the Ministry of Education used its results to place them in public secondary schools until the Primary Exit Profile replaced it in 2019. Pupils sat five subjects (mathematics, science, language arts, social studies and communication tasks) and, before the test, handed in a ranked list of the secondary schools they wanted. Pupils with the highest scores were placed in the schools seen as the strongest. In 2009 the education minister said the test reinforced a two-tier school system and should not be kept in the long run, and from that year pupils had to master the Grade Four Literacy Test before sitting it.",
+        "objectives": [
+          "Assess pupils at the end of primary school in five subjects",
+          "Allocate places in public secondary schools using one national test and families' ranked school choices"
+        ],
+        "mechanisms": "As described for the 2003 to 2015 cohorts, families listed up to three secondary schools in order of preference (up to five from 2005) before the test. The ministry ranked pupils by overall score, separately for girls and boys, with no other criteria such as siblings or distance, and each school's places for girls and boys were fixed in advance. Going down the ranking, each pupil was placed in the highest school on their list that still had a place, so each school ended up with an admission score below which applicants were not taken; because the best scorers fill their first choices first, a school ranked higher was in practice a more selective one. About 468 public secondary schools took pupils, all teaching the same national curriculum that ends with the CSEC examinations in fifth form.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One regression discontinuity study compares pupils who scored just above and just below the placement cutoff for a school ranked higher on their list, among applicants to the PATH cash transfer program in the 2003 to 2015 cohorts, linked to CSEC and CAPE records up to 2020 (Beuermann, Ramos Bonilla and Stampini 2021). For pupils whose households did not receive PATH, attending the preferred school raised the chance of passing five CSEC subjects including English and mathematics by 8.2 percentage points for boys and 8.9 for girls and the chance of a CAPE associate degree by 5.4 and 9.0 points, while girls were 3.5 points less likely to sit any CSEC subject; for boys receiving PATH the CSEC gain was 3.1 points smaller. The study covers low-income PATH applicants only, and it estimates the effect of the school a pupil is placed in for pupils near a cutoff, not the effect of placing pupils by examination compared with another way of assigning them, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "Passing five CSEC subjects including English and mathematics",
+            "effect": "+8.2 percentage points for boys and +8.9 for girls not receiving PATH; 3.1 points smaller for boys receiving PATH",
+            "source": "Beuermann, Ramos Bonilla and Stampini 2021"
+          },
+          {
+            "metric": "CAPE associate degree",
+            "effect": "+5.4 percentage points for boys and +9.0 for girls not receiving PATH",
+            "source": "Beuermann, Ramos Bonilla and Stampini 2021"
+          },
+          {
+            "metric": "Sat at least one CSEC subject",
+            "effect": "-3.5 percentage points for girls; no significant effect for boys",
+            "source": "Beuermann, Ramos Bonilla and Stampini 2021"
+          },
+          {
+            "metric": "Peers' GSAT scores",
+            "effect": "+0.54 standard deviations for boys and +0.41 for girls",
+            "source": "Beuermann, Ramos Bonilla and Stampini 2021"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Diether W. Beuermann, Andrea Ramos Bonilla and Marco Stampini",
+            "year": 2021,
+            "title": "Interactions between Conditional Cash Transfers and Preferred Secondary Schools in Jamaica",
+            "methodology": "regression-discontinuity",
+            "journal": "IDB Working Paper Series, No. IDB-WP-1303",
+            "doi": "10.18235/0003862",
+            "url": "https://hdl.handle.net/10419/290005",
+            "keyFinding": "Among applicants to the PATH cash transfer program in the 2003 to 2015 GSAT cohorts, scoring just above the placement cutoff for a school ranked higher on the family's list gave pupils peers who scored 0.54 (boys) and 0.41 (girls) standard deviations higher; for pupils whose households did not receive PATH it raised the chance of passing five CSEC subjects including English and mathematics by 8.2 percentage points for boys and 8.9 for girls and the chance of a CAPE associate degree by 5.4 and 9.0 points, and cut girls' chance of sitting any CSEC subject by 3.5 points; for boys receiving PATH the CSEC gain was 3.1 points smaller."
+          }
+        ]
+      },
+      "applied": [
+        "Read the full working paper (EconStor copy of IDB-WP-1303, hdl 10419/290005; the IDB site returned a bot challenge): section 2.2 on the placement mechanism, section 3 on the data, section 5 and Table 2.",
+        "Treated the study as an evaluation of this entry on the precedent of barbados-barbados-secondary-schools-entrance-examination-1959, upgraded with Beuermann and Jackson's cutoff studies and rated emerging; the impactSummary states the same limit (effect of the school placed in, not of the examination).",
+        "Numbers from Table 2, panel A (attended preferred school, and its interaction with PATH) and section 5.1 (peer scores).",
+        "Checked NBER w25342 (Beuermann, Jackson, Navarro-Sola and Pardo), which the search did not propose: it uses Trinidad and Tobago data, not Jamaica's GSAT, so it is not cited.",
+        "Mechanisms and objectives from the working paper and the Jamaica Information Service source already on the entry.",
+        "Rated emerging: one regression discontinuity study on a subpopulation."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "jamaica-national-youth-service-1973",
+      "upgrade": true,
+      "entry": {
+        "id": "jamaica-national-youth-service-1973",
+        "entryType": "documented",
+        "name": "National Youth Service",
+        "nameLocal": "National Youth Service",
+        "country": "jamaica",
+        "instrument": {
+          "type": "program",
+          "reference": "National Youth Service"
+        },
+        "yearStart": 1973,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tvet",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Provided practical training and work experience to young people, with a break in service before relaunch in 1995.",
+        "sources": [
+          {
+            "url": "https://jis.gov.jm/national-youth-service-transforming-lives/",
+            "label": "Jamaica Information Service",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.heart-nsta.org/wp-content/uploads/2023/09/HEART-AR-2017-2018-compressed.pdf",
+            "label": "HEART/NSTA Trust",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/jamaica-round7.json"
+        },
+        "summaryLong": "Jamaica set up the National Youth Service (NYS) in 1973 to give young people training and service experience. It paused from 1983 to 1995 to rebuild its capacity, returned a year after the 1994 National Youth Policy, became a statutory body in 1999 and moved under the Ministry of Education and Youth in 2001. Its main program, the Corps, served school leavers aged 17 to 24 who were neither in school nor working: a four-week orientation in career training and resocialization at a residential camp, followed by a six-month job placement with a stipend. In 2010 an island-wide non-residential version started, run from regional offices in all 14 parishes with skills training from the HEART Trust/NTA. The NYS also ran a summer employment program for secondary students and the JAMVAT volunteer program for students who qualified for tertiary study but could not pay for it.",
+        "objectives": [
+          "Give young people aged 17 to 24 who are out of school and work career training, workplace skills and work experience",
+          "Resocialize young people to core values and encourage national service"
+        ],
+        "mechanisms": "Corps participants first attended a four-week orientation, at a residential camp or, in the non-residential version from 2010, a day camp five days a week, covering work and life skills, behavior, leadership and personal development. They then spent six months in a job placement in a public or private organization, chosen by the NYS according to the organization's needs, the participant's skills and preferences and the distance from home, and received a stipend toward transport and lunch. The NYS ran the program under the Ministry of Education with government funding, contributions from private institutions and support from the Inter-American Development Bank.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two studies by the same research team evaluate the Corps program after the 1995 relaunch. A randomized trial of the residential Corps with 785 applicants found significant gains in workplace skills and career self-efficacy and smaller gains in developmental assets six months after the program (Hull et al. 2018). A study of the non-residential Corps, commissioned by the Ministry of Education, that matched 598 participants and comparison youths on observed characteristics found medium to large gains in workplace skills and self-efficacy by the end of the program, many of which shrank over more than a year of follow-up (Hull et al. 2020); its authors caution that baseline equivalence on the outcomes could not be checked. Both studies measure skills, self-efficacy and developmental assets rather than employment or earnings, neither covers the NYS before its 1983 pause, and only the abstract of the trial and summary sections of the second study could be read, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "Workplace skills and career self-efficacy, residential Corps",
+            "effect": "Significant improvement six months after the program",
+            "source": "Hull et al. 2018"
+          },
+          {
+            "metric": "Developmental assets, residential Corps",
+            "effect": "Smaller improvement six months after the program",
+            "source": "Hull et al. 2018"
+          },
+          {
+            "metric": "Workplace skills and self-efficacy, non-residential Corps",
+            "effect": "Medium to large gains at the end of the program; many gains shrank over more than a year of follow-up",
+            "source": "Hull et al. 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Darrell M. Hull, Terrill F. Saxon, Marcus A. Fagan, Lincoln O. Williams and Aimee E. Verdisco",
+            "year": 2018,
+            "title": "Positive youth development: An experimental trial with unattached adolescents",
+            "methodology": "rct",
+            "journal": "Journal of Adolescence",
+            "doi": "10.1016/j.adolescence.2018.06.006",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29933197",
+            "keyFinding": "In a randomized trial with 785 Jamaican youths (mean age 18.3, 59.3 percent female), the residential National Youth Service Corps program with a six-month job internship had significant effects on workplace skills and career self-efficacy and smaller effects on developmental assets six months after the program."
+          },
+          {
+            "authors": "Darrell M. Hull, Marvin G. Powell, Marcus A. Fagan, Cynthia M. Hobbs and Lincoln O. Williams",
+            "year": 2020,
+            "title": "Positive youth development: A longitudinal quasi-experiment in Jamaica",
+            "methodology": "propensity-score",
+            "journal": "Journal of Applied Developmental Psychology",
+            "doi": "10.1016/j.appdev.2020.101118",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0193397319301054",
+            "keyFinding": "Comparing 598 participants in the non-residential National Youth Service Corps program and propensity-score matched youths (mean age 19.0, 66.1 percent female), participants showed medium to large gains in workplace skills and self-efficacy by the end of the program, many of which shrank over more than a year of follow-up; the authors caution that baseline equivalence on the outcomes could not be checked."
+          }
+        ]
+      },
+      "applied": [
+        "Hull et al. 2018: read the abstract (PubMed and the Wiley page); the full text is behind a paywall. That it evaluates the NYS Corps (residential model) is stated in Hull et al. 2020's introduction.",
+        "Hull et al. 2020: read the abstract, introduction, program description, discussion and limitations sections shown on the ScienceDirect page (DOI 10.1016/j.appdev.2020.101118); the results tables were behind the paywall.",
+        "Methodology of the 2020 study mapped from propensity score matching to propensity-score.",
+        "Rated emerging rather than the search's moderate: the trial could be read only as an abstract (no effect sizes, attrition or randomization details), outcomes are skill and attitude scales rather than employment, and the matched study shows gains fading.",
+        "summaryLong and mechanisms from the Jamaica Information Service source on the entry (2006) and the 2020 paper's program description.",
+        "Kept yearEnd 2017 and summaryShort as listed."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "trinidad-and-tobago-youth-training-and-employment-1988",
+      "upgrade": true,
+      "entry": {
+        "id": "trinidad-and-tobago-youth-training-and-employment-1988",
+        "entryType": "documented",
+        "name": "Youth Training and Employment Partnership Programme",
+        "nameLocal": "Youth Training and Employment Partnership Programme",
+        "acronym": "YTEPP",
+        "country": "trinidad-and-tobago",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1988,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet",
+          "access"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Provides vocational and employment training through a public training organization.",
+        "sources": [
+          {
+            "url": "https://www.moe.gov.tt/youth-training-and-employment-partnership-programme-ytepp/",
+            "label": "Ministry of Education",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/trinidad-and-tobago-round7.json"
+        },
+        "summaryLong": "The Youth Training and Employment Partnership Programme (YTEPP) began in 1988, when the government saw youth unemployment as a crisis: many unemployed young people had left school early without functional literacy, numeracy or preparation for work. It offered vocational training to unemployed young people over cycles of nine months, later six. From 1991 a World Bank loan (3328-TR) supported the program through a new public company, YTEPP Ltd., adding basic skills training, work experience with employers and small business training; over the six years of the loan it graduated about 57,000 young people, 60 percent of them women and girls. After the loan closed in 1998 its budget was cut and the program shrank; it continues as a public provider of vocational and employment training under the Ministry of Education.",
+        "objectives": [
+          "Improve the quality and relevance of education and vocational training for unemployed young people",
+          "Give young people work experience in private enterprises or public agencies to ease their entry into the labor market",
+          "Promote self-employment through small business training and access to credit"
+        ],
+        "mechanisms": "Training was open to unemployed young people who applied; under the loan the program accepted all applicants because demand was lower than planned. Participants took the Career Enhancement course in literacy, numeracy and preparation for work, later required for all and offered in a special version for those with the weakest skills, and training for a specific occupation or craft or for small business management. Post-training assistance placed graduates in work experience with private enterprises or public agencies, and the self-employment component linked graduates to credit institutions. YTEPP Ltd. ran the program through partnership agreements with employers and commissioned tracer studies of its graduates.",
+        "evidenceQuality": "low",
+        "impactSummary": "The one study with a comparison group is YTEPP's Second Tracer Study of Cycle IV graduates (1991-92), as reported in the World Bank's 2000 performance audit (Operations Evaluation Department 2000). It compared 1,257 graduates aged 15 to 25 with 701 young people drawn from the general population and corrected statistically for selection; it found that the program raised earnings by about 6.2 percent, with gains at the 65th percentile of earnings but not at higher levels, and that about 12.4 percent more graduates were working than would have been without it. Unadjusted, graduates' employment rose from 18 to 43 percent a year after the program, reaching the comparison group's rate, which had started at 31 percent; a 1996 revisit found 71.4 percent of graduates and 62.9 percent of the comparison group employed. The audit notes that the comparison youths had not applied and probably differ from applicants, the study covers one early cohort, and the tracer report itself could not be read, so the evidence is rated low.",
+        "keyOutcomes": [
+          {
+            "metric": "Earnings of graduates",
+            "effect": "About +6.2 percent; significant at the 65th percentile of earnings, no difference at higher percentiles",
+            "source": "Operations Evaluation Department 2000"
+          },
+          {
+            "metric": "Employment one year after graduation, corrected for selection",
+            "effect": "About 12.4 percent more graduates working than without the program",
+            "source": "Operations Evaluation Department 2000"
+          },
+          {
+            "metric": "Employment rate one year after graduation, unadjusted",
+            "effect": "18 to 43 percent for graduates, against 31 to 43 percent for the comparison group",
+            "source": "Operations Evaluation Department 2000"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Operations Evaluation Department, World Bank",
+            "year": 2000,
+            "title": "Performance Audit Report: Trinidad and Tobago Youth Training and Employment Partnership Project (Loan 3328-TR)",
+            "methodology": "quasi-experimental",
+            "journal": "World Bank Report No. 20571",
+            "url": "https://documents1.worldbank.org/curated/en/752181511188908441/pdf/multi-page.pdf",
+            "keyFinding": "Reporting YTEPP's Second Tracer Study of Cycle IV (1991-92), which compared 1,257 graduates aged 15 to 25 with 701 young people from the general population using a statistical correction for selection, the audit says the program raised graduates' earnings by about 6.2 percent, with significant gains at the 65th percentile of earnings and none at higher levels, and that about 12.4 percent more graduates were working than would have been without it; unadjusted, graduates' employment rose from 18 to 43 percent, the same final rate as the comparison group, which started at 31 percent."
+          }
+        ]
+      },
+      "applied": [
+        "Read the 2000 performance audit (Report 20571): summary, chapter 1, chapter 3 (Box 9 and Table 1) and Annex C on the tracer studies' methods.",
+        "Kept the audit as the record of the Second Tracer Study (a treatment and comparison design with a probit selection correction); the tracer report itself is not online.",
+        "Dropped the 1998 ICR borrower annex figures (employment from 13.6 to 46.1 percent against 27.9 to 42.3 percent): they cover the pre-loan Cycle II pilot tracer and are uncorrected, and the audit says the uncorrected comparisons exaggerated the program's impact.",
+        "Rated low rather than the search's emerging: one nonrandom comparison against general-population youths who did not apply, which the audit says probably differ from applicants, with corrected employment results that rest on the model and equal unadjusted employment rates.",
+        "Kept summaryShort, isActive and the instrument as listed."
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "dominica-universal-secondary-education-2005",
+      "why": "The 2026 GEM country case study reports that average lower secondary repetition fell from 10 to 6 percent for girls and from 17 to 12 percent for boys between 2003-2009 and 2010-2015, a national trend with no comparison that the page does not attribute to the 2005 policy; no effect estimate."
+    },
+    {
+      "id": "dominican-republic-programa-de-alfabetizacion-y-educacion-1993",
+      "why": "The 2001 Spanish cooperation evaluation reports that 63.7 percent of Dominican Level I participants were certified, a program output from administrative records with no measure of learning or comparison; no effect estimate."
+    },
+    {
+      "id": "dominican-republic-proyecto-de-educacion-inicial-2002",
+      "why": "IEG's 2013 assessment summarizes a project evaluation finding that children who attended public pre-primary scored higher on the Early Years Evaluation than those who did not, with no numbers and, IEG says, no control for selection, and repetition rates of attendees compared with the whole grade; neither separates the project from pre-primary attendance in general, and IEG notes the planned impact evaluation was not done; no effect estimate."
+    },
+    {
+      "id": "guyana-secondary-school-reform-project-1996",
+      "why": "The 2005 completion report compares CXC pass rates in two General Secondary pilot schools, which already outperformed the national average, with the national average, says pass rates rose at roughly the same rate in both, and notes no cohort had the full new curriculum before 2006; no effect estimate."
+    },
+    {
+      "id": "jamaica-national-education-inspectorate-2008",
+      "why": "The Chief Inspector's 2017 report compares CSEC pass rates of different cohorts in 41 re-inspected secondary schools in 2012 and 2017, with no uninspected comparison schools and no account of national trends; a before-and-after trend, not an effect estimate."
+    },
+    {
+      "id": "jamaica-reform-of-secondary-education-project-1993",
+      "why": "The 2001 completion report gives only a one-sentence summary of a UCLES value-added analysis (Bramley 2000) finding no significant link between ROSE teacher training and Grade 9 scores, with no estimates, and says ROSE reached virtually every school so no comparison schools were left; Bramley 2000 could not be found or opened."
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-universal-secondary-2002",
+      "why": "Marks 2009 reports Form I entrants rising from 1,802 in 2002 to 3,167 in 2005 during the phase-in, an enrollment count over time with no comparison or link to later outcomes; no effect estimate."
+    },
+    {
+      "id": "trinidad-and-tobago-basic-education-project-1995",
+      "why": "The High/Scope executive summary reports observation shares from a 1994-95 survey of public and private centers and a 2003-04 sample of 60 public centers (different samples), and says centers with Harmonized Curriculum trained teachers showed significantly more nurturing behavior without giving the size; the full September 2004 report with the comparisons of centers with and without the project could not be found, and the completion report says primary achievement could not be compared across the change from the Common Entrance Examination to the SEA."
+    },
+    {
+      "id": "trinidad-and-tobago-the-university-of-trinidad-and-tobago-2004",
+      "why": "The 2015 graduate tracer study reports 453 graduates' own ratings of their programme's impact on their skills, with no comparison group or prior measure; perceptions, not an effect estimate."
+    }
+  ]
+}
