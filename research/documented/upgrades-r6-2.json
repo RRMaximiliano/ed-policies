@@ -1,0 +1,211 @@
+{
+  "base": "3431893f",
+  "model": "claude-opus-5-5 (group r6-2)",
+  "checkedAt": "2026-12-02",
+  "note": "Round 6 group 2: FOUND results from research/evaluations/r6-2.json (28). One upgrade, twenty-seven declined.",
+  "results": [
+    {
+      "id": "chile-ley-3654-1920",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-ley-3654-1920",
+        "entryType": "documented",
+        "name": "Compulsory Primary Education Law of 1920",
+        "nameLocal": "Ley 3654",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 3654; texto definitivo fijado por el Decreto 5291 de 1929"
+        },
+        "yearStart": 1920,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Made primary education compulsory, and free when given by the state or municipalities, with at least four years of schooling before age 13; its 1929 consolidated text (Decreto 5291) set attendance from ages 7 to 15.",
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=24146",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/chile-round6b.json"
+        },
+        "summaryLong": "Law 3654, promulgated on 26 August 1920, made primary education compulsory in Chile and free when given by the state or the municipalities. Parents and guardians had to make their children attend a public, municipal or private primary school for at least four years before age 13; children who reached 13 without passing the first two grades had to keep attending until they passed or turned 15, and the duty could be met at home if the child passed an annual examination. The law also reorganized the primary school service under a Council of Primary Education and a director general, set three grades of general education of two years each plus a vocational fourth grade, provided supplementary and complementary schools for adults, and required each municipality to keep one elementary school for boys and one for girls per thousand inhabitants. Decree 5291 of 1929 fixed the law's definitive text and set the attendance obligation from ages 7 to 15.",
+        "objectives": [
+          "Make primary education compulsory for children of both sexes, and free in state and municipal schools",
+          "Ensure every child completes at least four years of primary school, or the first two grades, before leaving school",
+          "Place primary and normal education under a single national council and director general with school inspectors"
+        ],
+        "mechanisms": "A Board of Education in each commune took a yearly school census, enrolled the children the law covered and could ask the mayor to sanction parents who did not enroll them or keep them attending: a warning, then a fine of 2 to 20 pesos or 1 to 10 days in prison, doubled for a repeat offense. Poverty was not an excuse; only the lack of a school or a free place within 2 kilometres (4 with free transport) or a physical or moral impediment exempted a child. Factories and workshops could not employ children under 16 who had not met the school obligation, and school directors had to report enrollment and unexcused absences to the board each month. The Council of Primary Education created, moved and closed schools, set study plans and textbooks, and appointed teachers through the director general and provincial inspectors; municipalities that did not keep the schools the law required had to hand 15 percent of their revenue to the state for primary education.",
+        "evidenceQuality": "low",
+        "impactSummary": "One study compares schooling indicators across Chilean departments in the 1920 and 1930 censuses and attributes the change to the law (Rengifo, Ruz and Mascareño 2018). Average enrollment per 100 school-age children rose from 25.1 to 46.1 and the average literacy rate of school-age children from 45 to 71 percent, and attendance among enrolled children rose from 61.4 to 70.5 percent after it had stayed near 62 percent from 1895 to 1920; all four changes were statistically significant. The comparison is a before-and-after with no group of children the law did not cover, the department boundaries changed (83 departments in 1920, 65 in 1930), and the decade also brought the 1927 creation of the Ministry of Education and the 1929 consolidated text, so the change cannot be attributed to the law alone.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment per 100 school-age children, department average",
+            "effect": "25.1 in 1920 to 46.1 in 1930",
+            "source": "Rengifo, Ruz and Mascareño 2018"
+          },
+          {
+            "metric": "Attendance among children enrolled in public primary schools",
+            "effect": "61.4 percent in 1920 to 70.5 percent in 1930, after 62.8 percent in 1895",
+            "source": "Rengifo, Ruz and Mascareño 2018"
+          },
+          {
+            "metric": "Literacy rate of school-age children, department average",
+            "effect": "45.2 percent in 1920 to 70.8 percent in 1930",
+            "source": "Rengifo, Ruz and Mascareño 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Francisca Rengifo, Gonzalo A. Ruz and Aldo Mascareño",
+            "year": 2018,
+            "title": "Managing the 1920s' Chilean educational crisis: A historical view combined with machine learning",
+            "methodology": "descriptive",
+            "journal": "PLOS One",
+            "doi": "10.1371/journal.pone.0197429",
+            "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0197429",
+            "keyFinding": "Comparing Chilean departments in the 1920 and 1930 censuses (83 and 65 departments), average enrollment per 100 school-age children rose from 25.1 to 46.1, the average literacy rate of school-age children from 45.2 to 70.8 percent, and attendance among enrolled children from 61.4 to 70.5 percent, all significant in t-tests; the authors attribute the change to the 1920 law, with no comparison group."
+          }
+        ]
+      },
+      "applied": [
+        "Read the PLOS One article in full (HTML and the printable PDF, including Table 2); every number comes from the article.",
+        "Kept as descriptive and rated low: a before-and-after comparison of department averages in 1920 and 1930 with t-tests and a pre-1920 attendance series, no unexposed group, changing department boundaries and other reforms in the same decade (Ministry of Education in 1927, Decree 5291 in 1929). The clustering and decision trees describe how departments regrouped and do not estimate an effect.",
+        "Literacy is taken from Table 2 (department average literacy rate 0.452 and 0.708); the discussion gives a different school-age illiteracy series (55.28 to 24.09 percent), which is not used.",
+        "summaryLong and mechanisms come from the 1920 text of Ley 3654 on Ley Chile (articles 2, 3, 4, 6, 7, 9 to 11, 15, 18, 22, 28 to 30, 32 and 37) and the ages 7 to 15 from article 2 of Decreto 5291.",
+        "summaryShort, sources, lastChecked and every other listed field kept as listed."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences",
+          "why": "No source beyond the evaluation and the two legal texts already in sources was opened for the review."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "argentina-ley-14-557-1958",
+      "why": "No effect estimate: Algañaraz Soria (2016) gives private-university enrollment rising from 1,536 in 1958 to 15,309 in 1965, which counts students at the universities the law authorized, an output with no comparison."
+    },
+    {
+      "id": "argentina-ley-14-855-1959",
+      "why": "No effect estimate: Álvarez de Tomassone's 2006 institutional history reports the National Technological University's own enrollment growth after the law, an output count with no comparison."
+    },
+    {
+      "id": "argentina-ley-17-604-1967",
+      "why": "No effect estimate: Algañaraz Soria (2016) reports the private share of university enrollment rising from 6.8 percent in 1965 to 14.2 percent in 1971, a period spanning two private-university laws, without separating the 1967 law."
+    },
+    {
+      "id": "argentina-universidad-obrera-nacional-1948",
+      "why": "No effect estimate: Álvarez de Tomassone (2006) counts the university's first enrollments (676 in 1953 to 1,956 in 1955) and Koc Muñoz (2023) describes its students from archives and oral histories; both describe the institution, neither estimates an effect."
+    },
+    {
+      "id": "brazil-decreto-n-7-566-1909",
+      "why": "No effect estimate: Gurgel's 2007 dissertation reports a first-year dropout rate of about 39 percent across the new apprentice-artisan schools, an outcome among participants with no before measure or comparison."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-agricola-1946",
+      "why": "No effect estimate: Faust's 1959 survey notes that agricultural-school enrollment peaked after the law and then fell, a national enrollment count with no analysis of the law's effect."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-industrial-1942",
+      "why": "No effect estimate: Gurgel (2007) reports 118 daytime enrollments in 1943 at one school, Natal's, after the law reclassified it, an output count at a single school."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-primario-1946",
+      "why": "No effect estimate: Kang (2017) studies federal education finance; he mentions in one sentence that the 1946 break in primary enrollment seems to follow the law, argues the expansion more likely came from redemocratization, and tests no break or effect (his table averages enrollment growth by presidential term)."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-secundario-1942",
+      "why": "No effect estimate: Faust (1959) reports enrollment in the scientific and classical courses the law created (18,495 to 58,588 and 3,417 to 9,801, 1943 to 1954), an output count with no comparison."
+    },
+    {
+      "id": "brazil-movimento-brasileiro-de-alfabetizacao-1967",
+      "why": "No effect estimate: the 1975 UNESCO study reports MOBRAL's 'productivity', the share of enrolled adults their own literacy teacher judged literate against MOBRAL's ten criteria (52 percent in 1972), a program certification rate with no independent test or comparison."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-comercial-1946",
+      "why": "No effect estimate: the 2025 Ipea note by SENAC staff builds employability indicators from SENAC's own graduate survey (71.2 percent of graduates of occupational courses who were not working at entry worked during or after the course); it is a placement rate with no comparison, and part of the indicators rest on graduates' perceptions."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-industrial-1942",
+      "why": "No effect estimate of SENAI as such: Villalobos Barría and Klasen (2016) estimate returns to training with inverse-probability weighting on PNAD 2007, but the survey identifies Sistema S institutions jointly (SENAI, SENAC and the other S services), so the estimates do not separate SENAI's courses; SENAI's 2025 management report gives the employment rate of its technical-course graduates with no comparison. Closest call in the group: the lead may judge the Sistema S estimate enough for SENAI."
+    },
+    {
+      "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967",
+      "why": "No effect estimate for this entry: the only study is the 2010 DIPRES evaluation (Cartes y Le-Bert) of CPEIP courses run from 2000 to 2007, after article 50 of Ley 16.617 was repealed in 1990; it evaluates the CPEIP that operates under Ley 18.956, which the catalog does not list, not the 1967 to 1990 centre."
+    },
+    {
+      "id": "chile-ley-general-de-instruccion-primaria-1860",
+      "why": "No effect estimate: Rengifo's 2012 social history of families and schooling from 1860 to 1930 describes the system the law organized and irregular attendance, with no measure it attributes to the law."
+    },
+    {
+      "id": "colombia-escuelas-radiofonicas-de-radio-sutatenza-1947",
+      "why": "Could not open the study: the one study opened, Cortés (2019), is a qualitative history of ACPO and the Cauca Indigenous movement with no effect estimate, while the evaluations that may estimate effects (Torres and Corredor 1961, Musto 1971) were available only as a partial Scribd preview or not at all."
+    },
+    {
+      "id": "colombia-ley-65-de-1963-1963",
+      "why": "No effect estimate: the National University's 2015 anniversary report gives its own enrollment in 1961 and 1966 (7,211 and 11,186), a count across the wider Patiño reform with no trend or comparison that separates Law 65."
+    },
+    {
+      "id": "ecuador-proyecto-piloto-experimental-de-alfabetizacion-1967",
+      "why": "No effect estimate: the search log quotes Soler Roca's 2007 memoir of Julio Castro on tomato output at one pilot site, an anecdote rather than a measured outcome of participants (the CLACSO copy returned a browser check here, so it was not reread); UNESCO's 1976 critical assessment of the Experimental World Literacy Programme has only a bibliographic record on ERIC."
+    },
+    {
+      "id": "ecuador-servicio-ecuatoriano-de-capacitacion-profesional-1966",
+      "why": "No effect estimate for this entry: SECAP's 2012 and 2015 evaluations study the service restored in November 1999, after the 1966 to 1999 period this entry covers, and both rest on graduate surveys with unadjusted comparisons (in the 2012 comparison of 118 registrants, 30 trainees and 35 non-attendees found a job)."
+    },
+    {
+      "id": "paraguay-colegio-nacional-de-la-capital-1877",
+      "why": "No effect estimate: Viola's 1977 history reports that 39 of 84 preparatory students passed in the college's first year, a pass count with no comparison."
+    },
+    {
+      "id": "peru-ley-n-13417-1960",
+      "why": "No effect estimate: González Norris (1993) reports university enrollment rising from 30,000 in 1960 to over 100,000 by 1970 alongside a regional expansion, without separating the 1960 law."
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1855",
+      "why": "No effect estimate: as the search log describes it, Espinoza's 2011 history of Lima's primary schools shows how local elites used the central subsidies to add schools, teachers and students, a narrative of growth with no comparison (the SciELO page returned a browser check here, so it was not reread)."
+    },
+    {
+      "id": "peru-servicio-nacional-de-aprendizaje-y-trabajo-1961",
+      "why": "No effect estimate: SENATI's 2010 graduate survey reports time to first job (90.1 percent within three months) with no comparison, and it covers SENATI after Ley 13771 ended in 1994."
+    },
+    {
+      "id": "uruguay-instituto-de-profesores-artigas-1949",
+      "why": "No effect estimate: the 1965 CIDE report gives graduation rates of the institute's own cohorts, an output with no comparison (figures as the search log quotes them; the scanned PDF has no text layer, so they were not reread)."
+    },
+    {
+      "id": "venezuela-decreto-de-instruccion-publica-gratuita-y-1870",
+      "why": "No effect estimate: Sánchez's 1963 survey repeats Grisanti's counts of schools and pupils (10,000 pupils in 1870-72, 99,466 in 1885-86, mostly in the federal schools the decree created), calls the figures not entirely consistent and reliable, and does not analyse the decree's effect."
+    },
+    {
+      "id": "venezuela-instituto-pedagogico-nacional-1936",
+      "why": "No effect estimate: Brizuela and Artigas Dugarte (2026) count the institute's registrations in 1936 and its 194 graduates by 1946 from ministerial records, an output with no comparison."
+    },
+    {
+      "id": "venezuela-ley-de-educacion-1940",
+      "why": "No effect estimate: Brizuela and Artigas Dugarte (2026) report that 67 of the National Pedagogical Institute's 194 graduates by 1946 qualified under article 218 of the law, a count of one provision's use."
+    },
+    {
+      "id": "venezuela-ley-de-universidades-1953",
+      "why": "No effect estimate: Sánchez (1963) gives enrollment at the two private universities the law allowed (462 in 1953-54, 1,261 in 1956-57), an output that he ties to the closure of public universities rather than to the law."
+    }
+  ]
+}

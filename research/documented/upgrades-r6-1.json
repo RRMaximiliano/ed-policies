@@ -1,0 +1,342 @@
+{
+  "base": "3431893f",
+  "model": "claude-opus-5-5 (group r6-1)",
+  "checkedAt": "2026-12-02",
+  "note": "Round 6 group 1: FOUND results from research/evaluations/r6-1.json (15).",
+  "results": [
+    {
+      "id": "el-salvador-television-educativa-1969",
+      "upgrade": true,
+      "entry": {
+        "id": "el-salvador-television-educativa-1969",
+        "entryType": "documented",
+        "name": "Educational Television",
+        "nameLocal": "Televisión Educativa",
+        "acronym": "TVE",
+        "country": "el-salvador",
+        "instrument": {
+          "type": "program",
+          "reference": "Reforma Educativa de 1968, broadcasts began in 1969"
+        },
+        "yearStart": 1969,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Broadcast televised lessons, with teacher guides and student workbooks, to grades 7 to 9 of public schools from 1969 as part of the 1968 Educational Reform.",
+        "sources": [
+          {
+            "url": "https://www.cambridge.org/core/journals/journal-of-latin-american-studies/article/educational-television-in-el-salvador-and-modernisation-theory/0955CF25FF7480DFCA15A26C3B6CB337",
+            "label": "Journal of Latin American Studies",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://files.eric.ed.gov/fulltext/ED084810.pdf",
+            "label": "Stanford University Institute for Communication Research (ERIC)",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-02",
+          "log": "research/siteal/summary-pass/el-salvador-round6.json"
+        },
+        "summaryLong": "El Salvador made instructional television one of eleven parts of the five-year Educational Reform that Minister of Education Walter Béneke set out in 1968, alongside a reorganized ministry, year-long teacher retraining, a revised curriculum, new study materials, reformed school supervision, new classrooms, double sessions and, from 1971, the end of tuition in grades 7 to 9. Television started in the Third Cycle of Basic Education (grades 7 to 9), the level planners saw as the bottleneck of the school system and where four of five teachers lacked the required training. School broadcasting began in February 1969 in seventh grade classes, with production equipment, transmitters and receivers donated and lent by USAID, and added a grade each year.\n\nBy the end of the first five-year plan in 1972, televised lessons reached virtually all seventh, eighth and ninth grade students in public schools and most in private schools, about 48,000 students, and by 1973 more than 900 Third Cycle teachers, virtually all of them, had been retrained for a full academic year. In 1973 the ministry began pilots that extended television to the fourth grade of primary school, to primary teacher retraining and to adult education. Stanford University's Institute for Communication Research evaluated the system from 1969 to 1972 under contract with USAID.",
+        "objectives": [
+          "Raise the quality of instruction in grades 7 to 9, where most teachers lacked the required training",
+          "Help classroom teachers upgrade their teaching with centrally produced lessons and materials",
+          "Open the Third Cycle of Basic Education to more students, as part of a reform meant to train more middle-level technicians"
+        ],
+        "mechanisms": "Production teams in the ministry's television division, made up of teleteachers drawn from the teacher corps, subject specialists and producer-directors, wrote and broadcast 20-minute lessons for each subject, two to four per week, together with a classroom teacher's guide and a student workbook. Each broadcast was meant to be preceded by about ten minutes of motivation and followed by about twenty minutes of reinforcement by the classroom teacher, who had been retrained for a year under the reform. USAID donated a production studio, transmission equipment and 100 receivers (US$653,000) and lent US$1.9 million for a second studio, transmitters and enough receivers to cover all grades 7 to 9; the Salvadoran government paid operating costs. In 1972 the cost was about US$24 per student per year, of which the government paid about US$18.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "The Stanford evaluation followed three cohorts that entered grade 7 in 1969, 1970 and 1971 and compared classes with the reform and television against traditional classes (1969 cohort) and against reformed classes without television (1970 and 1971 cohorts) (Hornik et al. 1973). Television classes gained about 15 to 28 percent more on a General Ability test, an advantage that held after adjusting for sex, age, wealth, parents' education and urbanization and was statistically significant in the 1970 and 1971 cohorts, while reading gains did not differ. On curriculum achievement tests television classes gained more in grade 7 and in mathematics, but not in science after grade 7. A class-level analysis of the 1970 cohort found that television classes, which started level with the others, had moved well ahead in rank by the end of grade 9 (Hornik 1974). Television was not assigned at random, schools with receivers were in somewhat better buildings, and capital-city classes were excluded, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "General Ability test gain, television over reformed classes without television",
+            "effect": "+21.8 percent (1970 cohort, grades 7 to 9) and +28.2 percent (1971 cohort, grades 7 to 8)",
+            "source": "Hornik et al. 1973"
+          },
+          {
+            "metric": "General Ability test gain, television and reform over traditional classes",
+            "effect": "+14.6 percent (1969 cohort, grades 7 to 9)",
+            "source": "Hornik et al. 1973"
+          },
+          {
+            "metric": "Reading test gain",
+            "effect": "No significant difference in any cohort",
+            "source": "Hornik et al. 1973"
+          },
+          {
+            "metric": "Classes that rose in rank on a cognitive index, grades 7 to 9 (1970 cohort)",
+            "effect": "11 of 15 television classes against 2 of 11 classes without television",
+            "source": "Hornik 1974"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Robert C. Hornik, Henry T. Ingle, John K. Mayo, Emile G. McAnany and Wilbur Schramm",
+            "year": 1973,
+            "title": "Television and Educational Reform in El Salvador: Final Report",
+            "methodology": "quasi-experimental",
+            "journal": "Stanford University Institute for Communication Research, Research Report 14 (ERIC ED084810)",
+            "url": "https://files.eric.ed.gov/fulltext/ED084810.pdf",
+            "keyFinding": "Following Salvadoran students who entered grade 7 in 1969, 1970 and 1971 outside the capital, classes with instructional television gained 14.6, 21.8 and 28.2 percent more on a General Ability test than traditional classes (1969) or reformed classes without television (1970 and 1971), with the 1970 and 1971 differences significant after adjusting for student background; reading gains did not differ, and achievement test gains favored television in grade 7 and in mathematics but not in science after grade 7."
+          },
+          {
+            "authors": "Robert C. Hornik",
+            "year": 1974,
+            "title": "Television, Background Characteristics and Learning in El Salvador's Educational Reform",
+            "methodology": "quasi-experimental",
+            "journal": "Paper presented at the American Educational Research Association Annual Meeting (ERIC ED089678)",
+            "url": "https://files.eric.ed.gov/fulltext/ED089678.pdf",
+            "keyFinding": "Among 26 reformed classes outside the capital that began grade 7 in 1970, the 15 with television and the 11 without had the same mean rank (13.5) on a cognitive index at the start; by the end of grade 9 the television classes' mean rank was 10.1 and the others' 18.2, and 11 of 15 television classes moved up in rank against 2 of 11 without television."
+          }
+        ]
+      },
+      "applied": [
+        "Read both ERIC reports in full text: the 1973 final report (Chapter II, Tables II-3 to II-5 and II-13) and the 1974 AERA paper (class-rank analysis).",
+        "Rated emerging: a non-random comparison of classes with and without television, replicated in three cohorts, with background adjustment; the authors note television was not randomly assigned and that the 1974 paper reuses the 1970 cohort.",
+        "summaryShort rewritten: the listed sentence did not say the lessons covered grades 7 to 9 or belonged to the 1968 reform.",
+        "policyTypes: added digital-inclusion (televised instruction, as for mexico-telesecundaria) and kept access.",
+        "Added the 1973 Stanford report as a source for the program description.",
+        "Duplicate check: no documented El Salvador entry covers the 1968 reform or its television system.",
+        "yearEnd left blank: neither report says when broadcasting stopped."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "nicaragua-proyecto-para-el-aprendizaje-amigable-de-2017",
+      "upgrade": true,
+      "entry": {
+        "id": "nicaragua-proyecto-para-el-aprendizaje-amigable-de-2017",
+        "entryType": "documented",
+        "name": "Friendly Mathematics Learning Project for Secondary Education (NICAMATE)",
+        "nameLocal": "Proyecto para el Aprendizaje Amigable de Matemática en Educación Secundaria",
+        "acronym": "NICAMATE",
+        "country": "nicaragua",
+        "instrument": {
+          "type": "program",
+          "reference": "MINED and JICA technical cooperation project"
+        },
+        "yearStart": 2017,
+        "yearEnd": 2019,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "teachers"
+        ],
+        "summaryShort": "Developed secondary mathematics textbooks, workbooks and teacher guides and supported mathematics teacher training with Japanese technical cooperation.",
+        "sources": [
+          {
+            "url": "https://openjicareport.jica.go.jp/pdf/1000042523_01.pdf",
+            "label": "JICA",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/nicaragua-round6.json"
+        },
+        "summaryLong": "NICAMATE was a technical cooperation project between Nicaragua's Ministry of Education (MINED), the National Autonomous University of Nicaragua in Managua and León, and the Japan International Cooperation Agency (JICA), run from January 2017 to October 2019. It followed JICA's earlier primary mathematics projects in Nicaragua (PROMECEM, 2006 to 2015) and was part of a regional JICA mathematics program in El Salvador, Honduras, Guatemala and Nicaragua. Secondary enrollment had grown quickly, but in January 2014 only 8.66 percent of applicants passed the mathematics section of the UNAN entrance exam.\n\nThe project wrote student textbooks, teacher guides and student activity workbooks for the five grades of secondary mathematics (grades 7 to 11) under the new curriculum, tested them in pilot schools in 2017 and 2018, trained every public secondary mathematics teacher to use them in January 2019, and adapted the mathematics teaching methods courses that train secondary teachers at UNAN Managua and UNAN León. Its intended beneficiaries were about 270,000 public secondary students and 2,000 public secondary mathematics teachers. Student textbooks reached teachers in January 2019 and were posted online; printed books, guides and workbooks for students were still being distributed when the project ended.",
+        "objectives": [
+          "Develop student textbooks, teacher guides and student activity workbooks for the five grades of secondary mathematics",
+          "Strengthen the induction of public secondary mathematics teachers in using the new materials",
+          "Adapt the mathematics teaching methods programs of UNAN Managua and UNAN León, which train secondary mathematics teachers",
+          "Improve secondary students' achievement in mathematics"
+        ],
+        "mechanisms": "Teams of Nicaraguan authors from MINED and the two UNAN campuses, advised by Japanese experts, wrote the materials, which stress structured lessons, an organized board plan and time for students to work exercises on their own. Draft textbooks were validated in selected schools in 2017 and in ten schools in four departments in 2018. MINED ran introduction training for all public secondary mathematics teachers in January 2019, when they received the student textbook, and paid for printing guides and workbooks after European Union funds planned for printing were withdrawn. JICA financed experts, equipment, part of the printing, regional seminars in El Salvador and training in Japan.",
+        "evidenceQuality": "low",
+        "impactSummary": "The only comparison is JICA's own baseline (November 2017) and endline (October 2018) test of the draft textbooks in three pilot schools and two or three comparison schools chosen by MINED, about 1,100 to 1,200 students in each round (JICA and KRC 2019). On items common to both rounds, the share of correct answers in pilot schools rose by 1 to 14 percentage points across grades and schools, while in comparison schools it fell in grades 7 and 8 (by 5 to 11 points) and changed by 0 to 4 points in grade 9. The two rounds used different tests, a comparison school dropped out at endline, the report's table shows cell values for the comparison schools that do not match its own difference column, and no statistical test is reported, so the evidence is rated low. Nothing measures the national rollout from 2019.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics, share of correct answers on common items, pilot schools, 2017 to 2018",
+            "effect": "+1 to +14 percentage points by grade and school (grades 7 to 11)",
+            "source": "JICA and KRC 2019"
+          },
+          {
+            "metric": "Mathematics, share of correct answers, comparison schools, 2017 to 2018",
+            "effect": "-5 to -11 percentage points in grades 7 and 8; 0 to +4 in grade 9",
+            "source": "JICA and KRC 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Japan International Cooperation Agency and Koei Research and Consulting",
+            "year": 2019,
+            "title": "Proyecto para el Aprendizaje Amigable de Matemática en Educación Secundaria en la República de Nicaragua (NICAMATE): Informe Final del Proyecto",
+            "methodology": "descriptive",
+            "journal": "JICA final project report HM JR 19-042",
+            "url": "https://openjicareport.jica.go.jp/pdf/1000042523_01.pdf",
+            "keyFinding": "In a baseline (2017) and endline (2018) mathematics test of three Nicaraguan pilot schools using the draft NICAMATE textbooks and two or three comparison schools, the share of correct answers on common items rose by 1 to 14 percentage points by grade in pilot schools, while comparison schools fell by 5 to 11 points in grades 7 and 8 and changed by 0 to 4 points in grade 9; the tests differed between rounds and no significance test is reported."
+          }
+        ]
+      },
+      "applied": [
+        "Read the JICA final report (Spanish), including Table 17 on page 31 of the report, checked against a render of the page.",
+        "Kept only the JICA baseline and endline comparison: three pilot and two or three comparison schools, measured before and after, marked descriptive because it reports raw percentages from purposively chosen schools with different tests and no statistical estimate.",
+        "Table 17 inconsistency: for the comparison school José Martí the grade 7 cells read 21% to 31% while the difference column reads -10, and for Diriangén grade 8 the cells give -12 against -8 in the column. The entry reports the report's difference column and flags the mismatch.",
+        "Dropped Herrera-Castrillo 2023: one school, a 30-student convenience sample tested once and pass rates from 2019 on, after the 2018 pilot began, so no before measure and no comparison.",
+        "Dropped Rugama García and Herrera Castrillo 2025: ResearchGate returned 'temporarily unavailable' and no other copy was found; per the search log it compares one institute's average grades in 2019 and 2021 with no comparison.",
+        "Duplicate check: el-salvador-proyecto-de-mejoramiento-de-los-aprendizajes-de-2015 (ESMATE) is the sister project in El Salvador, not this one."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "costa-rica-ley-general-de-educacion-comun-1886",
+      "upgrade": true,
+      "entry": {
+        "id": "costa-rica-ley-general-de-educacion-comun-1886",
+        "entryType": "documented",
+        "name": "Common Education Law",
+        "nameLocal": "Ley General de Educación Común",
+        "country": "costa-rica",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 6 de 26/02/1886"
+        },
+        "yearStart": 1886,
+        "yearEnd": 2022,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Made public primary instruction free and compulsory and assigned its administration to education authorities and local boards.",
+        "sources": [
+          {
+            "url": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1880-1889/1885-1889/1886/89EB/DC17E.HTML",
+            "label": "SCIJ (Procuraduría General de la República)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.imprentanacional.go.cr/pub/2022/11/09/ALCA240_09_11_2022.pdf",
+            "label": "La Gaceta",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://revistas.ucr.ac.cr/index.php/estudios/article/download/30583/30484/88323",
+            "label": "Revista Estudios (Universidad de Costa Rica)",
+            "accessed": "2026-12-02"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-02",
+          "log": "research/siteal/summary-pass/costa-rica-round6.json"
+        },
+        "summaryLong": "The Common Education Law of 26 February 1886, drafted under Secretary of Public Instruction Mauro Fernández, was the core of the liberal education reform of 1885 and 1886. Building on the 1869 Constitution, which had declared primary instruction free, compulsory and paid for by the State, it obliged every child aged 7 to 14 living in the country to attend school, at a public or private school or at home, and obliged parents and guardians to send them, with exemptions for children living more than two kilometers from a school, extreme poverty and illness. It took the direction of primary schooling from the municipalities and the Catholic Church and placed it under the Ministry of Public Instruction, set a common curriculum and organized primary schooling by grades.\n\nThe law divided the country into school districts and built a chain of authority from the minister and a Council of Public Instruction to an Inspector General, provincial inspectors, district education boards (juntas de educación) appointed by the municipalities, and a school judge with school constables in each district to enforce attendance. It required teachers to prove their competence with a diploma or a certificate from the Inspector General, and barred them from attacking families' religious beliefs and from humiliating corporal punishment. It governed primary schooling until its repeal in 2022.",
+        "objectives": [
+          "Make free and compulsory primary schooling a reality for every child aged 7 to 14",
+          "Place primary schooling under central direction by the Ministry of Public Instruction, in place of municipal and church control",
+          "Foster the moral, intellectual and physical development of pupils through a common, graded primary curriculum"
+        ],
+        "mechanisms": "Parents and guardians of children aged 7 to 14 had to send them to school; a district school judge and constables enforced attendance, and education boards had to make sure families complied. The minister directed and inspected all public and private schools through an Inspector General, who set school programs, drew up the budget for common education and could sanction teachers, and provincial inspectors, who visited schools and reported on attendance and teaching. District education boards, named by the cantonal municipality and renewed by thirds, looked after school hygiene and discipline and visited schools monthly. The curriculum covered reading, writing, arithmetic, geometry, geography, language exercises, gymnastics, and moral and civic education, with schools divided into graded groups and teachers required to hold a diploma or certificate.",
+        "evidenceQuality": "low",
+        "impactSummary": "One historical study reconstructs primary enrollment and coverage of children aged 7 to 12 from 1885 to 1892, adding private schools, orphan schools and the lower divisions of secondary schools that official series left out (Molina Jiménez 2014). Corrected coverage fell from 51.6 percent in 1885 to a low of 45.1 percent in 1890, a smaller fall than the official series show, and rose to 56.8 percent by 1892. The author attributes the dip to families keeping children home or moving them to private schools in protest at the reform's secular content and graded organization, and notes that missing private school data for some years make the fall an upper bound. The study is a before-and-after series for the whole school-age population with no comparison group, and it cannot separate this law from the rest of the 1885 and 1886 reform, so the evidence is rated low.",
+        "keyOutcomes": [
+          {
+            "metric": "Primary coverage, children aged 7 to 12 (corrected)",
+            "effect": "51.6 percent in 1885, 45.1 percent in 1890, 56.8 percent in 1892",
+            "source": "Molina Jiménez 2014"
+          },
+          {
+            "metric": "Primary coverage, official series",
+            "effect": "Fell 12.4 points between 1886 and 1889, against at most 6.5 points in the corrected series",
+            "source": "Molina Jiménez 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Iván Molina Jiménez",
+            "year": 2014,
+            "title": "Reforma educativa y resistencia ciudadana en la Costa Rica de finales del siglo XIX",
+            "methodology": "descriptive",
+            "journal": "Secuencia 90: 57-75",
+            "doi": "10.18234/secuencia.v0i90.1237",
+            "url": "https://secuencia.mora.edu.mx/Secuencia/article/download/1237/1190/1294",
+            "keyFinding": "Reconstructing Costa Rican primary enrollment with private and other schools left out of official series, coverage of children aged 7 to 12 fell from 51.6 percent in 1885 to 45.1 percent in 1890 after the 1886 reform and recovered to 56.8 percent in 1892, a smaller drop than the 12.4 points the official series show for 1886 to 1889; the author attributes it to families resisting the reform."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Carlos Salazar",
+            "year": 1986,
+            "title": "Don Mauro Fernández Acuña y la Ley General de Educación Común (en el centenario de su promulgación)",
+            "source": "Revista Estudios, Universidad de Costa Rica",
+            "url": "https://revistas.ucr.ac.cr/index.php/estudios/article/download/30583/30484/88323"
+          }
+        ]
+      },
+      "applied": [
+        "Read Molina Jiménez 2014 in full (Cuadros 1 and 2 and the text around them); kept as descriptive: a before-and-after coverage series for the population the law governs, with numbers the author attributes to the 1886 reform.",
+        "Rated low, not none: the series has no comparison and covers the whole 1885 to 1886 reform, but it is a measured change in the law's own target population, which the round 5 rule accepts as descriptive evidence.",
+        "Law provisions taken from Salazar's centenary article in Revista Estudios (UCR), which cites the articles of the law; the SCIJ page on the record shows only article 1.",
+        "Year of the Revista Estudios article (1986) taken from its own text, which marks the law's centenary 'this year'.",
+        "Duplicate check: no documented Costa Rica entry covers the 1886 law."
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "costa-rica-decreto-numero-10-de-1914-1914",
+      "why": "González Camacho 2020 counts practicing teachers with a normal school diploma (260 of 1,311 in 1915, 1,169 of 2,648 in 1940), an output of the school's graduates rather than an effect of the school on an outcome."
+    },
+    {
+      "id": "costa-rica-ley-de-pensiones-y-jubilaciones-del-magisterio-1958",
+      "why": "The 2003 World Bank spending review reports the closed pay-as-you-go fund's accounts for 1994 to 1999, where the 27.2 percent fall in real income in 1995 restates the law's own move of contributors out of the fund; it estimates no effect on teachers or pension outcomes."
+    },
+    {
+      "id": "mexico-instituto-federal-de-capacitacion-del-magisterio-1944",
+      "why": "Ovalle González 2018 is an archival history of the 1948 federal teachers' conflict in San Luis Potosí with no measure of the institute's training on teachers or students."
+    },
+    {
+      "id": "mexico-ley-que-establece-la-campana-nacional-contra-el-1944",
+      "why": "Lira García 2013 tallies the campaign's own records in one municipality (442 enrolled in Metepec literacy centers, 170 passed the final exam), a count of certifications with no measure of literacy before the campaign and no comparison."
+    },
+    {
+      "id": "mexico-plan-nacional-para-el-mejoramiento-y-la-1959",
+      "why": "Urbina 2018 describes trends in intergenerational educational mobility across 8-year birth cohorts and states that it does not assess the causal effect of specific policies; its link between the narrowing gaps and the plan is a conjecture, not an estimate."
+    },
+    {
+      "id": "nicaragua-consejerias-de-las-comunidades-educativas-2015",
+      "why": "Castellón Ramos et al. 2020 is a qualitative study of one school in 2017 built on interviews, focus groups and observation, reporting informants' perceptions with no measure before the program or comparison."
+    },
+    {
+      "id": "nicaragua-educacion-popular-basica-1980",
+      "why": "Lammerink, Rippen and Vos de Wael 1988 is a participant-observer account of popular education that describes rising dropout among participants from 1983, with no measure of the program's effect on learning or comparison."
+    },
+    {
+      "id": "nicaragua-educacion-primaria-a-distancia-en-el-campo-2016",
+      "why": "López Acevedo and Torres Cabrera 2025 compare national enrollment counts for 2021 and 2022 (a fall of 318 students), an output series with no measure of the modality's effect."
+    },
+    {
+      "id": "nicaragua-ingles-como-segundo-idioma-en-primaria-2018",
+      "why": "Sandoval Hernández 2024 reports one 2023 assessment of 46 sixth graders at one San Carlos school, with no baseline or comparison group."
+    },
+    {
+      "id": "nicaragua-ley-sobre-educacion-en-lenguas-en-la-costa-1980",
+      "why": "Salazar Francis and Baltodano 2007 is a qualitative study of one fifth grade class (24 students) after it moved from bilingual to Spanish-only instruction in 2005, reporting 9 dropouts with no comparison and no measure of the bilingual program's effect."
+    },
+    {
+      "id": "nicaragua-segundo-proyecto-de-educacion-basica-aprende-ii-1999",
+      "why": "The 2005 World Bank completion report shows primary completion rising from 2000 to 2004 in the five municipalities of the scholarship pilot, but these are municipality-wide rates with no comparison while national completion also rose by 14 points; the mid-term evaluation of the pilot it cites could not be found."
+    },
+    {
+      "id": "panama-ley-22-de-1907-1907",
+      "why": "Could not open the study: the only copy of Enseñat Davis and Krob 2017 is on academia.edu behind a browser check, and no journal copy was found; by its title and the search log it is a history of the Instituto Nacional and national identity, unlikely to hold an effect estimate."
+    }
+  ]
+}
