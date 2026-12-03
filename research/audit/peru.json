@@ -46,17 +46,16 @@
       "name": "Universidad Nacional Mayor de San Marcos",
       "year": 1551,
       "kind": "institution",
-      "verdict": "held",
-      "reason": "The founding and status sources passed the checks. The catalog validator requires a start year of 1800 or later. The institution is operating.",
-      "sourceUrl": "https://minasfigmmg.unmsm.edu.pe/?p=6148",
-      "statusSourceUrl": "https://aniversario.unmsm.edu.pe/"
+      "verdict": "out-of-scope",
+      "reason": "before 1800: colonial file (src/data/colonial.json)",
+      "sourceUrl": "https://minasfigmmg.unmsm.edu.pe/?p=6148"
     },
     {
       "name": "Primera Escuela Normal del Perú (Decreto de Gobierno 277)",
       "year": 1822,
       "kind": "institution",
       "verdict": "held",
-      "reason": "The university history dates the founding and the archival study documents interruptions. A dated closure for the first version still needs confirmation.",
+      "reason": "The university history dates the founding and the archival study documents interruptions. A dated closure for the first version still needs confirmation. Round 9: The Bicentennial Library study of Thomson’s work and the PUCP school history treat relocations, war interruptions and the 1826 restoration of the Lancasterian school separately. Neither establishes the date on which the 1822 founding instrument ceased to apply.",
       "sourceUrl": "https://ojs.umsa.bo/index.php/revistahistoria/article/view/779"
     },
     {
@@ -99,7 +98,7 @@
       "year": 1905,
       "kind": "law",
       "verdict": "held",
-      "reason": "Congress confirms the promulgation. PUCP and the ministry history describe later organic education laws without identifying when Law 162 ceased to apply.",
+      "reason": "Congress confirms the promulgation. PUCP and the ministry history describe later organic education laws without identifying when Law 162 ceased to apply. Round 9: Pardo’s 1918 presidential message to Congress says he asked Congress to restore Ley 162. The later organic law documented by the National Education Council cannot date the prior interruption or show whether the requested restoration occurred.",
       "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/00162.pdf"
     },
     {
@@ -114,7 +113,7 @@
       "year": 1935,
       "kind": "law",
       "verdict": "held",
-      "reason": "The official chronology identifies the separate ministry and later reorganizations in 1972 and 1992. It does not date replacement of the 1935 law.",
+      "reason": "The official chronology identifies the separate ministry and later reorganizations in 1972 and 1992. It does not date replacement of the 1935 law. Round 9: The ministry’s 2025 PEI historical introduction confirms the 1935 creation and traces the later organic laws. Its stated 2021 repeal refers to Decreto Ley 25762, not Ley 8124.",
       "sourceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion"
     },
     {
@@ -149,9 +148,10 @@
       "name": "Ley N.º 14693 (gratuidad de la enseñanza)",
       "year": 1963,
       "kind": "law",
-      "verdict": "held",
-      "reason": "The 1969 threshold changes and later education framework do not establish when the full law ceased to apply. The 2009 declaration supplies no retroactive repeal date.",
-      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/14693.pdf"
+      "verdict": "added",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/14693.pdf",
+      "id": "peru-ley-n-14693-1963",
+      "statusSourceUrl": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/411A452365FF5E54052580FA007178D2/%24FILE/ProcesoConsolidacionEspectroNormativoPeruano.pdf"
     },
     {
       "name": "Ley N.º 15519",
@@ -284,9 +284,10 @@
       "name": "Programa de Mejoramiento de la Educación Secundaria (PE0170)",
       "year": 2000,
       "kind": "loan",
-      "verdict": "held",
-      "reason": "The IDB lists January 2000 approval and closed status. The project page does not give the closing year.",
-      "sourceUrl": "https://www.iadb.org/en/project/PE0170"
+      "verdict": "added",
+      "sourceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=1657984",
+      "id": "peru-programa-de-mejoramiento-de-la-calidad-de-la-2000",
+      "statusSourceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=1657984"
     },
     {
       "name": "Ley de Fomento de la Educación de las Niñas y Adolescentes Rurales",
@@ -370,7 +371,7 @@
       "year": 2007,
       "kind": "exam",
       "verdict": "held",
-      "reason": "The government enumerates ECE editions through 2019 and MINEDU established the named ENLA series in 2023. Neither source dates a formal end of the ECE series.",
+      "reason": "The government enumerates ECE editions through 2019 and MINEDU established the named ENLA series in 2023. Neither source dates a formal end of the ECE series. Round 9: The UMC technical archive and ENLA 2023 terms distinguish ECE, later sample assessments and ENLA. A 2024 transparency ruling discusses the asserted disappearance of ECE without establishing a formal closeout or the date the distinct census series ended.",
       "sourceUrl": "https://www.gob.pe/40508-conocer-los-resultados-de-la-evaluacion-censal-de-estudiantes-2019-ece-2019-como-publico-en-general"
     },
     {
@@ -384,16 +385,17 @@
       "name": "Programa Nacional de Formación y Capacitación Permanente (PRONAFCAP)",
       "year": 2007,
       "kind": "program",
-      "verdict": "held",
-      "reason": "The creating decree is identified. The shift to subsequent in-service training schemes does not date the end of the named program.",
-      "sourceUrl": "https://www.minedu.gob.pe/normatividad/decretos/DS-007-2007-ED.php"
+      "verdict": "added",
+      "sourceUrl": "https://www.minedu.gob.pe/normatividad/decretos/DS-007-2007-ED.php",
+      "id": "peru-programa-nacional-de-formacion-y-capacitacion-2007",
+      "statusSourceUrl": "https://www.minedu.gob.pe/normatividad/resoluciones.php"
     },
     {
       "name": "Programa Una Laptop por Niño",
       "year": 2007,
       "kind": "program",
       "verdict": "held",
-      "reason": "Separating the 2007 pilot, the 2008 rollout and later equipment spending still leaves the creating instrument and dated national closeout unverified.",
+      "reason": "Separating the 2007 pilot, the 2008 rollout and later equipment spending still leaves the creating instrument and dated national closeout unverified. Round 9: The budget evaluation distinguishes the first one-to-one phase in 2007 from larger school distributions. The ministry’s audit documents implementation from 2008 to 2010 and the IDB evaluation documents delivery. Neither dates the nationwide closeout.",
       "sourceUrl": "https://publications.iadb.org/en/technology-and-child-development-evidence-one-laptop-child-program"
     },
     {
@@ -597,11 +599,12 @@
     },
     {
       "name": "Instituto Nacional de Becas y Crédito Educativo (INABEC)",
-      "year": null,
+      "year": 1972,
       "kind": "institution",
-      "verdict": "held",
-      "reason": "The 2007 absorption decree identifies the 1976 organizational statute and orders extinction on absorption. The checked text does not establish whether that statute created the institute or codified an earlier creation.",
-      "sourceUrl": "https://www.minedu.gob.pe/normatividad/decretos/DS-009-2007-ED.php"
+      "verdict": "added",
+      "sourceUrl": "https://repositorio.up.edu.pe/backend/api/core/bitstreams/f992bb76-cfae-4849-b2e8-3a8dd80b7625/content",
+      "id": "peru-instituto-nacional-de-becas-y-credito-educativo-1972",
+      "statusSourceUrl": "https://www.minedu.gob.pe/normatividad/decretos/DS-009-2007-ED.php"
     }
   ]
 }

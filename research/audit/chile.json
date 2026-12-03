@@ -56,18 +56,18 @@
       "name": "Real Universidad de San Felipe",
       "year": 1738,
       "kind": "institution",
-      "verdict": "held",
-      "reason": "The founding and status sources passed the checks. The catalog validator requires a start year of 1800 or later. The documented end year is 1839.",
-      "sourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf",
-      "statusSourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf"
+      "verdict": "out-of-scope",
+      "reason": "before 1800: colonial file (src/data/colonial.json)",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf"
     },
     {
       "name": "Instituto Nacional (fundación y reapertura)",
       "year": 1813,
       "kind": "institution",
-      "verdict": "held",
-      "reason": "The National Library dates the foundation and subsequent reopening. The original national charter’s legal succession under later education arrangements needs verification.",
-      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
+      "verdict": "added",
+      "sourceUrl": "https://www.bcn.cl/laborparlamentaria/documento?id=639698",
+      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813",
+      "statusSourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
     },
     {
       "name": "Escuela Normal de Preceptores",
@@ -95,7 +95,7 @@
       "year": 1877,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The BCN chronology confirms the decree. It does not date its repeal or name a formal successor.",
+      "reason": "The BCN chronology confirms the decree. It does not date its repeal or name a formal successor. Round 9: The National Archive and Senate histories confirm the decree and its implementation. The 1879 secondary and higher education framework does not identify the examination-access decree as superseded.",
       "sourceUrl": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf"
     },
     {
@@ -168,7 +168,7 @@
       "year": 1965,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The historical record explains the eight-year basic and four-year secondary structure. The status of the decree itself is unresolved.",
+      "reason": "The historical record explains the eight-year basic and four-year secondary structure. The status of the decree itself is unresolved. Round 9: The official legislative history of LOCE expressly names Decreto 27952 in explaining the previous grade structure. It describes the structure’s history and changes but does not state that all of Decreto 27952 was superseded.",
       "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/97/DTO-27952_20-DIC-1965.pdf?isAllowed=y&sequence=4"
     },
     {
@@ -204,7 +204,7 @@
       "year": 1974,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The ministry museum documents the closures. The status of the decree as a whole, including its teacher qualification provisions, still needs confirmation.",
+      "reason": "The ministry museum documents the closures. The status of the decree as a whole, including its teacher qualification provisions, still needs confirmation. Round 9: The consolidated 1976 version in Ley Chile and Ley 19070 establish the decree and later teacher-qualification framework. Neither shows a whole-decree repeal or recent application of its remaining qualification provisions.",
       "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=6010"
     },
     {
@@ -350,7 +350,7 @@
       "year": 1993,
       "kind": "law",
       "verdict": "held",
-      "reason": "Ley 20.845 phases out school copayments subject to funding conditions. The specific final phase-out date applicable to the 1993 education regime remains unresolved.",
+      "reason": "Ley 20.845 phases out school copayments subject to funding conditions. The specific final phase-out date applicable to the 1993 education regime remains unresolved. Round 9: The BCN legislative history traces the 1993 scheme into Title II of DFL 2/1998. Ley 20.845 and Decreto 478 provide phase-out conditions for individual schools, and no final end date for the national transition was located.",
       "sourceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=30614&idParte=8668621&idVersion=2222-02-02"
     },
     {
@@ -512,7 +512,7 @@
       "year": 2011,
       "kind": "program",
       "verdict": "held",
-      "reason": "The decree, the 2014 MINEDUC evaluation and reports of later operation are identifiable. A national closure or replacement date was not verified.",
+      "reason": "The decree, the 2014 MINEDUC evaluation and reports of later operation are identifiable. A national closure or replacement date was not verified. Round 9: The 2014 evaluation and later congressional and ministry records distinguish the intervention from subsequent remedial programs. No official national program closure or successor instrument names it.",
       "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18542/EV14-0006.pdf"
     },
     {
@@ -534,7 +534,7 @@
       "year": 2014,
       "kind": "program",
       "verdict": "held",
-      "reason": "The ministry documents expansion. Loan closure does not establish the end of the entire national program.",
+      "reason": "The ministry documents expansion. Loan closure does not establish the end of the entire national program. Round 9: JUNJI’s report to the Senate describes unfinished construction carried over from the original target period. The 2018 target and the IDB loan closure do not settle when the whole national initiative ended.",
       "sourceUrl": "https://siteal.iiep.unesco.org/bdnp/1062/programa-mas-salas-cuna-jardines-infantiles-chile"
     },
     {
@@ -627,6 +627,20 @@
       "kind": "law",
       "verdict": "added",
       "id": "chile-ley-21-728-2025"
+    },
+    {
+      "name": "Modalidad Jardín Comunicacional (JUNJI)",
+      "year": 1996,
+      "kind": "program",
+      "verdict": "added",
+      "id": "chile-modalidad-jardin-comunicacional-1996"
+    },
+    {
+      "name": "Plan de Acción de Equidad e Igualdad de Género en la Formación Técnico Profesional",
+      "year": 2022,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "chile-plan-de-accion-de-equidad-e-igualdad-de-genero-2022"
     }
   ]
 }
