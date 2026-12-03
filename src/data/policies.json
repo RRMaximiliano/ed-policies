@@ -106301,7 +106301,7 @@
   },
   {
     "id": "argentina-programa-nacional-de-extension-educativa-centros-2008",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Youth Activity Centers",
     "nameLocal": "Programa Nacional de Extensión Educativa: Centros de Actividades Juveniles",
     "acronym": "CAJ",
@@ -106320,7 +106320,7 @@
       "secondary"
     ],
     "summaryShort": "Funded and organized after-school activities in secondary schools in art, sport, science and community work to keep young people in school.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/3152/programa-nacional-extension-educativa-pnee-centros-actividades-juveniles",
@@ -106331,6 +106331,11 @@
         "url": "https://cerac.unlpam.edu.ar/index.php/praxis/es/article/download/3578/pdf_1",
         "label": "Praxis Educativa",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.cippec.org/wp-content/uploads/2019/12/evaluacion_caj.pdf",
+        "label": "CIPPEC",
+        "accessed": "2026-12-03"
       }
     ],
     "provenance": {
@@ -106340,8 +106345,44 @@
     },
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/argentina-round9.json"
-    }
+      "log": "research/documented/upgrades-r9-1.json"
+    },
+    "summaryLong": "The Youth Activity Centers (Centros de Actividades Juveniles, CAJ) were a national Education Ministry program that opened public secondary schools outside class hours, often on Saturdays, for workshops run by educators hired for the purpose. The centers began in the early 2000s within a secondary school reform, grew with Inter-American Development Bank financing through the PROMSE and PROMEDU programs, and from 2009 formed part of the National Educational Extension Program. They were open to students of the host school, young people from other schools and young people out of school. Each center chose up to two of five orientations (environmental education, art, communication and new technologies, sport, and science), and all of them worked on three cross-cutting themes: youth rights and participation, sexuality education and problem drug use.\n\nThe number of centers rose from 1,455 in 2010 to 2,854 in 2015, when they operated in 30 percent of public secondary schools, from under 15 percent in Buenos Aires, Santa Fe and Neuquén to over 70 percent in Jujuy and Santa Cruz. From 2014 the program was funded entirely by the national treasury, and from 2017 the national government transferred its funds to the provinces, which managed them directly.",
+    "objectives": [
+      "Contribute to the quality of education by creating conditions for meaningful learning in school",
+      "Strengthen the inclusion and sense of belonging in school of adolescents and young people, including those not enrolled in secondary school",
+      "Offer activities that complement the curriculum through which young people acquire knowledge"
+    ],
+    "mechanisms": "The national ministry set the guidelines, orientations and cross-cutting themes, trained provincial teams and transferred the funds; provincial technical teams, about one for every 25 to 30 centers, supervised the centers. In each school a center coordinator and a team of workshop leaders designed a pedagogical project tied to the school's own institutional project. A school fund paid the workshop leaders' fees and the materials: the school director withdrew the deposits with a bank card and accounted for them online, and every province received funds for up to three workshop leaders per center. The program also ran traveling centers, youth exchange meetings (InterCAJ), school radios and film cycles.",
+    "impactSummary": "One evaluation estimates effects. For the Education Ministry, CIPPEC surveyed 1,661 students, most of them aged 16 or older, in schools with a center in Buenos Aires, Catamarca, Misiones and Tucumán in late 2016, and matched participants with nonparticipants on age, sex, household socioeconomic level, distance to school, a self-esteem scale and school. Participants reported about 2.8 fewer days absent so far that school year and were 7.7 percentage points more likely to be satisfied with their school, 7.1 points more likely to be satisfied with their life and 4.7 points more likely to expect to keep studying (Suaya, Aquilino and Rubio 2017). All outcomes are self-reported in a single survey with no baseline, matching on observed traits cannot rule out that more motivated students chose to attend, and the study covers urban centers in four provinces.",
+    "keyOutcomes": [
+      {
+        "metric": "Self-reported days absent so far in the school year, participants against matched nonparticipants",
+        "effect": "2.8 fewer days",
+        "source": "Suaya, Aquilino and Rubio 2017"
+      },
+      {
+        "metric": "Probability of being satisfied with the school",
+        "effect": "7.7 percentage points higher",
+        "source": "Suaya, Aquilino and Rubio 2017"
+      },
+      {
+        "metric": "Probability of expecting to keep studying",
+        "effect": "4.7 percentage points higher, significant at the 10 percent level",
+        "source": "Suaya, Aquilino and Rubio 2017"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Agustina Suaya, Natalia Aquilino and Jimena Rubio",
+        "year": 2017,
+        "title": "Evaluación de los Centros de Actividades Juveniles (CAJ)",
+        "methodology": "propensity-score",
+        "journal": "CIPPEC, evaluation commissioned by the Secretaría de Evaluación Educativa",
+        "url": "https://www.cippec.org/wp-content/uploads/2019/12/evaluacion_caj.pdf",
+        "keyFinding": "In a 2016 survey of students in schools with a center in four provinces, participants matched by propensity score to nonparticipants reported 2.8 fewer days absent that school year (795 observations) and were 7.7 percentage points more likely to be satisfied with their school and 4.7 points more likely to expect to keep studying."
+      }
+    ]
   },
   {
     "id": "argentina-programa-nacional-de-fortalecimiento-de-la-2025",
@@ -106639,7 +106680,7 @@
   },
   {
     "id": "brazil-programa-ciencia-sem-fronteiras-2011",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Science without Borders",
     "nameLocal": "Programa Ciência sem Fronteiras",
     "country": "brazil",
@@ -106658,7 +106699,7 @@
       "tertiary"
     ],
     "summaryShort": "Funded scholarships for study and research abroad and supported visiting researchers in Brazil.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "emerging",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/941/programa-ciencia-sin-fronteras-decreto-76422011",
@@ -106674,6 +106715,11 @@
         "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/auditorias/RelatriodeGesto2017.pdf",
         "label": "CNPq",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-49-impact-studying-abroad-evidence-government-sponsored-scholarship-programme-Brazil.pdf",
+        "label": "UNU-WIDER",
+        "accessed": "2026-12-03"
       }
     ],
     "provenance": {
@@ -106683,8 +106729,75 @@
     },
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/brazil-round9.json"
-    }
+      "log": "research/documented/upgrades-r9-1.json"
+    },
+    "summaryLong": "Science without Borders (Ciência sem Fronteiras) was created by Decree 7.642 of December 2011 to train highly qualified Brazilians at leading universities, technical institutions and research centers abroad and to bring young talent and foreign researchers to Brazil, in areas the government set as priorities. The two federal agencies that fund research and graduate study, CAPES in the Education Ministry and CNPq in the Science and Technology Ministry, ran it, and the government's stated goal was about 100,000 scholarships for undergraduate and graduate students. Undergraduates in science, technology, engineering, mathematics and health fields received 79 percent of the scholarships (73,353). Each paid for an academic year at a foreign university, with a monthly stipend, airfare, housing, health insurance and allowances for settling in and for materials. Other modalities funded graduate study abroad and visiting researchers in Brazil.\n\nBetween 2011 and 2014 the program issued 102 calls for undergraduates, each for a single destination country, in more than 20 countries. Its cost has been estimated at more than 15 billion reais. The undergraduate modality was formally ended in 2017, after most recipients had returned.",
+    "objectives": [
+      "Train Brazilian students through scholarships for educational and professional experience abroad in priority and strategic areas",
+      "Expand the international mobility of students, teachers, researchers and technical staff for research, study and training at leading institutions abroad",
+      "Promote cooperation between Brazilian and foreign research groups and bring leading researchers to Brazil as visiting or permanent researchers",
+      "Contribute to the internationalization of Brazilian universities and research centers"
+    ],
+    "mechanisms": "Undergraduates applied to a call for one destination country. Their home university checked eligibility first: Brazilian nationality, enrollment in a priority field at an accredited institution, a score of at least 600 on the national secondary school exam (ENEM), good grades, 20 to 90 percent of course credits completed and a minimum score on a language test such as TOEFL or IELTS. CAPES and CNPq then ranked the approved candidates nationally by ENEM score, and partner agencies abroad placed them in host universities. Recipients signed a commitment to return to Brazil within 30 days of the end of the scholarship and stay at least as long as it lasted, or repay its cost; they were not required to pass a minimum number of courses abroad. A separate program, Languages without Borders, was created later because few applicants had the required language skills.",
+    "impactSummary": "Three studies estimate effects on undergraduate recipients, and none finds that the program raised graduate study or employment in Brazil. Using differences in approval rates across calls for the same country and year, Conceição, Oliveira and Souza (2023) followed applicants from a group of Brazilian universities for up to six years: approved applicants were 12.5 percentage points less likely to enroll in a Brazilian graduate program in the first three years after the call and 7.1 points less likely in years four to six, and 3.8 points less likely to hold a formal job in the first three years, with no difference later. Two matching studies of the national higher education exam (ENADE) find modest score gains: STEM students tested in 2014 who had held the scholarship scored about 2.5 points higher on the subject component than students who had studied abroad without it, with no significant difference in the other fields examined (Conceição 2017), and 2019 test takers scored 4 to 5 points higher on the general component but not on the subject component (Teixeira and Soares Júnior 2022). The matching studies rely on observed characteristics only, and the 2017 study also found that recipients more often suspended their studies and took longer to graduate.",
+    "keyOutcomes": [
+      {
+        "metric": "Enrollment in a Brazilian graduate program in the first three years after the call, approved against rejected applicants",
+        "effect": "12.5 percentage points lower",
+        "source": "Conceição, Oliveira and Souza 2023"
+      },
+      {
+        "metric": "Enrollment in a Brazilian graduate program four to six years after the call",
+        "effect": "7.1 percentage points lower",
+        "source": "Conceição, Oliveira and Souza 2023"
+      },
+      {
+        "metric": "Formal employment in the first three years after the call",
+        "effect": "3.8 percentage points lower; no significant difference in years four to six",
+        "source": "Conceição, Oliveira and Souza 2023"
+      },
+      {
+        "metric": "ENADE 2014 subject component score, STEM recipients against matched students who studied abroad without the scholarship",
+        "effect": "2.5 to 2.7 points higher",
+        "source": "Conceição 2017"
+      },
+      {
+        "metric": "ENADE 2019 general component score, recipients against matched nonparticipants",
+        "effect": "4 to 5 points higher (13 to 14 percent); no significant difference on the subject component",
+        "source": "Teixeira and Soares Júnior 2022"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Otavio Conceição, Rodrigo Oliveira and André Portela Souza",
+        "year": 2023,
+        "title": "The impacts of studying abroad: Evidence from a government-sponsored scholarship programme in Brazil",
+        "methodology": "instrumental-variables",
+        "journal": "UNU-WIDER Working Paper 2023/49",
+        "doi": "10.35188/UNU-WIDER/2023/357-4",
+        "url": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-49-impact-studying-abroad-evidence-government-sponsored-scholarship-programme-Brazil.pdf",
+        "keyFinding": "Among applicants for undergraduate scholarships from a group of Brazilian universities, instrumented by differences in approval rates across calls for the same country and year, approval lowered enrollment in a Brazilian graduate program by 12.5 percentage points in the first three years after the call and by 7.1 points in years four to six (14,271 observations), lowered formal employment by 3.8 points in the first three years and had no effect later."
+      },
+      {
+        "authors": "Otavio Canozzi Conceição",
+        "year": 2017,
+        "title": "Uma avaliação do Programa Ciência sem Fronteiras: efeitos sobre desempenho, trancamento e conclusão",
+        "methodology": "propensity-score",
+        "journal": "Cadernos de Finanças Públicas 17(2)",
+        "doi": "10.55532/1806-8944.2017.17",
+        "url": "https://publicacoes.tesouro.gov.br/index.php/cadernos/article/view/17",
+        "keyFinding": "Among STEM students who took ENADE in 2014, former recipients scored 2.5 (kernel) to 2.7 (nearest neighbor) points higher on the subject component than matched students who studied abroad without the scholarship (11,182 observations); there was no significant difference in the other fields examined, and recipients suspended their studies more often and took longer to graduate."
+      },
+      {
+        "authors": "Guilherme Gomes Teixeira and Walcir Soares Júnior",
+        "year": 2022,
+        "title": "Impacto do Programa Ciência sem Fronteiras: evidências a partir do ENADE 2019",
+        "methodology": "propensity-score",
+        "journal": "ANPEC Sul 2022, Área 8: Econometria",
+        "url": "https://www.anpec.org.br/sul/2022/submissao/files_I/i8-6172c1c32ae85becc11326203533fde8.pdf",
+        "keyFinding": "Among 2019 ENADE takers in engineering, health, natural and earth sciences (394,110 students, 3,541 of them recipients), recipients scored 4 to 5 points (13 to 14 percent) higher on the general component than matched nonparticipants, with no significant difference on the subject component."
+      }
+    ]
   },
   {
     "id": "brazil-programa-de-apoio-a-implementacao-da-base-2018",
@@ -106869,7 +106982,7 @@
       "teachers"
     ],
     "summaryShort": "Organized public primary instruction, provided for free and compulsory schooling and established normal schools to train teachers.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "none",
     "sources": [
       {
         "url": "https://repositorio.unal.edu.co/bitstreams/01d2446e-69e5-492d-9404-3c597034403e/download",
@@ -106880,6 +106993,11 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/colombia-round9.json"
+    },
+    "evidenceSearch": {
+      "searchedAt": "2026-12-03",
+      "searches": 8,
+      "log": "research/evaluations/r9-2.json"
     }
   },
   {
@@ -107743,7 +107861,7 @@
   },
   {
     "id": "honduras-programa-de-educacion-media-y-laboral-2004",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Secondary Education and Employment Program",
     "nameLocal": "Programa de Educación Media y Laboral",
     "country": "honduras",
@@ -107763,18 +107881,55 @@
       "secondary"
     ],
     "summaryShort": "Financed flexible lower and upper secondary schooling, improvements to technical education and job training and placement for unemployed and underemployed people.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://www.iadb.org/document.cfm?id=EZSHARE-1288731738-3637",
         "label": "Inter-American Development Bank",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=38340185",
+        "label": "Inter-American Development Bank (Project Completion Report)",
+        "accessed": "2026-12-03"
       }
     ],
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/honduras-round9.json"
-    }
+      "log": "research/documented/upgrades-r9-1.json"
+    },
+    "summaryLong": "The Secondary Education and Employment Program was financed by Inter-American Development Bank loan 1552/SF-HO, signed in 2004 to support the targets of Honduras' poverty reduction strategy: wider access to the third cycle of basic education (grades 7 to 9) and to upper secondary school, and better employability for young people and adults. Planned at US$34 million, it cost US$23.9 million after two reformulations, US$20.5 million of it from the Bank, and made its last disbursement in December 2011. The Education Secretariat ran the first subprogram, which financed the expansion of four flexible secondary modalities (the tutorial learning system SAT, EDUCATODOS, distance secondary education SEMED and educational television TELEBÁSICA), new and rehabilitated classrooms, technical education, school management, a communication campaign and learning assessments. The Labor and Social Security Secretariat ran the second, Employment Promotion (PROEMPLEO), with job training (EPEM), a public-private job placement service and the modernization of the labor administration.\n\nThe completion report counts 80,177 places used in the flexible modalities of the third cycle and 32,261 in upper secondary, far above the targets, and 149 classrooms built or rehabilitated for the third cycle, but it notes that the places financed by the loan were not monitored, so its effect on enrollment cannot be measured. According to the labor secretariat's report, 12,260 young people entered the job training in two stages and 10,109 completed it.",
+    "objectives": [
+      "Expand enrollment in the third cycle of basic education and in upper secondary education",
+      "Improve the quality, relevance and internal efficiency of secondary education",
+      "Improve the match between labor supply and demand and the employability of unemployed and underemployed people",
+      "Modernize the Labor and Social Security Secretariat"
+    ],
+    "mechanisms": "A project coordination unit in each secretariat ran its subprogram. The design called for independent providers to run the flexible modalities, but only the Bayan Association, which ran SAT, was contracted; the education coordination unit ran the others itself. EPEM paid training providers, first the CADERH vocational training center as a pilot and later decentralized private providers, to train unemployed or underemployed people aged 18 to 29 in skills employers asked for and to place them in jobs. The job placement service opened six public and nine private offices and an online job board as part of the national employment service.",
+    "impactSummary": "The only effect estimate covers the job training of PROEMPLEO, not the secondary education subprogram. An evaluation by Martín González-Rozada, summarized in an annex to the 2013 completion report, surveyed in 2011 a random sample of 1,151 young people who entered the training in 2008 and 2009 and 792 drawn at random from the job placement service's registry, with pre-training labor data recalled by respondents. It estimated that the training raised medium-term labor earnings by about 12 percent and that trainees found work about two months sooner (Inter-American Development Bank 2013). The annex gives few details of the statistical model, and job service registrants may differ from trainees in ways the recalled baseline does not capture. The report's 2008 test scores for students in the flexible modalities and comparison groups, taken at entry and midway, do not estimate an effect of the program.",
+    "keyOutcomes": [
+      {
+        "metric": "Medium-term labor earnings of 2008 and 2009 job trainees against job service registrants",
+        "effect": "About 12 percent higher",
+        "source": "Inter-American Development Bank 2013"
+      },
+      {
+        "metric": "Time to first job after the training",
+        "effect": "About two months shorter (10.5 percent shorter search, including those who never found work)",
+        "source": "Inter-American Development Bank 2013"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Inter-American Development Bank",
+        "year": 2013,
+        "title": "Informe de Terminación de Proyecto: Programa de Educación Media y Laboral (HO0202, préstamo 1552/SF-HO)",
+        "methodology": "quasi-experimental",
+        "journal": "Inter-American Development Bank Project Completion Report, annex \"Proyecto PROEMPLEO 2011\"",
+        "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=38340185",
+        "keyFinding": "A 2011 follow-up survey of 1,151 young people who entered the EPEM job training in 2008 and 2009 and 792 young people drawn from the job placement service registry, with recalled baseline data, estimated that the training raised medium-term labor earnings by about 12 percent and shortened the time to a first job by about two months."
+      }
+    ]
   },
   {
     "id": "honduras-todos-con-educacion-honduras-2003-2015-2002",
@@ -108124,7 +108279,7 @@
       "secondary"
     ],
     "summaryShort": "Tested student achievement in basic education and later upper secondary schools, and reported results for schools and education authorities.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "none",
     "sources": [
       {
         "url": "https://www.asf.gob.mx/Trans/Informes/IR2008i/Tomos/T5V2.pdf",
@@ -108140,6 +108295,11 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/mexico-round9.json"
+    },
+    "evidenceSearch": {
+      "searchedAt": "2026-12-03",
+      "searches": 8,
+      "log": "research/evaluations/r9-1.json"
     }
   },
   {
@@ -108299,7 +108459,7 @@
       "secondary"
     ],
     "summaryShort": "Prohibits public schools nationwide from charging parents so-called voluntary contributions and has the Education Ministry sanction school directors who break the ban.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "none",
     "sources": [
       {
         "url": "https://www.leybook.com/doc/1918",
@@ -108315,6 +108475,11 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/nicaragua-round9.json"
+    },
+    "evidenceSearch": {
+      "searchedAt": "2026-12-03",
+      "searches": 9,
+      "log": "research/evaluations/r9-2.json"
     }
   },
   {
@@ -108697,7 +108862,7 @@
   },
   {
     "id": "peru-programa-nacional-de-formacion-y-capacitacion-2007",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "National Permanent Teacher Training Program",
     "nameLocal": "Programa Nacional de Formación y Capacitación Permanente",
     "country": "peru",
@@ -108716,7 +108881,7 @@
       "teachers"
     ],
     "summaryShort": "Provided in-service training for public basic education teachers through universities and other training institutions.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/495/programa-nacional-formacion-capacitacion-permanente",
@@ -108737,6 +108902,11 @@
         "url": "https://www.minedu.gob.pe/normatividad/resoluciones.php",
         "label": "MINEDU",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://mef.gob.pe/contenidos/presu_publ/ppr/eval_indep/2008_informe_final_PRONAFCAP.pdf",
+        "label": "Ministerio de Economía y Finanzas (independent evaluation)",
+        "accessed": "2026-12-03"
       }
     ],
     "provenance": {
@@ -108746,8 +108916,39 @@
     },
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/peru-round9.json"
-    }
+      "log": "research/documented/upgrades-r9-1.json"
+    },
+    "summaryLong": "The National Permanent Teacher Training Program (Programa Nacional de Formación y Capacitación Permanente, PRONAFCAP) was created by Supreme Decree 007-2007-ED in February 2007, weeks after the Education Ministry's first census evaluation of public school teachers, to improve the in-service training of public school teachers nationwide. It was run by the ministry's directorate of teacher higher education under the policy Better Teachers, Better Students (Mejores Maestros, Mejores Alumnos). The ministry contracted public universities, and for intercultural bilingual education teacher training institutes, to teach the courses. In its first year 26,700 preschool, primary and secondary teachers selected from among those who took the census evaluation started the training, and 25,199 completed it.\n\nLater rounds, approved by ministerial resolutions through 2012, added programs such as a specialization in teaching communication and mathematics for preschool and early primary teachers.",
+    "objectives": [
+      "Improve teachers' command of basic knowledge in reading comprehension and mathematics, of teaching strategies and of the curriculum",
+      "Contribute to higher learning achievement of basic education students, with priority on reading comprehension and mathematics",
+      "Set and guide training that improves teachers' skills, knowledge, attitudes and values for their work"
+    ],
+    "mechanisms": "The ministry used the January 2007 census evaluation as the baseline and grouped teachers by their results. It covered all 26 regions, gave priority to the local education units (UGEL) with the highest participation in the evaluation, with poverty as a tie-breaker, and avoided areas served by other ministry programs. Contracted universities taught courses in communication, logical-mathematical reasoning, the teacher's subject and the curriculum, of 166 to 180 hours, mostly in person, plus 20 hours of support to each teacher in the classroom and 20 hours of advice to the school's teaching team. Teachers received up to 250 soles for full attendance, and those whose exit test showed they had moved up a level received a one-time payment of 150 soles for reaching the sufficient level or 200 soles for the outstanding level.",
+    "impactSummary": "The only study that measures change compares the same teachers before and after the 2007 training, with no group of untrained teachers. In an independent evaluation for the Economy and Finance Ministry, Orihuela and Díaz (2009) found that among the 25,199 teachers who completed the training, the share at the sufficient level rose from 26.3 to 35.6 percent in communication and from 1.7 to 11.5 percent in logical-mathematical reasoning, with wide differences across universities, while 26.7 percent of teachers fell a level in communication and 16.8 percent in mathematics. The entry measure was the census evaluation and the exit measure a separate test at the end of the course, and teachers were paid for moving up a level, so the change cannot be attributed to the training. No study that could be opened estimates effects on classroom practice or on students' learning.",
+    "keyOutcomes": [
+      {
+        "metric": "Share of 2007 trainees at the sufficient level in communication, entry against exit test",
+        "effect": "26.3 to 35.6 percent (9.3 percentage points higher)",
+        "source": "Orihuela and Díaz 2009"
+      },
+      {
+        "metric": "Share of 2007 trainees at the sufficient level in logical-mathematical reasoning, entry against exit test",
+        "effect": "1.7 to 11.5 percent (9.8 percentage points higher)",
+        "source": "Orihuela and Díaz 2009"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "José Carlos Orihuela and Juan José Díaz",
+        "year": 2009,
+        "title": "Informe final: Programa Nacional de Formación y Capacitación Permanente",
+        "methodology": "descriptive",
+        "journal": "Ministerio de Economía y Finanzas del Perú, Evaluaciones Independientes",
+        "url": "https://mef.gob.pe/contenidos/presu_publ/ppr/eval_indep/2008_informe_final_PRONAFCAP.pdf",
+        "keyFinding": "Among the 25,199 teachers who completed the 2007 training, the share at the sufficient level rose from 26.3 to 35.6 percent in communication and from 1.7 to 11.5 percent in logical-mathematical reasoning between the census evaluation and the exit test, while 26.7 and 16.8 percent of teachers fell a level; there was no comparison group."
+      }
+    ]
   },
   {
     "id": "saint-kitts-and-nevis-clarence-fitzroy-bryant-college-act-2008",
@@ -109151,7 +109352,7 @@
       "secondary"
     ],
     "summaryShort": "Governed public aid and oversight for primary schools and established the Royal College of Trinidad for secondary education.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "none",
     "sources": [
       {
         "url": "https://laws.gov.tt/ttdll-web/revision/download/65969?type=amendment",
@@ -109182,6 +109383,11 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round9.json"
+    },
+    "evidenceSearch": {
+      "searchedAt": "2026-12-03",
+      "searches": 6,
+      "log": "research/evaluations/r9-2.json"
     }
   },
   {
@@ -109422,7 +109628,7 @@
   },
   {
     "id": "venezuela-micromision-simon-rodriguez-2014",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "Simón Rodríguez Micromission (teacher training)",
     "nameLocal": "Micromisión Simón Rodríguez",
     "country": "venezuela",
@@ -109441,7 +109647,7 @@
       "teachers"
     ],
     "summaryShort": "Trained university graduates and teachers without a secondary teaching degree as secondary school teachers, first in mathematics and natural sciences and from 2015 in other subjects, to fill teacher shortages.",
-    "evidenceQuality": "not-reviewed",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://www.revistas.upel.edu.ve/index.php/actividadfisicayciencias/article/download/127/180/517",
@@ -109452,12 +109658,43 @@
         "url": "https://uba.edu.ve/wp-content/uploads/2022/03/2.-DOSSIER-IV-JORNADAS-CON-ISBN-08-11-2021.pdf",
         "label": "Universidad Bicentenaria de Aragua",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://web.archive.org/web/20251118214214/https://www.britishcouncil.org.ve/sites/default/files/serespiracambio_version_en_linea.pdf",
+        "label": "British Council and CENAMEC (Internet Archive copy)",
+        "accessed": "2026-12-03"
       }
     ],
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/venezuela-round9.json"
-    }
+      "log": "research/documented/upgrades-r9-1.json"
+    },
+    "summaryLong": "The Simón Rodríguez Micromission (Micromisión Simón Rodríguez) was an Education Ministry program, backed by Official Gazettes 40.468 of 5 August 2014 and 40.939 of 7 July 2016, to train secondary school teachers in subjects that lacked qualified teachers. It was open to graduates in education, primary teachers and university graduates in related fields without a teaching degree, whether or not they were already teaching. The first cohort of about 5,000 began on 4 August 2014 in natural sciences (physics, chemistry and biology) and mathematics. A second cohort of 5,043 began in 2015 in English, Spanish language, physical education, and geography, history and citizenship.\n\nThe training led to the title of secondary school teacher in the subject and then to a specialization. In the English program the ministry worked with the British Council, which gave participants, facilitators and tutors a one-year license to its online course Pathways and ran regional and national workshops, and the British Council's Aptis test served as the entry and exit test, with level B1 required to graduate.",
+    "objectives": [
+      "Close the shortage of qualified secondary school teachers in mathematics, the natural sciences and other subjects",
+      "Transform teaching practice in secondary schools",
+      "Give university graduates without a teaching degree a route to qualify as secondary school teachers"
+    ],
+    "mechanisms": "Participants first took an evaluated introductory course of 520 hours over 13 weeks. Those who passed were authorized to teach as trainee scholarship holders, each in charge of two class sections for a school year under a facilitator experienced in the subject, while attending about 21 hours a week of workshops and seminars; after a report on their teaching practice they received the title of secondary school teacher in their subject. A further school year of teaching with 20 weekly hours of seminars and a final project led to a specialization. National tutors designed the curriculum together with regional facilitators and tutors. In the English program coursework had four strands: pedagogy, the subject and its teaching, teaching practice through participatory action research, and interdisciplinary work.",
+    "impactSummary": "The evidence covers only the English program of the 2015 cohort, and no study compares participants with other teachers. In a book by the British Council and CENAMEC, the 230 English trainees who took the Aptis test both at entry in July 2015 and a year later moved on average from level A1 to A2 (from 2.35 to 3.70 on a six-point scale), after a year that combined the online Pathways course with the rest of the program (Zeuch 2017). With no comparison group, and with some trainees not completing Pathways, the study cannot separate the program's effect from other influences on their English. No study covers the mathematics and science cohorts or effects on students; a survey of trainees, facilitators and tutors in the same book reports only their perceptions.",
+    "keyOutcomes": [
+      {
+        "metric": "Mean Aptis English level of 230 English trainees, July 2015 against July or August 2016",
+        "effect": "2.35 to 3.70 on a six-point scale (from about A1 to A2)",
+        "source": "Zeuch 2017"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Eva M. Zeuch",
+        "year": 2017,
+        "title": "Impacto del curso Pathways en docentes de inglés en formación",
+        "methodology": "descriptive",
+        "journal": "In Se respira cambio: Transformando la enseñanza del inglés en el sistema educativo venezolano, British Council and CENAMEC",
+        "url": "https://web.archive.org/web/20251118214214/https://www.britishcouncil.org.ve/sites/default/files/serespiracambio_version_en_linea.pdf",
+        "keyFinding": "Among 230 trainees in the Micromission English program who took the Aptis test in July 2015 and again in July or August 2016, after the Pathways online course and the rest of the program, the mean level rose from 2.35 to 3.70 on a six-point scale, about one level (A1 to A2); a paired t-test found the difference significant, with no comparison group."
+      }
+    ]
   },
   {
     "id": "venezuela-nuevo-plan-nacional-de-lectura-y-escritura-2025",
