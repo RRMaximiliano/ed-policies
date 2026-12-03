@@ -701,7 +701,7 @@ const G = [
   },
   // Round 9 held-item recoveries.
   {
-    name: "Elementary Education Ordinance (1906)",
+    name: "Aided school managers amendment (1906)",
     nameLocal: "Elementary Education Ordinance, 1906",
     instrument: { type: "law", reference: "Ordinance No. 2 of 1906" },
     yearStart: 1906,
