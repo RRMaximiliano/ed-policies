@@ -58,6 +58,16 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://ces.gob.ec/wp-content/uploads/2019/10/Reglamento-General-a-la-LOES.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2019": false,
+      "Reglamento General a la Ley Orgánica de Educación Superior": false
+    },
+    "error": "curl: (28) Failed to connect to ces.gob.ec port 443 after 20002 ms: Timeout was reached"
+  },
   "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22EC-L1018%22%7D": {
     "status": 200,
     "contentType": "application/json;charset=utf-8",
@@ -290,6 +300,15 @@
       "19 de julio del 2012": true
     }
   },
+  "https://educacionbilingue.gob.ec/wp-content/uploads/2024/12/CODIFICACIO%CC%81N-DE-LA-LEY-ORGA%CC%81NICA-DE-EDUCACIO%CC%81N-INTERCULTURAL.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Juntas Distritales de Resolución de Conflictos": true,
+      "22 de Noviembre 2024": true
+    }
+  },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMDA4MzdlYzEtZDQ4MC00NjRhLWFlOWUtYTYzYmZlZDA0OTBiLnBkZiJ9": {
     "status": 200,
     "contentType": "application/pdf",
@@ -440,6 +459,16 @@
       "MINEDUC-MINEDUC-2023-00010-A": false
     }
   },
+  "https://evaluaciones.evaluacion.gob.ec/BI/historico-ser-bachiller/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ser Bachiller": true,
+      "Se ejecutó a partir de 2013": true,
+      "su última aplicación fue en el Régimen Costa-Galápagos 2020": true
+    }
+  },
   "https://faolex.fao.org/docs/pdf/ecu213672.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -447,6 +476,18 @@
     "checks": {
       "Registro Oficial No. 187 de 21 de abril de 2020": true,
       "Ley Orgánica de Alimentación Escolar": true
+    }
+  },
+  "https://repositorio.uasb.edu.ec/server/api/core/bitstreams/e65ed1f5-b396-4082-8943-8ae18955361c/content": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "decreto del 2 de marzo de 1870": false,
+      "Conservatorio Nacional de Música": false,
+      "el CNM cerró en 1877": false,
+      "26 de abril de 1900": false,
+      "Decreto de Creación del Conservatorio Nacional de Música y Declamación": false
     }
   },
   "https://repositorio.uce.edu.ec/archivos/mrpallasco/VIDI-2026/nov-2026/1.Estatuto.pdf": {
@@ -1120,12 +1161,58 @@
       "Programa de Financiamiento para Instituciones del Sistema de Educación Superior": true
     }
   },
+  "https://www.academiaecuatorianadelalengua.org/ciencias-artes-garcia-moreno/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Conservatorio Nacional de Música se estableció el 28 de febrero de 1870": true,
+      "hasta que en 1877": true,
+      "se cerró definitivamente": true
+    }
+  },
   "https://www.asambleanacional.gob.ec/es/contenido/ley-organica-de-alimentacion-escolar": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-01",
     "checks": {
       "Ley Orgánica de Alimentación Escolar": true
+    }
+  },
+  "https://www.asambleanacional.gob.ec/es/noticia/71418-presidente-de-la-republica-dispuso-publicacion-de": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "10 de abril del 2021": true,
+      "Ley Orgánica de Educación Intercultural": true
+    }
+  },
+  "https://www.asambleanacional.gob.ec/es/noticia/7792-asamblea-nacional-rinde-homenaje-al-conservatorio": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Conservatorio Superior Nacional de Música": true,
+      "fue fundada el 26 de abril de 1900": true
+    }
+  },
+  "https://www.asambleanacional.gob.ec/es/system/files/ro-ref-loes-ro-297-sup-02-08-2018.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "agosto de 2018": true,
+      "LEY ORGÁNICA REFORMATORIA A LA LEY ORGÁNICA DE EDUCACIÓN SUPERIOR": true
+    }
+  },
+  "https://www.caces.gob.ec/wp-content/uploads/2026/10/1.1-BASE-DE-DATOS-IES-LEGALMENTE-RECONOCIDAS-OCTUBRE-2026.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": true,
+      "CONSERVATORIO SUPERIOR NACIONAL DE MÚSICA": true
     }
   },
   "https://www.ces.gob.ec/documentos/Normativa/LOES.pdf": {
@@ -1154,6 +1241,26 @@
       "1664": true,
       "26-01-008": true,
       "Escuela Superior Politécnica del Litoral": true
+    }
+  },
+  "https://www.dspace.espol.edu.ec/server/api/core/bitstreams/7053b205-8b5a-4864-a77f-e9a0cd3e497c/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Normativa: Vigente": true,
+      "R.O. 297-S, 2-VIII-2018": true,
+      "23-IX-2026": true,
+      "Consejo de Aseguramiento de la Calidad de la Educación Superior": true
+    }
+  },
+  "https://www.economicoproductivo.gob.ec/wp-content/uploads/downloads/2026/11/Informe-Ejecucion-PGE_Ene_Sep_y_III-Trim_2026_vf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": true,
+      "Promoción de 7.655 estudiantes del SAFPI": true
     }
   },
   "https://www.epn.edu.ec/historia/": {
@@ -1189,6 +1296,15 @@
       "18 de febrero de 2023": true
     }
   },
+  "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2022/02/Coe-Nacional-Resolucion-jueves-17-de-febrero-del-2022-FINAL-signed-signed.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "17 de febrero de 2022": true,
+      "100% de aforo": true
+    }
+  },
   "https://www.gob.ec/regulaciones/ley-organica-educacion-superior": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1211,6 +1327,25 @@
       "Ley de libertad educativa de las familias del Ecuador No. 69, publicada en el Registro Oficial -S No. 540 de 4 de octubre de 1994": true,
       "Ley de educación para la democracia, publicada en el registro oficial 402 del 22 de noviembre del 2006": true,
       "Ley de Desarrollo Social del Magisterio, publicada en el RO 988 de 15 de julio de 1996": true
+    }
+  },
+  "https://www.gob.ec/sites/default/files/regulations/2024-11/03%20Reglamento%20LOES%202022.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2022": true,
+      "Consejo de Aseguramiento de la Calidad de la Educación Superior": true,
+      "Ley Orgánica de Educación Superior": true,
+      "Decreto Ejecutivo Nro. 742": false,
+      "Decreto Ejecutivo 494": true,
+      "Última Reforma": false,
+      "Reglamento a la Ley Orgánica de Educación Superior": true,
+      "Reglamento General a la Ley Orgánica de Educación Superior": true,
+      "Decreto Ejecutivo No. 742, de 27 de mayo de 2019": true,
+      "Deróguese el Reglamento General a la Ley Orgánica de Educación Superior": true,
+      "21-jul.-2022": true,
+      "Estado: Vigente": true
     }
   },
   "https://www.gob.ec/sites/default/files/sign/procedure-CES-CPA-DPTN-001-20261010121212-20418931-signed.pdf": {
@@ -1287,6 +1422,23 @@
       "capacitación": true,
       "certificación": true,
       "restaurado por Decreto Ejecutivo No. 1494": true
+    }
+  },
+  "https://www.unesco.org/es/early-childhood-education/ecuador-implements-family-care-service-early-childhood-promote-education-and-development": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "implementó SAFPI a nivel nacional en 2018": true
+    }
+  },
+  "https://www.unicef.org/ecuador/media/10156/file/Ecuador_encuestas_covid_educacion.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "MINEDUC lanzó el Plan educativo Aprendamos juntos en casa": true,
+      "11 de marzo del 2020": true
     }
   },
   "https://www.unicef.org/ecuador/sites/unicef.org.ecuador/files/2022-06/1.%20TdR%209175932%20Modelo%20Educativo%20UBP.pdf": {
