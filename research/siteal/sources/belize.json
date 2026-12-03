@@ -52,10 +52,12 @@
   "https://agm.gov.bz/uploads/laws/6aac65ffae076_Act_No._17_of_2026_Technical_and_Vocational_Education_and_Training_Act__2006.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "TECHNICAL AND VOCATIONAL EDUCATION AND TRAINING ACT, 2026": true,
-      "16th September, 2026": true
+      "16th September, 2026": true,
+      "I assent": true,
+      "This Act shall come into force on a date to be appointed by the Minister by Order": true
     }
   },
   "https://agm.gov.bz/uploads/laws/6aac67cb5669b_Act_No._18_of_2026_Education_Act__2026.pdf": {
@@ -69,6 +71,37 @@
       "between five years and sixteen years of age": true,
       "EDUCATION ACT, 2026": true,
       "National Student Assessment System": true
+    }
+  },
+  "https://archives.gov.bz/assessment-studies-report/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://archives.gov.bz/new-belize-today/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://decfinder.devme.ai/dec/project-assistance-completion-report-training-for-employment-and-productivity-tep-project-no-505-0020": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "training for employment and productivity (TEP) project no. 505-0020": true,
+      "9/85-9/93": true,
+      "Project assistance completion report": true
+    }
+  },
+  "https://decfinder.devme.ai/dec/training-for-employment-and-productivity": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1985": true,
+      "Training for employment and productivity": true
     }
   },
   "https://digitallibrary.un.org/nanna/record/4025121/files/CEDAW_C_BLZ_5-6-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0": {
@@ -101,7 +134,18 @@
       "Teacher training in Belize began in 1954": true,
       "St. George’s Teachers’ College": true,
       "In 1965, the two colleges": true,
-      "Training College (BTTC)": true
+      "Training College (BTTC)": true,
+      "the effort faded": true,
+      "as external funding ended": true
+    }
+  },
+  "https://electricscotland.com/independence/sip/educationalsyst04educgoog.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "THE EDUCATION ORDINANCE, 1892": false,
+      "PROMOTION OF EDUCATION": false
     }
   },
   "https://files.eric.ed.gov/fulltext/ED448087.pdf": {
@@ -143,6 +187,17 @@
       "primary and 22 secondary schools": true
     }
   },
+  "https://obra-gruesa.cultura.gob.cl/wp-content/uploads/2024/10/Distance_education-2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1976": true,
+      "Belize’s REAP programme": true,
+      "Government signs agreement for REAP pilot programme": false,
+      "Government signs agreement for R E A P pilot programme": true
+    }
+  },
   "https://s3.us-east-2.amazonaws.com/cdn.miraquetemiro.org/Education-Act-Belize_12eef1983189b988ee2d5e25234171b0.pdf": {
     "status": 200,
     "contentType": "binary/octet-stream",
@@ -153,6 +208,26 @@
       "24th April, 1991": true
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P006101&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006101": true,
+      "Primary Education Development Project": true,
+      "1991-12-05": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/1999": true
+    }
+  },
+  "https://studylib.net/doc/27343988/education-in-belize-a-historical-perspective---chapter-1": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The 1892 Education Ordinance re-established a Board": false
+    }
+  },
   "https://ub.edu.bz/wp-content/uploads/2025/08/Student-Handbook-Aug-5-2025.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -160,6 +235,17 @@
     "checks": {
       "On August 1, 2000, the University of Belize (UB) was born from a merger of five": true,
       "the Belize Teachers’ Training College (BTTC)": true
+    }
+  },
+  "https://ub.edu.bz/wp-content/uploads/2026/04/UB-ACADEMIC-CATALOG-2025-2026-0.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "University College of Belize (UCB) established in 1986": true,
+      "amalgamate UCB with four": true,
+      "On 1st August 2000 the University of Belize opened its doors": true,
+      "BELCAST gave way to the University College of Belize (UCB) established in 1986": true
     }
   },
   "https://uwispace.sta.uwi.edu/bitstreams/3a58a3dc-aedf-4ff2-abbf-9c89e8a9e1c4/download": {
@@ -182,6 +268,15 @@
       "Education Ordinance, No. 3": true,
       "(1962). Education Ordinance, No. 3": true,
       "an advisory body": true
+    }
+  },
+  "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/f9a078f7-45d0-44aa-bd3d-53a040085f32/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Belize College of Arts, Sciences and Technology (BELCAST)": true,
+      "officially opened in September 1979": true
     }
   },
   "https://www.agm.gov.bz/uploads/laws/65ea369d3c55c_Act_No._02_of_2024_National_Accreditation_Council_of_Belize__Amendment__Act__2024.pdf": {
@@ -209,6 +304,18 @@
       "Belize Education Sector Reform Programme II": true,
       "Date of Approval May, 2015": true,
       "Status Under Implementation": true
+    }
+  },
+  "https://www.caribank.org/sites/default/files/publication-resources/PCVR_EnhancementofTVET-Belize_Executive%20Summarywith%20ManagementResponse.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In October 2000": true,
+      "a project aimed at enhancing TVET": true,
+      "Completion of implementation": true,
+      "2009-06-30": true,
+      "Belize Education Sector Strategy 1999-2003": true
     }
   },
   "https://www.mcc.gov/news-and-events/release/release-062624-mcc-board-approves-grants-for-belize-and-sierra-leone/": {
