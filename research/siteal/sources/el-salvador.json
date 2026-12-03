@@ -8,6 +8,19 @@
       "10 de mayo de 2025": false
     }
   },
+  "https://documents1.worldbank.org/curated/en/343741468037467031/pdf/ICR0000118.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the closure of the 1995-2005 10-Year Plan": true,
+      "the start of the implementation of Plan 2021": true,
+      "EDUCATION REFORM PROJECT": true,
+      "05/07/1998": true,
+      "P050612": true,
+      "06/30/2006": true
+    }
+  },
   "https://elpueblosv.com/2025/05/10/gobierno-entrega-tabletas-a-estudiantes-de-primer-grado-en-santa-rosa-de-lima/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -122,6 +135,55 @@
     },
     "error": "curl: (60) SSL certificate problem: certificate has expired"
   },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P007146": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P007150": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P007155": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P007156": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P007169": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P041680": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P126364": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://rd.udb.edu.sv/bitstreams/4b593357-84ec-426f-b598-21e6b469e6ed/download": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -149,6 +211,15 @@
       "el actual gobierno (2019-2024), el INFOD": true
     }
   },
+  "https://revistas.uniandes.edu.co/index.php/vys/article/download/7549/7968": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Noviembre 1995": true,
+      "el MINED publicó el Plan Decenal de Educación": true
+    }
+  },
   "https://scm.oas.org/pdfs/2026/CIDH/IA2025_REDESCA_ES.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -156,6 +227,83 @@
     "checks": {
       "Mi Nueva Escuela": true,
       "lanzada en 2022": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007146&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007146": true,
+      "1969-06-03": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/1974 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007150&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007150": true,
+      "1974-06-04": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/1982 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007155&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007155": true,
+      "1978-05-18": true,
+      "\"status\":\"Closed\"": true,
+      "6/30/1985 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007156&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007156": true,
+      "1979-06-21": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/1987 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007169&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007169": true,
+      "1995-09-28": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/2001 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P041680&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P041680": true,
+      "1997-08-28": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/2005 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P126364&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P126364": true,
+      "2011-12-13": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/2018 12:00:00 AM": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10033.pdf": {
@@ -672,6 +820,20 @@
       "Ministry of Education slowly abandoned educational television in the late 1970s and early 1980s": true
     }
   },
+  "https://www.camjol.info/index.php/RyR/article/download/18716/22624": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley Orgánica de la Educación Pública": true,
+      "11 de diciembre de 1941": true,
+      "fue sucedida por la Ley General de Educación de 1971": true,
+      "Ley General de Educación. Decreto 381": true,
+      "19 de julio de 1971": true,
+      "Ley General de Educación de 1971, 1990 y 1996 respectivamente": true,
+      "Dieciocho años y once meses": true
+    }
+  },
   "https://www.diarioelsalvador.com/depais/entregan-tabletas-a-alumnos-de-primer-grado-en-ciudad-el-triunfo/655913": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -721,7 +883,10 @@
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
-    "checks": {}
+    "checks": {
+      "1972": true,
+      "Ley Orgánica de la Universidad de El Salvador": true
+    }
   },
   "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2016/09/BB6D0.PDF": {
     "status": 200,
@@ -750,6 +915,15 @@
       "DECRETO No. 54": true,
       "cinco días del mes de diciembre de dos mil veintidós": true,
       "Roque Dalton": true
+    }
+  },
+  "https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&data=DocumentosBoveda%252FD%252F2%252F1970-1979%252F1972%252F10%252F88A30.PDF&fecha=18%2F10%2F1972&number=559664&numero=LEY%3DORGANICA%3DDE%3DLA%3DUNIVERSIDAD%3DDE%3DEL%3DSALVADOR&singlePage=false": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Derogada": true,
+      "Nº 597, del 29 de abril de 1999": true
     }
   },
   "https://www.laprensagrafica.com/amp/elsalvador/Bukele-promete-remodelar-1000-escuelas-en-un-ano-20220907-0061.html": {
