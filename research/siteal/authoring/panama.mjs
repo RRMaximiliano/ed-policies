@@ -77,6 +77,7 @@ const L = {
 function label(url) {
   const h = new URL(url).hostname;
   if (h === 'infojuridica.procuraduria-admon.gob.pa' && /[?&]numsec=(293|310|5217|7676|7768|14060)$/.test(url)) return 'Infojurídica (Procuraduría de la Administración)';
+  if (h === 'centroinvestigacionhumanidades.up.ac.pa') return 'Cátedra (Universidad de Panamá)';
   if (h === 'uphacialaluz.com') return 'Universidad de Panamá (Hacia la Luz)';
   if (h === 'viceipup.up.ac.pa') return 'Scientia (Universidad de Panamá)';
   if (h === 'web.archive.org' && url.includes('gacetaoficial.gob.pa/')) return 'Gaceta Oficial (Internet Archive copy)';
@@ -233,7 +234,8 @@ const G = [
     yearExpect: ["29/05/1935", "POR EL CUAL SE CREA LA UNIVERSIDAD DE PANAMA"],
     statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
     statusExpect: ["24/09/1946", "se denomina “Universidad de Panamá” a la Universidad oficial"],
-    note: "Law 48 replaced the founding decree’s organization of the institution with an autonomy framework.",
+    urls: ["https://centroinvestigacionhumanidades.up.ac.pa/sites/centroinvestigacionhumanidades/files/2025-07/Denis%20Javier%20Ch%C3%A1vez.pdf"],
+    note: "Law 48 replaced the founding decree’s organization of the institution with an autonomy framework. A University of Panama history (Cátedra, 2025) presents the 1946 law as the instrument that instituted the University of Panama and developed its autonomy after the 1935 decree.",
   },
   {
     name: "Santiago Normal School",
@@ -256,12 +258,10 @@ const G = [
     types: ["governance"],
     pops: ["tertiary"],
     summary: "Established autonomous governance at the University of Panama and protected freedom of teaching and research.",
-    urls: ["https://uphacialaluz.com/2026/11/19/metamorfosis-juridica-de-la-universidad-de-panama/"],
+    urls: ["https://uphacialaluz.com/2026/11/19/metamorfosis-juridica-de-la-universidad-de-panama/", "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060"],
     yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
     yearExpect: ["24/09/1946", "DE AUTONOMIA UNIVERSITARIA"],
-    statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
-    statusExpect: ["03/06/1969", "POR EL CUAL SE REORGANIZA LA UNIVERSIDAD DE PANAMA"],
-    note: "Decree 144 implemented a new university governance structure in 1969, with the rector appointed by the executive.",
+    note: "Held for status (round 6 second read): no source names an instrument that replaced Law 48. Infojurídica records only a 1963 amendment to its article 4 and no repeal; Cabinet Decree 144 of 1969 reorganized the university without a repeal clause (it cites article 14 of Law 48 for the university's land), and Law 11 of 1981 repeals Decree 144 but not Law 48. The University of Panama legal history goes from the 1946 Constitution to Decree 144 without mentioning Law 48.",
   },
   {
     name: "University of Panama reorganization decree",
@@ -272,7 +272,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Reorganized the University of Panama’s governing bodies and gave the executive responsibility for appointing its rector.",
+    summary: "Reorganized the University of Panama for its reopening, placing it under a governing board chaired by the Minister of Education that elected the rector.",
     urls: ["https://uphacialaluz.com/2026/11/19/metamorfosis-juridica-de-la-universidad-de-panama/"],
     yearUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
     yearExpect: ["03/06/1969", "POR EL CUAL SE REORGANIZA LA UNIVERSIDAD DE PANAMA"],

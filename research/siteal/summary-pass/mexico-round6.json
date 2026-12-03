@@ -1,0 +1,114 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "results": [
+    {
+      "id": "mexico-decreto-estableciendo-una-secretaria-de-estado-1921",
+      "verdict": "OK",
+      "current": "Created the federal education secretariat and assigned it responsibility for federal schools, the National University, libraries and arts institutions.",
+      "evidenceUrl": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2023/08/Decreto-creacion-Secretaria-de-Educacion-Publica.pdf",
+      "evidenceQuote": "Corresponde a la Secretaría de Educación Pública, entre tanto se expide la ley completa de Secretarías de Estado",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1934 (DOF index page listing the title of the 1934 secretariats law)",
+          "correct": "held: no source names the instrument that replaced the 1921 decree",
+          "evidenceUrl": "https://dof.gob.mx/index_113.php?day=06&month=04&year=1934",
+          "note": "The index page shows only the title of the 1934 law; the scan is not online and no official history or legal digest found names it as the successor. Moved to held."
+        }
+      ],
+      "note": "Summary matches the decree. Moved to held for status."
+    },
+    {
+      "id": "mexico-instituto-federal-de-capacitacion-del-magisterio-1944",
+      "verdict": "OK",
+      "current": "Trained serving teachers without credentials through correspondence courses and in-person instruction.",
+      "evidenceUrl": "https://www.scielo.org.mx/scielo.php?pid=S1665-899X2018000300237&script=sci_arttext",
+      "evidenceQuote": "la solución más viable sería la enseñanza por correspondencia y su complementación con cursos orales intensivos"
+    },
+    {
+      "id": "mexico-ley-constitutiva-de-la-universidad-nacional-de-1910",
+      "verdict": "OK",
+      "current": "Established the National University and brought existing preparatory and professional schools into it.",
+      "evidenceUrl": "https://abogadogeneral.unam.mx/PDFS/COMPENDIO/1.pdf",
+      "evidenceQuote": "La Universidad quedará constituida por la reunión de las Escuelas Nacionales Preparatoria, de Jurisprudencia, de Medicina, de Ingenieros",
+      "note": "UNAM records partial repeal by the 1914 Huerta-era law and a September 1914 decree, and full replacement by the 1929 law; the 1929 end year follows the UNAM record."
+    },
+    {
+      "id": "mexico-ley-organica-de-la-educacion-publica-1941",
+      "verdict": "OK",
+      "current": "Set the national framework for public education from preschool through higher education and included out-of-school and special education.",
+      "evidenceUrl": "https://www.uv.mx/opc/files/2017/10/Ley-Federal-de-Educacion.pdf",
+      "evidenceQuote": "Se abroga la Ley Orgánica de la Educación Pública, reglamentaria de los artículos 3°, 31, fracción I; 73, fracciones X y XXV, y 123",
+      "note": "The 1941 text itself is not online (the DOF link is an index page); dates and repeal are confirmed by the 1973 law. The levels listed in the summary were not checked against the 1941 text."
+    },
+    {
+      "id": "mexico-ley-organica-de-la-universidad-autonoma-de-1933",
+      "verdict": "OK",
+      "current": "Gave the university authority to organize itself, set its courses and award degrees, and transferred property and a federal grant to it.",
+      "evidenceUrl": "https://abogadogeneral.unam.mx/PDFS/COMPENDIO/Cronologico/53.pdf",
+      "evidenceQuote": "La Universidad Autónoma de México, se organizará libremente dentro de los lineamientos generales señalados por la presente ley."
+    },
+    {
+      "id": "mexico-ley-organica-de-la-universidad-nacional-autonoma-1944",
+      "verdict": "OK",
+      "current": "Defines UNAM as an autonomous public institution and establishes its governing bodies and authority over its programs, degrees and property.",
+      "evidenceUrl": "https://abogadogeneral.unam.mx/legislacion/abogen/documento.html?doc_id=15",
+      "evidenceQuote": "La Universidad Nacional Autónoma de México es una corporación pública -organismo descentralizado del Estado- dotada de plena capacidad jurídica"
+    },
+    {
+      "id": "mexico-ley-organica-de-la-universidad-nacional-de-1929",
+      "verdict": "OK",
+      "current": "Granted the National University autonomy and established its governing bodies and relationship with the federal government.",
+      "evidenceUrl": "https://abogadogeneral.unam.mx/PDFS/COMPENDIO/34.pdf",
+      "evidenceQuote": "Derogada por la Ley Orgánica de la Universidad Autónoma de México, del 21 de octubre de 1933."
+    },
+    {
+      "id": "mexico-ley-que-crea-el-comite-administrador-del-1944",
+      "verdict": "OK",
+      "current": "Created a federal committee to plan, contract and oversee the construction of schools.",
+      "evidenceUrl": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5126646",
+      "evidenceQuote": "el cual abroga la \" Ley que crea al Comité Administrador del Programa Federal de Construcción de Escuelas publicada en el mismo órgano informativo el 10 de abril de 1944"
+    },
+    {
+      "id": "mexico-ley-que-establece-la-campana-nacional-contra-el-1944",
+      "verdict": "OK",
+      "current": "Required literate adults within specified ages to teach at least one person to read and write and organized a national campaign to support that instruction.",
+      "evidenceUrl": "https://diariooficial.segob.gob.mx/nota_detalle_popup.php?codigo=5745936",
+      "evidenceQuote": "estableció como obligación para todo mexicano mayor de 18 años y menor de 60 que supiera leer y escribir en español, enseñar al menos a otro habitante",
+      "recordProblems": [
+        {
+          "field": "note",
+          "current": "The permanent literacy measures law expressly repealed the 1944 emergency law",
+          "correct": "The 1975 National Adult Education Law expressly repealed it; a 1946 decree had prolonged the campaign until the 1947 permanent measures law took effect",
+          "evidenceUrl": "https://tesiunamdocumentos.dgb.unam.mx/pmig2017/0020433/0020433.pdf",
+          "note": "The 1947 end year stands (replacement by the permanent measures law); only the research note was wrong. Fixed in the authoring table."
+        }
+      ]
+    },
+    {
+      "id": "mexico-plan-nacional-para-el-mejoramiento-y-la-1959",
+      "verdict": "OK",
+      "current": "Expanded primary schooling by adding classrooms and teachers to meet demand and improve access for school-age children.",
+      "evidenceUrl": "https://gaceta.diputados.gob.mx/PDF/62/2015/abr/20150408-IX.pdf",
+      "evidenceQuote": "se propuso incorporar a todos los níños de 6 a 14 años a ese nivel escolar. En ese periodo casi se duplicó el número de docentes"
+    },
+    {
+      "id": "mexico-ley-organica-del-instituto-politecnico-nacional-1949",
+      "verdict": "RECOVERED",
+      "current": "Gave the National Polytechnic Institute its first law setting its aims and functions as a dependency of the Ministry of Education.",
+      "evidenceUrl": "https://sappi.ipn.mx/cgpi/archivos_anexo/20071188_5233.pdf",
+      "evidenceQuote": "A fines de 1949 se expidió la primera Ley Orgánica del Instituto Politécnico Nacional ... En 1956 se expidió la segunda Ley Orgánica, en 1974 la tercera",
+      "note": "Ended 1956 on the successor rule: the IPN study names the second organic law; the 1974 law (Acta Politécnica Mexicana, 1978) repeals the organic law published in the DOF of 31 December 1956."
+    },
+    {
+      "id": "mexico-reforma-al-articulo-3o-constitucional-de-1946-1946",
+      "verdict": "RECOVERED",
+      "current": "Defines state education as secular, democratic and national and aimed at developing all human faculties, replacing the 1934 socialist education text.",
+      "evidenceUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_041_30dic46_ima.pdf",
+      "evidenceQuote": "Será democrático, considerando a la democracia no solamente como una estructura jurídica y un régimen político, sino como un sistema de vida",
+      "note": "Not in the held file; added as a gap row. DOF scan read with OCR. Active on the rule used for the 1980, 1993 and 2002 Article 3 reform rows: its clauses remain in the current constitution (CPEUM.pdf, checked)."
+    }
+  ]
+}

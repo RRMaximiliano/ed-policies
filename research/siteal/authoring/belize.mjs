@@ -32,7 +32,7 @@ const G = [
     types: ["governance"],
     pops: ["primary"],
     summary: "Established rules for the oversight and funding of schools in British Honduras.",
-    note: "The British Board of Education’s historical account reproduces the ordinance. The 1926 ordinance is a likely replacement, but a checkable text establishing the relationship is still needed.",
+    note: "The British Board of Education’s historical account reproduces the ordinance. The 1926 ordinance is a likely replacement, but a checkable text establishing the relationship is still needed. Round 6 second read: no online text of the 1892 ordinance or of its repeal was found; a 1905 revised edition cites Ordinance No. 3 of 1876 for aided denominational schools, so the 1892 instrument and its successor stay unverified.",
   },
   {
     name: "Education Ordinance (1926)",
@@ -43,7 +43,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["primary"],
-    summary: "Established a Board of Education to oversee government-aided denominational elementary schools in British Honduras.",
+    summary: "Placed the colony’s subsidized denominational elementary schools under a Board of Education appointed under the ordinance.",
     yearUrl: "https://files.eric.ed.gov/fulltext/ED448087.pdf",
     yearExpect: ["Education Ordinance, 1926 (No. 14 of 1926"],
     statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
@@ -77,7 +77,7 @@ const G = [
     summary: "Shifted responsibility for education administration to the ministry and made the Board of Education an advisory body.",
     yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
     yearExpect: ["(1962). Education Ordinance, No. 3", "an advisory body"],
-    note: "The 1991 Education Act repealed the prior Education Act in Chapter 29 of the 1980–1990 revision. The link between Chapter 29 and Ordinance 3 of 1962 must still be checked.",
+    note: "The 1991 Education Act repealed the prior Education Act in Chapter 29 of the 1980–1990 revision. The link between Chapter 29 and Ordinance 3 of 1962 must still be checked. Round 6 second read: the 1991 Act (Chapter 36) has a section on the repeal of the Education Act and savings, but no online text found ties that Act to Ordinance No. 3 of 1962, so it stays held.",
   },
   {
     name: "Belize Teachers’ Training College",

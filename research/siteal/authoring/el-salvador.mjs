@@ -175,7 +175,7 @@ const G = [
     summary: "Founded the University of El Salvador and the College of La Asunción.",
     yearUrl: "https://memoria.ues.edu.sv/linea-de-tiempo/la-fundacion-de-la-ues-y-los-primeros-anos-de-su-existencia/",
     yearExpect: ["16 de febrero de 1841", "Universidad de El Salvador"],
-    note: "The university gives the founding date and identifies the 1847 statutes. A recent citation showing the founding decree remains operative or a source establishing its replacement is still needed.",
+    note: "The university gives the founding date and identifies the 1847 statutes. A recent citation showing the founding decree remains operative or a source establishing its replacement is still needed. Round 6 second read: the UES timeline names no later instrument that replaced the 1841 decree (the first organic law found is Decree 122 of 1951), so it stays held.",
   },
   {
     name: "Primary education reform (1940)",
@@ -216,12 +216,12 @@ const G = [
     active: false,
     types: ["teacher-reform"],
     pops: ["teachers"],
-    summary: "Centralized teacher preparation and trained instructors for basic and secondary education and physical education.",
+    summary: "Centralized the training of teachers for the first three cycles of basic education and for upper secondary school until its closure in 1980.",
     yearUrl: "https://rd.udb.edu.sv/bitstreams/4b593357-84ec-426f-b598-21e6b469e6ed/download",
     yearExpect: ["entre 1968 y 1980 con la creación", "de la Ciudad Normal \"Alberto Masferrer\""],
     statusUrl: "https://rd.udb.edu.sv/bitstreams/4b593357-84ec-426f-b598-21e6b469e6ed/download",
     statusExpect: ["cierre de la Ciudad Normal en 1980"],
-    note: "The university study documents the opening, the scope and the closure of this national teacher training center.",
+    note: "The university study documents the opening, the scope and the closure of this national teacher training center. Round 6 second read: no creating decree or law was found online, so the row names the 1968 reform as its origin; the study does not mention physical education.",
   },
   {
     name: "Education reform (1968)",

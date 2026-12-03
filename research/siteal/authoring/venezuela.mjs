@@ -25,6 +25,7 @@ const EPT_2003 = 'https://web.archive.org/web/20091214201851/http://www.oei.es/q
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "revistas.uptc.edu.co") return "Revista Historia de la Educación Latinoamericana";
   if (h === "www.idpucv.net") return "Instituto de Derecho Público, Universidad Central de Venezuela";
   if (h === "vlexvenezuela.com") return "Tribunal Supremo de Justicia (copy at vLex)";
   if (h === "revistas.upel.edu.ve") return "Universidad Pedagógica Experimental Libertador";
@@ -275,16 +276,16 @@ const G = [
     nameLocal: "Decreto Ley de Universidades",
     instrument: { type: "decree", reference: "Decreto Ley Nº 458" },
     yearStart: 1958,
-    yearEnd: 1970,
-    active: false,
+    active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Restored university autonomy and established the rules for university governance that were revised by the 1970 Universities Law.",
+    summary: "Recognizes the autonomy of universities and sets the rules for their governance, in the text partly reformed and republished as the 1970 Universities Law.",
+    urls: ["https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/2533/2395/3889"],
     yearUrl: "https://www.viceacademico.uc.edu.ve/leyes/universidades",
     yearExpect: ["Decreto Ley No.458 de 5 de Diciembre de 1958"],
     statusUrl: "https://www.viceacademico.uc.edu.ve/leyes/universidades",
-    statusExpect: ["Gaceta Oficial No.1429, Extraordinario, del 8 de septiembre de 1970", "Las Universidades son autónomas"],
-    note: "The 1970 Universities Law revised the 1958 framework and appears separately in the catalog.",
+    statusExpect: ["Gaceta Oficial No.1429, Extraordinario, del 8 de septiembre de 1970", "Las Universidades son autónomas", "Se deroga la Ley de Universidades del 2 de agosto de 1953"],
+    note: "Round 6 second read: active. The 1970 Universities Law reformed Decree-Law 458 rather than replacing it (a history in Revista Historia de la Educación Latinoamericana: \"la Ley de Universidades de 1970, la cual reforma el decreto ley N° 458\"), and the republished 1970 text keeps the 1958 article repealing the 1953 law. Under the amending-law rule the decree-law stays in force in its 1970 text, which also appears separately in the catalog.",
   },
 ];
 

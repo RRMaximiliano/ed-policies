@@ -38,45 +38,6 @@
     "_note": "UNAM’s legal archive records partial repeal in 1914 and supersession of the founding law by the 1929 organic law."
   },
   {
-    "id": "mexico-decreto-estableciendo-una-secretaria-de-estado-1921",
-    "entryType": "listed",
-    "name": "Creation of the Secretariat of Public Education",
-    "nameLocal": "Decreto estableciendo una Secretaría de Estado que se denominará Secretaría de Educación Pública",
-    "acronym": "SEP",
-    "country": "mexico",
-    "instrument": {
-      "type": "decree",
-      "reference": "28/09/1921, DOF 03/10/1921"
-    },
-    "yearStart": 1921,
-    "yearEnd": 1934,
-    "isActive": false,
-    "implementationStatus": "ended",
-    "policyTypes": [
-      "governance"
-    ],
-    "affectedPopulations": [
-      "all"
-    ],
-    "summaryShort": "Created the federal education secretariat and assigned it responsibility for federal schools, the National University, libraries and arts institutions.",
-    "evidenceQuality": "not-reviewed",
-    "sources": [
-      {
-        "url": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2023/08/Decreto-creacion-Secretaria-de-Educacion-Publica.pdf",
-        "label": "SEP",
-        "accessed": "2026-12-03"
-      },
-      {
-        "url": "https://dof.gob.mx/index_113.php?day=06&month=04&year=1934",
-        "label": "Diario Oficial de la Federación",
-        "accessed": "2026-12-03"
-      }
-    ],
-    "_yearUrl": "https://educacionbasica.sep.gob.mx/wp-content/uploads/2023/08/Decreto-creacion-Secretaria-de-Educacion-Publica.pdf",
-    "_statusUrl": "https://dof.gob.mx/index_113.php?day=06&month=04&year=1934",
-    "_note": "The decree amended the 1917 secretariats law and explicitly made the assignment of bodies provisional. The 1934 secretariats law replaced the 1917 framework and assigned powers to the continuing SEP."
-  },
-  {
     "id": "mexico-ley-organica-de-la-universidad-nacional-de-1929",
     "entryType": "listed",
     "name": "National University of Mexico autonomy law (1929)",
@@ -183,7 +144,7 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
@@ -381,7 +342,86 @@
     ],
     "_yearUrl": "https://diariooficial.segob.gob.mx/nota_detalle_popup.php?codigo=5745936",
     "_statusUrl": "https://tesiunamdocumentos.dgb.unam.mx/pmig2017/0020433/0020433.pdf",
-    "_note": "The permanent literacy measures law expressly repealed the 1944 emergency law and its extensions. Sources differ on the August signature day and agree on the promulgation year."
+    "_note": "The 1975 National Adult Education Law (transcribed in the UNAM thesis) expressly repealed the 1944 law and records that a 1946 decree prolonged the campaign until the permanent literacy measures law, issued 2 January 1947, took effect; the end year is that 1947 replacement. Sources differ on the August signature day and agree on the promulgation year."
+  },
+  {
+    "id": "mexico-reforma-al-articulo-3o-constitucional-de-1946-1946",
+    "entryType": "listed",
+    "name": "Constitutional reform on secular, democratic and national education (1946)",
+    "nameLocal": "Reforma al artículo 3o constitucional de 1946",
+    "country": "mexico",
+    "instrument": {
+      "type": "law",
+      "reference": "DOF 30/12/1946"
+    },
+    "yearStart": 1946,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "governance",
+      "curriculum"
+    ],
+    "affectedPopulations": [
+      "all"
+    ],
+    "summaryShort": "Defines state education as secular, democratic and national and aimed at developing all human faculties, replacing the 1934 socialist education text.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_041_30dic46_ima.pdf",
+        "label": "Cámara de Diputados",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+        "label": "Cámara de Diputados",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+        "label": "Cámara de Diputados",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
+    "_statusUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+    "_note": "Recovered (round 6 second read). The DOF scan of 30/12/1946 (decree of 16/12/1946, OCR read) rewrote Article 3: education free of any religious doctrine, democratic as a system of life, national, and aimed at the harmonious development of all human faculties. Active on the same rule as the 1980, 1993 and 2002 reform rows: the current text keeps these clauses (the democracy and nationality definitions and the harmonious development clause)."
+  },
+  {
+    "id": "mexico-ley-organica-del-instituto-politecnico-nacional-1949",
+    "entryType": "listed",
+    "name": "National Polytechnic Institute first organic law",
+    "nameLocal": "Ley Orgánica del Instituto Politécnico Nacional",
+    "acronym": "IPN",
+    "country": "mexico",
+    "instrument": {
+      "type": "law",
+      "reference": "31/12/1949, DOF 02/01/1950"
+    },
+    "yearStart": 1949,
+    "yearEnd": 1956,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "tvet",
+      "governance"
+    ],
+    "affectedPopulations": [
+      "secondary",
+      "tertiary"
+    ],
+    "summaryShort": "Gave the National Polytechnic Institute its first law setting its aims and functions as a dependency of the Ministry of Education.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://sappi.ipn.mx/cgpi/archivos_anexo/20071188_5233.pdf",
+        "label": "Instituto Politécnico Nacional",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://sappi.ipn.mx/cgpi/archivos_anexo/20071188_5233.pdf",
+    "_statusUrl": "https://sappi.ipn.mx/cgpi/archivos_anexo/20071188_5233.pdf",
+    "_note": "Recovered (round 6 second read): the IPN study names the succession of organic laws (1949, 1956, 1974, 1981) and says the first three made the IPN a dependency of the federal administration. The 1974 law, reproduced in Acta Politécnica Mexicana (1978), repeals the organic law published in the DOF of 31 December 1956, which confirms the second law's year."
   },
   {
     "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
@@ -519,12 +559,12 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       },
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
         "label": "Cámara de Diputados",
-        "accessed": "2026-11-30"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
@@ -640,12 +680,12 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       },
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
         "label": "Cámara de Diputados",
-        "accessed": "2026-11-30"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
@@ -806,12 +846,12 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       },
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
         "label": "Cámara de Diputados",
-        "accessed": "2026-11-30"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
@@ -928,12 +968,12 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       },
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
         "label": "Cámara de Diputados",
-        "accessed": "2026-11-30"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
@@ -1053,12 +1093,12 @@
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
         "label": "Cámara de Diputados",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-03"
       },
       {
         "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
         "label": "Cámara de Diputados",
-        "accessed": "2026-11-30"
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum_art.htm",
