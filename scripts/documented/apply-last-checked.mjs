@@ -74,13 +74,18 @@ async function readDir(dir, kindOf) {
   return out;
 }
 
+/** The kind of a file in research/documented, or null for files that are not check logs.
+ *  Upgrade files are named by group: upgrades-<letter>.json, and upgrades-r<round>-<n>.json
+ *  from round 6 on. */
+export function documentedLogKind(name) {
+  if (/^fixes-\d+\.json$/.test(name)) return 'fixes';
+  if (/^upgrades-(?:[a-z]|r\d+-\d+)\.json$/.test(name)) return 'upgrades';
+  if (/^check-\d+\.json$/.test(name)) return 'check';
+  return null;
+}
+
 export async function loadCheckLogs() {
-  const documented = await readDir('research/documented', (n) => {
-    if (/^fixes-\d+\.json$/.test(n)) return 'fixes';
-    if (/^upgrades-[a-z]\.json$/.test(n)) return 'upgrades';
-    if (/^check-\d+\.json$/.test(n)) return 'check';
-    return null;
-  });
+  const documented = await readDir('research/documented', documentedLogKind);
   const passes = await readDir('research/siteal/summary-pass', () => 'pass');
   return [...documented, ...passes];
 }
