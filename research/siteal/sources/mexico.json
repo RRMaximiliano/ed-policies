@@ -207,6 +207,28 @@
       "el programa ha sido suprimido": false
     }
   },
+  "https://documents1.worldbank.org/curated/en/262671468299088872/pdf/ICR0000436.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/629991468049140635/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/935211489413538931/pdf/Mexico-MX-Upper-Secondary-Education-DPL.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "MUSE3 was approved on December 16, 2013, and closed on schedule on September 30, 2015": true,
+      "Third Upper Secondary Education DPL ( P147244 )": true,
+      "MUSE3 was approved on December 16, 2013": true
+    }
+  },
   "https://dof.gob.mx/index_111.php?day=23&month=01&year=1942": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -900,7 +922,8 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "A fines de 1949 se expidió la primera Ley Orgánica del Instituto Politécnico Nacional": true,
-      "En 1956 se expidió la segunda Ley Orgánica": true
+      "En 1956 se expidió la segunda Ley Orgánica": true,
+      "El Instituto Politécnico Nacional (IPN) es una dependencia": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P007571&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
@@ -951,6 +974,18 @@
       "\"closingdate\":\"6/30/1997": true
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007716&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007716": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/1998": true,
+      "Initial Education Project": true,
+      "1992-09-08": true
+    }
+  },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P007725&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
     "status": 200,
     "contentType": "text/plain; charset=utf-8",
@@ -975,6 +1010,42 @@
       "\"closingdate\":\"6/30/2003": true
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P049895&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P049895": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/2006": true,
+      "Higher Education Financing Project": true,
+      "1998-06-04": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P112262&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P112262": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/2011": true,
+      "Upper Secondary Education (MUSE) Development Policy Loan": true,
+      "2010-05-11": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P126297&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P126297": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"11/29/2013": true,
+      "Second Programmatic Upper Secondary Education Development Policy Loan": true,
+      "2012-03-13": true
+    }
+  },
   "https://sidof.segob.gob.mx/notas/4688955": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -982,6 +1053,15 @@
     "checks": {
       "Programa Nacional de Educación, Cultura, Recreación y Deporte 1984-1988": true,
       "21-09-1984": true
+    }
+  },
+  "https://sidof.segob.gob.mx/notas/4734104": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY Orgánica del Instituto Politécnico Nacional": true,
+      "16-12-1974": true
     }
   },
   "https://sidof.segob.gob.mx/notas/4871357": {
@@ -1056,6 +1136,15 @@
       "comunitaria": true
     }
   },
+  "https://sidof.segob.gob.mx/notas/docFuente/5748491": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa Beca Universal de Educación Básica Rita Cetina para el ejercicio fiscal 2025": true,
+      "4 de febrero de 2025": true
+    }
+  },
   "https://sidof.segob.gob.mx/notas/docFuente/5765758": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1081,6 +1170,14 @@
     "checks": {
       "12 fracciones II y III del DECRETO por el que se reorganiza el Consejo Nacional de Fomento Educativo": true,
       "18 de marzo de 2016": true
+    }
+  },
+  "https://sidof.segob.gob.mx/notas/docFuente/5793386": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa Beca Universal de Educación Básica Rita Cetina para el ejercicio fiscal 2026": true
     }
   },
   "https://sidof.segob.gob.mx/notas/docFuente/5800549": {
@@ -1530,6 +1627,19 @@
       "17 de diciembre de 1973": false
     }
   },
+  "https://www.diputados.gob.mx/LeyesBiblio/pdf/171.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Se abrogan la Ley Orgánica del Instituto Politécnico Nacional expedida el 13 de diciembre de 1974": true,
+      "Nueva Ley DOF 29-12-1981": true,
+      "TEXTO VIGENTE": true,
+      "órgano desconcentrado de la Secretaría de Educación Pública": true,
+      "LEY ORGÁNICA DEL INSTITUTO POLITÉCNICO NACIONAL": true,
+      "29-12-1981": true
+    }
+  },
   "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1559,6 +1669,15 @@
       "15-05-2019": true,
       "Constitución Política de los Estados Unidos Mexicanos": true,
       "Artículo 3": true
+    }
+  },
+  "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_orig_05feb1917.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Quedan suprimidas las Secretarías de Justicia y de Instrucción Pública y Bellas Artes": true,
+      "5 DE FEBRERO DE 1917": true
     }
   },
   "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_ref_020_13dic34_ima.pdf": {
@@ -1651,6 +1770,14 @@
       "Mejora Continua": true,
       "30-09-2019": true,
       "Texto Vigente": true
+    }
+  },
+  "https://www.diputados.gob.mx/LeyesBiblio/sumario/LEYABRO_1917-2004_sumario.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "31/12/1956 INSTITUTO POLITÉCNICO NACIONAL, LEY ORGÁNICA DEL (16/12/1974)": true
     }
   },
   "https://www.dof.gob.mx/nota_detalle.php?codigo=5326568&fecha=13/12/2013": {
@@ -1761,6 +1888,14 @@
       "Jornaleras Agrícolas Migrantes": false
     },
     "error": "fetch failed"
+  },
+  "https://www.gob.mx/agn/agenda/1905-se-crea-la-secretaria-del-despacho-de-instruccion-publica-y-bellas-artes-a-instancia-de-justo-sierra": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1905. Se crea la Secretaría del Despacho de Instrucción Pública y Bellas Artes": true
+    }
   },
   "https://www.gob.mx/cms/uploads/attachment/file/261719/U079_Programa_de_expansio_n_de_la_Educacio_n_Media_Superior_y_Superior_-_Diagno_stico_2017.pdf": {
     "status": 200,
