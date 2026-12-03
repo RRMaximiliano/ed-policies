@@ -50,7 +50,7 @@ const G = [
     instrument: {"type":"law","reference":"49 Vic., c. 16"},
     yearStart: 1886, yearEnd: 1908, active: false,
     types: ["governance","access"], pops: ["primary"],
-    summary: "Consolidated popular education laws and governed the Board of Education and compulsory school attendance.",
+    summary: "Governed public education in the colony until the Education Act 1908 repealed it along with its amending acts.",
     yearUrl: "https://laws.bahamas.gov.bs/cms/index.php?option=com_phocadownload&view=category&download=5:chronological-tables",
     yearExpect: ["16 of 1886 Education Act 1886"],
     statusUrl: "https://laws.bahamas.gov.bs/cms/index.php?option=com_phocadownload&view=category&download=5:chronological-tables",
