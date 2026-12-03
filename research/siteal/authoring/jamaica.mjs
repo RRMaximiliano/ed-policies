@@ -38,6 +38,7 @@ function label(url) {
   if (host.endsWith('mof.gov.jm')) return 'Ministry of Finance and the Public Service';
   if (host === 'case.edu.jm') return 'College of Agriculture, Science and Education';
   if (host === 'www.nei.org.jm') return 'National Education Inspectorate';
+  if (host === 'jamaica-gleaner.com') return 'The Gleaner';
   if (host === 'opm.gov.jm') return 'Office of the Prime Minister of Jamaica';
   return 'Government of Jamaica';
 }
@@ -104,14 +105,15 @@ export const G = [
   {
     name: "College of Arts, Science and Technology Scheme", nameLocal: "College of Arts, Science and Technology Scheme",
     instrument: {"type":"decree","reference":"College of Arts, Science and Technology Scheme of 1959"},
-    yearStart: 1959, yearEnd: 1995, active: false,
+    yearStart: 1959, yearEnd: 1986, active: false,
     types: ["tvet","governance"], pops: ["tertiary"],
     summary: "Incorporated a college for tertiary technical and professional training.",
     yearUrl: "https://www.utech.edu.jm/wp-content/uploads/2024/11/Undergraduate-Courses-of-Study.pdf",
     yearExpect: ["College of Arts, Science and Technology (CAST) Scheme of 1959"],
     statusUrl: "https://laws.moj.gov.jm/legislation/statutes/U/University%20of%20Technology%2C%20Jamaica%20Act.pdf",
-    statusExpect: ["Science and Technology Scheme (Approval)", "Charter Day", "1995", "former institution"],
-    note: "UTech dates the scheme to 1959 and treats the 1986 degree-granting changes as a revision. The University of Technology Act identifies the former institution under the 1986 approval order and transfers staff, students and property on Charter Day, 1 September 1995.",
+    statusExpect: ["Scheme (Approval) Order, 1986", "former institution"],
+    urls: ["https://www.utech.edu.jm/wp-content/uploads/2024/11/Undergraduate-Courses-of-Study.pdf"],
+    note: "UTech dates the scheme to 1959 and says it was revised in 1986 to make the college degree-granting. The University of Technology Act defines the former institution as the college established under the CAST Scheme (Approval) Order, 1986, so the 1986 order, not the 1959 scheme, governed the college until Charter Day, 1 September 1995. Round 7 second read: end year moved from 1995 to 1986.",
   },
   {
     name: "Royal Charter of the University of the West Indies", nameLocal: "Royal Charter of the University of the West Indies",
@@ -578,8 +580,10 @@ export const G = [
     summary: "Inspects primary and secondary schools and reports on the quality of school leadership, teaching and learning.",
     yearUrl: "https://jis.gov.jm/national-education-inspectorate-promotes-culture-of-accountability/",
     yearExpect: ["Introduced in 2008, the Inspectorate", "National Education Inspectorate"],
-    statusUrl: "https://www.nei.org.jm/Inspection-Findings/Cycle-1-School-Inspection-Reports",
-    statusExpect: ["School Inspection Reports", "Final Inspection Report"],
+    statusUrl: "https://jamaica-gleaner.com/article/news/20260801/remediation-recognition",
+    statusExpect: ["deemed in need of support by the National Education Inspectorate", "National School Learning and Intervention Programme"],
+    urls: ["https://www.nei.org.jm/Inspection-Findings/Cycle-1-School-Inspection-Reports"],
+    note: "Round 7 second read: the NEI report listing page carries no date, so status rests on an August 2026 Gleaner report of schools the NEI rated as needing support.",
   },
 ];
 
