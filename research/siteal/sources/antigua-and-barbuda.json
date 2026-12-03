@@ -37,6 +37,43 @@
       "Education Strategy for 2023-2028 approved by Cabinet": true
     }
   },
+  "https://asc.edu.ag/about-us/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Golden Grove Technical College": false,
+      "established in 1977 after a merger": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://asc.edu.ag/wp-content/uploads/2022/03/ASC-Prospectus-2022-2023.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Leeward Islands Teachers Training College": false,
+      "established in April of 1977 after the merger": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://cpoise.gov.ag/tag/heritage/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Leeward Islands Teachers’ Training College": true,
+      "established in 1977 through the merger": true
+    }
+  },
+  "https://digitallibrary.un.org/record/4087130/files/ST_TRI_SER.A_19-EN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Teachers' Training College, established in 1959": true
+    }
+  },
   "https://digitallibrary.un.org/record/789592/files/CRC_C_ATG_2-4-EN.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -52,6 +89,14 @@
     "checks": {
       "Under Antigua and Barbuda’s Education Act 2008": true,
       "17 August 2026": true
+    }
+  },
+  "https://dokumen.pub/education-in-the-commonwealth-caribbean-and-netherlands-antilles-9781623563158-9781472593467-9781623563837.html": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The 1925 Elementary Education Act for the Leeward Islands": false
     }
   },
   "https://laws.gov.ag/wp-content/uploads/2018/08/a2006-4.pdf": {
@@ -81,6 +126,21 @@
       "introduced a free Textbook Programme for all schools, both public and private in 1995": true,
       "A national School Meals programme": true,
       "was piloted in 2006": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/63/00233/UF00076863_00233.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Two acts in 1890 went a step further": true,
+      "made education compulsory": true
     }
   },
   "https://www.caribank.org/newsroom/news-and-events/cdb-approves-us562-million-transform-education-antigua-and-barbuda": {

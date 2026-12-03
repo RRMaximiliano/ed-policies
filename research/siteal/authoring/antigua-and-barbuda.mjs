@@ -4,6 +4,8 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "www.antiguahistory.net") return "Susan Lowes, A Testimony of Triumph";
+  if (host === "cpoise.gov.ag") return "Central Project Office, Government of Antigua and Barbuda";
   if (host === 'abboardofeducation.com') return 'Antigua and Barbuda Board of Education';
   if (host === 'laws.gov.ag') return 'Antigua and Barbuda Ministry of Legal Affairs';
   if (host === 'statistics.gov.ag') return 'Antigua and Barbuda Statistics Division';
@@ -16,6 +18,46 @@ function label(url) {
 }
 
 const gaps = [
+  {
+    name: "Leeward Islands compulsory education legislation (1890)",
+    nameLocal: "Education Act",
+    instrument: { type: "law" },
+    yearStart: 1890,
+    active: false,
+    types: ["access", "governance"],
+    pops: ["primary"],
+    summary: "Required school attendance for children aged 5 to 12 and empowered the governor to create education districts and provide schoolhouses.",
+    yearUrl: "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
+    yearExpect: ["Two acts in 1890 went a step further", "made education compulsory"],
+    note: "Susan Lowes documents the compulsory attendance provisions. The original short title and a repeal tying the 1890 provision to a successor remain unverified.",
+  },
+  {
+    name: "Leeward Islands Elementary Education Act (1925)",
+    nameLocal: "Elementary Education Act",
+    instrument: { type: "law" },
+    yearStart: 1925,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary"],
+    summary: "Established a framework for elementary schooling in the Leeward Islands.",
+    note: "A history of education in the British Virgin Islands identifies the 1925 federal Act. The Gazette copy found for the 1955 repeal is a bill and provides no evidence of assent or commencement.",
+  },
+  {
+    name: "Leeward Islands Teachers’ Training College",
+    nameLocal: "Leeward Islands Teachers’ Training College",
+    instrument: { type: "program" },
+    yearStart: 1959,
+    yearEnd: 1977,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Trained teachers for schools in the Leeward Islands.",
+    statusUrl: "https://cpoise.gov.ag/tag/heritage/",
+    statusExpect: ["established in 1977 through the merger", "Leeward Islands Teachers’ Training College"],
+    note: "The 1960 United Nations summary of colonial reports dates the opening to 1959. Antigua State College identifies the 1977 merger.",
+    yearUrl: "https://digitallibrary.un.org/record/4087130/files/ST_TRI_SER.A_19-EN.pdf",
+    yearExpect: ["Teachers' Training College, established in 1959"],
+  },
   {
     name: 'Education Act (1973)',
     nameLocal: 'Education Act',
