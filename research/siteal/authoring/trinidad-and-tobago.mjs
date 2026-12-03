@@ -622,7 +622,7 @@ const G = [
     active: true,
     types: ["higher-ed-access", "tvet"],
     pops: ["tertiary"],
-    summary: "Establishes a public tertiary college to offer programmes in science, technology and the applied arts.",
+    summary: "Establishes COSTAATT as a public tertiary college formed from the NIHERST colleges and the Joint Services Staff College, offering broad-access programmes and applied research.",
     yearUrl: "https://laws.gov.tt/ttdll-web/revision/list?currentid=1008&offset=90&q=",
     yearExpect: ["College of Science, Technology and Applied Arts of Trinidad and Tobago", "Act Number - 77", "Year - 2000"],
     statusUrl: "https://laws.gov.tt/ttdll-web2/revision/download/106140?type=act",
@@ -687,10 +687,7 @@ const G = [
     types: ["governance", "tvet", "higher-ed-access"],
     pops: ["tertiary"],
     summary: "Set priorities for tertiary education and skills training in funding, access, quality, governance, labour-market relevance and research.",
-    yearUrl: "https://storage.moe.gov.tt/wpdevelopment/2023/09/Education-Policy-2023-2027.pdf",
-    yearExpect: ["The Future of Tertiary Education and Skills Training 2015-2025", "MTEST 2015"],
-    statusUrl: "https://storage.moe.gov.tt/wpdevelopment/2023/09/Education-Policy-2023-2027.pdf",
-    statusExpect: ["The Future of Tertiary Education and Skills Training 2015-2025"],
+    note: "Round 8 second read: held. The only checked source is one citation in the Education Policy 2023-2027 (\"The Future of Tertiary Education and Skills Training 2015-2025 A National Policy Framework (MTEST 2015)\"), which gives the title and year but nothing about content, approval or replacement; the framework itself was not found online. The summary cannot be checked until the document or an account of it is found.",
   },
 ];
 
