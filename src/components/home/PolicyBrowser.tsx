@@ -6,6 +6,8 @@ import { useFilterStore } from '@/store/filterStore';
 import { usePolicies, useFilterOptions } from '@/hooks/usePolicies';
 import { useUrlSync } from '@/hooks/useUrlSync';
 import { Hero } from '@/components/layout/Hero';
+import { AtlasHero } from '@/components/layout/AtlasHero';
+import { YearChart } from '@/components/home/YearChart';
 import { PolicyResultsTable } from '@/components/policy/PolicyResultsTable';
 import { PolicyCardsView } from '@/components/policy/PolicyCardsView';
 import { PolicyTimelineView } from '@/components/policy/PolicyTimelineView';
@@ -16,6 +18,7 @@ import { CompareTray } from '@/components/policy/CompareTray';
 import { FilterToolbar } from '@/components/filters/FilterToolbar';
 import { CommandPalette } from '@/components/search/CommandPalette';
 import { CatalogSample } from '@/components/policy/CatalogSample';
+import { DEFAULT_FILTERS } from '@/store/filterStore';
 import {
   Country,
   DEFAULT_POLICY_SORT,
@@ -44,6 +47,10 @@ function scrollToResults() {
   document.getElementById('results')?.scrollIntoView({ block: 'start' });
 }
 
+function scrollToCatalog() {
+  document.getElementById('catalog')?.scrollIntoView({ block: 'start' });
+}
+
 const evidenceRank: Record<EvidenceQuality, number> = {
   high: 5,
   moderate: 4,
@@ -55,6 +62,12 @@ const evidenceRank: Record<EvidenceQuality, number> = {
 
 // The home page browser. Each language's home page passes its own light index
 // (HomeEn, HomeEs), so a page's bundle carries one language's index only.
+//
+// Two openings over one catalog, switched by CSS so the prerendered page fits
+// every width without a flash: below lg the hero and a random policy with
+// studies; from lg up the atlas (map and country index) and the start-year
+// chart. Both write the same store, so the filters, the URL and the catalog
+// agree at any width. The catalog, dialog, palette and tray are mounted once.
 export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[] }) {
   const t = useT();
   const [selectedPolicy, setSelectedPolicy] = useState<PolicyIndexEntry | null>(null);
@@ -65,11 +78,25 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
   const [view, setView] = useState<BrowserView>('table');
 
   const filters = useFilterStore();
-  const { policies, totalCount, stats } = usePolicies(policyIndex, filters);
+  const { policies, policiesAnyYear, totalCount, stats } = usePolicies(policyIndex, filters);
   const filterOptions = useFilterOptions(policyIndex);
   const policiesWithStudies = useMemo(
     () => policyIndex.filter((policy) => (policy.studyCount ?? 0) > 0),
     [policyIndex]
+  );
+  const studyCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const policy of policiesWithStudies) {
+      counts.set(policy.country, (counts.get(policy.country) ?? 0) + 1);
+    }
+    return counts;
+  }, [policiesWithStudies]);
+  const countries = useMemo(
+    () =>
+      (Object.keys(t.labels.country) as Country[])
+        .filter((country) => (filterOptions.countryCounts.get(country) ?? 0) > 0)
+        .sort((a, b) => t.labels.country[a].localeCompare(t.labels.country[b], t.lang)),
+    [filterOptions.countryCounts, t]
   );
 
   const effectiveSort: PolicySortState = useMemo(() => {
@@ -122,6 +149,33 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
     scrollToResults();
   }, [filters]);
 
+  const selectedCountries = filters.countries;
+  const setFilters = filters.setFilters;
+
+  // The atlas lists one country at a time: choosing a country lists it alone,
+  // and choosing it again lists every country. Other filters stay as they are.
+  const handleChooseCountry = useCallback(
+    (country: Country) => {
+      const only = selectedCountries.length === 1 && selectedCountries[0] === country;
+      setFilters({ countries: only ? [] : [country] });
+      if (!only) {
+        scrollToCatalog();
+      }
+    },
+    [selectedCountries, setFilters]
+  );
+
+  const handleShowAllCountries = useCallback(() => {
+    setFilters({ countries: [] });
+  }, [setFilters]);
+
+  const handleStartSearch = useCallback(() => {
+    scrollToCatalog();
+    document.querySelector<HTMLInputElement>('#catalog input[type="search"]')?.focus({
+      preventScroll: true,
+    });
+  }, []);
+
   const handleSortChange = useCallback((nextSort: PolicySortState) => {
     setSortTouched(true);
     setSort(nextSort);
@@ -158,20 +212,48 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
         />
       </Suspense>
 
-      <Hero
-        totalPolicies={totalCount}
-        countryCounts={filterOptions.countryCounts}
-        countryCount={stats.countryCount}
-        activeCount={stats.activeCount}
-        evaluatedCount={stats.evaluatedCount}
-        updated={CATALOG_UPDATED}
-        onShowActive={handleShowActive}
-        onShowEvaluated={handleShowEvaluated}
-      />
+      {/* display: none hides the other opening from the keyboard and screen
+          readers too, so one h1 and one map are reachable at any width. */}
+      <div className="lg:hidden">
+        <Hero
+          totalPolicies={totalCount}
+          countryCounts={filterOptions.countryCounts}
+          countryCount={stats.countryCount}
+          activeCount={stats.activeCount}
+          evaluatedCount={stats.evaluatedCount}
+          updated={CATALOG_UPDATED}
+          onShowActive={handleShowActive}
+          onShowEvaluated={handleShowEvaluated}
+        />
 
-      <CatalogSample policies={policiesWithStudies} onOpen={handlePolicyClick} />
+        <CatalogSample policies={policiesWithStudies} onOpen={handlePolicyClick} />
+      </div>
 
-      <div className="shell-wide">
+      <div className="hidden lg:block">
+        <AtlasHero
+          countries={countries}
+          countryCounts={filterOptions.countryCounts}
+          studyCounts={studyCounts}
+          totalPolicies={totalCount}
+          totalWithStudies={stats.evaluatedCount}
+          selected={selectedCountries}
+          updated={CATALOG_UPDATED}
+          onChoose={handleChooseCountry}
+          onShowAll={handleShowAllCountries}
+          onStartSearch={handleStartSearch}
+        />
+
+        <YearChart
+          policies={policiesAnyYear}
+          bounds={DEFAULT_FILTERS.yearRange}
+          range={filters.yearRange}
+          onChange={filters.setYearRange}
+        />
+      </div>
+
+      <div id="catalog" className="shell-wide scroll-mt-6">
+        <CatalogHeading selected={selectedCountries} onShowAll={handleShowAllCountries} />
+
         <FilterToolbar
           countryCounts={filterOptions.countryCounts}
           typeCounts={filterOptions.typeCounts}
@@ -257,6 +339,52 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
         onClear={() => setSelectedCompareIds([])}
       />
     </>
+  );
+}
+
+// From lg up, the catalog opens with the atlas's choice: which countries are
+// listed, and the way back to all of them. Below lg the filter line says it.
+function CatalogHeading({
+  selected,
+  onShowAll,
+}: {
+  selected: Country[];
+  onShowAll: () => void;
+}) {
+  const t = useT();
+  const place = new Intl.ListFormat(t.locale, { type: 'conjunction' }).format(
+    selected.map((country) => t.labels.country[country] ?? country)
+  );
+
+  return (
+    <div className="mb-6 hidden border-t border-foreground pt-6 lg:block">
+      <h2 className="text-[2rem] text-foreground">
+        {selected.length > 0 ? t.atlas.selection.heading(place) : t.atlas.selection.allHeading}
+      </h2>
+      {selected.length > 0 && (
+        <p className="mt-2 text-[0.9375rem] text-muted-foreground">
+          {t.atlas.selection.only(place)}{' '}
+          <button
+            type="button"
+            onClick={onShowAll}
+            className="text-accent underline-offset-4 hover:underline"
+          >
+            {t.atlas.selection.back}
+          </button>
+          {selected.length === 1 && (
+            <>
+              <span aria-hidden> · </span>
+              <Link
+                href={localizeHref(t.lang, `/countries/${selected[0]}`)}
+                className="text-foreground underline decoration-border underline-offset-4 hover:text-accent hover:decoration-accent"
+              >
+                {t.atlas.selection.countryPage(t.labels.country[selected[0]])}
+              </Link>
+            </>
+          )}
+        </p>
+      )}
+    </div>
   );
 }
 
