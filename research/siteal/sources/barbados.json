@@ -39,6 +39,14 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2022/12/03204738/M-Barbados-Education-for-All-2015-National-Review.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Sectoral Plan 1993-2000": true
+    }
+  },
   "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2022/12/03204837/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -92,6 +100,16 @@
       "May 6, 1986": true,
       "The loan was closed": true,
       "June 30, 1993": true
+    }
+  },
+  "https://education.gov.bb/about/departments/examinations/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Infants B": true,
+      "Class 2": true,
+      "Criterion Referenced Test": true
     }
   },
   "https://education.gov.bb/about/departments/school-meals/": {
@@ -161,6 +179,23 @@
       "officially opened on February 8, 1997": false
     }
   },
+  "https://gisbarbados.gov.bb/blog/free-tuition-for-uwi-bcc-erdiston-students/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "July 25, 2018": false,
+      "students pursuing full-time or part-time undergraduate programmes": false
+    }
+  },
+  "https://gisbarbados.gov.bb/blog/idb-pleased-with-results-of-esep/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The programme, which was completed last year": false
+    }
+  },
   "https://globaldisabilityfund.org/new/wp-content/uploads/2025/07/SitAn-Barbados-Full-Report.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -211,7 +246,7 @@
   "https://library.barbadosparliament-laws.com/gazettes/2026/Gazette%20January%2016_%202026%20Part%20A%20VOL.%20CLXI%20No.%208%20with%20S.I_%206%20-%2064b28f5d.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "S.I. 2026 No. 6": true,
       "Act 2025-17": true,
@@ -237,9 +272,11 @@
   "https://library.barbadosparliament-laws.com/laws/2025%20Acts%20and%20SIs%20by%20Title%20and%20Number/Acts/Student%20Revolving%20Loan%20Fund%20Act%2C%202025-17.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "The Student Revolving Loan Fund Act, Cap. 54A is repealed": true
+      "The Student Revolving Loan Fund Act, Cap. 54A is repealed": true,
+      "2025-17": true,
+      "Student Revolving Loan Fund Act": true
     }
   },
   "https://library.barbadosparliament-laws.com/official_index_2009-2025.pdf": {
@@ -250,6 +287,30 @@
       "Education Act CAP 41": true,
       "Council Act CAP 43 2010-7": true,
       "Occupational Training Act CAP 42 2018-58": true
+    }
+  },
+  "https://mrd.gov.bb/School?school=41": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://mrd.gov.bb/attachments/Inclusive%20Education%20Policy%20Final%20Draft%20-%20Updated%20%2822.05.25%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Edna Nicholls Centre": true,
+      "is a suspension centre for secondary-aged students": true
+    }
+  },
+  "https://mrd.gov.bb/attachments/Schools%20Info%20%202025%20-%202026_2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Edna Nicholls Centre": false,
+      "SEPTEMBER 2025 - JULY 2026": false
     }
   },
   "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/58033ff6-23da-4425-b494-59196dfb0fab/content": {
@@ -268,6 +329,12 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://oag.gov.bb/attachments/Transport%20Authority%20%28Fares%20and%20Tolls%29%20Regulations%2C%202020%20No%2020.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/barbados_strategic_plan_2002-2012.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -277,6 +344,23 @@
       "May 2002": true,
       "MES Strategic Plan for the period 2002 - 2012": true
     }
+  },
+  "https://planipolis.iiep.unesco.org/sites/default/files/ressources/barbados_strategic_plan_2002-2012.pdf?download=1": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2000": false,
+      "Education Sectoral Plan 1993": false,
+      "National Development Plan 1993": false
+    }
+  },
+  "https://pmo.gov.bb/2020/09/15/opening-of-parliament-and-the-throne-speech/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {},
+    "error": "curl: (35) LibreSSL/3.3.6: error:1404B410:SSL routines:ST_CONNECT:sslv3 alert handshake failure"
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P006089": {
     "status": 200,
@@ -313,6 +397,24 @@
     "checks": {
       "Barbados Voluntary National Review 2023": true,
       "a textbook loan scheme": true
+    }
+  },
+  "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1850": true,
+      "1858": true,
+      "1878": true,
+      "1997": true,
+      "1998": true,
+      "Criterion Reference Testing was introduced": true,
+      "The Edna Nicholls Centre": true,
+      "The first Education Act was passed": true,
+      "part-time Inspector": true,
+      "A new Education Act was passed at this time providing for a full-time": true,
+      "A new Education Act was passed": true
     }
   },
   "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/annuals/actsannual/acts2015/Act2015-11.pdf": {
@@ -414,6 +516,18 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://www.barbadosparliament.com/uploads/sittings/attachments/161008f6660d8c7000ced4400188d869.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2013": true,
+      "The Resumption of Payment of Tuition Fees": true,
+      "September 2018": true,
+      "tuition fees": true,
+      "we will resume payments of tuition fees": true
+    }
+  },
   "https://www.barbadosparliament.com/uploads/sittings/attachments/29e25b258d35666a06798c15ec47a618.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -456,6 +570,20 @@
       "a College of Arts and Sciences that was established in 1963": true,
       "undergraduate and postgraduate degree options": true
     }
+  },
+  "https://www.cavehill.uwi.edu/newstudents/paying-fees/information-for-sponsored-students/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Barbados Government pays the Economic Cost and Tuition Fees for its citizens pursuing their first government-funded undergraduate degree": true
+    }
+  },
+  "https://www.cavehill.uwi.edu/wp-content/uploads/sites/39/Resources/Reports/cavehill-report-2017-2018.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://www.gov.bb/Ministries/State-Bodies/erdiston-teacher-training": {
     "status": 0,
@@ -503,6 +631,18 @@
       "BA0009 Approval Date December 8, 1998 Project Status Closed": true
     }
   },
+  "https://www.mes.gov.bb/Download.ashx?file=Attachments%2FHistorical_Developments.pdf&name=Historical+Developments+of+Education+in+Barbados+1686+-+2000": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1997": false,
+      "1998": false,
+      "Criterion Reference Testing was introduced": false,
+      "The Edna Nicholls Centre": false
+    },
+    "error": "curl: (60) SSL certificate problem: certificate has expired"
+  },
   "https://www.mrd.gov.bb/attachments/Resource%20Booklet%202012.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -520,6 +660,22 @@
       "continues to work and partner with both public and private entities delivering TVET programmes": true,
       "created in 1969 as the Samuel Jackman Prescod Polytechnic": true,
       "rebranded in 2017": true
+    }
+  },
+  "https://www.transportboard.com/about-us/fare-policy/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "School Children under eighteen (18) years of age and wearing a school uniform": true
+    }
+  },
+  "https://www.unesco.org/education/edurights/media/resources/file/New_revised_REPORT_ON_THE_IMPLEMENTATION_OF_THE_CONVENTION_AND_RECOMMENDATION_AGAINST_DISCRIMINATION_IN_EDU1%282%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "free bus fares for all students in school uniform instituted in 2008": true
     }
   },
   "https://www.worldbank.org/en/news/press-release/2026/03/23/barbados-modernizes-early-education-to-build-skills-for-future-jobs-with-world-bank-support": {
