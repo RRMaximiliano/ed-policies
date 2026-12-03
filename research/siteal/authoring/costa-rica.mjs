@@ -37,6 +37,10 @@ const CONST = TC(871, 147492);
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.colypro.com') return "Colegio de Licenciados y Profesores (COLYPRO)";
+  if (h === 'costa-rica.justia.com') return "Costa Rican legislation (Justia copy)";
+  if (h === 'documents1.worldbank.org') return "World Bank Documents and Reports";
+  if (h === 'www.scielo.sa.cr') return "Actualidades Investigativas en Educación";
   if (h === "www.pgrweb.go.cr") return "SCIJ (Procuraduría General de la República)";
   if (h === "search.worldbank.org") return "World Bank Projects and Operations";
   if (h === 'www.archivonacional.go.cr') return 'Archivo Nacional de Costa Rica';
@@ -331,7 +335,7 @@ const G = [
     summary: "Set out to extend schooling in underserved areas, reorganize school cycles and decentralize education administration.",
     yearUrl: "https://mep.go.cr/sites/default/files/2024-05/EscuelasUnidocentes.pdf",
     yearExpect: ["Plan Nacional de Desarrollo Educativo","3333-E","21 de noviembre de 1973"],
-    note: "The MEP history identifies Decree 3333-E. The reviewed sources do not establish a titled term, a successor or current implementation.",
+    note: "The MEP history identifies Decree 3333-E. The World Bank describes planning for 1972–1980, but the MEP title does not specify a term. No source identifies when the plan ended or was replaced.",
   },
   {
     name: "School Clustering Program",
@@ -407,6 +411,66 @@ const G = [
     statusUrl: "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2020-2029/2020-2024/2022/17A54/14E647.HTML",
     statusExpect: ["Deróguense los Decretos Ejecutivos","27113"],
     note: "Article 21 of Decree 43481 expressly repealed the system’s founding and amending decrees, and article 23 directed the transfer of pending matters.",
+  },
+
+  // Round 8 landmark audit.
+  {
+    name: "Fundamental Law of Public Instruction", nameLocal: "Ley Fundamental de Instrucción Pública",
+    instrument: {"type": "law","reference": "Ley 53 de 12/08/1885"},
+    yearStart: 1885, yearEnd: 2022, active: false,
+    types: ["governance","access"], pops: ["all"],
+    summary: "Set the framework for public instruction and reorganized secondary and higher education.",
+    yearUrl: "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23244&param2=",
+    yearExpect: ["Ley N° 53 de 12 de agosto de 1885","Ley Fundamental de Instrucción Pública"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2022/11/09/ALCA240_09_11_2022.pdf",
+    statusExpect: ["10285","53 de 12 de agosto de 1885","Ley Fundamental de Instrucción Pública"],
+    note: "The Procuraduría describes tacit supersession by later education laws. Law 10285 expressly repealed the 1885 law in 2022, the date used here.",
+  },
+  {
+    name: "Organic Law of the College of Graduates in Letters and Philosophy", nameLocal: "Ley Orgánica del Colegio de Licenciados en Letras y Filosofía",
+    instrument: {"type": "law","reference": "Ley 1231 de 20/11/1950"},
+    yearStart: 1950, yearEnd: 1972, active: false,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Created a professional college for graduates in letters and philosophy and gave it functions in professional ethics and education.",
+    yearUrl: "https://costa-rica.justia.com/nacionales/leyes/ley-4770/gdoc/",
+    yearExpect: ["1231 de 20 de noviembre de 1950","Ley Orgánica del Colegio de Licenciados en"],
+    statusUrl: "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1950-1959/1950-1954/1950/D15F/7817D.HTML",
+    statusExpect: ["derogada en su totalidad por la ley","4770 de 13 de octubre de 1972"],
+  },
+  {
+    name: "Organic Law of the College of Graduates and Teachers", nameLocal: "Ley Orgánica del Colegio de Licenciados y Profesores en Letras y Filosofía, Ciencias y Artes",
+    instrument: {"type": "law","reference": "Ley 4770 de 13/10/1972, reformada por Ley 9420"},
+    yearStart: 1972, active: true,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Organizes the professional college for teachers and other eligible graduates and regulates membership and the practice of teaching.",
+    yearUrl: "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1950-1959/1950-1954/1950/D15F/7817D.HTML",
+    yearExpect: ["4770 de 13 de octubre de 1972","Ley Orgánica del Colegio de Licenciados y Profesores"],
+    statusUrl: "https://www.colypro.com/asamblea-general-ordinaria-n-o-115/",
+    statusExpect: ["Ley Orgánica Nº 4770","reformada mediante ley 9420","2025"],
+  },
+  {
+    name: "Educational Informatics Program", nameLocal: "Programa de Informática Educativa",
+    instrument: {"type": "program","reference": "MEP and Fundación Omar Dengo; Acuerdo del CSE, Acta 14-2002, artículo 4"},
+    yearStart: 1988, yearEnd: 2023, active: false,
+    types: ["digital-inclusion"], pops: ["early-childhood","primary","secondary","teachers"],
+    summary: "Introduced computers and teacher training in public preschools and primary schools and later expanded digital learning to secondary schools.",
+    yearUrl: "https://www.scielo.sa.cr/scielo.php?lng=en&nrm=iso&pid=S1409-47032025000300150&script=sci_arttext",
+    yearExpect: ["En 1988 la FOD pone en marcha el Programa de Informática Educativa"],
+    statusUrl: "https://mep.go.cr/sites/default/files/2023-09/dm-0561-04-2023-comunicaci%C3%B3n-fod-finalizaci%C3%B3n-pronie.pdf",
+    statusExpect: ["dejar sin efecto el artículo","Programa Nacional de Informática Educativa","2023"],
+    note: "The 1988 program launch is distinct from Law 8207 of 2002, which declared the program of public utility. The ministry notice names the council act that formally constituted the later national program and the 2023 successor.",
+  },
+  {
+    name: "Basic Education Rehabilitation Project", nameLocal: "Programa para el Mejoramiento de la Calidad de la Educación General Básica",
+    instrument: {"type": "program","reference": "World Bank P006938, IBRD-3414"},
+    yearStart: 1991, yearEnd: 2000, active: false,
+    types: ["governance","access"], pops: ["primary","secondary","teachers"],
+    summary: "Financed teaching materials, teacher training, school facilities and stronger ministry management to improve basic education.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/464591468033272123/pdf/multi0page.pdf",
+    yearExpect: ["P006938","11/12/1991","BASIC EDUCATION"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/464591468033272123/pdf/multi0page.pdf",
+    statusExpect: ["the Project, finally closed on September 30, 2000"],
+    note: "The row covers the World Bank operation. The government used PROMECE for the wider cofinanced program.",
   },
 ];
 
