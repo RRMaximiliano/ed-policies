@@ -1,0 +1,92 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "peru-decreto-supremo-n-006-69-ep-1969",
+      "verdict": "OK",
+      "evidenceUrl": "https://cdn.www.gob.pe/uploads/document/file/5888279/5217289-peru-reformas-y-cambios-normativos-en-la-educacion-secundaria-en-los-siglos-xx-y-xxi%282%29.pdf",
+      "evidenceQuote": "La medida tuvo un carácter retroactivo, se aplicó a aquellos alumnos desaprobados antes de su promulgación",
+      "note": "Fees of S/. 100 monthly for secondary and teacher-training students failing a subject; withdrawn after the 1969 protests.",
+      "current": "Imposed monthly fees on public secondary and teacher-training students who failed at least one subject, including students who had failed before the decree."
+    },
+    {
+      "id": "peru-ley-n-13417-1960",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13417&xTipoNorma=0",
+      "evidenceQuote": "LEY 13417 Aprobando el Estatuto Universitario. ... Promulgación: 08/04/1960",
+      "note": "SUNEDU history names Decreto Ley 17437 (1969) as the express repeal.",
+      "current": "Regulated the creation and operation of public and private universities and required provisional institutions to seek definitive authorization."
+    },
+    {
+      "id": "peru-ley-n-9359-1941",
+      "verdict": "OK",
+      "evidenceUrl": "https://cdn.www.gob.pe/uploads/document/file/5888279/5217289-peru-reformas-y-cambios-normativos-en-la-educacion-secundaria-en-los-siglos-xx-y-xxi%282%29.pdf",
+      "evidenceQuote": "Esta ley reconoce la responsabilidad del Estado en la educación nacional y organiza la prestación de los servicios educativos a cargo del Ministerio de Educación Pública",
+      "note": "End 1972 at Ley 19326 (art. 383) holds; Congress also marks it declared no longer in force by Ley 29477.",
+      "current": "Organized public education under the education ministry and provided for both state and private instruction."
+    },
+    {
+      "id": "peru-ley-organica-de-ensenanza-1920",
+      "verdict": "OK",
+      "evidenceUrl": "https://cdn.www.gob.pe/uploads/document/file/5888279/5217289-peru-reformas-y-cambios-normativos-en-la-educacion-secundaria-en-los-siglos-xx-y-xxi%282%29.pdf",
+      "evidenceQuote": "Esta ley, que se mantiene vigente durante 21 años, divide la educación secundaria en secundaria común y secundaria especial o técnica",
+      "note": "1920 to 1941 matches the CNE's 21 years in force.",
+      "current": "Reorganized teaching and distinguished general and vocational pathways in secondary education."
+    },
+    {
+      "id": "peru-ley-organica-de-instruccion-publica-1901",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion",
+      "evidenceQuote": "9 de marzo de 1901 Se da la Ley Orgánica de Instrucción Pública, incluyendo el Consejo Superior de Instrucción",
+      "current": "Organized public instruction and established a Higher Council of Public Instruction."
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1850",
+      "verdict": "UNREADABLE",
+      "evidenceUrl": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica",
+      "note": "The congressional archive listing gives only the title and date (14/06/1850) and the 1855 replacement regulation; the regulation's text was not read, so the summary's content is unverified. Dates and end hold.",
+      "current": "Separated public and private instruction and placed public education under state oversight."
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1855",
+      "verdict": "UNREADABLE",
+      "evidenceUrl": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica",
+      "note": "Listing confirms 07/04/1855 and the 18/03/1876 successor; text not read, summary unverified.",
+      "current": "Reorganized education into primary, secondary and higher instruction and set rules for public and private schools."
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1876",
+      "verdict": "UNREADABLE",
+      "evidenceUrl": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica",
+      "note": "Listing confirms 18/03/1876, its restoration in 1879 and 1888 and amendments to 1893; the 1901 organic law succeeded it (Minedu chronology). Text not read, so the municipal role in the summary is unverified.",
+      "current": "Set a national instruction framework and assigned municipalities a role in providing primary education."
+    },
+    {
+      "id": "peru-servicio-nacional-de-aprendizaje-y-trabajo-1961",
+      "verdict": "WRONG",
+      "current": "Provides vocational training for industrial production and related installation, repair and maintenance work.",
+      "proposedSummary": "Created the National Industrial Apprenticeship and Labor Service (SENATI) as an autonomous public-law body with its own assets.",
+      "evidenceUrl": "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13771&xTipoNorma=0",
+      "evidenceQuote": "Creándose el Servicio Nacional de Aprendizaje y Trabajo Industrial (SENATI), como entidad autónoma con personería jurídica de derecho público interno y patrimonio propio.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Servicio Nacional de Adiestramiento en Trabajo Industrial",
+          "correct": "Servicio Nacional de Aprendizaje y Trabajo Industrial",
+          "evidenceUrl": "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13771&xTipoNorma=0",
+          "note": "The 1961 law used the original name; the current name comes from later law (Ley 26272)."
+        },
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1994 / false / ended",
+          "evidenceUrl": "https://leyes.congreso.gob.pe/Documentos/Leyes/26272.pdf",
+          "note": "Ley 26272, the successor SENATI law, took effect on 1 January 1994 with a general repeal; Congress marks Ley 13771 'No vigente' (Ley 29477)."
+        }
+      ],
+      "note": "Old id peru-servicio-nacional-de-adiestramiento-en-trabajo-1961. The old summary described SENATI's current mandate under Ley 26272. Modern SENATI (Ley 26272) has no row; the lead may want one."
+    }
+  ]
+}
