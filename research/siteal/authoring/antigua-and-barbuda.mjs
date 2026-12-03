@@ -362,7 +362,7 @@ const gaps = [
     active: false,
     types: ["curriculum"],
     pops: ["early-childhood", "primary", "secondary"],
-    summary: "Directs the education ministry to make Spanish a core subject in preschool, primary and secondary education.",
+    summary: "Directs the education ministry to begin restructuring the preschool, primary and secondary curriculum so that Spanish becomes a core subject.",
     yearUrl: "https://ab.gov.ag/detail_template.php?page=media%2Fcabinet_notes%2F2026%2F2026_may_13-cabinet_meeting",
     yearExpect: ["13th MAY 2026", "establishing Spanish as the country’s official second language", "Spanish becomes a core subject"],
     statusUrl: "https://ab.gov.ag/detail_template.php?page=press_release%2F2026%2Fjuly%2F2026_july_22-report_from_the_cabinet",

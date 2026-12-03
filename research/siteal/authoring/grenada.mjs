@@ -493,8 +493,8 @@ const gaps = [
     acronym: "NISTEP",
   },
   {
-    name: "OECS Technical and Vocational Education Project (Grenada)",
-    nameLocal: "OECS Technical and Vocational Education Project",
+    name: "Regional Vocational and Technical Education Project (Grenada)",
+    nameLocal: "Regional Vocational and Technical Education Project",
     instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 25/SFR-GR" },
     yearStart: 1987,
     yearEnd: 1994,

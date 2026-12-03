@@ -312,8 +312,8 @@ const G = [
     note: "Section 176 of Act 41 of 1999 expressly repeals the 1977 Act and saves consistent subordinate legislation. The Attorney General’s revised text records that the successor took effect in January 2000.",
   },
   {
-    name: "OECS Technical and Vocational Education Project (Saint Lucia)",
-    nameLocal: "OECS Technical and Vocational Education Project",
+    name: "Regional Vocational and Technical Education Project (Saint Lucia)",
+    nameLocal: "Regional Vocational and Technical Education Project",
     instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 39/SFR-ST.L" },
     yearStart: 1987,
     yearEnd: 1994,

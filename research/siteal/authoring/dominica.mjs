@@ -255,8 +255,8 @@ const gaps = [
   },
   // Round 7 additions.
   {
-    name: "OECS Technical and Vocational Education Project (Dominica)",
-    nameLocal: "OECS Technical and Vocational Education Project",
+    name: "Regional Vocational and Technical Education Project (Dominica)",
+    nameLocal: "Regional Vocational and Technical Education Project",
     instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 44/SFR-DO" },
     yearStart: 1987,
     yearEnd: 1994,

@@ -282,8 +282,8 @@ const G = [
   },
   // Round 7 additions.
   {
-    name: "OECS Technical and Vocational Education Project (Saint Kitts and Nevis)",
-    nameLocal: "OECS Technical and Vocational Education Project",
+    name: "Regional Vocational and Technical Education Project (Saint Kitts and Nevis)",
+    nameLocal: "Regional Vocational and Technical Education Project",
     instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 6/SFR-ST.K" },
     yearStart: 1987,
     yearEnd: 1994,
@@ -305,7 +305,7 @@ const G = [
     active: true,
     types: ["higher-ed-access", "tvet"],
     pops: ["tertiary"],
-    summary: "Consolidates tertiary education and vocational and professional training in a public college.",
+    summary: "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
     yearUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
     yearExpect: ["Established in 1988, under the name College of Further Education"],
     statusUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
