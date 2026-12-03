@@ -55,6 +55,7 @@ const ARCHIVO = 'https://archivo.asambleanacional.gob.ec/';
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "revistadigital.uce.edu.ec") return "Anales de la Universidad Central del Ecuador";
   if (h === "repositorio.uce.edu.ec") return "Universidad Central del Ecuador";
   if (h === "www.secap.gob.ec") return "Servicio Ecuatoriano de Capacitación Profesional";
   if (h === "www.dspace.espol.edu.ec") return "Escuela Superior Politécnica del Litoral";
@@ -221,15 +222,21 @@ const G = [
     note: "The institution’s official timeline records closure on September 15, 1876 and a later refounding by decree in 1935.",
   },
   {
-    name: "University autonomy for the Central University of Ecuador",
-    nameLocal: "Autonomía de la Universidad Central del Ecuador",
-    instrument: { type: "decree" },
+    name: "Higher Education Law (1925)",
+    nameLocal: "Ley de Educación Superior",
+    instrument: { type: "decree", reference: "Decreto de la Junta de Gobierno Provisional de 06/10/1925" },
     yearStart: 1925,
+    yearEnd: 1937,
+    active: false,
     types: ["governance"],
     pops: ["tertiary"],
-    yearUrl: "https://repositorio.uce.edu.ec/archivos/mrpallasco/VIDI-2026/nov-2026/1.Estatuto.pdf",
-    yearExpect: ["en 1925, obtuvo completa autonomía en lo técnico y en lo administrativo"],
-    note: "The current university statute dates full technical and administrative autonomy to 1925 and cites later university laws. The original instrument and its present legal status require direct verification.",
+    summary: "Recognized the autonomy of the country’s universities in their technical and administrative operation.",
+    urls: ["https://repositorio.uce.edu.ec/archivos/mrpallasco/VIDI-2026/nov-2026/1.Estatuto.pdf"],
+    yearUrl: "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320",
+    yearExpect: ["mediante decreto del día 6 octubre de 1925, la Ley de Educación Superior", "en cuyo artículo 2 se reconoce la autonomía de las universidades"],
+    statusUrl: "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320",
+    statusExpect: ["7 de junio de 1937, expidió otra Ley de Educación Superior", "mantiene los mismos términos constantes en la Ley de 1925"],
+    note: "Recovered (round 6 second read), renamed from the held row on Central University autonomy (old id ecuador-autonomia-de-la-universidad-central-del-ecuador-1925) to the instrument that granted it. Anales de la Universidad Central del Ecuador (2015) dates the Higher Education Law to a decree of the Provisional Government Junta of 6 October 1925, with autonomy in article 2, and says Federico Páez issued another Higher Education Law by supreme decree of 7 June 1937. The current UCE statute dates the university's full technical and administrative autonomy to 1925.",
   },
   {
     name: "Reopening of the National Polytechnic School",
