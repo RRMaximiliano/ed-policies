@@ -1,0 +1,71 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "jamaica-education-amendment-law-1956-1956",
+      "verdict": "OK",
+      "current": "Replaced the Central Education Authority with a statutory council advising the Minister of Education.",
+      "evidenceUrl": "https://open.bu.edu/server/api/core/bitstreams/5ecd856a-e06c-47d5-a663-d6c4ab385fb3/content",
+      "evidenceQuote": "By the Education (Amendment) Law of 1956 the Education Authority was dissolved and was simultaneously replaced by the Education Advisory Council",
+      "note": "Held for its instrument. Dilworth names the 1956 amending law; the 1965 Act (in force 16.12.65) reconstitutes the council and repeals the old law. Creates an institution, so in scope."
+    },
+    {
+      "id": "jamaica-elementary-education-law-1892-1892",
+      "verdict": "UNDERSTATES",
+      "current": "Established a Board of Education to oversee public elementary schools in Jamaica.",
+      "proposedSummary": "Established a Board of Education, put grants to public elementary schools on a statutory footing, and paid a fee grant, funded by a new school tax, to schools that charged no tuition.",
+      "evidenceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf",
+      "evidenceQuote": "There shall be paid ... for each child ... in average attendance at any Public Elementary School in which no payment for tuition or otherwise is required or received",
+      "recordProblems": [
+        {
+          "field": "policyTypes",
+          "current": [
+            "governance"
+          ],
+          "correct": [
+            "governance",
+            "financing",
+            "access"
+          ],
+          "evidenceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf",
+          "note": "Sections 19 to 22 (school tax, fee grant, no grant to new fee-charging schools). Fixed in the authoring table."
+        }
+      ],
+      "note": "Held for its creating sections and repeal. Both are now sourced (Law 31 of 1892, 18 May 1892; repealed by the schedule of the 1914 law). The summary misses the law's main financial change: a fee grant per pupil to schools that charged no tuition, a school tax to fund it, and a bar on grants to new fee-charging schools (ss. 19-22), besides giving the grant-in-aid Code the force of law."
+    },
+    {
+      "id": "jamaica-in-service-teacher-education-thrust-1973",
+      "verdict": "OK",
+      "current": "Provided part-time professional training to uncertified teachers while they continued to teach.",
+      "evidenceUrl": "https://utoronto.scholaris.ca/server/api/core/bitstreams/e589897a-3017-42d7-b640-fc3d3457442a/content",
+      "evidenceQuote": "The In-service Teacher Education Thrust (ISET) was offered at this time to train these individuals to teach on a part-time basis ... These “stopgap measures” stayed in effect until 1982",
+      "note": "Held for its closure. Cummings dates the end of the interim measures (the internship programme and ISET) to 1982, when the three-year programme was introduced; the ministry chronology gives 1973 for the start. Accepted, though the 1982 end covers the interim measures as a group."
+    },
+    {
+      "id": "jamaica-national-school-feeding-programme-1939",
+      "verdict": "OK",
+      "current": "Provides meals or snacks to students through schools.",
+      "evidenceUrl": "https://jis.gov.jm/proper-nourishment-key-to-learning/",
+      "evidenceQuote": "From as far back as 1926 ... a group of charitable persons to finance the preparation of lunches in schools ... This programme attracted the Government’s attention and in 1939 it began to participate in a limited number of schools.",
+      "note": "Held for its start year. JIS separates the 1926 charity lunches from the government's entry in 1939; 1939 is the start of the public programme. No duplicate (the 2025 nutrition policy is a separate instrument)."
+    },
+    {
+      "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966",
+      "verdict": "OK",
+      "current": "Set a national direction for expanding primary and junior secondary schooling and improving teacher, agricultural and technical training.",
+      "evidenceUrl": "https://www.encyclopedia.com/places/latin-america-and-caribbean/caribbean-political-geography/jamaica",
+      "evidenceQuote": "The New Deal gave way to the Education Thrust in 1973.",
+      "note": "Held for its closure. The World Education Encyclopedia names the 1973 Education Thrust as the successor and describes the New Deal's secondary restructuring, teacher training expansion and the CAST and JSA teacher programmes; the ministry chronology dates it to 1966. Separate from the 1966 First Education Project (a loan)."
+    },
+    {
+      "id": "jamaica-removal-of-mandatory-secondary-tuition-fees-2007",
+      "verdict": "OK",
+      "current": "Removed mandatory tuition fees at government secondary schools and covered the tuition cost with government funding.",
+      "evidenceUrl": "https://jis.gov.jm/education-ministry-on-target-to-refund-tuition-fees-finance-ministry-allocates-750-million/",
+      "evidenceQuote": "Effective September 2007, the Government of Jamaica removed the obligatory mandated school fee charge, commonly referred to as tuition fee.",
+      "note": "Duplicate check: this is the reversal of the 1994 cost-sharing scheme (jamaica-cost-sharing-programme-1994, ended 2007), not the same policy. The finance ministry review dates the return of cost sharing to 2011 (\"Prior to 2007 and between 2011 and 2016, there was a policy of cost sharing\"), so the 2011 end is sourced. The 2016 no-tuition policy has no entry yet; worth a gap row in a later round."
+    }
+  ]
+}
