@@ -914,7 +914,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Established a university in Managua, brought existing schools of law, engineering and fine arts into it and created faculties in medicine, surgery and pharmacy.",
+    summary: "Established a university in Managua, brought into it the existing faculties of law and notarial studies and of engineering and the school of fine arts, and created faculties in medicine, surgery and pharmacy.",
     yearUrl: "https://www.leybook.com/doc/2441",
     yearExpect: ["CRÉASE EN MANAGUA LA UNIVERSIDAD CENTRAL DE NICARAGUA", "24 de agosto de 1941"],
     statusUrl: "https://sajurin.enriquebolanos.org/docs/2984.pdf",
