@@ -53,7 +53,7 @@ const G = [
     summary: "Governed schooling through the education authorities and denominational boards of management.",
     yearUrl: "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/3423.pdf?VersionId=6sBjUIQJjllF9ixu0W1FzDOLOLtcDNoj",
     yearExpect: ["St. Vincent 1937", "The Education Ordinance"],
-    note: "The Commonwealth Secretariat identifies the principal ordinance. The 2006 Act names the 1992 predecessor, but a text of the 1992 Act or an official succession history is still needed.",
+    note: "The Commonwealth Secretariat identifies this as the principal ordinance. The 2006 Act establishes the repeal of Act No. 22 of 1992. The 2009 revision inventories and the 2026 account of the new digitization effort yielded no text of the 1992 Act or link to the 1937 ordinance.",
   },
   {
     name: "Pupil Teachers’ Centres",
@@ -129,7 +129,7 @@ const G = [
     types: ["higher-ed-access","governance","tvet"], pops: ["tertiary"],
     summary: "Consolidates four previously separate divisions into an autonomous tertiary college and provides for its administration.",
     yearUrl: actsOf2005, yearExpect: ["SVG Community College","29. 12. 05","of 2005"],
-    note: "The 2022 amendment identifies the law as Chapter 204. A current consolidation or dated official citation to this Act remains missing.",
+    note: "The House records Act No. 28 of 2005 and the 2022 amendment to Chapter 204. The college’s current material and the January 2026 law-revision announcement yielded no updated consolidation or dated 2024–2026 legal citation.",
   },
   {
     name: "Education Act (2006)",
@@ -151,7 +151,7 @@ const G = [
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Establishes the National Accreditation Board and gives it powers to register and accredit tertiary institutions and programmes of study.",
     yearUrl: accreditationBoardProfile, yearExpect: ["Further and Higher Education (Accreditation) Act Nos. 35 of 2006"],
-    note: "The 2022 amendment confirms Chapter 203 and the accreditation board cites Act No. 35 of 2006. Its page is undated and an updated consolidation is still needed.",
+    note: "The government’s 2022 brochure and the House’s 2022 amendment identify Act No. 35 of 2006 and Chapter 203. The current board pages and live registration documents lack a recent date, and the updated consolidation remains unlocated.",
   },
   {
     name: "Student Loan Scheme (seventh loan)",

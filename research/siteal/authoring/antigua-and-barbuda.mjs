@@ -9,6 +9,8 @@ function label(url) {
   if (host === 'abboardofeducation.com') return 'Antigua and Barbuda Board of Education';
   if (host === 'laws.gov.ag') return 'Antigua and Barbuda Ministry of Legal Affairs';
   if (host === 'statistics.gov.ag') return 'Antigua and Barbuda Statistics Division';
+  if (host === "web5.jamaica-gleaner.com") return "Caribbean Media Corporation, Education Minister’s reopening remarks (Jamaica Gleaner copy)";
+  if (host === "caribpulse.com") return "Director of Education’s school reopening address (CaribPulse transcript)";
   if (host === 'ab.gov.ag') return 'Government of Antigua and Barbuda';
   if (host === 'documents.un.org' || host === 'digitallibrary.un.org') return 'United Nations, national report';
   if (host.endsWith('unesco.org')) return 'UNESCO';
@@ -29,7 +31,7 @@ const gaps = [
     summary: "Required school attendance for children aged 5 to 12 and empowered the governor to create education districts and provide schoolhouses.",
     yearUrl: "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
     yearExpect: ["Two acts in 1890 went a step further", "made education compulsory"],
-    note: "The historical account identifies the attendance requirement. The 1955 bill refers to later legislation and does not identify the 1890 measure as its predecessor.",
+    note: "Fergus and Lowes identify the compulsory-attendance legislation. The 1955 gazetted bill proposes repeal of the Elementary Education Act and amendments from 1930 and 1939, without linking that framework to the 1890 legislation or giving any repeal date for it.",
   },
   {
     name: "Leeward Islands Elementary Education Act (1925)",
@@ -40,7 +42,7 @@ const gaps = [
     types: ["governance", "access"],
     pops: ["primary"],
     summary: "Established a framework for elementary schooling in the Leeward Islands.",
-    note: "The 1955 repeal bill gives no evidence of assent or the appointed date. A published enactment establishing repeal is still needed.",
+    note: "The digitized Leeward Islands Gazette contains an unnumbered repeal bill, refers to the principal Act as a chapter and leaves commencement to proclamation. The enacted repeal and appointed date are still missing from the accessible gazette and legal index.",
   },
   {
     name: "Leeward Islands Teachers’ Training College",
@@ -159,7 +161,7 @@ const gaps = [
     types: ["governance", "higher-ed-access"],
     pops: ["tertiary"],
     summary: "Establishes a board to register and accredit post-secondary and tertiary institutions and recognize qualifications.",
-    note: "The online chapter PDF links to the original 2006 text. The Legal Affairs index lists later amendments through 2021, and current governing text or a recent legal citation remains unverified.",
+    note: "The official legal index and 2021 amendment identify the Act. The Board’s 2025 public notice and 2026 anniversary report document its ongoing work without naming Act No. 4 of 2006 as its current authority. The official chapter links still lead to the original text.",
     yearUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/a2006-4.pdf",
     yearExpect: ["The Accreditation Act, 2006", "26th June, 2006"],
   },
@@ -203,7 +205,7 @@ const gaps = [
     types: ["governance"],
     pops: ["all"],
     summary: "Amends the Education Act.",
-    note: "The assented amendment changes admissions under section 28. The current UN report cites the principal Act in an inclusion discussion but does not address the amended section.",
+    note: "The 2021 Act amends section 28 on admissions. The September 2026 Cabinet minutes discuss new admissions eligibility and legal review but do not identify the current wording of section 28. The online principal Act remains the original text.",
     yearUrl: "https://laws.gov.ag/wp-content/uploads/2025/02/No.-24-of-2021-Education-Amendment-Act-2021.pdf",
     yearExpect: ["Education (Amendment) Act, 2021", "24th November, 2021", "Amendment of Section 28"],
   },
@@ -216,7 +218,23 @@ const gaps = [
     types: ['governance'],
     pops: ['all'],
     summary: 'Sets a five-year strategy for education.',
-    note: "Contemporaneous reporting describes permission to pursue ratification. The final strategy and government record of enactment or implementation remain unlocated.",
+    note: "The Director of Education describes eight priorities in the five-year Strategy, and the contemporary reporting describes permission to proceed with ratification. The Cabinet archive and CDB’s 2026 education project material yielded no final signed or adopted strategy.",
+  },
+  {
+    name: "Free education expansion",
+    nameLocal: "Free Tuition Policy",
+    instrument: { type: "program", reference: "Cabinet decision, 17 June 2026" },
+    yearStart: 2026,
+    active: true,
+    types: ["access", "financing", "higher-ed-access"],
+    pops: ["secondary", "tertiary"],
+    summary: "Covers selected CSEC examination fees and tuition at the Antigua and Barbuda College of Advanced Studies and for eligible first-degree students at UWI Five Islands.",
+    yearUrl: "https://ab.gov.ag/detail_template.php?page=media/cabinet_notes/2026/2026_june_17-cabinet_meeting",
+    yearExpect: ["17th JUNE 2026", "Free tuition will be available to students pursuing their first undergraduate degree at the UWI Five Islands Campus"],
+    statusUrl: "https://web5.jamaica-gleaner.com/article/news/20260907/antigua-introduces-universal-free-education",
+    statusExpect: ["September 07 2026", "universal free education from early childhood to university", "Five Islands"],
+    urls: ["https://caribpulse.com/2026/09/06/director-of-education-clare-browne-delivers-2026-27-school-reopening-address?postId=97337"],
+    note: "The budget proposed tuition support at UWI Five Islands. The June Cabinet decision set eligibility for first-degree study and identified the existing ABCAS and CSEC measures. The Minister confirmed coverage at the September reopening.",
   },
   {
     name: 'Education Enhancement and Quality Improvement Project',
