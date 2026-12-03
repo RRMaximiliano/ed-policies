@@ -29,7 +29,7 @@ const gaps = [
     summary: "Required school attendance for children aged 5 to 12 and empowered the governor to create education districts and provide schoolhouses.",
     yearUrl: "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
     yearExpect: ["Two acts in 1890 went a step further", "made education compulsory"],
-    note: "Lowes identifies the attendance requirement. The digitized 1955 bill refers to the later federal Elementary Education Act and its amendments. The 1890 short title and a law or historical source tying it to a successor remain unverified.",
+    note: "The historical account identifies the attendance requirement. The 1955 bill refers to later legislation and does not identify the 1890 measure as its predecessor.",
   },
   {
     name: "Leeward Islands Elementary Education Act (1925)",
@@ -40,7 +40,7 @@ const gaps = [
     types: ["governance", "access"],
     pops: ["primary"],
     summary: "Established a framework for elementary schooling in the Leeward Islands.",
-    note: "The British Virgin Islands education history identifies the 1925 federal law. The digitized Leeward Islands Gazette contains a 1955 repeal bill with a commencement provision. No assented Act or appointed commencement date was located.",
+    note: "The 1955 repeal bill gives no evidence of assent or the appointed date. A published enactment establishing repeal is still needed.",
   },
   {
     name: "Leeward Islands Teachers’ Training College",
@@ -159,7 +159,7 @@ const gaps = [
     types: ["governance", "higher-ed-access"],
     pops: ["tertiary"],
     summary: "Establishes a board to register and accredit post-secondary and tertiary institutions and recognize qualifications.",
-    note: "The signed 2006 Act and 2011 amendment now load from the legal affairs site. The original and amending texts establish the legal history. A current consolidation or recent official citation to the governing Act is still needed.",
+    note: "The online chapter PDF links to the original 2006 text. The Legal Affairs index lists later amendments through 2021, and current governing text or a recent legal citation remains unverified.",
     yearUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/a2006-4.pdf",
     yearExpect: ["The Accreditation Act, 2006", "26th June, 2006"],
   },
@@ -203,7 +203,7 @@ const gaps = [
     types: ["governance"],
     pops: ["all"],
     summary: "Amends the Education Act.",
-    note: "The signed Act now loads and dates assent to 24 November 2021. The published 2008 principal Act predates the admissions amendment. A current consolidated text of section 28 is still needed.",
+    note: "The assented amendment changes admissions under section 28. The current UN report cites the principal Act in an inclusion discussion but does not address the amended section.",
     yearUrl: "https://laws.gov.ag/wp-content/uploads/2025/02/No.-24-of-2021-Education-Amendment-Act-2021.pdf",
     yearExpect: ["Education (Amendment) Act, 2021", "24th November, 2021", "Amendment of Section 28"],
   },
@@ -216,7 +216,7 @@ const gaps = [
     types: ['governance'],
     pops: ['all'],
     summary: 'Sets a five-year strategy for education.',
-    note: "Antigua News reports Cabinet approval in May 2023. The available Cabinet records cover separate education initiatives. The approved strategy text or government publication establishing its date and status was not located.",
+    note: "Contemporaneous reporting describes permission to pursue ratification. The final strategy and government record of enactment or implementation remain unlocated.",
   },
   {
     name: 'Education Enhancement and Quality Improvement Project',
@@ -370,6 +370,22 @@ const gaps = [
     note: "Cabinet announced the policy decision in May. Its subsequent review addressed a separate, still-proposed implementation framework. The row records policy approval.",
     status: "approved",
     urls: ["https://ab.gov.ag/detail_template.php?page=media%2Fcabinet_notes%2F2026%2F2026_may_13-cabinet_meeting"],
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Universal Secondary Education (Antigua and Barbuda)",
+    nameLocal: "Universal Secondary Education",
+    instrument: { type: "program", reference: "Ministry of Education national rollout" },
+    yearStart: 2013,
+    active: true,
+    types: ["access"],
+    pops: ["secondary"],
+    summary: "Extends access to secondary schooling to all primary school leavers.",
+    yearUrl: "https://digitallibrary.un.org/record/1311353/files/CRC_C_ATG_Q_2-4_Add-1-EN.pdf",
+    yearExpect: ["Antigua and Barbuda moved towards full implementation of universal secondary education in 2013-14"],
+    statusUrl: "https://ab.gov.ag/pdf/budget/2023/2023_antigua_estimates.pdf",
+    statusExpect: ["Universal Secondary Education has been achieved"],
+    note: "The government’s follow-up on children’s rights dates the universal-secondary rollout to 2013-14. The CDB Basic Education Project II is a separate financing operation supporting the expansion.",
   },
 ];
 

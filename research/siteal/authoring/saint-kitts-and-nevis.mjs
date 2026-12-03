@@ -26,6 +26,8 @@ const sustainableDevelopmentUpdate = "https://www.sknis.gov.kn/2026/05/29/st-kit
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "nevisblog.com") return "St. Kitts and Nevis Information Service (NevisBlog copy)";
+  if (host === "gem-report-education-profiles.unesco.org") return "UNESCO Global Education Monitoring Report";
   if (host === "www.gov.kn") return "Government of Saint Kitts and Nevis";
   if (host === "lawcommission.gov.kn") return "Saint Kitts and Nevis Law Commission";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
@@ -103,7 +105,7 @@ const G = [
     yearStart: 1999, yearEnd: 2017, active: false,
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Provided for the accreditation of educational institutions before the 2017 legislation replaced it.",
-    note: "The Law Commission indexes the 1999 Act and its 2017 successor, but direct checks of the texts fail. The Information Service publishes the 2017 bill, which cannot establish the enacted repeal and commencement date.",
+    note: "The official index lists Act No. 21 of 1999. The 2017 text sets transitional rules but has no express repeal, and the latest index lists both chapters.",
   },
   {
     name: "Education Act",
@@ -136,7 +138,7 @@ const G = [
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Provides for a public tertiary college and a board of governors to direct its operations.",
     yearUrl: sectorPlan, yearExpect: ["2008a. Saint Christopher and Nevis Clarence Fitzroy Bryant Act 2008"],
-    note: "The government history establishes the original 1988 college and the national plan identifies the later College Act. The Law Commission’s PDF with Act 9 of 2008 and commencement provisions still fails direct checking. A current verifiable text or an official recent legal citation to the Act is needed.",
+    note: "The Law Commission consolidation confirms a separate statutory institution with a board. Its URL fails the repository checker after retries.",
   },
   {
     name: "Education (Student Discipline) Regulations",
@@ -179,7 +181,7 @@ const G = [
     types: ["tvet","governance"], pops: ["secondary","tertiary"],
     summary: "Sets a national policy for technical and vocational education and training.",
     yearUrl: tvetProjectApproval, yearExpect: ["2013 TVET Policy"],
-    note: "The CDB dates the policy to 2013. A later UNESCO-linked copy could not be retrieved. The current training programme and sector updates do not establish continuity of the specific policy.",
+    note: "CDB identifies this policy. Current vocational projects demonstrate activity in the sector without establishing the policy’s continuing operation.",
   },
   {
     name: "Technical and Vocational Education and Training Enhancement Project",
@@ -199,7 +201,7 @@ const G = [
     yearStart: 2017, active: true,
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Establishes a board to register and accredit tertiary institutions and programmes of study.",
-    note: "The Law Commission indexes Act 9 of 2017 and the Information Service hosts the 2017 bill text. The consolidated Act still fails direct checking and the recent sources located describe the board without citing the law.",
+    note: "The Law Commission consolidation records the 3 August 2017 commencement. The PDF fails the repository checker after retries.",
   },
   {
     name: "Education Sector Plan 2017-2021",
@@ -342,6 +344,39 @@ const G = [
     statusUrl: "https://www.sknis.gov.kn/wp-content/uploads/2025/12/Budget-Address-2026_FINAL.pdf",
     statusExpect: ["creation of a single-window School-Based Assistance", "the Ministry will undertake the review of existing"],
     note: "The government launched the single portal in July 2025 and reported the new arrangement in the 2026 budget address. The underlying benefits predate the portal.",
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Special Education Unit (Saint Kitts)",
+    nameLocal: "Special Education Unit",
+    instrument: { type: "program", reference: "Government special education provision on Saint Kitts" },
+    yearStart: 1982,
+    active: true,
+    types: ["inclusive-ed", "access"],
+    pops: ["primary", "secondary"],
+    summary: "Provides education and training for learners with disabilities through the national special education school on Saint Kitts.",
+    yearUrl: "https://gem-report-education-profiles.unesco.org/node/562.html",
+    yearExpect: ["One of the units began operating in 1982", "Cotton Thomas Comprehensive School"],
+    statusUrl: "https://education.gov.kn/2025/03/21/cotton-thomas-comprehensive-school-hosts-concert-in-celebration-of-down-syndrome-week/",
+    statusExpect: ["March 21, 2025", "Cotton Thomas Comprehensive School"],
+    note: "The row follows the original Saint Kitts unit and its later name. It does not date the separate provision on Nevis.",
+    urls: ["https://nevisblog.com/cotton-thomas-school-holds-first-pageant.html"],
+  },
+  {
+    name: "One-to-One Laptop Project (original rollout)",
+    nameLocal: "One-to-One Laptop Project",
+    instrument: { type: "program", reference: "Ministry of Education national laptop distribution programme" },
+    yearStart: 2011,
+    active: false,
+    types: ["digital-inclusion", "access"],
+    pops: ["secondary"],
+    summary: "Distributed laptops to secondary students to expand access to digital learning.",
+    yearUrl: "https://sknis.gov.kn/2016/08/17/computer-labs-in-st-kitts-and-nevis-to-be-upgraded/",
+    yearExpect: ["One-to-One Laptop Project that was implemented from 2011 to 2014"],
+    statusUrl: "https://sknis.gov.kn/2016/08/17/computer-labs-in-st-kitts-and-nevis-to-be-upgraded/",
+    statusExpect: ["A decision was made to discontinue the programme after the elections of 2015"],
+    yearEnd: 2015,
+    note: "The government’s news service dates the rollout to 2011 and the decision to discontinue it to 2015. The 2023 relaunch is already listed separately.",
   },
 ];
 
