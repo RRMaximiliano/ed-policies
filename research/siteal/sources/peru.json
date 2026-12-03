@@ -18,6 +18,15 @@
     },
     "error": "curl: (28) Operation timed out after 20009 milliseconds with 0 bytes received"
   },
+  "https://aniversario.unmsm.edu.pe/": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1551-2026": true,
+      "475 años de fundación": true
+    }
+  },
   "https://apps.contraloria.gob.pe/wcm/convocatorias/2005/bas_02/14.pdf": {
     "status": 0,
     "contentType": null,
@@ -410,6 +419,16 @@
       "Docentes competentes para el aprendizaje y bienestar de los estudiantes 2025": true
     }
   },
+  "https://cdn.www.gob.pe/uploads/document/file/7915423/6663341-convenio-n-55-2025-minedu-vmgi-pronabec-servicio-nacional-de-adiestramiento-en-trabajo-industrial-senati.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": true,
+      "26272": true,
+      "SENATI": true
+    }
+  },
   "https://cdn.www.gob.pe/uploads/document/file/9332145/7652697-resolucion-jefatural-000003-2026-cs-p-gg-oa.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -490,6 +509,36 @@
       "ASOCIACIONES DE PADRES DE FAMILIA": false
     }
   },
+  "https://documents1.worldbank.org/curated/en/099101824162024539/pdf/P17047712034d303118be41ca14fac2f491.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/099345003162222963/pdf/Disclosable0Re0em0in0Peru000P156250.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/201261468296452742/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/292851619559048693/pdf/Appraisal-Program-Information-Document-PID-Investing-in-Human-Capital-DPF-II-P176387.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/933871539978991251/pdf/ICR4461-P122194-PUBLIC.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://enlinea.unapiquitos.edu.pe/enlinea/unap/licenciamiento-unap/descargas/El-Modelo-de-Licenciamiento-y-su-Implementacion-en-el-Sistema-Universitario-Peruano.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -529,15 +578,39 @@
       "servicio educativo para el Año Escolar 2026": true
     }
   },
+  "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=798934": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PE0116": true,
+      "1996-10-16": true,
+      "956/OC-PE": true,
+      "Fecha de Término 2005-01-02": true
+    }
+  },
+  "https://leyes.congreso.gob.pe/Documentos/2016_2021/ADLP/Ficha_Tecnica_Espanol/30797-FTE.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY 30797": true,
+      "19 de junio de 2018": true,
+      "EDUCACIÓN INCLUSIVA": true
+    }
+  },
   "https://leyes.congreso.gob.pe/Documentos/Leyes/26272.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
+      "1993": false,
+      "26272": true,
       "Servicio Nacional de Adiestramiento en Trabajo Industrial": true,
       "formación profesional": true,
       "La presente Ley entrará en vigencia a partir del 01 de enero de 1994": true,
-      "Deróganse todas las normas que se opongan a la presente Ley": true
+      "Deróganse todas las normas que se opongan a la presente Ley": true,
+      "Servicio Nacional de Adiestramiento": true
     }
   },
   "https://leyes.congreso.gob.pe/Documentos/Leyes/26325.pdf": {
@@ -561,6 +634,26 @@
       "Reglamento General de Instrucción Pública": true
     }
   },
+  "https://minasfigmmg.unmsm.edu.pe/?p=6148": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Universidad Nacional Mayor de San Marcos": true,
+      "12 de mayo de 1551": true,
+      "Real Cédula": true
+    }
+  },
+  "https://minedu.gob.pe/educacionbasicaespecial/pdf/normatividad/2025/febrero/20-febrero/Ley30797.pdf": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2018": false,
+      "30797": false,
+      "educación inclusiva": false
+    }
+  },
   "https://minedu.gob.pe/normatividad/decretos/DS-007-2007-ED.php": {
     "status": 403,
     "contentType": "text/html",
@@ -568,6 +661,16 @@
     "checks": {
       "007-2007-ED": false,
       "Programa Nacional de Formación y Capacitación Permanente": false
+    }
+  },
+  "https://ofimult.ugel06.gob.pe/archivos/resolucion-directoral-n-056627-2026-ugel06-1781885106.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "30797": true,
+      "correspondiente al año 2026": true,
+      "Para la implementación del “Servicio de Apoyo Educativo”": true
     }
   },
   "https://peip-eb.gob.pe/marco-legal/": {
@@ -606,6 +709,66 @@
     "checks": {
       "En el año 2014": false,
       "compromisos de desempeño": false
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007980&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007980": true,
+      "Higher Agricultural Education Project": true,
+      "1982-11-09": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/1988": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P122194&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P122194": true,
+      "HIGHER EDUCATION QUALITY IMPROVEMENT": true,
+      "2012-12-04": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"4/1/2018": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P156250&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P156250": true,
+      "Strengthening the Science, Technology and Innovation System in Peru": true,
+      "2017-01-11": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"10/14/2022": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P170477&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P170477": true,
+      "Investing in Human Capital": true,
+      "2020-03-24": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/2021": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P176387&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P176387": true,
+      "Investing in Human Capital DPF II": true,
+      "2021-06-24": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/2022": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?id=P007954&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
@@ -750,6 +913,16 @@
       "0090": true,
       "LOGROS DE APRENDIZAJE": true
     }
+  },
+  "https://umc.minedu.gob.pe/rm-285-2026-minedu/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": false,
+      "ENLA": false
+    },
+    "error": "curl: (60) SSL certificate problem: self signed certificate"
   },
   "https://www.congreso.gob.pe/Docs/comisiones2021/Constitucion/files/decretos_legislativos/dl-1375-2018.pdf": {
     "status": 404,
@@ -1003,6 +1176,24 @@
       "REPAEDUCA 2016-2021": true
     }
   },
+  "https://www.gob.pe/institucion/minedu/normas-legales/1951881-007-2021-minedu": {
+    "status": 404,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "007-2021-MINEDU": false,
+      "Ley General de Educación": false
+    }
+  },
+  "https://www.gob.pe/institucion/minedu/normas-legales/2138240-007-2021-minedu": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "007-2021-MINEDU": true,
+      "Ley General de Educación": true
+    }
+  },
   "https://www.gob.pe/institucion/minedu/normas-legales/3318024-099-2022-minedu": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1041,6 +1232,15 @@
       "16 de agosto de 2002": true
     }
   },
+  "https://www.gob.pe/institucion/minedu/normas-legales/4102471-190-2023-minedu": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "190-2023-MINEDU": true,
+      "Evaluación Nacional de Logros de Aprendizaje": true
+    }
+  },
   "https://www.gob.pe/institucion/minedu/normas-legales/7008320-081-2025-minedu": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1057,6 +1257,15 @@
     "checks": {
       "Compromisos de Desempeño 2026": true,
       "057-2026-MINEDU": true
+    }
+  },
+  "https://www.gob.pe/institucion/minedu/normas-legales/8134627-285-2026-minedu": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "285-2026-MINEDU": true,
+      "Evaluación Nacional de Logros de Aprendizaje": true
     }
   },
   "https://www.gob.pe/institucion/minedu/normas-legales/8176577-307-2026-minedu": {
@@ -1160,6 +1369,32 @@
       "Modifica la Ley": true
     }
   },
+  "https://www.gob.pe/institucion/une": {
+    "status": 404,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Universidad Nacional de Educación Enrique Guzmán y Valle": false
+    }
+  },
+  "https://www.gob.pe/institucion/une/normas-legales/3879430-15519": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1965": false,
+      "15519": true,
+      "categoría universitaria": true
+    }
+  },
+  "https://www.gob.pe/une": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Universidad Nacional de Educación Enrique Guzmán y Valle": true
+    }
+  },
   "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13417&xTipoNorma=0": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1243,6 +1478,16 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {}
+  },
+  "https://www.leyes.congreso.gob.pe/Documentos/Leyes/30797.pdf": {
+    "status": 404,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2018": false,
+      "30797": false,
+      "EDUCACIÓN INCLUSIVA": false
+    }
   },
   "https://www.leyes.congreso.gob.pe/documentos/leyes/23384.pdf": {
     "status": 200,
@@ -1390,6 +1635,32 @@
     "checks": {
       "1961": true,
       "13771": true
+    }
+  },
+  "https://www.une.edu.pe/transparencia/informacion/resoluciones-varias/2024/Resolucion_1943-2024-R-UNE_Plan-estrategico-institucional-2025-2030.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "15519": true,
+      "Ley de Creación": true,
+      "Plan Estratégico Institucional 2025-2030": true
+    }
+  },
+  "https://www.une.edu.pe/uneweb/la-une-cumple-199-anos-de-vida-institucional-al-servicio-de-la-educacion-en-el-peru/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1955": true,
+      "12502": true,
+      "28 de enero de 1905": true,
+      "Escuela Normal de Varones": true,
+      "la Escuela Normal se convierte en Escuela Normal Superior": true,
+      "5 años después queda derogada": true,
+      "23 de abril de 1965": true,
+      "Ley 15519": true,
+      "categoría universitaria": true
     }
   },
   "https://www.web.ugeltacna.gob.pe/normatividades": {
