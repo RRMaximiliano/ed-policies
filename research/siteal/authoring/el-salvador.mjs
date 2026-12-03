@@ -422,7 +422,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["all"],
-    summary: "Gave the education ministry authority over the national education system and set the structure of preschool, primary, secondary and professional education.",
+    summary: "Made the public instruction ministry the governing authority for education, organized preschool, primary, secondary and professional levels, and made primary schooling free and compulsory.",
     yearUrl: "https://www.camjol.info/index.php/RyR/article/download/18716/22624",
     yearExpect: ["Ley Orgánica de la Educación Pública","11 de diciembre de 1941"],
     statusUrl: "https://www.camjol.info/index.php/RyR/article/download/18716/22624",
