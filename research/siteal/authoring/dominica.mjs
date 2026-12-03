@@ -334,7 +334,7 @@ const gaps = [
     yearExpect: ["1972 : The Technical College commenced operations"],
     statusUrl: "https://dsc.edu.dm/about/",
     statusExpect: ["1983 : A merger between the Sixth Form College and the Technical College"],
-    note: "The successor institution distinguishes the start of operations in 1972 from the formal inauguration in 1973.",
+    note: "The successor institution distinguishes the start of operations in 1972 from the formal inauguration in 1973. No founding instrument is online, so the year comes from the successor college's history.",
   },
   {
     name: "Dominica Sixth Form College",
@@ -350,7 +350,7 @@ const gaps = [
     yearExpect: ["1975 : The Sixth Form College was officially established"],
     statusUrl: "https://dsc.edu.dm/about/",
     statusExpect: ["1983 : A merger between the Sixth Form College and the Technical College"],
-    note: "The successor institution distinguishes the 1974 start of teaching from formal establishment in 1975.",
+    note: "The successor institution distinguishes the 1974 start of teaching from formal establishment in 1975. No founding instrument is online, so the year comes from the successor college's history.",
   },
   {
     name: "Clifton Dupigny Community College",
@@ -366,6 +366,7 @@ const gaps = [
     yearExpect: ["1983 : A merger between the Sixth Form College and the Technical College", "Clifton Dupigny Community College (CDCC)"],
     statusUrl: "https://dsc.edu.dm/about/",
     statusExpect: ["established in 2002 through the amalgamation of the Clifton Dupigny Community College"],
+    note: "No instrument for the 1983 merger is online, so the year comes from the successor college's history. The Dominica State College Act 2002 names the Clifton Dupigny Community College in its college system.",
     urls: ["https://www.dominica.gov.dm/laws/2002/act4-2002.pdf"],
   },
   {
