@@ -28,6 +28,22 @@
     },
     "error": "curl: (28) Connection timed out after 20004 milliseconds"
   },
+  "https://bicentenario.gob.pe/biblioteca/storage/app/uploads/public/672/cf2/161/672cf2161432a298585137.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "En 1876, Pardo promulgó el Reglamento General de Instrucción Pública": false,
+      "reemplazó las normas provenientes de la época de Castilla": false
+    },
+    "error": "curl: (6) Could not resolve host: bicentenario.gob.pe"
+  },
+  "https://books.google.com/books/about/Ley_org%C3%A1nica_de_ense%C3%B1anza_promulgada_p.html?id=obYtswEACAAJ": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://busquedas.elperuano.pe/api/visor_html/811432-2": {
     "status": 200,
     "contentType": "text/html",
@@ -323,6 +339,41 @@
       "por nombramiento o contrato, de personal docente indígena": true
     }
   },
+  "https://cdn.www.gob.pe/uploads/document/file/5888279/5217289-peru-reformas-y-cambios-normativos-en-la-educacion-secundaria-en-los-siglos-xx-y-xxi%282%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1905": true,
+      "1920": true,
+      "1941": true,
+      "19326, de 1972": true,
+      "En 1920, durante el gobierno de Leguía": true,
+      "En 1969, una de las medidas del gobierno fue promulgar el Decreto Supremo No 006-69-EP": true,
+      "Enseñanza, de 1963": true,
+      "Ley No 14693 o Ley de la Gratuidad": true,
+      "Ley No 162": true,
+      "Ley No 8124, de 1935": true,
+      "Ley No 9359": true,
+      "Ley N° 4002": false,
+      "Ley Orgánica de Educación Pública": true,
+      "Ley Orgánica de Instrucción": true,
+      "Ministerio de Educación Pública": true,
+      "derogado y restituido el derecho a la enseñanza gratuita": true,
+      "educación básica laboral": true,
+      "educación básica regular": true,
+      "el decreto fue": true
+    }
+  },
+  "https://cdn.www.gob.pe/uploads/document/file/6875958/5945201-resolucion-n-2815-2024-tce-s6.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "26272": true,
+      "Servicio Nacional de Adiestramiento en Trabajo Industrial": true
+    }
+  },
   "https://cdn.www.gob.pe/uploads/document/file/7448916/6344256-documento-cne-carrera-publica-magisterial-avances-riesgos-y-recomendaciones%282%29.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -416,6 +467,16 @@
       "ASOCIACIONES DE PADRES DE FAMILIA": false
     }
   },
+  "https://enlinea.unapiquitos.edu.pe/enlinea/unap/licenciamiento-unap/descargas/El-Modelo-de-Licenciamiento-y-su-Implementacion-en-el-Sistema-Universitario-Peruano.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Decreto Ley Nº 17437, Ley Orgánica de la Universidad Peruana": true,
+      "El Decreto Ley Nº 17437, Ley Orgánica de la Universidad Peruana, que deroga La ley Nº 13417": true,
+      "Ley Universitaria vigente los años 1960 y 1969": true
+    }
+  },
   "https://escale.minedu.gob.pe/documents/inicio/Analisis/Edudatos/Edudatos%2006%20diciembre%202013.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -443,6 +504,27 @@
       "Reglamento de Instituciones Educativas Privadas de Educación Básica": true,
       "Ley de Promoción de la Inversión en la Educación Decreto Legislativo 882": true,
       "servicio educativo para el Año Escolar 2026": true
+    }
+  },
+  "https://leyes.congreso.gob.pe/Documentos/Leyes/26272.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Servicio Nacional de Adiestramiento en Trabajo Industrial": true,
+      "formación profesional": true
+    }
+  },
+  "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "07/04/1855": true,
+      "14/06/1850": true,
+      "18/03/1876": true,
+      "Aprobando el Reglamento General de Instrucción Pública": true,
+      "Reglamento General de Instrucción Pública": true
     }
   },
   "https://minedu.gob.pe/normatividad/decretos/DS-007-2007-ED.php": {
@@ -663,6 +745,15 @@
       "Ley N.° 27818 Ley para la Educación Bilingüe Intercultural": true,
       "Marco normativo de Educación Intercultural Bilingüe": true,
       "1 de agosto de 2025 Resolución Ministerial N.° 331-2025-MINEDU": true
+    }
+  },
+  "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "9 de marzo de 1901": true,
+      "Ley Orgánica de Instrucción Pública": true
     }
   },
   "https://www.gob.pe/institucion/minedu/normas-legales/118067-882": {
@@ -939,6 +1030,33 @@
       "Modifica la Ley": true
     }
   },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13417&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "13417": true,
+      "08/04/1960": true
+    }
+  },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=13771&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "13771": true,
+      "19/12/1961": true
+    }
+  },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=162&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "162": true,
+      "05/12/1905": true
+    }
+  },
   "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=23384&xTipoNorma=0": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -946,6 +1064,15 @@
     "checks": {
       "1982": true,
       "23384": true
+    }
+  },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=9359&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "9359": true,
+      "01/04/1941": true
     }
   },
   "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/DL137520180814.PDF": {
@@ -958,6 +1085,12 @@
       "DECRETO LEGISLATIVO": true,
       "educación técnico-productiva": true
     }
+  },
+  "https://www.leyes.congreso.gob.pe/Documentos/Leyes/19326.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://www.minedu.gob.pe/DeInteres/pdf/documentos-licitacion-plan-de-medios-campanas.pdf": {
     "status": 200,
@@ -1053,6 +1186,15 @@
     "checks": {
       "003-2019-MIDIS": true,
       "Estrategia de Gestión Territorial": true
+    }
+  },
+  "https://www.senati.edu.pe/sites/default/files/archivos/2018/publicaciones/08/memoria-senati-2017.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1961": true,
+      "13771": true
     }
   },
   "https://www.web.ugeltacna.gob.pe/normatividades": {
