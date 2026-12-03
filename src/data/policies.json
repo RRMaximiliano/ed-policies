@@ -489,7 +489,11 @@
     "name": "School Voucher System",
     "nameLocal": "Sistema de Subvenciones Escolares",
     "country": "chile",
-    "yearStart": 1981,
+    "instrument": {
+      "type": "decree",
+      "reference": "Decreto Ley 3.476 de 1980 (29/08/1980, Diario Oficial 04/09/1980); texto refundido en el DFL 2 de 1998 (Educación)"
+    },
+    "yearStart": 1980,
     "yearEnd": null,
     "isActive": true,
     "implementationStatus": "national",
@@ -502,7 +506,7 @@
       "all"
     ],
     "summaryShort": "Chile's nationwide school voucher system allowing families to choose between public and private subsidized schools, with per-student funding following students.",
-    "summaryLong": "Chile introduced one of the world's broadest school voucher systems in 1981, creating a market-based education system where public and private subsidized schools compete for students. All schools receive per-student subsidies, and families can choose any participating school. The system led to significant growth in the private subsidized sector. However, concerns about increasing socioeconomic segregation led to reforms including the 2008 Preferential School Subsidy (SEP) and the 2015 Inclusion Law.",
+    "summaryLong": "Chile introduced one of the world's broadest school voucher systems with Decreto Ley 3.476 of August 1980, which set a per-student subsidy for free private schools and took effect in November 1980. From 1981, private subsidized schools received the same per-student payment as public schools, which were being transferred to municipalities, creating a market-based system where public and private subsidized schools compete for students. All schools receive per-student subsidies, and families can choose any participating school. The system led to significant growth in the private subsidized sector. However, concerns about increasing socioeconomic segregation led to reforms including the 2008 Preferential School Subsidy (SEP) and the 2015 Inclusion Law.",
     "objectives": [
       "Increase school choice for families",
       "Improve educational quality through competition",
@@ -563,9 +567,21 @@
         2478
       ]
     },
+    "sources": [
+      {
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19462",
+        "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3525",
+        "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+        "accessed": "2026-12-03"
+      }
+    ],
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/documented/fixes-2.json"
+      "date": "2026-12-03",
+      "log": "research/documented/fixes-13.json"
     }
   },
   {
