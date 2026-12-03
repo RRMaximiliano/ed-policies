@@ -11,13 +11,23 @@
 // or the English text marked untranslated), and policy-index.<lang>.json from it.
 // The /<lang> pages and the /data/<lang>/ route handlers read those.
 //
+// It also writes colonial.<lang>.json and colonial-independence.<lang>.json, the
+// colonial page's data (src/data/colonial.json and colonial-independence.json) as
+// that language shows it, read through src/data/colonial.ts.
+//
 // The output is gitignored and rebuilt by predev, prebuild and pretypecheck.
 // Keep INDEX_FIELDS in step with PolicyIndexEntry in src/types/policy.ts.
 
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadTranslations, localizeCatalog } from './lib/localize.mjs';
+import {
+  loadColonialTranslations,
+  loadTranslations,
+  localizeCatalog,
+  localizeColonialEntry,
+  localizeIndependenceRow,
+} from './lib/localize.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const input = join(root, 'src/data/policies.json');
@@ -97,7 +107,21 @@ function main() {
       console.log(`policies.${lang}.json: ${translated} of ${records.length} entries translated`);
     }
     writeIndex(`policy-index.${lang}.json`, records);
+
+    const colonial = loadColonialTranslations(root, lang);
+    const entries = readJson('src/data/colonial.json').map((c) => localizeColonialEntry(c, colonial.entries.get(c.id)));
+    const rows = readJson('src/data/colonial-independence.json').map((r) =>
+      localizeIndependenceRow(r, colonial.independence.get(r.country)),
+    );
+    if (writeIfChanged(join(generated, `colonial.${lang}.json`), `${JSON.stringify(entries)}\n`)) {
+      console.log(`colonial.${lang}.json: ${entries.filter((c) => !c.untranslated).length} of ${entries.length} entries translated`);
+    }
+    writeIfChanged(join(generated, `colonial-independence.${lang}.json`), `${JSON.stringify(rows)}\n`);
   }
+}
+
+function readJson(file) {
+  return JSON.parse(readFileSync(join(root, file), 'utf8'));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) main();
