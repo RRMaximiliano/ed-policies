@@ -4,16 +4,22 @@ import { Dispatch, SetStateAction, useEffect, useRef } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { DEFAULT_FILTERS, useFilterStore } from '@/store/filterStore';
 import {
+  AFFECTED_POPULATION_LABELS,
   AffectedPopulation,
+  COUNTRY_LABELS,
   Country,
   DEFAULT_POLICY_SORT,
+  EVIDENCE_QUALITY_LABELS,
   EvidenceQuality,
+  INSTRUMENT_TYPE_LABELS,
   InstrumentType,
+  POLICY_TYPE_LABELS,
   PolicySortKey,
   PolicySortState,
   PolicyType,
   SortDirection,
 } from '@/types/policy';
+import { parseList, parseYearRange, yearRangeParams } from '@/lib/urlFilters';
 
 interface UseUrlSyncArgs {
   sort: PolicySortState;
@@ -24,6 +30,11 @@ interface UseUrlSyncArgs {
 
 const sortKeys: PolicySortKey[] = ['relevance', 'name', 'country', 'year', 'evidence', 'studies'];
 const sortDirections: SortDirection[] = ['asc', 'desc'];
+const knownCountries = Object.keys(COUNTRY_LABELS) as Country[];
+const knownTypes = Object.keys(POLICY_TYPE_LABELS) as PolicyType[];
+const knownPopulations = Object.keys(AFFECTED_POPULATION_LABELS) as AffectedPopulation[];
+const knownEvidence = Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[];
+const knownInstruments = Object.keys(INSTRUMENT_TYPE_LABELS) as InstrumentType[];
 
 export function useUrlSync({
   sort,
@@ -51,19 +62,23 @@ export function useUrlSync({
     const nextSort = parseSort(searchParams.get('sort'), query);
     const hasExplicitSort = searchParams.has('sort');
 
+    // Normalized here, once: unknown values dropped, years clamped to the
+    // catalog's bounds and put in order. The write below then rewrites the
+    // address to match what the page lists.
     skipNextUrlWriteRef.current = true;
     setFilters({
       searchQuery: query,
-      countries: toList<Country>(searchParams.get('countries')),
-      policyTypes: toList<PolicyType>(searchParams.get('types')),
-      affectedPopulations: toList<AffectedPopulation>(searchParams.get('populations')),
-      evidenceQuality: toList<EvidenceQuality>(searchParams.get('evidence')),
-      instrumentTypes: toList<InstrumentType>(searchParams.get('instruments')),
+      countries: parseList(searchParams.get('countries'), knownCountries),
+      policyTypes: parseList(searchParams.get('types'), knownTypes),
+      affectedPopulations: parseList(searchParams.get('populations'), knownPopulations),
+      evidenceQuality: parseList(searchParams.get('evidence'), knownEvidence),
+      instrumentTypes: parseList(searchParams.get('instruments'), knownInstruments),
       activeOnly: searchParams.get('active') === 'true',
-      yearRange: [
-        parseYear(searchParams.get('yearStart'), DEFAULT_FILTERS.yearRange[0]),
-        parseYear(searchParams.get('yearEnd'), DEFAULT_FILTERS.yearRange[1]),
-      ],
+      yearRange: parseYearRange(
+        searchParams.get('yearStart'),
+        searchParams.get('yearEnd'),
+        DEFAULT_FILTERS.yearRange
+      ),
     });
     setSort(nextSort);
     setSortTouched(hasExplicitSort);
@@ -98,11 +113,10 @@ export function useUrlSync({
     if (activeOnly) {
       params.set('active', 'true');
     }
-    if (yearRange[0] !== DEFAULT_FILTERS.yearRange[0]) {
-      params.set('yearStart', String(yearRange[0]));
-    }
-    if (yearRange[1] !== DEFAULT_FILTERS.yearRange[1]) {
-      params.set('yearEnd', String(yearRange[1]));
+    const years = yearRangeParams(yearRange, DEFAULT_FILTERS.yearRange);
+    if (years) {
+      params.set('yearStart', years.yearStart);
+      params.set('yearEnd', years.yearEnd);
     }
 
     if (sortTouched) {
@@ -133,15 +147,6 @@ export function useUrlSync({
     sortTouched,
     yearRange,
   ]);
-}
-
-function toList<T extends string>(value: string | null): T[] {
-  return (value?.split(',').filter(Boolean) || []) as T[];
-}
-
-function parseYear(value: string | null, fallback: number) {
-  const parsed = value ? Number.parseInt(value, 10) : Number.NaN;
-  return Number.isFinite(parsed) ? parsed : fallback;
 }
 
 function parseSort(value: string | null, query: string): PolicySortState {
