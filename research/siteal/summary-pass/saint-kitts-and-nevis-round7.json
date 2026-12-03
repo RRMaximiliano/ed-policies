@@ -1,0 +1,43 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "saint-kitts-and-nevis-college-of-further-education-1988",
+      "verdict": "UNDERSTATES",
+      "current": "Consolidates tertiary education and vocational and professional training in a public college.",
+      "proposedSummary": "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
+      "evidenceUrl": "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
+      "evidenceQuote": "In 1996, the name of the institution was changed to The Clarence Fitzroy Bryant College",
+      "note": "The active row describes today's college under its 1988 name; the summary now says it was renamed. A later CFBC Act (bill of 2007) is not in the catalog and its text was not found."
+    },
+    {
+      "id": "saint-kitts-and-nevis-oecs-education-development-project-2002",
+      "verdict": "OK",
+      "current": "Built and rehabilitated secondary schools, supported teacher training and helped schools develop extracurricular activities and improvement plans.",
+      "note": "API P075978: approved 2002-06-13, closed 6/30/2009; ICR components on access, teaching quality and governance."
+    },
+    {
+      "id": "saint-kitts-and-nevis-regional-vocational-and-technical-1987",
+      "verdict": "OK",
+      "current": "Expanded vocational education through school and college workshops, equipment and technical assistance.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "OECS Technical and Vocational Education Project",
+          "correct": "Regional Vocational and Technical Education Project",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/170361468225587421/pdf/multi-page.pdf",
+          "note": "Official title of Credit 1785-CRG; name changed to match."
+        }
+      ],
+      "note": "Old id saint-kitts-and-nevis-oecs-technical-and-vocational-1987. Summary OK."
+    },
+    {
+      "id": "saint-kitts-and-nevis-school-based-assistance-programme-2025",
+      "verdict": "OK",
+      "current": "Combines applications for uniform assistance, early childhood subsidies, textbook loans and Caribbean Examinations Council fee waivers.",
+      "note": "SKNIS July 2025 portal launch covers uniform assistance, book loans, CXC fee waivers and early childhood subvention; 2026 budget address calls 2025 its pilot year and continues it."
+    }
+  ]
+}
