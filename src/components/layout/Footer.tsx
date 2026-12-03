@@ -46,6 +46,7 @@ export function Footer({ t }: { t: Dictionary }) {
           <FooterLink href={href('/')}>{t.footer.browse}</FooterLink>
           <FooterLink href={href('/about')}>{t.footer.about}</FooterLink>
           <FooterLink href={href('/contribute')}>{t.footer.contribute}</FooterLink>
+          <FooterLink href={href('/colonial')}>{t.footer.colonial}</FooterLink>
           <FooterLink href={GITHUB_URL} external>
             {t.footer.github}
           </FooterLink>

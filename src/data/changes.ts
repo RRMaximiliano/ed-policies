@@ -20,6 +20,20 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 24,
+    items: [
+      {
+        en: 'A new page lists colonial-era education policies. It holds 5 institutions founded under Spanish rule before 1800, the catalog\'s floor: the universities of San Marcos (1551), San Francisco Xavier (1624), Caracas (1721) and San Felipe (1738), and the Royal Seminary College of San Carlos (1780). It also lists the 87 catalog policies that started before their country\'s independence, linked to their pages.',
+        es: 'Una página nueva reúne las políticas educativas de la época colonial. Incluye 5 instituciones fundadas bajo dominio español antes de 1800, el límite del catálogo: las universidades de San Marcos (1551), San Francisco Xavier (1624), Caracas (1721) y San Felipe (1738), y el Real Colegio Seminario de San Carlos (1780). También enumera las 87 políticas del catálogo que comenzaron antes de la independencia de su país, con enlaces a sus páginas.',
+      },
+      {
+        en: 'The independence year used for each of the 33 countries is listed on the page with its source. The pre-1800 entries are not counted in the catalog, its filters or its downloads. The page is linked from the footer, the About page and the country pages that have colonial-era policies.',
+        es: 'El año de independencia que se usa para cada uno de los 33 países figura en la página con su fuente. Las entradas anteriores a 1800 no cuentan en el catálogo, sus filtros ni sus descargas. La página está enlazada desde el pie de página, la página Acerca de y las páginas de los países que tienen políticas de la época colonial.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 21,
     items: [
       {

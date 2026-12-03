@@ -61,7 +61,12 @@ export interface ColonialPolicy {
  */
 export type ColonialPolicyView = ColonialPolicy & { untranslated?: boolean };
 
-/** The year each country's colonial rule ended, with its source. */
+/**
+ * The year each country's colonial rule ended, with its source. `power` is the
+ * power whose rule ended that year: "other" where that was not a European colonial
+ * power (the United States occupation in Cuba, Haiti in the Dominican Republic,
+ * Brazil in Uruguay); `event` says what happened.
+ */
 export interface Independence {
   country: Country;
   year: number;

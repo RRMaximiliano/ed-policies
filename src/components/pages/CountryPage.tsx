@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { catalogFor } from '@/data/catalog';
+import { colonialCountFor } from '@/data/colonial';
 import { COUNTRY_LABELS, Country } from '@/types/policy';
 import { studyCount } from '@/lib/format';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
@@ -54,6 +55,7 @@ export function CountryPage({ lang, country }: { lang: Lang; country: string }) 
 
   const evaluatedCount = policies.filter((p) => (studyCount(p) ?? 0) > 0).length;
   const activeCount = policies.filter((p) => p.isActive).length;
+  const colonialCount = colonialCountFor(country);
 
   return (
     <div className="shell-article pt-8 md:pt-10">
@@ -97,6 +99,16 @@ export function CountryPage({ lang, country }: { lang: Lang; country: string }) 
         </Link>
         {t.countryPage.openInBrowser.after}
       </p>
+      {colonialCount > 0 && (
+        <p className="mt-2 text-sm">
+          <Link
+            href={localizeHref(lang, `/colonial#country-${country}`)}
+            className="font-medium text-accent underline-offset-4 hover:underline"
+          >
+            {t.countryPage.colonial(colonialCount)}
+          </Link>
+        </p>
+      )}
     </div>
   );
 }
