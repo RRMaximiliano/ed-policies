@@ -23,6 +23,19 @@
       "covers": "Education reform from the 1990s to 2015"
     }
   ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/guatemala-round8.json",
+    "presentSpotChecked": [
+      "guatemala-ley-organica-de-educacion-publica-1933",
+      "guatemala-primer-proyecto-de-educacion-1968",
+      "guatemala-ley-de-alfabetizacion-1986",
+      "guatemala-acuerdo-gubernativo-526-2003-creacion-del-2003",
+      "guatemala-plan-de-implementacion-estrategica-de-educacion-2012"
+    ],
+    "result": "No wrong present item found. The present-wrong PRONADE item was fixed in research/documented/fixes-10.json."
+  },
   "items": [
     {
       "name": "Ley de Instrucción Pública de la época de Manuel Francisco Pavón",
@@ -204,13 +217,14 @@
     },
     {
       "name": "Programa Nacional de Autogestión para el Desarrollo Educativo",
-      "year": 1992,
+      "year": 1993,
       "kind": "program",
       "id": "guatemala-pronade",
-      "verdict": "present-wrong",
+      "verdict": "present",
       "problem": "The summary says PRONADE was formalized in 1996 after the Peace Accords. Acuerdo 457-96 superseded an earlier formal agreement, 768-93. Acuerdo 457-96 is dated 22 October, and the final peace agreement was signed on 29 December 1996.",
       "url": "https://biblioteca.usac.edu.gt/tesis/04/04_8033.pdf#page=67",
-      "supportingUrl": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/gt961229agreementonfirmandlastingpeace28esp29.pdf"
+      "supportingUrl": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/gt961229agreementonfirmandlastingpeace28esp29.pdf",
+      "note": "Round 8 second read: fixed in research/documented/fixes-10.json. Acuerdo Gubernativo 768-93 of 17 December 1993 created the program and Acuerdo 457-96 of 22 October 1996 replaced it, before the final peace agreement of 29 December 1996; the start year is now 1993, the creating instrument."
     },
     {
       "name": "Dirección General de Educación Bilingüe Intercultural (DIGEBI)",
@@ -319,8 +333,9 @@
       "name": "Acuerdo Gubernativo 225-2008",
       "year": 2008,
       "kind": "decree",
-      "verdict": "added",
-      "id": "guatemala-acuerdo-gubernativo-225-2008-2008"
+      "verdict": "out-of-scope",
+      "reason": "Round 8 second read: the ministry’s internal organic regulation assigns functions among its own units, an operating rule (internal organization of a ministry).",
+      "url": "https://digef.edu.gt/marco-legal/"
     },
     {
       "name": "Acuerdo Gubernativo 226-2008, La prestación del servicio público de educación es gratuita",
