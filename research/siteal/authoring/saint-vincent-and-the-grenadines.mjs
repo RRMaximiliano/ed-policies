@@ -20,9 +20,12 @@ const nationalReportToUN = "https://digitallibrary.un.org/record/826528/files/A_
 const humanDevelopmentAgreementUpdate = "https://documents1.worldbank.org/curated/en/099125006302226021/pdf/P1542530c8e9010b20b63a00d5180f2e0a4.pdf";
 const schoolImprovementApproval = "https://www.caribank.org/newsroom/news-and-events/cdb-supporting-schools-improvement-project-st-vincent-and-grenadines-0";
 const schoolImprovementProcurement = "https://www.caribank.org/work-with-us/procurement/procurement-notices/school-improvement-project-phase-1-1";
+const colonialSurvey = "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt";
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "hakimwilliams.com") return "Tavis D. Jules and Hakim M. A. Williams, Education Reform Initiatives in the Caribbean Basin";
+  if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
   if (host === "summaedu.org") return "SUMMA, Desafíos de la formación docente";
   if (host === "comsec-web-static.s3.eu-west-1.amazonaws.com") return "Commonwealth Secretariat, Educational Administration and Supervision";
   if (host === "svgcc.vc") return "Saint Vincent and the Grenadines Community College";
@@ -49,7 +52,7 @@ const G = [
     summary: "Governed schooling through the education authorities and denominational boards of management.",
     yearUrl: "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/3423.pdf?VersionId=6sBjUIQJjllF9ixu0W1FzDOLOLtcDNoj",
     yearExpect: ["St. Vincent 1937", "The Education Ordinance"],
-    note: "The Commonwealth Secretariat names this as the principal ordinance. The 2006 Act repeals the 1992 Education Act. The 1992 text or a history identifying the ordinance that it replaced is still missing.",
+    note: "The Commonwealth Secretariat identifies the principal ordinance. The 2006 Act names the 1992 predecessor, but a text of the 1992 Act or an official succession history is still needed.",
   },
   {
     name: "Pupil Teachers’ Centres",
@@ -125,7 +128,7 @@ const G = [
     types: ["higher-ed-access","governance","tvet"], pops: ["tertiary"],
     summary: "Consolidates four previously separate divisions into an autonomous tertiary college and provides for its administration.",
     yearUrl: actsOf2005, yearExpect: ["SVG Community College","29. 12. 05","of 2005"],
-    note: "The 2005 parliamentary register records assent and the 2022 amending Act identifies the principal law as Chapter 204. The college still operates. The 2024-2026 sources located do not cite the Act, and a current consolidated Chapter 204 is still needed.",
+    note: "The 2022 amendment identifies the law as Chapter 204. A current consolidation or dated official citation to this Act remains missing.",
   },
   {
     name: "Education Act (2006)",
@@ -147,7 +150,7 @@ const G = [
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Establishes the National Accreditation Board and gives it powers to register and accredit tertiary institutions and programmes of study.",
     yearUrl: accreditationBoardProfile, yearExpect: ["Further and Higher Education (Accreditation) Act Nos. 35 of 2006"],
-    note: "The 2006 assent and the 2022 amending Act are identifiable. The Board’s site describes the Act without a date. The current consolidated Chapter 203 text or an official dated 2024-2026 citation remains unverified.",
+    note: "The 2022 amendment confirms Chapter 203 and the accreditation board cites Act No. 35 of 2006. Its page is undated and an updated consolidation is still needed.",
   },
   {
     name: "Student Loan Scheme (seventh loan)",
@@ -173,13 +176,20 @@ const G = [
     note: "The House of Assembly register records assent on 28 December 2010. The Ministry's agency page describes the agency's current functions under the Act.",
   },
   {
-    name: "One Laptop Per Child",
-    nameLocal: "One Laptop Per Child",
-    instrument: { type: "program", reference: "Ministry of Education One Laptop Per Child initiative" },
-    yearStart: 2011, active: true,
-    types: ["digital-inclusion"], pops: ["primary","secondary"],
-    summary: "Distributes computers to schoolchildren to increase access to digital learning.",
-    note: "The October 2010 independence address announces implementation through an agreement with Portugal. The 2014 throne speech describes a later distribution phase. The available records do not settle the launch date of the original scheme or its closure or current operation.",
+    name: "One Laptop per Student",
+    nameLocal: "One Laptop per Student",
+    instrument: { type: "program", reference: "One-Laptop-per-Student initiative, 2011-2014 rollout" },
+    yearStart: 2011,
+    yearEnd: 2014,
+    active: false,
+    types: ["digital-inclusion"],
+    pops: ["primary", "secondary", "teachers"],
+    summary: "Distributed laptops to pupils and teachers in primary and secondary schools.",
+    yearUrl: "https://finance.gov.vc/finance/images/PDF/budgetaddress/budget-address-2012.pdf",
+    yearExpect: ["The year 2011 witnessed the practical roll-out", "One-lap-top-perStudent"],
+    statusUrl: "https://www.gov.vc/images/pdf_documents/2016_budget_address_with_econ_review.pdf",
+    statusExpect: ["second phase of the One- Laptop-per-", "Student initiative in 2014"],
+    note: "The 2012 budget review dates the practical rollout to 2011. The 2016 economic review records the completion of the second phase in 2014. This entry covers those original distribution phases.",
   },
   {
     name: "Technical and Vocational Education and Training Development Project",
@@ -306,6 +316,71 @@ const G = [
     statusUrl: "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf",
     statusExpect: ["Actual Closing", "30-Sep-2019"],
     note: "The World Bank completion report names all four participating ministries and documents their joint work under the grant.",
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Education Ordinance (1893)",
+    nameLocal: "Education Ordinance, 1893",
+    instrument: { type: "law", reference: "Ordinance No. 4 of 1893" },
+    yearStart: 1893,
+    yearEnd: 1903,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Placed primary schooling under a Board of Education and set rules for school management, inspection and public grants.",
+    yearUrl: colonialSurvey,
+    yearExpect: ["THE EDUCATION ORDINANCE, 1893.", "No. 4 of 1893.", "SAINT VINCENT."],
+    statusUrl: colonialSurvey,
+    statusExpect: ["3rd June 1903.", "under the Repealed Ordinance of 1893 remain in force"],
+    note: "The 1903 successor expressly repealed the ordinance and kept its rules in force pending replacement.",
+  },
+  {
+    name: "Basic Education Project (Saint Vincent and the Grenadines)",
+    nameLocal: "Basic Education Project",
+    instrument: { type: "program", reference: "Caribbean Development Bank financing, 1996" },
+    yearStart: 1996,
+    yearEnd: 2010,
+    active: false,
+    types: ["access", "infrastructure"],
+    pops: ["primary", "secondary"],
+    summary: "Funded improvements at four rural schools and supported primary assessment and education ministry planning.",
+    yearUrl: "https://www.caribank.org/sites/default/files/publication-resources/PCVR%20Basic%20Education%20Project%20II_SVG.pdf",
+    yearExpect: ["first BEP project", "in 1996 for an amount of"],
+    statusUrl: "https://www.caribank.org/sites/default/files/publication-resources/FINAL-SDF-7-Midterm-Review-Report.pdf",
+    statusExpect: ["The Basic Education Project in St. Vincent and the Grenadines", "the final disbursement was in October 2010"],
+    note: "The lender distinguishes its 1996 financing from effectiveness in June 1997 and dates final disbursement to October 2010. The dropped World Bank proposal was a separate operation.",
+  },
+  {
+    name: "Education Sector Development Plan 2002-2007",
+    nameLocal: "Education Sector Development Plan 2002-2007",
+    instrument: { type: "plan", reference: "Ministry of Education, Youth and Sports, Education Sector Development Plan" },
+    yearStart: 2002,
+    yearEnd: 2007,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Set education priorities centred on universal access and equity across the education sector.",
+    yearUrl: "https://hakimwilliams.com/wp-content/uploads/2014/10/jules_williams_2015_edu_reform_caribbean_pub.pdf",
+    yearExpect: ["Education Sector Development Plan 2002–2007", "2002–2007 (Volume 1&2)"],
+    statusUrl: "https://hakimwilliams.com/wp-content/uploads/2014/10/jules_williams_2015_edu_reform_caribbean_pub.pdf",
+    statusExpect: ["Education Sector Development Plan 2002–2007"],
+    note: "The policy census dates the document to 2002 and gives its 2002-2007 term. The 2014-2019 plan identifies it as the predecessor.",
+  },
+  {
+    name: "Basic Education Project II (Saint Vincent and the Grenadines)",
+    nameLocal: "Basic Education Project II",
+    instrument: { type: "program", reference: "Caribbean Development Bank board approval, 9 December 2004" },
+    yearStart: 2004,
+    yearEnd: 2012,
+    active: false,
+    types: ["access", "infrastructure", "teacher-reform"],
+    pops: ["primary", "secondary", "teachers"],
+    summary: "Built and equipped schools and funded training for school and education ministry staff.",
+    yearUrl: "https://www.caribank.org/sites/default/files/publication-resources/PCVR%20Basic%20Education%20Project%20II_SVG.pdf",
+    yearExpect: ["Basic Education Project II", "2004-12-09"],
+    statusUrl: "https://www.caribank.org/sites/default/files/publication-resources/PCVR%20Basic%20Education%20Project%20II_SVG.pdf",
+    statusExpect: ["close of the project in December 2012", "2012-12-31"],
+    note: "CDB’s completion validation distinguishes this operation from the country’s 2004 World Bank OECS Education Development Project.",
   },
 ];
 
