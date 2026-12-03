@@ -1,0 +1,41 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "grenada-caribbean-primary-exit-assessment-2012",
+      "verdict": "OK",
+      "current": "Combines classroom work with external tests to assess pupils at the end of primary school.",
+      "note": "Accreditation Board: CPEA introduced in 2012 to replace the Common Entrance Examination, first round 2014; internal and external components. Ministry 2026 results show it running."
+    },
+    {
+      "id": "grenada-student-loan-scheme-sixth-loan-2002",
+      "verdict": "OK",
+      "current": "Financed loans for tertiary study and earmarked part of the funding for eligible students from low-income households.",
+      "note": "CDB validation report: board approval 2002-10-10; completion and terminal disbursement 2012-04-27; USD0.5 mn of 3.548 mn reserved for students from poor and vulnerable households; loans for post-secondary study. Fully education financing."
+    },
+    {
+      "id": "grenada-universal-secondary-education-policy-2023",
+      "verdict": "OK",
+      "current": "Provides secondary school places to students who sit the primary exit assessment.",
+      "note": "Ministry 2026 CPEA results: \"In May 2023, the Ministry of Education reinstated the policy of Universal Secondary Education\"; 1,709 students placed in 2026. The original 2012 coverage stays held in the audit."
+    },
+    {
+      "id": "grenada-education-act-1976",
+      "verdict": "FIXED",
+      "current": "Governed the education system and provided for education boards and vocational advisory bodies.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 2002,
+          "correct": 2005,
+          "evidenceUrl": "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap86-EDUCATION-ACT.pdf",
+          "note": "Section 185 of Act 21 of 2002 repeals Chapter 84 and section 186 lets the Minister set commencement; the revised text gives [4th April, 2005.]. The repeal took effect in 2005 (settled rule: the year a repeal took effect). The UN report's 2002 is the year the repealing Act passed."
+        }
+      ],
+      "evidenceQuote": "The Education Act (Chapter 84) is repealed. [...] [4th April, 2005.]",
+      "note": "Flagged present-wrong in round 8; confirmed and fixed in the authoring table. Summary unchanged."
+    }
+  ]
+}
