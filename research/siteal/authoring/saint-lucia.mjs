@@ -20,6 +20,10 @@ const skillsFinancingAgreement = "https://documents1.worldbank.org/curated/en/09
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "salcc.edu.lc") return "Sir Arthur Lewis Community College";
+  if (host === "digitallibrary.un.org") return "United Kingdom report to the United Nations";
+  if (host === "cdn.unicaf.org") return "Angelina Phera Polius, Unicaf University";
+  if (host === "thevoiceslu.com") return "The Voice Saint Lucia, coverage of the college anniversary";
   if (host === 'pmd.govt.lc') return "Parastatal Monitoring Department, Saint Lucia";
   if (host === 'npc.govt.lc') return "National Printing Corporation, Saint Lucia";
   if (host.endsWith('govt.lc')) return "Government of Saint Lucia";
@@ -33,6 +37,57 @@ function label(url) {
 }
 
 const G = [
+  {
+    name: "Education Ordinance (1889)",
+    nameLocal: "Education Ordinance",
+    instrument: { type: "law" },
+    yearStart: 1889,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Provided the statutory basis for rules governing primary schools.",
+    note: "The University of the West Indies bibliography identifies the ordinance and the school rules made under it in the appendices to a colonial report. A repeal or successor clause was not located. The bibliography’s available text could not be verified by the URL checker.",
+  },
+  {
+    name: "Elementary Instruction Ordinance (1889)",
+    nameLocal: "Elementary Instruction Ordinance",
+    instrument: { type: "law" },
+    yearStart: 1889,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary"],
+    summary: "Regulated elementary instruction.",
+    note: "A University of the West Indies bibliography identifies the ordinance as an appendix to a colonial report. The original text and repeal were not located. The bibliography’s available text could not be verified by the URL checker.",
+  },
+  {
+    name: "Colonial Development and Welfare teacher training scheme",
+    nameLocal: "Colonial Development and Welfare teacher training scheme",
+    instrument: { type: "program" },
+    yearStart: 1947,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Trained teachers and provided for their salaries and subsistence.",
+    yearUrl: "https://digitallibrary.un.org/record/4072437/files/A_1277_Add.2-EN.pdf",
+    yearExpect: ["April 1947", "Colonio.l Development"],
+    note: "A UK report to the UN describes the approved April 1947 to March 1950 term. No closure record was found, and a planned program term does not establish closure.",
+  },
+  {
+    name: "Saint Lucia Teachers’ College",
+    nameLocal: "Saint Lucia Teachers’ College",
+    instrument: { type: "program" },
+    yearStart: 1962,
+    yearEnd: 1986,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Provided professional training to primary school teachers, beginning with a one-year course.",
+    yearUrl: "https://cdn.unicaf.org/websites/unicaf/wp-content/uploads/2023/08/aafM2onH-Angelina-P.-Polius-FINAL-thesis.pdf",
+    yearExpect: ["established in 1962 but began operations in January 1963"],
+    statusUrl: "https://thevoiceslu.com/2026/03/sir-arthur-lewis-community-college-celebrates-40-years-of-excellence/",
+    statusExpect: ["formal establishment in 1986 through the merger", "Teachers’ College"],
+    note: "The university dissertation distinguishes establishment in 1962 from first operations in 1963. The government dates the formal merger into Sir Arthur Lewis Community College to 1986. The Voice reproduces the same merger account from the college’s anniversary coverage.",
+  },
   {
     name: "Teaching Service Commission Act",
     nameLocal: "Teaching Service Commission Act",

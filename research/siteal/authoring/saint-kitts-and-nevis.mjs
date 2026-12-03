@@ -26,6 +26,8 @@ const sustainableDevelopmentUpdate = "https://www.sknis.gov.kn/2026/05/29/st-kit
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "lawcommission.gov.kn") return "Saint Kitts and Nevis Law Commission";
+  if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
   if (host.endsWith('education.gov.kn')) return "Ministry of Education, Saint Kitts and Nevis";
   if (host.endsWith('sknis.gov.kn')) return "St. Kitts and Nevis Information Service";
   if (host === 'technology.gov.kn') return "Department of Information Technology, Saint Kitts and Nevis";
@@ -38,6 +40,37 @@ function label(url) {
 }
 
 const G = [
+  {
+    name: "Education Ordinance (1964)",
+    nameLocal: "Education Ordinance",
+    instrument: { type: "law", reference: "Ordinance No. 6 of 1964" },
+    yearStart: 1964,
+    yearEnd: 1975,
+    active: false,
+    types: ["governance"],
+    pops: ["primary", "secondary"],
+    summary: "Replaced the earlier Education Ordinance governing schooling in Saint Christopher, Nevis and Anguilla.",
+    yearUrl: "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2020-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2020.pdf",
+    yearExpect: ["6/1964", "Education Ordinance"],
+    statusUrl: "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2020-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2020.pdf",
+    statusExpect: ["Repealed by Act No. 18/1975", "Education Ordinance"],
+    note: "The Law Commission records both the 1964 replacement of former Cap. 141 and the subsequent repeal by Act No. 18 of 1975. The original 1964 text was not located.",
+  },
+  {
+    name: "Free universal secondary education",
+    nameLocal: "Free secondary education",
+    instrument: { type: "program" },
+    yearStart: 1966,
+    active: true,
+    types: ["access", "governance"],
+    pops: ["secondary"],
+    summary: "Provides tuition-free secondary schooling in public schools, subject to statutory exceptions.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/a6e19df2-6504-4744-9740-cbe694dabb15/content",
+    yearExpect: ["The Education Act of 1966 page one", "Free Secondary Education for all who could benefit from it."],
+    statusUrl: "https://lawcommission.gov.kn/wp-content/documents/Act02and09TOC/Ch-13_01-Education-Act.pdf",
+    statusExpect: ["No tuition fees consequent to", "Free tuition", "public school"],
+    note: "The education history dates universal secondary schooling to 1966. It calls the instrument the Education Act, 1966, but the Law Commission records Ordinance No. 6 of 1964. This entry dates the rollout. Section 16 of the 2005 Act governs free tuition.",
+  },
   {
     name: "Education Act (1975)",
     nameLocal: "Education Act, 1975",

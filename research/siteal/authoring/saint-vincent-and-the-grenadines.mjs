@@ -23,6 +23,8 @@ const schoolImprovementProcurement = "https://www.caribank.org/work-with-us/proc
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "comsec-web-static.s3.eu-west-1.amazonaws.com") return "Commonwealth Secretariat, Educational Administration and Supervision";
+  if (host === "svgcc.vc") return "Saint Vincent and the Grenadines Community College";
   if (host.endsWith('education.gov.vc')) return "Ministry of Education, Saint Vincent and the Grenadines";
   if (host === 'assembly.gov.vc') return "House of Assembly, Saint Vincent and the Grenadines";
   if (host === 'audit.gov.vc') return "Audit Office, Saint Vincent and the Grenadines";
@@ -35,6 +37,52 @@ function label(url) {
 }
 
 const G = [
+  {
+    name: "Education Ordinance (1937)",
+    nameLocal: "Education Ordinance",
+    instrument: { type: "law" },
+    yearStart: 1937,
+    active: false,
+    types: ["governance"],
+    pops: ["primary", "secondary"],
+    summary: "Governed schooling through the education authorities and denominational boards of management.",
+    yearUrl: "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/3423.pdf?VersionId=6sBjUIQJjllF9ixu0W1FzDOLOLtcDNoj",
+    yearExpect: ["St. Vincent 1937", "The Education Ordinance"],
+    note: "A Commonwealth Secretariat report identifies the 1937 ordinance as the principal law. The 2006 Act repealed the 1992 Act. The repeal or replacement of the 1937 ordinance still needs a source that ties the two instruments together.",
+  },
+  {
+    name: "Pupil Teachers’ Centres",
+    nameLocal: "Pupil Teachers’ Centres",
+    instrument: { type: "program" },
+    yearStart: 1950,
+    yearEnd: 1988,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Trained pupil teachers through part-time study alongside classroom teaching.",
+    yearUrl: "https://svgcc.vc/wp-content/uploads/2023/07/DTE-55th-anniversary-Magazine.pdf",
+    yearExpect: ["In 1950 an experimental system began", "pupil-teacher centres on mainland"],
+    statusUrl: "https://svgcc.vc/wp-content/uploads/2023/07/DTE-55th-anniversary-Magazine.pdf",
+    statusExpect: ["gradually gotten rid of between 1984 and 1988"],
+    note: "The successor teacher-training division reports the opening of three centres in 1950 and the gradual closure of the centres between 1984 and 1988.",
+  },
+  {
+    name: "St. Vincent Teachers’ College",
+    nameLocal: "St. Vincent Teachers’ College",
+    instrument: { type: "program" },
+    yearStart: 1964,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Provided formal teacher training, initially through a one-year course for experienced primary teachers.",
+    yearUrl: "https://svgcc.vc/wp-content/uploads/2023/07/DTE-55th-anniversary-Magazine.pdf",
+    yearExpect: ["The St. Vincent Teachers’ College", "1964 with a cohort of 30 students."],
+    statusUrl: "https://assembly.gov.vc/assembly/images/Acts/2005.pdf",
+    statusExpect: ["SVG Community College Act", "01. 07. 06", "No. 28 of 2005"],
+    note: "The college’s history identifies the predecessor’s integration as the Division of Teacher Education. The 2015 budget address describes the merger under the 2005 Act, and the House of Assembly dates its proclamation to 1 July 2006.",
+    yearEnd: 2006,
+    urls: ["https://pmoffice.gov.vc/pmoffice/images/stories/Speeches/2015%20budget%20address%20-%20final.pdf"],
+  },
   {
     name: "School Feeding Programme",
     nameLocal: "School Feeding Programme",
