@@ -106,7 +106,7 @@ const G = [
     types: ["governance", "access"],
     pops: ["primary"],
     summary: "Provided for government support of denominational schools alongside government schools.",
-    note: "The Law Revision Commission lists Ordinance No. 6 of 1870 among repealed or spent laws. Its scanned text contains the provisions for assisted schools. The instrument that ended the whole ordinance was not verified.",
+    note: "The Law Revision Commission lists Ordinance No. 6 of 1870 among repealed or spent laws. Its scanned text contains the provisions for assisted schools. The instrument that ended the whole ordinance was not verified. Round 6 second read: UWISpace catalogs Ordinance No. 17 of 1890, an ordinance to repeal the laws relating to primary education in the colony, and Ordinance No. 1 of 1891 repealing the 1875 amendment of No. 6 of 1870, but both are photographs without readable text, so the repeal of No. 6 of 1870 is still unconfirmed.",
     yearUrl: "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1770",
     yearExpect: ["No. 6 of 1870 Education Ordinance"],
   },

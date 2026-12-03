@@ -84,7 +84,7 @@ export const G = [
     summary: "Established a central education authority to develop education policy and coordinate the school system.",
     statusUrl: "https://laws.moj.gov.jm/library/statute/the-education-act",
     statusExpect: ["An act to repeal the education law"],
-    note: "Section 46 of the 1965 Act expressly repealed Chapter 106. A contemporary study calls it the Education Law of 1950 but also cites a 1950 journal discussing the Education Law of 1949. The original promulgation year remains unverified.",
+    note: "Section 46 of the 1965 Act expressly repealed Chapter 106. A contemporary study calls it the Education Law of 1950 but also cites a 1950 journal discussing the Education Law of 1949. The original promulgation year remains unverified. Round 6 second read: the MoEY timeline dates the Central Education Authority to 1950 but does not name the law, and no source naming the Education Law with its year was found.",
   },
   {
     name: "Common Entrance Examination", nameLocal: "Common Entrance Examination",

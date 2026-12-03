@@ -1,0 +1,82 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "results": [
+    {
+      "id": "guyana-education-policy-1963",
+      "verdict": "UNDERSTATES",
+      "current": "Proposed a unified school system with new secondary schools and wider access across racial, religious and income groups.",
+      "proposedSummary": "Set a policy for a national school system that would end denominational control of teachers, open free nonselective secondary schools and award secondary places on merit rather than ability to pay.",
+      "evidenceUrl": "https://parliament.gov.gy/documents/documents-laid/18821-sessional_paper_on_education_policy_%28sessional_paper_no_1of_1963%29.pdf",
+      "evidenceQuote": "The system of dual control of schools ... is outmoded and should be abolished ... Admission to these schools would be open without examination ... No fees would be charged.",
+      "note": "The white paper adopts the policy (not only proposes it). The 1968 white paper sets the successor policy."
+    },
+    {
+      "id": "guyana-government-technical-institute-1951",
+      "verdict": "OK",
+      "current": "Provides full-time and part-time vocational training in trades and technical fields.",
+      "note": "GTI history: began in 1951 as part of a British Guiana Government programme; the ministry reports a current graduating class."
+    },
+    {
+      "id": "guyana-guyana-school-of-agriculture-1963",
+      "verdict": "OK",
+      "current": "Trains students for work in agriculture and forestry through diploma and certificate programs.",
+      "note": "Ministry of Agriculture: established 1963, state corporation 1964; 2025 graduating class."
+    },
+    {
+      "id": "guyana-carnegie-school-of-home-economics-1937",
+      "verdict": "WRONG",
+      "current": "Provided government-run vocational training for women and girls through the former Carnegie-funded trade school.",
+      "evidenceUrl": "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+      "evidenceQuote": "founded in 1933 as the Carnegie Trade School on a grant from the Carnegie Trustee; Government took full responsibility in 1937 and the school took its present name in 1958",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1958,
+          "correct": null,
+          "evidenceUrl": "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+          "note": "The same government school took its present name in 1958; a renaming is not an end. Now active."
+        },
+        {
+          "field": "nameLocal",
+          "current": "Carnegie Trade School",
+          "correct": "Carnegie School of Home Economics",
+          "evidenceUrl": "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+          "note": "Current name of the institution the 1937 takeover created as a government school."
+        },
+        {
+          "field": "summaryShort",
+          "current": "Provided government-run vocational training for women and girls through the former Carnegie-funded trade school.",
+          "correct": "Provides vocational training in home economics and hospitality at the government school formerly called the Carnegie Trade School.",
+          "evidenceUrl": "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+          "note": "No source says the 1937 to 1958 trade school served women and girls only. Edited in the table."
+        }
+      ],
+      "note": "Old id guyana-carnegie-trade-school-1937. Merged with guyana-carnegie-school-of-home-economics-1958, which described the same institution after its renaming."
+    },
+    {
+      "id": "guyana-carnegie-school-of-home-economics-1958",
+      "verdict": "WRONG_DOCUMENT",
+      "current": "Provides vocational training in home economics and hospitality.",
+      "evidenceUrl": "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+      "evidenceQuote": "Government took full responsibility in 1937 and the school took its present name in 1958",
+      "note": "Removed: the 1958 event is a renaming of the school the government took over in 1937, not a new institution or instrument. Merged into guyana-carnegie-school-of-home-economics-1937."
+    },
+    {
+      "id": "guyana-guyana-industrial-training-centre-1966",
+      "verdict": "OK",
+      "current": "Provides hands-on training in skilled trades, including construction and electrical work.",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": 1968,
+          "correct": 1966,
+          "evidenceUrl": "https://portal.gov.gy/agencies/GY-DD300A",
+          "note": "\"The Centre was incorporated on 14 December 1966, and its building ... was constructed in 1968.\" The incorporation is the creating instrument; 1968 is the opening. Applied in the table."
+        }
+      ],
+      "note": "Old id guyana-guyana-industrial-training-centre-1968. Current government portal lists GITC under the Ministry of Education."
+    }
+  ]
+}
