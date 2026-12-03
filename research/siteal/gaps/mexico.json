@@ -996,7 +996,7 @@
       "reference": "World Bank project P007690"
     },
     "yearStart": 1991,
-    "yearEnd": 1996,
+    "yearEnd": 1997,
     "isActive": false,
     "implementationStatus": "ended",
     "policyTypes": [
@@ -1014,19 +1014,19 @@
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
-        "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P007690&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
-        "label": "World Bank project database",
+        "url": "https://www.asf.gob.mx/Trans/Informes/IR2001i/Tomos/T7vol2.pdf",
+        "label": "Auditoría Superior de la Federación",
         "accessed": "2026-12-03"
       },
       {
-        "url": "https://www.asf.gob.mx/Trans/Informes/IR2001i/Tomos/T7vol2.pdf",
-        "label": "Auditoría Superior de la Federación",
+        "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P007690&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+        "label": "World Bank project database",
         "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P007690&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
-    "_statusUrl": "https://www.asf.gob.mx/Trans/Informes/IR2001i/Tomos/T7vol2.pdf",
-    "_note": "The approval date is from the World Bank project. The DOF dates the Mexican program’s end to 1996, before the loan’s closing date."
+    "_statusUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P007690&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+    "_note": "The approval date is from the World Bank project. Round 7 second read: the row is the World Bank loan (instrument and start year), so it ends in the loan's closing year, 1997, from the project record. The federal auditor dates the government program PARE to 1991-1996."
   },
   {
     "id": "mexico-acuerdo-nacional-para-la-modernizacion-de-la-1992",
@@ -1349,39 +1349,6 @@
     "_yearUrl": "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2000_2006/2do_informe_de_labores.pdf",
     "_statusUrl": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5328580",
     "_note": "SEP's second annual report dates creation of PRONABES to 2001. Acuerdo 708 replaced its last rules with the Programa Nacional de Becas rules for 2014."
-  },
-  {
-    "id": "mexico-programa-nacional-de-educacion-2001-2006-2001",
-    "entryType": "listed",
-    "name": "National Education Program 2001-2006",
-    "nameLocal": "Programa Nacional de Educación 2001-2006",
-    "country": "mexico",
-    "instrument": {
-      "type": "plan",
-      "reference": "SEP, September 2001"
-    },
-    "yearStart": 2001,
-    "yearEnd": 2006,
-    "isActive": false,
-    "implementationStatus": "ended",
-    "policyTypes": [
-      "governance",
-      "access"
-    ],
-    "affectedPopulations": [
-      "all"
-    ],
-    "summaryShort": "Set national priorities for access and equity, education quality and management across basic, secondary and higher education.",
-    "evidenceQuality": "not-reviewed",
-    "sources": [
-      {
-        "url": "https://www.planeacion.sep.gob.mx/Doc/planeacion/mediano_plazo/PSE/PNE_2001-2006.pdf",
-        "label": "SEP",
-        "accessed": "2026-12-03"
-      }
-    ],
-    "_yearUrl": "https://www.planeacion.sep.gob.mx/Doc/planeacion/mediano_plazo/PSE/PNE_2001-2006.pdf",
-    "_statusUrl": "https://www.planeacion.sep.gob.mx/Doc/planeacion/mediano_plazo/PSE/PNE_2001-2006.pdf"
   },
   {
     "id": "mexico-decreto-por-el-que-se-crea-el-instituto-nacional-2002",
@@ -1734,7 +1701,7 @@
       "rural",
       "indigenous"
     ],
-    "summaryShort": "Charges CONAFE with providing community-based early childhood and basic education in eligible rural, Indigenous and migrant communities.",
+    "summaryShort": "Charges CONAFE with providing community-based early childhood and basic education to children in mainly rural and Indigenous localities with high marginalization or social lag.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
