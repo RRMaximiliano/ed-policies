@@ -28,6 +28,19 @@
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
     }
   ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/peru-round8.json",
+    "presentSpotChecked": [
+      "peru-ley-n-9359-1941",
+      "peru-programas-no-escolarizados-de-educacion-inicial-1973",
+      "peru-ley-de-los-centros-educativos-privados-1995",
+      "peru-ley-que-modifica-la-ley-del-profesorado-en-lo-2007",
+      "peru-politica-sectorial-de-educacion-intercultural-y-2016"
+    ],
+    "result": "No wrong present item found. Held item P176297 recovered (an active loan needs no closing year)."
+  },
   "items": [
     {
       "name": "Universidad Nacional Mayor de San Marcos",
@@ -556,9 +569,10 @@
       "name": "Strengthening Peru’s National Science, Technology and Innovation System (P176297)",
       "year": 2022,
       "kind": "loan",
-      "verdict": "held",
-      "reason": "The World Bank lists an active operation with a scheduled 2027 closing date. An actual closing year is unavailable.",
-      "sourceUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176297"
+      "verdict": "added",
+      "sourceUrl": "https://projects.worldbank.org/en/projects-operations/project-detail/P176297",
+      "id": "peru-mejoramiento-y-ampliacion-de-los-servicios-de-2022",
+      "note": "Round 8 second read: recovered. An active project needs no closing year; the 2026 ProCiencia semester report on loan 9334-PE is current evidence."
     },
     {
       "name": "Evaluación Nacional de Logros de Aprendizaje",
