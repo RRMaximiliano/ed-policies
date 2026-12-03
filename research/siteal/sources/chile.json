@@ -8,6 +8,17 @@
       "Plan Nacional de Lenguajes Digitales (National Digital Languages Plan)": true
     }
   },
+  "https://archivos.agenciaeducacion.cl/documentos-web/Informe_Tecnico_Simce_2012.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "A partir de 1968": true,
+      "prueba nacional que medía logros de aprendizaje": true,
+      "Esta prueba se aplicó de forma anual hasta 1971": true,
+      "Con la creación de Simce, en 1988": true
+    }
+  },
   "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/14483/160%20a_educchile.pdf?isAllowed=y&sequence=1": {
     "status": 0,
     "contentType": null,
@@ -280,6 +291,16 @@
     "checks": {
       "implementación articulada de iniciativas del Plan Nacional Docente": true,
       "lineamientos del CPEIP y los objetivos del Plan Nacional Docente": true
+    }
+  },
+  "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/59931%20-%20%C3%9Atiles%20Escolares.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1992": true,
+      "Útiles Escolares": true,
+      "ano_inicio": true
     }
   },
   "https://bonologroescolar.ministeriodesarrollosocial.gob.cl/": {
@@ -650,6 +671,12 @@
       "1947": true,
       "Universidad Técnica del Estado": true
     }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1111237": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1118991": {
     "status": 200,
@@ -1101,6 +1128,29 @@
       "quedará derogado el D.F.L. 280, de 20 de Mayo de 1931": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3389": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "\"compuesto\":\"DFL-1-3063\"": true,
+      "\"fecha_promulgacion\":\"1980-06-02\"": true,
+      "\"derogado\":false": true,
+      "\"inicio_vigencia\":\"2023-12-23\"": true,
+      "21.040": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3394": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "\"compuesto\":\"DFL-1\"": true,
+      "\"fecha_promulgacion\":\"1980-12-30\"": true,
+      "\"derogado\":false": true,
+      "\"inicio_vigencia\":\"2015-06-18\"": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -1123,6 +1173,28 @@
       "\"fecha_promulgacion\":\"1981-01-14\"": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3668": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "\"compuesto\":\"DFL-5\"": true,
+      "\"fecha_promulgacion\":\"1981-02-06\"": true,
+      "\"derogado\":false": true,
+      "\"inicio_vigencia\":\"2015-06-18\"": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=4067": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "\"compuesto\":\"DFL-24\"": true,
+      "\"fecha_promulgacion\":\"1981-04-07\"": true,
+      "\"derogado\":false": true,
+      "\"inicio_vigencia\":\"2015-06-18\"": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=5652": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -1143,6 +1215,17 @@
       "Sistema de Desarrollo Profesional Docente": true,
       "ciclo de profundización didáctico disciplinar": true,
       "Establécese el siguiente mecanismo de selección directiva": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=7169": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "\"compuesto\":\"DL-3541\"": true,
+      "\"fecha_promulgacion\":\"1980-12-12\"": true,
+      "Dentro del plazo de un año": true,
+      "\"fecha_publicacion\":\"1980-12-13\"": true
     }
   },
   "https://oei.org.ar/caeu/wp-content/uploads/2018/05/Anexo-4-Informe-EPJA-Planes-y-programas-OEI-PIA-2015.pdf": {
@@ -1192,6 +1275,110 @@
     "checks": {
       "Equipamiento para establecimientos de Educación Media Técnico Profesional": false,
       "Cuenta Pública 2025": false
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P006589&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006589": true,
+      "Vocational Training Project": true,
+      "1965-10-06": true,
+      "independent miners": true,
+      "12/31/1969": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P006592&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006592": true,
+      "Education Project (03)": true,
+      "1970-03-19": true,
+      "agricultural secondary schools": true,
+      "12/30/1977": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P006593&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006593": true,
+      "Vocational Training Project (02)": true,
+      "1970-03-19": true,
+      "fishery training": true,
+      "12/31/1975": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P006668&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006668": true,
+      "Primary Education Improvement Project": true,
+      "1991-10-03": true,
+      "MINEDUC": true,
+      "6/30/1998": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P006673&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006673": true,
+      "Secondary Education Quality Improvement Project": true,
+      "1995-05-09": true,
+      "technical-vocational schools": true,
+      "6/30/2001": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P055481&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P055481": true,
+      "Chile: Higher Education Improvement Project": true,
+      "1998-11-05": true,
+      "quality assurance": true,
+      "6/30/2005": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P068271&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P068271": true,
+      "Chile: Life-long Learning and Training Project": true,
+      "2002-03-19": true,
+      "certification system for adults": true,
+      "12/31/2009": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P088498&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P088498": true,
+      "Tertiary Education Finance for Results Project- First Phase APL": true,
+      "2005-07-05": true,
+      "accountability for performance": true,
+      "12/31/2010": true,
+      "\"status\":\"Closed\"": true
     }
   },
   "https://serviciomigraciones.cl/wp-content/uploads/2025/08/Avances-Politica-Migratoria-Chile-2024-2025.pdf": {
@@ -1394,6 +1581,15 @@
     "checks": {
       "Balance del Plan de Fortalecimiento de los CFT Estatales": true,
       "acciones impulsadas durante este período": true
+    }
+  },
+  "https://www.agenciaeducacion.cl/evaluar/simce/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Características del proceso de aplicación Simce 2026": true,
+      "Resultados SIMCE e IDPS 2025": true
     }
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1006043": {
