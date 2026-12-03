@@ -6,12 +6,13 @@
     "nameLocal": "Universidad Mayor de la República",
     "country": "uruguay",
     "instrument": {
-      "type": "program",
-      "reference": "Decreto de 14 de julio de 1849; Ley 12.549"
+      "type": "decree",
+      "reference": "Decreto de 14 de julio de 1849"
     },
     "yearStart": 1849,
-    "isActive": true,
-    "implementationStatus": "national",
+    "yearEnd": 1885,
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "higher-ed-access",
       "governance"
@@ -19,23 +20,18 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Provides public higher education through Uruguay’s national university, installed in 1849 under a decree implementing earlier founding laws.",
+    "summaryShort": "Put the 1833 and 1838 university norms into effect and installed the University of the Republic, which its 1849 regulation placed over all public instruction.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://udelar.edu.uy/historia",
         "label": "Universidad de la República",
         "accessed": "2026-12-03"
-      },
-      {
-        "url": "https://www.impo.com.uy/bases/leyes/12549-1958",
-        "label": "IMPO (Registro Nacional de Leyes y Decretos)",
-        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://udelar.edu.uy/historia",
-    "_statusUrl": "https://www.impo.com.uy/bases/leyes/12549-1958",
-    "_note": "Uruguay’s university traces its legal origins to laws from 1833 and 1838. This row records the 1849 founding decree that put those laws into effect and installed the university. The catalog already separately covers the 1958 organic law."
+    "_statusUrl": "https://udelar.edu.uy/historia",
+    "_note": "Round 6 second read: the row records the 1849 founding decree, not the present university. Udelar's official history dates the first institutional structure (the 1849 decree and its Reglamento Orgánico) to 1850-1885 and opens the next period with the organic law of 14 July 1885. The 1958 organic law has its own row."
   },
   {
     "id": "uruguay-ley-1-603-1883",
