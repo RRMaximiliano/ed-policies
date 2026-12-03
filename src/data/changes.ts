@@ -20,6 +20,24 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 25,
+    items: [
+      {
+        en: '428 policies that earlier rounds had held back for a missing year or status source were searched again, and 73 were added. Nicaragua was checked against a list of the policies a historian would expect (73 items, 61 already in the catalog) and 4 were added, for 2,101 in all.',
+        es: 'Se volvieron a buscar 428 políticas que rondas anteriores habían dejado en espera por falta de una fuente para el año o el estado, y se agregaron 73. Nicaragua se comparó con una lista de las políticas que un historiador esperaría encontrar (73 elementos, 61 ya en el catálogo) y se agregaron 4, para un total de 2,101.',
+      },
+      {
+        en: 'A second model read every new entry against its sources and sent 5 back. Each was searched for evaluation studies: 5 now have an evidence rating, among them Brazil\'s Science without Borders scholarships (emerging), 67 show no evaluation found, 3 point to a documented entry and 2 have a study nobody could open yet.',
+        es: 'Un segundo modelo leyó cada entrada nueva contra sus fuentes y devolvió 5 a espera. Se buscaron estudios de evaluación para cada una: 5 tienen ahora una calificación de evidencia, entre ellas las becas Ciencia sin Fronteras de Brasil (emergente), 67 muestran que no se encontró evaluación, 3 remiten a una entrada documentada y 2 tienen un estudio que nadie ha podido abrir todavía.',
+      },
+      {
+        en: 'The new entries have Spanish text, reviewed by a second model.',
+        es: 'Las entradas nuevas tienen texto en español, revisado por un segundo modelo.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 24,
     items: [
       {
