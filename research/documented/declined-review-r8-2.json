@@ -1,0 +1,35 @@
+{
+  "reviewedAt": "2026-12-03",
+  "note": "Outcome for each listed entry whose round 8 group 2 upgrade was declined in research/documented/upgrades-r8-2.json. none: no study estimates an effect of the policy (scripts/documented/apply-evidence-search.mjs marks it from its evaluations file). not-reviewed: the study could not be opened, or (related-documented) the evidence sits on the documented entry named in relatedId, which the listed entry should name in relatedDocumented.",
+  "results": [
+    {
+      "id": "chile-proyecto-de-financiamiento-para-resultados-en-la-2012",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r8-2.json",
+      "declinedIn": "research/documented/upgrades-r8-2.json"
+    },
+    {
+      "id": "peru-inversion-en-capital-humano-2020",
+      "outcome": "not-reviewed",
+      "category": "related-documented",
+      "relatedId": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+      "evaluations": "research/evaluations/r8-2.json",
+      "declinedIn": "research/documented/upgrades-r8-2.json"
+    },
+    {
+      "id": "peru-proyecto-para-la-mejora-de-la-calidad-de-la-2012",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r8-2.json",
+      "declinedIn": "research/documented/upgrades-r8-2.json"
+    },
+    {
+      "id": "venezuela-centro-nacional-para-el-mejoramiento-de-la-1973",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r8-2.json",
+      "declinedIn": "research/documented/upgrades-r8-2.json"
+    }
+  ]
+}
