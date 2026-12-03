@@ -66,10 +66,17 @@ const REVIEW_FIELDS = ['evidenceQuality', 'evidenceSearch', 'relatedDocumented']
 
 const NOT_CONTENT = new Set(['lastChecked', ...REVIEW_FIELDS]);
 
+// Key order is not content: a field added by a later pass sits at the end of an
+// existing entry but in its usual place in a freshly authored one.
+const canonical = (v) =>
+  Array.isArray(v) ? v.map(canonical)
+  : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, canonical(v[k])]))
+  : v;
+
 function content(p) {
   const rest = Object.fromEntries(Object.entries(p).filter(([k]) => !NOT_CONTENT.has(k) && k !== 'sources'));
   const sources = (p.sources ?? []).map((src) => Object.fromEntries(Object.entries(src).filter(([k]) => k !== 'accessed')));
-  return JSON.stringify({ ...rest, sources });
+  return JSON.stringify(canonical({ ...rest, sources }));
 }
 
 export function carryReview(existing, entry) {

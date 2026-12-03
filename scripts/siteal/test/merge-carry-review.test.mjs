@@ -29,6 +29,16 @@ test('carryReview drops lastChecked when the summary changed, keeps the search',
   assert.equal(out.evidenceQuality, 'none');
 });
 
+test('carryReview keeps lastChecked when only the key order differs', () => {
+  // A later pass appended yearEnd to the existing entry; a fresh authoring run puts it
+  // before the sources.
+  const { sources, ...head } = base;
+  const existing = { ...reviewed, isActive: false, yearEnd: 2010 };
+  const incoming = { ...head, isActive: false, yearEnd: 2010, sources };
+  assert.notDeepEqual(Object.keys(existing), Object.keys(incoming));
+  assert.deepEqual(carryReview(existing, incoming).lastChecked, reviewed.lastChecked);
+});
+
 test('a refresh no longer resets a searched entry to not-reviewed', () => {
   const { policies } = mergeCountry({
     policies: [reviewed], incoming: [{ ...base }], triage: [], held: [], country: 'peru', refresh: true,
