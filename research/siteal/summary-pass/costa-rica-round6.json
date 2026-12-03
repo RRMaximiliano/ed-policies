@@ -1,5 +1,5 @@
 {
-  "commit": "2063f194",
+  "commit": "b6a64b27",
   "model": "claude-opus-5-5",
   "checkedAt": "2026-12-02",
   "results": [
@@ -10,7 +10,53 @@
       "proposedSummary": "Requires students in daytime academic and technical secondary schools to complete 30 hours of community service, in tenth and eleventh grade respectively, as a requirement for graduation.",
       "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=48155&version=127878&busqueda=",
       "evidenceQuote": "Los estudiantes de colegios académicos diurnos cumplirán con esta obligación en X año y en los colegios Técnicos lo harán en undécimo año.",
-      "note": "Flagged in the Spanish review: the old wording read as if students graduate in tenth or eleventh grade. Article 1 sets the grade in which the service is done (tenth in academic schools, eleventh in technical ones), and the MEP program page says it is a graduation requirement done in the next-to-last year of secondary school (\"se ejecuta en penúltimo año de secundaria\")."
+      "note": "Flagged in the Spanish review: the old wording read as if students graduate in tenth or eleventh grade. Article 1 sets the grade in which the service is done (tenth in academic schools, eleventh in technical ones), and the MEP program page says it is a graduation requirement done in the next-to-last year of secondary school (\"se ejecuta en penúltimo año de secundaria\"). (Earlier result from commit 2063f194, kept.)"
+    },
+    {
+      "id": "costa-rica-decreto-de-3-de-mayo-de-1843-1843",
+      "verdict": "OK",
+      "current": "Converted the Santo Tomás teaching house into Costa Rica’s first university.",
+      "evidenceUrl": "https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/268-mayo-2022",
+      "evidenceQuote": "Fue creada el 03 de mayo de 1843"
+    },
+    {
+      "id": "costa-rica-decreto-numero-10-de-1914-1914",
+      "verdict": "OK",
+      "current": "Established a national normal school in Heredia to train primary school teachers.",
+      "evidenceUrl": "https://www.bibliotecassrch.una.ac.cr/index.php/es/antecedentes",
+      "evidenceQuote": "15 de febrero de 1973, por ley 5182"
+    },
+    {
+      "id": "costa-rica-ley-de-pensiones-y-jubilaciones-del-magisterio-1958",
+      "verdict": "UNDERSTATES",
+      "current": "Governs pension entitlements for eligible teaching-service members whose rights remain protected under later pension legislation.",
+      "proposedSummary": "Governs pensions for national teaching service staff in its 1991 and 1995 rewrites, covering pensions granted under earlier rules, a transitional pay-as-you-go regime and a funded regime.",
+      "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=11692&version=102783&busqueda=",
+      "evidenceQuote": "Esta ley regula lo relativo a las pensiones y jubilaciones correspondientes a los funcionarios del Magisterio Nacional.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ley 2248 de 05/09/1958, derechos preservados por la Ley 7531 y sus reformas",
+          "correct": "Ley 2248 de 05/09/1958, reformada integralmente por la Ley 7268 de 1991 y la Ley 7531 de 1995",
+          "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=11692&version=102783&busqueda=",
+          "note": "SINALEVI carries Ley 2248 as the norm in force; its current text is the integral rewrite, and article 1 covers the whole system, not only legacy rights."
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-ley-general-de-educacion-comun-1886",
+      "verdict": "OK",
+      "current": "Made public primary instruction free and compulsory and assigned its administration to education authorities and local boards.",
+      "evidenceUrl": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1880-1889/1885-1889/1886/89EB/DC17E.HTML",
+      "evidenceQuote": "Ley general de Educación Común. Capítulo I. Principios generales sobre la enseñanza pública primaria.",
+      "note": "The 2022 end year is the express repeal by Law 10285 (a list of obsolete laws). The law was almost certainly superseded much earlier (1944 Education Code or 1957 Fundamental Law), but no source found names the successor, so the sourced repeal year is kept. Flag for the lead."
+    },
+    {
+      "id": "costa-rica-ley-numero-4202-1968",
+      "verdict": "OK",
+      "current": "Established a school in Heredia to train secondary teachers and school administrators.",
+      "evidenceUrl": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1960-1969/1965-1969/1968/81FB/2C9BD.HTML",
+      "evidenceQuote": "créase en la ciudad de Heredia, la Escuela Normal Superior ... para la formación de personal docente destinado al servicio de la enseñanza media"
     }
   ]
 }

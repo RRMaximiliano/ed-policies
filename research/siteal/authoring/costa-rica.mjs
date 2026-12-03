@@ -37,6 +37,11 @@ const CONST = TC(871, 147492);
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.archivonacional.go.cr') return 'Archivo Nacional de Costa Rica';
+  if (h === 'www.pgrweb.go.cr' && /\/(DC17E|2C9BD)\.HTML$/.test(url)) return 'SCIJ (Procuraduría General de la República)';
+  if (h === 'www.imprentanacional.go.cr' && url.endsWith('/ALCA240_09_11_2022.pdf')) return 'La Gaceta';
+  if (h.endsWith('.una.ac.cr')) return 'Universidad Nacional';
+  if (h === 'www.imprentanacional.go.cr' && url.endsWith('/COMP_21_10_2021.html')) return 'La Gaceta';
   if (h === 'sinalevi.go.cr') return 'SINALEVI (Procuraduría General de la República)';
   if (h.endsWith('mep.go.cr')) return 'Ministerio de Educación Pública (MEP)';
   if (h.endsWith('conare.ac.cr')) return 'Consejo Nacional de Rectores (CONARE)';
@@ -162,6 +167,87 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Historical gaps through 1969.
+  // The 1940 religion and university laws, 1944 Education Code, 1951 council law, 1957 Fundamental Law and 1965 INA and ministry laws already have catalog records.
+  {
+    name: "Founding of the University of Santo Tomás",
+    nameLocal: "Decreto de 3 de mayo de 1843",
+    instrument: {"type": "decree", "reference": "Decreto de 03/05/1843 que erige en universidad la Casa de Enseñanza de Santo Tomás"},
+    yearStart: 1843,
+    yearEnd: 1888,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Converted the Santo Tomás teaching house into Costa Rica’s first university.",
+    yearUrl: "https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/268-mayo-2022",
+    yearExpect: ["Fue creada el 03 de mayo de 1843", "Casa de Enseñanza de Santo Tomás"],
+    statusUrl: "https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/268-mayo-2022",
+    statusExpect: ["Su cierre se efectuó el 20 de agosto de 1888"],
+  },
+  {
+    name: "Common Education Law",
+    nameLocal: "Ley General de Educación Común",
+    instrument: {"type": "law", "reference": "Ley 6 de 26/02/1886"},
+    yearStart: 1886,
+    yearEnd: 2022,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary"],
+    summary: "Made public primary instruction free and compulsory and assigned its administration to education authorities and local boards.",
+    yearUrl: "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1880-1889/1885-1889/1886/89EB/DC17E.HTML",
+    yearExpect: ["Ley general de Educación Común", "11 de junio de 1886"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2022/11/09/ALCA240_09_11_2022.pdf",
+    statusExpect: ["10285", "Ley General de Educación Común", "26 de febrero de 1886"],
+    note: "The Attorney General considered the law tacitly superseded by later education frameworks. Law 10285 expressly repealed it in 2022. The February law and its June approval are both from 1886.",
+  },
+  {
+    name: "Costa Rica Normal School founding decree",
+    nameLocal: "Decreto Número 10 de 1914",
+    instrument: {"type": "decree", "reference": "Decreto 10 de 28/11/1914"},
+    yearStart: 1914,
+    yearEnd: 1973,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a national normal school in Heredia to train primary school teachers.",
+    yearUrl: "https://www.unacomunica.una.ac.cr/index.php/noviembre-2014/1481-Escuela_Normal_cumple_100_a%C3%B1os",
+    yearExpect: ["Escuela Normal de Costa Rica", "28 de noviembre de 1914"],
+    statusUrl: "https://www.bibliotecassrch.una.ac.cr/index.php/es/antecedentes",
+    statusExpect: ["15 de febrero de 1973, por ley 5182", "integración de la Escuela Normal Superior y las Escuelas Normales de Heredia"],
+    note: "The University of Costa Rica absorbed the original Normal Section in 1940. The Heredia school continued in a later phase and was incorporated into the National University in 1973.",
+  },
+  {
+    name: "National Teaching Service Pensions Law",
+    nameLocal: "Ley de Pensiones y Jubilaciones del Magisterio Nacional",
+    instrument: {"type": "law", "reference": "Ley 2248 de 05/09/1958, reformada integralmente por la Ley 7268 de 1991 y la Ley 7531 de 1995"},
+    yearStart: 1958,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Governs pensions for national teaching service staff in its 1991 and 1995 rewrites, covering pensions granted under earlier rules, a transitional pay-as-you-go regime and a funded regime.",
+    yearUrl: "https://www.imprentanacional.go.cr/pub/2021/10/21/COMP_21_10_2021.html",
+    yearExpect: ["Sistema de Pensiones y Jubilaciones del Magisterio Nacional", "creado por Ley 2248, de 5 de setiembre de 1958"],
+    statusUrl: "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=11692&version=102783&busqueda=",
+    statusExpect: ["Ley 2248", "derecho de pensionarse", "jubilarse al amparo de la Ley"],
+    note: "SINALEVI lists Ley 2248 in force; its current version is the text rewritten by Law 7268 (1991) and Law 7531 (1995), whose article 1 covers the whole teaching service pension system: pensions granted under the original 1958 text, those under the 1991 text, a transitional pay-as-you-go regime and a funded regime.",
+  },
+  {
+    name: "Higher Normal School creation law",
+    nameLocal: "Ley Número 4202",
+    instrument: {"type": "law", "reference": "Ley 4202 de 1968"},
+    yearStart: 1968,
+    yearEnd: 1973,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers", "secondary"],
+    summary: "Established a school in Heredia to train secondary teachers and school administrators.",
+    urls: ["https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1960-1969/1965-1969/1968/81FB/2C9BD.HTML"],
+    yearUrl: "https://www.bibliotecassrch.una.ac.cr/index.php/es/antecedentes",
+    yearExpect: ["Escuela Normal Superior (1968)"],
+    statusUrl: "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1960-1969/1965-1969/1968/81FB/2C9BD.HTML",
+    statusExpect: ["DEROGADA TÁCITAMENTE EN SU TOTALIDAD", "Ley N° 5182 de 15 de febrero de 1973"],
+    note: "SINALEVI identifies the National University creation law as a full tacit repeal of Law 4202. The university history dates the founding law to 1968.",
+  },
   { name: 'Organic Law of the University of Costa Rica', nameLocal: 'Ley Orgánica de la Universidad de Costa Rica', instrument: { type: 'law', reference: 'Ley 362 de 26/08/1940' }, yearStart: 1940, active: true, types: ['higher-ed-access', 'governance'], pops: ['tertiary'], summary: 'Creates the University of Costa Rica to teach the sciences, letters and fine arts and to train for the liberal professions.', yearUrl: SL(36484, 38467), yearExpect: ['Ley: 362 del 26/08/1940'], statusUrl: SL(36484, 38467), statusExpect: ['Ley: 362 del 26/08/1940', '26/08/1940'], note: 'Article 84 of the 1949 constitution later gave the university its autonomy.' },
   { name: 'Higher Council of Education law', nameLocal: 'Creación del Consejo Superior de Educación Pública', acronym: 'CSE', instrument: { type: 'law', reference: 'Ley 1362 de 08/10/1951' }, yearStart: 1951, active: true, types: ['governance'], pops: ['all'], summary: 'Creates the Higher Council of Education, the constitutional body that directs official education and whose plans and agreements the Education Ministry carries out.', yearUrl: SL(38076, 145519), yearExpect: ['Ley: 1362 del 08/10/1951'], statusUrl: SL(38076, 145519), statusExpect: ['Ley: 1362 del 08/10/1951', '10/03/2025'], note: 'Rewritten by Ley 9126 (2013) and reformed by Ley 10652 (2025); SINALEVI lists version 5 of 5, dated 10/03/2025.' },
   { name: 'Constitutional amendment to Article 78 (1973)', nameLocal: 'Reforma Constitucional Artículo 78 (1973)', instrument: { type: 'law', reference: 'Ley 5202 de 30/05/1973' }, yearStart: 1973, yearEnd: 1997, active: false, types: ['governance', 'financing'], pops: ['all'], summary: 'Made general basic education compulsory and made it, preschool and upper secondary free and paid for by the State.', urls: [SL(28648, 30302)], yearUrl: SL(9276, 9943), yearExpect: ['Ley: 5202 del 30/05/1973'], statusUrl: CONST, statusExpect: ['8954 del 9 de junio de 2011'], note: 'Ley 7676 (1997) rewrote Article 78 again. As an amending law its status source is the current constitution text, whose Article 78 is the Ley 8954 (2011) text.' },

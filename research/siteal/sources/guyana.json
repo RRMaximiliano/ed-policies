@@ -1,4 +1,32 @@
 {
+  "https://agriculture.gov.gy/2025/10/22/you-are-graduating-at-a-time-of-transformation-minister-mustapha-to-gsa-graduating-class-of-2025/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "GSA Graduating Class of 2025": true,
+      "Guyana School of Agriculture": true
+    }
+  },
+  "https://agriculture.gov.gy/gsa/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Guyana School of Agriculture (GSA) was established in the year 1963": true
+    }
+  },
+  "https://carnegieguyana.com/about-us/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Carnegie Trade School": true,
+      "In 1958, the trading aspect of the school was discontinued": true,
+      "government did assume full responsibility for the school in1937": true,
+      "the school was renamed the Carnegie School of Home Economics": true
+    }
+  },
   "https://documents.worldbank.org/curated/en/831951467996681921/pdf/ICR3389-ICR-P110018-PUBLIC-Box394828B.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -177,6 +205,15 @@
       "proceeding with the delivery": true
     }
   },
+  "https://education.gov.gy/en/index.php/media2/news-events/7294-783-students-graduate-from-gti": {
+    "status": 502,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "783 students graduate from GTI": false,
+      "Government Technical Institute": false
+    }
+  },
   "https://en.education.gov.gy/api/resources/2394/download": {
     "status": 200,
     "contentType": "application/pdf",
@@ -203,6 +240,15 @@
       "awarded scholarships through the Guyana Online Academy of Learning (GOAL) for 2026": true
     }
   },
+  "https://en.education.gov.gy/news/where-automation-meets-opportunity": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Government Technical Institute": true,
+      "Training in Programmable Logic Control": true
+    }
+  },
   "https://finance.gov.gy/wp-content/uploads/2021/08/mid_year_2010.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -227,6 +273,56 @@
     "checks": {
       "ACT No. 1 OF 1975": true,
       "TEACHING SERVICE COMMISSION ACT 1975": true
+    }
+  },
+  "https://parliament.gov.gy/documents/documents-laid/12317-sessional_paper_no._1_of_1968-educational_policy.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1968": true,
+      "A general reorganisation of education had been attempted in 1963": true,
+      "EDUCATION POLICY": true,
+      "This White Paper seeks to project Government’s policies and aims for education": true
+    }
+  },
+  "https://parliament.gov.gy/documents/documents-laid/14209-annual_report_of_the_ministry_of_labour_and_social_security_for_the_year_1968.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "20th August, 1968": true,
+      "Regular classes commenced": true,
+      "The Guyana Industrial Training Centre": true
+    }
+  },
+  "https://parliament.gov.gy/documents/documents-laid/18821-sessional_paper_on_education_policy_%28sessional_paper_no_1of_1963%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "February, 1963": true,
+      "Government's intention to establish Secondary Comprehensive": true
+    }
+  },
+  "https://portal.gov.gy/agencies/GY-DD300A": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Guyana Industrial Training Centre": true,
+      "The Centre was incorporated on 14 December 1966": true
+    }
+  },
+  "https://portal.gov.gy/agencies/carnegie-school-of-home-economics": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Government post-secondary institution": true,
+      "home economics and hospitality": true,
+      "Government took full responsibility in 1937": true,
+      "the school took its present name in 1958": true
     }
   },
   "https://portal.gov.gy/agencies/council-for-technical-and-vocational-education-and-training": {
@@ -263,6 +359,25 @@
       "at the end of the planning period": true,
       "ESP 2014-2018": true
     }
+  },
+  "https://www.gtigeorgetown.com/history": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "British Guiana Government": true,
+      "Government Technical Institute began its educational services in Guyana in 1951": true
+    }
+  },
+  "https://www.moe.gov.gy/en/index.php/media2/news-events/8435-press-release-carnegie-school-of-home-economics-celebrates-92-years-of-excellence-and-empowerment": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": false,
+      "Carnegie School of Home Economics": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
   "https://www.mola.gov.gy/public/laws/Volume%209%20Cap.%2036.02%20-%2046.071696884308.pdf": {
     "status": 200,

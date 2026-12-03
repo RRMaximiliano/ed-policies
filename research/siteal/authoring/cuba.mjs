@@ -41,6 +41,10 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "publicaciones.filo.uba.ar") return "Universidad de Buenos Aires";
+  if (h === "somehide.org") return "Revista Mexicana de Historia de la Educación";
+  if (h === "ufdcimages.uflib.ufl.edu") return "Revista de la Biblioteca Nacional José Martí (University of Florida copy)";
+  if (h === "www.govinfo.gov") return "U.S. Congressional Serial Set (Military Governor of Cuba report)";
   if (h.endsWith('mined.gob.cu')) return 'Ministerio de Educación (MINED)';
   if (h.endsWith('mes.gob.cu')) return 'Ministerio de Educación Superior (MES)';
   if (h.endsWith('granma.cu')) return 'Granma';
@@ -132,6 +136,92 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Historical additions through 1969.
+  // Existing catalog entries skipped as duplicates:
+  // cuba-education-system and cuba-ley-de-nacionalizacion-general-y-gratuita-de-la-1961
+  // cuba-literacy-campaign, cuba-circulos-infantiles-y-aulas-de-preescolar-1961
+  // cuba-ley-680-de-reforma-integral-de-la-ensenanza-1959
+  // cuba-ley-de-reforma-de-la-ensenanza-superior-1962
+  // cuba-escuelas-para-maestros-primarios-plan-minas-1962
+  {
+    name: "Public schools under Military Order 226", nameLocal: "Orden Militar núm. 226",
+    instrument: {"type":"decree","reference":"Orden Militar 226 de 6 de diciembre de 1899"},
+    yearStart: 1899, yearEnd: 1900, active: false,
+    types: ["governance","access"], pops: ["primary"],
+    summary: "Organized public primary schools under the U.S. military government and set rules for school administration and teacher pay.",
+    yearUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    yearExpect: ["civil order No. 226, Headquarters Division of Cuba, December 6, 1899"],
+    statusUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    statusExpect: ["order No. 226, series of 1899, which preceded the present school law"],
+    note: "The military governor’s 1901 report identifies Order 226 as the previous school law and traces its replacement to Order 279 and its revised publication as Order 368 in 1900.",
+  },
+  {
+    name: "Public schools under Military Order 368", nameLocal: "Orden Militar núm. 368",
+    instrument: {"type":"decree","reference":"Orden Militar 368, serie de 1900"},
+    yearStart: 1900, yearEnd: 1909, active: false,
+    types: ["governance","teacher-reform"], pops: ["primary","teachers"],
+    summary: "Organized public schools into districts and placed school administration and teacher appointments under boards of education.",
+    yearUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    yearExpect: ["In August, 1900, the time of the publication of this order","order No. 368","Each board of education shall have the management and control of the public schools"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00069/Revista%20BNJM_1972_enero-abril.pdf",
+    statusExpect: ["909, suplanta","orden 368"],
+    note: "The military governor’s report identifies Order 368 as the revised publication of Order 279. The José Martí National Library journal’s bibliography of Cuban education dates its replacement to the first republican school law of June 1909.",
+  },
+  {
+    name: "Normal Schools Creation Law", nameLocal: "Ley sobre creación de Escuelas Normales",
+    instrument: {"type":"law","reference":"Ley de 16 de marzo de 1915"},
+    yearStart: 1915, yearEnd: 1959, active: false,
+    types: ["teacher-reform"], pops: ["teachers","primary"],
+    summary: "Established normal schools to prepare primary teachers.",
+    yearUrl: "https://somehide.org/wp-content/uploads/2024/10/RHMEvol12n24-606.pdf",
+    yearExpect: ["16 de marzo de 1915","Ley sobre creación de Escuelas Normales en Cuba"],
+    statusUrl: "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html",
+    statusExpect: ["se declaran extinguidas las antiguas Escuelas Normales de Maestros","680 de 24 de diciembre de 1959"],
+    note: "Cuban education historians distinguish the 1959 legal abolition under Law 680 from the later closure of the schools and replacement by the Minas-Topes-Tarará training model.",
+  },
+  {
+    name: "Ana Betancourt education plan for rural women", nameLocal: "Plan de educación para campesinas Ana Betancourt",
+    instrument: {"type":"program"},
+    yearStart: 1961, active: false,
+    types: ["tvet","adult-ed"], pops: ["rural","women-girls"],
+    summary: "Offered rural women training in sewing and dressmaking.",
+    yearUrl: "https://repositorio.cepal.org/server/api/core/bitstreams/7cbadab9-c79f-4d2b-ad56-c1dc43e5522e/content",
+    yearExpect: ["a principios de 1961 el plan de educación","Ana Betancourt"],
+    note: "CEPAL dates the launch to 1961. Accounts describe graduation cohorts and later rural training schools. A closure or successor for the national plan remains unverified.",
+  },
+  {
+    name: "Higher Institute of Education (creation resolution)", nameLocal: "Resolución Ministerial núm. 10349",
+    instrument: {"type":"decree","reference":"Resolución Ministerial núm. 10349 de 20 de abril de 1960"},
+    yearStart: 1960, active: false,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Created an institute to organize continuing training for teachers.",
+    yearUrl: "https://www.eumed.net/libros-gratis/2013a/1295/trabajo-metodologico.html",
+    yearExpect: ["Resolución Ministerial No.10349 del 20 de abril del año 1960","Instituto Superior de Educación"],
+    note: "Two accounts identify 1963 as a name change, with conflicting names for the institute. The resolution’s repeal or current validity remains unverified.",
+  },
+  {
+    name: "Worker and Peasant Faculties", nameLocal: "Facultades Obreras y Campesinas",
+    instrument: {"type":"program"},
+    yearStart: 1962, active: true,
+    types: ["adult-ed","access"], pops: ["secondary"],
+    summary: "Offers upper secondary education to adults through the worker and peasant faculties.",
+    yearUrl: "https://publicaciones.filo.uba.ar/sites/publicaciones.filo.uba.ar/files/Historia%20de%20la%20Educaci%C3%B3n%20Popular%20en%20Latinoam%C3%A9rica_interactivo.pdf",
+    yearExpect: ["1 de febrero de 1962 nació la primera Facultad Obrera y Campesina"],
+    statusUrl: "https://siteal.iiep.unesco.org/pais/cuba",
+    statusExpect: ["constituye el nivel medio superior para personas adultas"],
+    note: "The education history identifies the first faculty opening in 1962. The current SITEAL country profile identifies the faculties as Cuba’s upper secondary adult education pathway.",
+  },
+  {
+    name: "School-to-Countryside Plan", nameLocal: "Plan La Escuela al Campo",
+    instrument: {"type":"program"},
+    yearStart: 1966, active: false,
+    types: ["curriculum","tvet"], pops: ["secondary"],
+    summary: "Combined school instruction with periods of agricultural work for secondary students.",
+    yearUrl: "https://investigacion.utpl.edu.ec/sites/default/files/2023-12/La%20investigacio%CC%81n%20al%20servicio%20Tomo%20II%20interactivo%20%281%29.pdf",
+    yearExpect: ["Plan la Escuela al Campo","forma piloto en 1966"],
+    note: "Sources distinguish field placements (escuela al campo) from permanent rural boarding schools (escuelas en el campo). Later reports describe suspensions and relaunches; a documented nationwide end or current national authorization for the original plan remains unverified.",
+  },
+
   { name: 'First School Law of the Republic', nameLocal: 'Primera Ley Escolar de la República de Cuba', instrument: { type: 'law', reference: 'Ley de 8 de junio de 1909' }, yearStart: 1909, active: false, types: ['governance'], pops: ['primary'], summary: 'Set the basic rules for primary education in the Republic of Cuba.', yearUrl: MINED_HISTORY, yearExpect: ['8 de Junio de 1909 fue aprobada la Primera Ley Escolar'], note: 'Held: Historical sources detail amendments in 1911, 1916, 1918 and under the 1937 Teaching Law. Searches found no text establishing full replacement or repeal. Second pass: The University of Oviedo and Cienfuegos school histories trace amendments and expansion of the law, without identifying a full repeal by the 1937 or 1959 reforms.' },
   { name: 'Teaching Law of 1937', nameLocal: 'Ley Docente de 1937', instrument: { type: 'law', reference: 'Ley Docente de enero de 1937' }, yearStart: 1937, active: false, types: ['governance'], pops: ['all'], summary: 'Legislated on the autonomy of the University of Havana, reorganized primary and secondary education and set up the National Council of Education and Culture.', yearUrl: MINED_HISTORY, yearExpect: ['La Ley Docente de enero de 1937'], note: 'Held: MINED\'s history describes the law. Searches in the 1959 reform and 1961 nationalization records found no clause naming its repeal or a date for full replacement. Second pass: University historical collections and the 1959 text document the education reorganization. The reviewed material does not identify a clause repealing the Teaching Law in full.' },
   { name: 'Volunteer Teachers', nameLocal: 'Maestros Voluntarios', instrument: { type: 'program' }, yearStart: 1959, active: false, types: ['teacher-reform', 'access'], pops: ['primary', 'rural', 'teachers'], summary: 'Called on lower and upper secondary students to go to remote areas to teach, creating the corps of volunteer teachers.', yearUrl: MINED_TEACHER_HISTORY, yearExpect: ['En el propio 1959 se hizo un llamado', 'así nacieron los Maestros Voluntarios'], note: 'Held: Sources on the first brigade and the later Maestros Populares and pedagogical schools do not give a closure or replacement date for the volunteer program. Second pass: Checked historical studies and recollections for a transfer to Maestros Populares. They document recruitment and training cohorts without giving an end for the volunteer program.' },

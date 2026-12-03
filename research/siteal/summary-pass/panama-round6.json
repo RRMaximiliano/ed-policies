@@ -1,0 +1,55 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-02",
+  "results": [
+    {
+      "id": "panama-decreto-29-de-1935-1935",
+      "verdict": "OK",
+      "current": "Established Panama’s national university and set rules for its organization and student admission.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=5217",
+      "evidenceQuote": "determina el funcionamiento de la Institución, los requisitos de ingreso para los estudiantes",
+      "note": "Added the University of Panama history in Cátedra (2025) as a source that presents Law 48 of 1946 as the law that instituted the University of Panama after the 1935 decree."
+    },
+    {
+      "id": "panama-decreto-de-gabinete-144-de-1969-1969",
+      "verdict": "OVERSTATES",
+      "current": "Reorganized the University of Panama’s governing bodies and gave the executive responsibility for appointing its rector.",
+      "proposedSummary": "Reorganized the University of Panama for its reopening, placing it under a governing board chaired by the Minister of Education that elected the rector.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=14060",
+      "evidenceQuote": "El Consejo Directivo será presidido por el Ministro de Educación ... Son atribuciones del Consejo Directivo: a. Elegir al Rector",
+      "note": "Quote from the gazette PDF (16382_14060.pdf) linked from the Infojurídica record, read with OCR. The secondary article says the executive appointed the rector; the decree gives the election to the board the minister chairs."
+    },
+    {
+      "id": "panama-ley-11-de-1904-1904",
+      "verdict": "OK",
+      "current": "Placed public instruction under national direction and set rules for schools, teachers and compulsory school enrollment.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=310",
+      "evidenceQuote": "se determinó la composición de la instrucción pública nacional, los requisitos para ser directores de los planteles educativos"
+    },
+    {
+      "id": "panama-ley-22-de-1907-1907",
+      "verdict": "OK",
+      "current": "Revised Panama’s public instruction framework and provided for the creation of the National Institute.",
+      "evidenceUrl": "https://viceipup.up.ac.pa/Revistas/Scientia/2005/Vol%2020/No%202%20diciembre%202005.pdf",
+      "evidenceQuote": "el artículo 20 de la Ley 22 de 1907, que reforma a la Ley 11, dispuso la creación del Instituto Nacional",
+      "note": "Scanned PDF read with OCR."
+    },
+    {
+      "id": "panama-ley-48-de-1946-1946",
+      "verdict": "OK",
+      "current": "Established autonomous governance at the University of Panama and protected freedom of teaching and research.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
+      "evidenceQuote": "se señalan los principios que rigen la organización de la referida Universidad, entre los cuales destacan los de libertad de cátedra e investigación y de autonomía",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1969 (Infojurídica record of Cabinet Decree 144)",
+          "correct": "held: no source names a successor to Law 48",
+          "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=7676",
+          "note": "Infojurídica records only a 1963 partial amendment of Law 48 and no repeal. Decree 144 has no repeal clause and cites article 14 of Law 48; Law 11 of 1981 repeals Decree 144 only. Moved to held."
+        }
+      ]
+    }
+  ]
+}

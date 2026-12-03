@@ -8,6 +8,15 @@
       "Plan Nacional de Lenguajes Digitales (National Digital Languages Plan)": true
     }
   },
+  "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/14483/160%20a_educchile.pdf?isAllowed=y&sequence=1": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "vino a reemplazar a la Ley Orgánica de Intrucción Primaria de 1860": false
+    },
+    "error": "curl: (28) Failed to connect to bibliotecadigital.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
   "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18542/EV14-0006.pdf": {
     "status": 0,
     "contentType": null,
@@ -17,6 +26,16 @@
       "Plan Apoyo Compartido": false
     },
     "error": "curl: (28) Failed to connect to bibliotecadigital.mineduc.cl port 443 after 20001 ms: Timeout was reached"
+  },
+  "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/97/DTO-27952_20-DIC-1965.pdf?isAllowed=y&sequence=4": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1965": false,
+      "27952": false
+    },
+    "error": "curl: (28) Failed to connect to bibliotecadigital.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
   "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_138219.pdf": {
     "status": 200,
@@ -282,6 +301,17 @@
       "5° año de Educación Básica y IV año de Educación Media": true
     }
   },
+  "https://consejoderectores.cl/el-consejo/quienes-somos/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1954": true,
+      "11.575": true,
+      "Consejo de Rectores de las Universidades Chilenas": true,
+      "coordinación": true
+    }
+  },
   "https://dpptierradelfuego.dpp.gob.cl/2022/10/25/presidente-gabriel-boric-anuncio-el-plan-de-fortalecimiento-de-la-educacionrural-gabriela-mistral/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -350,16 +380,28 @@
     },
     "error": "curl: (28) Failed to connect to estudiantesextranjeros.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=19446.1930-05-19.0.0%23&nombrearchivo=Decreto-5291_19-MAY-1930&radioExportar=Normas": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "19-MAY-1930": true,
+      "22-NOV-1929": true,
+      "Decreto 5291": true,
+      "Texto refunde a: LEY-3654": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1006043": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "\"fecha_publicacion\":\"2009-09-12\"": true,
       "\"derogado\":false": true,
       "Deroga la Ley Orgánica Constitucional de Enseñanza": true,
       "\"compuesto\":\"Ley-20370\"": true,
-      "\"fecha_promulgacion\":\"2009-08-17\"": true
+      "\"fecha_promulgacion\":\"2009-08-17\"": true,
+      "derógase el decreto con fuerza de ley Nº 1, de 2005": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1012570": {
@@ -455,6 +497,15 @@
       "\"fecha_publicacion\":\"2012-05-17\"": true,
       "\"derogado\":false": true,
       "Transferencia por Deberes": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1040383": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "280": true,
+      "1931": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1052199": {
@@ -589,6 +640,15 @@
       "PERÍODO 2016": true,
       "\"compuesto\":\"Decreto-182\"": true,
       "\"fecha_promulgacion\":\"2016-06-20\"": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1101799": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1947": true,
+      "Universidad Técnica del Estado": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1118991": {
@@ -796,6 +856,38 @@
       "Programa de Apoyo a la Docencia": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY DE EDUCACION PRIMARIA OBLIGATORIA. SE FIJA SU TEXTO DEFINITIVO": true,
+      "SE FIJA SU TEXTO DEFINITIVO": true,
+      "DL 2327 1978": true,
+      "\"derogado\":false": true,
+      "Última Versión": true,
+      "La educación primaria es obligatoria": true,
+      "de siete a quince años cumplidos, está obligado a asistir a la escuela": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19478": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "MODIFICA SISTEMA EDUCACIONAL": true,
+      "fecha_promulgacion\":\"1965-12-07": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19479": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1965": true,
+      "27952": false
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=210495": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -844,6 +936,20 @@
       "\"fecha_promulgacion\":\"2005-06-01\"": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=24146": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "3654": true,
+      "26-AGO-1920": false,
+      "fecha_promulgacion\":\"1920-08-26": true,
+      "La educación primaria es obligatoria": true,
+      "durante cuatro años a lo ménos, y ántes que cumplan trece años de edad": true,
+      "\"derogado\":false": true,
+      "refundida por DTO-5291": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=242302": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -887,6 +993,28 @@
       "Crea una corporacion autonoma con personalidad juridica de derecho publico y domicilio en Santiago, denominada Junta Nacional de Auxilio Escolar y Becas": true,
       "\"compuesto\":\"LEY-15720\"": true,
       "\"fecha_promulgacion\":\"1964-09-30\"": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1967": true,
+      "Centro de Perfeccionamiento": true,
+      "LEY 18956": true,
+      "08.03.1990": true,
+      "DEROGADO LEY 18956": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1967": true,
+      "Créase en el Ministerio de Educación Pública el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas": true,
+      "Texto Original": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28904": {
@@ -962,6 +1090,28 @@
       "\"fecha_promulgacion\":\"1995-08-31\"": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3380": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "APRUEBA ESTATUTO ORGANICO DE LA UNIVERSIDAD DE CHILE": true,
+      "1971-06-08": true,
+      "derogado el D.F.L. 280": true,
+      "quedará derogado el D.F.L. 280, de 20 de Mayo de 1931": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ESTATUTO ORGANICO DEL CONSEJO DE RECTORES": true,
+      "Ley 11.575, Art. 36, letra c)": true,
+      "11.575": true,
+      "\"derogado\":false": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3621": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -971,6 +1121,17 @@
       "\"derogado\":false": true,
       "\"compuesto\":\"DFL-4\"": true,
       "\"fecha_promulgacion\":\"1981-01-14\"": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=5652": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Esta norma ha sido derogada el 14-NOV-1928": true,
+      "LA NORMA DEROGATORIA NO SE PUBLICO EN EL DIARIO OFICIAL": true,
+      "REFORMA EDUCACIONAL": true,
+      "fecha_promulgacion\":\"1927-12-10": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=60439": {
@@ -1177,6 +1338,26 @@
       "La transformación de Enlaces a Centro de Innovación": false
     },
     "error": "curl: (28) Failed to connect to subeduc.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://uchile.cl/dam/jcr%3Ac7e8dfef-1dc1-40a8-bbc6-4abaeee3c7eb/estatuto-u-de-chile-1842-pdf-975-kb.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1842": true,
+      "Universidad de Chile": false
+    }
+  },
+  "https://uchile.cl/presentacion/senado-universitario/proceso-de-modificaciones-al-estatuto-vigente/estatuto/historia-del-estatuto-vigente": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1879": false,
+      "Estatuto vigente": true,
+      "Ley Orgánica": false,
+      "Universidad de Chile": true
+    }
   },
   "https://valparaiso.mineduc.cl/2026/09/09/dia-internacional-de-la-alfabetizacion-mineduc-destaca-avances-del-plan-contigo-aprendo-y-la-educacion-de-personas-adultas/": {
     "status": 0,
@@ -1768,6 +1949,25 @@
       "6 de noviembre de 2026": true
     }
   },
+  "https://www.cpeip.cl/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": false,
+      "CPEIP": true,
+      "Desarrollo Profesional Docente": false
+    }
+  },
+  "https://www.cpeip.cl/plan_formacion_directores2026/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "CPEIP": true,
+      "Plan de Formación de Directores (2026)": false
+    }
+  },
   "https://www.cultura.gob.cl/wp-content/uploads/2025/12/memoria-plan-de-lectura_cm_marzo26-1.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2005,6 +2205,45 @@
       "Enlaces": true
     }
   },
+  "https://www.memoriachilena.gob.cl/602/w3-article-636812.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1877": true,
+      "Decreto Amunátegui": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-92775.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1842": true,
+      "Universidad de Chile": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-94708.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "9 de enero de 1879": true,
+      "instrucción secundaria y superior": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HISTORIA DE LA UNIVERSIDAD DE CHILE": true,
+      "LA UNIVERSIDAD DE CHILE 1842-1879": true,
+      "La ley de 1879 reemplazd el antiguo Consejo de la Universidad": true,
+      "Durante la vigencia de la Ley Orginica de 1879": true,
+      "1879-1931": true
+    }
+  },
   "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=MxUtJqW2ED70JPZnk%2FMN0Q%3D%3D": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -2032,6 +2271,35 @@
     },
     "error": "curl: (28) Failed to connect to www.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://www.museodelaeducacion.gob.cl/colecciones/construccion-del-estado-docente-en-chile-1860-1920/ley-de-educacion-primaria": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "reformar la educación chilena a través de un nuevo cuerpo legal": true,
+      "se aprobó 18 años después, el 26 de agosto de 1920": true
+    }
+  },
+  "https://www.museodelaeducacion.gob.cl/colecciones/construccion-del-estado-docente-en-chile-1860-1920/ley-de-educacion-primaria?current=pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "24 de noviembre de 1860": true,
+      "3.654, 1920": false,
+      "Ley General de Instrucción Primaria": true,
+      "reformar la educación chilena a través de un nuevo cuerpo legal": true
+    }
+  },
+  "https://www.portal.usach.cl/historia-resumen": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1981": true,
+      "Universidad de Santiago de Chile": true
+    }
+  },
   "https://www.revistadeeducacion.cl/wp-content/uploads/2024/11/Revista-Educacion-410_Final.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2039,6 +2307,15 @@
     "checks": {
       "Equipamiento para Establecimientos de Educación Media Técnico Profesional": true,
       "implementado desde 2007": true
+    }
+  },
+  "https://www.senado.cl/comunicaciones/noticias/148-anos-del-decreto-amunategui": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1877": false,
+      "Decreto Amunátegui": false
     }
   },
   "https://www.subtel.gob.cl/cpe2030/": {

@@ -1,9 +1,54 @@
 {
+  "https://cob.journals.publicknowledgeproject.org/index.php/files/article/download/264/pdf_42": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1847 Education Act": true,
+      "The College was closed in 1975": true
+    }
+  },
+  "https://digitallibrary.un.org/nanna/record/839450/files/A_2134_Add.10-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Secondary Education Act": false,
+      "the Government High School": false
+    }
+  },
+  "https://digitallibrary.un.org/record/839450/files/A_2134_Add.10-EN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "from Public Funds for Secondary Schools": true,
+      "Government Hit;h SchooJ.": true
+    }
+  },
   "https://elabahamas.gov.bs/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {}
+  },
+  "https://electricscotland.com/independence/sip/educationalsyst04educgoog.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "THE EDUCATION ACT, 1886": false,
+      "49 Vic.": false
+    }
+  },
+  "https://etheses.durham.ac.uk/id/eprint/9633/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1836": true,
+      "Board of Education was appointed": true
+    }
   },
   "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/AMENDING/2023/2023-0023/2023-0023.pdf": {
     "status": 200,
@@ -171,6 +216,21 @@
       "Apprenticeship Act, 2024 shall come into operation": true
     }
   },
+  "https://laws.bahamas.gov.bs/cms/index.php?option=com_phocadownload&view=category&download=5:chronological-tables": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "16 of 1886 Education Act 1886": true,
+      "Education Act 1886 R. 7 of 1908": true,
+      "7 of 1908 Education Act 1908": true,
+      "Education Act 1908 R. 15 of 1962": true,
+      "1 of 1926 Secondary Education Act 1926": true,
+      "Secondary Education Act 1926 R. 15 of 1962": true,
+      "18 of 1927 Secondary School Act 1927": true,
+      "Secondary School Act 1927 R. 43 of 1964": true
+    }
+  },
   "https://laws.bahamas.gov.bs/cms/legislation/index/by-alphabetical.html": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -188,6 +248,22 @@
       "23 of 1974 College of The Bahamas Act 1974": true,
       "College of The Bahamas Act 1974 R. 15 of 1995": true
     }
+  },
+  "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5:chronological-tables": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "16 of 1886 Education Act 1886": false,
+      "Education Act 1886 R. 7 of 1908": false,
+      "7 of 1908 Education Act 1908": false,
+      "Education Act 1908 R. 15 of 1962": false,
+      "1 of 1926 Secondary Education Act 1926": false,
+      "Secondary Education Act 1926 R. 15 of 1962": false,
+      "18 of 1927 Secondary School Act 1927": false,
+      "Secondary School Act 1927 R. 43 of 1964": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
   "https://opm.gov.bs/national-school-breakfast-programme-celebrates-one-month/": {
     "status": 200,
@@ -213,6 +289,27 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/08/73/94/00001/National%20report%20on%20Higher%20Education%20Bahamas%202005.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "this college reopened as": true,
+      "in 1961": true,
+      "Bahamas Teachers’ College": true,
+      "in 1968 the San Salvador Teachers’ College was opened": true
+    }
+  },
+  "https://www.curriculumbahamas.com/uploads/1/1/1/0/111058113/history_curriculum_guide_2025.pdf": {
+    "status": 404,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In 1836, the Legislature passed an Act establishing the Board of Public Instructions": false,
+      "1847 Popular Education Act which replaced the Board of Public Instructions": false,
+      "1847 Popular Education Act": false
+    }
+  },
   "https://www.iadb.org/en/project/BH-L1003": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -231,6 +328,16 @@
       "BH0007": true,
       "Approval Date December 14, 1994": true,
       "BH0007 Approval Date December 14, 1994 Project Status Closed": true
+    }
+  },
+  "https://www.ub.edu.bs/about-us-2/history/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "came into effect in 1974 through the amalgamation": true,
+      "The Bahamas Teachers’ College": true,
+      "San Salvador Teachers’ College": true
     }
   },
   "https://www.ub.edu.bs/admissions/financial-aid-scholarships/": {

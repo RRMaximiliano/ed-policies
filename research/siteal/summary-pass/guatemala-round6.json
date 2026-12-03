@@ -1,5 +1,5 @@
 {
-  "commit": "2063f194",
+  "commit": "b6a64b27",
   "model": "claude-opus-5-5",
   "checkedAt": "2026-12-02",
   "results": [
@@ -9,7 +9,92 @@
       "current": "Sets commitments through 2036 for a national education plan, ministry reform, public oversight and increased education spending after a nationwide consultation.",
       "evidenceUrl": "https://edu.mineduc.gob.gt/documents/2026/Mineduc_ANE_2026_11-08-26.pdf",
       "evidenceQuote": "Garantizar la reformulación y ejecución de un Plan Nacional de Educación hasta el 2036.",
-      "note": "Flagged in the Spanish review because the name says 2024-2035. The 2026 ANE document sets its key commitments to 2036: the National Education Plan for Integral and Sustainable Development 2026-2036 and spending of 7 percent of GDP by 2036. The name comes from the 2024 annual report (Acuerdo Nacional de Educacion (ANE) 2024-2035). Both are as the sources give them, so no change."
+      "note": "Flagged in the Spanish review because the name says 2024-2035. The 2026 ANE document sets its key commitments to 2036: the National Education Plan for Integral and Sustainable Development 2026-2036 and spending of 7 percent of GDP by 2036. The name comes from the 2024 annual report (Acuerdo Nacional de Educacion (ANE) 2024-2035). Both are as the sources give them, so no change. (Earlier result from commit 2063f194, kept.)"
+    },
+    {
+      "id": "guatemala-decreto-ley-numero-421-1966",
+      "verdict": "OK",
+      "current": "Created the Private Higher Education Council and set its representation from government, universities and professional associations.",
+      "evidenceUrl": "https://cdn.cienciapolitica.usac.glifos.net/digital/cedec11198.pdf",
+      "evidenceQuote": "se crea el Consejo de la Enseñanza Privada Superior ... Dicho Consejo estaba integrado por el Ministro de Educación, quien lo presidía, dos delegados de la Universidad de San Carlos"
+    },
+    {
+      "id": "guatemala-ley-organica-de-educacion-nacional-1956",
+      "verdict": "OK",
+      "current": "Reorganized national education and regulated its levels and the responsibilities of education authorities.",
+      "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+      "evidenceQuote": "la derogatoria del Decreto Presidencial No. 558, que contenía la Ley Orgánica de Educación Nacional ... y su sustitución por el Decreto-Ley No. 317 de fecha 12 de enero de 1965",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+          "correct": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+          "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+          "note": "The UVG thesis only lists the laws in sequence; the USAC history states the repeal and replacement. Changed in the authoring table; UVG kept as a source."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-ley-organica-de-educacion-nacional-1965",
+      "verdict": "OK",
+      "current": "Defined how schools should support community development and set rules for the national education system.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+      "evidenceQuote": "La escuela debe convertirse en instrumento del desarrollo int",
+      "note": "The USAC history also confirms the 1976 law repealed Decree-Law 317; added as a source."
+    },
+    {
+      "id": "guatemala-ley-organica-de-educacion-publica-1927",
+      "verdict": "OK",
+      "current": "Organized the national education department and its oversight of primary, secondary, teacher-training and special education.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+      "evidenceQuote": "Título: Ley Orgánica de Educación Pública Número: Decreto Legislativo 1500 Fecha: 14 de diciembre de1927",
+      "note": "The end year rests on the UVG thesis numbering the 1927, 1933 and 1937 laws as successive general laws (4th, 5th and 6th); no text states the repeals. The USAC history calls the 1927 law a reform of the Public Instruction Law that created the National Education Council."
+    },
+    {
+      "id": "guatemala-ley-organica-de-educacion-publica-1933",
+      "verdict": "OK",
+      "current": "Set the organization and oversight of public education, including teacher-training, secondary and vocational institutions.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+      "evidenceQuote": "Título: Ley orgánica de educación pública Número: Decreto numero 1923 Fecha: 11 de mayo de 1933",
+      "note": "Same succession basis as the 1927 row (the UVG table of successive laws)."
+    },
+    {
+      "id": "guatemala-ley-organica-de-educacion-publica-1937",
+      "verdict": "OK",
+      "current": "Regulated public education under the national education system.",
+      "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+      "evidenceQuote": "todavía se encontraba vigente la Ley Orgánica de Educación Pública; Decreto No. 1959, del 10 de mayo de 1937, del Régimen de Jorge Ubico"
+    },
+    {
+      "id": "guatemala-ley-organica-de-la-universidad-de-san-carlos-de-1945",
+      "verdict": "OK",
+      "current": "Organized the University of San Carlos following the grant of university autonomy.",
+      "evidenceUrl": "https://soy.usac.edu.gt/wp-content/uploads/2022/12/INFOGRAFIA-AUTONIOMIA3.pdf",
+      "evidenceQuote": "Número 131, con fecha 31 de mayo de 1945, el cual contenía la primera Ley Orgánica ... 1947 se emitió una nueva ley orgánica",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://cip.usac.edu.gt/wp-content/uploads/2020/03/LEYES-Y-REGLAMENTOS-FINAL.pdf (Decree 325 general repeal clause)",
+          "correct": "https://soy.usac.edu.gt/wp-content/uploads/2022/12/INFOGRAFIA-AUTONIOMIA3.pdf",
+          "evidenceUrl": "https://soy.usac.edu.gt/wp-content/uploads/2022/12/INFOGRAFIA-AUTONIOMIA3.pdf",
+          "note": "Decree 325 does not name Decree 131; the USAC infographic names the 1947 law as the new organic law after the first one."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-ley-organica-de-la-universidad-de-san-carlos-de-1947",
+      "verdict": "OK",
+      "current": "Recognizes the University of San Carlos as autonomous and sets its faculties, governing bodies and rules for choosing university authorities.",
+      "evidenceUrl": "https://virtual.usac.edu.gt/dedev/marco-legal/",
+      "evidenceQuote": "Ley Orgánica de la Universidad de San Carlos de Guatemala. Decreto No. 325"
+    },
+    {
+      "id": "guatemala-ley-organica-y-reglamentaria-de-instruccion-1879",
+      "verdict": "RECOVERED",
+      "current": "Organized public instruction under a national organic law and established secular instruction.",
+      "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+      "evidenceQuote": "en el año de 1882, dar lugar a un cuarto proceso reformista que produce una nueva Ley Orgánica y Reglamentaria de la Instrucción Pública",
+      "note": "Ended 1882 on the successor rule. The same USAC history says the 1879 law established secular instruction. It cites the decree as 254; the UVG table gives 253."
     }
   ]
 }

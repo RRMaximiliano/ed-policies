@@ -3,6 +3,10 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "eric.ed.gov" || host === "files.eric.ed.gov") return "ERIC (historical study)";
+  if (host === "edc.gov.bz") return "Ministry of Education, Culture, Science and Technology";
+  if (host === "ub.edu.bz") return "University of Belize";
+  if (host === "uwispace.sta.uwi.edu" && url.includes("7eb93f7c-5ec6-4dea-8e65-78ce6442d563")) return "UNESCO (University of the West Indies repository)";
   if (host === "moecst.gov.bz" || host.endsWith(".moecst.gov.bz")) return "Ministry of Education, Culture, Science and Technology";
   if (host === "agm.gov.bz" || host.endsWith(".agm.gov.bz")) return "Attorney General's Ministry";
   if (host === "mof.gov.bz" || host.endsWith(".mof.gov.bz")) return "Ministry of Finance";
@@ -17,6 +21,81 @@ function label(url) {
 }
 
 const G = [
+  // Historical gaps through 1969.
+  // The 1960 School Teachers’ Pensions Act is already in this gaps table.
+  {
+    name: "Education Ordinance (1892)",
+    nameLocal: "Education Ordinance, 1892",
+    instrument: {"type": "law", "reference": "Education Ordinance, 1892"},
+    yearStart: 1892,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Established rules for the oversight and funding of schools in British Honduras.",
+    note: "The British Board of Education’s historical account reproduces the ordinance. The 1926 ordinance is a likely replacement, but a checkable text establishing the relationship is still needed. Round 6 second read: no online text of the 1892 ordinance or of its repeal was found; a 1905 revised edition cites Ordinance No. 3 of 1876 for aided denominational schools, so the 1892 instrument and its successor stay unverified.",
+  },
+  {
+    name: "Education Ordinance (1926)",
+    nameLocal: "Education Ordinance, 1926",
+    instrument: {"type": "law", "reference": "Ordinance No. 14 of 1926"},
+    yearStart: 1926,
+    yearEnd: 1962,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Placed the colony’s subsidized denominational elementary schools under a Board of Education appointed under the ordinance.",
+    yearUrl: "https://files.eric.ed.gov/fulltext/ED448087.pdf",
+    yearExpect: ["Education Ordinance, 1926 (No. 14 of 1926"],
+    statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
+    statusExpect: ["remained unchanged, except for amendments over the years, until 1962", "Education Ordinance, No. 3"],
+    note: "The historical study reproduces the colonial report identifying Ordinance 14. UNESCO’s history describes the 1962 replacement of the former board’s executive role.",
+  },
+  {
+    name: "Government teacher training college",
+    nameLocal: "St. George’s Teachers’ College",
+    instrument: {"type": "program", "reference": "Government teacher training college"},
+    yearStart: 1954,
+    yearEnd: 1965,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a government teacher training college.",
+    yearUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
+    yearExpect: ["Teacher training in Belize began in 1954", "St. George’s Teachers’ College"],
+    statusUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
+    statusExpect: ["In 1965, the two colleges", "Training College (BTTC)"],
+    note: "The ministry identifies the government college as one of the two institutions combined in 1965.",
+  },
+  {
+    name: "Education Ordinance (1962)",
+    nameLocal: "Education Ordinance, 1962",
+    instrument: {"type": "law", "reference": "Ordinance No. 3 of 1962"},
+    yearStart: 1962,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Shifted responsibility for education administration to the ministry and made the Board of Education an advisory body.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
+    yearExpect: ["(1962). Education Ordinance, No. 3", "an advisory body"],
+    note: "The 1991 Education Act repealed the prior Education Act in Chapter 29 of the 1980–1990 revision. The link between Chapter 29 and Ordinance 3 of 1962 must still be checked. Round 6 second read: the 1991 Act (Chapter 36) has a section on the repeal of the Education Act and savings, but no online text found ties that Act to Ordinance No. 3 of 1962, so it stays held.",
+  },
+  {
+    name: "Belize Teachers’ Training College",
+    nameLocal: "Belize Teachers’ Training College",
+    acronym: "BTTC",
+    instrument: {"type": "program", "reference": "Merger of St. George’s and St. John’s teachers’ colleges (1965)"},
+    yearStart: 1965,
+    yearEnd: 2000,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Combined two teachers’ colleges and provided preparation for primary school teachers, including a year of supervised practice.",
+    yearUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
+    yearExpect: ["In 1965, the two colleges", "Training College (BTTC)"],
+    statusUrl: "https://ub.edu.bz/wp-content/uploads/2025/08/Student-Handbook-Aug-5-2025.pdf",
+    statusExpect: ["On August 1, 2000, the University of Belize (UB) was born from a merger of five", "the Belize Teachers’ Training College (BTTC)"],
+    note: "The ministry dates the founding merger and the university handbook names the college in the 2000 amalgamation.",
+  },
   {
     name: "School Teachers’ Pensions Act",
     nameLocal: "School Teachers’ Pensions Act",

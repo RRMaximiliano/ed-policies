@@ -1,0 +1,25 @@
+{
+  "commit": "fc2ef1e6",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T03:55:00Z",
+  "results": [
+    {
+      "id": "chile-ley-3654-1920",
+      "verdict": "WRONG",
+      "current": "Makes primary education compulsory for children aged 7 to 15 and free when given by the state or municipalities, under the consolidated text fixed by Decreto 5291 of 1929.",
+      "proposedSummary": "Made primary education compulsory, and free when given by the state or municipalities, with at least four years of schooling before age 13; its 1929 consolidated text (Decreto 5291) set attendance from ages 7 to 15.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=24146",
+      "evidenceQuote": "Los padres o guardadores están obligados a hacer que sus hijos o pupilos frecuenten, durante cuatro años a lo ménos, y ántes que cumplan trece años de edad, un establecimiento de educacion primaria",
+      "recordProblems": [
+        {
+          "field": "isActive",
+          "current": "true",
+          "correct": "true (kept)",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1006043",
+          "note": "Searched for a successor general law that names the succession. Ley 20.370 (LGE) article 70 repeals only DFL 1 of 2005 (the LOCE text); neither the LGE nor the LOCE names Ley 3654 or Decreto 5291, and Ley Chile lists Ley 3654 as not repealed (refundida por DTO-5291). Under the settled rules the consolidated text keeps the row active; no successor rule applies."
+        }
+      ],
+      "note": "The old summary read as today's compulsory ages. The new one says what the 1920 law set (article 2 of the original text) and what its 1929 consolidated text set (article 2 of Decreto 5291: \"de siete a quince años cumplidos, está obligado a asistir a la escuela\"), in the past tense."
+    }
+  ]
+}

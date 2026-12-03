@@ -3,6 +3,9 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "agriculture.gov.gy") return "Ministry of Agriculture";
+  if (host === "carnegieguyana.com") return "Carnegie School of Home Economics";
+  if (host === "gtigeorgetown.com") return "Government Technical Institute";
   if (host === "mola.gov.gy" || host.endsWith(".mola.gov.gy")) return "Ministry of Legal Affairs";
   if (host === "parliament.gov.gy" || host.endsWith(".parliament.gov.gy")) return "Parliament of Guyana";
   if (host === "education.gov.gy" || host.endsWith(".education.gov.gy")) return "Ministry of Education";
@@ -359,6 +362,98 @@ const G = [
     yearExpect: ["April 3, 2025", "has launched the National Technical and Vocational Education and Training (TVET) Policy 2025-2035"],
     statusUrl: "https://dpi.gov.gy/tvet-centres-to-be-established-in-every-region-min-parag/",
     statusExpect: ["September 15, 2026", "guided by Guyana’s TVET Policy 2025-2035"],
+  },
+
+  // National policies and founding instruments through 1969.
+  {
+    name: "Carnegie School of Home Economics",
+    nameLocal: "Carnegie School of Home Economics",
+    instrument: { type: "program" },
+    yearStart: 1937,
+    active: true,
+    types: ["tvet"],
+    pops: ["secondary", "tertiary"],
+    summary: "Provides vocational training in home economics and hospitality at the government school formerly called the Carnegie Trade School.",
+    yearUrl: "https://carnegieguyana.com/about-us/",
+    yearExpect: ["Carnegie Trade School", "government did assume full responsibility for the school in1937"],
+    statusUrl: "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",
+    statusExpect: ["Government post-secondary institution", "home economics and hospitality", "Government took full responsibility in 1937", "the school took its present name in 1958"],
+    note: "Round 6 second read merged two rows: the government took over the Carnegie-funded trade school in 1937, and the same school dropped its trading activities and took its present name in 1958 (a renaming, not a new institution). No founding ordinance or order was found online, so the row dates the government takeover.",
+  },
+  {
+    name: "Government Technical Institute",
+    nameLocal: "Government Technical Institute",
+    instrument: { type: "program" },
+    yearStart: 1951,
+    active: true,
+    types: ["tvet"],
+    pops: ["secondary", "tertiary"],
+    summary: "Provides full-time and part-time vocational training in trades and technical fields.",
+    yearUrl: "https://www.gtigeorgetown.com/history",
+    yearExpect: ["Government Technical Institute began its educational services in Guyana in 1951", "British Guiana Government"],
+    statusUrl: "https://en.education.gov.gy/news/where-automation-meets-opportunity",
+    statusExpect: ["Government Technical Institute", "Training in Programmable Logic Control"],
+    note: "The institute’s history dates first classes and official opening to 1951. The Education Ministry records an active graduating class.",
+  },
+  {
+    name: "British Guiana education policy",
+    nameLocal: "Education Policy",
+    instrument: { type: "plan", reference: "Sessional Paper No. 1 of 1963" },
+    yearStart: 1963,
+    yearEnd: 1968,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "secondary"],
+    summary: "Set a policy for a national school system that would end denominational control of teachers, open free nonselective secondary schools and award secondary places on merit rather than ability to pay.",
+    yearUrl: "https://parliament.gov.gy/documents/documents-laid/18821-sessional_paper_on_education_policy_%28sessional_paper_no_1of_1963%29.pdf",
+    yearExpect: ["February, 1963", "Government's intention to establish Secondary Comprehensive"],
+    statusUrl: "https://parliament.gov.gy/documents/documents-laid/12317-sessional_paper_no._1_of_1968-educational_policy.pdf",
+    statusExpect: ["EDUCATION POLICY", "This White Paper seeks to project Government’s policies and aims for education"],
+    note: "The original government white paper describes the planned school system. The 1968 white paper assesses that reorganization and sets the successor national policy.",
+  },
+  {
+    name: "Guyana School of Agriculture",
+    nameLocal: "Guyana School of Agriculture",
+    acronym: "GSA",
+    instrument: { type: "program", reference: "State corporation established in 1964" },
+    yearStart: 1963,
+    active: true,
+    types: ["tvet", "higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Trains students for work in agriculture and forestry through diploma and certificate programs.",
+    yearUrl: "https://agriculture.gov.gy/gsa/",
+    yearExpect: ["Guyana School of Agriculture (GSA) was established in the year 1963"],
+    statusUrl: "https://agriculture.gov.gy/2025/10/22/you-are-graduating-at-a-time-of-transformation-minister-mustapha-to-gsa-graduating-class-of-2025/",
+    statusExpect: ["GSA Graduating Class of 2025", "Guyana School of Agriculture"],
+    note: "The Ministry of Agriculture distinguishes the founding of the program in 1963 from incorporation in 1964.",
+  },
+  {
+    name: "Guyana education policy",
+    nameLocal: "Education Policy",
+    instrument: { type: "plan", reference: "Sessional Paper No. 1 of 1968" },
+    yearStart: 1968,
+    types: ["governance", "access"],
+    pops: ["all"],
+    yearUrl: "https://parliament.gov.gy/documents/documents-laid/12317-sessional_paper_no._1_of_1968-educational_policy.pdf",
+    yearExpect: ["EDUCATION POLICY", "1968"],
+    note: "The January 1968 government white paper announces a national reorganization. The end or replacement of the full policy remains unverified.",
+  },
+  {
+    name: "Guyana Industrial Training Centre",
+    nameLocal: "Guyana Industrial Training Centre",
+    acronym: "GITC",
+    instrument: { type: "program" },
+    yearStart: 1966,
+    active: true,
+    types: ["tvet"],
+    pops: ["secondary", "tertiary"],
+    summary: "Provides hands-on training in skilled trades, including construction and electrical work.",
+    yearUrl: "https://portal.gov.gy/agencies/GY-DD300A",
+    yearExpect: ["Guyana Industrial Training Centre", "The Centre was incorporated on 14 December 1966"],
+    statusUrl: "https://portal.gov.gy/agencies/GY-DD300A",
+    statusExpect: ["Guyana Industrial Training Centre"],
+    urls: ["https://parliament.gov.gy/documents/documents-laid/14209-annual_report_of_the_ministry_of_labour_and_social_security_for_the_year_1968.pdf"],
+    note: "Round 6 second read moved the start year from the 1968 opening to the incorporation: the government portal says the Centre was incorporated on 14 December 1966 and its building was constructed in 1968. The contemporaneous labour ministry report records the formal opening and start of regular classes in 1968.",
   },
 ];
 

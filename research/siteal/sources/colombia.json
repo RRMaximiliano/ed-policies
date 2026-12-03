@@ -338,6 +338,16 @@
     },
     "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
   },
+  "https://mineducacion.gov.co/normatividad/1753/w3-article-104173.html": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1969": false,
+      "enseñanza media diversificada": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
+  },
   "https://mineducacion.gov.co/portal/micrositios-superior/Publicaciones-Educacion-Superior/": {
     "status": 0,
     "contentType": null,
@@ -481,6 +491,26 @@
       "Resolución 812 de 2004": true
     }
   },
+  "https://normograma.sena.edu.co/compilacion/docs/decreto_0118_1957.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 118 de 1957": true,
+      "se crea el Servicio Nacional de Aprendizaje": true,
+      "Créase el servicio nacional de aprendizaje": true,
+      "un uno por ciento (1%) para el servicio nacional de aprendizaje": true
+    }
+  },
+  "https://normograma.sena.edu.co/compilacion/docs/ley_0119_1994.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley 119 de 1994": true,
+      "formación profesional integral": true
+    }
+  },
   "https://oei.int/wp-content/uploads/2026/05/estudio-regional-pnl-cerlalc-oei-final1.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -497,6 +527,30 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "El programa Renta Joven es la evolución de Jóvenes en Acción": true
+    }
+  },
+  "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/67/65": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/view/67": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "funcionó desde 1947 hasta 1994": true,
+      "las Escuelas Radiofónicas": true
+    }
+  },
+  "https://revistas.unal.edu.co/index.php/anuarioun/article/view/12102": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Orgánica de la Universidad Nacional de Colombia": true,
+      "ley 68 de 1935": true
     }
   },
   "https://revistas.unal.edu.co/index.php/profile/article/download/51996/54365/278554?inline=1": {
@@ -517,6 +571,15 @@
     "checks": {
       "Articulación con el Plan Nacional de Orientación Escolar": true,
       "Plan Institucional de Orientación Escolar 2026": true
+    }
+  },
+  "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201935/Ley%2068%20de%201935.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY 68 DE 1935": false,
+      "orgánica de la Universidad Nacional": false
     }
   },
   "https://web.archive.org/web/20260123140207/https://www.iadb.org/es/proyecto/CO-L1288": {
@@ -543,6 +606,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "del 21 de noviembre de 2012 se adoptó el Programa Jóvenes en Acción": true
+    }
+  },
+  "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317": {
+    "status": 200,
+    "contentType": "text/html;charset=Windows-1252",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley 66 de 1867": true,
+      "Universidad Nacional": true
     }
   },
   "https://www.corteconstitucional.gov.co/relatoria/2025/C-218-25.htm": {
@@ -587,6 +659,27 @@
       "A partir del 01 de enero de 2024, el programa Jóvenes en Acción se incorporará al Sistema de Transferencias, se denominará Renta Joven": true
     }
   },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=292": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley 115 de 1994": true,
+      "Ley General de Educación": true,
+      "deroga las normas que le sean contrarias": true,
+      "deroga todas las disposiciones que le sean contrarias": false
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4824": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto Ley 1210 de 1993": true,
+      "Ley 65 de 1963": true,
+      "régimen orgánico especial de la Universidad Nacional de Colombia": true
+    }
+  },
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=75933": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -597,12 +690,51 @@
       "Por el cual se crea el Instituto Colombiano de Especialización Técnica en el Exterior": true
     }
   },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76073": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 81 de 1980": true,
+      "reorganiza el Instituto Colombiano para el Fomento de la Educación Superior": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?nora=79915&i=79915": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 82 de 1980": true,
+      "deroga la Ley 65 de 1963, salvo": true
+    }
+  },
   "https://www.mineducacion.gov.co/1621/article-137878.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {
       "en 2003 y desde ese momento hasta la fecha se ha traducido en un total de 100 CERES": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1621/articles-102524_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY 39 DE 1903": true,
+      "sobre Instrucción Pública.": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1621/articles-103824_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Estatuto Orgánico de la Universidad Nacional de Colombia": false,
+      "LEY 65 de 1963": true,
+      "La Universidad Nacional de Colombia es un establecimiento público": true,
+      "deroga las disposiciones que le sean contrarias": true,
+      "por la cual se expide el Estatuto Orgánico de la Universidad Nacional de Colombia": false
     }
   },
   "https://www.mineducacion.gov.co/1621/articles-124745_archivo_pdf5.pdf": {
@@ -632,6 +764,16 @@
       "2015-2025": true
     }
   },
+  "https://www.mineducacion.gov.co/1759/articles-102583_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1969": true,
+      "Decreto número 1962": true,
+      "enseñanza media": true
+    }
+  },
   "https://www.mineducacion.gov.co/1759/articles-357277_recurso.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -649,6 +791,15 @@
       "mayo 24 de 2020": true,
       "lanzamiento virtual": true,
       "Escuela de Liderazgo para Directivos Docentes": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1780/articles-104221_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO NÚMERO 3156 DE 1968": true,
+      "Instituto Colombiano para el Fomento de la Educación Superior": true
     }
   },
   "https://www.mineducacion.gov.co/1780/articles-137611_recurso_11.pdf": {

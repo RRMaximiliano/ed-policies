@@ -18,6 +18,9 @@ const WB_TRANSFORM = 'https://documents1.worldbank.org/curated/en/36702146799819
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "digitallibrary.un.org") return "United Nations Digital Library";
+  if (host === "www.mona.uwi.edu" && url.endsWith("/entry/5517")) return "University of the West Indies, Mona";
+  if (host === "uwimuseum.wordpress.com") return "University of the West Indies Museum";
   if (host === 'laws.moj.gov.jm') return 'Laws of Jamaica';
   if (host.endsWith('moey.gov.jm')) return 'Education ministry of Jamaica';
   if (host === 'jis.gov.jm') return 'Jamaica Information Service';
@@ -46,6 +49,100 @@ export const documentedDuplicate = {
 };
 
 export const G = [
+  // Historical additions through 1969.
+  // Existing catalog entries skipped as duplicates:
+  // jamaica-education-act-1965
+  {
+    name: "Royal Charter of the University College of the West Indies", nameLocal: "Royal Charter of the University College of the West Indies",
+    instrument: {"type":"decree","reference":"Royal Charter incorporating the University College of the West Indies"},
+    yearStart: 1949, yearEnd: 1962, active: false,
+    types: ["governance","higher-ed-access"], pops: ["tertiary"],
+    summary: "Incorporated the University College of the West Indies in Jamaica and established its governance.",
+    yearUrl: "https://uwimuseum.wordpress.com/2016/01/05/on-this-day-66-years-ago/",
+    yearExpect: ["On January 5, 1949, the Royal Charter of the University College of the West Indies"],
+    statusUrl: "https://www.mona.uwi.edu/marcom/newsroom/entry/5517",
+    statusExpect: ["changes in its degree granting status (1962)"],
+    note: "UWI dates the charter by its sealing in January 1949, after royal approval in December 1948 and the first intake that October. The lost original was reissued. The 1962 charter granted independent university status.",
+  },
+  {
+    name: "Jamaica Library Service Act", nameLocal: "Jamaica Library Service Act",
+    instrument: {"type":"law","reference":"The Jamaica Library Service Act (1949)"},
+    yearStart: 1949, active: true,
+    types: ["governance","access"], pops: ["all"],
+    summary: "Establishes a public library service and provides for its organization and management.",
+    yearUrl: "https://laws.moj.gov.jm/library/statute/the-jamaica-library-service-act",
+    yearExpect: ["Jamaica Library Service Act","November 18, 1949"],
+    statusUrl: "https://laws.moj.gov.jm/library/statute/the-jamaica-library-service-act/download",
+    statusExpect: ["THE JAMAICA LIBRARY SERVICE ACT","hereby established a body corporate"],
+    note: "The Ministry of Justice’s revised law establishes the Jamaica Library Board. The official register dates the Act’s operation to November 1949; a separate assent date remains unverified.",
+  },
+  {
+    name: "Colonial Education Law", nameLocal: "Education Law",
+    instrument: {"type":"law","reference":"Education Law, Cap. 106"},
+    yearStart: 1950, yearEnd: 1965, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Established a central education authority to develop education policy and coordinate the school system.",
+    statusUrl: "https://laws.moj.gov.jm/library/statute/the-education-act",
+    statusExpect: ["An act to repeal the education law"],
+    note: "Section 46 of the 1965 Act expressly repealed Chapter 106. A contemporary study calls it the Education Law of 1950 but also cites a 1950 journal discussing the Education Law of 1949. The original promulgation year remains unverified. Round 6 second read: the MoEY timeline dates the Central Education Authority to 1950 but does not name the law, and no source naming the Education Law with its year was found.",
+  },
+  {
+    name: "Common Entrance Examination", nameLocal: "Common Entrance Examination",
+    instrument: {"type":"program"},
+    yearStart: 1957, yearEnd: 1998, active: false,
+    types: ["assessment","access"], pops: ["primary","secondary"],
+    summary: "Used a common entrance examination to allocate secondary school places, including government-funded free places.",
+    yearUrl: "https://digitallibrary.un.org/record/4087130/files/ST_TRI_SER.A_19-EN.pdf",
+    yearExpect: ["decision reached in 1957","common entrance examination"],
+    statusUrl: "https://moey.gov.jm/about/",
+    statusExpect: ["1998","The Common Entrance Examination was abolished","The GSAT replaced the Common Entrance Examination in 1999"],
+    note: "The UN’s contemporary yearbook dates the decision to 1957. The ministry’s chronology dates abolition to 1998 and the first sitting of the replacement Grade Six Achievement Test to 1999.",
+  },
+  {
+    name: "College of Arts, Science and Technology Scheme", nameLocal: "College of Arts, Science and Technology Scheme",
+    instrument: {"type":"decree","reference":"College of Arts, Science and Technology Scheme of 1959"},
+    yearStart: 1959, active: false,
+    types: ["tvet","governance"], pops: ["tertiary"],
+    summary: "Incorporated a college for tertiary technical and professional training.",
+    yearUrl: "https://www.utech.edu.jm/wp-content/uploads/2024/11/Undergraduate-Courses-of-Study.pdf",
+    yearExpect: ["College of Arts, Science and Technology (CAST) Scheme of 1959"],
+    note: "UTech dates the scheme to 1959, parliamentary validation to 1964 and university status to 1995. The date when the original legal scheme ceased to operate and its relation to the 1986 revision remain unverified.",
+  },
+  {
+    name: "Royal Charter of the University of the West Indies", nameLocal: "Royal Charter of the University of the West Indies",
+    instrument: {"type":"decree","reference":"Royal Charter of 1962"},
+    yearStart: 1962, yearEnd: 1972, active: false,
+    types: ["governance","higher-ed-access"], pops: ["tertiary"],
+    summary: "Constituted the University of the West Indies with independent authority to grant degrees.",
+    yearUrl: "https://www.mona.uwi.edu/marcom/newsroom/entry/5517",
+    yearExpect: ["changes in its degree granting status (1962)"],
+    statusUrl: "https://www.mona.uwi.edu/marcom/newsroom/entry/5517",
+    statusExpect: ["operational systems more accommodating of its multi-campus nature (1972)"],
+    note: "The UWI account distinguishes the 1962 degree-granting charter from the subsequent 1972 charter for the multicampus university. The UWI remains in operation.",
+  },
+  {
+    name: "First Education Project", nameLocal: "First Education Project",
+    instrument: {"type":"program","reference":"World Bank Loan 468-JM"},
+    yearStart: 1966, yearEnd: 1973, active: false,
+    types: ["infrastructure","teacher-reform","tvet"], pops: ["secondary","tertiary","teachers"],
+    summary: "Built junior secondary schools and expanded teacher training colleges, the Jamaica School of Agriculture and the College of Arts, Science and Technology.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/215241589524788162/pdf/Announcement-of-Nine-Million-Five-Hundred-Thousand-Dollars-Loan-for-Education-in-Jamaica-on-September-21-1966.pdf",
+    yearExpect: ["September 21, 1966","Jamaica for the development of education"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/585651468914994306/pdf/Jamaica-Education-Project.pdf",
+    statusExpect: ["First Education Project","October 31, 1973"],
+    note: "The World Bank announced approval in September 1966. The completion report gives 31 October 1973 as the final loan closing date.",
+  },
+  {
+    name: "New Deal for Education in Independent Jamaica", nameLocal: "New Deal for Education in Independent Jamaica",
+    instrument: {"type":"plan"},
+    yearStart: 1966, active: false,
+    types: ["governance","access"], pops: ["primary","secondary","tertiary","teachers"],
+    summary: "Set a national direction for expanding primary and junior secondary schooling and improving teacher, agricultural and technical training.",
+    yearUrl: "https://jis.gov.jm/speeches/sectoral-presentation-20092010-by-the-minister-of-education-hon-andrew-holness/",
+    yearExpect: ["New Deal in Education 1966"],
+    note: "The ministry dates the policy to 1966. The government had objectives through 1980, but the policy title states no term and its formal replacement remains unverified. The First Education Project is separately listed as its first World Bank financing operation.",
+  },
+
   { name: 'Education Act', nameLocal: 'Education Act', yearStart: 1965, active: true,
     instrument: { type: 'law', reference: 'Education Act, 1965, as amended' },
     types: ['governance', 'teacher-reform'], pops: ['all', 'teachers'],

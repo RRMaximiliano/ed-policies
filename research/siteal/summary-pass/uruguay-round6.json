@@ -1,0 +1,56 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "uruguay-instituto-de-profesores-artigas-1949",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.impo.com.uy/bases/leyes/11285-1949/49",
+      "evidenceQuote": "Créase en sustitución de la actual Sección Agregaturas, el Instituto de Profesores de Enseñanza Secundaria",
+      "note": "IMPO shows article 49 with no repeal note, so the founding article still stands; ipa.cfe.edu.uy shows 2026 operation. The law named it Instituto de Profesores de Enseñanza Secundaria; the Artigas name came later (row note).",
+      "current": "Trains teachers for secondary education through a specialized public institute."
+    },
+    {
+      "id": "uruguay-ley-1-603-1883",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.gub.uy/ministerio-educacion-cultura/institucional/creacion-evolucion-historica",
+      "evidenceQuote": "El Decreto de 6 de febrero de 1891 sustituye al anterior y crea el Ministerio de Fomento, al que correspondían todos los asuntos relativos a la Instrucción",
+      "note": "End 1891 holds.",
+      "current": "Established the Ministry of Justice, Worship and Public Instruction as the part of government responsible for education."
+    },
+    {
+      "id": "uruguay-primer-nucleo-escolar-experimental-de-la-mina-1954",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.anep.edu.uy/el-maestro-miguel-soler-estara-siempre-presente-en-la-escuela-rural-uruguaya",
+      "evidenceQuote": "Núcleo Escolar Experimental de La Mina -que funcionó desde 1954 hasta 1961 en el departamento de Cerro Largo",
+      "note": "Seven rural schools worked jointly; the education extended to the whole community.",
+      "current": "Linked rural public schools in Cerro Largo with health and agricultural services to extend the schools’ work into their communities."
+    },
+    {
+      "id": "uruguay-universidad-mayor-de-la-republica-1849",
+      "verdict": "WRONG",
+      "current": "Provides public higher education through Uruguay’s national university, installed in 1849 under a decree implementing earlier founding laws.",
+      "proposedSummary": "Put the 1833 and 1838 university norms into effect and installed the University of the Republic, which its 1849 regulation placed over all public instruction.",
+      "evidenceUrl": "https://udelar.edu.uy/historia",
+      "evidenceQuote": "Esta etapa se extiende, convencionalmente, desde la Ley Orgánica del 14 de julio de 1885",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1885 / false / ended",
+          "evidenceUrl": "https://udelar.edu.uy/historia",
+          "note": "Udelar's history: 1850-1885 'La universidad vieja' under the structure set by the 1849 Reglamento Orgánico; the 1885 organic law opened the next period. Addendum rule: the founding instrument ends at its replacement."
+        },
+        {
+          "field": "instrument/statusUrl",
+          "current": "program; Decreto de 14 de julio de 1849; Ley 12.549 / IMPO Ley 12.549",
+          "correct": "decree; Decreto de 14 de julio de 1849 / udelar.edu.uy/historia",
+          "evidenceUrl": "https://udelar.edu.uy/historia",
+          "note": "Ley 12.549 (1958) has its own row; it is not this row's status source."
+        }
+      ],
+      "note": "The old row followed the present university."
+    }
+  ]
+}

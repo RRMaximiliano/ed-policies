@@ -1,0 +1,72 @@
+{
+  "base": "08904d66",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T04:45:00Z",
+  "scope": "The five entries round 6 upgraded to documented, every Spanish field read side by side with the English for hedges, effect sizes, units (percent, percentage points, standard deviations), populations and tense. Three of them also carry the Spanish updates for the English corrections in research/documented/fixes-7.json.",
+  "results": [
+    {
+      "id": "barbados-barbados-secondary-schools-entrance-examination-1959",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "Barbados Secondary School Entrance Examination (BSSEE)",
+          "after": "Barbados Secondary Schools Entrance Examination (BSSEE)",
+          "why": "English correction in fixes-7: the official name has \"Schools\"; the official English name stays untranslated."
+        },
+        {
+          "field": "keyOutcomes[0].effect",
+          "before": "Efectos negativos pequeños en la cantidad de exámenes por asignatura que rindieron los estudiantes",
+          "after": "Efectos negativos pequeños en la cantidad de asignaturas que rindieron los estudiantes",
+          "why": "The English \"subjects taken\" is the number of CSEC subjects a pupil sat; \"exámenes por asignatura\" reads as exams per subject."
+        }
+      ]
+    },
+    {
+      "id": "chile-ley-3654-1920",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "Los cuatro cambios fueron estadísticamente significativos.",
+          "after": "En pruebas t entre departamentos, los aumentos de los cuatro indicadores que contrastan los autores (matrícula, alfabetización y número de escuelas y de docentes por cada 100 niños en edad escolar) fueron estadísticamente significativos, al igual que el aumento de la asistencia, que contrastan por separado.",
+          "why": "English correction in fixes-7: the paper's Table 2 tests four indicators (two of them not named earlier) and tests attendance separately."
+        },
+        {
+          "field": "mechanisms",
+          "before": "y los directores de escuela debían informar cada mes a la junta sobre la matrícula y las inasistencias injustificadas.",
+          "after": "y los directores de escuela debían enviar a la junta la lista de alumnos matriculados un mes después del inicio de las clases y, cada mes, la de quienes habían faltado 15 días sin causa justificada.",
+          "why": "English correction in fixes-7, following Article 10 of Ley 3654: the enrollment list is sent once, a month after classes begin; the monthly report covers pupils absent 15 days without cause."
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-ley-general-de-educacion-comun-1886",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[1].effect",
+          "before": "Cayó 12.4 puntos porcentuales entre 1886 y 1889, frente a una caída máxima de 6.5 puntos porcentuales en la serie corregida",
+          "after": "Cayó 12.4 puntos porcentuales entre 1886 y 1889. La mayor caída de la serie corregida fue de 6.5 puntos porcentuales, entre 1885 y 1890",
+          "why": "English correction in fixes-7: the two drops cover different years (Molina Jiménez 2014, Cuadro 2)."
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-television-educativa-1969",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-proyecto-para-el-aprendizaje-amigable-de-2017",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "objectives[1]",
+          "before": "Reforzar la capacitación inicial de los docentes de matemática de secundaria pública en el uso de los nuevos materiales",
+          "after": "Reforzar la capacitación introductoria de los docentes de matemática de secundaria pública en el uso de los nuevos materiales",
+          "why": "The English \"induction\" is the January 2019 introduction training for serving teachers; \"capacitación inicial\" reads as pre-service training (formación inicial). \"Introductoria\" matches the mechanisms field."
+        }
+      ]
+    }
+  ]
+}

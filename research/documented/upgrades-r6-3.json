@@ -1,0 +1,196 @@
+{
+  "base": "3431893f",
+  "model": "claude-opus-5-5 (group r6-3)",
+  "checkedAt": "2026-12-02",
+  "note": "Round 6 group 3: FOUND results from research/evaluations/r6-3.json (16). One upgrade, fifteen declined.",
+  "results": [
+    {
+      "id": "barbados-barbados-secondary-schools-entrance-examination-1959",
+      "upgrade": true,
+      "entry": {
+        "id": "barbados-barbados-secondary-schools-entrance-examination-1959",
+        "entryType": "documented",
+        "name": "Barbados Secondary Schools Entrance Examination",
+        "nameLocal": "Barbados Secondary Schools Entrance Examination",
+        "country": "barbados",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1959,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "assessment",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Uses a national entrance examination to place pupils moving from primary to secondary school.",
+        "sources": [
+          {
+            "url": "https://digitallibrary.un.org/record/544018/files/CERD_C_452_Add.5-EN.pdf",
+            "label": "Barbados national report to the United Nations",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://education.gov.bb/barbados-secondary-schools-entrance-examination-2025-bssee/",
+            "label": "Barbados Ministry of Educational Transformation",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-02",
+          "log": "research/siteal/summary-pass/barbados-round6.json"
+        },
+        "summaryLong": "Barbados introduced the Barbados Secondary School Entrance Examination (BSSEE) in 1959 to place pupils leaving primary school in public secondary schools. In its report to the United Nations Committee on the Elimination of Racial Discrimination, the government said the examination makes the move from primary to secondary school depend on ability rather than race or social class. Pupils from public and private primary schools sit the examination at the end of grade 6, in public secondary schools assigned by the Ministry of Education. Before the examination, families submit a ranked list of the secondary schools they want, and the ministry assigns each pupil by score and by that list, so every public secondary school ends up with an admission score below which applicants are not taken.",
+        "objectives": [
+          "Place pupils moving from primary to secondary school on the basis of ability rather than race or social class",
+          "Allocate the places in each public secondary school among the pupils who ask for it, using one national examination and families' ranked choices"
+        ],
+        "mechanisms": "As described for the 1987 to 2011 cohorts, all pupils take three papers, mathematics, English language and an essay, scored together from 0 to 200. The ministry ranks pupils by total score, separately for girls and boys, with no other criteria such as siblings or distance, and each school's places for girls and boys are fixed in advance. Going down the ranking, each pupil is placed in the highest school on their list that still has a place. Lists are handed in before the examination and cannot be changed; families could rank every school until 1995 and up to nine from 1996. Families learn the score and the school assigned, not the cutoffs. All public secondary schools teach the same national curriculum and receive recurrent funding per pupil on the same basis.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two regression discontinuity studies compare pupils who scored just above and just below the cutoff for a school their family ranked higher, using examination records from 1987 to 2011 linked to later examinations and to a 2016 national household survey (Beuermann and Jackson 2022), and the 1987 to 2002 cohorts followed through the COVID-19 downturn (Beuermann et al. 2024). Attending the preferred school gave pupils higher-scoring peers but did not raise results in the CSEC examinations at the end of secondary school, with slightly lower results for boys, while it raised the share earning a CAPE associate degree by 2.1 percentage points. For women it raised schooling (by about 1.6 years in the first study and 2.9 in the second), employment, wages and the chance of a managerial or professional job, cut births before age 18 by 6.2 percentage points, and cut job loss between February and May 2020 by 35.9 percentage points; for men the adult effects on schooling and work were small and not significant, and both sexes had better health measures. The studies estimate the effect of the school a pupil is placed in for pupils near a cutoff, not the effect of placing pupils by examination compared with another way of assigning them, and both draw on the same assignment data and survey, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "CSEC results at the end of secondary school",
+            "effect": "No improvement; small negative effects on subjects taken and on qualifying for tertiary education, mainly for boys",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "CAPE associate degree",
+            "effect": "+2.1 percentage points",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "Years of education, women aged 25 to 40",
+            "effect": "About +1.6 years; no significant effect for men",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "Monthly wage, women",
+            "effect": "About +41 percent; no significant effect for men",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "Birth before age 18, women",
+            "effect": "-6.2 percentage points",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "Health index (insurance, checkups, exercise, normal weight)",
+            "effect": "+0.22 standard deviations, similar for women and men",
+            "source": "Beuermann and Jackson 2022"
+          },
+          {
+            "metric": "Job loss between February and May 2020, women",
+            "effect": "-35.9 percentage points; no significant effect for men",
+            "source": "Beuermann et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Diether W. Beuermann and C. Kirabo Jackson",
+            "year": 2022,
+            "title": "The Short- and Long-Run Effects of Attending the Schools that Parents Prefer",
+            "methodology": "regression-discontinuity",
+            "journal": "Journal of Human Resources",
+            "doi": "10.3368/jhr.57.3.1019-10535R1",
+            "url": "https://www.nber.org/system/files/working_papers/w24920/revisions/w24920.rev1.pdf",
+            "keyFinding": "For Barbadian pupils near a BSSEE admission cutoff, attending the preferred school raised peer scores but not CSEC results, and raised CAPE associate degree completion by 2.1 percentage points; among women aged 25 to 40 it raised years of education by about 1.6, wages by about 41 percent and cut births before age 18 by 6.2 percentage points, with no significant schooling or labor market effects for men and a health index gain of 0.22 standard deviations for both."
+          },
+          {
+            "authors": "Diether W. Beuermann, Nicolas L. Bottan, Bridget Hoffmann, C. Kirabo Jackson and Diego A. Vera-Cossio",
+            "year": 2024,
+            "title": "Does education prevent job loss during downturns? Evidence from exogenous school assignments and COVID-19 in Barbados",
+            "methodology": "regression-discontinuity",
+            "journal": "European Economic Review",
+            "doi": "10.1016/j.euroecorev.2024.104675",
+            "url": "https://www.nber.org/system/files/working_papers/w29231/w29231.pdf",
+            "keyFinding": "For women in the 1987 to 2002 BSSEE cohorts who scored just above an admission cutoff for a preferred school, attending it raised years of education by 2.9 and the chance of a university degree by 24.5 percentage points, and cut the chance of losing a job between February and May 2020 by 35.9 percentage points; for men the effects were not significant."
+          }
+        ]
+      },
+      "applied": [
+        "Opened both regression discontinuity studies (NBER working papers w24920 revision of November 2018 and w29231 revision of February 2022); confirmed the DOIs and journal records through Crossref. Effect sizes come from the working papers; the published versions were not opened and may differ slightly.",
+        "Rated emerging, not the search's moderate: two quasi-experimental studies by overlapping authors, using the same assignment records and the same 2016 survey, and both estimate the effect of the school assigned near a cutoff rather than of the examination system itself.",
+        "Dropped Hall 2015 (Current Issues in Education): it measures how well BSSEE scores predict CSEC results (29 percent of variance in 252 students), which is the examination's predictive validity, not an effect of the policy.",
+        "summaryLong uses the 2002 Barbados report to CERD (CERD/C/452/Add.5) for the 1959 start and stated purpose, and the Ministry's 2025 BSSEE notice for who sits the examination; mechanisms come from the institutional section of Beuermann and Jackson.",
+        "summaryShort kept as listed."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences",
+          "why": "No source beyond the two evaluations and the entry's own sources was opened."
+        },
+        {
+          "field": "summaryShort",
+          "why": "The listed sentence is accurate; left unchanged."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "barbados-college-of-arts-and-sciences-1963",
+      "why": "No effect estimate: the only source is the UWI Vice-Chancellor's 2022-23 report citing a projected BBD 707 million in lifetime income for a recent Cave Hill graduating cohort, a projection with no comparison, not an evaluation of the 1963 college."
+    },
+    {
+      "id": "barbados-free-secondary-education-1962",
+      "why": "No effect estimate: Layne's 2002 anniversary lecture compares secondary enrollment in 1945-46 and 1965 across a period that also saw new secondary modern schools and the entrance examination, so it cannot separate the 1962 fee abolition."
+    },
+    {
+      "id": "cuba-facultades-obreras-y-campesinas-1962",
+      "why": "No effect estimate: Kirberg's 1981 book reports that 7,414 graduates of the faculties were studying at university by 1974, a count with no comparison group or before and after measure."
+    },
+    {
+      "id": "cuba-ley-sobre-creacion-de-escuelas-normales-1915",
+      "why": "No effect estimate: Torres Pérez's 2024 archival study of the Santa Clara Normal School reports about 390 graduates and their roles, an output count for one school with no comparison."
+    },
+    {
+      "id": "cuba-orden-militar-num-226-1899",
+      "why": "No effect estimate: Hanna's 1901 school report counts organized schoolrooms rising from 312 to 3,313, an output of the order (classrooms opened), not an effect on pupils."
+    },
+    {
+      "id": "cuba-orden-militar-num-368-1900",
+      "why": "No effect estimate: Hanna's 1901 report gives individual examples of teacher pay rising under the attendance-linked salary rule, anecdotes with no measure of an effect on attendance or learning."
+    },
+    {
+      "id": "dominican-republic-ley-de-instruccion-obligatoria-1917",
+      "why": "No effect estimate: Rodríguez's 2023 archival article reports enrollment rising from about 14,000-18,000 to over 100,000 by 1920 under the whole occupation school package, notes weak enforcement of compulsory attendance and credits community effort, so it attributes no change to the law; a further search found no cohort-exposure study."
+    },
+    {
+      "id": "guyana-guyana-school-of-agriculture-1963",
+      "why": "No effect estimate: the 1967 World Bank appraisal counts seven certificate graduates and notes none had yet been hired by the Ministry of Agriculture, an output count with no comparison."
+    },
+    {
+      "id": "jamaica-common-entrance-examination-1957",
+      "why": "No effect estimate: Manley's 1963 study of 1,730 candidates in the 1959 examination describes who won free places by type of primary school, which is who the examination selected, not an effect of the examination or the places on pupils; a further search found regression discontinuity work only for Barbados, Trinidad and Tobago, and Jamaica's later GSAT."
+    },
+    {
+      "id": "saint-kitts-and-nevis-free-secondary-education-1966",
+      "why": "No effect estimate: Halliday's 2000 paper compares secondary enrollment in 1964 and 1970, a period when the entrance screen was also removed and the curriculum changed, so the count cannot be attributed to free secondary education."
+    },
+    {
+      "id": "saint-lucia-saint-lucia-teachers-college-1962",
+      "why": "No effect estimate: Polius's 2022 dissertation says in its historical chapter that most early trainees did not pass the final examinations, a narrative with no numbers or comparison; its own survey studies the successor college's later program."
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-st-vincent-teachers-1964",
+      "why": "No effect estimate: James's 2019 anniversary article reports that 81.79 percent of 917 primary teachers were trained in 2017-18, a workforce share decades later with no comparison that links it to the college."
+    },
+    {
+      "id": "suriname-inrichting-met-5-jarige-cursus-tot-opleiding-van-1882",
+      "why": "No effect estimate: van Bochove's 2011 retrospective counts 26 entrants and 11 graduates of the medical school between 1882 and 1891, an output count with no comparison."
+    },
+    {
+      "id": "suriname-resolutie-no-2616-van-1899-1899",
+      "why": "No effect estimate: van Bochove's 2011 retrospective counts 32 graduates of the reopened medical school by 1911, an output count with no comparison."
+    },
+    {
+      "id": "trinidad-and-tobago-west-indies-agricultural-college-1921",
+      "why": "No effect estimate: Ragbir's 2015 university history reports enrollment (15 in the first year, 106 in 1956-57) and 214 diplomas awarded from 1922 to 1960, institutional counts with no comparison."
+    }
+  ]
+}

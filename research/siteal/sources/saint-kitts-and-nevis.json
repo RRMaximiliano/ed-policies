@@ -32,23 +32,28 @@
   "https://education.gov.kn/wp-content/uploads/2022/11/The-Education-Act-2005.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
+      "26th May 2005": true,
       "Education Act, No. 18 of 1975": true,
-      "The Education Act, No. 18 of 1975 is hereby repealed": true,
+      "No tuition fees consequent to the student’s attendance": true,
       "No. 9 of 2005": true,
-      "26th May 2005": true
+      "The Education Act, No. 18 of 1975 is hereby repealed": true,
+      "at a public school under section 26": true
     }
   },
   "https://lawcommission.gov.kn/wp-content/documents/Act02and09TOC/Ch-13_01-Education-Act.pdf": {
-    "status": 0,
-    "contentType": null,
-    "fetchedAt": "2026-12-02",
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Education Act": false,
-      "Act 9 of 2005": false
-    },
-    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+      "Act 9 of 2005": true,
+      "Education Act": true,
+      "free of charge": true,
+      "public school": true,
+      "No tuition fees consequent to": true,
+      "Free tuition": true
+    }
   },
   "https://lawcommission.gov.kn/wp-content/documents/Act02and09TOC/Ch-13_04-Saint-Christopher-Nevis-Accreditation-of-Institutions-Act.pdf": {
     "status": 0,
@@ -81,6 +86,27 @@
     },
     "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
+  "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2017-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2017.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "6/1964 Education Ordinance Repealed by Act No. 18/1975": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2020-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2020.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "6/1964": true,
+      "6/1964 Education Ordinance": false,
+      "6/1964 Education Ordinance Repealed by Act No. 18/1975": false,
+      "Education Ordinance": true,
+      "Repealed by Act No. 18/1975": true
+    }
+  },
   "https://media.unesco.org/sites/default/files/webform/r2e002/b38ea9156aebe96a7dde71c508e8ebfcb3b85e3a.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -91,6 +117,15 @@
       "the guidance counselor shall continue to treat such information as being confidential": true,
       "EDUCATION (STUDENT DISCIPLINE) REGULATIONS": true,
       "respect the rights of students to be heard in their own defense": true
+    }
+  },
+  "https://old.ecseonline.com/issuer_profiles/documents/StKittsandNevis2008BudgetAddress.pdf": {
+    "status": 503,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "our comprehensive education system that was introduced by the Education Act, 1966": false,
+      "universal secondary education": false
     }
   },
   "https://skndb.com/student-loan/": {
@@ -138,6 +173,15 @@
     "checks": {
       "Achieving Success through Personal Investment, Resources, and Education": true,
       "was established by the Government of Saint Kitts and Nevis in September 2024": true
+    }
+  },
+  "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/a6e19df2-6504-4744-9740-cbe694dabb15/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Free Secondary Education for all who could benefit from it.": true,
+      "The Education Act of 1966 page one": true
     }
   },
   "https://www.caribank.org/newsroom/news-and-events/cdb-supports-reforms-technical-and-vocational-education-st-kitts-and-nevis": {

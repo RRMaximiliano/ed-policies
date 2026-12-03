@@ -32,6 +32,20 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://constitutionnet.org/sites/default/files/2024-11/CRC%2BReport%2B2410v7%2BONLINE.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://digitallibrary.un.org/record/544018/files/CERD_C_452_Add.5-EN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Secondary School Entrance Examination in 1959": true
+    }
+  },
   "https://documents1.worldbank.org/curated/en/099120425100012246/pdf/P511038-e90b6cdb-40ee-4d85-857d-884182974fbf.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -48,12 +62,39 @@
       "March 1963 saw the beginning of the School Meals Programme": true
     }
   },
+  "https://education.gov.bb/barbados-secondary-schools-entrance-examination-2025-bssee/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "BSSEE": true,
+      "Barbados Secondary Schools Entrance Examination 2025": true
+    }
+  },
+  "https://education.gov.bb/elementor-4292/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Become a Teacher in Barbados": true,
+      "Erdiston Teachers": true
+    }
+  },
   "https://embed-rech-01.dialog.cm/nationpublishing/docs/ministerial_statement_on_education_transformation_": {
     "status": 0,
     "contentType": null,
     "fetchedAt": "2026-12-01",
     "checks": {},
     "error": "curl: (60) SSL certificate problem: certificate has expired"
+  },
+  "https://ettc.edu.bb/About/Erdiston-at-a-Glance/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Founded in 1948": true,
+      "provider of teacher training": true
+    }
   },
   "https://financesone.worldbank.org/countries/barbados": {
     "status": 200,
@@ -85,6 +126,22 @@
       "over the period 2011-2016": true
     }
   },
+  "https://library.barbadosparliament-laws.com/chronological_table_of_statutes.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1890-12": true,
+      "1928-9": true,
+      "1953-29": true,
+      "1979-28": true,
+      "Apprenticeship Bursaries": true,
+      "Cap. 340": true,
+      "Cap. 41": true,
+      "Cap. 43": true,
+      "Higher Education (Loan Fund)": true
+    }
+  },
   "https://library.barbadosparliament-laws.com/gazettes/2026/Gazette%20January%2016_%202026%20Part%20A%20VOL.%20CLXI%20No.%208%20with%20S.I_%206%20-%2064b28f5d.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -94,6 +151,22 @@
       "Act 2025-17": true,
       "hereby appoint the 19th day of January, 2026 as the day on which the Act shall come into operation": true
     }
+  },
+  "https://library.barbadosparliament-laws.com/interactive/Cap_41.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1st January, 1983": true,
+      "Education Acts, Cap. 41 and Cap. 41A": false,
+      "Education is free in public educational institutions.": true
+    }
+  },
+  "https://library.barbadosparliament-laws.com/interactive/Cap_42.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://library.barbadosparliament-laws.com/laws/2025%20Acts%20and%20SIs%20by%20Title%20and%20Number/Acts/Student%20Revolving%20Loan%20Fund%20Act%2C%202025-17.pdf": {
     "status": 200,
@@ -111,6 +184,16 @@
       "Education Act CAP 41": true,
       "Council Act CAP 43 2010-7": true,
       "Occupational Training Act CAP 42 2018-58": true
+    }
+  },
+  "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/58033ff6-23da-4425-b494-59196dfb0fab/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Education Act of 1878": true,
+      "the Education Board which had been established by the Educafion Act": true,
+      "consolidated by the Act of 1890": true
     }
   },
   "https://nutritioncentre.health.gov.bb/wp-content/uploads/2023/02/The_Barbados_School_Nutrition-Policy.pdf": {
@@ -134,10 +217,15 @@
   "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/consolidatedlaws/actsofbarbados/EducationCAP041.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "1981-25": true,
-      "This Act may be cited as the Education Act": true
+      "1st January, 1983": true,
+      "Education (Loan Fund) Act are repealed": true,
+      "Education Acts, Cap. 41 and Cap. 41A": true,
+      "Section 65 came into operation on 31st May, 1983": true,
+      "This Act may be cited as the Education Act": true,
+      "the Education Acts and the Higher": true
     }
   },
   "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/consolidatedlaws/subsidiarylegislationofbarbados/EducationRegulations%2C1982Cap41%27C.pdf": {
@@ -235,6 +323,26 @@
       "Barbados Community College Act, 1968-23": true
     }
   },
+  "https://www.cavehill.uwi.edu/about/history/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Cave Hill Campus in Barbados": true,
+      "a College of Arts and Sciences that was established in 1963": true,
+      "undergraduate and postgraduate degree options": true
+    }
+  },
+  "https://www.gov.bb/Ministries/State-Bodies/erdiston-teacher-training": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Erdiston Teachers": false,
+      "Teacher Training": false
+    },
+    "error": "curl: (60) SSL certificate problem: certificate has expired"
+  },
   "https://www.health.gov.bb/News/Press-Releases/School-Nutrition-Policy-First-Line": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -269,6 +377,25 @@
       "BA0009": true,
       "Approval Date December 8, 1998": true,
       "BA0009 Approval Date December 8, 1998 Project Status Closed": true
+    }
+  },
+  "https://www.mrd.gov.bb/attachments/Resource%20Booklet%202012.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1962": true,
+      "free secondary education for all": true
+    }
+  },
+  "https://www.sjpi.edu.bb/about/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "continues to work and partner with both public and private entities delivering TVET programmes": true,
+      "created in 1969 as the Samuel Jackman Prescod Polytechnic": true,
+      "rebranded in 2017": true
     }
   },
   "https://www.worldbank.org/en/news/press-release/2026/03/23/barbados-modernizes-early-education-to-build-skills-for-future-jobs-with-world-bank-support": {
