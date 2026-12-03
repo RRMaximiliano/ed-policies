@@ -385,7 +385,7 @@ const G = [
     active: true,
     types: ["governance","curriculum"],
     pops: ["all"],
-    summary: "Sets a national education framework centered on learners, with priorities for inclusion, citizenship, sustainability and education throughout life.",
+    summary: "Sets a learner-centered national education policy built on human rights, sustainable development, global citizenship with national identity, digital citizenship and transformative assessment.",
     yearUrl: "https://www.mep.go.cr/sites/default/files/2022-07/informe-2017-sector-educativo-pnd-2015-2018-final_0.pdf",
     yearExpect: ["La persona: centro del proceso educativo y sujeto transformador de la sociedad","En el 2017 se estableció una nueva política educativa"],
     statusUrl: "https://recursos.mep.go.cr/2024/semana-interculturalidad/marco_normativo_que_respalda_la_celebracin_de_la_semana_de_educacin_intercultural.html",
