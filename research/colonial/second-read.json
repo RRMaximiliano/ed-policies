@@ -1,0 +1,520 @@
+{
+  "checkedAt": "2026-12-03",
+  "reader": "Second reader (Claude Opus 5.5), different model from the research authors",
+  "scope": "Every entry of research/colonial/entries-a.json and entries-b.json and the five seeds of src/data/colonial.json, read against the source pages they cite. URL checks of new or rechecked sources are in research/siteal/sources/colonial-second-read.json.",
+  "counts": {
+    "FIXED": 61,
+    "MERGED": 5,
+    "OK": 7
+  },
+  "finalEntries": 68,
+  "records": [
+    {
+      "id": "argentina-academia-de-nautica-1799",
+      "from": "entries-a:argentina-academia-de-nautica-1799",
+      "verdict": "FIXED",
+      "what": "Added the opening date, the course and what the Consulate was; endNote now gives the cause the source gives.",
+      "read": "Mendoza higher education directorate page: opened 25 November 1799 under Pedro Cerviño, four-year course, closed with the first British invasion in 1806. UNLP Press book: Consulate academy of navigation."
+    },
+    {
+      "id": "argentina-real-colegio-de-san-carlos-1783",
+      "from": "entries-a:argentina-real-colegio-de-san-carlos-1783",
+      "verdict": "FIXED",
+      "what": "The entry conflated two instruments: the 1772 founding of the Real Colegio de San Carlos (10 February 1772, Vértiz as governor) and the 1783 boarding college (Convictorio Carolino) opened under Viceroy Vértiz. Kept 1783 and named it the boarding college; the 1772 founding is not entered. Rewrote endNote from the source (closed 1810 to 1817, reopened as the Colegio de la Unión del Sud).",
+      "read": "Anuario Argentino de Derecho Canónico (aadc26), note 12: founded by Vértiz on 10 February 1772, closed 1810 to 1817, reopened 1817 as Colegio de la Unión del Sud, opened 1818. SEDICI thesis: 1772 founding, renamed 1783 Convictorio Carolino; Colegio de San Carlos o Carolino originated in 1783. buenosaireshistoria.org: Real Colegio de San Carlos (1783) under Vértiz."
+    },
+    {
+      "id": "argentina-universidad-de-cordoba-1621",
+      "from": "entries-a:argentina-universidad-de-cordoba-1621",
+      "verdict": "FIXED",
+      "what": "Named the instrument (papal brief) in issuer, reference and summary.",
+      "read": "UNC statistics book, history section: 1613 college, 1621 brief of Gregory XV, 1622 royal decree of Philip IV."
+    },
+    {
+      "id": "bahamas-act-for-establishing-schools-1795",
+      "from": "entries-b:bahamas-bahamian-school-establishment-and-teacher-qualification-act-1795",
+      "verdict": "FIXED",
+      "what": "id was 72 characters; name now follows the act's title.",
+      "read": "Sands, pp. 233 to 234: Act of 23 December 1795 for establishing schools and providing masters duly qualified; schools in all parishes; Anglican commissioners examining and certifying masters; no provision for enslaved children."
+    },
+    {
+      "id": "bahamas-education-act-1772",
+      "from": "entries-b:bahamas-bahamian-education-act-extending-schools-beyond-new-providence-1772",
+      "verdict": "FIXED",
+      "what": "id was 75 characters. Name is descriptive, so made it plain. Summary now includes the renewal the source describes.",
+      "read": "Sands, p. 106: renewal bill rejected by the Executive Council, amended and signed in 1772. p. 140: under the Education Act of 1772 schools were set up on Harbour Island and at Rock Sound."
+    },
+    {
+      "id": "bahamas-education-act-1799",
+      "from": "entries-b:bahamas-bahamian-education-act-on-anglican-school-control-1799",
+      "verdict": "FIXED",
+      "what": "id was 62 characters but descriptive; shortened. Single sentence in one secondary source; kept, flagged as thin.",
+      "read": "Sands, p. 235: \"the Education Act of 1799 which gave it full control of all public schools\". No other source."
+    },
+    {
+      "id": "bahamas-first-bahamian-education-act-1746",
+      "from": "entries-b:bahamas-first-bahamian-education-act-1746",
+      "verdict": "FIXED",
+      "what": "Added who the school was for, as the source says (\"for whites and free Negroes\").",
+      "read": "Sands, The Anglican Church and Bahamian Cultural Identity (Edinburgh thesis), pp. 102 to 104: first Education Act later in 1746; poll tax for a schoolhouse and schoolmaster; whites and free Negroes; 25 poor children free."
+    },
+    {
+      "id": "bahamas-second-bahamian-education-act-1763",
+      "from": "entries-b:bahamas-second-bahamian-education-act-1763",
+      "verdict": "FIXED",
+      "what": "yearEnd 1770 was computed, not given by the source; the source gives the 1768 expiry, a two-year extension and the 1772 replacement act.",
+      "read": "Sands, pp. 104 to 106: 1763 act suspended the 1746 poll tax; expired 1768, extended two years; renewed bill signed into law in 1772."
+    },
+    {
+      "id": "barbados-schoolkeeper-oath-and-licensing-requirement-1676",
+      "from": "entries-b:barbados-schoolkeeper-oath-and-licensing-requirement-1676",
+      "verdict": "FIXED",
+      "what": "Added the passing date and what later changed it, as Hall's note gives.",
+      "read": "Hall, Acts Passed in the Island of Barbados (1764): act passed 21 April 1676; clause III: no one to keep a school without the oaths of allegiance and supremacy or a governor's licence; note that nos. 69 and 71 altered it."
+    },
+    {
+      "id": "bolivia-universidad-de-san-francisco-xavier-1624",
+      "from": "entries-a:bolivia-real-y-pontificia-universidad-de-san-francisco-xavier-1624",
+      "verdict": "MERGED",
+      "what": "Duplicate of the seed; the seed text matches the source (founding patent of 27 March 1624 by the Jesuit provincial, under the 1621 bull and the 1622 royal decrees). Kept the seed text and id.",
+      "read": "USFX official history: bull of 8 August 1621, royal decrees of 2 February and 26 March 1622, official founding on 27 March 1624 by the patent of Juan de Frías Herrán."
+    },
+    {
+      "id": "bolivia-universidad-de-san-francisco-xavier-1624",
+      "from": "seed:bolivia-universidad-de-san-francisco-xavier-1624",
+      "verdict": "OK",
+      "what": "Merged with entries-a; seed text kept.",
+      "read": "USFX official history (see the entries-a record)."
+    },
+    {
+      "id": "brazil-alvara-de-28-de-junho-de-1759-1759",
+      "from": "entries-b:brazil-alvara-de-28-de-junho-de-1759-1759",
+      "verdict": "FIXED",
+      "what": "Empire-wide instrument: summary now says so.",
+      "read": "Arquivo Nacional, Glossário de História Luso-Brasileira: alvará abolishing Jesuit schools, creating the director-general of studies. Duarte thesis (UFMG), p. 104: applied in Portugal and all colonial territories; created aulas régias of Latin grammar, Greek and rhetoric."
+    },
+    {
+      "id": "brazil-alvara-de-4-de-junho-de-1771-1771",
+      "from": "entries-b:brazil-alvara-de-4-de-junho-de-1771-1771",
+      "verdict": "FIXED",
+      "what": "Empire-wide; endNote now gives the instrument and date.",
+      "read": "Duarte, p. 104 (alvará text: \"Escolas Menores destes Reinos e seus Dominios\"). História da educação em Minas Gerais, vol. 1: 4 June 1771; Real Mesa Censória extinguished by Carta de Lei of 23 June 1787."
+    },
+    {
+      "id": "brazil-carta-regia-de-13-de-abril-de-1798-1798",
+      "from": "entries-b:brazil-carta-regia-de-13-de-abril-de-1798-1798",
+      "verdict": "FIXED",
+      "what": "The letter is written in the queen's name (\"Eu a Rainha\") and signed by the prince regent; summary now states what it grants.",
+      "read": "Dias, Revista Educação em Questão 57(54), document 1: carta régia to the bishop of Pernambuco, Queluz, 13 April 1798."
+    },
+    {
+      "id": "brazil-carta-regia-de-15-de-janeiro-de-1699-1699",
+      "from": "entries-b:brazil-carta-regia-de-15-de-janeiro-de-1699-1699",
+      "verdict": "FIXED",
+      "what": "Summary claimed places for volunteers, which the transcription read does not show; it now says what the letter orders.",
+      "read": "Cardoso, Aulas públicas militares, RBHM 4 (2011), pp. 63 to 64: carta régia of 15 January 1699 to the governor of Rio de Janeiro, Artur de Sá e Menezes: an aula of fortification with three discípulos de partido; same letters to Bahia, Pernambuco, Maranhão, Angola and Goa."
+    },
+    {
+      "id": "brazil-carta-regia-de-19-de-agosto-de-1799-1799",
+      "from": "entries-b:brazil-carta-regia-de-19-de-agosto-de-1799-1799",
+      "verdict": "FIXED",
+      "what": "Summary now includes the review the letter orders.",
+      "read": "Dias, document 2: carta régia to the Count of Rezende, Queluz, 19 August 1799; copies to the governors of Bahia, Minas Gerais, São Paulo, Pernambuco, Pará, Maranhão, Goiás, Mato Grosso and other domains."
+    },
+    {
+      "id": "brazil-decreto-de-13-de-agosto-de-1738-1738",
+      "from": "entries-b:brazil-decreto-de-13-de-agosto-de-1738-1738",
+      "verdict": "FIXED",
+      "what": "Added the teacher and the carta régia that transmits the decree.",
+      "read": "Cardoso, pp. 64 to 65: carta régia of 19 August 1738 transcribing the decree of 13 August 1738; Alpoim as master; no officer to be proposed for artillery posts without attending and passing the class."
+    },
+    {
+      "id": "brazil-diretorio-dos-indios-1757",
+      "from": "entries-b:brazil-directorio-que-se-deve-observar-nas-povoacoes-dos-indios-do-para-e-maranhao-1757",
+      "verdict": "FIXED",
+      "what": "id was 87 characters. The \"ordem de 3 de maio de 1757\" in the reference is not in the source read; replaced with what the source gives.",
+      "read": "EDUFBA, O Diretório dos Índios na América Portuguesa, pp. 347 to 355: formed 1757 by Mendonça Furtado; alvará of 17 August 1758; revoked by carta régia of 12 May 1798; paragraphs 6 to 8 on Portuguese and two public schools per village."
+    },
+    {
+      "id": "brazil-lei-de-10-de-novembro-de-1772-1772",
+      "from": "entries-b:brazil-lei-de-10-de-novembro-de-1772-1772",
+      "verdict": "FIXED",
+      "what": "Empire-wide: summary now says so.",
+      "read": "Legislação Régia search results list \"Lei, 10 de Novembro de 1772 ... estabelecendo o Subsidio Literário\". História da educação em Minas Gerais, vol. 1, p. 79: the tax text for America and Africa (one real per arrátel of meat; ten réis per canada of aguardente). Duarte, p. 107."
+    },
+    {
+      "id": "brazil-lei-de-3-de-setembro-de-1759-1759",
+      "from": "entries-b:brazil-lei-de-3-de-setembro-de-1759-1759",
+      "verdict": "FIXED",
+      "what": "Scope: summary now states the effect on colleges, which the Bahia study names.",
+      "read": "Santos, Tempo: law of 3 September 1759 banished the order from the whole Portuguese empire. Santos, Revista Brasileira de História: the main colleges of Bahia, Rio de Janeiro and Olinda."
+    },
+    {
+      "id": "brazil-lei-de-6-de-novembro-de-1772-1772",
+      "from": "entries-b:brazil-lei-de-6-de-novembro-de-1772-1772",
+      "verdict": "FIXED",
+      "what": "Empire-wide: summary now says so and describes the map.",
+      "read": "Legislação Régia: \"Lei fundando novas Escolas de Estudos Menores ... na fórma do Mappa\". Duarte, pp. 106 to 111: concurso for teachers; map of comarcas, cities and towns."
+    },
+    {
+      "id": "brazil-real-academia-de-artilharia-fortificacao-e-desenho-1792",
+      "from": "entries-b:brazil-real-academia-de-artilharia-fortificacao-e-desenho-1792",
+      "verdict": "FIXED",
+      "what": "Added the date and the 1810 instrument.",
+      "read": "IME history: 1792, by order of Maria I, installed in the Casa do Trem. Anuário do Instituto de Geociências (UFRJ): created 17 December 1792; law of 4 December 1810 created the Academia Real Militar to succeed it."
+    },
+    {
+      "id": "chile-real-universidad-de-san-felipe-1738",
+      "from": "entries-a:chile-real-universidad-de-san-felipe-1738",
+      "verdict": "MERGED",
+      "what": "Duplicate of the seed. Kept the seed text; added the National Archive of Chile page.",
+      "read": "Memoria Chilena PDF MC0018634: royal decree of 28 July 1738 (San Ildefonso) licensing Santiago, king as patron, president as vice-patron; decree of 17 April 1839 extinguishing it. Memoria Chilena article 716 and National Archive page: 1839 decree created the University of Chile in its place."
+    },
+    {
+      "id": "chile-real-universidad-de-san-felipe-1738",
+      "from": "seed:chile-real-universidad-de-san-felipe-1738",
+      "verdict": "OK",
+      "what": "Merged with entries-a; seed text kept.",
+      "read": "Memoria Chilena PDF and article; National Archive of Chile (see the entries-a record)."
+    },
+    {
+      "id": "colombia-academia-javeriana-1623",
+      "from": "entries-a:colombia-academia-javeriana-1623",
+      "verdict": "FIXED",
+      "what": "Issuer was \"Royal Audience and Archbishop of Santafé\"; the source names only the Real Audiencia. Added the date of the authorization and the 1930 restoration.",
+      "read": "IDPC (Bogotá heritage institute) book: on 13 June 1623 the Real Audiencia authorized Baltasar Mas Burgues, rector of the Colegio Mayor de San Bartolomé, under the brief of 12 November 1621 and the royal decree of 2 February 1622. Javeriana statutes: founded 1623, suppressed 1767, restored 1930."
+    },
+    {
+      "id": "colombia-colegio-mayor-de-nuestra-senora-del-rosario-1651",
+      "from": "entries-a:colombia-colegio-mayor-de-nuestra-senora-del-rosario-1651",
+      "verdict": "FIXED",
+      "what": "Added the date of the royal decree, the founder and the opening year.",
+      "read": "Rosario historical archive: \"Cédula Real Licencia de Fundación del Colegio Mayor ... 1651\". Rosario history page: opened 18 December 1653. Dominican chronology: approved by royal decree of 31 December 1651, founded by Archbishop Cristóbal de Torres."
+    },
+    {
+      "id": "colombia-universidad-de-santo-tomas-de-aquino-1580",
+      "from": "entries-a:colombia-universidad-de-santo-tomas-de-aquino-1580",
+      "verdict": "FIXED",
+      "what": "endNote now gives the dates the sources give (5 November 1861, 1965).",
+      "read": "Dominican Province of Colombia, universities page and chronology: bull Romanus Pontifex of 13 June 1580; suppressed 5 November 1861; restored 7 March 1965. These are the order's own pages (institutional, not independent)."
+    },
+    {
+      "id": "costa-rica-bando-de-buen-gobierno-del-gobernador-flores-1783",
+      "from": "entries-a:costa-rica-bando-de-buen-gobierno-del-gobernador-flores-1783",
+      "verdict": "FIXED",
+      "what": "A bando is an ordinance, not a decree; the source gives the governor's surname only.",
+      "read": "Ciencia y tecnología en la construcción del futuro (book chapter on colonial education in Costa Rica, citing the Costa Rican national archive): March 1783 bando of Governor Flores, article 15. Only source; the book is hosted on an author's site. The archive record the research cited returned 403."
+    },
+    {
+      "id": "cuba-real-colegio-seminario-de-san-carlos-y-san-ambrosio-1772",
+      "from": "entries-a:cuba-real-colegio-seminario-de-san-carlos-y-san-ambrosio-1772",
+      "verdict": "FIXED",
+      "what": "The old summary said it \"transferred\" the college; the source says the royal order of 3 March 1772 granted the church and college, and the decree of 11 July 1772 approved statutes.",
+      "read": "Dialnet 1201488 (Anuario de Historia de la Iglesia): Real Orden of 3 March 1772 conferred the Jesuit church and college for the new conciliar seminary; real cédula of 11 July 1772 approved its statutes. Archdiocese chronology: 1773 erection, San Ambrosio merged, opened 3 October 1774."
+    },
+    {
+      "id": "cuba-universidad-de-san-jeronimo-de-la-habana-1721",
+      "from": "entries-a:cuba-real-y-pontificia-universidad-de-san-jeronimo-de-la-habana-1721",
+      "verdict": "FIXED",
+      "what": "id was 68 characters. The summary said the Council of the Indies ratified the brief; the source does not say so. Now gives the opening and statute dates the source gives.",
+      "read": "Spanish State Archives census (Archivo Central de la Universidad de La Habana): brief of Innocent XIII, 12 September 1721; opened January 1728 at San Juan de Letrán; Philip V approved statutes 26 July 1734; 1842 secularization; renamed University of Havana in 1900."
+    },
+    {
+      "id": "dominican-republic-in-apostolatus-culmine-1538",
+      "from": "entries-a:dominican-republic-in-apostolatus-culmine-1538",
+      "verdict": "FIXED",
+      "what": "Summary said it acted \"under the papal bull\", though the entry is the bull. Added the lost original and the register entry, and an endNote. \"Captaincy General\" in 1538 was anachronistic; used the Audiencia.",
+      "read": "UASD 2014 special issue: bull of 28 October 1538, register entry found in the Vatican inventory of Paul III bulls. Maticorena (sisbib.unmsm.edu.pe): royal decree of 26 May 1747 to the University of Santo Tomás; its claim to a bull was disputed."
+    },
+    {
+      "id": "dominican-republic-leyes-de-burgos-1512",
+      "from": "entries-a:dominican-republic-leyes-de-burgos-1512",
+      "verdict": "FIXED",
+      "what": "Summary now states the two education provisions as the ordinances word them. Relabeled the Valencia transcription: it is the 1513 copy for San Juan, whose ordinances repeat the Burgos text.",
+      "read": "Valencia transcription: ordinance on encomenderos with 50 or more Indians teaching one boy to read and write; sons of caciques aged 13 given to the Franciscans for four years. UNAM study: Laws of Burgos 1512, sons of caciques taught by Franciscans. PARES returned 502 today (the research check found it on 2026-12-03)."
+    },
+    {
+      "id": "dominican-republic-universidad-de-santiago-de-la-paz-1558",
+      "from": "entries-a:dominican-republic-universidad-de-santiago-de-la-paz-1558",
+      "verdict": "FIXED",
+      "what": "endNote now includes the 1747 ratification and the 1767 end that Maticorena gives. The decree text opens \"Don Felipe\"; issuer simplified to Philip II.",
+      "read": "Maticorena, Fundación de la Universidad de Santo Domingo (sisbib.unmsm.edu.pe): real cédula of 23 February 1558 from Valladolid applying Hernando Gorjón's endowment to the university; seminary from 1602; royal decree of 26 May 1747; extinguished 1767. UASD issue: Santiago de la Paz founded 1558."
+    },
+    {
+      "id": "ecuador-universidad-de-san-fulgencio-1586",
+      "from": "entries-a:ecuador-universidad-de-san-fulgencio-1586",
+      "verdict": "FIXED",
+      "what": "endNote now names the instrument and date that ended its degree privilege.",
+      "read": "Revista de la Facultad de Ciencias Médicas (UCE): bull of Sixtus V, 20 August 1586; statutes 1603; royal decree of 25 August 1786 forbade it to confer degrees."
+    },
+    {
+      "id": "ecuador-universidad-de-san-gregorio-magno-1620",
+      "from": "entries-a:ecuador-universidad-de-san-gregorio-magno-1620",
+      "verdict": "FIXED",
+      "what": "Added the date of the decree and the end instrument with its date.",
+      "read": "Sosa Freire, Americanía 13 (2021): royal decree of 5 September 1620 signed by Philip III is the oldest specific document; after the expulsion it was merged into the Universidad de Santo Tomás, forerunner of the Central University. CIN-UEES history: royal decree of 9 July 1769 declared it extinguished."
+    },
+    {
+      "id": "el-salvador-auto-acordado-escuelas-de-indios-1799",
+      "from": "entries-a:el-salvador-auto-acordado-relativo-al-establecimiento-de-escuelas-de-yndios-1799",
+      "verdict": "FIXED",
+      "what": "id was 80 characters. The order covered the whole Audiencia; the summary now says so, and the reference names both the auto and the provision that sent it to Sonsonate.",
+      "read": "Herrera, ECA 671: auto of the Audiencia of 19 February 1799, after the real acuerdo of 20 January; real provisión to the alcalde of Sonsonate (AGN El Salvador, Fondo colonial, exp. 39a); towns of 100 tributaries or more; schools apart from town halls."
+    },
+    {
+      "id": "guatemala-universidad-de-san-carlos-de-borromeo-1676",
+      "from": "entries-a:guatemala-universidad-de-san-carlos-de-borromeo-1676",
+      "verdict": "FIXED",
+      "what": "The old summary placed it \"at the College of Santo Tomás\"; the sources read do not say the decree did that.",
+      "read": "Diario de Centro América: founded 31 January 1676 by royal decree of Charles II, modeled on Salamanca. USAC anniversary PDF: decree arrived 26 October 1676; opened 7 January 1681."
+    },
+    {
+      "id": "haiti-lettres-patentes-religieuses-notre-dame-du-cap-1731",
+      "from": "entries-b:haiti-lettres-patentes-detablissement-des-religieuses-de-notre-dame-au-cap-1731",
+      "verdict": "FIXED",
+      "what": "id was 79 characters. Added the day (the 1740 letters patent cite \"nos Lettres-Patentes du 16 Novembre 1731\"); the registration date in the old reference was not on the pages read.",
+      "read": "Moreau de Saint-Méry, Loix et constitutions, vol. 3: letters patent permitting the nuns of Notre-Dame of Périgueux to settle six at Le Cap; letters patent of 11 June 1740 citing those of 16 November 1731."
+    },
+    {
+      "id": "honduras-catedra-de-gramatica-de-comayagua-1602",
+      "from": "entries-a:honduras-catedra-de-gramatica-de-comayagua-1602",
+      "verdict": "FIXED",
+      "what": "Summary now names the bishop and what became of the chair, as the source does.",
+      "read": "ECA, history of the Comayagua seminary: Bishop Gaspar de Andrada closed Corella's chair and opened a new one, erected by royal decree of Philip III of 29 September 1602; it later passed to the seminary."
+    },
+    {
+      "id": "jamaica-beckford-free-school-act-1744",
+      "from": "entries-b:jamaica-beckford-free-school-act-1744",
+      "verdict": "OK",
+      "read": "Acts of Assembly (1769), Act 138 of 1744: Peter Beckford's £1,000 bequest to the poor of St. Catherine vested in a free school in St. Jago de la Vega, governors incorporated."
+    },
+    {
+      "id": "jamaica-confirmation-of-educational-gifts-and-grants-1681",
+      "from": "entries-b:jamaica-confirmation-of-educational-gifts-and-grants-1681",
+      "verdict": "FIXED",
+      "what": "The old summary had a typo (\"an restriction\") and missed the twenty-year window.",
+      "read": "Acts of Assembly of Jamaica (1769), vol. 1, p. 16: Act 13 of 1681, gifts made during twenty years confirmed for ever; proviso against gifts for any minister or teacher not allowed by the Church of England."
+    },
+    {
+      "id": "jamaica-mannings-free-school-act-1738",
+      "from": "entries-b:jamaica-mannings-free-school-act-1738",
+      "verdict": "OK",
+      "read": "Acts of Assembly (1769), Act 118 of 1738: Thomas Manning's will, trustees incorporated as the Trustees of Manning's Free-School in Westmoreland."
+    },
+    {
+      "id": "jamaica-ruseas-free-school-act-1777",
+      "from": "entries-b:jamaica-ruseas-free-school-act-1777",
+      "verdict": "FIXED",
+      "what": "Replaced a third-party mirror (hellenicaworld.com) with the Cornell scan of the same book on archive.org; added endNote.",
+      "read": "Cundall, Historic Jamaica, pp. 343 to 344: Rusea's will of 23 July 1764; in 1777 an act (18 Geo. 3, chap. 18) settled the trust and established an undenominational school, maintained since in Lucea."
+    },
+    {
+      "id": "jamaica-st-andrew-free-school-act-1695",
+      "from": "entries-b:jamaica-st-andrew-free-school-act-1695",
+      "verdict": "FIXED",
+      "what": "The site (Half Way Tree) and beneficiaries (St. Andrew and Kingston) were not legible in the scan text read; summary now says what the abridgment confirms.",
+      "read": "Acts of Assembly (1769): 1695 list \"An Act for erecting and establishing a Free-School in the Parish of St. Andrew\", p. 53; abridgment of Act 36 (incorporated, common seal, appoint masters, rules, visit the school)."
+    },
+    {
+      "id": "jamaica-titchfield-free-school-act-1785",
+      "from": "entries-b:jamaica-titchfield-free-school-act-1785",
+      "verdict": "FIXED",
+      "what": "The act's title is not legible in the scan text of the 1789 acts (only sections V to VIII on the free school survive OCR; the research check matched \"Titchfield\" in an unrelated fee table). Cundall gives the title and chapter. The old summary said the school was for children of Portland \"and other parts of Jamaica\", which neither source shows.",
+      "read": "Acts of Assembly 1784 to 1788 (archive.org scan text): Act 19 of 1785, sections V to VIII on the trustees and the free school, children of the town preferred. Cundall, pp. 256 to 257: act 26 Geo. 3, c. 7, vesting the 350-acre common of Titchfield in trustees for a free school."
+    },
+    {
+      "id": "jamaica-vere-free-school-act-1740",
+      "from": "entries-b:jamaica-vere-free-school-act-1740",
+      "verdict": "OK",
+      "read": "Acts of Assembly (1769), Act 128 of 1740: donations to the poor of Vere applied to erecting and endowing a free school."
+    },
+    {
+      "id": "jamaica-wolmers-free-school-act-1736",
+      "from": "entries-b:jamaica-wolmers-free-school-act-1736",
+      "verdict": "FIXED",
+      "what": "Added that the institution still exists.",
+      "read": "Acts of Assembly (1769), Act 109 of 1736 on John Wolmer's will (dated 21 May 1729) and a free school in Kingston. Wolmer's Trust history: 1729 will, 1736 act, three schools in Kingston today."
+    },
+    {
+      "id": "mexico-ordenanzas-de-maestros-de-leer-y-escribir-1601",
+      "from": "entries-a:mexico-ordenanzas-de-maestros-del-noble-arte-de-leer-y-escribir-1601",
+      "verdict": "FIXED",
+      "what": "id was 68 characters. The council drafted the ordinances and the viceroy approved them; the summary claimed an examination and licensing rule that the article's text (its table is an image) does not show.",
+      "read": "Revista de Lenguas y Literatura Indoamericanas article: ordinances drafted October 1600, approved and published 5 January 1601; eleven clauses; the second limited the trade to Spaniards; the council asked the Count of Monterrey to confirm them."
+    },
+    {
+      "id": "mexico-pragmatica-sancion-1767",
+      "from": "entries-a:mexico-pragmatica-sancion-de-2-de-abril-de-1767-1767",
+      "verdict": "FIXED",
+      "what": "Empire-wide instrument: entered once, under Mexico, where the sources document its effect; summary now says it applied across the empire and names the colleges the source names.",
+      "read": "University of Guadalajara history: the 1767 expulsion closed the colleges of Santo Tomás and San Juan. UNAM IIH chapter: Pragmática Sanción of 2 April 1767."
+    },
+    {
+      "id": "mexico-real-academia-de-san-carlos-de-nueva-espana-1783",
+      "from": "entries-a:mexico-real-academia-de-san-carlos-de-nueva-espana-1783",
+      "verdict": "FIXED",
+      "what": "Added the 1781 school and the 1785 opening, and that it still exists. The source says only \"se formalizó en 1783\"; the instrument is not named.",
+      "read": "UNAM Academia de San Carlos history page: provisional school of engraving and drawing 1781, formalized 1783, opened 4 November 1785, joined the National University 1910."
+    },
+    {
+      "id": "mexico-real-cedula-de-1778-1778",
+      "from": "entries-a:mexico-real-cedula-de-1778-1778",
+      "verdict": "FIXED",
+      "what": "Summary now says what Tanck says. The source gives the year only, not the day.",
+      "read": "Tanck de Estrada, Escuelas y cajas de comunidad en Yucatán (Colmex): Mayorga's 1782 edict cited \"otra real cédula de 1778 sobre escuelas para indios\", which stipulated community funds for teachers' pay."
+    },
+    {
+      "id": "mexico-real-cedula-de-6-de-abril-de-1691-1691",
+      "from": "entries-a:mexico-real-cedula-de-6-de-abril-de-1691-1691",
+      "verdict": "FIXED",
+      "what": "The old summary said it was addressed to New Spain and Peru; the source does not say so. Summary now gives the three funding sources the source quotes.",
+      "read": "INAH monograph La unificación lingüística como meta: real cédula of 6 April 1691 ordering Castilian schools funded from community chests, priests or parents; bishops held the power to found them."
+    },
+    {
+      "id": "mexico-real-colegio-de-san-nicolas-obispo-1543",
+      "from": "entries-a:mexico-real-colegio-de-san-nicolas-obispo-1543",
+      "verdict": "FIXED",
+      "what": "Added the founder and the 1847 reopening; the institution continues.",
+      "read": "Universidad Michoacana history page and Senate document: Quiroga founded it in 1540; real cédula of 1 May 1543 accepting royal patronage; 21 October 1845 cession of patronage; reopened 17 January 1847."
+    },
+    {
+      "id": "mexico-real-universidad-de-guadalajara-1791",
+      "from": "entries-a:mexico-real-universidad-de-guadalajara-1791",
+      "verdict": "FIXED",
+      "what": "The decree assigns \"solamente el edificio del Colegio de Santo Tomás ... y los capitales de sus obras pías\"; summary now quotes that scope.",
+      "read": "University of Guadalajara history, period I: real cédula of 18 November 1791 (San Lorenzo del Escorial), received 26 March 1792, opened 3 November 1792."
+    },
+    {
+      "id": "mexico-real-universidad-de-mexico-1551",
+      "from": "entries-a:mexico-real-universidad-de-mexico-1551",
+      "verdict": "FIXED",
+      "what": "The old summary read \"naturales\" as \"Indigenous students\"; UNAM's historian notes no Indians enrolled at first. Kept the decree's own words. endNote now gives the source's date.",
+      "read": "Spanish State Archives census (AGN Mexico, Universidad): real cédula of 21 September 1551, \"naturales e hijos de españoles\"; opened 25 January 1553; suppressed 30 November 1865. UNAM bulletin 2024_052: Velasco executed the decree in 1553."
+    },
+    {
+      "id": "mexico-reales-ordenanzas-de-mineria-1783",
+      "from": "entries-a:mexico-reales-ordenanzas-de-mineria-de-1783-1783",
+      "verdict": "FIXED",
+      "what": "Scope: the ordinances govern the mining guild; the summary now states only the education provision and when the college opened.",
+      "read": "UNAM Faculty of Engineering history: 1783 ordinances of Charles III set the basis for the Real Seminario de Minería, founded 1 January 1792."
+    },
+    {
+      "id": "nicaragua-real-cedula-de-15-de-julio-de-1683-1683",
+      "from": "entries-a:nicaragua-real-cedula-de-15-de-julio-de-1683-1683",
+      "verdict": "FIXED",
+      "what": "Added the amount the sources give.",
+      "read": "Revista del Pensamiento Centroamericano chronology: Council of the Indies approved the college on 19 June 1683; Charles II's decree of 15 July 1683 authorized grammar and moral and endowed 200 pesos a year. UCR article: same decree."
+    },
+    {
+      "id": "panama-real-y-pontificia-universidad-de-san-javier-1749",
+      "from": "entries-a:panama-real-y-pontificia-universidad-de-san-javier-1749",
+      "verdict": "FIXED",
+      "what": "Added the decree reference and the 1750 recognition.",
+      "read": "Societas (Universidad de Panamá): real cédula de Aranjuez of 3 June 1749, recognized 24 January 1750, lasted until the 1767 expulsion."
+    },
+    {
+      "id": "paraguay-real-cedula-solo-el-castellano-1770",
+      "from": "entries-a:paraguay-real-cedula-que-ordena-que-en-los-reinos-de-indias-y-filipinas-se-hable-solo-el-castellano-1770",
+      "verdict": "FIXED",
+      "what": "id was 104 characters. Date conflict: the decree is of 16 April 1770 (INAH, Tanck); 10 May 1770 is the date of the Asunción copy. Scope: summary now states its education provision (teaching in Castilian), not only the language policy. Empire-wide instrument entered once, under Paraguay, where the archive holds the copy sent there.",
+      "read": "Archivo Nacional de Asunción record PY-ANA-SH-62n5-39-50 (dated 1770-05-10). INAH monograph: cédula of 16 April 1770 ratifies teaching Indians to read, write and learn doctrine in Castilian. Tanck: cédula of 16 April 1770 to make Castilian the only language."
+    },
+    {
+      "id": "paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "from": "entries-a:paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "verdict": "MERGED",
+      "what": "Duplicate of the seed. Kept the seed text; added the National Archive of Paraguay record.",
+      "read": "Portal Guaraní (Massare de Kostianovsky): Real Orden of 28 February 1780; opened 13 April 1783. Historia Constitucional: Francia closed it on 23 March 1823. Archivo Nacional record: 1766 decree ordering a seminary, closed 1823."
+    },
+    {
+      "id": "paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "from": "seed:paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "verdict": "OK",
+      "what": "Merged with entries-a; seed text kept.",
+      "read": "Portal Guaraní; Historia Constitucional; Archivo Nacional de Asunción record (see the entries-a record)."
+    },
+    {
+      "id": "peru-real-convictorio-de-san-carlos-1770",
+      "from": "entries-a:peru-real-convictorio-de-san-carlos-1770",
+      "verdict": "FIXED",
+      "what": "Summary now says what the act of 7 July 1770 did, as the thesis quotes it.",
+      "read": "UNMSM thesis (cybertesis): act of 7 July 1770 of the Junta Superior de Aplicación moved the students of the Colegio de San Martín to the former novitiate; annex 2 reproduces the act. Centro Cultural San Marcos: founded 1770, incorporated into San Marcos 1866."
+    },
+    {
+      "id": "peru-real-provision-del-principe-de-esquilache-1620",
+      "from": "entries-a:peru-real-provision-del-principe-de-esquilache-1620",
+      "verdict": "FIXED",
+      "what": "Added the instrument reference.",
+      "read": "Revista del AGN index: transcription of the 1620 real provisión of the Prince of Esquilache ordering colleges for sons of caciques in Lima and Cusco under the Jesuits. Cusco municipality: college of San Francisco de Borja founded 16 September 1621 under that provision."
+    },
+    {
+      "id": "peru-recopilacion-de-leyes-de-los-reynos-de-las-indias-1680",
+      "from": "entries-a:peru-recopilacion-de-leyes-de-los-reynos-de-las-indias-1680",
+      "verdict": "FIXED",
+      "what": "Empire-wide instrument: summary now says it applied across Spanish America. Entered once, under Peru (Congress of Peru edition).",
+      "read": "Congress of Peru, Leyes de Indias: sanctioned by Charles II in 1680; book I titles \"De las Universidades y Estudios generales\" and \"De los Colegios y Seminarios\"."
+    },
+    {
+      "id": "peru-universidad-de-san-antonio-abad-del-cusco-1692",
+      "from": "entries-a:peru-universidad-regia-y-pontificia-del-colegio-seminario-de-san-antonio-abad-del-cusco-1692",
+      "verdict": "FIXED",
+      "what": "id was 92 characters. The entry covers two instruments of 1692 (brief of 1 March, royal exequatur of 1 June); the summary now names both.",
+      "read": "UNSAAC history: brief of Innocent XII of 1 March 1692; royal decree (exequatur) of Charles II of 1 June 1692; degrees of bachelor, licentiate, master and doctor."
+    },
+    {
+      "id": "peru-universidad-de-san-cristobal-de-huamanga-1680",
+      "from": "entries-a:peru-universidad-de-san-cristobal-de-huamanga-1680",
+      "verdict": "FIXED",
+      "what": "Date conflict: Galdo gives 31 December 1680, the university statute 21 December 1680; the reference now gives the month only. Added the founder, the 1704 start and the reopening.",
+      "read": "Galdo Gutiérrez, Colegio de curacas: founded 3 July 1677, real cédula 31 December 1680, bull 20 December 1682, began 1704. UNSCH statute 2016: refrendada 21 December 1680, closed 1886, Law 12828 of 1957, resumed 3 July 1959."
+    },
+    {
+      "id": "peru-universidad-nacional-mayor-de-san-marcos-1551",
+      "from": "entries-a:peru-real-universidad-de-la-ciudad-de-los-reyes-1551",
+      "verdict": "MERGED",
+      "what": "Duplicate of the seed. Seed fixed (see its record); added the San Marcos documentary history.",
+      "read": "San Marcos Press, San Marcos. Testimonio histórico-documental: real provisión of Charles V and Queen Joanna, Valladolid, 12 May 1551; named San Marcos from 1574; papal confirmation 1571."
+    },
+    {
+      "id": "peru-universidad-nacional-mayor-de-san-marcos-1551",
+      "from": "seed:peru-universidad-nacional-mayor-de-san-marcos-1551",
+      "verdict": "FIXED",
+      "what": "The seed called the instrument a royal decree of Charles I and the university \"the main center of learning\"; the documentary history gives a royal provision of Charles V (Charles I) and Queen Joanna, Valladolid, 12 May 1551, and the name San Marcos from 1574. Merged with entries-a.",
+      "read": "UNMSM mining faculty page (12 May 1551, real provisión y real cédula of Charles I). UNMSM Press, Testimonio histórico-documental (real provisión of Charles V and Queen Joanna, Valladolid; San Marcos from 1574). UNMSM 475th anniversary site."
+    },
+    {
+      "id": "suriname-octrooi-west-indische-compagnie-voor-suriname-1682",
+      "from": "entries-b:suriname-octrooi-west-indische-compagnie-voor-suriname-1682",
+      "verdict": "OK",
+      "read": "Dentz (DBNL): octrooi of 23 September 1682 set rules on the cost of church services and schoolmasters. Grondwet.SR modern Dutch text, art. XXIX: governor and council may levy small taxes for councils, church and schools with Company approval."
+    },
+    {
+      "id": "suriname-school-segregation-rule-in-paramaribo-1772",
+      "from": "entries-b:suriname-school-segregation-rule-in-paramaribo-1772",
+      "verdict": "FIXED",
+      "what": "The source says the master \"had to promise\" separation and cites a Council of Policy insertion; \"free pupils of color\" was narrower than the source, which says the school also had Black pupils.",
+      "read": "Vrij, OSO 17, pp. 138 to 139 and n. 26: from 1772 one public schoolmaster, Van Claveren, taught white and non-white children and had to promise \"de vereyschte separatie\"; RvP 85, insertion 5 to the minutes of 10 February 1772."
+    },
+    {
+      "id": "uruguay-escuelas-de-primeras-letras-y-latinidad-1772",
+      "from": "entries-a:uruguay-escuelas-de-primeras-letras-y-latinidad-1772",
+      "verdict": "FIXED",
+      "what": "Territory was anachronistic: the Viceroyalty of the Río de la Plata dates from 1776. Added the opening date and the Cabildo act.",
+      "read": "Araújo, Historia de la escuela uruguaya: schools opened 11 July 1772, paid from temporalidades; Cabildo act of 18 August 1772 on the reorganized schools of grammar and Latin. Artigas antes de 1810: free public school founded by the Cabildo in 1772 under article 28 of the expulsion decree."
+    },
+    {
+      "id": "venezuela-real-universidad-de-caracas-1721",
+      "from": "entries-a:venezuela-real-universidad-de-caracas-1721",
+      "verdict": "MERGED",
+      "what": "Duplicate of the seed. Seed fixed (see its record); added the Salamanca Press study.",
+      "read": "Ediciones Universidad de Salamanca study: erected 1721 by royal decree of Philip V; republican statutes approved by Bolívar on 24 June 1827."
+    },
+    {
+      "id": "venezuela-real-universidad-de-caracas-1721",
+      "from": "seed:venezuela-real-universidad-de-caracas-1721",
+      "verdict": "FIXED",
+      "what": "Added the decree date and that the institution still exists. Merged with entries-a.",
+      "read": "López Bohórquez, Educere (SciELO Venezuela): established 22 December 1721 by real cédula of Philip V; pontifical 1722; opened 9 August 1725; named Central University of Venezuela from 1826. Salamanca Press study: statutes of 24 June 1827."
+    }
+  ]
+}
