@@ -556,7 +556,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["primary"],
-    summary: "Restricted freedom of teaching and placed primary instruction under a confessional framework.",
+    summary: "Ordered at least two primary schools in each parish, one for boys and one for girls, and gave public instruction a religious character, restricting freedom of teaching.",
     yearUrl: "https://biblioteca.usac.edu.gt/tesis/14/14_0460.pdf",
     yearExpect: ["derogó el Decreto del 16 de septiembre de 1852", "Ley Pavón"],
     statusUrl: "https://postgrados.cusam.edu.gt/wp-content/uploads/2023/12/Volumen-3.pdf",
