@@ -1,0 +1,105 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "belize-belize-college-of-arts-science-and-technology-1983",
+      "verdict": "UNDERSTATES",
+      "current": "Brought existing colleges together to provide technical and professional higher education in Belize.",
+      "proposedSummary": "Established BELCAST in law under a governing council to coordinate existing colleges in offering technical and professional higher education.",
+      "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/f9a078f7-45d0-44aa-bd3d-53a040085f32/content",
+      "evidenceQuote": "until its Act was passed on August 27th, 1983, and the BELCAST Council was appointed according to the terms of the Act",
+      "recordProblems": [
+        {
+          "field": "yearStart/instrument",
+          "current": "1979, program (government opening)",
+          "correct": "1983, law (BELCAST Act passed 27/08/1983)",
+          "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/f9a078f7-45d0-44aa-bd3d-53a040085f32/content",
+          "note": "Founding-instrument rule for institutions."
+        },
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1986 (UB catalog: BELCAST gave way to UCB)",
+          "correct": "1988 (BELCAST Act repealed when the UCB Act passed in May 1988)",
+          "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/f9a078f7-45d0-44aa-bd3d-53a040085f32/content",
+          "note": "decided to repeal the BELCAST Act (not effected until May 1988 when the Act establishing the University College of Belize was passed)"
+        }
+      ],
+      "note": "Old id belize-belize-college-of-arts-science-and-technology-1979. The row was the 1979 opening, which had no legal instrument; the founding instrument is the BELCAST Act of 27 August 1983, repealed in May 1988 by the University College of Belize Act. Row rewritten as the Act (1983-1988) and the summary rewritten for what the Act did."
+    },
+    {
+      "id": "belize-belize-education-sector-strategy-1999-2003-1999",
+      "verdict": "OK",
+      "current": "Set priorities for the primary, secondary and vocational education subsectors.",
+      "evidenceUrl": "https://www.caribank.org/sites/default/files/publication-resources/PCVR_EnhancementofTVET-Belize_Executive%20Summarywith%20ManagementResponse.pdf",
+      "evidenceQuote": "These studies informed the development of the Belize Education Sector Strategy 1999-2003.",
+      "note": "Weakest year evidence in the group: the only source gives the strategy title and says 1999 subsector studies informed it; no adoption date found. Kept at the titled start year; titled term ended 2003."
+    },
+    {
+      "id": "belize-enhancement-of-technical-and-vocational-2000",
+      "verdict": "OK",
+      "current": "Built and upgraded employment training centers and funded equipment, instructor training and curriculum development.",
+      "evidenceUrl": "https://www.caribank.org/sites/default/files/publication-resources/PCVR_EnhancementofTVET-Belize_Executive%20Summarywith%20ManagementResponse.pdf",
+      "evidenceQuote": "In October 2000, CDB’s Board of Directors (BOD) approved a loan to GOBZ",
+      "note": "Board approval October 2000; completion of implementation 30/06/2009."
+    },
+    {
+      "id": "belize-primary-education-development-project-1991",
+      "verdict": "OK",
+      "current": "Introduced new primary teacher training and certification measures, improved school resources and strengthened education planning.",
+      "evidenceUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P006101&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+      "evidenceQuote": "introducing a new system for the training of primary school teachers in order to improve the quality and relevance of teacher training and increase the number of teachers with professional certificati",
+      "note": "Approval 05/12/1991 and closing 30/06/1999 match."
+    },
+    {
+      "id": "belize-rural-education-and-agriculture-programme-1976",
+      "verdict": "OK",
+      "current": "Integrated practical agriculture into rural primary education through school gardens and teacher training.",
+      "evidenceUrl": "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
+      "evidenceQuote": "REAP began in the 1970’s and expanded to include as many as sixty primary schools; however, the effort faded in the 1980’s as external funding ended",
+      "note": "Ended without a dated closure; yearEnd left empty."
+    },
+    {
+      "id": "belize-technical-and-vocational-education-and-training-2026",
+      "verdict": "OK",
+      "current": "Provides for a National Training Authority, provider accreditation, trainer certification and a fund for vocational training.",
+      "evidenceUrl": "https://agm.gov.bz/uploads/laws/6aac65ffae076_Act_No._17_of_2026_Technical_and_Vocational_Education_and_Training_Act__2006.pdf",
+      "evidenceQuote": "This Act shall come into force on a date to be appointed by the Minister by Order",
+      "note": "Recovered from held by the round 7 model with status approved: assented 16 September 2026, commencement by order, none found. Status approved confirmed."
+    },
+    {
+      "id": "belize-training-for-employment-and-productivity-1985",
+      "verdict": "OK",
+      "current": "Supported vocational training in construction and auto mechanics and helped establish the Centre for Employment Training.",
+      "evidenceUrl": "https://decfinder.devme.ai/dec/project-assistance-completion-report-training-for-employment-and-productivity-tep-project-no-505-0020",
+      "evidenceQuote": "9/85-9/93",
+      "note": "USAID completion report gives September 1985 to September 1993. The host is a third-party index of the USAID DEC."
+    },
+    {
+      "id": "belize-university-college-of-belize-act-1988",
+      "verdict": "WRONG",
+      "current": "Established a national university college offering bachelor’s degrees in Belize before it was merged into the University of Belize.",
+      "proposedSummary": "Gave the University College of Belize, opened by the education ministry in 1986, its own statute until the 2000 University of Belize Act repealed it and merged the college into the new university.",
+      "evidenceUrl": "https://agm.gov.bz/uploads/laws/63976e069ecad_Cap_37_University_of_Belize_Act.pdf",
+      "evidenceQuote": "On the 21st day of June, 2000, the University College of Belize Act, is hereby repealed",
+      "recordProblems": [
+        {
+          "field": "yearStart/nameLocal/instrument",
+          "current": "1986, University College of Belize, program (government establishment)",
+          "correct": "1988, University College of Belize Act, law",
+          "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/f9a078f7-45d0-44aa-bd3d-53a040085f32/content",
+          "note": "not effected until May 1988 when the Act establishing the University College of Belize was passed in the National Assembly"
+        },
+        {
+          "field": "statusUrl",
+          "current": "UB academic catalog (2000 opening of UB)",
+          "correct": "University of Belize Act s.34 (repeal on 21/06/2000)",
+          "evidenceUrl": "https://agm.gov.bz/uploads/laws/63976e069ecad_Cap_37_University_of_Belize_Act.pdf",
+          "note": "Repeal clause is the status source."
+        }
+      ],
+      "note": "Old id belize-university-college-of-belize-1986. The 1986 opening was a ministry act with no statute; the founding instrument is the University College of Belize Act of May 1988, repealed by section 34 of the University of Belize Act on 21 June 2000. The old summary claimed bachelor degrees, which no source in the row shows. Row rewritten as the Act (1988-2000)."
+    }
+  ]
+}
