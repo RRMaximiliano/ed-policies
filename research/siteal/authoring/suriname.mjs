@@ -1,6 +1,8 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const sourceLabels = {
+  "www.uvs.edu": "Anton de Kom Universiteit van Suriname",
+  "suriname.nu": "Geneeskundige School retrospective (Suriname Anda archive)",
   "dna.sr": "De Nationale Assemblee van Suriname",
   "gov.sr": "Government of Suriname",
   "iadb.org": "Inter-American Development Bank",
@@ -258,6 +260,40 @@ const G = [
     yearExpect: ["SU-L1072", "Approval Date June 26, 2024"],
     statusUrl: "https://www.iadb.org/en/project/SU-L1072",
     statusExpect: ["SU-L1072 Approval Date June 26, 2024 Project Status Implementation"],
+  },
+
+  // National policies and founding instruments through 1969.
+  {
+    name: "Paramaribo Medical School",
+    nameLocal: "Inrichting met 5 jarige cursus tot opleiding van jongelieden tot districtsgeneesheer",
+    instrument: { type: "program" },
+    yearStart: 1882,
+    yearEnd: 1891,
+    active: false,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Offered free medical training to students who committed to six years of district service after graduation.",
+    yearUrl: "https://suriname.nu/surinamezoeken/wp-content/uploads/securepdfs/2020/09/terugblik-geneeskundige-school-1943-1954.pdf",
+    yearExpect: ["Geneeskundige School", "1882"],
+    statusUrl: "https://suriname.nu/surinamezoeken/wp-content/uploads/securepdfs/2020/09/terugblik-geneeskundige-school-1943-1954.pdf",
+    statusExpect: ["werd de school gesloten", "1891-1899"],
+    note: "The school’s retrospective quotes the official name and documents opening in 1882 and the initial closure in 1891.",
+  },
+  {
+    name: "Reopening of the Paramaribo Medical School",
+    nameLocal: "Resolutie No. 2616 van 1899",
+    instrument: { type: "decree", reference: "Resolutie No. 2616 van 14 april 1899" },
+    yearStart: 1899,
+    yearEnd: 1969,
+    active: false,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Reopened medical training in Paramaribo for practitioners in medicine, surgery and obstetrics and for pharmacists.",
+    yearUrl: "https://suriname.nu/surinamezoeken/wp-content/uploads/securepdfs/2020/09/terugblik-geneeskundige-school-1943-1954.pdf",
+    yearExpect: ["Op 14 april 1899", "resolutie No 2616", "om de opleiding te heropenen"],
+    statusUrl: "https://www.uvs.edu/wp-content/uploads/2026/09/Public-Administration-2026-2027_compressed.pdf",
+    statusExpect: ["Geneeskundige School van Paramaribo werd op 26 september 1969 omgezet in de Medische Faculteit"],
+    note: "The university dates conversion to its medical faculty in 1969. Students already enrolled could finish under the old school, and the last graduated in 1972.",
   },
 ];
 
