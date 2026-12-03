@@ -78,6 +78,24 @@
     },
     "error": "fetch failed"
   },
+  "https://aprende.gob.mx/red-Edusat/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1995": false,
+      "RED EDUSAT": false,
+      "se transmite vía satélite": false
+    }
+  },
+  "https://aprende.gob.mx/renovacion-teleplanteles/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "reactivar la señal de la Red Edusat": false
+    }
+  },
   "https://aprende.gob.mx/wp-content/uploads/2021/08/Rendicion-de-cuentas_Evaluacion-Aulas-Aprende_U077_enero_2021.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -227,6 +245,22 @@
       "MUSE3 was approved on December 16, 2013, and closed on schedule on September 30, 2015": true,
       "Third Upper Secondary Education DPL ( P147244 )": true,
       "MUSE3 was approved on December 16, 2013": true
+    }
+  },
+  "https://dof.gob.mx/abrirPDF.php?anio=1946&archivo=08061946-MAT.pdf&repo=repositorio%2F": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley del Ahorro Escolar de fecha 30 de diciembre de 1944": false
+    }
+  },
+  "https://dof.gob.mx/abrirPDF.php?anio=1946&archivo=08061946-MAT.pdf&repo=repositorio%2F#page=5": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley del Ahorro Escolar de fecha 30 de diciembre de 1944": false
     }
   },
   "https://dof.gob.mx/index_111.php?day=23&month=01&year=1942": {
@@ -908,12 +942,29 @@
       "Se crea la Universidad Pedagógica Nacional como institución pública": false
     }
   },
+  "https://patronato.uabc.mx/documentos/auditoria-informes/revisiones-federales/2006%20Informe%202006%20ASF.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa Nacional de Educación 2001-2006 (PRONAE) se aprobó por el Ejecutivo Federal el 20 de diciembre de 2002": true
+    }
+  },
   "https://plancolima.col.gob.mx/2022/pbrsedx/Evaluacion/Evaluacion2019/EPEEI_Final.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-11-30",
     "checks": {
       "U031": true
+    }
+  },
+  "https://ru.historicas.unam.mx/bitstream/handle/20.500.12525/433/39_2014_educacion_economica_sosenski_rih.pdf?isAllowed=y&sequence=2": {
+    "status": 200,
+    "contentType": "application/pdf;charset=ISO-8859-1",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1944": true,
+      "Ley del Ahorro Escolar": true
     }
   },
   "https://sappi.ipn.mx/cgpi/archivos_anexo/20071188_5233.pdf": {
@@ -1180,6 +1231,15 @@
       "Programa Beca Universal de Educación Básica Rita Cetina para el ejercicio fiscal 2026": true
     }
   },
+  "https://sidof.segob.gob.mx/notas/docFuente/5799784": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "(Programa Escuelas al CIEN)": true,
+      "incluyendo la nueva monetización 2026": true
+    }
+  },
   "https://sidof.segob.gob.mx/notas/docFuente/5800549": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1215,6 +1275,16 @@
     "checks": {
       "en 2022 la dependencia lo desapareció": true,
       "Programa Nacional de Convivencia Escolar": true
+    }
+  },
+  "https://sil.gobernacion.gob.mx/Archivos/Documentos/2025/09/asun_4932693_20250924_1758733123.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Red Edusat": true,
+      "Renovación Tecnológica de Teleplanteles": true,
+      "La Red Satelital de Televisión Educativa (Red Edusat) transmite los canales operados por": true
     }
   },
   "https://sil.gobernacion.gob.mx/Archivos/Preguntas/1/2016/Respuestas_parlamentarias2016.pdf": {
@@ -1298,6 +1368,14 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "PARE 1991-1996": true
+    }
+  },
+  "https://www.asf.gob.mx/Trans/Informes/IR2008i/Tomos/T5V2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "En 2006 se aplicó por primera vez la Evaluación Nacional de Logro Académico en Centros Escolares (ENLACE)": true
     }
   },
   "https://www.asf.gob.mx/Trans/Informes/IR2012i/Documentos/Auditorias/2012_0290_a.pdf": {
@@ -1777,7 +1855,8 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "31/12/1956 INSTITUTO POLITÉCNICO NACIONAL, LEY ORGÁNICA DEL (16/12/1974)": true
+      "31/12/1956 INSTITUTO POLITÉCNICO NACIONAL, LEY ORGÁNICA DEL (16/12/1974)": true,
+      "AHORRO ESCOLAR, LEY QUE ESTABLECE NORMAS A QUE SE SUJETARÁ EL 07/09/1945 EDUCACIÓN, LEY GENERAL DE (13/07/1993)": true
     }
   },
   "https://www.dof.gob.mx/nota_detalle.php?codigo=5326568&fecha=13/12/2013": {
@@ -1997,6 +2076,17 @@
       "2013": false
     }
   },
+  "https://www.ilce.edu.mx/docs/editorial/libros/MemoriaHistoricaILCE_1956-2009.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Red Edusat": true,
+      "fue inaugurada formalmente el 13 de diciembre de 1995": true,
+      "El ILCE puso en marcha el 5 de septiembre de 1994 su primer canal": true,
+      "a través de Edusat los primeros programas": true
+    }
+  },
   "https://www.pef.hacienda.gob.mx/work/models/P3f26115/PEF2026/y6k1r4r1/docs/33/r33_ep.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2081,6 +2171,15 @@
     "checks": {
       "Programa Nacional de Educación 2001-2006": true,
       "septiembre de 2001": true
+    }
+  },
+  "https://www.planeacion.sep.gob.mx/doc/informes/labores/2012_2018/3er_informe_de_labores.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "nuevo instrumento que sustituye a las pruebas ENLACE y EXCALE": true,
+      "A partir de 2015 se puso en marcha el Plan Nacional para la Evaluación de los Aprendizajes (PLANEA)": true
     }
   },
   "https://www.scielo.org.mx/scielo.php?pid=S1665-899X2018000300237&script=sci_arttext": {

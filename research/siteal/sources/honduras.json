@@ -1,4 +1,24 @@
 {
+  "https://api.iaip.gob.hn/api/public/serve_archivo/?idarchivo=MjA2ODQ0Nw%3D%3D": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PLAN ESTRATÉGICO INSTITUCIONAL": false,
+      "2023-2026": false
+    },
+    "error": "curl: (6) Could not resolve host: api.iaip.gob.hn"
+  },
+  "https://api.iaip.gob.hn/ver_archivo/MjI1ODIwMg%3D%3D": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "creada mediante Decreto Legislativo No.313-98": false,
+      "para el funcionamiento de la": false
+    },
+    "error": "curl: (6) Could not resolve host: api.iaip.gob.hn"
+  },
   "https://api.iaip.gob.hn/ver_archivo/MjM3NjI4MQ%3D%3D": {
     "status": 0,
     "contentType": null,
@@ -99,6 +119,26 @@
       "2837-278-2014": true,
       "21 de febrero de 2014": true,
       "Plan de Desarrollo Estratégico del Sistema de Educación Superior": true
+    }
+  },
+  "https://documents.worldbank.org/curated/en/451931468136188771/pdf/35005.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Countries FTI endorsed": true,
+      "Honduras (2002)": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/521791513885116772/pdf/P157204-12-21-2017-1513885111199.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Evaluación Global del Plan EFA 2003-2015 en Honduras": true,
+      "La evaluación final de resultados del Plan EFA (EFA, 2003-2015)": true,
+      "Durante noviembre de 2002, Honduras fue seleccionado": true,
+      "Todos con Educación. Honduras 2003-2015. Propuesta para la Iniciativa Vía Rápida de Educación para Todos, septiembre de 2002.": true
     }
   },
   "https://documents1.worldbank.org/curated/en/564561468185649490/pdf/103606-WP-SPANSIH-PUBLIC-Honduras-inter-agency-report-01102015-for-printing20151008-130731.pdf": {
@@ -223,9 +263,8 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "Ley para el Desarrollo de la EANF y sus Reformas": false,
-      "Decreto Legislativo No. 313-98": false,
-      "Septiembre de 2026": false
+      "313-98": false,
+      "Vigente": false
     }
   },
   "https://portalunico.iaip.gob.hn/ver_archivo/MjEzODI3Mg%3D%3D": {
@@ -239,6 +278,24 @@
       "Escuela para Padres, Madres de Familia": false,
       "2113-SE-2014": false,
       "Organizar el Equipo Promotor de EPMFTE": false
+    }
+  },
+  "https://portalunico.iaip.gob.hn/ver_archivo/MjI1ODIwMg%3D%3D": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "creada mediante Decreto Legislativo No.313-98": false,
+      "para el funcionamiento de la": false
+    }
+  },
+  "https://portalunico.iaip.gob.hn/ver_archivo/MjM4MjI5Nw%3D%3D": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": false,
+      "PLAN ESTRATEGICO INSTITUCIONAL (PEI)": false
     }
   },
   "https://portalunico.iaip.gob.hn/ver_archivo/MjQwMTUwMA%3D%3D": {
@@ -269,6 +326,15 @@
       "Formato Plan de Trabajo": true,
       "Formato Informe": true
     }
+  },
+  "https://se.gob.hn/media/files/articles/NP.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "intervenciones del PEI 2023-2026": false
+    },
+    "error": "curl: (28) Failed to connect to se.gob.hn port 443 after 20001 ms: Timeout was reached"
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P007346&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
     "status": 200,
@@ -651,6 +717,15 @@
       "1881-12-31": true
     }
   },
+  "https://www.coneanfo.hn/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": true,
+      "Comisión Nacional para el Desarrollo de la Educación Alternativa No Formal": true
+    }
+  },
   "https://www.congresonacional.hn/en-US/noticias/6a7dfc8f5e1df684a42baf60": {
     "status": 0,
     "contentType": null,
@@ -680,6 +755,18 @@
       "entre el 2018 y el 2021": true
     }
   },
+  "https://www.iadb.org/document.cfm?id=EZSHARE-1288731738-3637": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa de Educación Media y Laboral": true,
+      "HO0202": true,
+      "Fecha aprobación Directorio: 9 de junio de 2004": true,
+      "Fecha actual desembolso final: 21 de diciembre de 2011": true,
+      "postergando el cierre del proyecto y sus actividades a finales de 2011.": true
+    }
+  },
   "https://www.iadb.org/es/proyecto/HO0141": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -688,6 +775,25 @@
       "HO0141": false,
       "Diciembre 6, 2000": false
     }
+  },
+  "https://www.se.gob.hn/cooperantes/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PLAN EDUCACIÓN PARA TODOS": false,
+      "Gobierno de Honduras elaboró un plan para fortalecer el Sistema de Educación Básica y Pre-básica hasta el año 2015": false
+    },
+    "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20003 ms: Timeout was reached"
+  },
+  "https://www.se.gob.hn/media/files/articles/Informe_nacional_del_2015_1_9_Grado.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "EFA-FTI 2003-2015": false
+    },
+    "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20002 ms: Timeout was reached"
   },
   "https://www.se.gob.hn/media/files/leyes/RE_10.pdf": {
     "status": 0,
@@ -700,6 +806,15 @@
       "Programa de Matricula Gratis": false
     },
     "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20005 ms: Timeout was reached"
+  },
+  "https://www.se.gob.hn/modalidades-perfil_sdgepcdt/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "tal como lo mandata el Decreto Ejecutivo Número PCM-054-2019": false
+    },
+    "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20002 ms: Timeout was reached"
   },
   "https://www.sefin.gob.hn/wp-content/uploads/2026/01/ESTRATEGIA-PARA-LA-REDUCCION-DE-LA-POBREZA.pdf": {
     "status": 200,

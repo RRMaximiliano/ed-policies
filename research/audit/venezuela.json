@@ -33,8 +33,8 @@
       "name": "Real Universidad de Caracas",
       "year": 1721,
       "kind": "decree",
-      "verdict": "held",
-      "reason": "The founding date and the 1827 replacement are documented. The catalog validator requires yearStart of 1800 or later, so the verified 1721 charter cannot enter this round’s import.",
+      "verdict": "out-of-scope",
+      "reason": "before 1800: colonial file (src/data/colonial.json)",
       "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext"
     },
     {
@@ -49,7 +49,7 @@
       "year": 1843,
       "kind": "law",
       "verdict": "held",
-      "reason": "The historical literature records the first national code and later revisions under Guzmán Blanco. The code’s formal successor and the year it took effect remain unverified.",
+      "reason": "CIDEP dates the 1843 code. A medical-history article groups it with reforms it says Guzmán Blanco overturned in 1870, while the 1883 decree still names the code in repealing its university laws. The 1897 code followed those changes. The sources differ on the boundary for the complete 1843 instrument.",
       "url": "https://www.servicio.bc.uc.edu.ve/faces/revista/a16n28/28-4.pdf"
     },
     {
@@ -148,7 +148,7 @@
       "year": 1973,
       "kind": "loan",
       "verdict": "held",
-      "reason": "The IDB records two operations approved on the same day and marks them closed. The project pages give reporting and signature dates but no closure year.",
+      "reason": "IDB operations data for VE0006 and VE0007 confirm the two simultaneous university approvals and Closed status. No dated closeout or final disbursement was located in the project records and indexed annual reporting.",
       "url": "https://www.iadb.org/en/project/VE0006"
     },
     {
@@ -184,7 +184,7 @@
       "year": 1979,
       "kind": "decree",
       "verdict": "held",
-      "reason": "A legal history dates the decree and describes Decree 1795 of 2002 as extending the regime. Subsequent statutes recognize intercultural bilingual education. The status of the original decree is unverified."
+      "reason": "The 2002 Decree 1795 and histories of intercultural bilingual education trace the expansion from the 1979 regime. They leave the original Decree 283's repeal or surviving operation unclear."
     },
     {
       "name": "Ley Orgánica de Educación",
@@ -198,7 +198,7 @@
       "year": 1980,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The UPEL history dates the decree and traces implementation in the 1980s. It does not identify when the experimental decree itself ceased to apply.",
+      "reason": "The UPEL account and teaching histories trace Decree 646 from the experimental rollout through the 1986 national regulation. The texts give successive education frameworks without identifying when the experimental decree itself ended.",
       "url": "https://revistas.investigacion-upelipb.com/index.php/educare/article/download/288/274/295"
     },
     {
@@ -213,7 +213,7 @@
       "year": 1986,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The ILO records the original decree. Later consolidated regulations and judgments concern the amended regulation. A checked repeal or source tying the specific 1986 rules to present use remains missing.",
+      "reason": "Education studies and the 1999 gazette references identify Decree 313 as a partial reform of the general regulation. Searches for the regulation under the 2009 education law found citations to amended texts but no current operative source identifying the surviving rules of the 1986 instrument.",
       "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=3161"
     },
     {
@@ -242,7 +242,8 @@
       "year": 1999,
       "kind": "program",
       "verdict": "held",
-      "reason": "Judicial records establish the 1999 resolution. Ministry reports and school announcements refer to individual Bolivarian Schools. A current source applying the national full-day program or a closure document remains unverified."
+      "reason": "Resolution DM/029/2022 changed the school day and moved some schools with full-day schedules to shifts. Article 6 conditions that change on local needs. The gazette and subsequent school records leave the nationwide program's closure or continuing implementation unresolved.",
+      "url": "https://pandectasdigital.blogspot.com/2022/11/resolucion-mediante-la-cual-se.html"
     },
     {
       "name": "Constitución de la República Bolivariana de Venezuela",
@@ -264,14 +265,14 @@
       "year": 2000,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The 2009 Organic Education Law preserves compatible earlier regulations. The decree text and subsequent case references do not establish which provisions of Decree 1.011 are still applied in recent operative rules."
+      "reason": "The 2000 gazette is reproduced by Justia and IAJURISS. A 2026 report quotes a teachers' organization asking public authorities to respect the regulation. Searches for a recent official ruling or consolidated government text applying Decree 1.011 remain inconclusive."
     },
     {
       "name": "Education for All National Plan (2003)",
       "year": 2003,
       "kind": "plan",
       "verdict": "held",
-      "reason": "The national plan proposes targets for 2015, which the worldwide Education for All monitoring report also uses. The Venezuelan plan does not state the term in its title, and the global report does not close or replace the national instrument."
+      "reason": "The SITEAL copy and UNESCO monitoring material identify Education for All targets and activity. Neither dates Venezuelan closure or names an instrument that replaced the national plan."
     },
     {
       "name": "Misiones Robinson, Ribas y Sucre",
@@ -296,10 +297,10 @@
     },
     {
       "name": "Simoncito Project (early childhood education)",
-      "year": 2004,
+      "year": 2002,
       "kind": "program",
-      "verdict": "held",
-      "reason": "The government’s 2002 broadcasts and the 2003 inter-American account describe the project before the 2004 guide. Recent ministry articles document Simoncito centers, while the first national authorization or a defensible first year for the project itself is still unverified."
+      "verdict": "added",
+      "id": "venezuela-proyecto-simoncito-2002"
     },
     {
       "name": "Ley de Servicio Comunitario del Estudiante de Educación Superior",
@@ -348,7 +349,7 @@
       "year": 2011,
       "kind": "program",
       "verdict": "held",
-      "reason": "The ministry dates first distribution to 2011. Online copies document the series. Current distribution under this program or an official closeout remains unverified.",
+      "reason": "The ministry's account dates the original textbook distribution to 2011. Searches for 2025 and 2026 distributions surfaced surviving copies, library use and schoolbook coverage without an identified current national print or distribution round or a closeout.",
       "url": "https://www.mppe.gob.ve/plan-agosto/"
     },
     {
@@ -367,10 +368,10 @@
     },
     {
       "name": "Simón Rodríguez Micromission (teacher training)",
-      "year": 2016,
+      "year": 2014,
       "kind": "program",
-      "verdict": "held",
-      "reason": "The 2015 ministry account predates the 2016 gazette, which establishes specific training degrees within the existing Micromission. Neither dates the initial approval. Later teachers’ university documents still do not establish when the Micromission transferred or closed."
+      "verdict": "added",
+      "id": "venezuela-micromision-simon-rodriguez-2014"
     },
     {
       "name": "Universidad Nacional Experimental del Magisterio Samuel Robinson",
@@ -405,7 +406,8 @@
       "year": 2021,
       "kind": "program",
       "verdict": "held",
-      "reason": "Round 8 second read: the 2021 education zone page reports that year's edition, not the start. A 2019 report places a vacation plan within the national plan \"Agosto de Puertas Abiertas\" under the Education Minister and calls it the tenth consecutive year. No source dates the first national edition."
+      "reason": "The ministry confirms operation under the exact title in Cojedes in 2026. The earlier Trujillo and Nueva Esparta reports point to different editions and labels. The founding or first nationwide edition remains unverified.",
+      "url": "https://www.mppe.gob.ve/noticias/2026/08/05/inici%C3%B3-el-plan-agosto-de-escuelas-abiertas-en-nueve-municipios-de-cojedes/"
     },
     {
       "name": "Plan Victoria Bicentenaria",
@@ -426,14 +428,14 @@
       "year": 2023,
       "kind": "law",
       "verdict": "held",
-      "reason": "The 2023 gazette text is available, and a later civil society inventory lists the published law. Recent student organization announcements do not cite an operative provision, and a current consolidated law or an official implementation citation remains unverified."
+      "reason": "The current-looking digest reproduces the 2023 gazette, and the ministry's student congress and organizational reporting document participation. A current official consolidated version or dated use of a specific provision remains unverified."
     },
     {
       "name": "Technical and Vocational Education Expansion Plan",
       "year": 2023,
       "kind": "plan",
       "verdict": "held",
-      "reason": "The ministry confirms a 2023 launch. The recent technical school articles and the UNESCO-UNEVOC profile do not identify ongoing activity or formal replacement under the exact expansion plan."
+      "reason": "AVEC's early 2024 bulletin traces new technical plants to the 2023 expansion plan. More recent technical-school and UNESCO-UNEVOC material describes the sector broadly. It does not date ongoing delivery or closure under the precise plan."
     },
     {
       "name": "Edúcate en Venezuela",
@@ -447,7 +449,7 @@
       "year": 2024,
       "kind": "plan",
       "verdict": "held",
-      "reason": "UNICEF reports national delivery in 2024. A launch or adoption date and a current continuation or closeout under the same plan remain unverified.",
+      "reason": "UNICEF's national account describes implementation in 2024, and the teacher guide describes the recovery activities. Searches for the adoption and successor dates yielded no dated national authorization, current activity or closeout.",
       "url": "https://www.unicef.org/venezuela/media/8891/file/INFORME_UNICEF_VENEZUELA_2023_2024_web.pdf.pdf"
     },
     {
@@ -455,15 +457,15 @@
       "year": 2024,
       "kind": "plan",
       "verdict": "held",
-      "reason": "The ministry documents rollout as part of Victoria Bicentenaria. A later source applying this named national plan or dating its closure remains unverified.",
+      "reason": "The 2024 MPPE rollout identifies the named prevention plan. Searches of subsequent school safety reporting returned local prevention work and school security activity without the same plan title or a formal closeout.",
       "url": "https://www.mppe.gob.ve/noticias/2024/05/25/mppe-impulsa-el-plan-nacional-preventivo-estudiantil-mi-escuela-segura/"
     },
     {
       "name": "Reestructuración del Ministerio del Poder Popular para la Educación (Resolución DM 0025)",
       "year": 2024,
       "kind": "decree",
-      "verdict": "held",
-      "reason": "The gazette orders changes to classroom staffing. The evidence located does not establish the resolution’s current application or the date of its conclusion.",
+      "verdict": "out-of-scope",
+      "reason": "Operating rule for ministry reorganization and temporary staffing assignments. Articles 2 to 4 reassign teaching, provide for bringing back willing retirees and end staff secondments.",
       "url": "https://iusdata.com/wp-content/uploads/2024/10/GO-42.979.pdf"
     },
     {
@@ -476,19 +478,17 @@
     },
     {
       "name": "Plan Nacional de Formación Docente",
-      "year": 2025,
+      "year": 2024,
       "kind": "plan",
-      "verdict": "held",
-      "reason": "The ministry documents the second phase in January 2025 and activity in the 2025-2026 school year. A source dating the plan’s first phase remains missing.",
-      "url": "https://www.mppe.gob.ve/noticias/2025/01/30/inici%C3%B3-segunda-fase-del-plan-nacional-de-formaci%C3%B3n-docente/"
+      "verdict": "added",
+      "id": "venezuela-plan-nacional-de-formacion-docente-2024"
     },
     {
       "name": "Plan Nacional de Lectura y Escritura",
       "year": 2025,
       "kind": "plan",
-      "verdict": "held",
-      "reason": "The Culture Ministry announced a planned launch for October 2025. Later reading activities refer to several differently named initiatives and do not establish implementation under this precise plan.",
-      "url": "https://www.mincultura.gob.ve/noticias/nuevo-plan-nacional-de-lectura-estara-en-marcha-a-partir-del-1-de-octubre/"
+      "verdict": "added",
+      "id": "venezuela-nuevo-plan-nacional-de-lectura-y-escritura-2025"
     },
     {
       "name": "Universidad Nacional de las Comunas",

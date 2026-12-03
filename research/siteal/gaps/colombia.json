@@ -1,5 +1,41 @@
 [
   {
+    "id": "colombia-decreto-organico-de-la-instruccion-publica-1870",
+    "entryType": "listed",
+    "name": "Organic Decree on Public Primary Instruction",
+    "nameLocal": "Decreto Orgánico de la Instrucción Pública Primaria",
+    "country": "colombia",
+    "instrument": {
+      "type": "decree",
+      "reference": "Decreto de 1 de noviembre de 1870"
+    },
+    "yearStart": 1870,
+    "yearEnd": 1886,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "governance",
+      "access",
+      "teacher-reform"
+    ],
+    "affectedPopulations": [
+      "primary",
+      "teachers"
+    ],
+    "summaryShort": "Organized public primary instruction, provided for free and compulsory schooling and established normal schools to train teachers.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://repositorio.unal.edu.co/bitstreams/01d2446e-69e5-492d-9404-3c597034403e/download",
+        "label": "Universidad Nacional de Colombia, institutional repository",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://repositorio.unal.edu.co/bitstreams/01d2446e-69e5-492d-9404-3c597034403e/download",
+    "_statusUrl": "https://repositorio.unal.edu.co/bitstreams/01d2446e-69e5-492d-9404-3c597034403e/download",
+    "_note": "Jaramillo Jaramillo identifies Decreto 595 of 9 October 1886 as the successor framework for primary schooling. The 1870 decree governed the federal system, with implementation negotiated with the sovereign states."
+  },
+  {
     "id": "colombia-secretaria-de-instruccion-publica-1880",
     "entryType": "listed",
     "name": "Establishment of the Secretariat of Public Instruction",
@@ -310,6 +346,44 @@
     "_yearUrl": "https://search.worldbank.org/api/v2/projects?format=json&id=P006716&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,countryshortname",
     "_statusUrl": "https://documents1.worldbank.org/curated/en/113771468914954363/pdf/multi0page.pdf",
     "_note": "The World Bank project record gives board approval. Its retrospective evaluation establishes the extended closing date in 1974, which differs from the project listing."
+  },
+  {
+    "id": "colombia-institutos-nacionales-de-educacion-media-1969",
+    "entryType": "listed",
+    "name": "Diversified Secondary Education Institutes",
+    "nameLocal": "Institutos Nacionales de Educación Media Diversificada",
+    "country": "colombia",
+    "instrument": {
+      "type": "decree",
+      "reference": "Decreto 1962 de 1969 (compiled in Decreto 1075 de 2015)"
+    },
+    "yearStart": 1969,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "tvet",
+      "access"
+    ],
+    "affectedPopulations": [
+      "secondary"
+    ],
+    "summaryShort": "Establishes diversified secondary education, taught in national INEM institutes and other authorized schools, where students choose among academic and vocational areas and earn a bachiller diploma.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://www.mineducacion.gov.co/1759/articles-102583_archivo_pdf.pdf",
+        "label": "Ministerio de Educación Nacional",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://normograma.icfes.gov.co/Compilacion/docs/decreto_1962_1969.htm",
+        "label": "ICFES, normograma",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://www.mineducacion.gov.co/1759/articles-102583_archivo_pdf.pdf",
+    "_statusUrl": "https://normograma.icfes.gov.co/Compilacion/docs/decreto_1962_1969.htm",
+    "_note": "ICFES identifies the articles carried over into the unified 2015 decree. The row describes the continuing diversified education framework and does not date the closure of construction loans or the original rollout."
   },
   {
     "id": "colombia-prestamo-birf-679-co-1970",
@@ -1420,6 +1494,49 @@
     "_yearUrl": "https://normograma.icfes.gov.co/compilacion/docs/decreto_1330_2019.htm",
     "_statusUrl": "https://normograma.icfes.gov.co/compilacion/docs/decreto_1075_2015.htm",
     "_note": "Status: the chapter it substituted is in force in the current compiled text of Decreto 1075 de 2015."
+  },
+  {
+    "id": "colombia-programa-de-apoyo-para-la-mejora-de-las-2019",
+    "entryType": "listed",
+    "name": "Rural Education Pathways Improvement Project",
+    "nameLocal": "Programa de apoyo para la mejora de las trayectorias educativas en zonas rurales focalizadas",
+    "country": "colombia",
+    "instrument": {
+      "type": "program",
+      "reference": "Préstamo BID 4902/OC-CO (CO-L1229)"
+    },
+    "yearStart": 2019,
+    "yearEnd": 2026,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "teacher-reform",
+      "infrastructure"
+    ],
+    "affectedPopulations": [
+      "rural",
+      "early-childhood",
+      "primary",
+      "secondary",
+      "teachers"
+    ],
+    "summaryShort": "Funded improvements to rural classroom management and teaching practices and supplied classroom furniture and textbooks to schools in targeted rural areas.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO-L1229%22%7D",
+        "label": "Inter-American Development Bank",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.mineducacion.gov.co/1780/articles-428971_recurso_3.pdf",
+        "label": "Ministerio de Educación Nacional",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO-L1229%22%7D",
+    "_statusUrl": "https://www.mineducacion.gov.co/1780/articles-428971_recurso_3.pdf",
+    "_note": "IDB approved the loan in 2019 and records it as closed. The ministry's third-quarter 2026 financial report dates the end of execution to 31 May 2026, after the last disbursement deadline and before the July accounting closeout."
   },
   {
     "id": "colombia-unidad-administrativa-especial-de-alimentacion-2019",

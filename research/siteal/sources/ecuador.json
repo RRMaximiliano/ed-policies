@@ -58,6 +58,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://biologia.epn.edu.ec/index.php/galeria-home/historia": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Esta reapertura duró, apenas, algo más de dos años, hasta mayo de 1937": true,
+      "se reincorpora las funciones de la Escuela Politécnica a la Facultad de Ciencias": true
+    }
+  },
   "https://ces.gob.ec/wp-content/uploads/2019/10/Reglamento-General-a-la-LOES.pdf": {
     "status": 0,
     "contentType": null,
@@ -288,6 +297,15 @@
       "BECARIOS PAGADOS": false
     },
     "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://educacion.quito.gob.ec/wp-content/uploads/2026/06/CONSTANCIA-ENTREGA-PLAN-DE-TRABAJO-AL-CPCCS-FORMULARIO-RDC-FINAL-CODIGO-QR-1.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PERIODO 2025": true,
+      "RESPUESTA A LA POLÍTICA INTEGRAL DE SEGURIDAD ESCOLAR EN EL SISTEMA NACIONAL DE EDUCACIÓN": true
+    }
   },
   "https://educacionbilingue.gob.ec/wp-content/uploads/2023/02/REGLAMENTO-LOEI.pdf": {
     "status": 200,
@@ -1174,6 +1192,17 @@
       "se cerró definitivamente": true
     }
   },
+  "https://www.academiahistoria.ec/index.php/boletinesANHE/article/download/54/110": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Restablécese en la Capital de la República la Escuela Politécnica": true,
+      "28 de febrero de 1935": true,
+      "11 de mayo de 1937": true,
+      "Facultad de Ciencias de la Universidad Central": true
+    }
+  },
   "https://www.asambleanacional.gob.ec/es/contenido/ley-organica-de-alimentacion-escolar": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1380,6 +1409,16 @@
     "checks": {
       "Se ha estimado su cierre para el año 2024": true,
       "31/12/2024": true
+    }
+  },
+  "https://www.presidencia.gob.ec/wp-content/uploads/downloads/2013/03/2009-12-15-DISCURSO-ESTUDIANTES-PRUEBAS-SER-WEB.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Desde 1996 hasta el año 2007": true,
+      "las pruebas APRENDO": true,
+      "4 de junio de 2008 la implementación de las pruebas SER ECUADOR": true
     }
   },
   "https://www.registroficial.gob.ec/edicion-especial-no-253-7/": {

@@ -26,6 +26,15 @@
       "common entrance examination": true
     }
   },
+  "https://documents.worldbank.org/curated/en/825961468771888238/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the 70:30 system was abolished": true,
+      "free education in 1973": false
+    }
+  },
   "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099941107212213995": {
     "status": 200,
     "contentType": "text/html;charset=utf-8",
@@ -153,6 +162,16 @@
       "Early Childhood Regulations, 2005": true
     }
   },
+  "https://getd.libs.uga.edu/pdfs/lindsay_audrey_e_200205_edd.pdf": {
+    "status": 202,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the 70-30 allocation": false,
+      "Education Law": false,
+      "A Plan for Post-Primary Education": false
+    }
+  },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-585753267-7": {
     "status": 200,
     "contentType": "application/pdf",
@@ -241,12 +260,23 @@
       "governed by the Early Childhood Act and Regulations 2005": true
     }
   },
+  "https://jis.gov.jm/education-minister-emphasises-that-no-child-should-be-denied-entry-to-school/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "no child should be excluded from school if they are not able to pay the fees": true,
+      "July 16, 2026": true
+    }
+  },
   "https://jis.gov.jm/education-ministry-on-target-to-refund-tuition-fees-finance-ministry-allocates-750-million/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "Effective September 2007, the Government of Jamaica removed the obligatory mandated school fee charge": true
+      "2007": true,
+      "Effective September 2007, the Government of Jamaica removed the obligatory mandated school fee charge": true,
+      "tuition fees": true
     }
   },
   "https://jis.gov.jm/education-system-transformation-programme-launched/": {
@@ -424,6 +454,15 @@
       "statutory body in 1999": true
     }
   },
+  "https://jis.gov.jm/proper-nourishment-key-to-learning/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1939 it began to participate in a limited number of schools": true,
+      "School Feeding": true
+    }
+  },
   "https://jis.gov.jm/radio_programs/etoc-quarterly-update-2026/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -453,6 +492,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "New Deal in Education 1966": true
+    }
+  },
+  "https://jis.gov.jm/speeches/statement-from-the-office-of-the-prime-minister-on-the-new-funding-arrangements-for-schools/": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2016": false,
+      "auxiliary fees": false,
+      "new funding arrangements": false
     }
   },
   "https://jobs.moey.gov.jm/terms-condition": {
@@ -609,14 +658,24 @@
     }
   },
   "https://laws.moj.gov.jm/library/statute/the-national-youth-service-act/download": {
-    "status": 0,
-    "contentType": null,
+    "status": 200,
+    "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
       "17 of 1998": false,
-      "NATIONAL YOUTH SERVICE ACT": false
-    },
-    "error": "curl: (28) Failed to connect to laws.moj.gov.jm port 443 after 20006 ms: Timeout was reached"
+      "NATIONAL YOUTH SERVICE ACT": true,
+      "Acts 17 of 1998": false,
+      "THE NATIONAL YOUTH SERVICE ACT": true
+    }
+  },
+  "https://laws.moj.gov.jm/library/statute/the-national-youth-service-act/download#page=3": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "17 of 1998": false,
+      "THE NATIONAL YOUTH SERVICE ACT": true
+    }
   },
   "https://laws.moj.gov.jm/library/statute/the-students-loan-fund-act/download": {
     "status": 200,
@@ -653,11 +712,15 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
+      "1956": true,
+      "1973": true,
       "1982": true,
       "1998": true,
       "The GSAT replaced the Common Entrance Examination in 1999": true,
       "The Common Entrance Examination was abolished": true,
-      "The College of Agriculture was established following the closure of the Jamaica School of Agriculture": true
+      "The College of Agriculture was established following the closure of the Jamaica School of Agriculture": true,
+      "In-Service Teacher Education Thrust commenced": true,
+      "The Education Advisory Council": true
     }
   },
   "https://moey.gov.jm/heart-merger-to-expand-access-to-training-and-certification/": {
@@ -713,8 +776,10 @@
   "https://moey.gov.jm/wp-content/uploads/2021/11/SFPP-Framework-formatted-Nov-5-2021.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
-    "checks": {}
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the Ministry has been implementing the non-mandatory fee policy since 2016": true
+    }
   },
   "https://moey.gov.jm/wp-content/uploads/2022/05/National-School-Nutrition-Policy-May-10-2022-Green-Paper.pdf": {
     "status": 200,
@@ -728,7 +793,20 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "The Education Law of 1950 created the Education": false
+      "The Education Law of 1950 created the Education": false,
+      "The Education Law of 1950 created the Education Authority": false,
+      "The Education Advisory Council": false,
+      "By the Education (Amendment) Law of 1956": false
+    }
+  },
+  "https://open.bu.edu/server/api/core/bitstreams/5ecd856a-e06c-47d5-a663-d6c4ab385fb3/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Education Law of 1950 created the Education Authority": true,
+      "Government Printer": true,
+      "By the Education (Amendment) Law of 1956": true
     }
   },
   "https://opm.gov.jm/prime-minister-andrew-holness-statement-in-parliament-on-the-heart-amendment-act/": {
@@ -808,12 +886,47 @@
       "Closed": true
     }
   },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Elementary Education Law, 1892": true,
+      "18th May, 1892": true,
+      "Board of Education": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00061/Laws%20of%20Jamaica%201899%20pdf%20Opt.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Law 31 of 1892": true,
+      "The Elementary Education Law, 1892": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Elementary Education Law, 1914": true,
+      "31 of 1892": true,
+      "So much as is unrepealed": true
+    }
+  },
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/41/07/00004/Laws%20of%20Jamaica%201965%20Acts%20of%20Jamaica%20v2%20pdf%20Opt.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "The Education Law is hereby repealed": false
+      "The Education Law is hereby repealed": false,
+      "The Education Advisory Council existing immediately before the commencement": false,
+      "established under section 5 of this Act": false,
+      "The Education Act, 1965": true,
+      "Came into operation on 16.12.65": true,
+      "Procedure of the Education Advisory Council": true,
+      "Constitution and duty of Education Advisory Council": true
     }
   },
   "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Jamaica.pdf": {
@@ -843,12 +956,47 @@
       "signed into law by the Governor General on June 19, 1999": true
     }
   },
+  "https://utoronto.scholaris.ca/server/api/core/bitstreams/e589897a-3017-42d7-b640-fc3d3457442a/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In-service Teacher Education Thrust (ISET)": true,
+      "stayed in effect until 1982": true
+    }
+  },
   "https://uwimuseum.wordpress.com/2016/01/05/on-this-day-66-years-ago/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
       "On January 5, 1949, the Royal Charter of the University College of the West Indies": true
+    }
+  },
+  "https://www.caribank.org/sites/default/files/publication-resources/cdb-2002-annual_report.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Enhancement of Basic Schools": true,
+      "Dec, 01": true
+    }
+  },
+  "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/OTU/TC-OTU-33970.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In-service Teacher Education Thrust (ISET)": false,
+      "stayed in effect until 1982": false
+    }
+  },
+  "https://www.encyclopedia.com/places/latin-america-and-caribbean/caribbean-political-geography/jamaica": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The New Deal gave way to the Education Thrust in 1973": true
     }
   },
   "https://www.heart-nsta.org/wp-content/uploads/2023/09/HEART-AR-2017-2018-compressed.pdf": {
@@ -914,6 +1062,16 @@
       "Human Employment and Resource Training (Change of Name and Amendment) Act, 2019": true,
       "HEART/NSTA Trust": true,
       "National Youth Service": true
+    }
+  },
+  "https://www.mof.gov.jm/wp-content/uploads/Public-Expenditure-Review-of-the-Education-Sector-in-Jamaica-2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In 2016, the GoJ implemented a non-mandatory fee policy": true,
+      "the introduction of the no tuition fee policy": true,
+      "Prior to 2007 and between 2011 and 2016, there was a policy of cost sharing": true
     }
   },
   "https://www.mof.gov.jm/wp-content/uploads/SFPBs-Estimates-of-Revenue-and-Expenditure-2026-27-As-Presented-1.pdf": {

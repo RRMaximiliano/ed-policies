@@ -1,0 +1,43 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "peru-instituto-nacional-de-becas-y-credito-educativo-1972",
+      "verdict": "OK",
+      "current": "Established a public institute to administer scholarships and educational credit.",
+      "recordProblems": [
+        {
+          "field": "sources.label",
+          "current": "Plataforma del Estado Peruano (gob.pe)",
+          "correct": "Universidad del Pacífico (repositorio.up.edu.pe); Normas Legales de El Peruano (copy at datosperu.org)",
+          "evidenceUrl": "https://repositorio.up.edu.pe/backend/api/core/bitstreams/f992bb76-cfae-4849-b2e8-3a8dd80b7625/content",
+          "note": "The label function's fallback presented a university thesis and a private gazette mirror as government sources. Fixed in the label function; also affects peru-programa-nacional-de-formacion-y-capacitacion-2007."
+        }
+      ],
+      "note": "Held in the audit for whether the 1976 statute or an earlier act created INABEC. A Universidad del Pacífico thesis (footnote 9) says INABEC was an 'Organismo público descentralizado creado mediante el Decreto Ley Nº 19602, Ley Orgánica del Sector Educación (Poder Ejecutivo 1972)'; OCR of the Congress scan confirms DL 19602 is the 1972 sector organic law. DS 009-2007-ED merged it into the ministry by absorption in 2007. Not a duplicate: OBEC (2007) and PRONABEC (2012) are later bodies."
+    },
+    {
+      "id": "peru-ley-n-14693-1963",
+      "verdict": "UNDERSTATES",
+      "current": "Established free instruction in public schools from 1964 and set eligibility conditions for students beyond primary school.",
+      "proposedSummary": "Made public education free from 1964 at every level from primary schools to state universities, suspended it for students who failed, and created full scholarships for top university students.",
+      "evidenceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/14693.pdf",
+      "evidenceQuote": "La enseñanza será gratuita a partir del año lectivo de 1964 en las Escuelas Primarias, Colegios Nacionales ... así como en las Universidades del Estado",
+      "note": "Held for status. Resolved: OCR of the Congress scan of Decreto Ley 17717 (Lima, 24 June 1969) reads 'Artículo 9. Quedan derogadas la Ley No. 14693', and the congressional consolidation table lists 'Ley 14693 Decreto Ley 17717 Artículo 9'. End 1969 is an express repeal. The summary called it free instruction 'in public schools' and 'eligibility conditions beyond primary'; the law covered state universities, suspended free status for any student who failed (article 4) and created scholarships (articles 5 and 6)."
+    },
+    {
+      "id": "peru-programa-de-mejoramiento-de-la-calidad-de-la-2000",
+      "verdict": "OK",
+      "current": "Financed secondary curriculum and teaching materials, teacher training, and improvements to technical education.",
+      "note": "Held in the audit for the closing year. IDB completion report (CRG 29 March 2007): board approval 19 January 2000, 'Fecha actual desembolso final: 14 marzo 2007', 99.1 percent disbursed, loan cut from US$120 million to US$87 million and the bachillerato component canceled in 2001. Summary matches the remaining components (secondary curriculum, texts and materials, teacher and principal training, technical education pilot)."
+    },
+    {
+      "id": "peru-programa-nacional-de-formacion-y-capacitacion-2007",
+      "verdict": "OK",
+      "current": "Provided in-service training for public basic education teachers through universities and other training institutions.",
+      "note": "Held for status. RM 0548-2012-ED (27 December 2012) formalized the deactivation of executing unit 112 'Programa Nacional de Formación y Capacitación Permanente' from 1 January 2013, after its teacher specialization activities had been moved into the Programa Estratégico de Logros de Aprendizaje. DS 007-2007-ED was never repealed, so the end is the program's closure as a stand-alone program, which the note states."
+    }
+  ]
+}

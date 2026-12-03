@@ -1,0 +1,43 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "ecuador-restablecese-la-escuela-politecnica-1935",
+      "verdict": "OK",
+      "current": "Reopened the Polytechnic School in Quito and set its main fields of study, including applied chemistry, electrical technology, mining engineering and geology.",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Decreto de reapertura de la Escuela Politécnica Nacional",
+          "correct": "Restablécese la Escuela Politécnica",
+          "evidenceUrl": "https://www.academiahistoria.ec/index.php/boletinesANHE/article/download/54/110",
+          "note": "The decree has no title; art. 1 reads Restablécese en la Capital de la República la Escuela Politécnica. The school took the name Escuela Politécnica Nacional only in 1946, so the old name was an anachronism. English name changed to Reopening of the Polytechnic School in Quito."
+        }
+      ],
+      "note": "Renamed; old id ecuador-decreto-de-reapertura-de-la-escuela-politecnica-1935 (audit item updated). End year: the ANHE history dates the transfer of the school to the Universidad Central Faculty of Sciences to 11 May 1937 and the EPN history gives May 1937; a merger with its date, so 1937 stands. Summary matches articles 1 and 2."
+    },
+    {
+      "id": "ecuador-politica-integral-de-seguridad-escolar-en-el-2016",
+      "verdict": "OK",
+      "current": "Requires schools to manage risks, prepare for emergencies and teach students to protect themselves, under rules set by the national education authority.",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://educacion.quito.gob.ec/wp-content/uploads/2026/06/CONSTANCIA-ENTREGA-PLAN-DE-TRABAJO-AL-CPCCS-FORMULARIO-RDC-FINAL-CODIGO-QR-1.pdf",
+          "correct": "(none: moved back to held)",
+          "evidenceUrl": "https://educacion.quito.gob.ec/wp-content/uploads/2026/06/CONSTANCIA-ENTREGA-PLAN-DE-TRABAJO-AL-CPCCS-FORMULARIO-RDC-FINAL-CODIGO-QR-1.pdf",
+          "note": "The status source is the 2025 accountability form of one Quito municipal school (Unidad Educativa Municipal Sebastián de Benalcázar), weak evidence that the national accord is in force. A 2019 accord adopted a new national school disaster risk reduction plan (2018-2030) that reviews the 2016 SIGR-E as a prior policy, a possible replacement. The ministry site timed out; the 2026 Ineval repost of the 2017 standards manual only carries the accord in a copied 2017 normativa list."
+        }
+      ],
+      "note": "MOVED TO HELD (status). Summary itself is accurate (art. 1 makes the accord binding on all schools; art. 2 objectives). Audit item set to held with the reason."
+    },
+    {
+      "id": "ecuador-pruebas-aprendo-1996",
+      "verdict": "OK",
+      "current": "Tested samples of students in the third, seventh and tenth years of basic education in mathematics, language and communication.",
+      "note": "The December 2009 presidential speech says APRENDO was applied four times from 1996 to 2007 to samples of 3rd, 7th and 10th year students in mathematics and language, and that the ministry made SER Ecuador official from 4 June 2008: successor named with its date, so 2008. Not a duplicate of Ser Bachiller (2013)."
+    }
+  ]
+}

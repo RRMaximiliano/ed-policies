@@ -1,0 +1,34 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813",
+      "verdict": "OK",
+      "current": "Established the National Institute by bringing existing secondary and higher education institutions together in one school.",
+      "note": "Held in the audit for legal succession. The row is the 1813 founding decree, ended by the closure in October 1814 (Memoria Chilena: 'En octubre de 1814 ... una de las primeras medidas autoritarias que aplican es clausurar el Instituto Nacional'); the 1819 reopening is a separate act, and no catalog entry duplicates it. Memoria Chilena also supports the summary: the Institute 'absorbería todas las casas de estudios que existían en la capital'. Year source is a BCN session record citing the 27 July 1813 Junta decree; no official text of the decree is online."
+    },
+    {
+      "id": "chile-modalidad-jardin-comunicacional-1996",
+      "verdict": "OK",
+      "current": "Supports families educating young children at home through JUNJI learning materials, educator guidance and meetings.",
+      "recordProblems": [
+        {
+          "field": "sources.label",
+          "current": "Gobierno de Chile (oei.int and biobiochile.cl)",
+          "correct": "Organización de Estados Iberoamericanos (OEI); Subsecretaría de Educación Parvularia (copy at BioBioChile)",
+          "evidenceUrl": "https://www.biobiochile.cl/static/documentos/2026/03/informe-caracterizacion-2025.pdf?title=Informe-Caracterizacion-2025",
+          "note": "The label function's fallback named the Chilean government for an OEI publication and a press site's copy of a ministry report."
+        }
+      ],
+      "note": "Held for year and status (old id ended -2017). OEI's catalog of family-school programs: the modality is 'impulsada, desde 1996, por la Junta Nacional de Jardines Infantiles (JUNJI) en sectores rurales o de difícil acceso', within JUNJI's Programa Educativo para la Familia. The Subsecretaría de Educación Parvularia's 2025 characterization report lists 21 Jardín Comunicacional units with 607 children (August 2025 enrollment): current national operation. Not a duplicate of chile-programa-educativo-alternativo-de-atencion-del-1990, whose modalities are workplace, indigenous, PMI and CECI."
+    },
+    {
+      "id": "chile-plan-de-accion-de-equidad-e-igualdad-de-genero-2022",
+      "verdict": "OK",
+      "current": "Set actions for technical higher education institutions to reduce gender disparities and include socially vulnerable students.",
+      "note": "MOVED TO HELD. The only source (the March 2024 'Actualización del Plan de Acción', hosted by Universidad Alberto Hurtado) shows the 2022 plan was updated, not replaced: the Subsecretaría commissioned 'la actualización del Plan de Acción' after 'más de un año de su implementación'. An update of the same plan is not an end, so yearEnd 2024 and ended status are unsupported, and no 2025-2026 source shows the plan still in use. Scope is also doubtful: the document calls itself 'una guía para facilitar el cumplimiento de la regulación actual ... y para orientar a las instituciones', a guideline for technical higher education institutions rather than a ministry program."
+    }
+  ]
+}

@@ -98,6 +98,16 @@
       "saw no sufficient reason for advising His Majesty to exercise His power of disallowance": true
     }
   },
+  "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "THE ELEMENTARY INSTRUCTION ORDINANCE, 1888": true,
+      "No. 11— of 1888": true,
+      "a compulsory Education Ordinance which has remained inoperative": false
+    }
+  },
   "https://cls-uk.org.uk/wp-content/uploads/2018/03/Anne20Hickling-Hudson_In20service20teacher20education20in20Grenada201981-1983.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -258,6 +268,26 @@
     },
     "error": "curl: (28) Failed to connect to eprints.rclis.org port 443 after 20006 ms: Timeout was reached"
   },
+  "https://gfnc.gov.gd/national-school-nutrition-policy-grenada/": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Grenada’s National School Nutrition Policy": true,
+      "Grenada Schools nutrition policy": true
+    }
+  },
+  "https://gfnc.gov.gd/national-school-nutrition-policy-grenada/?v=1": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Grenada’s National School Nutrition Policy": true,
+      "Grenada Schools nutrition policy": true
+    }
+  },
   "https://gfnc.gov.gd/wp-content/uploads/2022/07/Grenada-Schools-nutrition-policy-Final-Submitted.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -266,13 +296,31 @@
       "The School Feeding Programme in Grenada has been in operation since 1950": true
     }
   },
+  "https://gfnc.gov.gd/wp-content/uploads/2022/10/ANNUAL-REPORT-19-Final-2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Implement the National School Nutrition Policy for Grenada": true
+    }
+  },
   "https://gfnc.gov.gd/wp-content/uploads/2024/07/Grenada-Schools-nutrition-policy-.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "NATIONAL SCHOOL NUTRITION POLICY": true,
       "Dec, 2015": true
+    }
+  },
+  "https://gfnc.gov.gd/wp-json/wp/v2/pages?slug=national-school-nutrition-policy-grenada": {
+    "status": 200,
+    "contentType": "application/json; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2024-07-30": true,
+      "Grenada’s National School Nutrition Policy": true,
+      "Grenada Schools nutrition policy": true
     }
   },
   "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap128F-GRENADA-COUNCIL-FOR-TECHNICAL-AND-VOCATIONAL-EDUCATION-AND-TRAINING-ACT.pdf": {

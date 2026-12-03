@@ -181,6 +181,16 @@
       "se derogaba la Ley Orgánica de Educación Nacional, Decreto-Ley No. 317": true
     }
   },
+  "https://biblioteca.usac.edu.gt/tesis/14/14_0460.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "14 de agosto de 1872": true,
+      "derogó el Decreto del 16 de septiembre de 1852": true,
+      "Ley Pavón": true
+    }
+  },
   "https://cdn.cienciapolitica.usac.glifos.net/digital/cedec11198.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -386,6 +396,15 @@
       "Su artículo 14 define a la DIGEF como la dependencia del Ministerio": true
     }
   },
+  "https://digitallibrary.un.org/nanna/record/4052169/files/CRC_C_GTM_CO_7-ES.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "el Decreto núm. 19-2022, sobre el acoso escolar": true,
+      "proteja adecuadamente a los niños": true
+    }
+  },
   "https://digitallibrary.un.org/record/1326625/files/CRC_C_GTM_Q_5-6_Add-1-ES.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -403,6 +422,15 @@
       "Mi Beca Segura": true,
       "Acuerdo Ministerial No. 04-2012": true,
       "En ese mismo año se institucionaliza dentro del ministerio": true
+    }
+  },
+  "https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=pO6cqAboKz4Zsx9edndQpcMkg1PYcIaYzg1lG1mWveAU%2BCN%2FrtZafK6K8VveD4u5D5kD4W2%2FoAWXwADfLXzCCA%3D%3D": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto núm. 19-2022, sobre el acoso escolar": false,
+      "proteja adecuadamente a los niños": false
     }
   },
   "https://documents1.worldbank.org/curated/en/372611468252263464/pdf/Guatemala000ED0Report000Sequence020.pdf": {
@@ -578,6 +606,15 @@
     },
     "error": "curl: (28) Connection timed out after 20002 milliseconds"
   },
+  "https://infopublica.mineduc.gob.gt/mineduc/images/0/06/SANTA_ROSA_Santa_Rosa_Conve_DIDEDUC_INEB_UREGIONAL_Nueva_Santa_Rosa.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley de Administración de Edificios Escolares": false
+    },
+    "error": "curl: (28) Failed to connect to infopublica.mineduc.gob.gt port 443 after 20011 ms: Timeout was reached"
+  },
   "https://infopublica.mineduc.gob.gt/mineduc/images/2/28/17TER-E_AVANCE_FISICO_COOP_NAC_JULIO_2025.pdf": {
     "status": 0,
     "contentType": null,
@@ -588,6 +625,16 @@
       "30/08/2024": false
     },
     "error": "curl: (28) Failed to connect to infopublica.mineduc.gob.gt port 443 after 20003 ms: Timeout was reached"
+  },
+  "https://infopublica.mineduc.gob.gt/mineduc/images/d/df/SANTA_ROSA_CONVE_2025_LIC._MARIO_MENDEZ_CHIQUI_.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DIDEDUC-STR-01-2025": false,
+      "(58-98) “Ley de Administración de Edificios Escolares”": false
+    },
+    "error": "curl: (28) Failed to connect to infopublica.mineduc.gob.gt port 443 after 20011 ms: Timeout was reached"
   },
   "https://infopublica.mineduc.gob.gt/mineduc/images/f/f1/DIDEFI_SUBVENCION-INST-COOPERATIVA_INCISO6_2018_VERSION1.pdf": {
     "status": 0,
@@ -739,13 +786,23 @@
       "AM 34-2008": true
     }
   },
+  "https://postgrados.cusam.edu.gt/wp-content/uploads/2023/12/Volumen-3.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "La Ley Pavón de 1852": true,
+      "derogó el 14 de agosto de 1872, la oprobiosa Ley Pavón": true
+    }
+  },
   "https://precedentia.org/norma/ley-contra-el-acoso-escolar/texto": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "texto original, sin reformas localizadas hasta el 11-11-2026": true,
-      "Ley contra el Acoso Escolar": true
+      "Decreto 19-2022": true,
+      "Ley contra el Acoso Escolar": true,
+      "22 de marzo de 2022": false
     }
   },
   "https://precedentia.org/norma/ley-de-institutos-por-cooperativa/texto": {
@@ -894,6 +951,16 @@
       "Jueves, 28 de agosto de 2025": false
     },
     "error": "curl: (28) Failed to connect to secgen.usac.edu.gt port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://secgen.usac.edu.gt/actascsu/archivos/ACTA_No_16-2025.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Que el presente Convenio se celebra con base": false,
+      "Decreto 58-98 del Congreso de la República, Ley de Administración de Edificios Escolares": false
+    },
+    "error": "curl: (28) Failed to connect to secgen.usac.edu.gt port 443 after 20002 ms: Timeout was reached"
   },
   "https://seprem.gob.gt/wp-content/uploads/Informe-Beijing-2025.pdf": {
     "status": 403,
@@ -1178,6 +1245,16 @@
       "administración escolar": false
     }
   },
+  "https://www.congreso.gob.gt/noticias_congreso/14795/2025/4": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 19-2022, Ley Contra el Acoso Escolar": false,
+      "Día Nacional contra el Acoso Escolar y el Ciberacoso": false
+    }
+  },
   "https://www.congreso.gob.gt/noticias_congreso/15932/2026/4": {
     "status": 200,
     "blocked": true,
@@ -1193,11 +1270,10 @@
     "status": 200,
     "blocked": true,
     "contentType": "text/html",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Decreto 19-2022": false,
-      "Ley Contra el Acoso Escolar": false,
-      "noviembre de 2026": false
+      "Decreto 19-2022, Ley Contra el Acoso Escolar": false,
+      "obligatoriedad de adoptar medidas para prevenir y erradicar estas conductas": false
     }
   },
   "https://www.contraloria.gob.gt/imagenes/i_docs/i_inf_espe10/archivos/68_INSTITUTO%20POR%20COOPERATIVA%20BARRIO%20CHILAPA.pdf": {
@@ -1336,6 +1412,15 @@
     "checks": {
       "457 de 1996": false,
       "PRONADE": false
+    }
+  },
+  "https://www.unicef.org/guatemala/media/8076/file/7%C2%BA%20INFORME%20VF%20DIGITAL.pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "el Decreto núm. 19-2022, sobre el acoso escolar": true,
+      "proteja adecuadamente a los niños": true
     }
   }
 }

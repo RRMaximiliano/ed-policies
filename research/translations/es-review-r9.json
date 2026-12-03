@@ -1,0 +1,372 @@
+{
+  "base": "b36a3e29",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T23:00:00Z",
+  "scope": "The 77 listed entries round 9 added: name (Spanish-speaking countries) and summaryShort, read against the English and nameLocal for meaning, tense, official names of institutions and programs, period terms and natural Latin American Spanish, and loan entries for \"financed\" turned into \"created\" or \"implemented\" (none found). Law and decree names were checked against the instrument reference; the title of Ley 27.795 against the argentina.gob.ar text, the 2 May day in Decreto 19-2022 (Guatemala) against the law text on SITEAL, the Junta Directiva de Estudios (Dominican Republic, 1895) and the 1845 \"Comunes\" against the quotes in the summary-pass logs, and the Nicaragua 1941 faculties against the Leybook transcription of Decreto-Ley 1.",
+  "results": [
+    {
+      "id": "antigua-and-barbuda-free-tuition-policy-2026",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-debate-joven-la-escuela-debate-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-decreto-29-337-1949",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-27-795-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-plan-nacional-integral-de-educacion-digital-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-capacitacion-laboral-de-alcance-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-becas-bicentenario-para-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-de-extension-educativa-centros-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-de-fortalecimiento-de-la-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-10-year-education-plan-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-2022-2027-strategic-plan-for-education-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-an-act-to-provide-for-a-more-extensive-and-1850",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-education-sectoral-plan-1993-2000-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-belize-diagnostic-assessment-test-2021",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-ciencia-sem-fronteiras-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-de-apoio-a-implementacao-da-base-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-modalidad-jardin-comunicacional-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-organico-de-la-instruccion-publica-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-institutos-nacionales-de-educacion-media-1969",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-programa-de-apoyo-para-la-mejora-de-las-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-plan-nacional-de-formacion-permanente-2025-2027-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-politica-para-la-primera-infancia-2015-2020-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-general-de-instruccion-publica-1895",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-33-1845",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Ordenó abrir una escuela primaria por comuna, administrada por el ayuntamiento bajo supervisión provincial, con locales provistos por el Estado y docentes contratados por concurso.",
+          "after": "Ordenó abrir una escuela primaria en cada común, administrada por el ayuntamiento bajo supervisión provincial, con locales provistos por el Estado y docentes contratados por concurso.",
+          "why": "The 1845 law says \"cada una de las Comunes de la República\": común is the Dominican period term for the municipality; comuna is a modern back-translation."
+        }
+      ]
+    },
+    {
+      "id": "dominican-republic-ordenanza-3-92-1992",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ordenanza-7-2004-2004",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-pruebas-aprendo-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-restablecese-la-escuela-politecnica-1935",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-plan-nacional-de-educacion-en-funcion-de-la-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-plan-social-educativo-2009-2014-vamos-a-la-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-programa-de-apoyo-a-tecnologias-educativas-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-ley-contra-el-acoso-escolar-conocido-como-2022",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Declara el 2 de mayo Día Nacional contra el Acoso Escolar y el Ciberacoso y exige al Ministerio de Educación y a todas las escuelas públicas y privadas realizar actividades de prevención y sensibilización.",
+          "after": "Declara el 2 de mayo Día Nacional en Contra del Acoso Escolar, incluido el ciberacoso, y exige al Ministerio de Educación y a todas las escuelas públicas y privadas realizar actividades de prevención y sensibilización.",
+          "why": "Article 2 of Decreto 19-2022 names the day \"Día Nacional en Contra del Acoso Escolar\", including cyberbullying; the Spanish had invented an official name with Ciberacoso in it."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-ley-de-instruccion-publica-1852",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-guyana-basic-education-teacher-training-1998",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Utilizó ayuda canadiense para capacitar a distancia a docentes sin titulación del interior del país para que ingresaran en un instituto de formación docente, hasta que en 2011 terminó el apoyo de la CIDA y el programa pasó a financiarse por otras vías.",
+          "after": "Utilizó ayuda canadiense para formar a distancia a docentes sin titulación del interior del país para que ingresaran en un instituto de formación docente, hasta que en 2011 terminó el financiamiento de la ACDI y el programa pasó a financiarse por otras vías.",
+          "why": "The English says CIDA funding ended; \"apoyo\" weakened funding to support (and capacitar became formar to stay within 260 characters). CIDA is ACDI (Agencia Canadiense de Desarrollo Internacional) in Spanish."
+        }
+      ]
+    },
+    {
+      "id": "guyana-new-and-revised-national-literacy-programmes-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-politique-nationale-de-formation-des-enseignant-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-programa-de-educacion-media-y-laboral-2004",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Financió modalidades flexibles de educación secundaria básica y media, mejoras en la educación técnica y servicios de capacitación e inserción laboral para personas desempleadas y subempleadas.",
+          "after": "Financió modalidades flexibles del tercer ciclo de educación básica y de educación media, mejoras en la educación técnica y servicios de capacitación e inserción laboral para personas desempleadas y subempleadas.",
+          "why": "Lower secondary in Honduras is the tercer ciclo of educación básica (grades 7 to 9); \"secundaria básica\" is the Cuban term."
+        }
+      ]
+    },
+    {
+      "id": "honduras-todos-con-educacion-honduras-2003-2015-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-education-amendment-law-1956-1956",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-elementary-education-law-1892-1892",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-in-service-teacher-education-thrust-1973",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-national-school-feeding-programme-1939",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-removal-of-mandatory-secondary-tuition-fees-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-evaluacion-nacional-del-logro-academico-en-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-escuelas-al-cien-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-nacional-de-educacion-2001-2006-2002",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Fijó prioridades nacionales de acceso y equidad, calidad educativa y gestión en la educación básica, media y superior.",
+          "after": "Fijó prioridades nacionales de acceso y equidad, calidad educativa y gestión en la educación básica, media superior y superior.",
+          "why": "In Mexico secondary after basic education is educación media superior, the PNE's own term; \"media\" alone is not the Mexican level name."
+        }
+      ]
+    },
+    {
+      "id": "mexico-red-satelital-de-television-educativa-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-acuerdo-ministerial-018-2007-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-crease-en-managua-la-universidad-central-de-1941",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Creó una universidad en Managua, incorporó las escuelas de derecho, ingeniería y bellas artes que ya existían y creó facultades en las áreas de medicina, cirugía y farmacia.",
+          "after": "Creó una universidad en Managua, incorporó a ella las facultades de Derecho y Notariado y de Ingeniería y la Escuela de Bellas Artes, que ya existían, y creó facultades en las áreas de medicina, cirugía y farmacia.",
+          "why": "Follows the English fix in this branch (research/siteal/summary-pass/nicaragua-round9b.json): article 2 of Decreto-Ley 1 of 1941 annexes the Facultades de Derecho y Notariado e Ingeniería and the Escuela de Bellas Artes."
+        }
+      ]
+    },
+    {
+      "id": "nicaragua-decreto-cxvi-de-10-de-enero-de-1812-1812",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-politica-y-agenda-de-investigacion-e-innovacion-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-130-de-2020-que-modifica-articulos-de-la-ley-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-plan-de-educacion-en-tiempos-de-pandemia-tu-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-instituto-nacional-de-becas-y-credito-educativo-1972",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-n-14693-1963",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-programa-de-mejoramiento-de-la-calidad-de-la-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-programa-nacional-de-formacion-y-capacitacion-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-kitts-and-nevis-clarence-fitzroy-bryant-college-act-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-kitts-and-nevis-saint-christopher-and-nevis-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-early-childhood-policy-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-saint-lucia-national-technical-and-vocational-2019",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Fijó prioridades para la gestión de la educación técnica y profesional, el acceso, la pertinencia laboral y el aseguramiento de la calidad.",
+          "after": "Fijó prioridades para la gobernanza de la educación técnica y profesional, el acceso, la pertinencia laboral y el aseguramiento de la calidad.",
+          "why": "Governance is gobernanza, not gestión (management), as in the Trinidad and Tobago entry of this round."
+        }
+      ]
+    },
+    {
+      "id": "suriname-instituut-voor-de-opleiding-van-leraren-1971",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-nationaal-strategisch-beleidsplan-voor-ict-in-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-surinaamse-kweekschool-1949",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-elementary-education-ordinance-1906-1906",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-ordinance-no-6-of-1870-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-strategic-plan-2002-2006-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-the-future-of-tertiary-education-and-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-3-939-1912",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-5-463-1916",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-programa-centros-educativos-abiertos-centro-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-micromision-simon-rodriguez-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-nuevo-plan-nacional-de-lectura-y-escritura-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-plan-nacional-de-formacion-docente-2024",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-proyecto-simoncito-2002",
+      "verdict": "OK"
+    }
+  ]
+}

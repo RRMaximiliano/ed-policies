@@ -1,0 +1,55 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "dominican-republic-ley-num-33-1845",
+      "verdict": "OVERSTATES",
+      "current": "Required municipalities to establish primary schools for boys and placed them under provincial oversight.",
+      "proposedSummary": "Required a primary school in every commune, run by the municipal council under provincial oversight, with the state supplying premises and teachers hired by competitive examination.",
+      "evidenceUrl": "https://www.bibliotecadelcongreso.gob.do/leyes/1844-1847.pdf",
+      "evidenceQuote": "Habrá una escuela de primeras letras en cada una de las Comunes de la República para niños, y dos en las cabezas de Provincia.",
+      "note": "Held for its end year. The ISFODOSU history says the old law was repealed in 1852 (\"Para el año 1852 se derogó la vieja ley y se promulgó una nueva\"), and the congressional collection holds Decreto 271 sobre instrucción pública, promulgated 6 May 1852; end year accepted. \"Niños\" in 1845 is generic and the text sets no sex restriction, so \"for boys\" says more than the law; the new summary also names the state and teacher provisions (arts. 3, 5, 13). Not a duplicate of the 1846 law (ley-num-76-1846, ended 1847 when Decree 109 restored this one)."
+    },
+    {
+      "id": "dominican-republic-ley-general-de-instruccion-publica-1895",
+      "verdict": "OK",
+      "current": "Established the Board of Studies, set uniform teaching methods for public schools, and guaranteed free instruction in public establishments.",
+      "evidenceUrl": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/ppcodice/Clio-1955-023-102-015-029.pdf#page=8",
+      "evidenceQuote": "la promulgo el Presidente Heureaux el 26 de junio de 1899. Derogo la llamada Ley General de Instruccion Publica, del 21 de junio de 1895",
+      "note": "Held for its repeal year. Alfau Durán (Clío, 1955) names the 1899 law that repealed it, promulgated 26 June 1899; end year 1899 confirmed. The 1895 text creates the Junta Directiva de Estudios (art. 5), makes the teaching method uniform (art. 4) and public instruction free (art. 2)."
+    },
+    {
+      "id": "dominican-republic-ordenanza-3-92-1992",
+      "verdict": "OVERSTATES",
+      "current": "Established national completion tests for basic education and adult basic education.",
+      "proposedSummary": "Made passing the national tests, first given in the 1991-1992 school year, a requirement for finishing pre-university education.",
+      "evidenceUrl": "https://dialnet.unirioja.es/descarga/articulo/10552228.pdf",
+      "evidenceQuote": "las pruebas nacionales comenzaron a aplicarse ... durante el año escolar 1991-1992. Un año después, mediante la Ordenanza 3-92, se estableció que la aprobación de estas pruebas sería requisito para finalizar",
+      "recordProblems": [
+        {
+          "field": "policyTypes",
+          "current": [
+            "assessment",
+            "adult-ed"
+          ],
+          "correct": [
+            "assessment"
+          ],
+          "evidenceUrl": "https://www.ministeriodeeducacion.gob.do/docs/direccion-de-evaluacion-de-la-calidad/Tw3M-marco-de-referencia-pruebas-nacionales-de-2do-ciclo-de-secundariapdf.pdf",
+          "note": "MINERD places the adult-education tests with the 1993-1994 expansion, not with 3-92. Fixed in the authoring table."
+        }
+      ],
+      "note": "Held for its year and scope. The year and the 2004 integration are now sourced (MINERD reference framework: \"Ordenanza 7´2004 que modifica e integra las Ordenanzas 3´92 y 2´93\"). But the tests began a year before the ordinance, which made passing them a completion requirement; and no source ties adult education to 3-92 (MINERD attributes the adult tests to the 1993 expansion). Not a duplicate of 2-93 (secondary, 1993)."
+    },
+    {
+      "id": "dominican-republic-ordenanza-7-2004-2004",
+      "verdict": "OK",
+      "current": "Consolidated the rules for national tests in basic, secondary and adult education.",
+      "evidenceUrl": "https://www.ministeriodeeducacion.gob.do/docs/oficina-nacional-de-planificacion-y-desarrollo-educativo/gNRA-memorias-2016-del-ministerio-de-educacionpdf.pdf",
+      "evidenceQuote": "Ordenanza 1-2016 que norma el Sistema de Pruebas Nacionales y actualiza el sistema nacional de evaluación de los logros de aprendizaje de la República Dominicana. Esta modifica la Ordenanza 7-2004. (11 de agosto del 2016)",
+      "note": "Held for the scope of its displacement. I OCRed the signed 1-2016 scan: its title says it modifies 7-2004 and it has no repeal clause, but its preamble calls it \"un nuevo marco legal que actualice e integre lo referente al Sistema de Pruebas Nacionales\" and it restates every level. Ended 2016 under the successor rule; noted in the authoring row. Consistent with the existing 1-2016 entry (active) and 2-93 (ended 2004)."
+    }
+  ]
+}

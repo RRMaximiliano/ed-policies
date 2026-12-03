@@ -40,6 +40,10 @@ function label(url) {
   if (host === 'case.edu.jm') return 'College of Agriculture, Science and Education';
   if (host === 'www.nei.org.jm') return 'National Education Inspectorate';
   if (host === 'jamaica-gleaner.com') return 'The Gleaner';
+  if (host === 'www.encyclopedia.com') return 'World Education Encyclopedia';
+  if (host === 'open.bu.edu') return 'Boston University (Walbert Dilworth thesis)';
+  if (host === 'utoronto.scholaris.ca') return 'University of Toronto (Everton Cummings thesis)';
+  if (host === 'ufdcimages.uflib.ufl.edu' && url.includes('Laws%20of%20Jamaica')) return 'Laws of Jamaica (University of Florida copy)';
   if (host === 'opm.gov.jm') return 'Office of the Prime Minister of Jamaica';
   return 'Government of Jamaica';
 }
@@ -89,7 +93,7 @@ export const G = [
     summary: "Established a central education authority to develop education policy and coordinate the school system.",
     statusUrl: "https://laws.moj.gov.jm/library/statute/the-education-act",
     statusExpect: ["An act to repeal the education law"],
-    note: "Section 46 of the 1965 Act expressly repeals Chapter 106. The ministry dates the Central Education Authority to 1950, while the historical literature cites both 1949 and 1950 for the colonial law. The creating gazette has not been located.",
+    note: "Dilworth identifies Education Law, Chapter 106, in a 1950 Government Printer edition, but also cites a teachers’ journal discussion of the Education Law 1949. The 1965 Act clearly repeals Chapter 106. FIU’s 1949 legislative volume did not yield a retrievable assent clause establishing whether promulgation was in 1949 or 1950.",
   },
   {
     name: "Common Entrance Examination", nameLocal: "Common Entrance Examination",
@@ -143,12 +147,14 @@ export const G = [
   {
     name: "New Deal for Education in Independent Jamaica", nameLocal: "New Deal for Education in Independent Jamaica",
     instrument: {"type":"plan"},
-    yearStart: 1966, active: false,
+    yearStart: 1966, yearEnd: 1973, active: false,
     types: ["governance","access"], pops: ["primary","secondary","tertiary","teachers"],
     summary: "Set a national direction for expanding primary and junior secondary schooling and improving teacher, agricultural and technical training.",
     yearUrl: "https://jis.gov.jm/speeches/sectoral-presentation-20092010-by-the-minister-of-education-hon-andrew-holness/",
     yearExpect: ["New Deal in Education 1966"],
-    note: "The ministry dates the New Deal to 1966. A World Bank audit identifies the 1966-1980 development horizon, but the policy title gives no fixed term and an explicit closure or successor remains unverified.",
+    statusUrl: "https://www.encyclopedia.com/places/latin-america-and-caribbean/caribbean-political-geography/jamaica",
+    statusExpect: ["The New Deal gave way to the Education Thrust in 1973"],
+    note: "The Ministry of Education dates the New Deal to 1966. The World Education Encyclopedia names the 1973 Education Thrust as its successor.",
   },
 
   { name: 'Education Act', nameLocal: 'Education Act', yearStart: 1965, active: true,
@@ -292,7 +298,7 @@ export const G = [
   { name: 'Education System Transformation Programme', nameLocal: 'Education System Transformation Programme', yearStart: 2010,
     instrument: { type: 'program', reference: 'Government of Jamaica Education System Transformation Programme' },
     yearUrl: `${JIS}education-system-transformation-programme-launched/`, yearExpect: ['Education System Transformation Programme', '2010'],
-    note: "The 2016 Ministry Paper describes the national programme in its final stages. The World Bank project closed in 2015, but the sources do not establish that the umbrella programme ended then or identify a dated successor.",
+    note: "The 2010-2011 estimates distinguish the umbrella program from the loan project supporting it. The 2016 program records describe final deliverables, while the 2026 Fiscal Policy Paper uses a similar title for building works. No reviewed ministry record dates closure of the original umbrella.",
   },
   { name: 'Tablets in Schools Programme', nameLocal: 'Tablets in Schools Programme', yearStart: 2014, active: true,
     instrument: { type: 'program', reference: 'Tablets in Schools Project' },
@@ -350,13 +356,14 @@ export const G = [
     statusUrl: `${JIS}govt-launches-sawp-scholarship-to-mark-programmes-60th-anniversary/`, statusExpect: ['Scholarship was officially launched', '2026 academic year'],
   },
   { name: 'National School Feeding Programme', nameLocal: 'National School Feeding Programme', yearStart: 1939,
+    active: true, instrument: { type: 'program', reference: 'National School Feeding Programme' },
+    types: ['school-feeding'], pops: ['early-childhood', 'primary', 'secondary'],
+    summary: 'Provides meals or snacks to students through schools.',
+    yearUrl: `${JIS}proper-nourishment-key-to-learning/`,
+    yearExpect: ['1939 it began to participate in a limited number of schools', 'School Feeding'],
     statusUrl: `${EDU}school-feeding-unit/`, statusExpect: ['School Feeding Programme', 'meals and nutribun snacks'],
     urls: [`${EDU}wp-content/uploads/2022/05/National-School-Nutrition-Policy-May-10-2022-Green-Paper.pdf`, `${EDU}wp-content/uploads/2016/02/TERMS-OF-REFERENCE-FOR-HARMONIZATION-OF-SFP-FINAL.pdf`],
-    note: "Ministry sources give conflicting origins of 1926 and 1939. Ministry Paper 54 of 1969 and the Nutrition Products Limited history document later changes in delivery. Neither settles which early date marks the start of the national program.",
-  },
-  { name: 'Jamaica Teaching Council Bill', nameLocal: 'Jamaica Teaching Council Bill', yearStart: 2025,
-    urls: [`${JIS}senate-passes-jamaica-teaching-council-act-2025-with-38-amendments/`, 'https://www.jta.org.jm/content/jtc-bill-ready-tabling-says-education-minister'],
-    note: "The Senate reported passage with amendments in 2025. The legislative portal and ministry records did not supply a signed or gazetted act.",
+    note: "The government’s account distinguishes charitable provision in 1926 from the government’s first participation in 1939. Coverage expanded from a limited number of schools.",
   },
   { name: 'National Strategic Plan for Early Childhood Development 2013-2018', nameLocal: 'National Strategic Plan for Early Childhood Development 2013-2018', yearStart: 2013, yearEnd: 2018, active: false,
     instrument: { type: 'plan', reference: 'Second National Strategic Plan for Early Childhood Development' },
@@ -539,7 +546,7 @@ export const G = [
     summary: "Put the National Youth Service on a statutory footing and established a board to oversee youth training and service placements.",
     statusUrl: "https://opm.gov.jm/prime-minister-andrew-holness-statement-in-parliament-on-the-heart-amendment-act/",
     statusExpect: ["repeal the Apprenticeship Act and the National Youth Service Act", "2019"],
-    note: "The indexed official text identifies Act 17 of 1998 and commencement on 1 April 1999. The text-checkable JIS history refers to the 1999 statutory transition, so the original year still needs a source that passes the URL gate. The 2019 HEART amendment repealed the Act.",
+    note: "The official revised Act is indexed with Act 17 of 1998 and commencement on 1 April 1999. The ministry’s downloadable PDF still omits the year from text extracted by the checker, and its landing page lists 1999. The 2019 repeal is verified.",
   },
   {
     name: "Second Reform of Secondary Education Project",
@@ -650,6 +657,58 @@ export const G = [
     statusUrl: "https://www.mof.gov.jm/wp-content/uploads/Public-Bodies-Approved-Estimates-of-Revenue-and-Expenditure-2025-26-comp._.pdf",
     statusExpect: ["HEART/NSTA Trust", "National Youth Service"],
     note: "The amendment integrated national youth service and adult education into the training authority, expanding the original mandate.",
+  },
+  {
+    name: "Elementary Education Law (1892)",
+    nameLocal: "Elementary Education Law, 1892",
+    instrument: { type: "law", reference: "Law 31 of 1892" },
+    yearStart: 1892, yearEnd: 1914, active: false,
+    types: ["governance", "financing", "access"], pops: ["primary"],
+    summary: "Established a Board of Education, put grants to public elementary schools on a statutory footing, and paid a fee grant, funded by a new school tax, to schools that charged no tuition.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf",
+    yearExpect: ["The Elementary Education Law, 1892", "18th May, 1892", "Board of Education"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+    statusExpect: ["The Elementary Education Law, 1914", "31 of 1892", "So much as is unrepealed"],
+    note: "The original law establishes the Board of Education. The 1914 law’s schedule repeals every provision of Law 31 still in force.",
+  },
+  {
+    name: "Education Advisory Council (1956)",
+    nameLocal: "Education (Amendment) Law, 1956",
+    instrument: { type: "law", reference: "Education (Amendment) Law, No. 41 of 1956" },
+    yearStart: 1956, yearEnd: 1965, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Replaced the Central Education Authority with a statutory council advising the Minister of Education.",
+    yearUrl: "https://open.bu.edu/server/api/core/bitstreams/5ecd856a-e06c-47d5-a663-d6c4ab385fb3/content",
+    yearExpect: ["By the Education (Amendment) Law of 1956"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/41/07/00004/Laws%20of%20Jamaica%201965%20Acts%20of%20Jamaica%20v2%20pdf%20Opt.pdf",
+    statusExpect: ["Came into operation on 16.12.65", "Constitution and duty of Education Advisory Council"],
+    note: "Dilworth cites Law 41 of 1956. Sections 5 and 46 of the 1965 Act establish the successor council and repeal the old authority, while providing for the old council to act until new members are appointed.",
+  },
+  {
+    name: "In-Service Teacher Education Thrust",
+    nameLocal: "In-Service Teacher Education Thrust",
+    instrument: { type: "program" },
+    yearStart: 1973, yearEnd: 1982, active: false,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Provided part-time professional training to uncertified teachers while they continued to teach.",
+    yearUrl: "https://moey.gov.jm/about/",
+    yearExpect: ["1973", "In-Service Teacher Education Thrust commenced"],
+    statusUrl: "https://utoronto.scholaris.ca/server/api/core/bitstreams/e589897a-3017-42d7-b640-fc3d3457442a/content",
+    statusExpect: ["In-service Teacher Education Thrust (ISET)", "stayed in effect until 1982"],
+    note: "The Ministry of Education dates commencement to 1973. Cummings identifies 1982 as the transition from interim training programs to a three-year teacher education program.",
+  },
+  {
+    name: "Removal of mandatory secondary tuition fees",
+    nameLocal: "Removal of mandatory secondary tuition fees",
+    instrument: { type: "program", reference: "Government of Jamaica secondary school tuition policy, September 2007" },
+    yearStart: 2007, yearEnd: 2011, active: false,
+    types: ["financing", "access"], pops: ["secondary"],
+    summary: "Removed mandatory tuition fees at government secondary schools and covered the tuition cost with government funding.",
+    yearUrl: "https://jis.gov.jm/education-ministry-on-target-to-refund-tuition-fees-finance-ministry-allocates-750-million/",
+    yearExpect: ["tuition fees", "2007"],
+    statusUrl: "https://www.mof.gov.jm/wp-content/uploads/Public-Expenditure-Review-of-the-Education-Sector-in-Jamaica-2.pdf",
+    statusExpect: ["Prior to 2007 and between 2011 and 2016, there was a policy of cost sharing"],
+    note: "The Jamaica Information Service dates the removal of tuition charges to September 2007. The expenditure review dates the return of cost sharing to 2011 and distinguishes the separate non-mandatory fee policy introduced in 2016.",
   },
 ];
 
