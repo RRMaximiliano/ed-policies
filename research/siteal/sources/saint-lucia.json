@@ -27,6 +27,24 @@
     },
     "error": "curl: (28) Failed to connect to attorneygeneralchambers.com port 443 after 20009 ms: Timeout was reached"
   },
+  "https://cdn.unicaf.org/websites/unicaf/wp-content/uploads/2023/08/aafM2onH-Angelina-P.-Polius-FINAL-thesis.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "established in 1962 but began operations in January 1963": true
+    }
+  },
+  "https://digitallibrary.un.org/record/4072437/files/A_1277_Add.2-EN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "April 1947": true,
+      "Colonio.l Development": true,
+      "subsistence": false
+    }
+  },
   "https://documents1.worldbank.org/curated/en/099022624093539006/pdf/P1792101e03cc2025185d618a720823a2e4.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -98,6 +116,12 @@
       "Closing: 09/30/2008 09/30/2008": true
     }
   },
+  "https://eprints.rclis.org/9634/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://gcnf.org/wp-content/uploads/2024/07/Saint-Lucia_2024_Report_R2.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -105,6 +129,15 @@
     "checks": {
       "Large-scale school feeding was first introduced in St. Lucia in 1983": true,
       "St. Lucia School Feeding Programme": true
+    }
+  },
+  "https://legalaffairs.govt.lc/news/sir-arthur-lewis-community-college-marks-40-years-of-excellence": {
+    "status": 307,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Teachers’ College": false,
+      "formal establishment in 1986 through the merger": false
     }
   },
   "https://npc.govt.lc/files/documents/gazettes/2026/3/Gazette%20March%202%2C%202026.pdf": {
@@ -179,6 +212,15 @@
     "checks": {
       "The Special Needs Education Policy 2024": true,
       "The Department of Education will implement the Policy": true
+    }
+  },
+  "https://thevoiceslu.com/2026/03/sir-arthur-lewis-community-college-celebrates-40-years-of-excellence/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Teachers’ College": true,
+      "formal establishment in 1986 through the merger": true
     }
   },
   "https://upr-info.org/sites/default/files/country-document/2026-02/A_HRC_WG.6_51_LCA_1_E.pdf": {
@@ -263,6 +305,15 @@
     "fetchedAt": "2026-12-02",
     "checks": {
       "Teaching Service Commission Act 1970 - No. 28/1970": true
+    }
+  },
+  "https://www.researchgate.net/publication/28806780_Education_and_Training_in_StLucia_A_Partially_Annotated_Bibliography": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Education Ordinance, 1889": false,
+      "The Elementary Instruction Ordinance, 1889": false
     }
   },
   "https://www.worldbank.org/en/news/press-release/2024/01/11/world-bank-supports-investment-in-youth-skills-and-innovation-in-oecs-countries": {
