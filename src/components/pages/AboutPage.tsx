@@ -81,7 +81,7 @@ export function AboutPage({ lang }: { lang: Lang }) {
             {(Object.keys(t.labels.evidence) as EvidenceQuality[]).map((quality) => (
               <div
                 key={quality}
-                className="grid gap-x-6 gap-y-1 border-b border-border py-3 sm:grid-cols-[10rem_1fr]"
+                className="grid gap-x-6 gap-y-1 border-b border-border py-3 sm:grid-cols-[13rem_minmax(0,1fr)]"
               >
                 <dt className="pt-0.5">
                   <EvidenceMeter quality={quality} t={t} />
