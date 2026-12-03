@@ -20,6 +20,62 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-02',
+    pr: 16,
+    items: [
+      {
+        en: '225 entries were added, for 1,487 in all. 40 are from Nicaragua, which now has 78. Most of the rest started before 1970: the catalog now has 255 entries from before 1970, up from 59.',
+        es: 'Se agregaron 225 entradas, para un total de 1,487. 40 son de Nicaragua, que ahora tiene 78. La mayoría de las demás comenzaron antes de 1970: el catálogo tiene ahora 255 entradas anteriores a 1970, frente a 59.',
+      },
+      {
+        en: 'A second model read every new entry against its sources. Each new entry was searched for evaluation studies: 5 now have an evidence rating, 216 show no evaluation found, 2 point to a documented entry and 2 have a study nobody could open yet.',
+        es: 'Un segundo modelo leyó cada entrada nueva contra sus fuentes. Se buscaron estudios de evaluación para cada una: 5 tienen ahora una calificación de evidencia, 216 muestran que no se encontró evaluación, 2 remiten a una entrada documentada y 2 tienen un estudio que nadie ha podido abrir todavía.',
+      },
+      {
+        en: 'The new entries have Spanish text, reviewed by a second model.',
+        es: 'Las entradas nuevas tienen texto en español, revisado por un segundo modelo.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-02',
+    pr: 14,
+    items: [
+      {
+        en: 'The site states its affiliation with the Education Lab for Latin America (ELLA) at the Harvard Graduate School of Education, in the footer and on About.',
+        es: 'El sitio indica su afiliación al Education Lab for Latin America (ELLA) de la Escuela de Posgrado en Educación de Harvard, en el pie de página y en Acerca de.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-02',
+    pr: 13,
+    items: [
+      {
+        en: 'On wide screens the home page opens with the map beside a list of the 33 countries, then a chart of policies by start year. Choosing a country or a period filters the catalog.',
+        es: 'En pantallas anchas, la página de inicio abre con el mapa junto a una lista de los 33 países y luego un gráfico de políticas por año de inicio. Elegir un país o un período filtra el catálogo.',
+      },
+      {
+        en: 'The year filter now lists policies by the year they started. It used to list any policy active in those years.',
+        es: 'El filtro de años ahora muestra las políticas según el año en que comenzaron. Antes mostraba cualquier política vigente en esos años.',
+      },
+      {
+        en: 'The search shows example searches, the Updated line links to the downloads, and this page lists what changed.',
+        es: 'La búsqueda muestra ejemplos, la línea de actualización enlaza a las descargas y esta página lista lo que cambió.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-02',
+    pr: 12,
+    items: [
+      {
+        en: 'The catalog is archived on Zenodo with a DOI, 10.5281/zenodo.24763617, which always points to the newest version.',
+        es: 'El catálogo está archivado en Zenodo con un DOI, 10.5281/zenodo.24763617, que siempre apunta a la versión más reciente.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-02',
     pr: 11,
     items: [
       {
