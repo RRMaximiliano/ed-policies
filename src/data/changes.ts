@@ -19,6 +19,24 @@ export interface ChangeGroup {
 
 export const CHANGES: ChangeGroup[] = [
   {
+    date: '2026-12-03',
+    pr: 17,
+    items: [
+      {
+        en: '350 entries were added across the 32 countries other than Nicaragua, for 1,837 in all. Most are from the 1970s to the 2000s: entries starting in the 1970s and 1980s went from 99 to 249, and in the 1990s and 2000s from 402 to 528.',
+        es: 'Se agregaron 350 entradas en los 32 países distintos de Nicaragua, para un total de 1,837. La mayoría son de las décadas de 1970 a 2000: las entradas que comienzan en los años setenta y ochenta pasaron de 99 a 249, y en los noventa y dos mil, de 402 a 528.',
+      },
+      {
+        en: 'A second model read every new entry against its sources. Each was searched for evaluation studies: 21 now have an evidence rating, among them Colombia\'s PACES school vouchers (moderate), 316 show no evaluation found, 9 point to a documented entry and 4 have a study nobody could open yet.',
+        es: 'Un segundo modelo leyó cada entrada nueva contra sus fuentes. Se buscaron estudios de evaluación para cada una: 21 tienen ahora una calificación de evidencia, entre ellas los vales escolares PACES de Colombia (moderada), 316 muestran que no se encontró evaluación, 9 remiten a una entrada documentada y 4 tienen un estudio que nadie ha podido abrir todavía.',
+      },
+      {
+        en: 'The new entries have Spanish text, reviewed by a second model.',
+        es: 'Las entradas nuevas tienen texto en español, revisado por un segundo modelo.',
+      },
+    ],
+  },
+  {
     date: '2026-12-02',
     pr: 16,
     items: [

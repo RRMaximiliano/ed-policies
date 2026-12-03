@@ -12,7 +12,7 @@ This project is affiliated with the [Education Lab for Latin America (ELLA)](htt
 
 ## Overview
 
-The catalog holds 1,487 education policies from 33 countries (as of December 2026). The site is in English and Spanish (`/es/`); the Spanish policy texts were machine-translated from English, checked by a script that every entry and number survived, and the documented entries reviewed by a second model (`research/translations/`). 247 are documented entries with a full review and evidence rating. 1,240 are listed entries: the instrument, its year, one sentence on what it does, and sources. For 19 Latin American countries they are drawn from UNESCO IIEP's SITEAL database plus a gap search; for the 14 Caribbean countries SITEAL does not cover (Jamaica, Haiti, Barbados, The Bahamas, Suriname, Trinidad and Tobago, Guyana, Belize, Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines) they come from official gazettes, ministries and project records (see `research/siteal/README.md`). Every listed entry was read against its sources by a second model. Every listed entry was searched for evaluation studies in December 2026. For 1,217 of them no study estimating an effect was found; they show evidence "none" with a link to the search log (`research/evaluations/`). 15 more point to the documented entry that holds their evidence, and 8 have a cited or paywalled study nobody could open yet (`research/evaluations/hold.json` and `research/documented/declined-review*.json`). Every entry shows the date it was last checked against its sources and links the check log (`research/documented/` and `research/siteal/summary-pass/`). A documented entry records:
+The catalog holds 1,837 education policies from 33 countries (as of December 2026). The site is in English and Spanish (`/es/`); the Spanish policy texts were machine-translated from English, checked by a script that every entry and number survived, and the documented entries reviewed by a second model (`research/translations/`). 268 are documented entries with a full review and evidence rating. 1,569 are listed entries: the instrument, its year, one sentence on what it does, and sources. For 19 Latin American countries they are drawn from UNESCO IIEP's SITEAL database plus a gap search; for the 14 Caribbean countries SITEAL does not cover (Jamaica, Haiti, Barbados, The Bahamas, Suriname, Trinidad and Tobago, Guyana, Belize, Antigua and Barbuda, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines) they come from official gazettes, ministries and project records (see `research/siteal/README.md`). Every listed entry was read against its sources by a second model. Every listed entry was searched for evaluation studies in December 2026. For 1,533 of them no study estimating an effect was found; they show evidence "none" with a link to the search log (`research/evaluations/`). 24 more point to the documented entry that holds their evidence, and 12 have a cited or paywalled study nobody could open yet (`research/evaluations/hold.json` and `research/documented/declined-review*.json`). Every entry shows the date it was last checked against its sources and links the check log (`research/documented/` and `research/siteal/summary-pass/`). A documented entry records:
 
 - Policy mechanisms and objectives
 - Implementation status (approved, pilot, regional, national, scaled-down, ended)
@@ -27,10 +27,10 @@ Every policy has its own citable page (`/policies/<id>`). Every country has a pa
 
 | Category | Count |
 |----------|-------|
-| Policies | 1,487 (247 documented, 1,240 listed) |
+| Policies | 1,837 (268 documented, 1,569 listed) |
 | Countries | 33 |
 | Policy types | 19 |
-| With evaluation studies | 234 |
+| With evaluation studies | 255 |
 
 ### Policy types
 
