@@ -75,7 +75,7 @@
       "id": "argentina-programa-nacional-de-extension-educativa-centros-2008",
       "verdict": "FOUND",
       "proposedEvidence": "emerging",
-      "reason": "The four-province propensity-score analysis compares participants with similar nonparticipants, with self-reported outcomes and matching on observable characteristics.",
+      "reason": "A four-province matching study provides quasi-experimental evidence on self-reported outcomes, and a ten-student case comparison offers limited additional evidence on grades and attendance.",
       "studies": [
         {
           "authors": [
@@ -91,6 +91,19 @@
           "sampleSize": 795,
           "keyFinding": "In four Argentine provinces, participating adolescents reported 2.775 fewer absences than matched nonparticipants in the main analysis (Table 9, 795 observations).",
           "evidenceQuote": "La diferencia entre ambos grupos es de casi 3 días."
+        },
+        {
+          "authors": [
+            "Marianela Irupé Fernández"
+          ],
+          "year": 2018,
+          "title": "La evaluación de impacto de programas socioeducativos. Análisis de uno de los proyectos del programa centro de actividades juveniles en la provincia de Buenos Aires",
+          "journal": "Universidad Nacional de Luján, Trabajo Final de Graduación",
+          "url": "https://ri.unlu.edu.ar/server/api/core/bitstreams/a3359b05-662b-48c9-82f1-ef0823feeacf/content",
+          "methodology": "descriptive",
+          "sampleSize": 10,
+          "keyFinding": "At one Buenos Aires site, final grades fell by 0.52% among five CAJ attendees and by 5.29% among five enrolled nonattendees between the 2015 and 2016 school years (conclusions, p. 86).",
+          "evidenceQuote": "no ha impactado de manera sustancial en el desempeño académico de los jóvenes seleccionados"
         }
       ],
       "note": "The CIPPEC report follows the national CAJ model in Buenos Aires, Catamarca, Misiones and Tucumán. The outcome-specific sample size below is for its absenteeism estimate.",
@@ -100,7 +113,8 @@
         "Web search | Argentina Youth Activity Centers CAJ after school impact evaluation retention dropout Argentina PNEE [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
         "Web search | Argentina \"Centros de Actividades Juveniles\" CAJ evaluación impacto abandono permanencia secundaria comparacion [domains: scielo.org.ar, argentina.gob.ar, edu.ar, conicet.gov.ar, cippec.org, scholar.google.com]",
         "Opened | CIPPEC evaluation and Table 9, https://www.cippec.org/wp-content/uploads/2019/12/evaluacion_caj.pdf",
-        "Opened | Universidad Nacional de Luján independent CAJ thesis, https://ri.unlu.edu.ar/items/ca422d52-2ab1-4cc8-a407-1b19aa5c5cbe"
+        "Opened | Universidad Nacional de Luján independent CAJ thesis, https://ri.unlu.edu.ar/items/ca422d52-2ab1-4cc8-a407-1b19aa5c5cbe",
+        "Opened | Full UNLu thesis, https://ri.unlu.edu.ar/server/api/core/bitstreams/a3359b05-662b-48c9-82f1-ef0823feeacf/content"
       ]
     },
     {
@@ -141,11 +155,11 @@
           "title": "The impacts of studying abroad: Evidence from a government-sponsored scholarship programme in Brazil",
           "journal": "WIDER Working Paper 2023/49",
           "doi": "10.35188/UNU-WIDER/2023/357-4",
-          "url": "https://www.wider.unu.edu/publication/impacts-studying-abroad",
+          "url": "https://www.econstor.eu/bitstream/10419/283745/1/wp2023-049.pdf",
           "methodology": "instrumental-variables",
-          "sampleSize": 19245,
-          "keyFinding": "Among scholarship applicants from Brazilian federal universities, the study estimated lower domestic postgraduate enrollment and detected no effect on formal employment or firm ownership after approval.",
-          "evidenceQuote": "we do not find effects on the probability of working in the formal labour market, or as formal entrepreneurs"
+          "sampleSize": 14271,
+          "keyFinding": "Among applicants from Brazilian federal universities, scholarship approval lowered estimated domestic postgraduate enrollment by 12.5 percentage points in the first three years after applying and by 7.1 points in years four to six (Table 5, 14,271 observations per estimate).",
+          "evidenceQuote": "Approved applicants are 12.5 percentage points (p.p.) less likely to pursue a postgraduate degree"
         },
         {
           "authors": [
@@ -157,8 +171,9 @@
           "doi": "10.55532/1806-8944.2017.17",
           "url": "https://publicacoes.tesouro.gov.br/index.php/cadernos/article/view/17",
           "methodology": "matching",
-          "keyFinding": "Brazilian exchange participants in the program showed a positive association with subject-specific ENADE scores in STEM, with no corresponding association in health or earth sciences, and the separate higher-education census analysis found more enrollment suspensions and slower completion.",
-          "evidenceQuote": "os alunos do programa trancam mais e demoram mais para se formar do que ambos os grupos de comparação"
+          "sampleSize": 11182,
+          "keyFinding": "Among Brazilian STEM students assessed in ENADE 2014, former scholarship recipients scored an estimated 2.47–2.66 points higher on the subject-specific component than matched students who went on other exchanges (Table 5).",
+          "evidenceQuote": "o coeficiente se reduz, caindo para 2,4 pontos de diferença, segundo o algoritmo de kernel, e para 2,6"
         },
         {
           "authors": [
@@ -184,7 +199,8 @@
         "Web search | \"The impacts of studying abroad\" Science without Borders Brazil WIDER journal publication Araujo 2025 impact scholarships Enade labor independent evaluations IPEA",
         "Opened | UNU-WIDER applicant study, https://www.wider.unu.edu/publication/impacts-studying-abroad",
         "Opened | Tesouro Nacional journal article and PDF, https://publicacoes.tesouro.gov.br/index.php/cadernos/article/view/17",
-        "Opened | ANPEC Sul paper, https://www.anpec.org.br/sul/2022/submissao/files_I/i8-6172c1c32ae85becc11326203533fde8.pdf"
+        "Opened | ANPEC Sul paper, https://www.anpec.org.br/sul/2022/submissao/files_I/i8-6172c1c32ae85becc11326203533fde8.pdf",
+        "Opened | UNU-WIDER full paper via EconStor, https://www.econstor.eu/bitstream/10419/283745/1/wp2023-049.pdf"
       ]
     },
     {
@@ -210,7 +226,7 @@
     {
       "id": "chile-modalidad-jardin-comunicacional-1996",
       "verdict": "NONE_FOUND",
-      "note": "The communicational modality became part of Programa Educativo para la Familia alongside CASH. Current monitoring and the CEDEP/Focus diagnostic describe implementation. Sala Cuna and CASH studies concern different modalities, and BIPS records a DIPRES review of the broader family program.",
+      "note": "The communicational modality and CASH are separate components of Programa Educativo para la Familia. The 2026 DIPRES panel found that monitoring was largely operational and could not establish effects for participants. The 1998 and CEDEP evidence for CASH and studies of Sala Cuna cover other modalities.",
       "searched": [
         "Web search | Chile JUNJI \"Jardín Comunicacional\" evaluación impacto desarrollo infantil evaluación resultados niños",
         "Web search | Chile JUNJI communicational kindergarten impact evaluation home early childhood outcomes children",
@@ -218,7 +234,8 @@
         "Web search | Chile JUNJI \"Jardín Comunicacional\" evaluación impacto desarrollo infantil evaluación resultados niños [domains: scielo.cl, dipres.gob.cl, mineduc.cl, junji.gob.cl, uchile.cl, scholar.google.com]",
         "Web search | \"jardín comunicacional\" JUNJI evaluación CEDEP resultados estudio infantes modalidad radio tesis evaluación impacto",
         "Web search | \"jardín comunicacional\" \"evaluación\" JUNJI niñas radio desarrollo encuesta aprendizaje modalidades alternativas DIPRES",
-        "Web search | Chile \"Programa Educativo para la Familia\" JUNJI evaluación efectividad \"modalidad comunicacional\" CAF DIPRES CEDEP FOCUS"
+        "Web search | Chile \"Programa Educativo para la Familia\" JUNJI evaluación efectividad \"modalidad comunicacional\" CAF DIPRES CEDEP FOCUS",
+        "Opened | DIPRES 2026 review of both family-program components and its 1998 predecessor, https://www.dipres.gob.cl/597/articles-416569_r_ejecutivo_institucional.pdf?ts=1782269554 and https://www.dipres.gob.cl/597/articles-140931_informe_final.pdf"
       ]
     },
     {
@@ -242,7 +259,296 @@
         "Web search | Guatemala \"ley Pavón\" 1852 matrícula alfabetización escuelas parroquiales niñas historia educación impacto",
         "Web search | Guatemala 1852 Pavón public instruction law school attendance girls literacy economic history effect",
         "Web search | Guatemala 1852 Pavón public instruction law school attendance girls literacy economic history effect [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
-        "Web search | Guatemala \"ley Pavón\" 1852 matrícula alfabetización escuelas parroquiales niñas historia educación impacto [domains: scielo.org, mineduc.gob.gt, usac.edu.gt, uvg.edu.gt, scholar.google.com]"
+        "Web search | Guatemala \"ley Pavón\" 1852 matrícula alfabetización escuelas parroquiales niñas historia educación impacto [domains: scielo.org, mineduc.gob.gt, usac.edu.gt, uvg.edu.gt, scholar.google.com]",
+        "Web search | Guatemala ley Pavon 1852 series matrícula 1852 1855 1860 historia educación pública efecto Lourdes Asturias Rafael Carrera escuelas"
+      ]
+    },
+    {
+      "id": "honduras-programa-de-educacion-media-y-laboral-2004",
+      "verdict": "FOUND",
+      "proposedEvidence": "emerging",
+      "reason": "The employment annex compares trainees with similar nonparticipants sampled from a public-private job service, using recalled baseline measures and reporting limited detail on the statistical models.",
+      "studies": [
+        {
+          "authors": [
+            "Inter-American Development Bank"
+          ],
+          "year": 2013,
+          "title": "Informe de Terminación de Proyecto: Programa de Educación Media y Laboral (HO0202)",
+          "journal": "Inter-American Development Bank, Project Completion Report, PROEMPLEO 2011 annex",
+          "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=38340185",
+          "methodology": "quasi-experimental",
+          "sampleSize": 1943,
+          "keyFinding": "For Honduran youth entering the employment training component in 2008–2009, the 2011 follow-up survey of 1,151 entrants and 792 comparison registrants estimated about 12% higher medium-term labor earnings (PROEMPLEO annex, pp. 18–19).",
+          "evidenceQuote": "incrementar el ingreso laboral de los beneficiarios en el mediano plazo en alrededor del 12%"
+        }
+      ],
+      "note": "The employment finding covers the EPEM/PROEMPLEO subprogram and uses an independent comparison group of job-service registrants. The same completion report also summarizes comparative learning data for flexible secondary modalities, but says the increase in loan-funded enrollment could not be estimated directly.",
+      "searched": [
+        "Web search | Honduras \"Educación Media y Laboral\" HO0202 1552 PROFEM evaluación impacto empleo PROEMPLEO",
+        "Web search | Honduras HO0202 1552 secondary education and employment PASRAL Educatodos Proempleo impact evaluation project completion",
+        "Web search | Honduras HO0202 1552 secondary education and employment PASRAL Educatodos Proempleo impact evaluation project completion [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Honduras \"Educación Media y Laboral\" HO0202 1552 PROFEM evaluación impacto empleo PROEMPLEO [domains: scielo.org, se.gob.hn, unah.edu.hn, gob.hn, scholar.google.com, globalpartnership.org]",
+        "Web search | Honduras PROEMPLEO 1552 SF HO evaluation impacto grupo control jóvenes capacitación evaluación ex post IDB HO0202 EDUCATODOS SEMED",
+        "Web search | \"Evaluación de impacto\" \"González-Rozada\" \"PROEMPLEO\" Honduras trabajo ingreso entrenamiento EPEM filetype:pdf",
+        "Opened | IDB HO0202 completion report, including PROEMPLEO’s impact annex and the education annex, https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=38340185",
+        "Opened | IDB OVE's 2007–2010 Honduras program evaluation, https://publications.iadb.org/publications/english/document/Country-Program-Evaluation-Honduras-%282007-2010%29.pdf"
+      ]
+    },
+    {
+      "id": "honduras-todos-con-educacion-honduras-2003-2015-2002",
+      "verdict": "NONE_FOUND",
+      "note": "Econometría's 2016 final results evaluation explicitly says that it has no control group and does not measure impact. It tracks completion and learning against national targets. Studies of PROHECO and EDUCATODOS concern specific programs and are housed on those entries.",
+      "searched": [
+        "Web search | Honduras \"Todos con Educación\" \"Fast Track\" evaluación impacto sexto grado EFA resultados",
+        "Web search | Honduras Education for All Fast Track Initiative EFA FTI 2003 2015 evaluation learning Honduras cohort comparison GPE ICR IEG",
+        "Web search | Honduras Education for All Fast Track Initiative EFA FTI 2003 2015 evaluation learning Honduras cohort comparison GPE ICR IEG [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Honduras \"Todos con Educación\" \"Fast Track\" evaluación impacto sexto grado EFA resultados [domains: scielo.org, se.gob.hn, unah.edu.hn, gob.hn, scholar.google.com, globalpartnership.org]",
+        "Web search | \"Reporte de Resultados\" \"PLAN EFA\" Honduras 2003 2015 evaluación final logros Honduras Fast Track IEG",
+        "Opened | Econometría final results evaluation hosted by the World Bank, https://documents1.worldbank.org/curated/en/521791513885116772/pdf/P157204-12-21-2017-1513885111199.pdf"
+      ]
+    },
+    {
+      "id": "mexico-evaluacion-nacional-del-logro-academico-en-2006",
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "The studies use changes in test scores and score distributions to document inflation and test-administration failures, with descriptive benchmarks rather than a causal identification design.",
+      "studies": [
+        {
+          "authors": [
+            "Eduardo Backhoff",
+            "Sofía Contreras Roldán"
+          ],
+          "year": 2014,
+          "title": "“Corrupción de la medida” e inflación de los resultados de ENLACE",
+          "journal": "Revista Mexicana de Investigación Educativa",
+          "url": "https://www.scielo.org.mx/pdf/rmie/v19n63/v19n63a12.pdf",
+          "methodology": "descriptive",
+          "keyFinding": "For Mexican pupils in grades three, six, nine and twelve, the authors find marked inflation in ENLACE score trends relative to Excale and PISA and link the basic-education pattern to rankings, teacher incentives and weak external test supervision.",
+          "evidenceQuote": "Excale y pisa que se utilizaron como pruebas control"
+        },
+        {
+          "authors": [
+            "Humberto Gutiérrez Pulido",
+            "Martha Elena Aguiar Barrera",
+            "Porfirio Gutiérrez González"
+          ],
+          "year": 2020,
+          "title": "Evidencias de fallas de control y fraudes en los resultados de la prueba ENLACE en el nivel medio superior",
+          "journal": "Perfiles Educativos",
+          "doi": "10.22201/iisue.24486167e.2020.169.59168",
+          "url": "https://www.iisue.unam.mx/perfiles/articulo/2020-169-evidencias-de-fallas-de-control-y-fraudes-en-los-resultados-de-la-prueba-enlace-en-el-nivel-medio-superior.pdf",
+          "methodology": "descriptive",
+          "sampleSize": 6400000,
+          "keyFinding": "Across about 6.4 million Mexican upper-secondary mathematics scores from 2008–2014, the authors document a skew toward very high mathematics scores, including about 75,000 perfect results in 2013–2014, while upper-secondary reading scores showed no inflation.",
+          "evidenceQuote": "En contraste, en lectura en EMS sus resultados no se inflaron."
+        }
+      ],
+      "note": "The outcome is distortion of reported ENLACE scores. The Colima diagnostic-feedback intervention and Carrera Magisterial studies estimate effects of separately defined interventions that use ENLACE.",
+      "searched": [
+        "Web search | México ENLACE \"evaluación\" impacto publicación resultados ENLACE comportamiento docentes fraude rendimiento evaluación 2006",
+        "Web search | Mexico ENLACE testing policy public school test scores effects information accountability cheating test score inflation impact",
+        "Web search | Mexico ENLACE testing policy public school test scores effects information accountability cheating test score inflation impact [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | México ENLACE \"evaluación\" impacto publicación resultados ENLACE comportamiento docentes fraude rendimiento evaluación 2006 [domains: scielo.org.mx, coneval.org.mx, sep.gob.mx, inee.edu.mx, gob.mx, edu.mx, scholar.google.com]",
+        "Web search | ENLACE Mexico public school rankings effects enrollment information school choice ENLACE test disclosure impact evaluation Fabregas Mexico accountability ENLACE",
+        "Web search | México ENLACE \"corrupción de la medida\" evaluación incentivos ENLACE pruebas EXCALE PISA Backhoff",
+        "Web search | \"Evidencias de fallas de control y fraudes\" ENLACE autor 2020 DOI fraude anomalía comparaciones",
+        "Opened | Spanish articles in RMIE and Perfiles Educativos using journal PDFs"
+      ]
+    },
+    {
+      "id": "mexico-programa-escuelas-al-cien-2015",
+      "verdict": "NONE_FOUND",
+      "note": "SEP–UNESCO's case visits were qualitative and the state evaluation identified no impact estimates. Federal audits measure construction and delivery. The Michoacán study estimates determinants of infrastructure spending, with enrollment and dropout on the explanatory side.",
+      "searched": [
+        "Web search | México \"Escuelas al CIEN\" evaluación impacto aprendizaje logro educativo resultados comparación CONEVAL INIFED",
+        "Web search | Mexico Escuelas al CIEN school infrastructure impact evaluation achievement PLANEA differences in differences",
+        "Web search | Mexico Escuelas al CIEN school infrastructure impact evaluation achievement PLANEA differences in differences [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | México \"Escuelas al CIEN\" evaluación impacto aprendizaje logro educativo resultados comparación CONEVAL INIFED [domains: scielo.org.mx, coneval.org.mx, sep.gob.mx, inee.edu.mx, gob.mx, edu.mx, scholar.google.com]",
+        "Web search | \"escuelas al cien\" \"impacto\" comparación matrícula desempeño evaluación estudio resultados beneficiarias infraestructura -certificación -decreto",
+        "Web search | \"Escuelas al Cien\" evaluación resultados análisis cualitativo UNESCO bienestar asistencia percepción informe PDF"
+      ]
+    },
+    {
+      "id": "mexico-programa-nacional-de-educacion-2001-2006-2002",
+      "verdict": "NONE_FOUND",
+      "note": "Federal audits compare component outputs and access indicators with PRONAE targets. The plan includes programs evaluated separately, such as Escuelas de Calidad, and no evaluation that estimates effects of the national plan as a whole was verified.",
+      "searched": [
+        "Web search | México \"Programa Nacional de Educación 2001-2006\" evaluación resultados impacto metas escolarización PRONAE",
+        "Web search | Mexico National Education Program 2001-2006 evaluation effect access achievement national plan PRONAE",
+        "Web search | Mexico National Education Program 2001-2006 evaluation effect access achievement national plan PRONAE [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | México \"Programa Nacional de Educación 2001-2006\" evaluación resultados impacto metas escolarización PRONAE [domains: scielo.org.mx, coneval.org.mx, sep.gob.mx, inee.edu.mx, gob.mx, edu.mx, scholar.google.com]"
+      ]
+    },
+    {
+      "id": "mexico-red-satelital-de-television-educativa-1994",
+      "verdict": "RELATED_DOCUMENTED",
+      "relatedId": "mexico-telesecundaria",
+      "note": "The documented Telesecundaria record holds evaluations of access to schools that delivered televised instruction through Edusat after its launch. Those studies vary access to schools, so the link covers the documented use of the network in lower secondary education and does not estimate the network's independent effect or its effects in other channels.",
+      "searched": [
+        "Web search | México Red Edusat impacto evaluación resultados escuelas TV satelital 1994 telesecundaria telebachillerato ILCE",
+        "Web search | Mexico Edusat satellite network impact evaluation educational television 1994 effect rollout telesecundaria outcomes",
+        "Web search | Mexico Edusat satellite network impact evaluation educational television 1994 effect rollout telesecundaria outcomes [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | México Red Edusat impacto evaluación resultados escuelas TV satelital 1994 telesecundaria telebachillerato ILCE [domains: scielo.org.mx, coneval.org.mx, sep.gob.mx, inee.edu.mx, gob.mx, edu.mx, scholar.google.com]",
+        "Catalog check | Compared with documented entry mexico-telesecundaria at 10778a0e",
+        "Web search | \"edusat\" evaluation impact satellite rollout difference in differences Mexico 1994 transmission school graduation telebachillerato",
+        "Opened | Fabregas, Broadcasting Education, https://cega.berkeley.edu/wp-content/uploads/2020/03/Fabregas_PacDev2020.pdf"
+      ]
+    },
+    {
+      "id": "paraguay-plan-de-educacion-en-tiempos-de-pandemia-tu-2020",
+      "verdict": "NONE_FOUND",
+      "note": "Ministry surveys and school case studies describe remote access, platform use and perceptions. The pandemic studies do not isolate effects of the radio, television, printed material or online components of the national plan on learning or retention.",
+      "searched": [
+        "Web search | Paraguay \"Tu escuela en casa\" evaluación resultados aprendizaje impacto educación 2020 estudio comparación MEC",
+        "Web search | Paraguay Your School at Home remote education \"Tu Escuela en Casa\" evaluation achievement COVID 2020",
+        "Web search | Paraguay Your School at Home remote education \"Tu Escuela en Casa\" evaluation achievement COVID 2020 [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Paraguay \"Tu escuela en casa\" evaluación resultados aprendizaje impacto educación 2020 estudio comparación MEC [domains: scielo.iics.una.py, mec.gov.py, gob.py, edu.py, scholar.google.com]",
+        "Web search | \"Tu escuela en casa\" \"aprendizaje\" evaluación Paraguay comparación uso desempeño SNEPE aprendizaje Paraguay pandemia aprendizaje regresión",
+        "Opened | MEC journal's teacher study and the parents' and students' survey, https://ojs.mec.gov.py/index.php/rpe/article/download/133/300/811?inline=1 and https://portal.amelica.org/ameli/jatsRepo/156/1561883003/"
+      ]
+    },
+    {
+      "id": "peru-instituto-nacional-de-becas-y-credito-educativo-1972",
+      "verdict": "NONE_FOUND",
+      "note": "INABEC was absorbed into the Ministry of Education in 2007 and preceded the separately created 2012 PRONABEC. Agency histories and official statistics document award and credit administration, but evaluation studies of Beca 18 or Beca Permanencia cover later programs.",
+      "searched": [
+        "Web search | Perú INABEC \"crédito educativo\" becas evaluación impacto egresados beneficiarios Decreto Ley 19602",
+        "Web search | Peru INABEC educational credit scholarships 1972 evaluation treatment labor earnings historical outcomes",
+        "Web search | Peru INABEC educational credit scholarships 1972 evaluation treatment labor earnings historical outcomes [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Perú INABEC \"crédito educativo\" becas evaluación impacto egresados beneficiarios Decreto Ley 19602 [domains: scielo.org.pe, gob.pe, minedu.gob.pe, midis.gob.pe, grade.org.pe, edu.pe, scholar.google.com]",
+        "Catalog check | Compared with documented entry peru-programa-nacional-de-becas-y-credito-educativo-2012 at 10778a0e",
+        "Web search | Perú INABEC 1972 2007 estudio becas crédito educativo instituto resultados evaluación beneficiarios tesis \"INABEC\" impacto"
+      ]
+    },
+    {
+      "id": "peru-ley-n-14693-1963",
+      "verdict": "NONE_FOUND",
+      "note": "Studies document longer-run school expansion and the 1969 conflict over restrictions on fee exemptions. The historical reviews trace changes in access before and after the period without estimating an outcome attributable to Law 14693.",
+      "searched": [
+        "Web search | Perú \"14693\" gratuidad enseñanza educación 1963 1964 matrícula evaluación impacto expansión reforma",
+        "Web search | Peru free education Law 14693 1963 1964 Peru tuition abolition schooling attainment effects economic history",
+        "Web search | Peru free education Law 14693 1963 1964 Peru tuition abolition schooling attainment effects economic history [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Perú \"14693\" gratuidad enseñanza educación 1963 1964 matrícula evaluación impacto expansión reforma [domains: scielo.org.pe, gob.pe, minedu.gob.pe, midis.gob.pe, grade.org.pe, edu.pe, scholar.google.com]",
+        "Web search | Perú 1963 gratuidad educación Ley 14693 análisis escolaridad matrícula 1964 universidad Ayacucho decreto 006 protesta evidencia cohortes"
+      ]
+    },
+    {
+      "id": "peru-programa-de-mejoramiento-de-la-calidad-de-la-2000",
+      "verdict": "NONE_FOUND",
+      "note": "The IDB completion report says the baseline was late and a follow-up achievement comparison was still planned. It describes favorable innovation pilot findings without reporting a usable effect comparison. The OVE portfolio review and MECEP working papers did not yield a verified effect estimate for this operation.",
+      "searched": [
+        "Web search | Perú \"PE0170\" \"1237/OC-PE\" evaluación impacto educación secundaria programa mejoramiento calidad MECEP",
+        "Web search | Peru PE0170 1237/OC-PE secondary education improvement evaluation OVE IDB outcome impact project completion",
+        "Web search | Peru PE0170 1237/OC-PE secondary education improvement evaluation OVE IDB outcome impact project completion [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Perú \"PE0170\" \"1237/OC-PE\" evaluación impacto educación secundaria programa mejoramiento calidad MECEP [domains: scielo.org.pe, gob.pe, minedu.gob.pe, midis.gob.pe, grade.org.pe, edu.pe, scholar.google.com]",
+        "Web search | \"mejoramiento de la calidad de la educación secundaria\" Perú evaluación impacto MECEP grupo control 1237 1657984 OVE Peru IDB secondary 2000",
+        "Web search | GRADE CUANTO \"educación secundaria\" evaluación \"mejoramiento\" MECEP BID línea de base 2004 evaluación impacto Grupo de Análisis para el Desarrollo currículo",
+        "Opened | IDB project completion report downloaded by document number, https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=1657984",
+        "Opened | IDB OVE portfolio review, https://publications.iadb.org/en/review-idb-support-secondary-education-improving-access-quality-and-institutions-1995-2012"
+      ]
+    },
+    {
+      "id": "peru-programa-nacional-de-formacion-y-capacitacion-2007",
+      "verdict": "FOUND",
+      "proposedEvidence": "low",
+      "reason": "The national and local studies compare teacher performance before and after training without an untreated comparison group.",
+      "studies": [
+        {
+          "authors": [
+            "José Carlos Orihuela",
+            "Juan José Díaz"
+          ],
+          "year": 2009,
+          "title": "Informe final: Programa Nacional de Formación y Capacitación Permanente",
+          "journal": "Ministerio de Economía y Finanzas del Perú, Evaluaciones Independientes",
+          "url": "https://mef.gob.pe/contenidos/presu_publ/ppr/eval_indep/2008_informe_final_PRONAFCAP.pdf#page=76",
+          "methodology": "descriptive",
+          "sampleSize": 25199,
+          "keyFinding": "Among the 25,199 basic-education teachers who completed the 2007 training with available scores, the share at the sufficient level in mathematical reasoning rose from 1.7% at entry to 11.5% at exit (Table 33).",
+          "evidenceQuote": "este porcentaje aumentó en 9.8 puntos"
+        },
+        {
+          "authors": [
+            "Olga Isuiza Mozombite",
+            "Aymeé Pérez Talexio"
+          ],
+          "year": 2013,
+          "title": "Efecto de la modalidad virtual “PRONAFCAP-UNAP” en el desempeño profesional de los docentes de comunicación. Maynas-Región Loreto 2011",
+          "journal": "Universidad Nacional de la Amazonía Peruana, Tesis de Maestría",
+          "url": "https://repositorio.unapiquitos.edu.pe/items/061eb941-cbdf-4107-a92c-9f1f15e58e8b",
+          "methodology": "descriptive",
+          "sampleSize": 63,
+          "keyFinding": "The thesis reports statistically significant gains between pre- and post-tests on subject content and pedagogy among 63 communications teachers in the 2011 virtual training in Maynas, Loreto.",
+          "evidenceQuote": "incide, en forma significativa en el desempeño profesional referido a conocimientos sobre contenidos del Área y estrategias pedagógicas"
+        },
+        {
+          "authors": [
+            "Ángel Becerra Santa Cruz",
+            "Salomón Vásquez Villanueva",
+            "María Elizabeth Minaya Herrera",
+            "Humberto Rubén Huanca Callasaca"
+          ],
+          "year": 2021,
+          "title": "El PRONAFCAP y su práctica pedagógica en las instituciones educativas beneficiarias, región Puno",
+          "journal": "Tecnohumanismo",
+          "url": "https://www.tecnohumanismo.online/index.php/tecnohumanismo/article/view/6",
+          "methodology": "descriptive",
+          "sampleSize": 38,
+          "keyFinding": "The study reports significantly higher exit than entry scores among 38 History, Geography and Economics teachers who participated in the 2012–2013 specialized PRONAFCAP training in Puno.",
+          "evidenceQuote": "existe una diferencia significativa entre los resultados obtenidos en la prueba de entrada y en la prueba final"
+        }
+      ],
+      "note": "The working paper on student achievement concerns PELA's school-level Acompañamiento Pedagógico component. The retained evidence measures teacher test outcomes in PRONAFCAP itself.",
+      "searched": [
+        "Web search | Perú PRONAFCAP evaluación impacto capacitación docentes rendimiento alumnos resultados diferencias comparación",
+        "Web search | Peru PRONAFCAP national in service teacher training impact evaluation student learning teacher achievement 2007 Peru",
+        "Web search | Peru PRONAFCAP national in service teacher training impact evaluation student learning teacher achievement 2007 Peru [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Perú PRONAFCAP evaluación impacto capacitación docentes rendimiento alumnos resultados diferencias comparación [domains: scielo.org.pe, gob.pe, minedu.gob.pe, midis.gob.pe, grade.org.pe, edu.pe, scholar.google.com]",
+        "Web search | \"PRONAFCAP\" evaluación impacto rendimiento diferencias diferencias docentes Peru Mesinas Yamada",
+        "Web search | \"Efecto de la modalidad virtual\" \"PRONAFCAP-UNAP\" Loreto tesis docentes resumen muestra",
+        "Opened | MEF final report and institutional abstracts for Loreto and Puno",
+        "Opened | Carrillo Purin et al., PELA-focused TIER paper, https://repositorio.minedu.gob.pe/handle/20.500.12799/5902"
+      ]
+    },
+    {
+      "id": "uruguay-ley-3-939-1912",
+      "verdict": "NONE_FOUND",
+      "note": "Histories document enrollment after the new departmental schools opened, including women's participation by year. The records do not isolate the 1912 law from contemporaneous expansion in other secondary provision or provide comparable earlier access in the same departments.",
+      "searched": [
+        "Web search | Uruguay Ley 3939 liceos departamentales 1912 matrícula acceso efecto enseñanza secundaria historia económica",
+        "Web search | Uruguay departmental secondary schools expansion 1912 Batlle effect enrollment education schooling economic history",
+        "Web search | Uruguay departmental secondary schools expansion 1912 Batlle effect enrollment education schooling economic history [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Uruguay Ley 3939 liceos departamentales 1912 matrícula acceso efecto enseñanza secundaria historia económica [domains: scielo.edu.uy, ineed.edu.uy, gub.uy, edu.uy, scholar.google.com]",
+        "Web search | \"Territorios, bienestar y migración\" Uruguay liceos capitales 1912 repositorio educación migración efecto",
+        "Web search | Uruguay liceos departamentales 1912 ley 3939 consecuencias matrícula caída analfabetismo contraste 1911 1920 estudio economía acceso"
+      ]
+    },
+    {
+      "id": "uruguay-ley-5-463-1916",
+      "verdict": "NONE_FOUND",
+      "note": "The industrial education histories describe the 1916 statute and enrollment in the 1920s and 1930s, after subsequent organizational changes. No comparison estimates a change in participation or employment attributable to the free and compulsory provisions of Law 5.463.",
+      "searched": [
+        "Web search | Uruguay Ley 5463 1916 escuelas industriales gratuitas obligatoriedad Pedro Figari evaluación matrícula efecto trabajo",
+        "Web search | Uruguay 1916 industrial schools Law 5463 vocational compulsory education historical effects enrolment employment",
+        "Web search | Uruguay 1916 industrial schools Law 5463 vocational compulsory education historical effects enrolment employment [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Uruguay Ley 5463 1916 escuelas industriales gratuitas obligatoriedad Pedro Figari evaluación matrícula efecto trabajo [domains: scielo.edu.uy, ineed.edu.uy, gub.uy, edu.uy, scholar.google.com]"
+      ]
+    },
+    {
+      "id": "uruguay-programa-centros-educativos-abiertos-centro-2011",
+      "verdict": "NONE_FOUND",
+      "note": "The original INJU–MIDES evaluation of +Centro uses activity records, questionnaires and interviews to describe implementation and participants' perceptions. The comparison-group study of Liceos abiertos concerns the separate primary-to-secondary transition pilot absorbed by Tránsito Educativo.",
+      "searched": [
+        "Web search | Uruguay \"+Centro\" \"Centros Educativos Abiertos\" evaluación impacto retención resultados MIDES INEEd",
+        "Web search | Uruguay open schools Centros Educativos Abiertos +Centro weekend impact evaluation school dropout 2011",
+        "Web search | Uruguay open schools Centros Educativos Abiertos +Centro weekend impact evaluation school dropout 2011 [domains: worldbank.org, iadb.org, povertyactionlab.org, 3ieimpact.org, nber.org, repec.org, iza.org, ssrn.com, lacea.org]",
+        "Web search | Uruguay \"+Centro\" \"Centros Educativos Abiertos\" evaluación impacto retención resultados MIDES INEEd [domains: scielo.edu.uy, ineed.edu.uy, gub.uy, edu.uy, scholar.google.com]",
+        "Web search | Uruguay \"centros educativos abiertos\" \"liceos abiertos\" resultados evaluación 2011 MIDES UNICEF impacto promoción grupo comparación +centro",
+        "Web search | Planel Pena Lizbona +Centro Centros Educativos Abiertos evaluación 2012 2013 informe publicación DINEM pdf Uruguay",
+        "Opened | PAEMFE 2013 report on Liceos abiertos, https://www.paemfe.edu.uy/sites/default/files/documentos/Informes/2480/Contrato_2480_Informe_1erSemestre_2013.pdf",
+        "Opened | INJU–MIDES original +Centro evaluation, https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/622.pdf",
+        "Opened | MIDES review of the +Centro evaluation, https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/2019-09/inju-plan-de-accion-2015-2025-estudios.pdf#page=70"
       ]
     }
   ]
