@@ -1,0 +1,85 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "venezuela-capacitacion-laboral-para-jovenes-1993",
+      "verdict": "OK",
+      "current": "Financed vocational training for young people.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D",
+      "evidenceQuote": "\"oper_nm\":\"Capacitación Laboral para Jovenes\",\"apprvl_dt\":\"1993-12-22",
+      "note": "IDB loan. The IDB project list gives the name, the approval date and status Cerrado but no closing date and no objective text; iadb.org project and document pages return 403 to scripts, so no appraisal or completion document could be read. yearEnd stays empty; the summary says no more than the record."
+    },
+    {
+      "id": "venezuela-instituto-de-mejoramiento-profesional-del-1950",
+      "verdict": "UNDERSTATES",
+      "current": "Provided in-service professional education for teachers before becoming a constituent institute of the national teachers’ university.",
+      "proposedSummary": "Trained practicing primary school teachers who lacked a teaching degree, until it was merged into the Libertador Experimental Pedagogical University in 1988.",
+      "evidenceUrl": "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/2102/2145/4646",
+      "evidenceQuote": "con la finalidad de capacitar profesionalmente a las personas que prestan servicios docentes en la Educación Primaria sin poseer el título correspondiente",
+      "note": "Recovered held row (round 7). End year checked: the UPEL history and the 2024 UPEL notice both place the institute in the 27 June 1988 consolidation act."
+    },
+    {
+      "id": "venezuela-instituto-universitario-politecnico-de-las-1974",
+      "verdict": "OK",
+      "current": "Created a public polytechnic institute offering higher education to members of the armed forces and the wider community.",
+      "evidenceUrl": "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf",
+      "evidenceQuote": "Se deroga el Decreto Nº 1.587 de fecha 3 de febrero de 1974 ... mediante el cual fue creado el Instituto Universitario Politécnico de las Fuerzas Armadas Nacionales"
+    },
+    {
+      "id": "venezuela-mision-vuelvan-caras-2004",
+      "verdict": "OK",
+      "current": "Trained unemployed adults in trades and supported their organization into cooperatives.",
+      "evidenceUrl": "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/71/12/7/75643527_ve20071127/75643527_ve20071127.pdf",
+      "evidenceQuote": "denominará en lo adelante 'Misión Che Guevara'",
+      "note": "Recovered held row (round 7). End year checked against the 2007 renaming decree 5704 recorded in sources."
+    },
+    {
+      "id": "venezuela-programa-de-ampliacion-y-mejoramiento-de-la-2005",
+      "verdict": "OK",
+      "current": "Proposed expanding access to early childhood and basic education through an IDB loan that was later canceled.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D",
+      "evidenceQuote": "\"publc_sts_nm\":\"Cancelado\"",
+      "note": "IDB record: approved 2005-11-30, signed 2006-11-14, status Cancelado. No cancellation date or disbursement record is reachable (iadb.org returns 403), so yearEnd stays empty and the summary does not claim it never took effect."
+    },
+    {
+      "id": "venezuela-programa-de-modernizacion-y-fortalecimiento-de-1993",
+      "verdict": "OK",
+      "current": "Financed modernization and institutional strengthening in basic education.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0090%22%7D",
+      "evidenceQuote": "\"oper_nm\":\"Modernización y Fortalecimiento Educación Básica\",\"apprvl_dt\":\"1993-11-10",
+      "note": "IDB loan. The IDB project list gives the name, the approval date and status Cerrado but no closing date and no objective text; iadb.org project and document pages return 403 to scripts, so no appraisal or completion document could be read. yearEnd stays empty; the summary says no more than the record. The IDB title is \"Modernización y Fortalecimiento Educación Básica\"; the row adds \"Programa de ... de la\"."
+    },
+    {
+      "id": "venezuela-universidad-bolivariana-de-venezuela-2003",
+      "verdict": "OK",
+      "current": "Creates a national experimental public university with its own legal personality and authority to establish additional campuses.",
+      "evidenceUrl": "https://tile.loc.gov/storage-services/service/ll/llflg/75/64/35/27/_v/e2/00/30/72/2/75643527_ve20030722/75643527_ve20030722.pdf",
+      "evidenceQuote": "Decreto N° 2.517 ... mediante el cual se crea la Universidad Bolivariana de Venezuela"
+    },
+    {
+      "id": "venezuela-universidad-nacional-abierta-1977",
+      "verdict": "OK",
+      "current": "Creates a public university that offers degree programs through distance learning and a network of local centers.",
+      "evidenceUrl": "https://sites.google.com/view/unacla/historia",
+      "evidenceQuote": "el 27 de septiembre de 1977 por Decreto Presidencial Nº 2398, publicado en Gaceta Oficial Nº 31328 se crea la UNIVERSIDAD NACIONAL ABIERTA",
+      "note": "Year source is a UNA local-center history page (the official una.edu.ve history page renders only with JavaScript). Accepted under the history-page rule."
+    },
+    {
+      "id": "venezuela-universidad-nacional-experimental-politecnica-de-1999",
+      "verdict": "OK",
+      "current": "Establishes an experimental public polytechnic university with its own legal personality and regional campuses.",
+      "evidenceUrl": "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf",
+      "evidenceQuote": "Se crea la Universidad Nacional Experimental Politécnica de las Fuerzas Armadas Nacionales (UNEFA), con personalidad jurídica y patrimonio propio",
+      "note": "No later decree replacing Decree 115 was found; the university still operates under the current name (OPSU 2025 catalog)."
+    },
+    {
+      "id": "venezuela-universidad-pedagogica-experimental-libertador-1983",
+      "verdict": "OK",
+      "current": "Establishes a national university specializing in teacher education, research and professional development.",
+      "evidenceUrl": "https://espacio.digital.upel.edu.ve/index.php/TGM/article/download/917/777/2547",
+      "evidenceQuote": "por Decreto Presidencial No. 2176, de fecha 28 de Julio de 1983 se crea la Universidad Pedagógica Experimental Libertador"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "colombia-decreto-3156-de-1968-1968",
+      "verdict": "OK",
+      "current": "Reorganized the National University Fund as ICFES to help oversee higher education and provide technical, administrative and financial support to universities.",
+      "evidenceUrl": "https://www.jesuspinzonortiz.com/camara/basedoc/decreto/1976/decreto_0089_1976.html",
+      "evidenceQuote": "deroga el Decreto 3156 de 1968 y las demás disposiciones que le sean contrarias",
+      "note": "Recovered held row (round 7). Checked the end year: article 22 of Decree 89 of 1976, in the chamber compilation, expressly repeals Decree 3156; Decree 81 of 1980 cites the 1976 decree as 039, a numbering discrepancy already noted on the row."
+    },
+    {
+      "id": "colombia-decreto-80-de-1980-1980",
+      "verdict": "OK",
+      "current": "Set the framework for postsecondary education and distinguished technical, technological, university and advanced training.",
+      "evidenceUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=67073",
+      "evidenceQuote": "La educación superior se ofrece ... en las modalidades educativas de formación Intermedia profesional, formación tecnológica, formación universitaria y formación avanzada o de postgrado"
+    },
+    {
+      "id": "colombia-decreto-81-de-1980-1980",
+      "verdict": "UNDERSTATES",
+      "current": "Reorganized ICFES and gave it responsibility for higher education information, technical assistance and state examinations.",
+      "proposedSummary": "Reorganized ICFES as the government agency for higher education, with powers to approve new institutions, license and evaluate programs, and run the state examinations for university entry.",
+      "evidenceUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=76073",
+      "evidenceQuote": "Decidir sobre las solicitudes de licencias de funcionamiento o de aprobación de todos los programas de educación superior y suspenderlas o cancelarlas",
+      "note": "The decree gives ICFES licensing, evaluation and feasibility-approval powers (art. 2 f to h) and the state examinations (art. 18); \"higher education information\" is not among its functions."
+    },
+    {
+      "id": "colombia-decreto-82-de-1980-1980",
+      "verdict": "OK",
+      "current": "Set the National University’s academic and administrative organization, governing bodies and institutional autonomy.",
+      "evidenceUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?nora=79915&i=79915",
+      "evidenceQuote": "La autonomía que en este Decreto se consagra, es la capacidad jurídica y económica de la Universidad para organizarse, gobernarse"
+    },
+    {
+      "id": "colombia-decreto-89-de-1976-1976",
+      "verdict": "WRONG",
+      "current": "Assigned ICFES higher education oversight and required it to maintain enrollment and results records and run a university qualification test.",
+      "proposedSummary": "Made ICFES the auxiliary body for higher education oversight, with duties to set minimum curricula, keep university grade records and assess secondary school students for the education ministry.",
+      "evidenceUrl": "https://www.jesuspinzonortiz.com/camara/basedoc/decreto/1976/decreto_0089_1976.html",
+      "evidenceQuote": "Realizara como servicio especial al Ministerio de Educación, la prueba de calificación y seguimiento de los alumnos de educación básica, media o Intermedia",
+      "note": "The test in article 6 is for basic and secondary students, not a university qualification test, and the records are of university grades, not enrollment."
+    },
+    {
+      "id": "colombia-decreto-ley-1210-de-1993-1993",
+      "verdict": "OK",
+      "current": "Defines the National University’s autonomy, academic and administrative organization, and special rules for staff and assets.",
+      "evidenceUrl": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4824",
+      "evidenceQuote": "deroga todas las disposiciones que le sean contrarias, especialmente el Decreto-ley 82 de 1980"
+    },
+    {
+      "id": "colombia-educacion-superior-a-distancia-1985",
+      "verdict": "OK",
+      "current": "Financed a distance higher education project.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO0053%22%7D",
+      "evidenceQuote": "\"oper_nm\":\"Educación Superior a Distancia\",\"apprvl_dt\":\"1985-01-09",
+      "note": "IDB loan. The IDB project list gives the name, the approval date and status Cerrado but no closing date and no objective text; iadb.org project and document pages return 403 to scripts, so no appraisal or completion document could be read. yearEnd stays empty; the summary says no more than the record."
+    },
+    {
+      "id": "colombia-ley-66-de-1867-1867",
+      "verdict": "OK",
+      "current": "Authorized the executive to establish the National University in Bogotá and organize its constituent schools.",
+      "evidenceUrl": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+      "evidenceQuote": "Autorizase plenamente al Poder Ejecutivo para que entre en arreglos ... con el objeto de obtener la organización de una Universidad en la capital",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1935 (Ley 68 de 1935, per revista.unal.edu.co)",
+          "correct": "held: no source names the instrument that replaced Ley 66 de 1867",
+          "evidenceUrl": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20026%20de%201876.pdf",
+          "note": "The status source says López Pumarejo set out to \"reconstituir la Universidad Nacional\" through Ley 68 de 1935 but never mentions Ley 66 de 1867 or a replacement. Ley 26 de 1876 had already set out the university's schools and repealed contrary provisions, and round 6 held the row because several later laws reorganized the university. Moved to held (statusUrl and yearEnd removed)."
+        }
+      ],
+      "note": "Recovered held row (round 7), moved back to held. Summary is accurate, but the end year is not sourced."
+    },
+    {
+      "id": "colombia-ley-91-de-1989-1989",
+      "verdict": "OK",
+      "current": "Creates a national fund to pay teachers’ statutory benefits and arrange medical care for members.",
+      "evidenceUrl": "https://www.corteconstitucional.gov.co/Relatoria/2024/T-271-24.htm",
+      "evidenceQuote": "De acuerdo con la Ley 91 de 1989, el FOMAG es una cuenta especial de la Nación ... que tiene como fin garantizar la prestación de los servicios de salud"
+    },
+    {
+      "id": "colombia-plan-decenal-de-desarrollo-educativo-1996-2005-1996",
+      "verdict": "OK",
+      "current": "Set national goals for access, educational quality and stronger participation in school and sector governance.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1621/article-130233.html",
+      "evidenceQuote": "Este proceso inició con el balance del anterior Plan Decenal 1996-2005, \"La Educación un compromiso de todos\""
+    },
+    {
+      "id": "colombia-plan-nacional-decenal-de-educacion-2006-2016-2007",
+      "verdict": "OK",
+      "current": "Set national education priorities for equitable access, retention and quality, and linked the plans of governments and education institutions to those priorities.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1621/article-130233.html",
+      "evidenceQuote": "Desde este viernes 3 de agosto tendrá lugar la cuarta y última fase del Plan Decenal",
+      "note": "yearStart 2007 rests on the ministry account of the final national phase (August 2007, after the consultation that ended on 15 January 2007). Accepted."
+    },
+    {
+      "id": "colombia-prestamo-birf-2192-co-1982",
+      "verdict": "UNDERSTATES",
+      "current": "Funded rural primary education subprojects for teacher training, learning materials, equipment and school repairs.",
+      "proposedSummary": "Funded regional subprojects that spread the Escuela Nueva rural school model through textbooks, furniture, equipment, supervision, teacher training and school repairs.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/196771468021877543/pdf/multi-page.pdf",
+      "evidenceQuote": "These inputs were used to replicate the highly successful school model developed in Colombia and known as Escuela Nueva.",
+      "note": "Not a duplicate of the documented colombia-escuela-nueva entry: this is the World Bank loan that financed its expansion."
+    },
+    {
+      "id": "colombia-prestamo-birf-552-co-1968",
+      "verdict": "OK",
+      "current": "Built and equipped secondary schools that combined academic classes with preparation for skilled work.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/113771468914954363/pdf/multi0page.pdf",
+      "evidenceQuote": "The project consisted of the construction and equipment of ten comprehensive co-educational secondary schools (Institutos Nacionales de Educacion Media, INEM)",
+      "note": "yearEnd 1974 follows the audit (\"Final Closing Date May 17, 1974\"), not the project list (1973). Accepted."
+    },
+    {
+      "id": "colombia-prestamo-birf-679-co-1970",
+      "verdict": "OVERSTATES",
+      "current": "Extended diversified secondary education by funding school construction, equipment and methods for teaching industrial and agricultural subjects.",
+      "proposedSummary": "Financed more diversified secondary schools (INEMs) in the larger cities after the First Education Project; the two loans together produced 19 such schools between 1970 and 1975.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/521151468019797642/pdf/multi-page.pdf",
+      "evidenceQuote": "Those two projects produced 19 diversified secondary schools (INEMs, Institutos Nacionales de Educacion Media) between 1970-1975.",
+      "note": "No source describes teaching methods for industrial and agricultural subjects under this loan; the project list has no abstract and only the Third Project completion report describes it."
+    },
+    {
+      "id": "colombia-prestamo-birf-920-co-1973",
+      "verdict": "OK",
+      "current": "Funded shared school workshops and laboratories, new rural secondary schools and training for technical teachers.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/521151468019797642/pdf/multi-page.pdf",
+      "evidenceQuote": "Its main objective concentrated on the improvement and expansion of diversified secondary education in medium-sized cities and rural areas."
+    },
+    {
+      "id": "colombia-programa-de-ampliacion-de-cobertura-de-la-1991",
+      "verdict": "OK",
+      "current": "Provided vouchers toward private secondary school tuition for low-income pupils and renewed them for students who progressed in school.",
+      "evidenceUrl": "https://eml.berkeley.edu/~saez/course131/angristetalAER02.pdf",
+      "evidenceQuote": "vouchers could only be renewed for those pupils who did not repeat grades",
+      "note": "yearEnd stays empty: the World Bank says only that PACES \"ended more than ten years ago\". Accepted."
+    },
+    {
+      "id": "colombia-programa-de-apoyo-al-plan-de-educacion-de-2012",
+      "verdict": "UNDERSTATES",
+      "current": "Supported the education ministry’s efforts to reduce territorial gaps in school coverage and quality.",
+      "proposedSummary": "Financed the education ministry's decentralized school management, citizenship and human rights education in basic schools, and wider access to technical and technological higher education.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO-L1093%22%7D",
+      "evidenceQuote": "(iii) aumentar el acceso y la graduación en la educación técnica y tecnológica a través del fortalecimiento de la oferta actual",
+      "note": "IDB loan; the record gives no closing date, so yearEnd stays empty."
+    },
+    {
+      "id": "colombia-programa-nuevo-sistema-escolar-1999",
+      "verdict": "OK",
+      "current": "Funded changes to school management through the New School System Program.",
+      "evidenceUrl": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO0142%22%7D",
+      "evidenceQuote": "\"oper_nm\":\"Programa Nuevo Sistema Escolar\",\"apprvl_dt\":\"1999-09-22",
+      "note": "IDB loan. The IDB project list gives the name, the approval date and status Cerrado but no closing date and no objective text; iadb.org project and document pages return 403 to scripts, so no appraisal or completion document could be read. yearEnd stays empty; the summary says no more than the record."
+    },
+    {
+      "id": "colombia-proyecto-de-educacion-rural-2000",
+      "verdict": "OK",
+      "current": "Funded rural schooling through flexible education models and helped municipalities plan and manage rural education services.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/597691467994603616/pdf/ICR3457-P082908-Box394889B-PUBLIC-Discosed-5-26-16.pdf",
+      "evidenceQuote": "increase rural population's access to quality education from preschool to upper secondary level",
+      "note": "One entry for the two phases of the same adaptable program loan (P050578, 2000-2006, and P082908, 2008-2015). Accepted."
+    }
+  ]
+}

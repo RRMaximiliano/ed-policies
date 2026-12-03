@@ -264,7 +264,7 @@ const G = [
     yearExpect: ["Instituto de Mejoramiento Profesional del Magisterio", "resolución número 2.237 del 17 de noviembre de 1950"],
     yearEnd: 1988,
     active: false,
-    summary: "Provided in-service professional education for teachers before becoming a constituent institute of the national teachers’ university.",
+    summary: "Trained practicing primary school teachers who lacked a teaching degree, until it was merged into the Libertador Experimental Pedagogical University in 1988.",
     statusUrl: "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/",
     statusExpect: ["27 de junio de 1988", "la consolidación incluyó al Instituto de Mejoramiento Profesional del Magisterio"],
     note: "The UPEL rector identifies the institute as one of the bodies incorporated under the consolidation act. The institute continued as a UPEL constituent unit from 1988.",
