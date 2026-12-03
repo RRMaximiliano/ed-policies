@@ -1,0 +1,824 @@
+{
+  "base": "8d4bf5a8",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T18:00:00Z",
+  "scope": "The 198 listed entries round 8 added: name (Spanish-speaking countries) and summaryShort, read against the English and nameLocal for meaning, tense, official names and natural Latin American Spanish, and loan entries for \"financed\" turned into \"created\" or \"implemented\" (none found). Every decree, law and loan number in a Spanish name was checked against the record instrument reference; the World Bank loan numbers (3414-CR, 4332-ME, 7887-MX, 8132-MX, 8314-MX, 2208-PE) and the Spanish titles of P111661, P126297, P147244, P163437 and P122194 against the World Bank documents API; the Bolivian foundation name in DS 24240 against the decree text summary.",
+  "results": [
+    {
+      "id": "antigua-and-barbuda-universal-secondary-education-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-comision-nacional-de-aprendizaje-y-orientacion-1944",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-consejo-nacional-de-educacion-1881",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-23-351-1986",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-419-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-conectar-igualdad-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-de-apoyo-a-la-politica-de-mejoramiento-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-programa-de-mejoramiento-del-sistema-educativo-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-proyecto-de-formacion-continua-2007",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "name",
+          "before": "Proyecto de Desarrollo de un Sistema de Formación Continua",
+          "after": "Proyecto de Inversión en Formación Profesional Continua y Empleo",
+          "why": "The translator name is not found in the World Bank documents for P095514 (loan 7474-AR) or in a web search; the Spanish-language project documents in the World Bank documents API title the project \"Proyecto de Inversión en Formación Profesional Continua y Empleo\"."
+        }
+      ]
+    },
+    {
+      "id": "bahamas-bahamas-education-sector-transformation-project-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-common-entrance-examination-1966",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-of-1836-1836",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-of-1841-1841",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-popular-education-act-1847",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-universal-pre-primary-education-program-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-criterion-referenced-test-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-edna-nicholls-centre-1998",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Ofrece un centro donde estudiantes de secundaria cumplen suspensiones de 10 días...",
+          "after": "Administra un centro donde estudiantes de secundaria cumplen suspensiones de 10 días...",
+          "why": "\"Runs a suspension centre\": the ministry administers the centre; \"Ofrece un centro\" is unnatural."
+        }
+      ]
+    },
+    {
+      "id": "barbados-education-act-1858",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-free-bus-fares-for-students-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-resumption-of-payment-of-tuition-fees-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-student-revolving-loan-fund-act-2025-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-university-of-the-west-indies-tuition-fees-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-belize-junior-achievement-test-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-belize-national-examination-1980",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-belize-national-selection-examination-1982",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-primary-school-examination-1999",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-decreto-de-25-de-agosto-de-1845-1845",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-decreto-supremo-n-22105-1988",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-decreto-supremo-n-24240-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-estatuto-general-de-ensenanza-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-i-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-ii-1999",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-instituto-nacional-de-estudos-e-pesquisas-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-instituto-nacional-de-pedagogia-1937",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-complementar-n-220-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-n-11-274-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-n-11-645-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-n-15-100-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-politica-nacional-de-educacao-digital-2023",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-um-computador-por-aluno-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-projeto-de-apoio-a-implementacao-do-novo-ensino-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-projeto-de-formacao-profissional-1987",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-projeto-educacao-basica-no-nordeste-ii-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-projeto-educacao-basica-no-nordeste-iii-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-do-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-do-transporte-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-7-de-1981-1981",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-escuela-normal-de-preceptores-1842",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-18-433-1985",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-21-728-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-becas-bicentenario-de-postgrado-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-proyecto-ciencia-para-la-economia-del-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-proyecto-de-financiamiento-para-resultados-en-la-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-proyecto-de-fortalecimiento-de-las-universidades-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-1781-de-2003-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-1860-de-1994-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-3011-de-1997-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-4807-de-2011-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-481-de-2025-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ministerio-de-instruccion-publica-1886",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-secretaria-de-instruccion-publica-1880",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-unidad-administrativa-especial-de-alimentacion-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-fundamental-de-instruccion-publica-1885",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-organica-del-colegio-de-licenciados-en-1950",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-organica-del-colegio-de-licenciados-y-1972",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-programa-de-informatica-educativa-1988",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-programa-para-el-mejoramiento-de-la-calidad-de-1991",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominica-clifton-dupigny-community-college-1983",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominica-national-textbook-scheme-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominica-sixth-form-college-1975",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominica-technical-college-1972",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-1398-sobre-organizacion-1937",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-1776-1879",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-76-1846",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ordenanza-2-93-1993",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-plan-estrategico-de-la-gestion-educativa-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-programa-de-apoyo-al-plan-decenal-de-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-programa-multifase-para-la-equidad-de-la-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-proyecto-de-apoyo-al-pacto-nacional-para-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-segundo-prestamo-individual-para-el-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-conservatorio-nacional-de-musica-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-conservatorio-nacional-de-musica-y-declamacion-1900",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-reformatoria-a-la-ley-organica-de-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-reformatoria-de-la-ley-organica-de-2021",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-plan-educativo-aprendamos-juntos-en-casa-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-reglamento-a-la-ley-organica-de-educacion-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-reglamento-general-a-la-ley-organica-de-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ser-bachiller-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-servicio-de-atencion-familiar-para-la-primera-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-conociendo-mis-logros-2021",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-infraestructura-educativa-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-modalidades-educativas-flexibles-2005",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-sistema-de-educacion-a-distancia-1982",
+      "verdict": "OK"
+    },
+    {
+      "id": "grenada-caribbean-primary-exit-assessment-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "grenada-student-loan-scheme-sixth-loan-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "grenada-universal-secondary-education-policy-2023",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-acuerdo-gubernativo-165-96-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-proyecto-de-calidad-educativa-y-ampliacion-de-la-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-basic-education-access-and-management-support-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-education-policy-and-five-year-development-plan-1995",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-national-education-leadership-academy-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-primary-education-improvement-program-1989",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-strategic-plan-2008-2013-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-university-of-guyana-tuition-fee-policy-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-appui-a-la-restructuration-du-secteur-de-l-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-appui-au-plan-d-education-et-de-reforme-en-haiti-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-augmenter-l-acces-a-une-education-de-qualite-en-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-fonds-catalytique-de-l-initiative-de-mise-en-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-institut-national-de-formation-professionnelle-1973",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-projet-de-reconstruction-scolaire-d-urgence-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-acuerdo-numero-dos-del-consejo-de-educacion-1989",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-decreto-ejecutivo-no-587-1978",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-decreto-legislativo-no-192-2001-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-decreto-legislativo-numero-35-de-1950-1950",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-cost-sharing-programme-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-human-employment-and-resource-training-change-of-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-primary-education-support-project-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-support-for-education-sector-reform-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-organica-del-instituto-politecnico-nacional-1956",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-organica-del-instituto-politecnico-nacional-1974",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-organica-del-instituto-politecnico-nacional-1981",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-primer-prestamo-para-politicas-de-desarrollo-de-2010",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-proyecto-de-educacion-inicial-1992",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-proyecto-de-financiamiento-de-la-educacion-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-secretaria-del-despacho-de-instruccion-publica-y-1905",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-segundo-prestamo-para-politicas-de-desarrollo-de-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-tercer-prestamo-para-politicas-de-desarrollo-de-2013",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-18-de-1981-1981",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-28-de-1997-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-34-de-1995-por-la-cual-se-derogan-modifican-1995",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-40-de-1997-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-40-de-2005-2005",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-50-de-2002-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-89-de-1941-organica-de-educacion-1941",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-programa-de-desarrollo-educativo-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-reforma-educativa-de-1975-1975",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Reorganizó el sistema educativo nacional e introdujo programas piloto en las escuelas.",
+          "after": "Introdujo una reorganización del sistema educativo nacional y programas piloto en las escuelas.",
+          "why": "The English says the reform introduced a reorganization (it was repealed in 1979); \"Reorganizó\" states the reorganization was carried out."
+        }
+      ]
+    },
+    {
+      "id": "paraguay-agenda-educativa-2013-2018-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-construccion-de-una-red-de-telecomunicaciones-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-decreto-ley-n-31-003-1968",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-dotacion-de-textos-a-estudiantes-y-guias-2015",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-n-1692-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-paraguay-2020-enfrentemos-el-desafio-educativo-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-plan-estrategico-de-educacion-paraguay-2020-la-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-programa-de-mejoramiento-de-la-educacion-inicial-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-escuela-normal-de-varones-1905",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-evaluacion-nacional-de-logros-de-aprendizaje-2023",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-inversion-en-capital-humano-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-inversion-en-capital-humano-ii-2021",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-n-12502-1955",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-n-15519-1965",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-n-30797-2018",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-mejoramiento-y-ampliacion-de-los-servicios-de-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-programa-de-mejoramiento-de-la-calidad-de-la-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-proyecto-de-educacion-agricola-superior-1982",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-proyecto-de-mejoramiento-del-sistema-nacional-de-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-proyecto-para-la-mejora-de-la-calidad-de-la-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-kitts-and-nevis-one-to-one-laptop-project-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-kitts-and-nevis-special-education-unit-1982",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-caribbean-primary-exit-assessment-2020",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-education-amendment-act-2007-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-education-ordinance-1851",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-education-ordinance-1859",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-government-normal-school-1857",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-junior-secondary-education-1973",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-national-enrichment-and-learning-programme-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-ordinance-for-the-promotion-of-education-and-1848",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-tvet-institute-2024",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-lucia-universal-secondary-education-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-basic-education-project-1996",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-basic-education-project-ii-2004",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-education-ordinance-1893-1893",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-education-sector-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "saint-vincent-and-the-grenadines-one-laptop-per-student-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-algemeene-schoolwetten-1817",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-implementatieplan-onderwijs-binnenland-2008-2015-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-nationale-onderwijsvisie-2035-en-onderwijs-2026",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-programma-effectievere-scholen-suriname-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-reglement-op-het-lager-schoolwezen-en-onderwijs-1834",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-stichting-polytechnic-college-suriname-1997",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-college-of-science-technology-and-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-common-entrance-examination-1961",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-education-policy-paper-1993-2003-1994",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-education-sector-strategic-plan-2011-2012",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-inclusive-education-policy-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-secondary-entrance-assessment-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-n-350-022-2022",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-n-72-017-2017",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-n-19-852-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-plan-de-politica-educativa-nacional-2025-2030-2025",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-programa-compromiso-educativo-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-programa-de-modernizacion-de-la-educacion-media-2001",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-centro-nacional-para-el-mejoramiento-de-la-1973",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-3-800-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-educate-en-venezuela-2024",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-ministerio-del-poder-popular-para-educacion-2014",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-universidad-bolivariana-de-las-comunas-2019",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-universidad-central-de-venezuela-1827",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-universidad-nacional-de-las-comunas-2025",
+      "verdict": "OK"
+    }
+  ]
+}
