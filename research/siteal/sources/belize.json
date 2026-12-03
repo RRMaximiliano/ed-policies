@@ -75,6 +75,19 @@
       "National Student Assessment System": true
     }
   },
+  "https://archive.org/stream/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Regulations of 1877": true,
+      "Chapter 100": false,
+      "no longer of any force": true,
+      "came into operation in January, 1894": false,
+      "THE EDUCATION ORDINANCE, 1892": true,
+      "No. 25. 1892.": true
+    }
+  },
   "https://archives.gov.bz/assessment-studies-report/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -151,7 +164,10 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "THE EDUCATION ORDINANCE, 1892": false,
-      "PROMOTION OF EDUCATION": false
+      "PROMOTION OF EDUCATION": false,
+      "REGULATIONS OF 1877": false,
+      "Education Ordinance, 1892": false,
+      "no longer of any force": false
     }
   },
   "https://files.eric.ed.gov/fulltext/ED448087.pdf": {
@@ -181,6 +197,15 @@
       "Jun 12, 2014": true,
       "Date of Closure (CO)": true,
       "Dec 28, 2019": true
+    }
+  },
+  "https://journals.sta.uwi.edu/ojs/index.php/cc/article/download/563/495/1258": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Over the period 1944–1978": false,
+      "changes in the structure and reporting on the examination in 1979": true
     }
   },
   "https://mof.gov.bz/wp-content/uploads/2026/03/PM-Budget-Speech-Fiscal-Year-2026-2027.pdf": {
@@ -395,6 +420,14 @@
       "Belize Education Sector Plan 2021-2025": true
     }
   },
+  "https://www.moecst.gov.bz/wp-content/uploads/2025/01/Abstract-of-Education-Statistics-2023-2024.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "A Belize Diagnostic Assessment Test (BDAT) for each grade level was introduced in the 2021-22 school year but discontinued thereafter.": true
+    }
+  },
   "https://www.moecst.gov.bz/wp-content/uploads/2025/09/Belize-School-Food-Nutrition-Policy-2025.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -412,7 +445,8 @@
       "Belize Junior Achievement Test (BJAT)": true,
       "was also discontinued in 2020": true,
       "Primary School Examination (PSE)": true,
-      "discontinued in 2020 due to the COVID-19 pandemic": true
+      "discontinued in 2020 due to the COVID-19 pandemic": true,
+      "briefly replaced in 2021 by the Belize Diagnostic Assessment Test": true
     }
   }
 }

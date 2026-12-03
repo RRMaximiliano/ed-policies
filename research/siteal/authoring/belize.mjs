@@ -3,6 +3,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === 'archive.org' && url.includes('educationalsyst04educgoog')) return 'British Board of Education (Internet Archive)';
   if (host === 'archives.gov.bz') return "Belize Archives and Records Service";
   if (host === 'decfinder.devme.ai') return "USAID Development Experience Clearinghouse (DECfinder archive)";
   if (host === 'obra-gruesa.cultura.gob.cl') return "UNESCO Prospects (Chile Ministry of Cultures archive)";
@@ -36,7 +37,9 @@ const G = [
     types: ["governance"],
     pops: ["primary"],
     summary: "Established rules for the oversight and funding of schools in British Honduras.",
-    note: "The historical account identifies the 1892 ordinance. The British Board of Education volume reproduces it as No. 25 of 1892, but that scan has no readable text layer. The 1926 instrument governed the same subject, but the available history does not identify how the intervening revisions disposed of the 1892 ordinance.",
+    yearUrl: "https://archive.org/stream/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    yearExpect: ["THE EDUCATION ORDINANCE, 1892", "No. 25. 1892."],
+    note: "The British Board of Education volume reproduces Ordinance No. 25 and its 1894 rules. The 1937 colonial report names the 1926 framework, and the Commonwealth history notes an intervening change in board powers. Neither identifies repeal of the full 1892 ordinance.",
   },
   {
     name: "Education Ordinance (1926)",
@@ -81,7 +84,7 @@ const G = [
     summary: "Shifted responsibility for education administration to the ministry and made the Board of Education an advisory body.",
     yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
     yearExpect: ["(1962). Education Ordinance, No. 3", "an advisory body"],
-    note: "UNESCO and Belize’s archives identify Ordinance No. 3 of 1962 and its subsequent amendment. The 1991 Education Act repeals Chapter 29 of the 1980-1990 revision. The 1980-1990 chapter or an official history explicitly linking it to Ordinance No. 3 remains necessary.",
+    note: "Belize’s archives index a 1971 amendment to the 1962 ordinance, and a Supreme Court decision confirms the 1991 Act’s commencement. The revised Chapter 29 text or a source explicitly identifying it as Ordinance No. 3 of 1962 remains missing.",
   },
   {
     name: "Belize Teachers’ Training College",
@@ -580,6 +583,23 @@ const G = [
     statusExpect: ["Primary School Examination (PSE)","discontinued in 2020 due to the COVID-19 pandemic"],
     acronym: "PSE",
     note: "The ministry dates establishment to 1999 and the first administration to 2000.",
+  },
+  {
+    name: "Belize Diagnostic Assessment Test",
+    nameLocal: "Belize Diagnostic Assessment Test",
+    acronym: "BDAT",
+    instrument: {"type": "program", "reference": "Ministry of Education diagnostic assessment"},
+    yearStart: 2021,
+    yearEnd: 2022,
+    active: false,
+    types: ["assessment"],
+    pops: ["primary"],
+    summary: "Tested primary pupils to identify pandemic-related learning gaps, especially in literacy and numeracy.",
+    yearUrl: "https://www.moecst.gov.bz/wp-content/uploads/2026/02/MoE-Std-Astmt-Policy_Design-WEB-pgs.pdf",
+    yearExpect: ["briefly replaced in 2021 by the Belize Diagnostic Assessment Test"],
+    statusUrl: "https://www.moecst.gov.bz/wp-content/uploads/2025/01/Abstract-of-Education-Statistics-2023-2024.pdf",
+    statusExpect: ["A Belize Diagnostic Assessment Test (BDAT) for each grade level was introduced in the 2021-22 school year but discontinued thereafter."],
+    note: "The assessment policy dates first use to 2021. The ministry statistical abstract dates the all-grade rollout to the 2021-22 school year and says it was discontinued thereafter.",
   },
 ];
 
