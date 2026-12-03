@@ -51,6 +51,12 @@ function scrollToCatalog() {
   document.getElementById('catalog')?.scrollIntoView({ block: 'start' });
 }
 
+// After a country is chosen on the atlas: the year chart, which has just
+// redrawn for that country, with the catalog right below it.
+function scrollToYears() {
+  document.getElementById('years')?.scrollIntoView({ block: 'start' });
+}
+
 const evidenceRank: Record<EvidenceQuality, number> = {
   high: 5,
   moderate: 4,
@@ -159,7 +165,7 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
       const only = selectedCountries.length === 1 && selectedCountries[0] === country;
       setFilters({ countries: only ? [] : [country] });
       if (!only) {
-        scrollToCatalog();
+        scrollToYears();
       }
     },
     [selectedCountries, setFilters]

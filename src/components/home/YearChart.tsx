@@ -127,7 +127,7 @@ export function YearChart({
   }
 
   return (
-    <section aria-labelledby="years-heading" className="shell-wide pb-10">
+    <section id="years" aria-labelledby="years-heading" className="shell-wide scroll-mt-6 pb-10">
       <div className="border-t border-border pt-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2">
           <h2 id="years-heading" className="text-[1.75rem] text-foreground">
