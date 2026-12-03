@@ -1,0 +1,32 @@
+{
+  "commit": "fc2ef1e6",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T03:55:00Z",
+  "results": [
+    {
+      "id": "trinidad-and-tobago-secondary-education-ordinance-1909-1909",
+      "verdict": "WRONG",
+      "current": "Provided for oversight of secondary schooling through a College Council and made provision for student exhibitions.",
+      "proposedSummary": "Named the Queen's Royal College, placed it under a College Council that could affiliate other secondary schools for public aid, and granted yearly university exhibitions to its students.",
+      "evidenceUrl": "https://laws.gov.tt/ttdll-web/revision/download/67923?type=amendment",
+      "evidenceQuote": "In each year three exhibitions of the value of £600 each shall be granted to students of the Queen's Royal College (section 11); sections 3, 6 and 7 vest the College in a College Council that may declare schools in connection with it, entitled to aid from public funds.",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act",
+          "correct": "https://laws.gov.tt/ttdll-web/revision/download/67923?type=amendment",
+          "evidenceUrl": "https://laws.gov.tt/ttdll-web/revision/download/67923?type=amendment",
+          "note": "Download 8676 is Chapter 127 of the 1925 revision, the consolidation of the 1918 Education Ordinance, and does not mention the 1909 ordinance. Download 67923 is the 1909 ordinance itself (No. 13 of 1909, assented 6 April 1909), listed in the Law Revision Commission's repealed laws; it is now the year source. Download 44096 (the 1918 ordinance, whose Schedule repeals \"No. 13 of 1909 ... The whole\") stays as the status source."
+        },
+        {
+          "field": "yearEnd",
+          "current": "1920",
+          "correct": "1920 (confirmed)",
+          "evidenceUrl": "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act",
+          "note": "Section 22 of Ordinance No. 13 of 1918 repealed the 1909 exhibition provisions from 1 January 1919 and brought the rest, including the Schedule repeal, into operation by proclamation. The 1925 revision of the 1918 ordinance gives its commencement as 1 January 1920."
+        }
+      ],
+      "note": "The old summary was vague; the new one follows the 1909 text."
+    }
+  ]
+}
