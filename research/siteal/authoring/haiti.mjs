@@ -407,7 +407,7 @@ export const G = [
     yearStart: 1974,
     active: true,
     types: ["governance"], pops: ["primary", "secondary"],
-    summary: "Requires private primary and secondary schools to obtain authorization and makes school directors responsible for complying with ministry rules.",
+    summary: "Sets rules for opening and running private schools from preschool to higher education, including ministry authorization, and makes school directors responsible for following ministry rules.",
     yearUrl: "https://gem-report-education-profiles.unesco.org/fr/amerique-latine-et-les-caraibes/haiti/_acteurs-non-etatiques-dans-leducation.html",
     yearExpect: ["Décret du 11 septembre 1974", "école primaire privée"],
     statusUrl: "https://shelnews.com/menfp-nouvelle-circulaire-sur-les-ecoles-privees-a-statut-etranger-ou-international/",
