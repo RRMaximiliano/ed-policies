@@ -26,8 +26,11 @@ trap 'rm -rf "$WORK"' EXIT
 auth=(-H "Authorization: Bearer ${ZENODO_TOKEN}")
 call() { curl -sS --fail-with-body "${auth[@]}" "$@"; }
 
-# The newest published version of the record.
-LATEST_ID="$(curl -sSL --fail "${API}/records/${CONCEPT_ID}" | jq -r '.id')"
+# The newest published version of the record. Zenodo's API answers 410 for the
+# concept id itself (records/<concept id>), so search the versions instead.
+LATEST_ID="$(curl -sSL --fail "${API}/records?q=conceptrecid:${CONCEPT_ID}&all_versions=true&sort=mostrecent&size=1" \
+  | jq -r '.hits.hits[0].id // empty')"
+[ -n "$LATEST_ID" ] || { echo "no published version found for concept ${CONCEPT_ID}" >&2; exit 1; }
 echo "newest version: ${LATEST_ID}"
 
 # A new-version draft (Zenodo reuses an open draft if one exists).
