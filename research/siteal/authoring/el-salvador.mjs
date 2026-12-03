@@ -50,6 +50,9 @@ const DE54 = TR('NTI2MTE5'); // Casa Presidencial: Decreto Ejecutivo 54 (Becas P
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.iadb.org') return 'Inter-American Development Bank';
+  if (h === 'www.mangofetch.com') return "MINEDUCYT procurement notice (MangoFetch copy)";
+  if (h === 'www.unicef.org') return "UNICEF";
   if (h === "www.camjol.info") return "Realidad y Reflexión (Universidad Francisco Gavidia)";
   if (h === "revistas.uniandes.edu.co") return "Voces y Silencios (Universidad de los Andes)";
   if (h === "documents1.worldbank.org") return "World Bank Documents and Reports";
@@ -476,6 +479,55 @@ const G = [
     statusUrl: "https://documents1.worldbank.org/curated/en/343741468037467031/pdf/ICR0000118.pdf",
     statusExpect: ["P050612","06/30/2006"],
     note: "The World Bank completion report distinguishes the actual loan closing date from the original planned date. This was the first operation under a separate adaptable program loan.",
+  },
+
+  // Round 8 landmark audit.
+  {
+    name: "Distance Education System", nameLocal: "Sistema de Educación a Distancia",
+    instrument: {"type": "program","reference": "Acuerdo Ejecutivo 3032 de 07/09/1982"},
+    yearStart: 1982, yearEnd: 2005, active: false,
+    types: ["access","adult-ed"], pops: ["secondary"],
+    summary: "Offered distance study through printed materials, broadcast media and tutoring to learners unable to attend conventional classes.",
+    yearUrl: "https://repositorio.ues.edu.sv/server/api/core/bitstreams/e7cf4c65-bd56-4c5a-ac9c-ee2732127786/content",
+    yearExpect: ["7 de septiembre de 1982","3032","Sistema de Educación a Distancia"],
+    statusUrl: "https://repositorio.ues.edu.sv/server/api/core/bitstreams/46cdd1d3-2639-4b5b-84fc-78f8d4d6d4d9/content",
+    statusExpect: ["Plan Educativo Decenal que concluyó en el año 2005","retoma las ideas planteadas en el Programa de Educación a Distancia"],
+    note: "The university history describes the original program under the previous Decennial Plan and identifies EDÚCAME as the replacement model under Plan 2021. The new program retained distance instruction as one of several modalities.",
+  },
+  {
+    name: "Educational Infrastructure Project", nameLocal: "Infraestructura Educativa",
+    instrument: {"type": "program","reference": "IDB ES0110, loans 1004/SF-ES and 1100/OC-ES"},
+    yearStart: 1998, yearEnd: 2005, active: false,
+    types: ["access"], pops: ["primary","secondary"],
+    summary: "Financed classroom construction, school rehabilitation and furniture to improve learning conditions in underserved areas.",
+    yearUrl: "https://www.iadb.org/document.cfm?id=EZSHARE-1938006396-9002",
+    yearExpect: ["Infraestructura educacional","1998"],
+    statusUrl: "https://www.iadb.org/document.cfm?id=EZSHARE-1938006396-23",
+    statusExpect: ["ES0110","Fecha del Taller de Terminación de Proyecto: 24 de junio de 2005"],
+    note: "The IDB project page identifies board approval on 25 March 1998, and the completion report dates the termination workshop to June 2005. The IDB country program evaluation also dates actual closure to 2005.",
+  },
+  {
+    name: "Flexible Education Modalities (EDÚCAME)", nameLocal: "Modalidades Educativas Flexibles",
+    instrument: {"type": "program","reference": "Acuerdo 15-1489 de 24/11/2005"},
+    yearStart: 2005, active: true,
+    types: ["access","adult-ed"], pops: ["secondary"],
+    summary: "Offers flexible routes for young people and adults to complete basic and upper secondary education, including distance, accelerated and evening study.",
+    yearUrl: "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/24498-Revisionnacional2015delaEducacionparatodosElSalvador.pdf",
+    yearExpect: ["impulsando desde el 2005","estrategia de Modalidades Educativas Flexibles"],
+    statusUrl: "https://www.mangofetch.com/tenders/fb10e319-2afe-48a4-9d4b-2bf09b74149b",
+    statusExpect: ["Reproducción de materiales educativos para las Modalidades Flexibles de Educación","2026"],
+    note: "The ministry’s 2014 Education for All report dates Modalidades Educativas Flexibles to 2005. A repost of the ministry’s 2026 procurement identifies the service by that name.",
+  },
+  {
+    name: "Knowing My Progress Diagnostic Assessments", nameLocal: "Conociendo Mis Logros",
+    instrument: {"type": "program","reference": "Ministerio de Educación, Dirección de Evaluación e Investigación Educativa"},
+    yearStart: 2021, active: true,
+    types: ["assessment"], pops: ["primary","secondary"],
+    summary: "Assesses school learning across core subjects and returns diagnostic results to guide teaching and support.",
+    yearUrl: "https://www.unicef.org/lac/media/29081/file",
+    yearExpect: ["pruebas diagnósticas 2021","Conociendo mis logros"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/099040925192510119/pdf/P171316-fcabe8b8-562a-4bb4-af26-e0369701bd51.pdf",
+    statusExpect: ["Conociendo mis Logros","2025"],
   },
 ];
 
