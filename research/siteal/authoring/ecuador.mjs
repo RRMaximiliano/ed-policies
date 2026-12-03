@@ -55,6 +55,10 @@ const ARCHIVO = 'https://archivo.asambleanacional.gob.ec/';
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "repositorio.uce.edu.ec") return "Universidad Central del Ecuador";
+  if (h === "www.secap.gob.ec") return "Servicio Ecuatoriano de Capacitación Profesional";
+  if (h === "www.dspace.espol.edu.ec") return "Escuela Superior Politécnica del Litoral";
+  if (h === "www.epn.edu.ec") return "Escuela Politécnica Nacional";
   if (h === 'web.archive.org' && url.includes('/SU451_2023.pdf')) return 'Registro Oficial (Internet Archive copy)';
   if (h === 'web.archive.org') return 'Ministerio de Educación (Internet Archive copy)';
   if (h === 'www.iadb.org') return 'Inter-American Development Bank';
@@ -198,6 +202,111 @@ const G = [
   { name: 'Rules on blended and distance formal education (Acuerdo 2025-00024)', nameLocal: 'Acuerdo Ministerial MINEDUC-MINEDUC-2025-00024-A', instrument: { type: 'decree', reference: 'Acuerdo MINEDUC-MINEDUC-2025-00024-A, Registro Oficial 75, 07/07/2025' }, yearStart: 2025, yearEnd: 2026, active: false, types: ['access'], pops: ['primary', 'secondary'], summary: 'Regulated blended and distance schooling for school-age children and teens, including those who had not finished school, and required school enrollment and a qualified tutor for formal learning at home.', urls: [s('acuerdo_2025-00024_normativa_modalidad_semipresencial_y_a_distancia.pdf')], yearUrl: RO75, yearExpect: ["MINEDUC-MINEDUC-2025-00024-A Se expide la", "Lunes 7 de julio de 2025"], statusUrl: RO268, statusExpect: ["Deróguense el Acuerdo Ministerial Nro. MINEDUC-MINEDUC-2025-00024-A de 23 de junio de 2025", "Lunes 20 de abril de 2026"], note: 'Issued 23 June 2025; replaced Acuerdo 2023-00069 (SITEAL nid 4783). Repealed by Acuerdo MINEDEC-MINEDEC-2026-00023-A of 6 April 2026 (Registro Oficial Suplemento 268, 20 April 2026), in force from its signing.' },
   { name: 'Rules on access, learning and completion for students with disabilities (Acuerdo 2025-00028)', nameLocal: 'Acuerdo Ministerial MINEDUC-MINEDUC-2025-00028-A', instrument: { type: 'decree', reference: 'Acuerdo MINEDUC-MINEDUC-2025-00028-A, Registro Oficial 109, 25/08/2025' }, yearStart: 2025, active: true, types: ['inclusive-ed'], pops: ['all'], summary: 'Sets how students with disabilities of every age enroll, stay, learn, take part, are promoted and graduate in the national education system, with support from inclusion teachers.', yearUrl: RO109, yearExpect: ["MINEDUC-MINEDUC-2025-00028-A Se expide la", "Lunes 25 de agosto de 2025"], statusUrl: RO109, statusExpect: ["MINEDUC-MINEDUC-2025-00028-A Se expide la", "Deróguese el Acuerdo Ministerial Nro. MINEDUC-MINEDUC-2021-00061-A"], note: 'Issued in August 2025; repeals Acuerdo 2021-00061. No repeal found.' },
   { name: 'Rules on blended and distance formal education (Acuerdo 2026-00023)', nameLocal: 'Acuerdo Ministerial MINEDEC-MINEDEC-2026-00023-A', instrument: { type: 'decree', reference: 'Acuerdo MINEDEC-MINEDEC-2026-00023-A, 06/04/2026, Registro Oficial Suplemento 268, 20/04/2026' }, yearStart: 2026, active: true, types: ['access'], pops: ['primary', 'secondary'], summary: 'Regulates blended and distance schooling for school-age children and teens in schools of all funding types and requires school approval of home study and teaching plans.', yearUrl: RO268, yearExpect: ["MINEDEC-MINEDEC-2026-00023-A", "a los 06 día(s) del mes de Abril de dos mil veintiséis", "Lunes 20 de abril de 2026"], statusUrl: RO268, statusExpect: ["MINEDEC-MINEDEC-2026-00023-A", "Se expide la Normativa que regula la implementación de las modalidades semipresencial y a distancia de la educación formal para niñas, niños y adolescentes en edad escolar", "El presente instrumento legal entrará en vigencia a partir de su expedición"], note: 'Signed 6 April 2026 and in force from signing; replaces Acuerdo 2025-00024, which it repeals. Issued in 2026 with no repeal found, so its own text is the status source. Its technical rules apply from the 2026-2027 school year.' },
+
+  // National policies and founding instruments through 1969.
+  {
+    name: "Founding of the National Polytechnic School",
+    nameLocal: "Decreto de creación de la Escuela Politécnica Nacional",
+    instrument: { type: "decree", reference: "Decreto de la Convención Nacional de 30 de agosto de 1869" },
+    yearStart: 1869,
+    yearEnd: 1876,
+    active: false,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Established a school for advanced scientific and technical instruction and research.",
+    yearUrl: "https://www.epn.edu.ec/historia/",
+    yearExpect: ["1869", "Se funda la Escuela Politécnica Nacional mediante Decreto de la Convención Nacional del Ecuador"],
+    statusUrl: "https://www.epn.edu.ec/historia/",
+    statusExpect: ["1876", "Cesa sus actividades debido a desavenencias políticas y administrativas"],
+    note: "The institution’s official timeline records closure on September 15, 1876 and a later refounding by decree in 1935.",
+  },
+  {
+    name: "University autonomy for the Central University of Ecuador",
+    nameLocal: "Autonomía de la Universidad Central del Ecuador",
+    instrument: { type: "decree" },
+    yearStart: 1925,
+    types: ["governance"],
+    pops: ["tertiary"],
+    yearUrl: "https://repositorio.uce.edu.ec/archivos/mrpallasco/VIDI-2026/nov-2026/1.Estatuto.pdf",
+    yearExpect: ["en 1925, obtuvo completa autonomía en lo técnico y en lo administrativo"],
+    note: "The current university statute dates full technical and administrative autonomy to 1925 and cites later university laws. The original instrument and its present legal status require direct verification.",
+  },
+  {
+    name: "Reopening of the National Polytechnic School",
+    nameLocal: "Decreto de reapertura de la Escuela Politécnica Nacional",
+    instrument: { type: "decree", reference: "Decreto de 28 de febrero de 1935" },
+    yearStart: 1935,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    yearUrl: "https://www.epn.edu.ec/historia/",
+    yearExpect: ["1935", "decreta la reapertura de la institución"],
+    note: "EPN dates the reopening decree to February 28, 1935. Its timeline separately identifies a 1946 decree establishing the institution’s current name. The effect of that decree on the reopening instrument remains unverified.",
+  },
+  {
+    name: "Founding of the Polytechnic School of the Coast",
+    nameLocal: "Decreto Ejecutivo No. 1664",
+    acronym: "ESPOL",
+    instrument: { type: "decree", reference: "Decreto Ejecutivo No. 1664, Registro Oficial No. 663" },
+    yearStart: 1958,
+    active: true,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Establishes a public polytechnic in Guayaquil for higher education and research in the sciences and engineering.",
+    yearUrl: "https://www.dspace.espol.edu.ec/bitstream/123456789/16419/1/DECRETO%20DE%20CREACION%20DE%20LA%20ESPOL.pdf",
+    yearExpect: ["DECRETO EJECUTIVO No. 1664", "29 de octubre de 1958"],
+    statusUrl: "https://www.dspace.espol.edu.ec/bitstream/123456789/67350/8/Res.%2026-01-008%2C%20Informe%20de%20viaje%20Steeven%20Verdezoto%2C%20FICT.pdf",
+    statusExpect: ["1664", "26-01-008", "Escuela Superior Politécnica del Litoral"],
+    note: "The decree was signed in October 1958 and specified that teaching would start in the 1959-1960 academic year.",
+  },
+  {
+    name: "National Mass Literacy and Adult Education Plan 1963-1977",
+    nameLocal: "Plan Nacional Masivo de Alfabetización y Educación de Adultos (1963-1977)",
+    instrument: { type: "plan" },
+    yearStart: 1963,
+    yearEnd: 1977,
+    active: false,
+    types: ["adult-ed", "access"],
+    pops: ["all"],
+    summary: "Organized a state-led adult literacy effort with schoolteachers and final-year secondary students as instructors.",
+    yearUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/pro.edba_.joyad_.ec_0238.pdf",
+    yearExpect: ["Plan Nacional Masivo de Alfabetización y Educación de Adultos (1963-1977)"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/pro.edba_.joyad_.ec_0238.pdf",
+    statusExpect: ["que duró 14 años"],
+    note: "The Ministry of Education’s program history identifies the start and actual duration of the earlier national adult literacy plan.",
+  },
+  {
+    name: "Ecuadorian Vocational Training Service",
+    nameLocal: "Servicio Ecuatoriano de Capacitación Profesional",
+    acronym: "SECAP",
+    instrument: { type: "program", reference: "Decreto Supremo No. 1207; Decreto Supremo No. 2928" },
+    yearStart: 1966,
+    yearEnd: 1999,
+    active: false,
+    types: ["tvet", "adult-ed"],
+    pops: ["all"],
+    summary: "Provided vocational training for workers until a March 1999 decree abolished the service, which a separate decree restored that November.",
+    yearUrl: "https://www.secap.gob.ec/wp-content/uploads/2026/02/1.-PLAN-ESTRATEGICO-SECAP-aprobado.pdf",
+    yearExpect: ["1207", "1966", "Servicio Ecuatoriano de Capacitación Profesional"],
+    statusUrl: "https://www.secap.gob.ec/wp-content/uploads/2026/02/1.-PLAN-ESTRATEGICO-SECAP-aprobado.pdf",
+    statusExpect: ["El SECAP fue suprimido por Decreto Ejecutivo No. 683", "16 de marzo de 1999", "restaurado por Decreto Ejecutivo No. 1494"],
+    note: "The 2025-2029 strategic plan documents formal suppression and restoration in 1999. The entry dates the original service through its suppression.",
+  },
+  {
+    name: "Experimental Functional Literacy Pilot",
+    nameLocal: "Proyecto Piloto Experimental de Alfabetización Funcional",
+    instrument: { type: "program" },
+    yearStart: 1967,
+    yearEnd: 1972,
+    active: false,
+    types: ["adult-ed", "tvet"],
+    pops: ["all"],
+    summary: "Piloted adult literacy tied to work through cooperation between the Ministry of Education, UNESCO and the United Nations Development Programme.",
+    yearUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/pro.edba_.joyad_.ec_0238.pdf",
+    yearExpect: ["Proyecto Piloto Experimental de Alfabetización Funcional (1967-1972)"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/pro.edba_.joyad_.ec_0238.pdf",
+    statusExpect: ["Proyecto Piloto Experimental de Alfabetización Funcional (1967-1972)", "ciclo de post alfabetización"],
+    note: "The ministry’s retrospective dates the implementation period and reports participation and follow-up after the trial.",
+  },
 ];
 
 await author({ country: 'ecuador', label, dup: DUP, drop: DROP, kept: K, gaps: G });
