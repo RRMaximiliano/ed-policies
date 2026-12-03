@@ -15,7 +15,8 @@
 //
 // --declined names a review of entries whose upgrade was declined. Each result with
 // outcome "none" (the only study estimates no effect) is marked like a NONE_FOUND result,
-// from the evaluations file the review names. Rerunning gives the same result.
+// from the evaluations file the review names. A result with category
+// "related-documented" links the entry to its `relatedId`, a documented entry. Rerunning gives the same result.
 //
 // research/evaluations/hold.json lists ids never marked "none" even when a search found
 // no study it could read: entries where a cited evaluation exists but nobody could open
@@ -67,6 +68,20 @@ export function markDeclined(policies, review, files) {
   const next = policies.slice();
   const report = { marked: 0, linked: 0, skipped: [] };
   for (const d of review.results) {
+    if (d.category === 'related-documented') {
+      // The study evaluates a program the catalog documents under another entry: link to it.
+      const i = at.get(d.id);
+      const target = policies.find((p) => p.id === d.relatedId);
+      if (!d.relatedId) report.skipped.push(`${d.id}: no relatedId`);
+      else if (i === undefined) report.skipped.push(`${d.id}: not in the catalog`);
+      else if (target?.entryType !== 'documented') report.skipped.push(`${d.id}: ${d.relatedId} is not a documented entry`);
+      else if (next[i].entryType !== 'listed') report.skipped.push(`${d.id}: documented by now`);
+      else {
+        next[i] = { ...next[i], relatedDocumented: d.relatedId };
+        report.linked += 1;
+      }
+      continue;
+    }
     if (d.outcome !== 'none') continue;
     const file = files[d.evaluations];
     const r = file?.results.find((x) => x.id === d.id);

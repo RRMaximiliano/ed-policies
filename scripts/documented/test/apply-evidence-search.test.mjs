@@ -74,3 +74,18 @@ test('leaves held ids not-reviewed even when their search found nothing', () => 
   assert.equal(policies[0].evidenceSearch, undefined);
   assert.match(report.skipped[0], /^a: held/);
 });
+
+test('a related-documented decline links the listed entry to the documented one', () => {
+  const review = {
+    results: [
+      { id: 'c', outcome: 'not-reviewed', category: 'related-documented', relatedId: 'b' },
+      { id: 'a', outcome: 'not-reviewed', category: 'related-documented', relatedId: 'c' },
+    ],
+  };
+  const { policies, report } = markDeclined(catalog, review, {});
+  assert.equal(report.linked, 1);
+  assert.equal(policies[2].relatedDocumented, 'b');
+  assert.equal(policies[2].evidenceQuality, 'not-reviewed');
+  assert.equal(policies[0].relatedDocumented, undefined);
+  assert.match(report.skipped[0], /c is not a documented entry/);
+});
