@@ -319,45 +319,10 @@ const G = [
     note: "Granma reported the launch in 2002 and lists the channel in its national 2025 schedule.",
   },
 
-  // Round 8 landmark audit.
-  {
-    name: "Higher Education Distance Learning Regulation", nameLocal: "Resolución Ministerial 17/98",
-    instrument: {"type": "decree","reference": "Resolución Ministerial 17 de 16 de febrero de 1998, Ministerio de Educación Superior"},
-    yearStart: 1998, yearEnd: 2010, active: false,
-    types: ["governance","access"], pops: ["tertiary"],
-    summary: "Renamed directed study as distance education and regulated the organization of university study in that mode.",
-    yearUrl: "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf",
-    yearExpect: ["la No. 17 de 16 de febrero de 1998"],
-    statusUrl: "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf",
-    statusExpect: ["la No. 17 de 16 de febrero de 1998","próximo curso escolar 2010-2011"],
-    urls: ["https://www.cibercuba.com/s/gacetaoficial/resolucion-27-de-2003-de-aduana-general-de-la-republica"],
-    note: "The 2010 gazette gives the full date and expressly repeals Resolution 17/98. The 2003 gazette reproduces its title and identifies it as the instrument that put the distance education regulation into force.",
-  },
-  {
-    name: "Regular Higher Education Teaching Organization Regulation (1998)", nameLocal: "Resolución Ministerial 86/98",
-    instrument: {"type": "decree", "reference": "Resolución Ministerial 86 de 6 de julio de 1998, Ministerio de Educación Superior"},
-    yearStart: 1998, yearEnd: 2010, active: false,
-    types: ["governance", "access"], pops: ["tertiary"],
-    summary: "Regulated enrollment, progression and withdrawal in regular higher education courses.",
-    yearUrl: "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf",
-    yearExpect: ["No. 86 de 6 de julio de 1998"],
-    statusUrl: "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf",
-    statusExpect: ["Quedan derogadas la Resoluciones", "No. 86 de 6 de julio de 1998", "próximo curso escolar 2010-2011"],
-    urls: ["https://www.directoriocubano.com/servicios/gaceta-oficial/2005/extraordinaria/30/"],
-    note: "Resolution 107 of 2005 identifies the original rules for regular courses and amends the enrollment, progression and withdrawal chapters. Resolution 120 of 2010 names the 1998 instrument and expressly repeals it.",
-  },
-  {
-    name: "Higher Education Teaching Organization Regulation (2010)", nameLocal: "Resolución Ministerial 120/2010",
-    instrument: {"type": "decree","reference": "Resolución 120 de 13 de julio de 2010, Gaceta Oficial No. 31 Ordinaria"},
-    yearStart: 2010, yearEnd: 2018, active: false,
-    types: ["governance","access"], pops: ["tertiary"],
-    summary: "Set rules for enrollment, courses, student progression and academic records across higher education study modes.",
-    yearUrl: "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf",
-    yearExpect: ["13 días del mes de julio de 2010","REGLAMENTO DE ORGANIZACIÓN DOCENTE DE LA EDUCACIÓN SUPERIOR"],
-    statusUrl: "https://www.directoriocubano.com/servicios/gaceta-oficial/2018/ordinaria/13/",
-    statusExpect: ["Quedan derogadas las resoluciones ministeriales No. 120","26 de abril de 2018","tres días de su publicación"],
-    note: "Resolution 111 was signed in 2017 but entered into force three days after its April 2018 gazette publication.",
-  },
+  // Round 8 second read: Resoluciones Ministeriales 17/98, 86/98 and 120/2010 of the
+  // Ministry of Higher Education removed as out of scope. They set academic operating
+  // rules (study in the distance mode, enrollment, progression, withdrawal, academic
+  // records); they create no institution, program or right.
 ];
 
 await author({ country: 'cuba', label, dup: DUP, drop: DROP, kept: K, gaps: G });

@@ -1,0 +1,121 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "panama-ley-18-de-1981-1981",
+      "verdict": "UNDERSTATES",
+      "current": "Creates the Technological University of Panama and transfers the Polytechnic Institute from the University of Panama to the new institution.",
+      "proposedSummary": "Created the Technological University of Panama from the Polytechnic Institute, as a provisional law in force until Law 17 of 1984 organized the university permanently.",
+      "evidenceUrl": "https://utp.ac.pa/sites/default/files/documentos/2026/pdf/compendio_de_la_ley_organica.pdf",
+      "evidenceQuote": "Esta ley estará en vigencia hasta que sea promulgada por el Órgano Ejecutivo la Ley que regule en forma definitiva e integral la Universidad Tecnológica de Panamá",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/statusUrl",
+          "current": "none, true (CONEAUPA list of official universities)",
+          "correct": "1984, false (UTP compendium: article 4 as amended by Law 15 of 1982, and Law 17 of 9 October 1984)",
+          "evidenceUrl": "https://utp.ac.pa/sites/default/files/documentos/2026/pdf/compendio_de_la_ley_organica.pdf",
+          "note": "The row is the founding instrument, which by its own article 4 lapsed when the permanent law was promulgated. The university continues under Law 17 of 1984; the accreditor's list shows the institution, not that Law 18 applies."
+        }
+      ]
+    },
+    {
+      "id": "panama-ley-28-de-1997-1997",
+      "verdict": "OK",
+      "current": "Created regional and school education boards and assigned them roles in school management and community participation.",
+      "note": "Law 50 of 2002 repealed it (Procuraduría record)."
+    },
+    {
+      "id": "panama-ley-34-de-1995-por-la-cual-se-derogan-modifican-1995",
+      "verdict": "RECOVERED",
+      "current": "Defines regular and nonregular education, reorganizes regular schooling into levels and sets provisions for Indigenous education and bilingual teacher training.",
+      "note": "Recovered by the GPT round (held twice before for status). Status rests on a 2025 UDELAS field study that cites Law 34 as the instrument that added article 11 (Indigenous education) to the Organic Education Law: a recent document citing it, which meets the settled rule, though it does not quote a current consolidated text. Decree 305 of 2004 compiled the amendment into the Texto Único of Law 47, which a July 2026 decree still applies. Summary OK."
+    },
+    {
+      "id": "panama-ley-40-de-1997-1997",
+      "verdict": "OK",
+      "current": "Establishes an autonomous public university that trains professionals in special and social education and in habilitation and rehabilitation.",
+      "note": "The Procuraduría comment matches the summary; no later organic law replaced Law 40 (Law 111 of 2019 amends it)."
+    },
+    {
+      "id": "panama-ley-40-de-2005-2005",
+      "verdict": "OK",
+      "current": "Created an autonomous public university specializing in maritime education, succeeding the Nautical School of Panama.",
+      "note": "Law 81 of 8 November 2012, the UMIP organic law, repealed it."
+    },
+    {
+      "id": "panama-ley-50-de-2002-2002",
+      "verdict": "OK",
+      "current": "Amends the Organic Education Law to organize regional education directorates, create school and regional advisory bodies and revise staff selection.",
+      "note": "Amending law; a 2024 gazette cites Law 50 of 2002 and the Comunidad Educativa Regional."
+    },
+    {
+      "id": "panama-ley-6-de-1991-1991",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Amended the University of Panama’s governance law and established transitional arrangements for electing university authorities.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=22034",
+      "evidenceQuote": "en la votación para el rector el voto será ponderado de la siguiente manera",
+      "note": "Removed from the authoring table. The law amends articles of Law 11 of 1981 (already in the catalog) on the election of the rector and other authorities: weighted voting, eligibility and transitional elections at one university. That is an operating rule; it creates nothing and does not set the rules of a level. Audit item set to out-of-scope."
+    },
+    {
+      "id": "panama-ley-89-de-1941-organica-de-educacion-1941",
+      "verdict": "OK",
+      "current": "Organized primary, secondary, university and industrial education and made public primary schooling free and compulsory.",
+      "note": "Article 144 (OCR of the gazette copy; the Procuraduría comment says the same) repealed every earlier education provision; MEDUCA says Law 47 of 1946 replaced it."
+    },
+    {
+      "id": "panama-programa-de-desarrollo-educativo-1997",
+      "verdict": "OK",
+      "current": "Financed early education, school infrastructure, teacher training and learning assessments as part of Panama’s education reform.",
+      "note": "IDB PN-0069, approved 11 June 1997, final disbursement December 2011."
+    },
+    {
+      "id": "panama-reforma-educativa-de-1975-1975",
+      "verdict": "OK",
+      "current": "Introduced a reorganization of the national education system and pilot programs in schools.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Reforma Educativa; derogada por el Decreto 199 de 22/10/1979",
+          "correct": "Reforma Educativa; derogada por la Ley 46 de 20/11/1979",
+          "evidenceUrl": "https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/1970/1979/LEY/Administrador%20Legispan_18968_1979_12_13_CONSEJO%20NACIONAL%20DE%20LEGISLACION_46.pdf",
+          "note": "Law 46 of 20 November 1979 is titled \"por la cual se deroga la Reforma Educativa\"; Decree 199 is the 1970 decree creating the reform commission, which Law 46 also repealed. End year 1979 unchanged."
+        }
+      ],
+      "note": "Not a duplicate of panama-decreto-ejecutivo-199-de-1970-1970 (the reform commission)."
+    },
+    {
+      "id": "panama-ley-11-de-1904-1904",
+      "verdict": "FIXED",
+      "current": "Placed public instruction under national direction and set rules for schools, teachers and compulsory school enrollment.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=6650",
+      "evidenceQuote": "Queda derogada toda disposición anterior a la presente Ley.",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1946 (Law 47 of 1946)",
+          "correct": "1941 (Law 89 of 1 July 1941, article 144)",
+          "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=6650",
+          "note": "present-wrong flag verified: the 1941 Organic Education Law repealed every earlier education provision on promulgation. Article 144 read by OCR of the gazette copy the flag cited (docs.panama.justia.com, page 9); the Procuraduría record quotes the clause in text."
+        }
+      ]
+    },
+    {
+      "id": "panama-ley-22-de-1907-1907",
+      "verdict": "FIXED",
+      "current": "Revised Panama’s public instruction framework and provided for the creation of the National Institute.",
+      "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=6650",
+      "evidenceQuote": "Queda derogada toda disposición anterior a la presente Ley.",
+      "recordProblems": [
+        {
+          "field": "yearEnd/statusUrl",
+          "current": "1946 (Law 47 of 1946)",
+          "correct": "1941 (Law 89 of 1 July 1941, article 144)",
+          "evidenceUrl": "https://infojuridica.procuraduria-admon.gob.pa/norma_screen?numsec=6650",
+          "note": "present-wrong flag verified, as for Law 11 of 1904, which Law 22 amended."
+        }
+      ]
+    }
+  ]
+}

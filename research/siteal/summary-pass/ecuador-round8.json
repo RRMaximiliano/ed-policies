@@ -1,0 +1,76 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "ecuador-conservatorio-nacional-de-musica-1870",
+      "verdict": "OVERSTATES",
+      "current": "Established a public conservatory in Quito to teach singing, music theory and instrumental performance.",
+      "proposedSummary": "Established the National Conservatory of Music in Quito under Antonio Neumane; it ran until the Veintemilla government closed it in 1877.",
+      "evidenceUrl": "https://www.academiaecuatorianadelalengua.org/ciencias-artes-garcia-moreno/",
+      "evidenceQuote": "El Conservatorio Nacional de Música se estableció el 28 de febrero de 1870, bajo la dirección del músico corso Antonio Neumane",
+      "note": "No source on the row lists the subjects taught."
+    },
+    {
+      "id": "ecuador-conservatorio-nacional-de-musica-y-declamacion-1900",
+      "verdict": "OK",
+      "current": "Reopens the national conservatory with a mandate covering instruction in music and declamation.",
+      "note": "The Assembly dates the founding to 26 April 1900 under Eloy Alfaro; the name with declamation appears in the historical literature (a 1900 history in the AFESE journal). Still listed by CACES in October 2026."
+    },
+    {
+      "id": "ecuador-ley-organica-reformatoria-a-la-ley-organica-de-2018",
+      "verdict": "OK",
+      "current": "Revises higher education governance, admissions and quality assurance and renames the national quality assurance council.",
+      "note": "Amending law; status from the current consolidated LOES (Vigente, updated September 2026), which cites R.O. 297-S of 2 August 2018 and the Consejo de Aseguramiento de la Calidad de la Educación Superior."
+    },
+    {
+      "id": "ecuador-ley-organica-reformatoria-de-la-ley-organica-de-2021",
+      "verdict": "WRONG",
+      "current": "Changes public-school teacher career rules and creates district boards for resolving conflicts in the education system.",
+      "proposedSummary": "Amends the Intercultural Education Organic Law to set an education budget floor of 6 percent of GDP and require school violence prevention programs and a national plan against violence in schools.",
+      "evidenceUrl": "https://www.asambleanacional.gob.ec/es/noticia/71418-presidente-de-la-republica-dispuso-publicacion-de",
+      "evidenceQuote": "incluirán una asignación para el sector educación, de mínimo el 6 % del Producto Interno Bruto",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Registro Oficial 434, Suplemento",
+          "correct": "Registro Oficial 434, Suplemento (folded into the 2024 codification, Registro Oficial 689, Quinto Suplemento)",
+          "evidenceUrl": "https://educacionbilingue.gob.ec/wp-content/uploads/2024/12/CODIFICACIO%CC%81N-DE-LA-LEY-ORGA%CC%81NICA-DE-EDUCACIO%CC%81N-INTERCULTURAL.pdf",
+          "note": "The codification's fifteenth repealing provision repeals the 2021 reform law as a separate text while article 27 (6 percent floor) and article 120 (plan against violence) carry its rules, so the row stays active under the compiled-instrument rule."
+        }
+      ],
+      "note": "District conflict-resolution boards were not created in 2021: article 65 of the 2011 LOEI already established the Juntas Distritales de Resolución de Conflictos; the 2021 reform changed their composition."
+    },
+    {
+      "id": "ecuador-plan-educativo-aprendamos-juntos-en-casa-2020",
+      "verdict": "OK",
+      "current": "Provided learning materials and activities for schooling at home during COVID-19 school closures.",
+      "note": "The plan launched in March 2020. The end year rests on the February 2022 national emergency committee resolution that returned all Sierra-Amazonía students to in-person classes; the ministry's three-phase COVID-19 plan (home learning, alternation, return) has no dated closure document. Kept, but this is the weakest status source in the country."
+    },
+    {
+      "id": "ecuador-reglamento-a-la-ley-organica-de-educacion-2022",
+      "verdict": "OK",
+      "current": "Regulates entry to higher education, institutional operation, and quality assurance under the Higher Education Organic Law.",
+      "note": "Scope checked: a general regulation of the Higher Education Organic Law that sets the rules of the whole level (admission, institutional operation, quality assurance), like the catalog's LOEI general regulations of 2012 and 2023, not an operating rule. Decreto Ejecutivo 494, R.O. Suplemento 110 of 21 July 2022, Vigente."
+    },
+    {
+      "id": "ecuador-reglamento-general-a-la-ley-organica-de-2019",
+      "verdict": "OK",
+      "current": "Regulated institutional governance, academic programs and higher education quality assurance under the amended organic law.",
+      "note": "Scope checked as for the 2022 regulation. Decreto Ejecutivo 742 of 27 May 2019; the 2022 regulation's repealing provision ends it."
+    },
+    {
+      "id": "ecuador-ser-bachiller-2013",
+      "verdict": "OK",
+      "current": "Assessed secondary students and supplied scores used for graduation and admission to public higher education.",
+      "note": "INEVAL: results counted for 30 percent of the bachillerato grade and, from 2017, for higher education admission; applied from 2013 to Costa-Galápagos 2020."
+    },
+    {
+      "id": "ecuador-servicio-de-atencion-familiar-para-la-primera-2018",
+      "verdict": "OK",
+      "current": "Provides flexible early education through family participation and home visits for three- and four-year-olds outside regular preschool.",
+      "note": "The 2026 budget execution report counts SAFPI students."
+    }
+  ]
+}
