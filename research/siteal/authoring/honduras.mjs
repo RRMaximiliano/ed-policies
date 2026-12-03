@@ -258,10 +258,7 @@ const G = [
     summary: "Established the Demonstration Farm School to provide agricultural training.",
     yearUrl: "https://www.unag.edu.hn/acerca/historia/",
     yearExpect: ["Escuela Granja Demostrativa creada mediante Decreto Legislativo No. 35 del 20 de enero de 1950"],
-    note: "The national audit office traces the original school through its name change and identifies the Higher Education Council agreement that approved the successor university’s creation, organization and operation in 2002.",
-    yearEnd: 2002,
-    statusUrl: "https://www.tsc.gob.hn/wp-content/uploads/02-2023-DSP-DAP.pdf",
-    statusExpect: ["Escuela Granja Demostrativa creada mediante Decreto Legislativo No. 35","Acuerdo 1058-153-2002 del 02 de diciembre de 2002"],
+    note: "Round 7 second read: the audit office and UNAG histories list the school's later instruments in sequence (renamed Escuela Nacional de Agricultura in 1968, raised to non-university higher level by Decreto 587 of 1978, joined the higher education system by a 1994 decree, converted into a university by Decreto 192-2001, and approved by Higher Education Council agreement 1058-153-2002), but none says which instrument replaced or repealed Decreto 35. The 2002 end year used in round 7 was the council agreement, not a legal successor, so the row returns to held for status.",
   },
   {
     name: "Higher Teacher Training School creation decree",
