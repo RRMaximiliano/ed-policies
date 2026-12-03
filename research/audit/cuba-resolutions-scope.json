@@ -1,0 +1,147 @@
+{
+  "country": "cuba",
+  "base": "8d4bf5a8",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "rule": "A decree or regulation that creates something (an institution, a program, a right, an exam, a system) or sets the rules of a whole level of education counts (keep). A ministerial resolution or regulation that only sets procedures (enrollment, progression, academic rules, staff evaluation, internal organization) is an operating rule (operating-rule). Same rule as the round 8 second read, which removed Resoluciones 17/98, 86/98 and 120/2010 of the Ministry of Higher Education (research/siteal/summary-pass/cuba-round8.json).",
+  "scope": "Every published entry whose id starts with cuba-resolucion- (17). Report only: no entry was changed or removed; removing a published entry is the operator's decision.",
+  "counts": {
+    "keep": 6,
+    "operating-rule": 11
+  },
+  "operatingRuleIds": [
+    "cuba-resolucion-111-2017-reglamento-de-organizacion-2017",
+    "cuba-resolucion-120-2008-reglamento-del-sistema-de-2008",
+    "cuba-resolucion-120-2009-sistema-de-evaluacion-2009",
+    "cuba-resolucion-160-2014-metodologia-para-la-2014",
+    "cuba-resolucion-2-2018-reglamento-del-trabajo-docente-2018",
+    "cuba-resolucion-30-2026-2026",
+    "cuba-resolucion-31-2026-metodologia-para-la-2026",
+    "cuba-resolucion-47-2022-reglamento-organizativo-del-2022",
+    "cuba-resolucion-56-2026-procedimiento-para-la-2026",
+    "cuba-resolucion-66-2014-procedimiento-para-la-2014",
+    "cuba-resolucion-97-2020-ajustes-curriculares-y-de-2020"
+  ],
+  "results": [
+    {
+      "id": "cuba-resolucion-111-2017-reglamento-de-organizacion-2017",
+      "classification": "operating-rule",
+      "reason": "The Reglamento de Organización Docente sets enrollment, progression and academic procedures in existing universities. It is the successor of Resolución 120/2010, which round 8 removed on the same ground, and Resolución 47/2022 repealed it.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_resolucion47-2022.pdf",
+      "evidence": "Resolución 47/2022, final provision: \"derogan las resoluciones No.111 de fecha 27 días del mes de octubre de 2017, la No.2 ...\""
+    },
+    {
+      "id": "cuba-resolucion-120-2008-reglamento-del-sistema-de-2008",
+      "classification": "operating-rule",
+      "reason": "Regulates how the ministry's own inspection works: it is part of the State Inspection system, which already existed, and it governs how provincial and municipal offices and schools are checked. That is internal organization; it creates no institution, program or right.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11163.pdf",
+      "evidence": "\"Aprobar y poner en vigor el REGLAMENTO DEL SISTEMA DE INSPECCIÓN DEL MINISTERIO DE EDUCACIÓN ... La inspección en el Ministerio de Educación forma parte de la Inspección Estatal\""
+    },
+    {
+      "id": "cuba-resolucion-120-2009-sistema-de-evaluacion-2009",
+      "classification": "operating-rule",
+      "reason": "Sets how students are graded and promoted in the national education system (academic and progression rules). It creates no exam or right of its own. Resolución 238/2014 replaced it.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11161.pdf",
+      "evidence": "Resolución 238/2014, recitals: \"No. 120 de fecha 9 de julio de 2009, se puso en vigor el Sistema de Evaluación de los estudiantes vinculados al Sistema Nacional de Educación\""
+    },
+    {
+      "id": "cuba-resolucion-132-2004-reglamento-de-educacion-de-2004",
+      "classification": "keep",
+      "reason": "The Reglamento de Educación de Posgrado set the rules of a whole level, postgraduate education (its forms, degrees and who may teach it), not one procedure inside it. Resolución 140/2019 replaced it.",
+      "source": "https://www.mes.gob.cu/wp-content/uploads/2024/12/Resolucion-1402019_Reglamento-de-la-Educacion-de-Posgrado.pdf",
+      "evidence": "Resolución 140/2019: \"la Resolución No. 132 del Ministro de Educación Superior, del 6 de julio de 2004, que puso en vigor el Reglamento de Educación de Posgrado de la República de Cuba\"; \"Se derogan las resoluciones No. 132 ...\""
+    },
+    {
+      "id": "cuba-resolucion-138-2019-modelo-de-formacion-continua-2019",
+      "classification": "keep",
+      "reason": "Defines the structure of Cuban higher education as a whole: broad-profile undergraduate degrees, a preparation-for-employment stage run by employers, and postgraduate education. This sets the rules of a whole level, and the employment stage is a component it creates.",
+      "source": "https://www.mes.gob.cu/wp-content/uploads/2024/12/Resolucion-1382019_Modelo-de-Formacion-Continua.pdf",
+      "evidence": "\"El modelo de formación continua de la educación superior cubana está integrado por los componentes ... 1. La Formación de Pregrado en Carreras de Perfil Amplio ... 2. La Preparación para el Empleo ... 3. La Educación de Posgrado\""
+    },
+    {
+      "id": "cuba-resolucion-140-2019-reglamento-de-la-educacion-2019",
+      "classification": "keep",
+      "reason": "The current Reglamento de la Educación de Posgrado covers all postgraduate activity in Cuba and abroad by Cuban institutions: the rules of a whole level.",
+      "source": "https://www.mes.gob.cu/wp-content/uploads/2024/12/Resolucion-1402019_Reglamento-de-la-Educacion-de-Posgrado.pdf",
+      "evidence": "\"La presente norma tiene por objeto establecer las regulaciones para la gestión de la educación de posgrado ... comprenden todas las actividades de posgrado que desarrollan los egresados universitarios cubanos o extranjeros en el territorio nacional\""
+    },
+    {
+      "id": "cuba-resolucion-151-2010-apertura-de-centros-para-la-2010",
+      "classification": "keep",
+      "reason": "Creates institutions: it opened the provincial Escuelas Pedagógicas, upper secondary teacher-training schools, with their own admission requirements.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_resolucion_ministerial_ndeg_151_de_2010_aprueba_apertura_de_centros_para_la_formacion_de_maestros_primarios_y_educadores_preescolares_y_maestros_de_la_educacion_especial.pdf",
+      "evidence": "\"Aprobar la apertura de centros para la formación de maestros primarios y educadoras preescolares y maestros de la educación especial ... se denominarán Escuelas Pedagógicas, tendrán carácter provincial\""
+    },
+    {
+      "id": "cuba-resolucion-160-2014-metodologia-para-la-2014",
+      "classification": "operating-rule",
+      "reason": "A staff evaluation methodology for teaching staff, issued under the Labor Code's mandate to regulate worker evaluation: the staff-evaluation case the rule names. Resolución 31/2026 replaced it.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_codigo_de_trabajo_1.pdf#page=81",
+      "evidence": "\"RESOLUCIÓN No. 160/2014 POR CUANTO: La Disposición Especial Tercera del Código de Trabajo establece que el Ministerio de Educación dicta ...\""
+    },
+    {
+      "id": "cuba-resolucion-17-2025-sistema-de-creditos-2025",
+      "classification": "keep",
+      "reason": "Creates a system: it introduces academic credits for undergraduate programs, which did not exist before, for mobility and the recognition of degrees and partial studies. This is the borderline case, because credits are also an academic rule, but the resolution creates the system and does not only set a procedure within one.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/goc-2025-o48._sistema_de_creditos_pregrado.pdf",
+      "evidence": "\"Conferir un sistema de créditos académicos a los programas académicos de pregrado que se desarrollan en las instituciones de Educación Superior\""
+    },
+    {
+      "id": "cuba-resolucion-2-2018-reglamento-del-trabajo-docente-2018",
+      "classification": "operating-rule",
+      "reason": "Regulates teaching and methodological work inside universities (internal organization of teaching). Resolución 47/2022 repealed it together with 111/2017.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_resolucion47-2022.pdf",
+      "evidence": "\"la No.2 'Reglamento del Trabajo Docente y Metodológico de la Educación Superior' de fecha 17 de enero de 2018\" (repealed)"
+    },
+    {
+      "id": "cuba-resolucion-30-2026-2026",
+      "classification": "operating-rule",
+      "reason": "Updates the ministry's procedure for attending to and checking private providers of child care, language classes, tutoring, shorthand and typing. Decreto 160 of 2026 is the instrument that opened these activities to non-state actors; this resolution only adapts the control procedure to it.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/goc-2026.pdf",
+      "evidence": "\"El Decreto 160 de 2026 ... establece la posibilidad del ejercicio por los actores económicos no estatales, de actividades como el cuidado de niños, clases de idioma, servicios de repaso ... RESUELVO ÚNICO: Actualizar el 'Procedimiento para la atención y control de las actividades de los actores económicos no estatales'\""
+    },
+    {
+      "id": "cuba-resolucion-31-2026-metodologia-para-la-2026",
+      "classification": "operating-rule",
+      "reason": "Sets the indicators and procedure for the evaluation certificate of teaching staff: staff evaluation.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/resolucion_31-2026._metodologia_para_la_evaluacion_de_los_resultados_del_trabajo_del_personal_docente.pdf",
+      "evidence": "\"El objeto de la presente metodología es establecer los indicadores para analizar los resultados del trabajo y el procedimiento para la elaboración del certificado de evaluación del personal docente\""
+    },
+    {
+      "id": "cuba-resolucion-47-2022-reglamento-organizativo-del-2022",
+      "classification": "operating-rule",
+      "reason": "Governs students' progress from enrollment to graduation and how teaching is planned and checked in existing degree programs: the enrollment, progression and academic-rules case. It consolidates 111/2017 and 2/2018, and its 2010 predecessor was removed in round 8.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_resolucion47-2022.pdf",
+      "evidence": "\"El presente Reglamento establece las normas y procedimientos que sirven de fundamento, orientación y regulación del tránsito de los estudiantes desde que matriculan una carrera universitaria hasta su egreso\""
+    },
+    {
+      "id": "cuba-resolucion-56-2026-procedimiento-para-la-2026",
+      "classification": "operating-rule",
+      "reason": "Sets who plans, checks and evaluates the yearly work of university professors and how: staff evaluation.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/resolucion_31-2026._metodologia_para_la_evaluacion_de_los_resultados_del_trabajo_del_personal_docente.pdf",
+      "evidence": "\"Aprobar el siguiente: PROCEDIMIENTO PARA LA EVALUACIÓN DEL TRABAJO DE LOS PROFESORES DEL SISTEMA DE LA EDUCACIÓN SUPERIOR. Artículo 1. El jefe de departamento docente o cátedra ... es el responsable de la planificación, organización, control y evaluación del trabajo de los profesores\""
+    },
+    {
+      "id": "cuba-resolucion-66-2014-procedimiento-para-la-2014",
+      "classification": "operating-rule",
+      "reason": "The 2014 procedure for evaluating university professors, issued under the Labor Code (article 76): staff evaluation. Resolución 56/2026 replaced it.",
+      "source": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_codigo_de_trabajo_1.pdf#page=90",
+      "evidence": "\"RESOLUCIÓN No. 66/14 POR CUANTO: La Ley No. 116, 'Código de Trabajo', de 20 de diciembre de 2013, en su artículo 76 ...\""
+    },
+    {
+      "id": "cuba-resolucion-97-2020-ajustes-curriculares-y-de-2020",
+      "classification": "operating-rule",
+      "reason": "Adjusts the school evaluation regulation and the order of content for one school year after the COVID-19 closures: academic and progression rules, applied once.",
+      "source": "http://www.mined.gob.cu/wp-content/uploads/2020/06/goc-2020-o43.pdf",
+      "evidence": "\"Una vez que se reinicie el curso escolar se emplearán ocho semanas para ... b) Aplicar las evaluaciones previstas ... SEGUNDO: Modificar el artículo 28, Sección II, Revalorización y Extraordinario\""
+    },
+    {
+      "id": "cuba-resolucion-58-2021-casitas-infantiles-2021",
+      "classification": "keep",
+      "reason": "Sets the rules for opening and running Casitas Infantiles, an early childhood service it defines (child care centers inside workplaces, cooperatives and organizations), and aims to expand them. It creates a type of institution, not a procedure inside an existing one.",
+      "source": "https://www.mined.gob.cu/wp-content/uploads/2022/03/goc-2021-o62.pdf",
+      "evidence": "\"La Casita Infantil es una variante de atención educativa, en la modalidad institucional de la primera infancia ... con el objetivo de normar su apertura y ampliar la creación de estas en entidades de la producción y los servicios\""
+    }
+  ],
+  "notOnTheList": "Three program entries cite a resolution as their instrument but do not have cuba-resolucion- ids: cuba-programa-de-educacion-de-la-sexualidad-con-2011 (Resolución 139/2011), cuba-programa-de-educacion-integral-en-sexualidad-con-2021 (Resolución 16/2021) and cuba-programa-educativo-dirigido-a-la-prevencion-del-2019 (Resolución 15/2019). Each creates a national program, so each would be keep under the rule. They were not classified line by line."
+}
