@@ -1,0 +1,476 @@
+{
+  "base": "588551de",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T23:00:00Z",
+  "scope": "All 68 entries of src/data/translations/es/colonial.json (name, summaryShort, territory, issuer, endNote) and the 33 rows of colonial-independence.json (event), read against the English in src/data/colonial.json and colonial-independence.json. Three English summaries were corrected first from their sources (Laws of Burgos, San Gregorio Magno, the 1738 artillery class; see the postReview notes in research/colonial/second-read.json), and their Spanish was updated to match. Institution names were checked against the cited sources where the Spanish gave a name the English did not.",
+  "results": [
+    {
+      "id": "argentina-academia-de-nautica-1799",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-real-colegio-de-san-carlos-1783",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-universidad-de-cordoba-1621",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-act-for-establishing-schools-1795",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-1772",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-1799",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-first-bahamian-education-act-1746",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-second-bahamian-education-act-1763",
+      "verdict": "OK"
+    },
+    {
+      "id": "barbados-schoolkeeper-oath-and-licensing-requirement-1676",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-universidad-de-san-francisco-xavier-1624",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-alvara-de-28-de-junho-de-1759-1759",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-alvara-de-4-de-junho-de-1771-1771",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-carta-regia-de-13-de-abril-de-1798-1798",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-carta-regia-de-15-de-janeiro-de-1699-1699",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-carta-regia-de-19-de-agosto-de-1799-1799",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-de-13-de-agosto-de-1738-1738",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Creó en Río de Janeiro una clase de teoría de artillería y pirotecnia a cargo de José Fernandes Pinto Alpoim, e impidió el ascenso de los oficiales de artillería que no se hubieran examinado en ella.",
+          "after": "Creó en Río de Janeiro una clase de teoría de la artillería y pirotecnia a cargo de José Fernandes Pinto Alpoim, y condicionó el ascenso de los oficiales de artillería a haber asistido a ella y aprobado su examen.",
+          "why": "The English now names both conditions for promotion, attendance and examination. A positive construction avoids the Spanish \"no ... ni\" reading (neither attended nor passed), which would narrow the rule."
+        }
+      ]
+    },
+    {
+      "id": "brazil-diretorio-dos-indios-1757",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Exigió el uso del portugués en los pueblos indígenas de Grão-Pará y Maranhão y ordenó establecer dos escuelas públicas en cada uno, una para niños y otra para niñas.",
+          "after": "Exigió el uso del portugués en las aldeas indígenas de Grão-Pará y Maranhão y ordenó establecer dos escuelas públicas en cada una, una para niños y otra para niñas.",
+          "why": "\"Pueblos indígenas\" reads first as Indigenous peoples; the English and the Directory mean villages (povoações), so \"aldeas indígenas\"."
+        }
+      ]
+    },
+    {
+      "id": "brazil-lei-de-10-de-novembro-de-1772-1772",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-de-3-de-setembro-de-1759-1759",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-de-6-de-novembro-de-1772-1772",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-real-academia-de-artilharia-fortificacao-e-desenho-1792",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-real-universidad-de-san-felipe-1738",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-academia-javeriana-1623",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-colegio-mayor-de-nuestra-senora-del-rosario-1651",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-universidad-de-santo-tomas-de-aquino-1580",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-bando-de-buen-gobierno-del-gobernador-flores-1783",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-colegio-seminario-de-san-carlos-y-san-ambrosio-1772",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-universidad-de-san-jeronimo-de-la-habana-1721",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-in-apostolatus-culmine-1538",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-leyes-de-burgos-1512",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Exigieron a los colonos de La Española con 50 indígenas o más a su cargo que hicieran enseñar a un niño lectura, escritura y doctrina, y que entregaran a los hijos de los caciques a los franciscanos para que los instruyeran durante cuatro años.",
+          "after": "Exigieron a los colonos de La Española con 50 indígenas o más a su cargo que hicieran enseñar a un niño lectura, escritura y doctrina, y que entregaran a los hijos de los caciques de 13 años a los franciscanos para que los instruyeran durante cuatro años.",
+          "why": "The English now gives the age qualification from the ordinance (sons of caciques given to the friars at age 13)."
+        }
+      ]
+    },
+    {
+      "id": "dominican-republic-universidad-de-santiago-de-la-paz-1558",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-universidad-de-san-fulgencio-1586",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-universidad-de-san-gregorio-magno-1620",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Autorizó el establecimiento de la Universidad de San Gregorio Magno en el colegio jesuita de Quito, con facultad de conferir grados.",
+          "after": "Autorizó a los jesuitas de Quito, a petición suya, a ejercer los privilegios pontificios que ya tenían, entre ellos el de conferir grados, en su Universidad de San Gregorio Magno.",
+          "why": "The English was corrected: the cédula licensed the Jesuits to exercise papal privileges they already held, including conferring degrees; it did not authorize establishing the university."
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-auto-acordado-escuelas-de-indios-1799",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-universidad-de-san-carlos-de-borromeo-1676",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-lettres-patentes-religieuses-notre-dame-du-cap-1731",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-catedra-de-gramatica-de-comayagua-1602",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-beckford-free-school-act-1744",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-confirmation-of-educational-gifts-and-grants-1681",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-mannings-free-school-act-1738",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-ruseas-free-school-act-1777",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-st-andrew-free-school-act-1695",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-titchfield-free-school-act-1785",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-vere-free-school-act-1740",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-wolmers-free-school-act-1736",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ordenanzas-de-maestros-de-leer-y-escribir-1601",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-pragmatica-sancion-1767",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-real-academia-de-san-carlos-de-nueva-espana-1783",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-real-cedula-de-1778-1778",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-real-cedula-de-6-de-abril-de-1691-1691",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-real-colegio-de-san-nicolas-obispo-1543",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "endNote",
+          "before": "El cabildo catedralicio cedió el patronato a la Junta de Estudios de Michoacán en 1845. El colegio reabrió en 1847 y perdura en la Universidad Michoacana de San Nicolás de Hidalgo.",
+          "after": "El cabildo catedralicio cedió el patronato a la Junta Subdirectora de Estudios de Michoacán en 1845. El colegio reabrió en 1847 y perdura en la Universidad Michoacana de San Nicolás de Hidalgo.",
+          "why": "\"Junta de Estudios de Michoacán\" was a back-translation of \"Michoacán's board of studies\"; the cited Universidad Michoacana history names it the Junta Subdirectora de Estudios de Michoacán."
+        }
+      ]
+    },
+    {
+      "id": "mexico-real-universidad-de-guadalajara-1791",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-real-universidad-de-mexico-1551",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-reales-ordenanzas-de-mineria-1783",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-real-cedula-de-15-de-julio-de-1683-1683",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-real-y-pontificia-universidad-de-san-javier-1749",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-real-cedula-solo-el-castellano-1770",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-real-convictorio-de-san-carlos-1770",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "issuer",
+          "before": "Junta Superior de Aplicación de las Temporalidades de los Jesuitas, bajo el virrey Manuel de Amat",
+          "after": "Junta Superior de Aplicación (de los bienes de los jesuitas), bajo el virrey Manuel de Amat",
+          "why": "\"Junta Superior de Aplicación de las Temporalidades de los Jesuitas\" expanded the board's name beyond what the source gives; the cited thesis names it the Junta Superior de Aplicación. The gloss in parentheses carries the English description."
+        }
+      ]
+    },
+    {
+      "id": "peru-real-provision-del-principe-de-esquilache-1620",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-recopilacion-de-leyes-de-los-reynos-de-las-indias-1680",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-universidad-de-san-antonio-abad-del-cusco-1692",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-universidad-de-san-cristobal-de-huamanga-1680",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-universidad-nacional-mayor-de-san-marcos-1551",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-octrooi-west-indische-compagnie-voor-suriname-1682",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-school-segregation-rule-in-paramaribo-1772",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-escuelas-de-primeras-letras-y-latinidad-1772",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "issuer",
+          "before": "Cabildo de Montevideo y Junta Provincial de Aplicación de las Temporalidades de los Jesuitas",
+          "after": "Cabildo de Montevideo y Junta Superior Provincial (de los bienes de los jesuitas)",
+          "why": "\"Junta Provincial de Aplicación de las Temporalidades de los Jesuitas\" was a constructed name; the Cabildo records Araújo transcribes call it the Superior Junta Provincial. The gloss in parentheses carries the English description."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-real-universidad-de-caracas-1721",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Estableció la Universidad de Caracas por disposición real a pedido del cabildo y de las autoridades eclesiásticas; el papa le dio carácter pontificio en 1722 y abrió en 1725.",
+          "after": "Estableció la Universidad de Caracas por real cédula a pedido del cabildo y de las autoridades eclesiásticas; el papa le dio carácter pontificio en 1722 y abrió en 1725.",
+          "why": "\"By royal decree\" here is the real cédula of 22 December 1721 (the entry's reference); \"disposición real\" was vaguer than the period term."
+        }
+      ]
+    },
+    {
+      "id": "independence:antigua-and-barbuda",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:argentina",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:bahamas",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:barbados",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:belize",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:bolivia",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:brazil",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:chile",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:colombia",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:costa-rica",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:cuba",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:dominica",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:dominican-republic",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:ecuador",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:el-salvador",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:grenada",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:guatemala",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:guyana",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:haiti",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:honduras",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:jamaica",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:mexico",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:nicaragua",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:panama",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:paraguay",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:peru",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:saint-kitts-and-nevis",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:saint-lucia",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:saint-vincent-and-the-grenadines",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:suriname",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:trinidad-and-tobago",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:uruguay",
+      "verdict": "OK"
+    },
+    {
+      "id": "independence:venezuela",
+      "verdict": "OK"
+    }
+  ]
+}
