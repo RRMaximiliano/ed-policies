@@ -1,4 +1,41 @@
 {
+  "https://ab.gov.ag/detail_template.php?page=media%2Fcabinet_notes%2F2026%2F2026_june_17-cabinet_meeting": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "17th JUNE 2026": true,
+      "the institutions that comprise the Antigua and Barbuda College of Advanced Studies (ABCAS)": true
+    }
+  },
+  "https://ab.gov.ag/detail_template.php?page=media%2Fcabinet_notes%2F2026%2F2026_may_13-cabinet_meeting": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "13th MAY 2026": true,
+      "establishing Spanish as the country’s official second language": true,
+      "Spanish becomes a core subject": true
+    }
+  },
+  "https://ab.gov.ag/detail_template.php?page=press_release%2F2026%2Fjuly%2F2026_july_22-report_from_the_cabinet": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the proposal does not seek an immediate nationwide implementation": true,
+      "before making final determinations on the recommendations and implementation framework": true
+    }
+  },
+  "https://ab.gov.ag/pdf/budget/2020/2020_budget_summary.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Antigua State College, a department of the Ministry of Education": true,
+      "which was established in 1977": true
+    }
+  },
   "https://ab.gov.ag/pdf/budget/2025/2025_antigua_estimates.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -99,23 +136,114 @@
       "The 1925 Elementary Education Act for the Leeward Islands": false
     }
   },
-  "https://laws.gov.ag/wp-content/uploads/2018/08/a2006-4.pdf": {
-    "status": 0,
-    "contentType": null,
-    "fetchedAt": "2026-12-02",
+  "https://laws.gov.ag/wp-content/uploads/2018/08/Statutory_Instrument_No_37_2008.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Accreditation Act, 2006": false
-    },
-    "error": "curl: (28) Failed to connect to laws.gov.ag port 443 after 20011 ms: Timeout was reached"
+      "2008": true,
+      "National Student Loan Fund": true,
+      "Establishment of the National Student loan Fund": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2018/08/a2006-4.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Accreditation Act, 2006": true,
+      "The Accreditation Act, 2006": true,
+      "26th June, 2006": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2019/02/a2008-10.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Antigua and Barbuda Institute of Continuing Education Act, 2008": true,
+      "11th November, 2008": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2019/02/a2011-2.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Accreditation (Amendment) Act, 2011": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2019/02/a2013-20.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Antigua State College Act, 2013": true,
+      "16th January, 2014": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2019/03/No.-33-of-2017-University-College-of-Antigua-and-barbuda-CUWI-Act-2017-Assented-copy.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "University College of Antigua and Barbuda (CUWI) Act, 2017": true,
+      "9th January, 2018": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2020/02/No.-18-of-2006-The-Hospitality-Training-Institute-Act-2006.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Hospitality Training Institute Act, 2006": true,
+      "17th November, 2006": true
+    }
   },
   "https://laws.gov.ag/wp-content/uploads/2025/02/No.-24-of-2021-Education-Amendment-Act-2021.pdf": {
-    "status": 0,
-    "contentType": null,
-    "fetchedAt": "2026-12-02",
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Education (Amendment) Act, 2021": false
-    },
-    "error": "curl: (28) Failed to connect to laws.gov.ag port 443 after 20011 ms: Timeout was reached"
+      "Education (Amendment) Act, 2021": true,
+      "24th November, 2021": true,
+      "Amendment of Section 28": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2025/09/No.-11-of-2025-Antigua-and-Barbuda-College-of-Advanced-Studies-ABCAS-Act-2025.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "shall merge with the College and become a part thereof": true,
+      "The Antigua State College (ASC)": true,
+      "The following enactments are hereby repealed": true,
+      "The Hospitality Training Institute Act, 2006, No 18 of 2006": true,
+      "The Antigua and Barbuda Institute of Continuing Education Act, 2008, No. 10 of 2008": true,
+      "The Antigua State College Act, 2013, No 20 of 2013": true,
+      "University College of Antigua and Barbuda (CUWI) Act, 2017 No. 33 of 2017": true,
+      "COLLEGE OF ADVANCED STUDIES (ABCAS) ACT, 2025": true,
+      "5th June, 2025": true,
+      "I Assent": true
+    }
+  },
+  "https://laws.gov.ag/wp-content/uploads/2026/01/No.-24-of-2025-The-Antigua-and-barbuda-College-of-Advanced-StudiesABCAS-Act-2025-Date-of-Commencement-Order-2025-1.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The 1st August, 2025 is hereby appointed": true,
+      "shall come into operation": true
+    }
+  },
+  "https://nslf.ag/faqs/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Who qualifies for the National Student Loan Fund?": true,
+      "Apply now": true
+    }
   },
   "https://statistics.gov.ag/wp-content/uploads/2018/01/Antigua-and-Barbuda-Millennium-Development-Goals-Full-Report-2009.pdf": {
     "status": 200,
@@ -132,7 +260,10 @@
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
-    "checks": {}
+    "checks": {
+      "Education (Repeal) Act, 1955": true,
+      "are hereby repealed": true
+    }
   },
   "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf": {
     "status": 200,

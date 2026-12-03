@@ -1,11 +1,9 @@
 // National policy authoring table. Run node research/siteal/authoring/saint-lucia.mjs.
 import { author } from '../../../scripts/siteal/author.mjs';
 
-const teachingServiceAppeal = "https://www.law.cornell.edu/sites/default/files/women-and-justice/CIVIL%20APPEAL%20NO.%2012%20of%201986.pdf";
 const schoolFeedingSurvey = "https://gcnf.org/wp-content/uploads/2024/07/Saint-Lucia_2024_Report_R2.pdf";
 const schoolFeedingGazette = "https://npc.govt.lc/files/documents/gazettes/2026/3/Gazette%20March%202%2C%202026.pdf";
 const socialProtectionPolicy = "https://www.govt.lc/media.govt.lc/www/resources/publications/slu-nspp-book-for-web.pdf";
-const communityCollegeProfile = "https://pmd.govt.lc/statutory-body/sir-arthur-lewis-community-college/";
 const revisedEducationAct = "https://pmd.govt.lc/wp-content/uploads/2025/10/Education-Act-Cap.18.01.pdf";
 const educationDevelopmentCompletion = "https://documents1.worldbank.org/curated/en/895641468302684052/pdf/ICR10700P077711C0Disclosed061261091.pdf";
 const sectorPlan = "https://www.govt.lc/media.govt.lc/www/resources/publications/education-sector-development-plan-2015-20200.pdf";
@@ -20,6 +18,9 @@ const skillsFinancingAgreement = "https://documents1.worldbank.org/curated/en/09
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "attorneygeneralchambers.com") return "Attorney General’s Chambers, Revised Laws of Saint Lucia";
+  if (host === "uil.unesco.org") return "UNESCO Institute for Lifelong Learning";
+  if (host === "media.unesco.org") return "Saint Lucia Education Act (UNESCO copy)";
   if (host === "salcc.edu.lc") return "Sir Arthur Lewis Community College";
   if (host === "digitallibrary.un.org") return "United Kingdom report to the United Nations";
   if (host === "cdn.unicaf.org") return "Angelina Phera Polius, Unicaf University";
@@ -46,7 +47,7 @@ const G = [
     types: ["governance"],
     pops: ["primary"],
     summary: "Provided the statutory basis for rules governing primary schools.",
-    note: "The University of the West Indies bibliography identifies the ordinance and the school rules made under it in the appendices to a colonial report. A repeal or successor clause was not located. The bibliography’s available text could not be verified by the URL checker.",
+    note: "The UWI bibliography points to the 1889 colonial report appendices. The 1999 Act establishes the replacement of the 1977 Act. The original 1889 text and a legal chain from that ordinance to the 1977 framework remain unverified.",
   },
   {
     name: "Elementary Instruction Ordinance (1889)",
@@ -57,7 +58,7 @@ const G = [
     types: ["governance", "access"],
     pops: ["primary"],
     summary: "Regulated elementary instruction.",
-    note: "A University of the West Indies bibliography identifies the ordinance as an appendix to a colonial report. The original text and repeal were not located. The bibliography’s available text could not be verified by the URL checker.",
+    note: "The UWI bibliography points to the 1889 colonial report appendices. The original ordinance and a later law or historical account identifying its replacement remain unverified.",
   },
   {
     name: "Colonial Development and Welfare teacher training scheme",
@@ -70,7 +71,7 @@ const G = [
     summary: "Trained teachers and provided for their salaries and subsistence.",
     yearUrl: "https://digitallibrary.un.org/record/4072437/files/A_1277_Add.2-EN.pdf",
     yearExpect: ["April 1947", "Colonio.l Development"],
-    note: "A UK report to the UN describes the approved April 1947 to March 1950 term. No closure record was found, and a planned program term does not establish closure.",
+    note: "The colonial return gives the approved April 1947 to March 1950 term. The later college histories document separate teacher training arrangements, with no closing account or record connecting them to this scheme.",
   },
   {
     name: "Saint Lucia Teachers’ College",
@@ -92,11 +93,16 @@ const G = [
     name: "Teaching Service Commission Act",
     nameLocal: "Teaching Service Commission Act",
     instrument: { type: "law", reference: "Act No. 28 of 1970" },
-    yearStart: 1970, active: true,
-    types: ["teacher-reform","governance"], pops: ["teachers"],
+    yearStart: 1970,
+    active: true,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers"],
     summary: "Sets rules for the Teaching Service Commission and the administration of the teaching service.",
-    yearUrl: teachingServiceAppeal, yearExpect: ["Teaching Service Commission Act 1970 - No. 28/1970"],
-    note: "The Eastern Caribbean Court of Appeal identifies Act 28 of 1970. The Attorney General's revised text did not respond to the checker, and the government profile discusses the constitutional commission without citing the Act.",
+    yearUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/teaching-service-commission-act/act",
+    yearExpect: ["Teaching Service Commission Act", "Act 28 of 1970"],
+    note: "The Attorney General’s revised edition sets out Act 28 of 1970 and subsequent amendments and records commencement on 8 March 1971. The row uses the enactment year.",
+    statusUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/teaching-service-commission-act/act",
+    statusExpect: ["Revised Laws of Saint Lucia (2023)", "Act 28 of 1970", "Teaching Service Commission"],
   },
   {
     name: "School Feeding Programme",
@@ -113,12 +119,17 @@ const G = [
   {
     name: "Sir Arthur Lewis Community College Act",
     nameLocal: "Sir Arthur Lewis Community College Act",
-    instrument: { type: "law", reference: "Cap. 18.08" },
-    yearStart: 1986, active: true,
-    types: ["higher-ed-access","governance","tvet"], pops: ["tertiary"],
+    instrument: { type: "law", reference: "Act No. 8 of 1985, Cap. 18.08" },
+    yearStart: 1985,
+    active: true,
+    types: ["higher-ed-access", "governance", "tvet"],
+    pops: ["tertiary"],
     summary: "Establishes a public tertiary college with a board of governors and provides for programmes in agriculture, the arts and sciences, health, teaching and technology.",
-    statusUrl: communityCollegeProfile, statusExpect: ["operates under the authority of the Sir Arthur Lewis Community College Act"],
-    note: "The government statutory-body profile dates college establishment to 1986, while the archive timeline says it opened in 1985. The enactment year still needs an accessible copy of the Act or gazette entry.",
+    statusUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/sir-arthur-lewis-community-college-act/act",
+    statusExpect: ["Revised Laws of Saint Lucia (2023)", "Act 8 of 1985", "Establishment of the College"],
+    note: "The Attorney General’s consolidated Act identifies Act 8 of 1985 and gives 1 June 1986 as its commencement. The row dates enactment.",
+    yearUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/sir-arthur-lewis-community-college-act/act",
+    yearExpect: ["Sir Arthur Lewis Community College Act", "Act 8 of 1985"],
   },
   {
     name: "Education Act",
@@ -135,11 +146,17 @@ const G = [
     name: "Education Sector Development Plan 2000 to 2005 and Beyond",
     nameLocal: "Education Sector Development Plan - 2000 to 2005 and Beyond",
     instrument: { type: "plan", reference: "Government of Saint Lucia education sector strategy adopted in 2000" },
-    yearStart: 2000, active: false,
-    types: ["governance","access"], pops: ["all"],
+    yearStart: 2000,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
     summary: "Set priorities for education reform, including wider access to secondary school and improved teaching, learning and management.",
-    yearUrl: educationDevelopmentCompletion, yearExpect: ["Development Plan (ESDP) - 2000 to 2005 and Beyond","in 2000"],
-    note: "The World Bank completion report dates adoption to 2000. The phrase 'and Beyond' leaves the end open, and the next plan's approval date still needs a source.",
+    yearUrl: educationDevelopmentCompletion,
+    yearExpect: ["Development Plan (ESDP) - 2000 to 2005 and Beyond", "in 2000"],
+    note: "The World Bank records adoption in 2000. The UNESCO Institute for Lifelong Learning identifies the Ministry’s 2009 successor and names the earlier plan it builds on.",
+    yearEnd: 2009,
+    statusUrl: "https://uil.unesco.org/fileadmin/keydocuments/LifelongLearning/en/st-lucia-abstract-lll-plan.pdf",
+    statusExpect: ["Ministry of Education and Culture, 2009", "builds on the success of the Education Sector Development Plan 2000 to 2005"],
   },
   {
     name: "OECS Education Development Project (Saint Lucia)",
@@ -153,14 +170,20 @@ const G = [
     note: "This is Saint Lucia's separate World Bank operation. The completion report supplies its actual closure date.",
   },
   {
-    name: "Education Sector Development Plan 2009-2014",
-    nameLocal: "Education Sector Development Plan 2009-2014",
+    name: "Education Sector Development Plan 2009-2014 and Beyond",
+    nameLocal: "Education Sector Development Plan 2009-2014 and Beyond",
     instrument: { type: "plan", reference: "Government of Saint Lucia education sector development plan" },
-    yearStart: 2009, yearEnd: 2014, active: false,
-    types: ["governance","access"], pops: ["all"],
+    yearStart: 2009,
+    yearEnd: 2015,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
     summary: "Set priorities for teaching, learning, access and management across the education sector.",
-    statusUrl: sectorPlan, statusExpect: ["The last Education Sector Development Plan (ESDP 2009 - 2014)"],
-    note: "The government successor identifies the preceding plan and its term. The original Planipolis PDF is behind an access challenge, so the approval year remains unverified.",
+    statusUrl: sectorPlan,
+    statusExpect: ["The last Education Sector Development Plan (ESDP 2009 - 2014)"],
+    note: "The UNESCO Institute for Lifelong Learning cites the ministry plan as issued in 2009 and preserves its full title. The government’s 2015 successor identifies the preceding plan.",
+    yearUrl: "https://uil.unesco.org/fileadmin/keydocuments/LifelongLearning/en/st-lucia-abstract-lll-plan.pdf",
+    yearExpect: ["Education Sector Development Plan 2009-2014 and Beyond", "Ministry of Education and Culture, 2009"],
   },
   {
     name: "Education Sector Development Plan 2015-2020",
@@ -213,7 +236,7 @@ const G = [
     types: ["tvet","governance"], pops: ["secondary","tertiary"],
     summary: "Set priorities for vocational education governance, access, workforce relevance and quality assurance.",
     statusUrl: socialProtectionPolicy, statusExpect: ["Saint Lucia National Technical and Vocational Education and Training (TVET) Policy & Strategy 2019 - 2025"],
-    note: "The government identifies the titled term in its National Social Protection Policy. The World Bank confirms Ministry approval without giving the adoption date. The original strategy PDF did not respond to the URL checker.",
+    note: "The World Bank describes the Ministry as having approved the policy by its 2020 project appraisal and the government identifies its titled term. The ministry PDF times out and the Planipolis copy returns a web challenge. Neither source independently establishes the approval year.",
   },
   {
     name: "Suspension and abolition of corporal punishment in schools",
@@ -256,7 +279,7 @@ const G = [
     yearStart: 2024, active: false,
     types: ["inclusive-ed","governance"], pops: ["primary","secondary"],
     summary: "Sets a framework for identifying support needs and providing inclusive education for learners with disabilities and special educational needs.",
-    note: "The 2025 national review describes a 2024 policy, but the government's December 2025 submission to the UN still calls it a draft. The public draft has a blank effective date. Adoption and implementation remain unverified.",
+    note: "The 2025 review and government announcement describe the policy. The December 2025 submission to the UN calls it a draft, and no subsequent approval instrument or effective date was located.",
   },
   {
     name: "Windward Islands Sector Transformation for Learning Enhancement (Saint Lucia)",
@@ -270,6 +293,87 @@ const G = [
     yearUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", yearExpect: ["Windward Islands Sector Transformation for Learning Enhancement","13-Jun-2025","Enhanced Resilience and Management for Inclusive and Quality Education in Saint Lucia"],
     statusUrl: "https://documents1.worldbank.org/curated/en/099062326184034932/pdf/P508559-6097f475-8ef8-48a2-8688-06587a7ff888.pdf", statusExpect: ["Jun 23, 2026","Two PIUs are in place in Saint Lucia"],
     note: "The listing covers the national component implemented by Saint Lucia's ministry under a regional World Bank project. The 2026 implementation report says its project unit is in place and lists a condensed curriculum, teacher training and the information system as next steps.",
+  },
+  // Round 7 additions.
+  {
+    name: "Education Act (1977)",
+    nameLocal: "Education Act 1977",
+    instrument: { type: "law", reference: "Education Act 1977" },
+    yearStart: 1977,
+    yearEnd: 2000,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Governed the education system and provided for regulation of schools.",
+    yearUrl: "https://media.unesco.org/sites/default/files/webform/r2e002/cc8deda54e8fc22b0ea96d3bc34760df95e34caf.pdf",
+    yearExpect: ["The Education Act 1977 is repealed"],
+    statusUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/education-act/act",
+    statusExpect: ["Act 41 of 1999 .. in force 4 January 2000"],
+    note: "Section 176 of Act 41 of 1999 expressly repeals the 1977 Act and saves consistent subordinate legislation. The Attorney General’s revised text records that the successor took effect in January 2000.",
+  },
+  {
+    name: "OECS Technical and Vocational Education Project (Saint Lucia)",
+    nameLocal: "OECS Technical and Vocational Education Project",
+    instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 39/SFR-ST.L" },
+    yearStart: 1987,
+    yearEnd: 1994,
+    active: false,
+    types: ["tvet", "infrastructure"],
+    pops: ["secondary", "tertiary"],
+    summary: "Expanded vocational education through school and college workshops, equipment and technical assistance.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/170361468225587421/pdf/multi-page.pdf",
+    yearExpect: ["Regional Vocational and Technical Education Project", "approved on April 28, 1987", "St. Lucia", "39/SFR-ST.L"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/170361468225587421/pdf/multi-page.pdf",
+    statusExpect: ["Credit was closed on June 30, 1994"],
+    note: "The World Bank completion report names the country and the Caribbean Development Bank loan. The final disbursement in 1995 followed the 1994 credit closing.",
+  },
+  {
+    name: "Basic Education Reform Project (Saint Lucia)",
+    nameLocal: "Basic Education Reform Project",
+    instrument: { type: "program", reference: "World Bank Loan 3837-SLU and IDA Credit 2676-SLU" },
+    yearStart: 1995,
+    yearEnd: 2000,
+    active: false,
+    types: ["governance", "teacher-reform", "infrastructure"],
+    pops: ["primary", "secondary", "teachers"],
+    summary: "Built secondary schools, rehabilitated primary schools and funded teacher training, learning materials and education planning.",
+    yearUrl: "https://thedocs.worldbank.org/en/doc/323741586793919801-0040012020/original/IDAFinancialStatementsJune1995.pdf",
+    yearExpect: ["St. Lucia", "Basic Education Reform Project", "January 24, 1995"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/263601468112490906/pdf/multi0page.pdf",
+    statusExpect: ["ST LUCIA BASIC EDUCATION REFORM PROJECT", "10/31/2000"],
+    note: "The World Bank’s 1995 annual report records January approval. The completion report gives 31 October 2000 in the Actual column, distinct from the date under Appraisal.",
+  },
+  {
+    name: "OECS Skills for Inclusive Growth (Saint Lucia)",
+    nameLocal: "OECS Skills for Inclusive Growth Project",
+    instrument: { type: "program", reference: "IDA Credit 4300-SLU, World Bank project P097141" },
+    yearStart: 2007,
+    yearEnd: 2013,
+    active: false,
+    types: ["tvet", "access"],
+    pops: ["secondary", "low-income"],
+    summary: "Funded employer-linked training, work placements and skills certification for unemployed young people.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/289251468302401886/pdf/ICR28740P097140C0disclosed030190140.pdf",
+    yearExpect: ["OECS Skills for Inclusive Growth Project", "05/08/2007"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/289251468302401886/pdf/ICR28740P097140C0disclosed030190140.pdf",
+    statusExpect: ["Closing:", "09/15/2013"],
+    note: "The World Bank completion report records the first phase of the regional program, implemented in Saint Lucia.",
+  },
+  {
+    name: "Support to Implementation of the Regional Education Strategy (Saint Lucia)",
+    nameLocal: "Support to Implementation of the Regional Education Strategy",
+    instrument: { type: "program", reference: "Global Partnership for Education Grant TF-A2937, World Bank project P158836" },
+    yearStart: 2016,
+    yearEnd: 2019,
+    active: false,
+    types: ["teacher-reform", "assessment", "governance"],
+    pops: ["primary", "teachers"],
+    summary: "Developed common primary learning standards, trained teachers and school leaders, and introduced tools for evaluating school performance.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf",
+    yearExpect: ["Support to Implementation of the Regional Education Strategy", "05-Jul-2016", "Dominica, Grenada, Saint Lucia, and St. Vincent and the Grenadines"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf",
+    statusExpect: ["Actual Closing", "30-Sep-2019"],
+    note: "The World Bank completion report names all four participating ministries and documents their joint work under the grant.",
   },
 ];
 
