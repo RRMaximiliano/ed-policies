@@ -50,6 +50,12 @@ const DE54 = TR('NTI2MTE5'); // Casa Presidencial: Decreto Ejecutivo 54 (Becas P
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'memoria.ues.edu.sv' || h === 'genero.ues.edu.sv' || h === 'sites.google.com' && url.includes('/ues.edu.sv/')) return 'Universidad de El Salvador';
+  if (h.endsWith('jurisprudencia.gob.sv') && url.endsWith('/88A30.PDF')) return 'Órgano Judicial de El Salvador';
+  if (h === 'es.wikisource.org') return 'Diario Oficial (Wikisource transcription)';
+  if (h === 'www.itca.edu.sv') return 'Escuela Especializada en Ingeniería ITCA-FEPADE';
+  if (h === 'rd.udb.edu.sv') return 'Universidad Don Bosco (historical study)';
+  if (h === 'www.cambridge.org') return 'Journal of Latin American Studies';
   if (h.endsWith('asamblea.gob.sv')) return 'Asamblea Legislativa de El Salvador';
   if (h.endsWith('jurisprudencia.gob.sv') && /\/(F4CA8|BB6D0)\.PDF$/.test(url)) return 'Órgano Judicial de El Salvador';
   if (h === 'transparencia.mh.gob.sv' && url.includes('700-UAIP-IF-2026-15944')) return 'Ministerio de Hacienda';
@@ -156,6 +162,113 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Historical gaps through 1969.
+  // The 1969 Teaching Profession Law is already in this gaps table.
+  {
+    name: "University of El Salvador founding decree",
+    nameLocal: "Decreto Legislativo de 16 de febrero de 1841",
+    instrument: {"type": "decree", "reference": "Decreto Legislativo de 16/02/1841"},
+    yearStart: 1841,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Founded the University of El Salvador and the College of La Asunción.",
+    yearUrl: "https://memoria.ues.edu.sv/linea-de-tiempo/la-fundacion-de-la-ues-y-los-primeros-anos-de-su-existencia/",
+    yearExpect: ["16 de febrero de 1841", "Universidad de El Salvador"],
+    note: "The university gives the founding date and identifies the 1847 statutes. A recent citation showing the founding decree remains operative or a source establishing its replacement is still needed.",
+  },
+  {
+    name: "Primary education reform (1940)",
+    nameLocal: "Reforma Educativa de 1940",
+    instrument: {"type": "program", "reference": "Reforma Educativa de 1940"},
+    yearStart: 1940,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Reorganized primary schooling and introduced a common approach to primary teaching.",
+    yearUrl: "https://sites.google.com/ues.edu.sv/lahistoriadelaeducacionsv/reforma-1940",
+    yearExpect: ["1940", "Reforma"],
+    note: "The UES history describes the reform. Its authorizing instrument and a source fixing the date of replacement or closure are still needed.",
+  },
+  {
+    name: "University of El Salvador organic law (1951)",
+    nameLocal: "Ley Orgánica de la Universidad de El Salvador",
+    instrument: {"type": "law", "reference": "Decreto Legislativo 122 de 22/01/1951, D.O. 21, Tomo 150"},
+    yearStart: 1951,
+    yearEnd: 1972,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established the university’s autonomous governance and rules for choosing its authorities.",
+    urls: ["https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/1970-1979/1972/10/88A30.PDF", "https://genero.ues.edu.sv/wp-content/uploads/sites/46/2024/03/Libro-Memorias-Historicas-1972-final.pdf"],
+    yearUrl: "https://es.wikisource.org/wiki/Ley_Org%C3%A1nica_de_la_Universidad_de_El_Salvador_de_1951",
+    yearExpect: ["Ley Orgánica de la Universidad de El Salvador de 1951"],
+    statusUrl: "https://es.wikisource.org/wiki/Decreto_legislativo_de_intervenci%C3%B3n_militar_en_la_Universidad_de_El_Salvador",
+    statusExpect: ["Derógase la Ley Orgánica de la Universidad de El Salvador", "Decreto Legislativo No. 122, de fecha 22 de enero de 1951"],
+    note: "The university’s archival history records repeal in July 1972. Decree 138 enacted a new organic law in October.",
+  },
+  {
+    name: "Alberto Masferrer Teacher Training Center",
+    nameLocal: "Ciudad Normal Alberto Masferrer",
+    instrument: {"type": "program", "reference": "Reforma Educativa de 1968"},
+    yearStart: 1968,
+    yearEnd: 1980,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Centralized teacher preparation and trained instructors for basic and secondary education and physical education.",
+    yearUrl: "https://rd.udb.edu.sv/bitstreams/4b593357-84ec-426f-b598-21e6b469e6ed/download",
+    yearExpect: ["entre 1968 y 1980 con la creación", "de la Ciudad Normal \"Alberto Masferrer\""],
+    statusUrl: "https://rd.udb.edu.sv/bitstreams/4b593357-84ec-426f-b598-21e6b469e6ed/download",
+    statusExpect: ["cierre de la Ciudad Normal en 1980"],
+    note: "The university study documents the opening, the scope and the closure of this national teacher training center.",
+  },
+  {
+    name: "Education reform (1968)",
+    nameLocal: "Reforma Educativa de 1968",
+    instrument: {"type": "program", "reference": "Reforma Educativa de 1968"},
+    yearStart: 1968,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "secondary"],
+    summary: "Extended basic education to nine years in three cycles and expanded provision.",
+    yearUrl: "https://sites.google.com/ues.edu.sv/lahistoriadelaeducacionsv/reforma-1968",
+    yearExpect: ["Reforma 1968", "Educación Básica pasó de 6 a 9 años"],
+    note: "UES describes the structural reforms. Evidence of the umbrella reform’s closure or continued operation remains insufficient.",
+  },
+  {
+    name: "Central American Technological Institute",
+    nameLocal: "Instituto Tecnológico Centroamericano",
+    acronym: "ITCA",
+    instrument: {"type": "program", "reference": "Convenio de cooperación técnica entre El Salvador y el Reino Unido (1969)"},
+    yearStart: 1969,
+    yearEnd: 2008,
+    active: false,
+    types: ["tvet"],
+    pops: ["tertiary"],
+    summary: "Established a technical institute in Santa Tecla that began teaching civil, construction, mechanical and electrical engineering technicians.",
+    yearUrl: "https://www.itca.edu.sv/wp-content/uploads/2023/12/GuiaEstudiantil2024_Final.pdf",
+    yearExpect: ["El origen de ITCA se remonta al año 1969", "convenio de cooperación técnica suscrito entre los"],
+    statusUrl: "https://www.itca.edu.sv/historia-aniversario/",
+    statusExpect: ["29 de julio de 2008", "se convirtió en Escuela Especializada en Ingeniería ITCA-FEPADE"],
+    note: "A 1965 commission preceded the institute. The 1969 cooperation agreement created the institute, which began classes in 1970 and became a specialized engineering school in 2008.",
+  },
+  {
+    name: "Educational Television",
+    nameLocal: "Televisión Educativa",
+    acronym: "TVE",
+    instrument: {"type": "program", "reference": "Reforma Educativa de 1968, broadcasts began in 1969"},
+    yearStart: 1969,
+    active: false,
+    types: ["access"],
+    pops: ["secondary"],
+    summary: "Broadcast lessons to seventh-grade classrooms initially, then expanded to other grades.",
+    yearUrl: "https://www.cambridge.org/core/journals/journal-of-latin-american-studies/article/educational-television-in-el-salvador-and-modernisation-theory/0955CF25FF7480DFCA15A26C3B6CB337",
+    yearExpect: ["TVE began broadcasting in February 1969", "Educational Television in El Salvador"],
+    statusUrl: "https://www.cambridge.org/core/journals/journal-of-latin-american-studies/article/educational-television-in-el-salvador-and-modernisation-theory/0955CF25FF7480DFCA15A26C3B6CB337",
+    statusExpect: ["Ministry of Education slowly abandoned educational television in the late 1970s and early 1980s"],
+    note: "Ended. The historical study identifies a gradual shutdown. The end year is left unset.",
+  },
   { name: 'General Education Law (1990)', nameLocal: 'Ley General de Educación', instrument: { type: 'law', reference: 'Decreto Legislativo 495, D.O. 162, Tomo 308, 04/07/1990' }, yearStart: 1990, yearEnd: 1996, active: false, types: ['governance'], pops: ['all'], summary: 'Regulated the national education system until the 1996 General Education Law repealed it.', yearUrl: LGE96, yearExpect: ['Decreto Legislativo No. 495, de fecha 11 de mayo de 1990'], statusUrl: LGE96, statusExpect: ['Se deroga en todas sus partes la Ley General de Educación'], note: 'Year and end: the 1996 law cites Decreto Legislativo 495 of 11 May 1990 and Art. 119 repeals it.' },
   { name: 'Higher Education Law (1995)', nameLocal: 'Ley de Educación Superior', instrument: { type: 'law', reference: 'Decreto Legislativo 522, D.O. 236, Tomo 329, 20/12/1995' }, yearStart: 1995, yearEnd: 2004, active: false, types: ['governance'], pops: ['tertiary'], summary: 'Regulated higher education and its public and private institutions until the 2004 Higher Education Law repealed it.', yearUrl: LES04, yearExpect: ['Decreto Legislativo No. 522, de fecha 30 de noviembre de 1995'], statusUrl: LES04, statusExpect: ['Derógase la Ley de Educación Superior'], note: 'Year and end: Art. 81 of the 2004 law repeals Decreto Legislativo 522 of 30 November 1995.' },
   { name: 'Teaching Profession Law (1969)', nameLocal: 'Ley de la Profesión de Maestro', instrument: { type: 'law', reference: 'Decreto Legislativo 410, D.O. 155, Tomo 224, 25/08/1969' }, yearStart: 1969, yearEnd: 1996, active: false, types: ['teacher-reform'], pops: ['teachers'], summary: 'Regulated the teaching profession until the 1996 Teaching Career Law repealed it.', yearUrl: LCD96, yearExpect: ['410 de fecha 20 de junio de 1969'], statusUrl: LCD96, statusExpect: ['Se deroga en todas sus partes la Ley de la Profesión de Maestro'], note: 'Year and end: Art. 114 of the Teaching Career Law repeals Decreto Legislativo 410 of 20 June 1969.' },
