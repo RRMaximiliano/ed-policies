@@ -16,18 +16,9 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const MINED_DRAFT = 'https://www.mined.gob.cu/wp-content/uploads/2026/11/proyecto_ley_educacion.pdf';
-// Gaceta Oficial No. 78 of 18/09/2026 (Labor Code, MINED Resolution 31/2026, MES Resolution
-// 56/2026). SITEAL attached the whole edition to nid 5261.
-const GOC_2026_O78 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/resolucion_31-2026._metodologia_para_la_evaluacion_de_los_resultados_del_trabajo_del_personal_docente.pdf';
-// Gaceta Oficial No. 29 Extraordinaria of 17/06/2014 (2014 Labor Code and its resolutions).
-// SITEAL attached the whole edition to nid 4016. MES Resolution 66/2014 starts on PDF page 90
-// and MINED Resolution 160/2014 on PDF page 81.
-const GOC_2014_EX29 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_codigo_de_trabajo_1.pdf';
 const RECHECK = 'Recheck after the National Assembly vote expected 2026-12-17.';
 // Gaceta Oficial No. 52 of 12/11/2014 with MINED Resolution 238/2014 (school evaluation).
 const RES_238_2014 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11161.pdf';
-// MES Resolution 47/2022 (undergraduate teaching regulation), hosted by SITEAL.
-const RES_47_2022 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/cuba_resolucion47-2022.pdf';
 const RES_140_2019 = 'https://www.mes.gob.cu/wp-content/uploads/2024/12/Resolucion-1402019_Reglamento-de-la-Educacion-de-Posgrado.pdf';
 const MES_DOCS = 'https://www.mes.gob.cu/documentos/';
 const MINED_DOCS = 'https://www.mined.gob.cu/documentos/';
