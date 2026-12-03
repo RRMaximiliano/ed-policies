@@ -1,4 +1,14 @@
 {
+  "https://api.iaip.gob.hn/ver_archivo/MjM3NjI4MQ%3D%3D": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "cumplimiento a la Ley para el Desarrollo de la Educación Alternativa No Formal": false,
+      "225-2025": false
+    },
+    "error": "curl: (6) Could not resolve host: api.iaip.gob.hn"
+  },
   "https://blogs.unah.edu.hn/presencia-universitaria/11-de-febrero-de-2005-termina-la-vigencia-de-la-primera-ley-organica-de-la-universidad/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -33,6 +43,16 @@
       "14 de Noviembre de 1966": true,
       "Quedan derogadas las siguientes Leyes": true,
       "142-89": true
+    }
+  },
+  "https://ccarcresearch.org/wp-content/uploads/2020/07/Informe-final-CCARC-Diciembre-2011_Buen-Vivir-Educaci%C3%B3n-Empoderamiento.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "3 de agosto de 1994": true,
+      "No.0719-EP-94": true,
+      "mediante el cual se crea el Programa Nacional de Educación Para las Etnias Autóctonas de Honduras": true
     }
   },
   "https://coned.gob.hn/wp-content/uploads/2025/04/BOLETIN-EDUDATOS-2da-EDICION.pdf": {
@@ -95,6 +115,14 @@
       "apoyo a la Red Nacional de Escuelas Agrícolas (RedAgro)": true
     }
   },
+  "https://hdr.undp.org/system/files/documents/indhhonduras2008-2009.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "EDUCATODOS es un programa de la Secretaría de Educación que se inició en el año de 1995": true
+    }
+  },
   "https://hn.vlex.com/vid/certificacion-acuerdo-no-35-1079877552": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -103,6 +131,34 @@
       "SE-2023, de fecha 10 de marzo de 2023": true,
       "MAGISTERIO EN": true,
       "EDUCACIÓN BÁSICA BILINGÜE I Y II CICLO": true
+    }
+  },
+  "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35789286": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HO0141": true,
+      "06/12/2000": true,
+      "19/12/2009": true
+    }
+  },
+  "https://inprema.gob.hn/wp-content/uploads/2024/06/Leyes-INPREMA.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO No. 247-2011": true,
+      "LEY DEL INSTITUTO NACIONAL DE PREVISIÓN DEL MAGISTERIO": true
+    }
+  },
+  "https://inprema.gob.hn/wp-content/uploads/2026/03/Estados-Financieros-INPREMA-2025.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "AL 31 DE DICIEMBRE DE 2025": true,
+      "Mediante el Decreto No. 247-2011": true
     }
   },
   "https://lasfloreseduc.wordpress.com/wp-content/uploads/2017/07/acuerdo-de-creacic3b3n-de-escuela-para-padres-y-madres-de-familia.pdf": {
@@ -117,6 +173,14 @@
       "Crear el Programa de Escuela para Padres": true
     }
   },
+  "https://leyes.hn/gaceta/34897": {
+    "status": 429,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PCM-001-2000, fue creado el “PROGRAMA ESCUELAS SALUDABLES”": false
+    }
+  },
   "https://leyes.hn/ley/para-el-desarrollo-de-la-educacion-alternativa-formal-313-98": {
     "status": 429,
     "contentType": "text/html; charset=utf-8",
@@ -125,6 +189,16 @@
       "313-98": false,
       "Ley para el Desarrollo de la Educación Alternativa No Formal": false,
       "mil novecientos noventa y ocho": false
+    }
+  },
+  "https://portalunico.iaip.gob.hn/432/63/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley para el Desarrollo de la EANF y sus Reformas": false,
+      "Decreto Legislativo No. 313-98": false,
+      "Septiembre de 2026": false
     }
   },
   "https://portalunico.iaip.gob.hn/ver_archivo/MjEzODI3Mg%3D%3D": {
@@ -150,6 +224,15 @@
       "MAGISTERIO EN EDUCACIÓN BÁSICA BILINGÜE": false
     }
   },
+  "https://publications.iadb.org/publications/spanish/document/Mapa-de-factores-institucionales-por-pa%C3%ADs-y-sector-El-caso-de-Honduras.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HO0141": false,
+      "19/12/2009": false
+    }
+  },
   "https://sace.se.gob.hn/centro-educativo/descargar/recursos/epp/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -158,6 +241,90 @@
       "Aquí encontrará las normativas, formatos, guías y manuales necesarios para la Escuela Para Padres y Madres de Familia, Tutores y/o Encargados.": true,
       "Formato Plan de Trabajo": true,
       "Formato Informe": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007346&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007346": true,
+      "Education Project": true,
+      "1973-12-20": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/1981": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007353&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007353": true,
+      "Education Project (02)": true,
+      "1978-03-14": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/1984": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007373&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007373": true,
+      "Rural Primary Education Management Project": true,
+      "1987-05-05": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/1995": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007397&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007397": true,
+      "Community Based Education Project": true,
+      "2001-04-10": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/2007": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P007399&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007399": true,
+      "Basic Education Project": true,
+      "1995-03-28": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"12/31/2001": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P057350&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P057350": true,
+      "Interactive Environmental Learning & Science Promotion Project": true,
+      "1999-06-17": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"10/31/2005": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P101218&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P101218": true,
+      "Honduras Education Quality, Governance, & Institutional Strengthening": true,
+      "2008-01-24": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/2013": true
     }
   },
   "https://siteal.iiep.unesco.org/bdnp/3353/bono-transporte-estudiantil-acuerdo-14996-se2012": {
@@ -342,6 +509,33 @@
       "Protección de las Trayectorias Educativas": true
     }
   },
+  "https://siteal.iiep.unesco.org/sites/default/files/sit_informe_pdfs/honduras_dpe_-_25_09_19.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "puesta en funcionamiento a partir de enero de 2013": true,
+      "antes Programa Nacional de Educación para las Etnias Autóctonas y Afroantillanas de Honduras": true
+    }
+  },
+  "https://summaedu.org/wp-content/uploads/2025/05/Country_review-HONDURAS_.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "en el año 2019 publicó la": true,
+      "Estrategia Nacional de Prevención y Seguridad Escolar": true
+    }
+  },
+  "https://temp.ine.gob.hn/wp-content/uploads/2025/02/Encuesta-Nacional-de-Demografia-y-salud-2005-2006.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El programa Educatodos fue creado en 1995 por la Secretaría de Educación de Honduras": false
+    },
+    "error": "curl: (6) Could not resolve host: temp.ine.gob.hn"
+  },
   "https://tnh.gob.hn/television/tras-16-anos-gobierno-destina-l200-millones-al-plan-vaso-de-leche": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -441,6 +635,15 @@
     },
     "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'www.congresonacional.hn'"
   },
+  "https://www.fao.org/4/as510s/as510s.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa de Escuelas Saludables (PES) en el año 2000": true,
+      "PCM-001-2000": true
+    }
+  },
   "https://www.hch.tv/2018/09/08/para-el-2021-se-proyecta-reducir-a-cero-el-analfabetismo-en-honduras/": {
     "status": 200,
     "contentType": "text/html",
@@ -448,6 +651,15 @@
     "checks": {
       "nuevo Plan Nacional de Alfabetización": true,
       "entre el 2018 y el 2021": true
+    }
+  },
+  "https://www.iadb.org/es/proyecto/HO0141": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HO0141": false,
+      "Diciembre 6, 2000": false
     }
   },
   "https://www.se.gob.hn/media/files/leyes/RE_10.pdf": {
@@ -461,6 +673,15 @@
       "Programa de Matricula Gratis": false
     },
     "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20005 ms: Timeout was reached"
+  },
+  "https://www.sefin.gob.hn/wp-content/uploads/2026/01/ESTRATEGIA-PARA-LA-REDUCCION-DE-LA-POBREZA.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ISEMED, IHER, EDUCATODOS, ALFASIC": true,
+      "Programa Matrícula Gratis correspondiente al año 2025": true
+    }
   },
   "https://www.sefin.gob.hn/wp-content/uploads/2026/08/3-Informe-Trimestral-II-Trimestre-2026-SEDUC.pdf": {
     "status": 200,
@@ -491,6 +712,15 @@
       "INFOP": true,
       "se crea según el Decreto Ley No.10": true,
       "Conforme a lo estipulado en el Decreto de Creación": true
+    }
+  },
+  "https://www.sefin.gob.hn/wp-content/uploads/2026/presupuesto/01-trim/usb/index_html_files/Evaluacion603.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ésta Ley fue derogada con la creación del Instituto Nacional de Previsión del Magisterio": true,
+      "del 1980": true
     }
   },
   "https://www.sefin.gob.hn/wp-content/uploads/Presupuesto/2026/Aprobado/index_html_files/R00822953_050.pdf": {
@@ -755,6 +985,15 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://www.tsc.gob.hn/wp-content/uploads/002-2018-FBN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "15 de julio de 1980": true,
+      "decreto de la Ley N° 1026": true
+    }
+  },
   "https://www.tsc.gob.hn/wp-content/uploads/003-2014-DDISP-PMGFM-SE-A.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -763,6 +1002,33 @@
       "PCM-01-2006": true,
       "30 de enero del año 2006": true,
       "Programa Matrícula Gratis": true
+    }
+  },
+  "https://www.tsc.gob.hn/wp-content/uploads/02-2023-DSP-DAP.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Escuela Granja Demostrativa creada mediante Decreto Legislativo No. 35": true,
+      "Acuerdo 1058-153-2002 del 02 de diciembre de 2002": true
+    }
+  },
+  "https://www.tsc.gob.hn/wp-content/uploads/024-2012-DPC-DCSD.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "nueva Ley del INPREMA contenida en el Decreto N° 247-2011": true,
+      "entró en vigencia el 12 de enero de 2012": true
+    }
+  },
+  "https://www.tsc.gob.hn/wp-content/uploads/06-2012-DFBN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto No.84 de 10 de diciembre de 1970": true,
+      "Ley de Jubilaciones y Pensiones del Magisterio Nacional": true
     }
   },
   "https://www.unag.edu.hn/acerca/historia/": {

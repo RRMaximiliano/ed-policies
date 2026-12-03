@@ -26,11 +26,13 @@ const sustainableDevelopmentUpdate = "https://www.sknis.gov.kn/2026/05/29/st-kit
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "www.gov.kn") return "Government of Saint Kitts and Nevis";
   if (host === "lawcommission.gov.kn") return "Saint Kitts and Nevis Law Commission";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
   if (host.endsWith('education.gov.kn')) return "Ministry of Education, Saint Kitts and Nevis";
   if (host.endsWith('sknis.gov.kn')) return "St. Kitts and Nevis Information Service";
   if (host === 'technology.gov.kn') return "Department of Information Technology, Saint Kitts and Nevis";
+  if (host.endsWith('worldbank.org')) return "World Bank";
   if (host.endsWith('caribank.org')) return "Caribbean Development Bank";
   if (host === 'media.unesco.org') return "Saint Kitts and Nevis Law Commission (UNESCO copy)";
   if (host === 'digitallibrary.un.org') return "Government of Saint Kitts and Nevis submission to the UN";
@@ -101,7 +103,7 @@ const G = [
     yearStart: 1999, yearEnd: 2017, active: false,
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Provided for the accreditation of educational institutions before the 2017 legislation replaced it.",
-    note: "The 1999 and 2017 revised acts are indexed by the Law Commission. The PDFs failed the URL check.",
+    note: "The Law Commission indexes the 1999 Act and its 2017 successor, but direct checks of the texts fail. The Information Service publishes the 2017 bill, which cannot establish the enacted repeal and commencement date.",
   },
   {
     name: "Education Act",
@@ -134,7 +136,7 @@ const G = [
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Provides for a public tertiary college and a board of governors to direct its operations.",
     yearUrl: sectorPlan, yearExpect: ["2008a. Saint Christopher and Nevis Clarence Fitzroy Bryant Act 2008"],
-    note: "The Ministry's bibliography identifies the 2008 law. The Law Commission's 2017 revised text gives Act 9 of 2008 and staggered commencement, but its PDF failed the URL check.",
+    note: "The government history establishes the original 1988 college and the national plan identifies the later College Act. The Law Commission’s PDF with Act 9 of 2008 and commencement provisions still fails direct checking. A current verifiable text or an official recent legal citation to the Act is needed.",
   },
   {
     name: "Education (Student Discipline) Regulations",
@@ -177,7 +179,7 @@ const G = [
     types: ["tvet","governance"], pops: ["secondary","tertiary"],
     summary: "Sets a national policy for technical and vocational education and training.",
     yearUrl: tvetProjectApproval, yearExpect: ["2013 TVET Policy"],
-    note: "The 2015 CDB approval notice identifies the 2013 policy. Later projects show TVET activity but do not establish that the 2013 policy itself still applies.",
+    note: "The CDB dates the policy to 2013. A later UNESCO-linked copy could not be retrieved. The current training programme and sector updates do not establish continuity of the specific policy.",
   },
   {
     name: "Technical and Vocational Education and Training Enhancement Project",
@@ -197,7 +199,7 @@ const G = [
     yearStart: 2017, active: true,
     types: ["higher-ed-access","governance"], pops: ["tertiary"],
     summary: "Establishes a board to register and accredit tertiary institutions and programmes of study.",
-    note: "Act 9 of 2017 is identifiable in the Law Commission's revised PDF, but a reachable copy of the enacted text or a current government citation is needed.",
+    note: "The Law Commission indexes Act 9 of 2017 and the Information Service hosts the 2017 bill text. The consolidated Act still fails direct checking and the recent sources located describe the board without citing the law.",
   },
   {
     name: "Education Sector Plan 2017-2021",
@@ -277,6 +279,69 @@ const G = [
     yearUrl: sustainableDevelopmentApproval, yearExpect: ["On 27 October 2025","officially approved the National ESD Policy and the National ESD Strategy and Action Plan"],
     statusUrl: sustainableDevelopmentUpdate, statusExpect: ["A pilot of the enhanced curriculum will launch in the 2026-2027 academic year"],
     note: "Cabinet approved the national policy and its strategy and action plan together. The May 2026 report announces a curriculum pilot, with national rollout planned in stages.",
+  },
+  // Round 7 additions.
+  {
+    name: "Regional Vocational and Technical Education Project (Saint Kitts and Nevis)",
+    nameLocal: "Regional Vocational and Technical Education Project",
+    instrument: { type: "program", reference: "IDA Credit 1785-CRG and CDB loan 6/SFR-ST.K" },
+    yearStart: 1987,
+    yearEnd: 1994,
+    active: false,
+    types: ["tvet", "infrastructure"],
+    pops: ["secondary", "tertiary"],
+    summary: "Expanded vocational education through school and college workshops, equipment and technical assistance.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/170361468225587421/pdf/multi-page.pdf",
+    yearExpect: ["Regional Vocational and Technical Education Project", "approved on April 28, 1987", "St. Kitts and Nevis", "6/SFR-ST.K"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/170361468225587421/pdf/multi-page.pdf",
+    statusExpect: ["Credit was closed on June 30, 1994"],
+    note: "The World Bank completion report names the country and the Caribbean Development Bank loan. The final disbursement in 1995 followed the 1994 credit closing.",
+  },
+  {
+    name: "College of Further Education (Saint Kitts and Nevis)",
+    nameLocal: "College of Further Education",
+    instrument: { type: "program", reference: "Government of Saint Kitts and Nevis establishment of the College of Further Education" },
+    yearStart: 1988,
+    active: true,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
+    yearUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
+    yearExpect: ["Established in 1988, under the name College of Further Education"],
+    statusUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
+    statusExpect: ["Clarence Fitzroy Bryant College", "committed to providing affordable and accessible education"],
+    note: "The government’s college profile dates the original institution to 1988 and describes its operation under the Clarence Fitzroy Bryant College name. The 2008 Act is a separate instrument.",
+  },
+  {
+    name: "OECS Education Development Project (Saint Kitts and Nevis)",
+    nameLocal: "OECS Education Development Project",
+    instrument: { type: "program", reference: "World Bank Loan 7125-SC, project P075978" },
+    yearStart: 2002,
+    yearEnd: 2009,
+    active: false,
+    types: ["access", "infrastructure", "teacher-reform"],
+    pops: ["secondary", "teachers"],
+    summary: "Built and rehabilitated secondary schools, supported teacher training and helped schools develop extracurricular activities and improvement plans.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/217741468102549787/pdf/ICR12560P075971C0Disclosed011221101.pdf",
+    yearExpect: ["Education Development Project", "Approval Date: June 13, 2002"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/217741468102549787/pdf/ICR12560P075971C0Disclosed011221101.pdf",
+    statusExpect: ["Closing:", "06/30/2009"],
+    note: "The World Bank completion report records the country-specific 2002 loan approval and actual closing in June 2009.",
+  },
+  {
+    name: "School-Based Assistance Programme",
+    nameLocal: "School-Based Assistance Programme",
+    instrument: { type: "program", reference: "Ministry of Social Development, School-Based Assistance Programme" },
+    yearStart: 2025,
+    active: true,
+    types: ["access", "financing"],
+    pops: ["early-childhood", "primary", "secondary", "low-income"],
+    summary: "Combines applications for uniform assistance, early childhood subsidies, textbook loans and Caribbean Examinations Council fee waivers.",
+    yearUrl: "https://www.sknis.gov.kn/2025/07/09/social-development-launches-new-online-portal-for-school-based-assistance-programmes/",
+    yearExpect: ["July 9, 2025", "school-based assistance programmes", "new online portal"],
+    statusUrl: "https://www.sknis.gov.kn/wp-content/uploads/2025/12/Budget-Address-2026_FINAL.pdf",
+    statusExpect: ["creation of a single-window School-Based Assistance", "the Ministry will undertake the review of existing"],
+    note: "The government launched the single portal in July 2025 and reported the new arrangement in the 2026 budget address. The underlying benefits predate the portal.",
   },
 ];
 

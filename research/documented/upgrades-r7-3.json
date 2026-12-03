@@ -1,0 +1,485 @@
+{
+  "base": "6272a74d",
+  "model": "claude-opus-5-5 (group r7-3)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 7 group 3: FOUND results from research/evaluations/r7-3.json (13).",
+  "results": [
+    {
+      "id": "colombia-prestamo-birf-552-co-1968",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-prestamo-birf-552-co-1968",
+        "entryType": "documented",
+        "name": "First Education Project",
+        "nameLocal": "Préstamo BIRF 552-CO",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Préstamo BIRF 552-CO"
+        },
+        "yearStart": 1968,
+        "yearEnd": 1974,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "infrastructure",
+          "tvet"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Built and equipped ten diversified secondary schools (INEMs) in major cities that combined academic classes with preparation for skilled work.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P006716&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,countryshortname",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/113771468914954363/pdf/multi0page.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/colombia-round7.json"
+        },
+        "summaryLong": "Loan 552-CO, US$7.6 million approved in July 1968, financed the construction, equipment and furniture of ten new diversified secondary schools in Colombia's major cities, the first National Institutes of Secondary Education (INEMs). The project grew out of a 1964 to 1965 UNESCO and USAID planning mission and a government plan to reform secondary education, replacing purely academic, university-preparatory curricula with diversified ones that included pre-vocational options. The schools were to run two shifts for 48,000 students and offer streams in humanities, science, agriculture, industry, commerce and social services that became more specialized in grades 10 and 11. A second loan (679-CO) financed nine more schools, so the two projects produced 19 INEMs between 1970 and 1975.\n\nThe World Bank's 1976 audit found the civil works satisfactory: nine schools were finished in 1970 and the last in 1972, and the project cost US$13.35 million, 12 percent under the appraisal estimate. Equipment purchases were badly delayed, so most schools opened in 1970 with about half the planned equipment and the loan's closing date moved from December 1971 to May 1974. The audit also reports that the plan to spread the new curriculum through satellite schools was not carried out, that universities kept entrance examinations based on the traditional curriculum, and that the local advisory committees and the cooperation with the National Apprenticeship Service (SENA) did not take hold.",
+        "objectives": [
+          "Build and equip ten diversified secondary schools in major cities, run on two shifts for 48,000 students",
+          "Introduce a secondary curriculum that combined academic study with pre-vocational preparation for business, industry and agriculture",
+          "Build a base of skilled workers for Colombia's agricultural and industrial development"
+        ],
+        "mechanisms": "The World Bank lent US$7.6 million for construction, equipment and furniture, and the government financed the rest. The Colombian Institute of School Construction (ICCE), the Ministry of Education's semi-autonomous construction agency, ran construction, procurement, curriculum development and staff training, the last mainly through programs with local universities. Each INEM gave all students a common pre-vocational orientation in the lower grades and then streams in humanities, science, agriculture, industry, commerce and social services, with specialization in grades 10 and 11. The loan's conditions included pay to attract qualified full-time teachers, a fair university admission policy for INEM graduates, cooperation with SENA on curricula and follow-up courses for graduates, and a local advisory committee linking each school to employers.",
+        "impactSummary": "Two analyses from one World Bank study compare INEM students and graduates with those of conventional secondary schools, so they evaluate the INEM schools that this loan and the Second Education Project (Loan 679-CO) built together, not this loan alone. Following 1,826 students who graduated in December 1978, Psacharopoulos and Zabalza find INEM graduates no more likely to be working and, once employed, not better paid after controlling for ability proxies and experience, with a social rate of return of 9.5 percent against 9.7 percent for conventional schools. Psacharopoulos (1985) finds that INEM students in the 1981 cohort scored higher on achievement tests in most tracks after controls for background, ability and school factors, but one year after graduation INEM and comparison graduates were studying and working in nearly the same proportions. Students chose their schools, so the comparisons rest on these controls.",
+        "keyOutcomes": [
+          {
+            "metric": "Earnings of employed graduates (1978 graduates, surveyed in 1981)",
+            "effect": "No statistically significant difference between INEM and conventional-school graduates after controlling for ability proxies and labor market experience",
+            "source": "Psacharopoulos and Zabalza 1984"
+          },
+          {
+            "metric": "Social rate of return over primary education",
+            "effect": "9.5 percent for INEMs against 9.7 percent for conventional schools",
+            "source": "Psacharopoulos and Zabalza 1984"
+          },
+          {
+            "metric": "Achievement in the student's specialization (1981 cohort)",
+            "effect": "Higher for INEM students after controls, for example 15.7 points for industrial students on scores standardized to a standard deviation of 10; not significant in the agricultural track",
+            "source": "Psacharopoulos 1985"
+          },
+          {
+            "metric": "Activity one year after graduation (1981 cohort)",
+            "effect": "37 percent of both INEM and comparison graduates were studying; 29 and 30 percent were working",
+            "source": "Psacharopoulos 1985"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "George Psacharopoulos and Antonio Zabalza",
+            "year": 1984,
+            "title": "The Effect of Diversified Schools on Employment Status and Earnings in Colombia",
+            "methodology": "descriptive",
+            "journal": "Economics of Education Review 3(4): 315-331",
+            "doi": "10.1016/0272-7757(84)90049-9",
+            "url": "https://documents1.worldbank.org/curated/en/873161468248081768/pdf/REP344000The0e0earnings0in0Colombia.pdf",
+            "keyFinding": "In a follow-up survey in October 1981 of 1,826 students who graduated in December 1978, 42 percent of them from INEMs, INEM graduates were not more likely than conventional-school graduates to be working and, once employed, did not earn more after controlling for ability proxies and experience; INEM academic-track graduates were more likely to be studying. The estimated social rate of return was 9.5 percent for INEMs and 9.7 percent for conventional schools."
+          },
+          {
+            "authors": "George Psacharopoulos",
+            "year": 1985,
+            "title": "Curriculum Diversification in Colombia and Tanzania: An Evaluation",
+            "methodology": "descriptive",
+            "journal": "Comparative Education Review 29(4): 507-525",
+            "doi": "10.1086/446546",
+            "url": "https://documents1.worldbank.org/curated/en/551141468026658903/pdf/REP363000Curri0ania000an0evaluation.pdf",
+            "keyFinding": "In a Colombian sample of 8,051 final-year students, 4,800 of them in conventional schools, INEM students scored higher than comparison students on achievement tests in most tracks after controlling for family background, ability and school factors (for example 15.7 points on the industrial test and 8.0 on the academic test for industrial students, on scores standardized to a standard deviation of 10). One year after graduation, 37 percent of both groups were studying and earnings differences were small."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "rewrote summaryShort to name the program"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-programa-de-ampliacion-de-cobertura-de-la-1991",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-programa-de-ampliacion-de-cobertura-de-la-1991",
+        "entryType": "documented",
+        "name": "Secondary Education Expansion Program (PACES)",
+        "nameLocal": "Programa de Ampliación de Cobertura de la Educación Secundaria",
+        "acronym": "PACES",
+        "country": "colombia",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1991,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "vouchers",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Provided vouchers toward private secondary school tuition for low-income pupils and renewed them for students who progressed in school.",
+        "evidenceQuality": "moderate",
+        "sources": [
+          {
+            "url": "https://www.povertyactionlab.org/evaluation/vouchers-private-schooling-colombia?lang=en",
+            "label": "Abdul Latif Jameel Poverty Action Lab",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://eml.berkeley.edu/~saez/course131/angristetalAER02.pdf",
+            "label": "American Economic Review (copy at UC Berkeley)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/194851468025226653/pdf/439060ESW0P10610Box334108B01PUBLIC1.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/colombia-round7.json"
+        },
+        "summaryLong": "The Secondary Education Expansion Program (PACES) was a voucher program that Colombia's government launched in November 1991, partly financed by the World Bank, to expand secondary school places quickly by using private school capacity, as part of a wider decentralization effort. It offered vouchers worth somewhat more than half the cost of private secondary school to children entering sixth grade who were 15 or younger, lived in neighborhoods in the two lowest of six socioeconomic strata and had attended public primary schools. It reached more than 125,000 pupils, and the number of vouchers in use peaked at about 90,000 in 1994 and 1995. The voucher's value did not keep up with inflation, so most families paid the rest of the fees themselves.\n\nWhen applicants outnumbered the vouchers a town funded, the vouchers were allocated by lottery; annual lotteries ran from 1992 to 1997. Only about a quarter of municipalities joined, and most vouchers went to large cities. Participating private schools served mostly lower-income pupils and charged lower fees than other private schools, and many had a vocational curriculum. A 2008 World Bank report describes the program as having ended more than ten years earlier.",
+        "objectives": [
+          "Expand secondary school enrollment quickly by using places in private schools",
+          "Give low-income pupils from public primary schools access to private secondary schools",
+          "Encourage pupils to progress by renewing vouchers only for those who passed each grade"
+        ],
+        "mechanisms": "The Colombian Institute for Educational Credit and Technical Studies Abroad (ICETEX) ran the program. The central government paid 80 percent of the voucher cost and municipalities 20 percent; each municipality decided how many vouchers to fund, up to a ceiling the central government set from the gap between primary enrollment and public secondary places. Applicants had to be admitted to a participating private school in a participating town and show a utility bill proving residence in strata 1 or 2. Vouchers were renewable through eleventh grade for pupils promoted to the next grade, and pupils who failed a grade were to lose them. Schools charging less than the voucher's value received only their usual fees. After 1996 for-profit schools were excluded. Where applications exceeded the vouchers funded, regional ICETEX offices drew lotteries.",
+        "impactSummary": "Because many vouchers were assigned by lottery, four studies compare winners and losers, and they find lasting gains. Three years after the lotteries, winners in Bogotá and Jamundí were about 10 percentage points more likely to have finished eighth grade, mainly because they repeated fewer grades, and scored about 0.2 standard deviations higher on achievement tests (Angrist et al. 2002). Administrative records show higher secondary completion and college entrance exam scores (Angrist et al. 2006), and twenty years after the 1995 Bogotá lottery, winners who had applied to vocational schools were more likely to have enrolled in tertiary education and earned 17 percent more in formal jobs, with little effect for applicants to academic schools (Bettinger et al. 2019). The evidence comes from a few oversubscribed lotteries, mostly Bogotá's 1995 cohort, and the 2002 survey reached only about 55 percent of applicants.",
+        "keyOutcomes": [
+          {
+            "metric": "Completed eighth grade, three years after the lottery",
+            "effect": "About 10 percentage points higher for lottery winners, mainly through less grade repetition",
+            "source": "Angrist et al. 2002"
+          },
+          {
+            "metric": "Achievement test scores",
+            "effect": "About 0.2 standard deviations higher for winners, a marginally significant difference",
+            "source": "Angrist et al. 2002"
+          },
+          {
+            "metric": "Secondary school completion",
+            "effect": "Estimated 15 to 20 percent higher",
+            "source": "Angrist et al. 2006"
+          },
+          {
+            "metric": "On-time secondary completion, 1995 Bogotá lottery",
+            "effect": "7.6 percentage points (17 percent) higher for winners, from a base of 45.2 percent",
+            "source": "Bettinger et al. 2019"
+          },
+          {
+            "metric": "Ever enrolled in tertiary education, applicants to vocational schools",
+            "effect": "7 percentage points higher for winners, from a base of 19 percent; no effect among applicants to academic schools",
+            "source": "Bettinger et al. 2019"
+          },
+          {
+            "metric": "Formal annual earnings near age 33, applicants to vocational schools",
+            "effect": "17 percent higher for winners ($427 a year); no effect among applicants to academic schools",
+            "source": "Bettinger et al. 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Joshua Angrist, Eric Bettinger, Erik Bloom, Elizabeth King and Michael Kremer",
+            "year": 2002,
+            "title": "Vouchers for Private Schooling in Colombia: Evidence from a Randomized Natural Experiment",
+            "methodology": "rct",
+            "journal": "American Economic Review 92(5): 1535-1558",
+            "doi": "10.1257/000282802762024629",
+            "url": "https://eml.berkeley.edu/~saez/course131/angristetalAER02.pdf",
+            "keyFinding": "Surveying the 1995 and 1997 Bogotá lottery cohorts and the 1993 Jamundí cohort, three years after the lotteries winners were about 10 percentage points more likely to have finished eighth grade, mainly because they repeated fewer grades, and scored about 0.2 standard deviations higher on achievement tests, a marginally significant difference larger for girls. Winners worked about 1.2 fewer hours a week and were less likely to be married or cohabiting as teenagers."
+          },
+          {
+            "authors": "Joshua Angrist, Eric Bettinger and Michael Kremer",
+            "year": 2006,
+            "title": "Long-Term Educational Consequences of Secondary School Vouchers: Evidence from Administrative Records in Colombia",
+            "methodology": "rct",
+            "journal": "American Economic Review 96(3): 847-862",
+            "doi": "10.1257/aer.96.3.847",
+            "url": "https://www.aeaweb.org/articles?id=10.1257/aer.96.3.847",
+            "keyFinding": "Using administrative records of college entrance exam registration, the authors estimate that winning a voucher lottery raised secondary school completion rates by 15 to 20 percent. Correcting for the larger share of winners taking the exam, the program raised scores by about 0.2 standard deviations in the distribution of potential test scores."
+          },
+          {
+            "authors": "Eric Bettinger, Michael Kremer and Juan E. Saavedra",
+            "year": 2010,
+            "title": "Are Educational Vouchers Only Redistributive?",
+            "methodology": "rct",
+            "journal": "The Economic Journal 120(546): F204-F228",
+            "doi": "10.1111/j.1468-0297.2010.02374.x",
+            "url": "https://doi.org/10.1111/j.1468-0297.2010.02374.x",
+            "keyFinding": "Among voucher applicants to vocational schools, lottery winners were less likely to attend academic secondary schools and so had peers with less favorable observable characteristics, yet they had better educational outcomes. The authors conclude that in this group vouchers improved outcomes through channels other than access to more desirable peers."
+          },
+          {
+            "authors": "Eric Bettinger, Michael Kremer, Maurice Kugler, Carlos Medina, Christian Posso and Juan E. Saavedra",
+            "year": 2019,
+            "title": "School Vouchers, Labor Markets and Vocational Education",
+            "methodology": "rct",
+            "journal": "Borradores de Economía 1087, Banco de la República",
+            "url": "https://lemanncenter.stanford.edu/sites/default/files/be_1087.pdf",
+            "keyFinding": "Linking the 1995 Bogotá lottery to administrative records twenty years later, winners were 7.6 percentage points (17 percent) more likely to finish secondary school on time. Among applicants to vocational schools, winners were 7 percentage points more likely to have enrolled in tertiary education (from a base of 19 percent) and earned 17 percent more in formal annual earnings near age 33, with almost no effect among applicants to academic schools; winners also had lower teen childbearing."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-proyecto-de-educacion-rural-2000",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-proyecto-de-educacion-rural-2000",
+        "entryType": "documented",
+        "name": "Rural Education Project",
+        "nameLocal": "Proyecto de Educación Rural",
+        "acronym": "PER",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Préstamos BIRF 7012-CO y 7540-CO"
+        },
+        "yearStart": 2000,
+        "yearEnd": 2015,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "access",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "rural"
+        ],
+        "summaryShort": "Funded rural schooling through flexible education models and helped municipalities plan and manage rural education services.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://documents1.worldbank.org/curated/en/472651468020683834/pdf/ICR0000177.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P050578&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,countryshortname",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/597691467994603616/pdf/ICR3457-P082908-Box394889B-PUBLIC-Discosed-5-26-16.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/colombia-round7.json"
+        },
+        "summaryLong": "The Rural Education Project (PER) was the Ministry of National Education's program for rural schools, financed by two World Bank loans: US$20 million (Loan 7012-CO, approved in April 2000 and closed in December 2006) and US$40 million (Loan 7540-CO, closed in November 2015). It came out of a national consultation on rural education from 1997 to 1999 and was authorized in 1999 (CONPES 3056). Municipal teams diagnosed local needs and proposed projects that brought flexible education models, such as Escuela Nueva, Postprimaria, Telesecundaria, school-based preschool and the Tutorial Learning System (SAT), to rural schools, with their materials and teacher training.\n\nThe first schools started in 2002. By the end of 2005 the program had reached more than 6,000 rural schools in 27 of the 32 departments and over 400,000 pupils, about 23 percent of rural pupils. In 2004 the ministry replaced the departmental partnerships with direct agreements with municipalities and put all resources into access, retention and quality. The second phase aimed to widen rural access from preschool to upper secondary, keep more children in school and make programs more relevant to rural communities; by its end it had reached 7,286 schools in 696 municipalities.",
+        "objectives": [
+          "Improve access to good basic education (grades 0 to 9) for rural students, first in 40 to 70 municipalities in 10 departments",
+          "Widen rural access from preschool to upper secondary and keep more children and youths in school",
+          "Strengthen the ministry's, departments' and municipalities' capacity to plan and manage rural education",
+          "Support school and community activities that build social capital and help prevent and resolve conflict"
+        ],
+        "mechanisms": "Municipal operating units of public officials and education staff diagnosed each municipality's needs and drew up projects for its rural schools, choosing among nine groups of flexible education models. Departmental strategic partnerships of local governments and private partners (firms, NGOs and universities) set departmental goals and chose the municipalities and projects to fund, giving priority to places with higher illiteracy, larger education deficits and lower living standards. A national coordinating unit in the ministry organized teacher training and bought each model's materials, and the Inter-American Institute for Cooperation on Agriculture (IICA) managed the funds. Participating municipalities and schools committed not to hire new teachers or build new schools, though they could maintain existing ones. Schools that adopted a model on their own did not receive the program's materials or training. From 2004, agreements with municipalities replaced the departmental partnerships.",
+        "impactSummary": "A difference-in-differences study with matching, using a panel of more than 21,000 rural schools from 2000 to 2005, finds that by 2004 schools in the first phase raised pass rates about 4.5 percentage points and cut dropout about 3 points more than other rural schools, with a very small gain in fifth-grade language scores (0.03 standard deviations) and no significant effect on enrollment growth. Schools were chosen by need and municipal proposals, not at random, though the results hold across several comparison groups and methods. For the second phase, the World Bank's completion report shows the share of pupils at the two lowest SABER levels falling 2 to 4 points in participating schools from 2009 to 2015 while rising 1 to 3 points in non-participating rural schools in the same municipalities. The same report says the project's external impact evaluation found no robust effects on achievement, partly because about half of its comparison schools had similar teacher training.",
+        "keyOutcomes": [
+          {
+            "metric": "Pass rate, first-phase schools (2004)",
+            "effect": "4.5 to 4.7 percentage points higher increase than in other rural schools",
+            "source": "Rodríguez et al. 2007"
+          },
+          {
+            "metric": "Failure rate, first-phase schools (2004)",
+            "effect": "1.4 to 1.6 percentage points larger decline than in other rural schools",
+            "source": "Rodríguez et al. 2007"
+          },
+          {
+            "metric": "Dropout rate, first-phase schools (2004)",
+            "effect": "2.9 to 3.2 percentage points larger decline than in other rural schools",
+            "source": "Rodríguez et al. 2007"
+          },
+          {
+            "metric": "Fifth-grade language score (SABER 2002 to 2005)",
+            "effect": "0.16 points higher, about 0.03 standard deviations",
+            "source": "Rodríguez et al. 2007"
+          },
+          {
+            "metric": "Share of pupils at the two lowest SABER levels, second-phase schools (2009 to 2015)",
+            "effect": "Fell 2 to 4 points in participating schools; rose 1 to 3 points in non-participating rural schools in the same municipalities",
+            "source": "World Bank 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Catherine Rodríguez, Fabio Sánchez and Armando Armenta",
+            "year": 2007,
+            "title": "Hacia una mejor educación rural: impacto de un programa de intervención a las escuelas en Colombia",
+            "methodology": "difference-in-differences",
+            "journal": "Documento CEDE 2007-13, Universidad de los Andes (published in World Development 38(3), 2010)",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Sinergia/Documentos/196_Hacia_una_Mujer_Educacion_Rural_DOC.pdf",
+            "keyFinding": "Using a panel of more than 21,000 rural schools from 2000 to 2005 and difference-in-differences with school fixed effects and matching, schools treated in the first phase raised pass rates about 4.5 percentage points and cut failure about 1.5 and dropout about 3 percentage points more than untreated rural schools by 2004. Fifth-grade language scores rose about 0.03 standard deviations, and enrollment growth did not differ significantly."
+          },
+          {
+            "authors": "World Bank",
+            "year": 2016,
+            "title": "Implementation Completion and Results Report: Rural Education Project APL Phase II (IBRD-75400)",
+            "methodology": "descriptive",
+            "journal": "World Bank Report ICR00003457",
+            "url": "https://documents1.worldbank.org/curated/en/597691467994603616/pdf/ICR3457-P082908-Box394889B-PUBLIC-Discosed-5-26-16.pdf",
+            "keyFinding": "In schools that joined the second phase by 2010, the share of pupils at the two lowest SABER levels fell from 2009 to 2015 by 2 to 4 points across grade 5 and 9 mathematics and language, while in non-participating rural schools in the same municipalities, with similar baseline levels and socioeconomic status, it rose by 1 to 3 points. The report also states that the project's external impact evaluation found no robust effects on achievement, partly because about half of its comparison schools received similar teacher training."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations"
+      ],
+      "skipped": []
+    },
+    {
+      "id": "ecuador-mejoramiento-de-la-calidad-de-la-educacion-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "ecuador-mejoramiento-de-la-calidad-de-la-educacion-1998",
+        "entryType": "documented",
+        "name": "Education Quality Improvement Project (Redes Amigas)",
+        "nameLocal": "Mejoramiento de la Calidad de la Educación",
+        "country": "ecuador",
+        "instrument": {
+          "type": "program",
+          "reference": "BID EC0125"
+        },
+        "yearStart": 1998,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural"
+        ],
+        "summaryShort": "Financed Redes Amigas, networks of rural schools that managed their own budgets for teacher training, materials and infrastructure with parent and community councils.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22EC0125%22%7D",
+            "label": "Inter-American Development Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/2157.pdf",
+            "label": "FLACSO Ecuador (copy at SITEAL)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/ecuador-round7.json"
+        },
+        "summaryLong": "The Education Quality Improvement Project was an Inter-American Development Bank loan of US$45 million, approved in November 1998, with US$5 million from Ecuador's government, for a total of US$50 million. It financed the second phase of a rural school decentralization program. From 1990 to 1999 the earlier phase (PROMECEB) grouped rural schools under hub schools, the Centros Educativos Matrices, each supervising 15 to 30 schools. From 1999 the schools of each hub were encouraged to form autonomous networks, the Redes Amigas, which received program funds to set their own teacher training and their own budgets for infrastructure and teaching materials, and could hire teachers.\n\nBy the end of the program the networks covered about 140,000 pupils, 2,200 schools and 6,000 teachers in 187 networks, 30 percent of them indigenous networks, or 58 percent of pupils in rural public schools. The loan was due to end in 2002 and was extended to the end of 2004; from 2005 the Ministry of Education kept the networks as a permanent activity with its own coordinating unit. The national teachers' union opposed the program because pay and working conditions were negotiated in each network rather than nationally.",
+        "objectives": [
+          "Improve the academic achievement of pupils in rural schools",
+          "Decentralize the management of rural schools to school networks with parent and community participation",
+          "Give school networks their own resources for teacher training, materials, infrastructure and equipment"
+        ],
+        "mechanisms": "Rural schools registered with the Ministry of Education could apply. To join, a group of schools formed a governing council of four teachers, three members of the parents' committee and one community representative, and a pedagogical committee of the network's deputy director and the head of each school, then signed an agreement with the ministry. An average network had 12 schools, 750 pupils and 31 teachers. Program funds went to the network, which spent them on teacher training (15 percent), materials (25 percent), infrastructure (36 percent), equipment (14 percent), community participation (6 percent) and audit and consulting (4 percent); government funds paid teacher salaries and other goods and services. A central unit advised the networks in these areas. The program spent about US$70 per pupil a year.",
+        "impactSummary": "One study compares pupils in network schools with pupils in schools that had applied and been accepted but not yet joined, matched on 1990 census and 1994 school data; there were no baseline tests. In Spanish-medium schools, second graders in network schools scored about 4 to 5 points higher in mathematics and 3 points higher in language on 20-point tests, with smaller gains in fourth grade, while in Sierra bilingual (Spanish and Quichua) schools second graders scored about 3 points lower in both subjects. The author finds that the groups still differed after matching, so self-selection could explain both the positive and the negative results, and he calls the results provisional. The tests were taken in 2004 and 2005, as the loan ended, and the sample excludes bilingual schools on the Coast and in the Amazon.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics score, second grade, Spanish-medium schools",
+            "effect": "4.2 to 4.9 points higher (out of 20) than matched waiting-list schools",
+            "source": "Ponce Jarrín 2010"
+          },
+          {
+            "metric": "Language score, second grade, Spanish-medium schools",
+            "effect": "3.1 to 3.2 points higher (out of 20)",
+            "source": "Ponce Jarrín 2010"
+          },
+          {
+            "metric": "Mathematics score, fourth grade, Spanish-medium schools",
+            "effect": "1.8 to 2.3 points higher (out of 20)",
+            "source": "Ponce Jarrín 2010"
+          },
+          {
+            "metric": "Mathematics and language scores, second grade, Sierra bilingual schools",
+            "effect": "2.7 to 3.4 points lower (out of 20)",
+            "source": "Ponce Jarrín 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Juan Ponce Jarrín",
+            "year": 2010,
+            "title": "El impacto en logros académicos de un programa de descentralización escolar basado en la transferencia de competencias a las escuelas: el caso de las Redes Amigas en el área rural de Ecuador",
+            "methodology": "propensity-score",
+            "journal": "Chapter 3 in Políticas educativas y desempeño: una evaluación de impacto de programas educativos focalizados en Ecuador, FLACSO Ecuador",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/2157.pdf",
+            "keyFinding": "Testing 1,338 second and fourth graders in 147 network and waiting-list schools between November 2004 and February 2005 and matching on propensity scores, network pupils in Spanish-medium schools scored about 4 to 5 points higher in mathematics and 3 points higher in language in second grade (out of 20), with smaller gains in fourth grade, while second graders in Sierra bilingual schools scored about 3 points lower. The author notes that the groups still differed after matching and treats the results as provisional."
+          }
+        ]
+      },
+      "applied": [
+        "upgraded to documented with summaryLong, objectives, mechanisms, evidenceQuality, impactSummary, keyOutcomes and evaluations",
+        "rewrote summaryShort to name the program",
+        "added the evaluation's source to sources"
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "bolivia-proyecto-de-reforma-educativa-1994",
+      "why": "No effect estimate: the 2005 World Bank completion report gives national fifth-grade completion rates for 1994 and 2002 with no comparison, says the project's share of the gains is difficult to quantify given the reform law and other factors, and its counterfactual is an ad hoc assumption for a rate-of-return exercise."
+    },
+    {
+      "id": "colombia-prestamo-birf-679-co-1970",
+      "why": "Related documented entry: both studies evaluate the INEM schools that this loan and Loan 552-CO built together (19 schools, 1970 to 1975) without separating the two loans; they are on the upgraded First Education Project entry, which this entry should name in relatedDocumented.",
+      "relatedId": "colombia-prestamo-birf-552-co-1968"
+    },
+    {
+      "id": "colombia-prestamo-birf-920-co-1973",
+      "why": "No effect estimate: the 1984 completion report's Annex 5 lists unadjusted mean test scores of 697 students at four Common Facilities Centers and of non-project students, and the report reads the lower scores as evidence of the centers' poorer intake, not as an effect of the project."
+    },
+    {
+      "id": "ecuador-prestamo-birf-1157-ec-1975",
+      "why": "No effect estimate: the 1994 performance audit reproduces a 1990 SECAP survey of employers' ratings of former electricity and electronics trainees against their coworkers, with no adjustment for who enrolled, and the audit cannot tie the trainees to the centers this loan financed."
+    },
+    {
+      "id": "ecuador-prestamo-birf-2171-ec-1982",
+      "why": "No effect estimate: the same 1994 audit table of employers' ratings of SECAP electricity and electronics trainees against coworkers is a perception comparison with no adjustment and no link to the centers this loan financed."
+    },
+    {
+      "id": "ecuador-proyecto-apoyo-a-la-reforma-educativa-en-los-2015",
+      "why": "No effect estimate: the 2023 completion report gives the targeted parishes' persistence rate at baseline and completion (75.72 to 85.24 percent) with no comparison parishes, names the pandemic, cash transfers and flexible school policies as other influences, and states there was no formal impact evaluation."
+    },
+    {
+      "id": "peru-proyecto-de-mejoramiento-de-la-calidad-de-la-1994",
+      "why": "No effect estimate: the 2001 completion report gives national primary repetition and dropout for 1993 and 1999 with no comparison and says the lack of baseline data makes it difficult to measure the project's impact."
+    },
+    {
+      "id": "peru-proyecto-huascaran-2001",
+      "why": "No effect estimate of the program: the 2012 master's thesis compares post-test grades of two fourth-year sections in one Puno school (48 pupils each) after the author's own teaching with the school's innovation classroom, five years after the Huascarán Project ended, so it tests a classroom method, not the program."
+    },
+    {
+      "id": "peru-segundo-proyecto-de-educacion-1984",
+      "why": "Could not open the study: Dialnet reset the connection and academia.edu returned 403 for Rockwell and Pellicer 1996. Even if opened, it compares schools of the GTZ-led Puno experimental bilingual project, which the loan's bilingual component supported, and would not separate the loan's contribution."
+    }
+  ]
+}

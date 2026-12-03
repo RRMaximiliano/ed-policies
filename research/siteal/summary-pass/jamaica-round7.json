@@ -1,0 +1,108 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "jamaica-college-of-agriculture-1982",
+      "verdict": "OK",
+      "current": "Provided tertiary agricultural training after the Jamaica School of Agriculture closed, before merging with the Passley Gardens Teachers’ College.",
+      "note": "MOEY chronology dates the college to 1982; CASE history records the 1995 merger with Passley Gardens Teachers' College."
+    },
+    {
+      "id": "jamaica-college-of-arts-science-and-technology-scheme-1959",
+      "verdict": "OK",
+      "current": "Incorporated a college for tertiary technical and professional training.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1995,
+          "correct": 1986,
+          "evidenceUrl": "https://laws.moj.gov.jm/legislation/statutes/U/University%20of%20Technology%2C%20Jamaica%20Act.pdf",
+          "note": "The UTech Act defines the former institution as the college established under the CAST Scheme (Approval) Order, 1986; UTech says the 1959 scheme was revised in 1986. The 1995 Charter Day ended the 1986 order, not the 1959 scheme."
+        }
+      ],
+      "note": "Recovered held row. Judgment call: if the lead reads the 1986 order as an amendment rather than a replacement, the 1995 end year returns."
+    },
+    {
+      "id": "jamaica-education-program-preparation-and-student-loan-1988",
+      "verdict": "OK",
+      "current": "Supported planning for basic education, trained educators, piloted consolidation of small all-age schools and financed an expansion of tertiary student loans.",
+      "note": "The World Bank project API gives the board approval date and closing date; component description checked against the 1995 ICR (pilot upgrading and consolidation of about 20 small All-Age schools; curriculum and instruction; student loan revolving fund)."
+    },
+    {
+      "id": "jamaica-grade-six-achievement-test-1999",
+      "verdict": "OK",
+      "current": "Used pupils’ grade six test results to allocate secondary school places until the Primary Exit Profile replaced it.",
+      "note": "JIS: GSAT replaced the Common Entrance Examination in 1999 and PEP replaced GSAT in 2019; consistent with the existing CEE (1957-1998) and PEP (2019) entries."
+    },
+    {
+      "id": "jamaica-jamaican-foundation-for-lifelong-learning-2006",
+      "verdict": "OK",
+      "current": "Offered adult literacy and numeracy instruction and expanded access to secondary-level qualifications through adult education.",
+      "note": "Incorporated October 2006 as the renamed JAMAL; operational merger into HEART/NSTA Trust completed 31 October 2017. Possible chain duplicate with the JAMAL and National Literacy Board entries (one literacy body renamed twice); kept separate because each change restructured the body."
+    },
+    {
+      "id": "jamaica-jamaican-movement-for-the-advancement-of-1974",
+      "verdict": "OK",
+      "current": "Offered adult literacy instruction through the national program established by reorganizing the National Literacy Board.",
+      "note": "UIL national report: in 1974 the National Literacy Board was restructured and the program renamed JAMAL; JIS dates the change to JFLL to 2006."
+    },
+    {
+      "id": "jamaica-national-education-inspectorate-2008",
+      "verdict": "OK",
+      "current": "Inspects primary and secondary schools and reports on the quality of school leadership, teaching and learning.",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://www.nei.org.jm/Inspection-Findings/Cycle-1-School-Inspection-Reports",
+          "correct": "https://jamaica-gleaner.com/article/news/20260801/remediation-recognition",
+          "evidenceUrl": "https://jamaica-gleaner.com/article/news/20260801/remediation-recognition",
+          "note": "The NEI listing page carries no date; the August 2026 Gleaner report cites current NEI ratings."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-national-literacy-board-1972",
+      "verdict": "OK",
+      "current": "Led the national adult literacy effort until the board was restructured as the Jamaican Movement for the Advancement of Literacy.",
+      "note": "UIL national report: set up in 1972, restructured in 1974 as JAMAL."
+    },
+    {
+      "id": "jamaica-national-youth-service-1973",
+      "verdict": "OK",
+      "current": "Provided practical training and work experience to young people, with a break in service before relaunch in 1995.",
+      "note": "JIS dates NYS to 1973 with relaunch in 1995; HEART/NSTA 2017-2018 report: operational merger completed 31 October 2017."
+    },
+    {
+      "id": "jamaica-reform-of-secondary-education-project-1993",
+      "verdict": "OK",
+      "current": "Financed a common lower secondary curriculum, teacher and school administrator training, textbooks and infrastructure improvements.",
+      "note": "ICR: approval 03/25/93, closing 12/31/2000; press release lists common curriculum, teacher and administrator training, textbooks and infrastructure."
+    },
+    {
+      "id": "jamaica-reform-of-secondary-education-project-ii-2002",
+      "verdict": "OK",
+      "current": "Financed school improvement grants and the expansion of upper secondary education, and supported the ministry and regional offices in managing the reform.",
+      "note": "The World Bank project API gives the board approval date and closing date; component description checked against the 2010 ICR (school improvement grants, central reform support, upper secondary access, institutional strengthening)."
+    },
+    {
+      "id": "jamaica-second-education-project-1971",
+      "verdict": "OK",
+      "current": "Financed secondary school construction and expansion, teacher training, vocational training centers and an instructional television center.",
+      "note": "The World Bank project API gives the board approval date and closing date; component description checked against the 1982 performance audit (secondary school extensions and new schools, teacher training colleges, CAST technical teacher department, trade training centers)."
+    },
+    {
+      "id": "jamaica-student-loan-project-1996",
+      "verdict": "OK",
+      "current": "Financed tertiary student loans and supported restructuring of the Students’ Loan Bureau to improve targeting and administration.",
+      "note": "The World Bank project API gives the board approval date and closing date; component description checked against the 2003 ICR review (SLB strengthening, expanded loans, grant-in-aid, public awareness)."
+    },
+    {
+      "id": "jamaica-third-education-project-1981",
+      "verdict": "OK",
+      "current": "Financed vocational instructor training, technical and science facilities at CAST, and two pilot industrial training centers.",
+      "note": "The World Bank project API gives the board approval date and closing date; component description checked against the 1990 completion report (CAST departments, VTDI instructor training, HEART centers)."
+    }
+  ]
+}

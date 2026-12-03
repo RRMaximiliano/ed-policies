@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { applyLastChecked } from '../apply-last-checked.mjs';
+import { applyLastChecked, documentedLogKind } from '../apply-last-checked.mjs';
 
 const catalog = [
   { id: 'fixed', entryType: 'documented' },
@@ -43,4 +43,14 @@ test('rerunning gives the same result', () => {
 
 test('rejects a log without a dated checkedAt', () => {
   assert.throws(() => applyLastChecked(catalog, [{ log: 'x.json', kind: 'check', data: { results: [] } }]), /checkedAt/);
+});
+
+test('documentedLogKind recognizes every upgrade file name, including the round-numbered ones', () => {
+  assert.equal(documentedLogKind('upgrades-a.json'), 'upgrades');
+  assert.equal(documentedLogKind('upgrades-r6-1.json'), 'upgrades');
+  assert.equal(documentedLogKind('upgrades-r7-4.json'), 'upgrades');
+  assert.equal(documentedLogKind('fixes-7.json'), 'fixes');
+  assert.equal(documentedLogKind('check-3.json'), 'check');
+  assert.equal(documentedLogKind('declined-review-r7-1.json'), null);
+  assert.equal(documentedLogKind('upgrades-r7.json'), null);
 });

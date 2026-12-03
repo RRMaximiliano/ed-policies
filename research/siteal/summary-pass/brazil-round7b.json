@@ -1,0 +1,39 @@
+{
+  "commit": "01db8185",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T15:20:00Z",
+  "results": [
+    {
+      "id": "brazil-lei-n-6-545-1978",
+      "verdict": "WRONG",
+      "current": "Converted the federal technical schools of Minas Gerais, Paraná and Rio de Janeiro into federal technological education centers and sets their degree, technical course and applied research functions.",
+      "proposedSummary": "Converted the Minas Gerais, Paraná and Rio de Janeiro federal technical schools into technological education centers for degrees, technical courses and applied research until laws of 2005 and 2026 made them universities.",
+      "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm",
+      "evidenceQuote": "Ficam transformados os Centros Federais de Educação Tecnológica de Minas Gerais e do Rio de Janeiro, respectivamente, na Universidade Federal de Ciência e Inovação de Minas Gerais (UFCI/MG) e na Universidade Federal de Ciência e Inovação do Rio de Janeiro (UFCI/RJ).",
+      "recordProblems": [
+        {
+          "field": "isActive",
+          "current": "true",
+          "correct": "false",
+          "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm",
+          "note": "Article 1 of Lei 6.545 (Câmara consolidated text) covers only the Minas Gerais, Paraná and Rio de Janeiro schools. Lei 11.184 of 7 October 2005 created the UTFPR by transforming the Paraná center, \"organizado sob a forma de Centro Federal de Educação Tecnológica pela Lei nº 6.545\". Lei 15.521 of 24 September 2026, in force on publication (DOU 25 September 2026), transforms the Minas Gerais and Rio de Janeiro centers into UFCI/MG and UFCI/RJ and revokes article 18 of Lei 11.892/2008, which had kept them as CEFETs. Every institution the law covered has been converted, so under the settled rule the row ends."
+        },
+        {
+          "field": "yearEnd",
+          "current": "none",
+          "correct": "2026",
+          "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15521.htm",
+          "note": "The year of the last conversion (Lei 15.521/2026). Article 11 makes the new universities' implantation subject to a specific budget allocation, but the transformation itself takes effect on publication."
+        },
+        {
+          "field": "sources",
+          "current": "Câmara original and consolidated texts",
+          "correct": "adds Lei 11.184/2005 and Lei 15.521/2026 (Planalto), recorded with check-urls",
+          "evidenceUrl": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11184.htm",
+          "note": "Lei 15.521 is the status source; the Câmara consolidated text stays as a source for the functions the law set."
+        }
+      ],
+      "note": "The old summary described the centers' functions in the present tense although no center the law covered remains a CEFET. The new one says what the law did and that later laws made the three centers universities."
+    }
+  ]
+}

@@ -36,6 +36,18 @@
       "établissant un service social obligatoire": true
     }
   },
+  "https://communication.gouv.ht/communiques/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Décret du 11 septembre 1974": false,
+      "Les Directeurs d’Etablissement Privé": false,
+      "27 septembre 2025": false,
+      "l’article 13 du Décret du 11 septembre 1974": false
+    },
+    "error": "curl: (6) Could not resolve host: communication.gouv.ht"
+  },
   "https://communication.gouv.ht/in/le-plan-decennal-deducation-et-de-formation-pdef-2020-2030-finalise-et-disponible/": {
     "status": 0,
     "contentType": null,
@@ -77,6 +89,14 @@
       "National Policy for Non-Formal Education in Haiti (2019)": false
     }
   },
+  "https://docs.haitidocs.org/bid-cpe-haiti-2011-evaluacion-2007-2011.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa de Educación Básica HA0038 (1998": true
+    }
+  },
   "https://docs.haitidocs.org/cl-2017-loi-fne.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -90,6 +110,16 @@
     "checks": {
       "Loi portant regularisation des frais scolaires": true,
       "19 decembre 2016": true
+    }
+  },
+  "https://documents.charesso.org/documents/redop0006-2024-menfp-cadre-orientation-curriculaire-2024-2054.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Décret du 30 mars 1982": true,
+      "Dans le prolongement de cette réforme": true,
+      "Cadre d’orientation curriculaire pour le système éducatif haïtien": true
     }
   },
   "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099102726103518892": {
@@ -156,6 +186,15 @@
       "30-Jun-2018": true
     }
   },
+  "https://documents1.worldbank.org/curated/en/584491468249655483/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "credit was canceled on March 9, 1994": true,
+      "project never became effective": true
+    }
+  },
   "https://documents1.worldbank.org/curated/en/608251468251117579/pdf/582380FRENCH0B0uite0190janvier02012.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -216,11 +255,23 @@
   "https://fr.scribd.com/document/1052577625/GPAS-Version-Mars-2026-MYD-Ok": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "Conformément à l’article 22 du décret du 30 mars 1982": false,
       "du 21 mars 2014 fixant le statut particulier": false,
-      "promulguée le 19 décembre 2016": false
+      "promulguée le 19 décembre 2016": false,
+      "Version Mars 2026": false,
+      "Loi du 18 septembre 1979 autorisant": false
+    }
+  },
+  "https://gem-report-education-profiles.unesco.org/fr/amerique-latine-et-les-caraibes/haiti/_acteurs-non-etatiques-dans-leducation.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Décret du 11 septembre 1974": true,
+      "école primaire privée": true,
+      "l’éducation primaire et secondaire et l’enseignement supérieur": true
     }
   },
   "https://haiti.un.org/fr/download/110802/189058": {
@@ -230,6 +281,19 @@
     "checks": {
       "2019. Politique nationale": true,
       "d’éducation non-formelle": true
+    }
+  },
+  "https://haitilibre.org/article-47697-haiti-education-vers-la-transformation-numerique-du-systeme-educatif.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Vu le Décret du 5 juin 1989": true,
+      "Commission Nationale pour la Transformation Numérique": true,
+      "Commission Nationale pour la Transformation Numérique du Système Éducatif": true,
+      "5 juin 2026": true,
+      "Il est créé": true,
+      "5 juin 2028": true
     }
   },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000578-522669563-44990": {
@@ -312,6 +376,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://opecfund.org/where-we-work/list/basic-education-project3": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Basic Education Project": true,
+      "Completed": true
+    }
+  },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/haiti_efa.pdf": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -366,6 +439,97 @@
       "en 1947, le gouvernement haïtien soumettait à l’UNESCO une requête": false,
       "Marbial": false,
       "Cette expérience initiée en 1947 durera jusqu’en 1954": false
+    }
+  },
+  "https://publications.iadb.org/publications/english/document/Country-Program-Evaluation-Haiti-%282007-2011%29.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Basic Education Program": false,
+      "approved in 1998": false,
+      "HA-0038": false
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007274": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project": true,
+      "P007274": true,
+      "1976-02-24": true,
+      "6/30/1981": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007277": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project (02)": true,
+      "P007277": true,
+      "1978-02-21": true,
+      "12/31/1984": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007286": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project (03)": true,
+      "P007286": true,
+      "1982-11-30": true,
+      "12/31/1987": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007290": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education and Training Project (04)": true,
+      "P007290": true,
+      "1985-05-07": true,
+      "3/31/1992": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007316": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project (05)": true,
+      "P007316": true,
+      "1991-06-11": true,
+      "12/31/1995": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P106621": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HT - MEETING TEACHER NEEDS FOR EFA": true,
+      "P106621": true,
+      "2008-04-29": true,
+      "6/30/2012": true,
+      "Closed": true
+    }
+  },
+  "https://shelnews.com/menfp-nouvelle-circulaire-sur-les-ecoles-privees-a-statut-etranger-ou-international/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "11 septembre 2025": true,
+      "décret du 11 septembre 1974": true
     }
   },
   "https://ueh.edu.ht/ueh/news/14411": {
@@ -428,6 +592,17 @@
       "s’acheva en l’année 1948": true,
       "Campagne d’alphabétisation": true,
       "prendra fin en 1961": true
+    }
+  },
+  "https://www.axl-cefan.cstip.ulaval.ca/amsudant/haiti-loi-1979.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Loi du 18 septembre 1979": true,
+      "langue-instrument": false,
+      "18 septembre 1979": true,
+      "Loi autorisant": true
     }
   },
   "https://www.elibrary.imf.org/view/journals/002/2001/004/article-A005-en.xml": {
@@ -501,6 +676,24 @@
       "septembre 2007": true
     }
   },
+  "https://www.haitidocs.org/doc/bid-cpe-haiti-2011-evaluacion-2007-2011": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HA0038": false,
+      "Programa Educación Básica Inversión 1998": false
+    }
+  },
+  "https://www.haitidocs.org/doc/bid-cpe-haiti-2011-evaluacion-2007-2011?lang=fr": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "HA0038": false,
+      "Programa Educación Básica Inversión 1998": false
+    }
+  },
   "https://www.haitidocs.org/doc/cl-2017-loi-fne": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -528,6 +721,15 @@
       "régularisation des frais scolaires": false
     }
   },
+  "https://www.haitidocs.org/doc/hti-1989-decret-structures-menjs?lang=fr": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Décret adaptant les structures organisationnelles": true,
+      "5 juin 1989": true
+    }
+  },
   "https://www.haitidocs.org/doc/menfp-2016-politique-alimentation-scolaire?lang=fr": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -548,6 +750,17 @@
       "HA-J0006": false,
       "November 9, 2023": false,
       "Project Status Implementation": false
+    }
+  },
+  "https://www.iadb.org/en/project/HA0038": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Basic Education Program": false,
+      "August 5, 1998": false,
+      "HA0038": false,
+      "Closed": false
     }
   },
   "https://www.ibe.unesco.org/sites/default/files/medias/fichiers/2025/11/C_75_3_PROPOSITION%20DE%20PROGRAMME%20ET%20DE%20BUDGET%20POUR%202026.pdf": {

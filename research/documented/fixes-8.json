@@ -1,0 +1,404 @@
+{
+  "base": "1fc31805",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T16:00:00Z",
+  "results": [
+    {
+      "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988",
+      "entry": {
+        "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988",
+        "entryType": "documented",
+        "name": "Education Quality Measurement System",
+        "nameLocal": "Sistema de Medición de la Calidad de la Educación",
+        "country": "chile",
+        "instrument": {
+          "type": "program",
+          "reference": "Ministerio de Educación Pública (Simce)"
+        },
+        "yearStart": 1988,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "assessment"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Administers external assessments of student learning in primary and secondary school and reports results to schools and the public.",
+        "sources": [
+          {
+            "url": "https://archivos.agenciaeducacion.cl/documentos-web/Informe_Tecnico_Simce_2012.pdf",
+            "label": "Agencia de Calidad de la Educación",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.agenciaeducacion.cl/evaluar/simce/",
+            "label": "Agencia de Calidad de la Educación",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/upgrades-r7-4.json"
+        },
+        "summaryLong": "Chile's Education Quality Measurement System (Simce) began officially in 1988 as an external assessment of schools, after earlier national tests: an eighth-grade test given from 1968 to 1971, the School Performance Evaluation Program (PER) of 1982, run by the Catholic University's DICTUC, and the Education Quality Evaluation System (SECE) of 1985. The 1990 Constitutional Organic Law of Education (LOCE) required the Ministry of Education to run periodic assessments at least at the end of each cycle of basic and secondary education and to publish each school's results in national or regional newspapers, and the ministry took over Simce in 1992. It tested grades 4 and 8 in mathematics and Spanish as a census, with sample tests in science and history, and added grade 10 (II medio) in 1994.\n\nSimce first made school results public at the end of April 1996, with the results of the 1995 test, after families had already chosen schools for that year, and from then on published them in the media to inform parents' choice of school. From 1998 it moved to the ministry's Curriculum and Evaluation Unit and adopted item response theory so that scores could be compared across years. After the 2009 General Education Law and the 2011 law creating the National System of Quality Assurance (Law 20,529), the Agencia de Calidad de la Educación became responsible for the tests, for reporting results nationally and by school, and for classifying schools using learning standards and other quality indicators. In 2012 the tests reached about 844,000 students, mostly as a census.",
+        "objectives": [
+          "Assess students' learning of the national curriculum's content and skills in several subjects and grades to help improve the quality and equity of education",
+          "Give the Ministry of Education information to supervise the school system",
+          "Inform parents and guardians for decisions about their children's education",
+          "Give principals and teachers information to adjust school management and teaching"
+        ],
+        "mechanisms": "Students in the tested grades sit standardized tests in reading and mathematics and, in some years, science, history, writing, English and physical education, together with questionnaires on their background. Results are reported for each school to schools, families and the public, and other policies use them, among them the Preferential School Subsidy and support targeted at schools with repeated low results. Since 2012 the Agencia de Calidad de la Educación designs and administers the tests under an evaluation plan approved by the National Education Council.",
+        "evidenceQuality": "low",
+        "impactSummary": "Gómez, Chumacero and Paredes (2012) compared school choice among Santiago households in 1996, when families chose schools before the first school results (from the 1995 test) were made public at the end of April, and 2003, by which time the results of seven tests had been published, also matching 2003 households to 1996 households by location and family characteristics. Parents already favored schools with higher Simce scores in 1996, but the quality of the nearest school became a stronger predictor of choosing it in 2003, and distance mattered less. The design compares two years with no group untouched by publication, so other changes between 1996 and 2003 could explain the difference, and the evidence is rated low. Studies that use Simce scores as an outcome or to assign programs evaluate those programs, not Simce.",
+        "keyOutcomes": [
+          {
+            "metric": "Weight of the nearest school's Simce score in choosing it (probit coefficient)",
+            "effect": "0.004 in 1996; +0.001 in 2003 (full sample) and +0.004 (matched sample)",
+            "source": "Gómez, Chumacero and Paredes 2012"
+          },
+          {
+            "metric": "Weight of distance to the nearest school in choosing it (probit coefficient)",
+            "effect": "-1.133 in 1996; +0.406 in 2003 (full sample) and +0.418 (matched sample), so distance mattered less",
+            "source": "Gómez, Chumacero and Paredes 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Daniel Gómez, Rómulo A. Chumacero and Ricardo D. Paredes",
+            "year": 2012,
+            "title": "School choice and information",
+            "methodology": "descriptive",
+            "journal": "Estudios de Economía 39(2): 143-157",
+            "doi": "10.4067/S0718-52862012000200003",
+            "url": "https://www.redalyc.org/pdf/221/22125058003.pdf",
+            "keyFinding": "Among households in Santiago, a probit model of choosing the nearest school, estimated on the 1996 and 2003 CASEN household surveys with georeferenced homes and schools, found that parents already favored schools with higher Simce scores in 1996, when they chose schools before the first results were made public that April, and that the nearest school's score became a stronger determinant of choosing it in 2003 (coefficient 0.004 in 1996, plus 0.004 in the sample of 2003 households matched to 1996 ones), while distance became less important."
+          }
+        ]
+      },
+      "applied": [
+        "summaryLong: \"From 1995 Simce published school results in the media\" dated the first publication to 1995. Gómez, Chumacero and Paredes 2012 (Estudios de Economía 39(2), Redalyc copy; SciELO returned 403), footnote 1: \"The first results of the standardized test that were made public correspond to the test taken in 1995. However, these results were made public at the end of April of 1996, when the school period had started\"; section 3: \"by that date, parents had already chosen schools\". Rewritten to say the 1995 results were made public at the end of April 1996, after families had chosen schools.",
+        "impactSummary: \"in 1996, before school results were widely known\" now says families chose schools in 1996 before the first results (1995 test) were made public at the end of April; \"after seven years of publication\" now follows the paper's \"By 2003, the results of seven tests were already available\".",
+        "evaluations[0].keyFinding: \"in 1996, before results were public\" was wrong for a year in which the results became public in April; now says parents chose schools before the first results were made public that April."
+      ],
+      "skipped": [
+        "summaryShort, mechanisms and objectives do not date the first publication.",
+        "The paper's introduction says results were made public \"only after 1995\", consistent with the April 1996 date; no other field cites 1995 as a publication year."
+      ]
+    },
+    {
+      "id": "honduras-programa-de-educacion-para-todos-1995",
+      "entry": {
+        "id": "honduras-programa-de-educacion-para-todos-1995",
+        "entryType": "documented",
+        "name": "Education for All Program (EDUCATODOS)",
+        "nameLocal": "Programa de Educación para Todos",
+        "acronym": "EDUCATODOS",
+        "country": "honduras",
+        "instrument": {
+          "type": "program",
+          "reference": "Convenio 522-0388, Secretaría de Educación and USAID"
+        },
+        "yearStart": 1995,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "adult-ed",
+          "access"
+        ],
+        "affectedPopulations": [
+          "all",
+          "rural"
+        ],
+        "summaryShort": "Provides alternative basic and secondary schooling for youth and adults through supported distance learning.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://hdr.undp.org/system/files/documents/indhhonduras2008-2009.pdf",
+            "label": "United Nations Development Programme",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.sefin.gob.hn/wp-content/uploads/2026/01/ESTRATEGIA-PARA-LA-REDUCCION-DE-LA-POBREZA.pdf",
+            "label": "Secretaría de Finanzas (SEFIN)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.epdc.org/sites/default/files/documents/Honduras%20Educatodos.pdf",
+            "label": "EQUIP2 (USAID)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/upgrades-r7-1.json"
+        },
+        "summaryLong": "EDUCATODOS is an alternative basic education program of the Honduran Secretariat of Education for out-of-school youth and adults, developed with USAID. USAID and a local NGO began building its curriculum and materials in 1993, and in August 1995 the National Congress approved by decree the agreement with USAID that created the program. The decree made EDUCATODOS certificates official and equivalent to the grades of the regular school system. Participants can complete grades one to six in three years. Grades seven to nine, added in 2000 under a USAID project that was part of the reconstruction after Hurricane Mitch, take about 25 months, and the Secretariat adopted the EDUCATODOS curriculum for grades seven to nine across the school system.\n\nLearning centers are housed in factories, small businesses, NGOs, municipalities, vocational centers and schools, and in 2000 about 8,823 volunteer facilitators worked in 15 regions; 82 percent of the groups for grades one to six were in rural areas. Seventh grade enrollment rose from 2,728 in 2000 to 8,824 in 2003. USAID paid 68 percent of recurrent costs from 1995 to 2003 and the Secretariat the rest, with the Secretariat expected to take over all financing by 2010.",
+        "objectives": [
+          "Give out-of-school youth and adults a recognized way to complete primary education (grades one to six) and lower secondary education (grades seven to nine)",
+          "Provide basic education in less time and at lower cost than the regular school system",
+          "Help Honduras reach its Education for All goals"
+        ],
+        "mechanisms": "The Secretariat of Education runs the program with a coordinator in each department and municipal promoters, appointed by the Secretariat, who open and supervise learning centers. An organization that hosts a center signs a cooperation agreement with the program. Volunteer facilitators from the community, trained in the program's method, lead multigrade, multi-age groups (about 15 participants per facilitator in grades one to six and 21 in grades seven to nine) for about two and a half hours a day, using audio lessons, printed materials and community projects built around five cross-cutting themes. Facilitators received about US$100 a month in grades one to six and about US$300 in grades seven to nine, plus food and transport. Participants take unit quizzes and process and final exams; passing grade six, seven or eight lets them enter the next grade in the regular system, and passing grade nine gives access to upper secondary education.",
+        "impactSummary": "The only learning evidence is a 2001 study by the external quality measurement unit (UMCE) of the Universidad Pedagógica Nacional Francisco Morazán, known here through an EQUIP2 case study (Moore 2006); the original report was not available. Seventh graders in EDUCATODOS pilot centers, tested at the start and end of the year, raised their scores on grade seven Spanish competencies from 45 to 55 percent and on grade seven mathematics from 25 to 31 percent of questions answered correctly, gains the case study reports as statistically significant. Their end-of-year results were similar to or better than those of students in regular public schools, but those students had no pre-test and may have different schooling histories, and the gains have no comparison group, so the evidence is rated low. Completion comparisons with public schools (54 against about 35 percent in grades seven to nine) involve different populations.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade seven Spanish competencies, seventh graders in pilot centers, 2001",
+            "effect": "From 45 to 55 percent, start to end of year",
+            "source": "Moore 2006"
+          },
+          {
+            "metric": "Grade seven mathematics competencies, share of questions answered correctly",
+            "effect": "From 25 to 31 percent, start to end of year",
+            "source": "Moore 2006"
+          },
+          {
+            "metric": "Grade four mathematics competencies, share of questions answered correctly",
+            "effect": "From 61 to 67 percent, start to end of year",
+            "source": "Moore 2006"
+          },
+          {
+            "metric": "Completion of grades seven to nine, 2001 to 2003",
+            "effect": "54 percent in EDUCATODOS against about 35 percent in public schools, populations not comparable",
+            "source": "Moore 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Audrey-marie Schuh Moore",
+            "year": 2006,
+            "title": "Meeting EFA: Honduras Educatodos",
+            "methodology": "descriptive",
+            "journal": "EQUIP2 case study, USAID",
+            "url": "https://www.epdc.org/sites/default/files/documents/Honduras%20Educatodos.pdf",
+            "keyFinding": "Summarizing a 2001 UMCE study, seventh graders in EDUCATODOS pilot centers raised their scores on grade seven Spanish competencies from 45 to 55 percent and on grade seven mathematics from 25 to 31 percent of questions answered correctly between a pre-test and a post-test; students in regular schools and expansion centers had no pre-test, so the case study treats only the pilot-center gains as attributable to the program, but these before-and-after gains have no comparison group."
+          }
+        ]
+      },
+      "applied": [
+        "evaluations[0].keyFinding: \"only the pilot-center gains are attributed to the program\" stated the attribution as the catalog's. Moore 2006 (EQUIP2 case study, p. 5) writes \"the only learning outcomes attributable directly to the Educatodos program are those increases occurring in the pilot centers\", but the gains are pre-test to post-test changes of the pilot centers' own students with no comparison group, as impactSummary says. The sentence now attributes the claim to the case study and adds that the gains have no comparison group."
+      ],
+      "skipped": [
+        "impactSummary and keyOutcomes already describe the gains as start-to-end-of-year changes with no comparison group."
+      ]
+    },
+    {
+      "id": "jamaica-national-youth-service-1973",
+      "entry": {
+        "id": "jamaica-national-youth-service-1973",
+        "entryType": "documented",
+        "name": "National Youth Service",
+        "nameLocal": "National Youth Service",
+        "country": "jamaica",
+        "instrument": {
+          "type": "program",
+          "reference": "National Youth Service"
+        },
+        "yearStart": 1973,
+        "yearEnd": 2017,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tvet",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Provided practical training and work experience to young people, with a break in service before relaunch in 1995.",
+        "sources": [
+          {
+            "url": "https://jis.gov.jm/national-youth-service-transforming-lives/",
+            "label": "Jamaica Information Service",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.heart-nsta.org/wp-content/uploads/2023/09/HEART-AR-2017-2018-compressed.pdf",
+            "label": "HEART/NSTA Trust",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/upgrades-r7-2.json"
+        },
+        "summaryLong": "Jamaica set up the National Youth Service (NYS) in 1973 to give young people training and service experience. It paused from 1983 to 1995 to rebuild its capacity, returned a year after the 1994 National Youth Policy, became a statutory body in 1999 and moved under the Ministry of Education and Youth in 2001. Its main program, the Corps, served school leavers aged 17 to 24 who were neither in school nor working: a four-week orientation in career training and resocialization at a residential camp, followed by a six-month job placement with a stipend. In 2010 an island-wide non-residential version started, run from regional offices in all 14 parishes with skills training from the HEART Trust/NTA. The NYS also ran a summer employment program for secondary students and the JAMVAT volunteer program for students who qualified for tertiary study but could not pay for it.",
+        "objectives": [
+          "Give young people aged 17 to 24 who are out of school and work career training, workplace skills and work experience",
+          "Resocialize young people to core values and encourage national service"
+        ],
+        "mechanisms": "Corps participants first attended a four-week orientation, at a residential camp or, in the non-residential version from 2010, a day camp five days a week, covering work and life skills, behavior, leadership and personal development. They then spent six months in a job placement in a public or private organization, chosen by the NYS according to the organization's needs, the participant's skills and preferences and the distance from home, and received a stipend toward transport and lunch. The NYS ran the program under the Ministry of Education with government funding, contributions from private institutions and support from the Inter-American Development Bank.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "Two studies by the same research team evaluate the Corps program after the 1995 relaunch. A randomized trial of the residential Corps with 785 applicants found significant gains in workplace skills and career self-efficacy and smaller gains in developmental assets six months after the program (Hull et al. 2018). A study of the non-residential Corps, commissioned by the Ministry of Education, that matched participants and comparison youths on observed characteristics (598 youths in both groups combined) found medium to large gains in workplace skills and self-efficacy by the end of the program, many of which shrank over more than a year of follow-up (Hull et al. 2020); its authors caution that baseline equivalence on the outcomes could not be checked. Both studies measure skills, self-efficacy and developmental assets rather than employment or earnings, neither covers the NYS before its 1983 pause, and only the abstract of the trial and summary sections of the second study could be read, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "Workplace skills and career self-efficacy, residential Corps",
+            "effect": "Significant improvement six months after the program",
+            "source": "Hull et al. 2018"
+          },
+          {
+            "metric": "Developmental assets, residential Corps",
+            "effect": "Smaller improvement six months after the program",
+            "source": "Hull et al. 2018"
+          },
+          {
+            "metric": "Workplace skills and self-efficacy, non-residential Corps",
+            "effect": "Medium to large gains at the end of the program; many gains shrank over more than a year of follow-up",
+            "source": "Hull et al. 2020"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Darrell M. Hull, Terrill F. Saxon, Marcus A. Fagan, Lincoln O. Williams and Aimee E. Verdisco",
+            "year": 2018,
+            "title": "Positive youth development: An experimental trial with unattached adolescents",
+            "methodology": "rct",
+            "journal": "Journal of Adolescence",
+            "doi": "10.1016/j.adolescence.2018.06.006",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29933197",
+            "keyFinding": "In a randomized trial with 785 Jamaican youths (mean age 18.3, 59.3 percent female), the residential National Youth Service Corps program with a six-month job internship had significant effects on workplace skills and career self-efficacy and smaller effects on developmental assets six months after the program."
+          },
+          {
+            "authors": "Darrell M. Hull, Marvin G. Powell, Marcus A. Fagan, Cynthia M. Hobbs and Lincoln O. Williams",
+            "year": 2020,
+            "title": "Positive youth development: A longitudinal quasi-experiment in Jamaica",
+            "methodology": "propensity-score",
+            "journal": "Journal of Applied Developmental Psychology",
+            "doi": "10.1016/j.appdev.2020.101118",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0193397319301054",
+            "keyFinding": "Comparing participants in the non-residential National Youth Service Corps program with propensity-score matched youths (598 youths in both groups combined, mean age 19.0, 66.1 percent female), participants showed medium to large gains in workplace skills and self-efficacy by the end of the program, many of which shrank over more than a year of follow-up; the authors caution that baseline equivalence on the outcomes could not be checked."
+          }
+        ]
+      },
+      "applied": [
+        "evaluations[1].keyFinding: \"Comparing 598 participants ... and propensity-score matched youths\" read as 598 program participants. Hull et al. 2020 (Journal of Applied Developmental Psychology, doi 10.1016/j.appdev.2020.101118), abstract: \"study participants (n = 598, Mean Age = 19.04, SD = 1.83, 66.1% female) were observed from two groups: program/treatment participants, and a matched comparison group\". Now says 598 youths in both groups combined; the age and sex figures describe the same 598.",
+        "impactSummary: \"matched 598 participants and comparison youths\" had the same ambiguity; now \"(598 youths in both groups combined)\"."
+      ],
+      "skipped": [
+        "Hull et al. 2018 (785 applicants in the randomized trial) was not flagged and is unchanged."
+      ]
+    },
+    {
+      "id": "mexico-programa-para-abatir-el-rezago-educativo-1991",
+      "entry": {
+        "id": "mexico-programa-para-abatir-el-rezago-educativo-1991",
+        "entryType": "documented",
+        "name": "Program to Reduce Educational Lag",
+        "nameLocal": "Programa para Abatir el Rezago Educativo",
+        "acronym": "PARE",
+        "country": "mexico",
+        "instrument": {
+          "type": "program",
+          "reference": "World Bank project P007690"
+        },
+        "yearStart": 1991,
+        "yearEnd": 1997,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "access",
+          "infrastructure",
+          "teacher-reform"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "rural",
+          "indigenous",
+          "teachers"
+        ],
+        "summaryShort": "Provided school construction and repairs, bilingual reading materials and teacher training for underserved primary schools.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://www.asf.gob.mx/Trans/Informes/IR2001i/Tomos/T7vol2.pdf",
+            "label": "Auditoría Superior de la Federación",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P007690&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+            "label": "World Bank project database",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/891121468773112317/pdf/multi-page.pdf",
+            "label": "World Bank (Policy Research Working Paper 2128)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/upgrades-r7-1.json"
+        },
+        "summaryLong": "PARE was the first of Mexico's compensatory education programs for rural and indigenous schools. Financed by a World Bank loan approved in 1991, it operated from 1992 to 1997 in public primary schools of the four states with the largest educational lag relative to the national average, Chiapas, Guerrero, Hidalgo and Oaxaca, which held 13.2 percent of Mexico's population and a much larger share of its poor. When it began, the four states had an average primary completion rate of 39 percent. The Secretariat of Public Education (SEP) and its state delegations coordinated the program, and the National Council for Educational Development (CONAFE) executed it.\n\nAn educational services component (72 percent of costs) gave schools libraries, better distribution of textbooks, teaching materials, training for teachers and principals, more supervision, and construction and repair of school buildings; an institutional strengthening component (28 percent) supported planning, management, monitoring and evaluation. Many interventions were aimed at rural, indigenous and CONAFE community schools, but only a subset of schools received all of them. PARE's experience led to the later compensatory programs PAREB (1994), PIARE (1995) and PAREIB (1998).",
+        "objectives": [
+          "Reduce the high repetition and dropout rates in primary education",
+          "Raise children's cognitive achievement",
+          "Strengthen management of the primary education system, including design, implementation, monitoring and evaluation",
+          "Reduce inequality in educational opportunity in the poorest states"
+        ],
+        "mechanisms": "The SEP's state delegations, each with a small program coordinating unit, delivered the program to public primary schools in the four states, with CONAFE as executing agency. Schools received library collections, textbooks, teaching materials, training for teachers and principals, supervision visits and building works, with rural, indigenous and community schools given priority. A survey of school needs refined the contents of the materials packages. From the start the program financed its own evaluation: yearly surveys and Spanish and mathematics tests from 1992 to 1995 in sampled schools of the four states and in comparable schools in Michoacán, outside the program, carried out by the Centro de Estudios Educativos.",
+        "impactSummary": "The evidence comes from the program's own evaluation sample: students in 198 urban, rural, indigenous and community schools in the four PARE states and in Michoacán, tested in grades four to six from 1992 to 1995. The Centro de Estudios Educativos found PARE significant in only two of its estimated equations, as cited by López-Acevedo (1999). Restricting to rural and indigenous schools that received all of PARE's components, López-Acevedo (1999) estimated Spanish score gains of 19 to 38 percent of the mean for rural students and 45 to 90 percent for indigenous students, fewer rural students leaving school by the end of grade six (28.4 against 35.7 percent), and more indigenous students leaving (32.9 against 29.4 percent). Paqueo and López-Acevedo (2003) found gains for poorer and less poor rural students and for less poor indigenous students but not the poorest, and lower Spanish learning growth in urban PARE schools, where interventions arrived late. Both analyses rest on the same nonrandom comparison with one state, and the full-implementation estimates cover a selected subset of schools, so the evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "Spanish score gain, grades four to six, rural schools with all components",
+            "effect": "+19 to 38 percent of the mean gain, relative to control schools",
+            "source": "López-Acevedo 1999"
+          },
+          {
+            "metric": "Spanish score gain, indigenous schools with all components",
+            "effect": "+45 to 90 percent of the mean gain",
+            "source": "López-Acevedo 1999"
+          },
+          {
+            "metric": "Students who left school by the end of grade six, rural schools with all components",
+            "effect": "28.4 percent against 35.7 percent in control schools",
+            "source": "López-Acevedo 1999"
+          },
+          {
+            "metric": "Students who left school by the end of grade six, indigenous schools with all components",
+            "effect": "32.9 percent against 29.4 percent in control schools",
+            "source": "López-Acevedo 1999"
+          },
+          {
+            "metric": "Spanish learning growth, poorest children in indigenous schools",
+            "effect": "No significant improvement; gains for less poor children",
+            "source": "Paqueo and López-Acevedo 2003"
+          },
+          {
+            "metric": "Spanish learning growth, urban schools",
+            "effect": "Negative association with PARE",
+            "source": "Paqueo and López-Acevedo 2003"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Gladys López-Acevedo",
+            "year": 1999,
+            "title": "Learning Outcomes and School Cost-Effectiveness in Mexico: The PARE Program",
+            "methodology": "quasi-experimental",
+            "journal": "World Bank Policy Research Working Paper 2128",
+            "url": "https://documents1.worldbank.org/curated/en/891121468773112317/pdf/multi-page.pdf",
+            "keyFinding": "Comparing students in rural and indigenous schools that received all of PARE's components with students in comparable schools in Michoacán, value-added models estimate Spanish score gains of 19 to 38 percent of the mean for rural students and 45 to 90 percent for indigenous students; by the end of grade six, 28.4 percent of rural program students had left school against 35.7 percent of controls, while indigenous program students left more often (32.9 against 29.4 percent)."
+          },
+          {
+            "authors": "Vicente Paqueo and Gladys López-Acevedo",
+            "year": 2003,
+            "title": "Supply-Side School Improvement and the Learning Achievement of the Poorest Children in Indigenous and Rural Schools: The Case of PARE",
+            "methodology": "quasi-experimental",
+            "journal": "World Bank Policy Research Working Paper 3172",
+            "url": "https://documents1.worldbank.org/curated/en/782101468773108343/pdf/WPS3172.pdf",
+            "keyFinding": "Using the PARE and Michoacán control samples, PARE did not significantly improve the Spanish test scores of the poorest children in indigenous schools but raised those of less poor children, improved learning for both poorer and less poor children in rural schools, and was negatively associated with Spanish learning growth in urban schools."
+          }
+        ]
+      },
+      "applied": [
+        "summaryLong: \"operated from 1992 to 1996 and 1997\" left the end ambiguous. López-Acevedo 1999 (World Bank Policy Research Working Paper 2128, section 2) heads the background \"Programa para Abatir el Rezago Educativo (PARE), 1992-1997\", Paqueo and López-Acevedo 2003 say \"PARE was undertaken in 1992-1997\", and the World Bank project record for P007690 gives a closing date of 30 June 1997. Now \"from 1992 to 1997\", which matches yearEnd 1997."
+      ],
+      "skipped": [
+        "The SEP completion report both papers cite is titled \"Informe de Conclusión (1992-1996)\"; the period the papers state, 1992 to 1997, is used. mechanisms (surveys and tests 1992 to 1995) is unchanged."
+      ]
+    }
+  ]
+}

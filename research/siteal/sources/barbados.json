@@ -20,9 +20,10 @@
   "https://change.education.gov.bb/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "Every Child Barbados": true,
+      "what’s currently underway": true,
       "Education Transformation Initiative": true
     }
   },
@@ -38,6 +39,14 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2022/12/03204837/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "textbook loan scheme introduced in 1975": true
+    }
+  },
   "https://digitallibrary.un.org/record/544018/files/CERD_C_452_Add.5-EN.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -52,6 +61,37 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Initially developed for 2022-2027, it is currently being updated and extended until 2030": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/134361468013819639/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project (Loan 1642-BAR)": true,
+      "December 19, 1978": true,
+      "The loan was closed on": true,
+      "September 30, 1985": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/597701468201269944/pdf/multi0page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "principaldevelopmentobjectiveswere": true,
+      "12/31/2000": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/928781468205162687/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Second Education and Training Project": true,
+      "May 6, 1986": true,
+      "The loan was closed": true,
+      "June 30, 1993": true
     }
   },
   "https://education.gov.bb/about/departments/school-meals/": {
@@ -87,6 +127,14 @@
     "checks": {},
     "error": "curl: (60) SSL certificate problem: certificate has expired"
   },
+  "https://epaper.barbadostoday.bb/infinity/article_popover_share.aspx?guid=2533db2a-f780-4136-bc02-660c59532f35&share=true": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "national textbook loan scheme": true
+    }
+  },
   "https://ettc.edu.bb/About/Erdiston-at-a-Glance/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -102,6 +150,24 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Barbados Education Sector Transformation Operation Approved on Mar 20, 2026": true
+    }
+  },
+  "https://gisbarbados.gov.bb/blog/bccs-hospitality-institute-to-be-renamed-2/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The BCCHI": false,
+      "officially opened on February 8, 1997": false
+    }
+  },
+  "https://globaldisabilityfund.org/new/wp-content/uploads/2025/07/SitAn-Barbados-Full-Report.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "In October 2023, the Barbados government launched its educational reform initiative": true,
+      "Education: A Bright Future for Every Child": true
     }
   },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-307164973-11": {
@@ -202,11 +268,52 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://planipolis.iiep.unesco.org/sites/default/files/ressources/barbados_strategic_plan_2002-2012.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "STRATEGIC PLAN 2002 – 2012": true,
+      "May 2002": true,
+      "MES Strategic Plan for the period 2002 - 2012": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P006089": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Human Resources Project": true,
+      "1993-07-01": true,
+      "12/31/2000": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&projectid=P006089": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Human Resources Project": false,
+      "1993-07-01": false,
+      "12/31/2000": false,
+      "\"status\":\"Closed\"": false
+    }
+  },
   "https://srlfloan.edu.bb/attachments/SRLF%20ANNUAL%20REPORT%202024-2025%20FNL%20VRSN.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-01",
     "checks": {}
+  },
+  "https://statistics.caricom.org/wp-content/uploads/2026/01/2023_VNR_Report_Barbados.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Barbados Voluntary National Review 2023": true,
+      "a textbook loan scheme": true
+    }
   },
   "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/annuals/actsannual/acts2015/Act2015-11.pdf": {
     "status": 200,
@@ -310,7 +417,7 @@
   "https://www.barbadosparliament.com/uploads/sittings/attachments/29e25b258d35666a06798c15ec47a618.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "Programme for the Transformation of the Education System in Barbados": true
     }
@@ -321,6 +428,23 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Barbados Community College Act, 1968-23": true
+    }
+  },
+  "https://www.bcc.edu.bb/DIVISIONS/HOSPITALITYINSTITUTE/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Launched in 1997, the BCC Hospitality Institute": true
+    }
+  },
+  "https://www.bcc.edu.bb/News/Jean-Norma-Holder-Hospitality-Inst_1_1.aspx": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Jean Norma Holder Hospitality Institute": true,
+      "Professional Part-time Courses - 2026": true
     }
   },
   "https://www.cavehill.uwi.edu/about/history/": {

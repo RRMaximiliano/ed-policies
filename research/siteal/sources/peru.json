@@ -97,10 +97,12 @@
   "https://busquedas.elperuano.pe/dispositivo/NL/1964885-1": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "LEY Nº 31224": true,
-      "Fecha de publicación: 19/06/2021": true
+      "Fecha de publicación: 19/06/2021": true,
+      "queda derogado el Decreto Ley 25762": true,
+      "Ley Orgánica del Ministerio de Educación": true
     }
   },
   "https://busquedas.elperuano.pe/dispositivo/NL/1983908-4": {
@@ -272,6 +274,17 @@
       "Fecha de publicación: 15/10/2010": true
     }
   },
+  "https://busquedas.elperuano.pe/dispositivo/SE/2417420-1": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": true,
+      "2026": true,
+      "012-2025-SA": false,
+      "Salud Mental en tu Cole": true
+    }
+  },
   "https://cdn.www.gob.pe/uploads/document/file/1018766/DS-004-2014-MINEDU-2014.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -362,7 +375,11 @@
       "derogado y restituido el derecho a la enseñanza gratuita": true,
       "educación básica laboral": true,
       "educación básica regular": true,
-      "el decreto fue": true
+      "el decreto fue": true,
+      "Ley General de educación No 19326": true,
+      "Ley General de educación No 23384": true,
+      "(1982)": true,
+      "Educación Básica de nueve grados": true
     }
   },
   "https://cdn.www.gob.pe/uploads/document/file/6875958/5945201-resolucion-n-2815-2024-tce-s6.pdf": {
@@ -447,6 +464,12 @@
       "008-2025-MIDIS": true
     }
   },
+  "https://cedoc.sisbib.unmsm.edu.pe/public/pdf/revistas/quehacer/QUEHACER%2088_watermark.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://cmfb.gob.pe/wp-content/uploads/2025/06/4561102-tupa-sut-2024-GRA-GREA_REDUCC.pdf": {
     "status": 404,
     "contentType": "application/json; charset=UTF-8",
@@ -517,6 +540,15 @@
       "Deróganse todas las normas que se opongan a la presente Ley": true
     }
   },
+  "https://leyes.congreso.gob.pe/Documentos/Leyes/26325.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Deróganse los decretos leyes siguientes": true,
+      "26011 Ley de Participación Comunal en la Gestión y Administración Educativas": true
+    }
+  },
   "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -574,6 +606,80 @@
     "checks": {
       "En el año 2014": false,
       "compromisos de desempeño": false
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P007954&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007954": true,
+      "Education Project": true,
+      "1973-11-13": true,
+      "Escuelas Superiores de Educacion Profesional": true,
+      "2/28/1983": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P007986&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P007986": true,
+      "Primary Education Project (Education 02)": true,
+      "1984-07-10": true,
+      "Aymara- and Quechua-speaking children": true,
+      "6/30/1991": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P008055&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P008055": true,
+      "PRIMARY EDUCATION QUALITY PROJECT": true,
+      "1994-12-15": true,
+      "poor urban and rural areas": true,
+      "6/30/2001": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P055232&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P055232": true,
+      "Rural Education Project": true,
+      "2003-05-29": true,
+      "Distance secondary education": true,
+      "12/31/2007": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?id=P123151&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P123151": true,
+      "Basic Education Project": true,
+      "2013-01-17": true,
+      "instructional practice, and school leadership": true,
+      "3/31/2018": true,
+      "\"status\":\"Closed\"": true
+    }
+  },
+  "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_nacional_de_educacion_en_derechos_y_deberes_fundamentales.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Primera edición, diciembre de 2014": true,
+      "Plan Nacional de Educación en Derechos y Deberes Fundamentales al 2021": true
     }
   },
   "https://spij.minjus.gob.pe/Normas/textos/070712T.pdf": {
@@ -755,7 +861,10 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "9 de marzo de 1901": true,
-      "Ley Orgánica de Instrucción Pública": true
+      "Ley Orgánica de Instrucción Pública": true,
+      "D.L. Nro. 25762": true,
+      "Nueva Ley Orgánica del Ministerio de Educación": true,
+      "octubre de 1992": true
     }
   },
   "https://www.gob.pe/institucion/minedu/normas-legales/118067-882": {
@@ -995,6 +1104,25 @@
       "deportivos y paradeportivos": true
     }
   },
+  "https://www.gob.pe/institucion/minsa/normas-legales/6944165-012-2025-sa": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "012-2025-SA": true,
+      "Salud Mental en tu Cole": true
+    }
+  },
+  "https://www.gob.pe/institucion/minsa/noticias/33492-gobierno-aprueba-plan-de-salud-escolar-que-beneficiara-en-este-ano-a-2-776-987-alumnos-de-inicial-y-primaria": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "22 de agosto de 2013": true,
+      "Decreto Supremo N° 010-2013-SA": true,
+      "Plan de Salud Escolar 2013-2016": true
+    }
+  },
   "https://www.gob.pe/institucion/pronied/campa%C3%B1as/134853-programa-de-mantenimiento-de-locales-educativos-2026": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1079,6 +1207,26 @@
       "01/04/1941": true
     }
   },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=8&xNumero=19326&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO LEY 19326": true,
+      "LEY GENERAL DE EDUCACION": true,
+      "21/03/1972": true
+    }
+  },
+  "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=8&xNumero=26011&xTipoNorma=0": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO LEY 26011": true,
+      "26/12/1992": true,
+      "PARTICIPACION COMUNAL EN LA GESTION Y ADMINISTRACION EDUCATIVAS": true
+    }
+  },
   "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Decretos/Legislativos/2018/DL137520180814.PDF": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1091,6 +1239,12 @@
     }
   },
   "https://www.leyes.congreso.gob.pe/Documentos/Leyes/19326.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://www.leyes.congreso.gob.pe/documentos/leyes/23384.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
@@ -1135,6 +1289,24 @@
       "Resolución Ministerial No0592-2005 ED, que oficializa el Plan Nacional de Educación Para Todos 2005": true,
       "RM No 0592 –2005 ED": true,
       "Plan Nacional de Educación Para Todos 2005 - 2015": true
+    }
+  },
+  "https://www.minedu.gob.pe/normatividad/plan_institucional/poa2004/LineamGastoEEd2004.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Programa Huascarán fue creado por Decreto Supremo": true,
+      "15 de noviembre del año 2001": true
+    }
+  },
+  "https://www.minedu.gob.pe/normatividad/plan_institucional/poi2007/evaluacion_poi_anual_2007.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "016-2007-ED": true,
+      "del Programa Huascarán con la Dirección General de Tecnologías Educativas": true
     }
   },
   "https://www.minedu.gob.pe/normatividad/resoluciones/rs_001-2007ed.php": {
@@ -1183,6 +1355,25 @@
       "Plan Estratégico Sectorial Multianual (PESEM) 2016-2023": true
     }
   },
+  "https://www.minsa.gob.pe/recursos/normaslegales/2013/DS010_2013_SA.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2016": false,
+      "Plan de Salud Escolar 2013": false,
+      "Decreto Supremo": false
+    }
+  },
+  "https://www.ohchr.org/Documents/Issues/Education/Training/actions-plans/Peru_National_Plan_Education.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Primera edición, diciembre de 2014": false,
+      "Plan Nacional de Educación en Derechos y Deberes Fundamentales al 2021": false
+    }
+  },
   "https://www.pais.gob.pe/backendsismonitor/public/storage/portalweb/documentos/pycqdhX2fcnj2yrFCsQGKqvmUby44PTOO89k5aHN.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1208,6 +1399,16 @@
     "checks": {
       "Continuación de la intervención de despliegue territorial": false,
       "Plan de Cierre de brecha digital 2025": false
+    }
+  },
+  "https://www2.congreso.gob.pe/Sicr/DiarioDebates/pubcomis.nsf/bb31927b8109ed9705256f1c0063e796/052566c500509c24052567e6005f32c1?Click=&OpenDocument=": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El 21 de marzo de 1972": true,
+      "decreto ley 19326": true,
+      "y el Decreto Ley 17437": true
     }
   },
   "https://www2.congreso.gob.pe/sicr/cendocbib/con2_uibd.nsf/02D29FC91555DC05052578160006A727/%24FILE/Ley23733_modificaciones.pdf": {

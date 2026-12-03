@@ -1,0 +1,709 @@
+{
+ "base": "6272a74d",
+ "model": "claude-opus-5-5 (group r7-4)",
+ "checkedAt": "2026-12-03",
+ "note": "Round 7 group 4: FOUND results from research/evaluations/r7-4.json (16). 6 upgraded, 10 declined.",
+ "results": [
+  {
+   "id": "brazil-programa-saude-na-escola-2007",
+   "upgrade": true,
+   "entry": {
+    "id": "brazil-programa-saude-na-escola-2007",
+    "entryType": "documented",
+    "name": "School Health Program",
+    "nameLocal": "Programa Saúde na Escola",
+    "acronym": "PSE",
+    "country": "brazil",
+    "instrument": {
+     "type": "program",
+     "reference": "Decreto nº 6.286/2007"
+    },
+    "yearStart": 2007,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+     "access",
+     "governance"
+    ],
+    "affectedPopulations": [
+     "primary",
+     "secondary"
+    ],
+    "summaryShort": "Coordinates health and education services for public basic education students through school-based health assessment, prevention and health promotion.",
+    "sources": [
+     {
+      "url": "https://siteal.iiep.unesco.org/bdnp/1384/programa-salud-escolar-pse-salud-educacion-integral-ninos-adolescentes-jovenes",
+      "label": "SITEAL (IIEP-UNESCO)",
+      "accessed": "2026-12-01"
+     },
+     {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6286.htm",
+      "label": "Presidência da República (Planalto)",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://sisaps.saude.gov.br/pse/documento",
+      "label": "Ministério da Saúde",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "provenance": {
+     "siteal": [
+      1384
+     ]
+    },
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/brazil-round7.json"
+    },
+    "summaryLong": "Decree 6,286 of December 2007 created the School Health Program (Programa Saúde na Escola, PSE) within the Ministries of Education and Health to contribute to the integral education of public basic education students through disease prevention, health promotion and health care. The program links the public health system (SUS), through its family health teams, with public schools. States, the Federal District and municipalities join by signing a commitment agreement, and the state and municipal secretaries of education and health jointly choose the schools to be served. In 2017, 85,700 public schools were enrolled in the program.\n\nThe decree lists the actions the program may include: clinical, nutritional, eye, hearing, dental and psychosocial assessments; keeping vaccinations up to date; promoting healthy eating and physical activity; preventing accidents, violence, and alcohol, tobacco and drug use; promoting sexual and reproductive health; and bringing health topics into schools' teaching plans. Family health teams are to visit participating schools periodically to assess students' health and provide care during the school year.",
+    "objectives": [
+     "Promote health and a culture of peace, strengthen disease prevention, and strengthen the relationship between the public health and education networks",
+     "Link the actions of the public health system (SUS) with those of public basic education to reach students and their families",
+     "Address health vulnerabilities that may hinder students' full development at school",
+     "Promote communication between schools and health units about students' health"
+    ],
+    "mechanisms": "A municipality or state joins by signing a commitment agreement with the Ministries of Health and Education, and its education and health secretaries then choose the participating schools within the program's priorities and targets. Family health teams of the public health system visit those schools periodically to carry out health assessments, prevention and promotion activities and care, planned from the school context and a local diagnosis of students' health. The two ministries support planning and the training of health and education staff and set the program's evaluation indicators, and the Ministry of Education supplies materials for the program's actions.",
+    "evidenceQuality": "low",
+    "impactSummary": "Every evaluation compares schools that joined the program with schools that did not, matched on observed characteristics in cross-sectional data; none uses random or rule-based assignment. Using the 2017 school census, participating schools had lower failure, dropout and age-grade distortion rates than matched schools, with larger estimates in grades 1 to 5 (Rocha and Nishimura 2021). Studies of the national student health survey (PeNSE) find about 1 percentage point fewer students who had used drugs, smoked or been in fights (Becker 2020), less loneliness among boys (Kuenka and Favoretto 2024), a body mass index 0.31 kg/m² lower (Kogati et al. 2026) and more students reporting guidance on pregnancy and infection prevention (de Oliveira and França 2025), but no effect on alcohol use, bullying, discrimination or condom use, and a comparison of four schools in Rio de Janeiro found no difference in knowledge of sexually transmitted infections (Ataliba and Mourão 2018). Because municipalities and schools chose to join, unobserved differences between participating and other schools may explain part of these results, so the evidence is rated low.",
+    "keyOutcomes": [
+     {
+      "metric": "Failure, dropout and age-grade distortion rates (school level, 2017)",
+      "effect": "Lower in participating schools than in matched schools in every specification, with larger estimates in grades 1 to 5 than in grades 6 to 9",
+      "source": "Rocha and Nishimura 2021"
+     },
+     {
+      "metric": "Share of students who had ever used illicit drugs",
+      "effect": "-0.9 percentage points (-0.5 with internal instruments)",
+      "source": "Becker 2020"
+     },
+     {
+      "metric": "Share of students involved in fights",
+      "effect": "-1.2 percentage points (-0.7 with internal instruments)",
+      "source": "Becker 2020"
+     },
+     {
+      "metric": "Alcohol use and bullying",
+      "effect": "No significant effect",
+      "source": "Becker 2020"
+     },
+     {
+      "metric": "Boys reporting loneliness",
+      "effect": "-2.3 to -2.9 percentage points; no significant effect for girls",
+      "source": "Kuenka and Favoretto 2024"
+     },
+     {
+      "metric": "Body mass index",
+      "effect": "-0.31 kg/m²",
+      "source": "Kogati et al. 2026"
+     },
+     {
+      "metric": "Bullying and discrimination reported by students",
+      "effect": "No reduction",
+      "source": "Cavalheiro and Becker 2024"
+     },
+     {
+      "metric": "Guidance on preventing pregnancy and sexually transmitted infections; condom use",
+      "effect": "More students reported guidance; no significant effect on condom use",
+      "source": "de Oliveira and França 2025"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "Maria Estela Basilio de Oliveira Rocha and Fábio Nobuo Nishimura",
+      "year": 2021,
+      "title": "Saúde e educação: uma análise de impacto utilizando propensity score matching",
+      "methodology": "propensity-score",
+      "journal": "49º Encontro Nacional de Economia (ANPEC), conference paper",
+      "url": "https://www.anpec.org.br/encontro/2021/submissao/files_I/i12-92cf49f41e57536997b1ff9478133107.pdf",
+      "keyFinding": "Matching 56,745 Brazilian public schools in the 2017 school census on infrastructure and socioeconomic characteristics, schools that joined the PSE in 2017 had lower failure, dropout and age-grade distortion rates than matched non-participating schools in every specification, with larger estimates in grades 1 to 5 than in grades 6 to 9; sensitivity tests (Ichino et al. and Oster) did not overturn the results, although participating schools had higher unadjusted rates."
+     },
+     {
+      "authors": "Kalinca Léia Becker",
+      "year": 2020,
+      "title": "Análise do impacto do Programa Saúde na Escola sobre a violência e o consumo de substâncias ilícitas dos jovens nas escolas brasileiras",
+      "methodology": "propensity-score",
+      "journal": "Análise Econômica 38(76): 121-144",
+      "doi": "10.22456/2176-5456.80460",
+      "url": "https://seer.ufrgs.br/AnaliseEconomica/article/download/80460/57386",
+      "keyFinding": "Using the 2015 national student health survey (PeNSE), schools that joined the PSE had shares of students who had ever used drugs, smoked or been in fights 0.9, 1.1 and 1.2 percentage points lower than matched schools (0.5, 0.9 and 0.7 points with Lewbel internal instruments); effects on alcohol use and bullying were not significant."
+     },
+     {
+      "authors": "Barbara Sant'Ana Kuenka and Cássia Kely Favoretto",
+      "year": 2024,
+      "title": "Mental health status of Brazilian adolescents: associated factors and the impact of the Health at School Program",
+      "methodology": "propensity-score",
+      "journal": "Economia Aplicada 28(3): 473-509",
+      "doi": "10.11606/1980-5330/ea195814",
+      "url": "https://revistas.usp.br/ecoa/article/download/195814/222026",
+      "keyFinding": "Matching public school students in PeNSE 2015 (42,290 treated and 5,405 control ninth graders), boys in PSE schools were 2.3 to 2.9 percentage points less likely to report loneliness across matching methods; effects for girls were not significant except for insomnia among ninth-grade girls in one specification, and the overall share reporting poor mental health was about 0.5 points lower, significant in some specifications."
+     },
+     {
+      "authors": "Jennifer da Rosa Cavalheiro and Kalinca Léia Becker",
+      "year": 2024,
+      "title": "Análise do impacto do Programa Saúde na Escola sobre os casos de discriminação e bullying",
+      "methodology": "propensity-score",
+      "journal": "Planejamento e Políticas Públicas 69",
+      "doi": "10.38116/ppp69art2",
+      "url": "https://ipea.gov.br/ppp/index.php/PPP/article/view/1873",
+      "keyFinding": "Using PeNSE 2019, propensity score matching and Lewbel's method found that schools joining the PSE did not reduce the bullying and discrimination their students reported."
+     },
+     {
+      "authors": "Jessica Antunes de Oliveira and Marco Tulio Aniceto França",
+      "year": 2025,
+      "title": "Evaluating the impact of the Programa Saúde na Escola on adolescent sexual and reproductive health in Brazil: A quasi-experimental analysis using propensity score matching",
+      "methodology": "propensity-score",
+      "journal": "Evaluation and Program Planning 112: 102661",
+      "doi": "10.1016/j.evalprogplan.2025.102661",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40729985/",
+      "keyFinding": "Among 6,663 public school students in PeNSE 2019, those in PSE schools reported more guidance on preventing pregnancy and sexually transmitted infections and on getting free condoms, and started sexual life slightly earlier; estimates for condom use were not significant in any specification."
+     },
+     {
+      "authors": "Andressa Ayumi Adati Kogati, Larissa Barbosa Cardoso and Flaviane Souza Santiago",
+      "year": 2026,
+      "title": "Efeitos do programa saúde na escola sobre o índice de massa corporal de adolescentes no Brasil",
+      "methodology": "propensity-score",
+      "journal": "Revista Brasileira de Estudos Regionais e Urbanos 20(3): 401-437",
+      "doi": "10.54766/rberu.v20i3.1279",
+      "url": "https://revistaaber.org.br/rberu/article/view/1279",
+      "keyFinding": "Using PeNSE data and propensity score matching, adolescents in schools that joined the PSE had a body mass index 0.31 kg/m² lower than matched students in non-participating schools."
+     },
+     {
+      "authors": "Patrick Ataliba and Luciana Mourão",
+      "year": 2018,
+      "title": "Avaliação de impacto do Programa Saúde nas Escolas",
+      "methodology": "descriptive",
+      "journal": "Psicologia Escolar e Educacional 22(1)",
+      "doi": "10.1590/2175-35392018011566",
+      "url": "https://www.scielo.br/j/pee/a/jMtgDVfwpmZDVCSBMYnBpcn/?format=html&lang=pt",
+      "keyFinding": "Comparing 400 secondary students in two Rio de Janeiro public schools that had joined the PSE with students in two that had not, the study found no significant difference in knowledge of preventing sexually transmitted infections (t(395) = -0.70, p = 0.48), and students did not confirm that the planned activities took place."
+     }
+    ]
+   },
+   "applied": [
+    "Read Rocha and Nishimura 2021 (Tables 3 and 5, sensitivity section), Becker 2020 (Tables 1 and 3), Kuenka and Favoretto 2024 (Table 9), the Ataliba and Mourão 2018 full text, the Cavalheiro and Becker and Kogati et al. abstracts on the journal pages, and the de Oliveira and França abstract (PubMed record).",
+    "Read Decreto 6.286/2007 (planalto.gov.br) for the objectives, actions and adhesion rules.",
+    "Rated low, not the search's emerging: every study is a cross-sectional comparison matched on observed characteristics, schools and municipalities chose to join, and results are mixed across outcomes. The catalog rates 81 of 86 entries resting only on matching or descriptive studies low.",
+    "Rocha and Nishimura effects are reported by sign and pattern only: Table 5 coefficients and the paper's text use inconsistent units.",
+    "Cavalheiro and Becker dated 2024 (issue 69, January to April 2024), not 2025 as in the search.",
+    "Duplicate check: no documented school health entry for Brazil."
+   ],
+   "skipped": [
+    {
+     "field": "evaluations",
+     "why": "Ferolla 2019 (USP doctoral thesis on municipal health indicators) dropped: teses.usp.br timed out on three attempts, so its results could not be read."
+    }
+   ]
+  },
+  {
+   "id": "brazil-projeto-de-educacao-basica-para-o-nordeste-rural-1980",
+   "upgrade": true,
+   "entry": {
+    "id": "brazil-projeto-de-educacao-basica-para-o-nordeste-rural-1980",
+    "entryType": "documented",
+    "name": "Northeast Rural Basic Education Project",
+    "nameLocal": "Projeto de Educação Básica para o Nordeste Rural",
+    "acronym": "EDURURAL",
+    "country": "brazil",
+    "instrument": {
+     "type": "program",
+     "reference": "Empréstimo BIRD 1867-BR (P006305)"
+    },
+    "yearStart": 1980,
+    "yearEnd": 1987,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+     "infrastructure",
+     "access",
+     "teacher-reform"
+    ],
+    "affectedPopulations": [
+     "primary",
+     "rural",
+     "teachers"
+    ],
+    "summaryShort": "Supported rural primary schools in 218 of the poorest counties of the Northeast with buildings, furniture, textbooks, teacher training and county education offices.",
+    "sources": [
+     {
+      "url": "https://documents1.worldbank.org/curated/en/310981468770471105/pdf/multi-page.pdf",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P006305",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/brazil-round7.json"
+    },
+    "summaryLong": "EDURURAL, the Northeast Rural Basic Education Project, was an integrated program to improve rural primary schooling in 218 of the least developed counties of Brazil's Northeast, about 18 percent of the region's counties. Planned in 1978 and 1979 and launched in 1980, it had incremental investment costs of US$92 million, of which US$32 million came from World Bank loan 1867-BR, and its inputs reached the counties from 1981 to 1987. Counties were chosen because they were thought to be the least developed in educational terms in their states and were not receiving special attention from other programs.\n\nWithin these counties, schools outside the county seat received the full package: construction and refurbishment of schools, furniture, teacher training, curricula adapted to the rural environment, textbooks and other learning materials, and a new county education office (órgão municipal de educação, OME) to strengthen local administration. The project also financed an evaluation that surveyed schools, teachers and pupils in 60 project and comparison counties of Piauí, Ceará and Pernambuco in 1981, 1983 and 1985.",
+    "objectives": [
+     "Expand children's access to primary schooling in the rural Northeast",
+     "Reduce the grade repetition and dropout that wasted educational resources",
+     "Raise pupils' achievement by improving the quality of instruction"
+    ],
+    "mechanisms": "The project concentrated a planned package of inputs on rural schools outside the county seat in the selected counties, rather than spreading single inputs across the region. Federal, state and county education agencies delivered the inputs with World Bank financing, and the project paid to strengthen those agencies; where no county education office existed, it encouraged the creation of one (the OME). Other programs with similar inputs, such as school lunches, salary supplements and textbooks, ran at the same time in non-project counties.",
+    "evidenceQuality": "emerging",
+    "impactSummary": "Harbison and Hanushek (1992) followed schools and pupils in EDURURAL and comparison counties of Piauí, Ceará and Pernambuco from 1981 to 1985 and estimated the program's effect on achievement from its added school resources and a program indicator in achievement regressions. Second-grade results favored EDURURAL schools in most cases in 1981, but by 1985 the advantage had disappeared or reversed in Ceará and Pernambuco while Piauí showed gains, especially in mathematics, and the authors found no clear and decisive evidence of a general improvement in school performance. Program status had no significant effect on timely promotion from second to fourth grade apart from two negative estimates. Counties were not assigned at random, resources also flowed to comparison counties, and the authors call their attribution assumption heroic, so the evidence is rated emerging.",
+    "keyOutcomes": [
+     {
+      "metric": "Net program effect on second-grade mathematics scores, 1985",
+      "effect": "+13.1 points in Piauí, -0.5 in Ceará, -7.3 in Pernambuco",
+      "source": "Harbison and Hanushek 1992"
+     },
+     {
+      "metric": "Net program effect on second-grade Portuguese scores, 1985",
+      "effect": "+3.5 points in Piauí, 0.0 in Ceará, -2.3 in Pernambuco",
+      "source": "Harbison and Hanushek 1992"
+     },
+     {
+      "metric": "Promotion from second to fourth grade within two years",
+      "effect": "No significant effect in most estimates; significant negative coefficients overall in 1981 and in Ceará in 1985",
+      "source": "Harbison and Hanushek 1992"
+     },
+     {
+      "metric": "Share of enrollment in first grade, 1981 to 1985 (county statistics, Piauí)",
+      "effect": "Fell 14 points in EDURURAL counties against 10 points in comparison counties",
+      "source": "Harbison and Hanushek 1992"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "Ralph W. Harbison and Eric A. Hanushek",
+      "year": 1992,
+      "title": "Educational Performance of the Poor: Lessons from Rural Northeast Brazil",
+      "methodology": "quasi-experimental",
+      "journal": "Oxford University Press for the World Bank (book)",
+      "url": "https://documents1.worldbank.org/curated/en/310981468770471105/pdf/multi-page.pdf",
+      "keyFinding": "Comparing rural schools in EDURURAL and non-project counties of Piauí, Ceará and Pernambuco surveyed in 1981, 1983 and 1985, the estimated net program effect on second-grade scores was positive in most cases in 1981 but by 1985 was +13.1 points in mathematics in Piauí and -0.5 and -7.3 in Ceará and Pernambuco; program status had no significant effect on promotion from second to fourth grade apart from two negative estimates, and the authors found no clear and decisive evidence of a general improvement in school performance."
+     }
+    ]
+   },
+   "applied": [
+    "Read Harbison and Hanushek 1992 (World Bank copy): chapter 2 (project description), chapter 7 (Tables 7-10, 7-11 and 7-14 and the discussion of the evaluation design).",
+    "Rated emerging, as the search proposed: a non-random comparison of project and non-project counties with a 1981 baseline, two follow-ups and regression adjustment, like el-salvador-television-educativa-1969. The rating reflects the design, not the mostly null and mixed results.",
+    "summaryShort rewritten: the listed sentence did not say how many counties or which inputs.",
+    "Duplicate check: no documented entry covers EDURURAL or the rural Northeast."
+   ],
+   "skipped": []
+  },
+  {
+   "id": "chile-programa-de-educacion-y-capacitacion-permanente-2002",
+   "upgrade": true,
+   "entry": {
+    "id": "chile-programa-de-educacion-y-capacitacion-permanente-2002",
+    "entryType": "documented",
+    "name": "Lifelong Learning and Training Project (Chilecalifica)",
+    "nameLocal": "Programa de Educación y Capacitación Permanente (Chilecalifica)",
+    "country": "chile",
+    "instrument": {
+     "type": "program",
+     "reference": "World Bank P068271"
+    },
+    "yearStart": 2002,
+    "yearEnd": 2009,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+     "adult-ed",
+     "tvet"
+    ],
+    "affectedPopulations": [
+     "all"
+    ],
+    "summaryShort": "Funded basic and secondary education for adults, assessment and certification, and links between technical education and the labor market.",
+    "sources": [
+     {
+      "url": "https://search.worldbank.org/api/v2/projects?id=P068271&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://www.dipres.gob.cl/597/articles-50155_doc_pdf.pdf",
+      "label": "Dirección de Presupuestos (DIPRES)",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/chile-round7.json"
+    },
+    "summaryLong": "Chilecalifica, the Lifelong Learning and Training Program, was a joint effort of Chile's Ministries of Education, of Labor and Social Security, and of Economy, with Fundación Chile as a private partner, to lay the foundations of a national system of lifelong training and education aimed mainly at adults. It started in 2002 with World Bank support: the Bank lent US$75 million, and with the government's contribution the project totaled US$150 million over six years, with its close extended to December 2009.\n\nThe program worked on three fronts. To raise demand, it expanded flexible programs for adults to complete basic and secondary school and have their studies assessed and certified, along with adult training. To strengthen supply, it worked on the quality and relevance of technical education, through regional networks of technical high schools, technical institutions and universities, dual-modality technical secondary education and training for technical teachers. To build the system, it worked on a national competency framework, the certification of workers' labor competencies, and information and guidance services. A 2009 evaluation for the Budget Office found that the design changed between appraisal and implementation and that the qualifications system was not developed.",
+    "objectives": [
+     "Establish the bases of an articulated system of lifelong training and education",
+     "Improve the general education and employability skills of the working-age population with the lowest literacy levels, through opportunities to complete basic and secondary studies and to train",
+     "Improve the quality, relevance and articulation of technical education at all levels and expand training of higher-level technicians",
+     "Let people gain labor competencies throughout life, follow technical training paths and have their learning recognized"
+    ],
+    "mechanisms": "The three ministries and Fundación Chile each ran lines of action under one program. Adults could enroll in flexible-modality courses to complete basic or secondary school and sit assessments to certify their studies. Workers could take competency-based training courses, and some had their labor competencies assessed and certified through Fundación Chile. Other lines funded networks linking technical high schools, technical training institutions and universities, the dual modality of technical secondary education, and courses for technical teachers.",
+    "evidenceQuality": "low",
+    "impactSummary": "The Budget Office evaluation compared surveyed participants with matched non-participants using propensity score matching, measuring changes in income, hourly wages and employment between 2004 or 2005 and August 2008 (Santiago Consultores Asociados 2009). Adults who completed secondary studies through the flexible modality gained about 17,000 pesos (2008) more in monthly labor income, roughly 10 percent of their 2004 mean, and were more likely to have post-secondary studies in 2008 (7 against 3 percent), with no effect on employment. In the competency-based training line, income gains were not significant overall but were for workers 40 and older, and the share with a work contract rose. The evaluation covers two lines of the program, not its system-building aims, the participant records were poor, and matching rests on observed characteristics, so the evidence is rated low.",
+    "keyOutcomes": [
+     {
+      "metric": "Change in monthly labor income, 2004 to 2008, adults completing secondary school in the flexible modality",
+      "effect": "+17,096 pesos (2008), about 10 percent of 2004 mean income",
+      "source": "Santiago Consultores Asociados 2009"
+     },
+     {
+      "metric": "Probability of having post-secondary studies in August 2008",
+      "effect": "0.07 against 0.03 for matched non-participants",
+      "source": "Santiago Consultores Asociados 2009"
+     },
+     {
+      "metric": "Probability of being employed",
+      "effect": "No significant effect",
+      "source": "Santiago Consultores Asociados 2009"
+     },
+     {
+      "metric": "Change in monthly labor income, 2005 to 2008, competency-based training",
+      "effect": "+7,646 pesos, not significant; significant for workers 40 and older",
+      "source": "Santiago Consultores Asociados 2009"
+     },
+     {
+      "metric": "Probability of having a work contract, competency-based training",
+      "effect": "+0.04 (t = 1.70)",
+      "source": "Santiago Consultores Asociados 2009"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "Santiago Consultores Asociados",
+      "year": 2009,
+      "title": "Evaluación en profundidad: Programa Chilecalifica. Informe final",
+      "methodology": "propensity-score",
+      "journal": "Dirección de Presupuestos, Ministerio de Hacienda",
+      "url": "https://www.dipres.gob.cl/597/articles-50155_doc_pdf.pdf",
+      "keyFinding": "Comparing about 400 Chilean adults who completed secondary studies through the flexible modality with 317 matched non-participants (kernel propensity score matching), monthly labor income rose 17,096 pesos (2008) more between 2004 and 2008, about 10 percent of 2004 mean income, and the probability of having post-secondary studies in 2008 was 0.07 against 0.03, with no effect on employment; among 464 participants in 2006 competency-based training and 466 comparison workers, income gains were not significant overall but were for workers 40 and older, and the probability of having a work contract rose by 0.04."
+     }
+    ]
+   },
+   "applied": [
+    "Read the DIPRES evaluation (July 2009): Chapter I program description, the impact summaries, and the annex tables for the flexible secondary modality (Cuadros 24 to 50) and for competency-based training (Cuadros 30 to 47, sample Cuadros 1 and 2).",
+    "Rated low, not the search's emerging: one evaluation by matching on observed characteristics, with retrospective income changes, poor participant records (65 percent sample replacement) and one-tailed tests.",
+    "Added the DIPRES evaluation as a source for the program description.",
+    "Duplicate check: no documented Chilean adult education or competency certification entry."
+   ],
+   "skipped": []
+  },
+  {
+   "id": "chile-programa-de-mejoramiento-de-la-calidad-y-equidad-1998",
+   "upgrade": true,
+   "entry": {
+    "id": "chile-programa-de-mejoramiento-de-la-calidad-y-equidad-1998",
+    "entryType": "documented",
+    "name": "Higher Education Improvement Project (MECESUP)",
+    "nameLocal": "Programa de Mejoramiento de la Calidad y Equidad de la Educación Superior (MECESUP)",
+    "country": "chile",
+    "instrument": {
+     "type": "program",
+     "reference": "World Bank P055481"
+    },
+    "yearStart": 1998,
+    "yearEnd": 2005,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+     "governance",
+     "financing",
+     "higher-ed-access"
+    ],
+    "affectedPopulations": [
+     "tertiary"
+    ],
+    "summaryShort": "Funded higher education quality assurance, institutional capacity, a competitive improvement fund and measures to improve tertiary financing.",
+    "sources": [
+     {
+      "url": "https://search.worldbank.org/api/v2/projects?id=P055481&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://documents1.worldbank.org/curated/en/573391468016226415/pdf/34617.pdf",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/chile-round7.json"
+    },
+    "summaryLong": "The Higher Education Improvement Project, known as MECESUP, was a World Bank-supported program of Chile's Ministry of Education to improve the coherence, efficiency, quality, relevance and equity of higher education. Approved in November 1998 and closed in June 2005, it cost US$241.45 million: a US$145.45 million IBRD loan and US$96.0 million from the government.\n\nMost of the money went to a competitive fund, 94 percent of total investment, that gave grants to technical training institutions, to undergraduate programs in fields of national priority and to graduate programs, alongside work on performance-based base funding for universities. Smaller components strengthened the legal and regulatory framework and planning capacity, set up a national quality assurance system through the National Committee for Accreditation of Undergraduate Education (CNAP), which accredited programs and later institutions, and reviewed student loans and scholarships. The Tertiary Education Finance for Results Project, approved in 2005, followed it.",
+    "objectives": [
+     "Integrate universities, professional institutes and technical training centers under coherent rules, with more public funding allocated on performance",
+     "Promote study programs responsive to social demand and labor market needs through a competitive fund",
+     "Establish an integrated quality assurance and evaluation system for higher education institutions and programs",
+     "Encourage participation of students from low-income families"
+    ],
+    "mechanisms": "The Higher Education Division of the Ministry of Education implemented the project. Institutions submitted proposals to the competitive fund under eligibility and selection criteria the division published, proposals had to be linked to the institution's improvement plan, and selected experts reviewed them; a key priority was raising the number of faculty with advanced degrees. Program accreditation by CNAP was voluntary: staff assessed their own program against agreed standards and external peers validated the assessment, and by August 2005 CNAP had accredited 223 programs for two to seven years.",
+    "evidenceQuality": "low",
+    "impactSummary": "The project's completion report compared undergraduate programs in Council of Rectors universities that won competitive-fund grants in 1999 to 2002 with programs that did not, using differences in differences that also allowed for prior trends (World Bank 2005). Funded programs raised their ratio of faculty with graduate degrees to students by about 0.04 relative to the comparison groups, significant in five of six specifications, and their entry-test cut-off by about 9 to 11 points, significant in two; retention did not differ, and a graduation proxy the authors call very imperfect fell relative to the comparison groups. Grants were not randomly assigned and the report warns that selection bias may remain; the analysis covers only undergraduate grants, 63 percent of fund spending, so the evidence is rated low.",
+    "keyOutcomes": [
+     {
+      "metric": "Ratio of faculty with graduate degrees to students",
+      "effect": "+0.037 to +0.049, significant in five of six specifications",
+      "source": "World Bank 2005"
+     },
+     {
+      "metric": "Cut-off score on the university entry test",
+      "effect": "+8.6 to +11.1 points, significant at 10 percent in two of six specifications",
+      "source": "World Bank 2005"
+     },
+     {
+      "metric": "Retention rate",
+      "effect": "No significant difference",
+      "source": "World Bank 2005"
+     },
+     {
+      "metric": "Graduates relative to first-year enrollment three years earlier",
+      "effect": "-0.18 to -0.35, a proxy the report calls very imperfect",
+      "source": "World Bank 2005"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "World Bank",
+      "year": 2005,
+      "title": "Implementation Completion Report: Chile Higher Education Improvement Project (Annex 3, Economic Costs and Benefits)",
+      "methodology": "difference-in-differences",
+      "journal": "World Bank Implementation Completion Report 34617",
+      "url": "https://documents1.worldbank.org/curated/en/573391468016226415/pdf/34617.pdf",
+      "keyFinding": "Comparing undergraduate programs in Chile's Council of Rectors universities that received competitive-fund grants in 1999 to 2002 with unfunded programs, in six difference-in-differences specifications, funded programs raised their ratio of faculty with graduate degrees to students by 0.037 to 0.049 (significant in five) and their entry-test cut-off by 8.6 to 11.1 points (significant in two), retention did not differ, and a graduation proxy fell by 0.18 to 0.35; the report warns that selection bias may remain."
+     }
+    ]
+   },
+   "applied": [
+    "Read World Bank ICR 34617: sections 3.1 to 3.4 (objectives and components), the quality assurance section, 4.3 and Annex 3 (methodology, results and Table 1). The search cited Annex 7, which is the list of supporting documents; the analysis is in Annex 3.",
+    "Rated low, not the search's emerging: one difference-in-differences analysis inside the Bank's own completion report, with no matched design and an explicit warning that selection bias may remain.",
+    "Added the ICR as a source for the project description.",
+    "Duplicate check: the listed chile-proyecto-de-financiamiento-de-la-educacion-2005 (MECESUP 2) is the follow-on project, not a duplicate; no documented entry covers MECESUP."
+   ],
+   "skipped": []
+  },
+  {
+   "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988",
+   "upgrade": true,
+   "entry": {
+    "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988",
+    "entryType": "documented",
+    "name": "Education Quality Measurement System",
+    "nameLocal": "Sistema de Medición de la Calidad de la Educación",
+    "country": "chile",
+    "instrument": {
+     "type": "program",
+     "reference": "Ministerio de Educación Pública (Simce)"
+    },
+    "yearStart": 1988,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+     "assessment"
+    ],
+    "affectedPopulations": [
+     "primary",
+     "secondary"
+    ],
+    "summaryShort": "Administers external assessments of student learning in primary and secondary school and reports results to schools and the public.",
+    "sources": [
+     {
+      "url": "https://archivos.agenciaeducacion.cl/documentos-web/Informe_Tecnico_Simce_2012.pdf",
+      "label": "Agencia de Calidad de la Educación",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://www.agenciaeducacion.cl/evaluar/simce/",
+      "label": "Agencia de Calidad de la Educación",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/chile-round7.json"
+    },
+    "summaryLong": "Chile's Education Quality Measurement System (Simce) began officially in 1988 as an external assessment of schools, after earlier national tests: an eighth-grade test given from 1968 to 1971, the School Performance Evaluation Program (PER) of 1982, run by the Catholic University's DICTUC, and the Education Quality Evaluation System (SECE) of 1985. The 1990 Constitutional Organic Law of Education (LOCE) required the Ministry of Education to run periodic assessments at least at the end of each cycle of basic and secondary education and to publish each school's results in national or regional newspapers, and the ministry took over Simce in 1992. It tested grades 4 and 8 in mathematics and Spanish as a census, with sample tests in science and history, and added grade 10 (II medio) in 1994.\n\nFrom 1995 Simce published school results in the media to inform parents' choice of school. From 1998 it moved to the ministry's Curriculum and Evaluation Unit and adopted item response theory so that scores could be compared across years. After the 2009 General Education Law and the 2011 law creating the National System of Quality Assurance (Law 20,529), the Agencia de Calidad de la Educación became responsible for the tests, for reporting results nationally and by school, and for classifying schools using learning standards and other quality indicators. In 2012 the tests reached about 844,000 students, mostly as a census.",
+    "objectives": [
+     "Assess students' learning of the national curriculum's content and skills in several subjects and grades to help improve the quality and equity of education",
+     "Give the Ministry of Education information to supervise the school system",
+     "Inform parents and guardians for decisions about their children's education",
+     "Give principals and teachers information to adjust school management and teaching"
+    ],
+    "mechanisms": "Students in the tested grades sit standardized tests in reading and mathematics and, in some years, science, history, writing, English and physical education, together with questionnaires on their background. Results are reported for each school to schools, families and the public, and other policies use them, among them the Preferential School Subsidy and support targeted at schools with repeated low results. Since 2012 the Agencia de Calidad de la Educación designs and administers the tests under an evaluation plan approved by the National Education Council.",
+    "evidenceQuality": "low",
+    "impactSummary": "Gómez, Chumacero and Paredes (2012) compared school choice among Santiago households in 1996, before school results were widely known, and 2003, after seven years of publication, also matching 2003 households to 1996 households by location and family characteristics. Parents already favored schools with higher Simce scores in 1996, but the quality of the nearest school became a stronger predictor of choosing it in 2003, and distance mattered less. The design compares two years with no group untouched by publication, so other changes between 1996 and 2003 could explain the difference, and the evidence is rated low. Studies that use Simce scores as an outcome or to assign programs evaluate those programs, not Simce.",
+    "keyOutcomes": [
+     {
+      "metric": "Weight of the nearest school's Simce score in choosing it (probit coefficient)",
+      "effect": "0.004 in 1996; +0.001 in 2003 (full sample) and +0.004 (matched sample)",
+      "source": "Gómez, Chumacero and Paredes 2012"
+     },
+     {
+      "metric": "Weight of distance to the nearest school in choosing it (probit coefficient)",
+      "effect": "-1.133 in 1996; +0.406 in 2003 (full sample) and +0.418 (matched sample), so distance mattered less",
+      "source": "Gómez, Chumacero and Paredes 2012"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "Daniel Gómez, Rómulo A. Chumacero and Ricardo D. Paredes",
+      "year": 2012,
+      "title": "School choice and information",
+      "methodology": "descriptive",
+      "journal": "Estudios de Economía 39(2): 143-157",
+      "doi": "10.4067/S0718-52862012000200003",
+      "url": "https://www.redalyc.org/pdf/221/22125058003.pdf",
+      "keyFinding": "Among households in Santiago, a probit model of choosing the nearest school, estimated on the 1996 and 2003 CASEN household surveys with georeferenced homes and schools, found that parents already favored schools with higher Simce scores in 1996, before results were public, and that the nearest school's score became a stronger determinant of choosing it in 2003 (coefficient 0.004 in 1996, plus 0.004 in the sample of 2003 households matched to 1996 ones), while distance became less important."
+     }
+    ]
+   },
+   "applied": [
+    "Read Gómez, Chumacero and Paredes 2012 in full (Redalyc copy; SciELO served a bot challenge): sections 1 to 5 and Table 2.",
+    "Read the Agencia de Calidad Simce 2012 technical report introduction (history, legal basis, purposes) for the description.",
+    "Kept as descriptive, rated low: a before-and-after comparison of how school choice responds to Simce scores, with no comparison group; the household matching is across survey years, not between treated and untreated groups.",
+    "Searched for other evaluations of Simce or of publishing its results: Román and Perticará 2012 describes student mobility out of low-scoring schools and estimates no effect of Simce; Allende, Gallego and Neilson evaluate a separate information intervention; Mizala and Urquiola study SNED. None added.",
+    "Duplicate check: chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011 (documented) covers the 2011 quality assurance law and school ratings, not Simce; the listed chile-plan-de-evaluaciones-nacionales-e-2016 is a later assessment plan."
+   ],
+   "skipped": []
+  },
+  {
+   "id": "uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-1994",
+   "upgrade": true,
+   "entry": {
+    "id": "uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-1994",
+    "entryType": "documented",
+    "name": "First Basic Education Quality Improvement Project",
+    "nameLocal": "Proyecto de Mejoramiento de la Calidad de la Educación Primaria I",
+    "acronym": "MECAEP I",
+    "country": "uruguay",
+    "instrument": {
+     "type": "program",
+     "reference": "Préstamo BIRF 3729-UY (P008171)"
+    },
+    "yearStart": 1994,
+    "yearEnd": 2001,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+     "early-childhood",
+     "infrastructure",
+     "assessment"
+    ],
+    "affectedPopulations": [
+     "early-childhood",
+     "primary"
+    ],
+    "summaryShort": "Expanded preschool access and financed primary school improvements and stronger education management and assessment.",
+    "evidenceQuality": "low",
+    "sources": [
+     {
+      "url": "https://documents1.worldbank.org/curated/en/251421468309848744/pdf/ICR25950ICR0Ur00Box377354B00PUBLIC0.pdf",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P008171",
+      "label": "World Bank",
+      "accessed": "2026-12-03"
+     },
+     {
+      "url": "https://documents1.worldbank.org/curated/en/708581468309325444/pdf/35012.pdf",
+      "label": "World Bank Independent Evaluation Group",
+      "accessed": "2026-12-03"
+     }
+    ],
+    "lastChecked": {
+     "date": "2026-12-03",
+     "log": "research/siteal/summary-pass/uruguay-round7.json"
+    },
+    "summaryLong": "The First Basic Education Quality Improvement Project (MECAEP I), financed by World Bank loan 3729-UR, ran from 1994 to 2001 with a total cost of about US$45 million, of which the Bank committed US$31.5 million. It was the first large-scale effort to support primary education within Uruguay's social policies and concentrated resources on lower-performing schools. It expanded preschool education in areas with unsatisfied basic needs, distributed textbooks, trained teachers, funded school improvement projects, developed a sample-based standardized achievement test and set up a management information system.\n\nThe project built 87 preschool and 50 primary classrooms, distributed 4.2 million textbooks, 68 percent above its target, trained 17,000 teachers by 2000 and funded 931 school improvement projects (Proyectos de Mejoramiento Educativo, PME). Its targets included raising net preschool enrollment of 4- and 5-year-olds from 51 to 55 percent and cutting first-grade repetition from 17.8 to 11.9 percent. A second project, MECAEP II, continued the reform from 1998 and added full-time schools.",
+    "objectives": [
+     "Improve the quality, equity and efficiency of primary education",
+     "Expand preschool coverage in areas with unsatisfied basic needs",
+     "Improve the quality of preschool education to raise school readiness and reduce repetition in the first two grades",
+     "Raise the sector's productivity and strengthen its management"
+    ],
+    "mechanisms": "The project attached preschool classrooms to existing schools, supplied materials and trained preschool teachers. Primary students received free textbooks, made to the project's specifications, which they returned at the end of the year. Teachers were trained, at first mostly in lectures in large auditoriums. Schools received funds for improvement projects designed and carried out by their teachers, such as school newspapers, plant nurseries and web pages. The project also financed a sample-based national learning assessment and a management information system.",
+    "impactSummary": "The only effect estimate covers one component, the school improvement projects. An ANEP impact study of 266 matched schools, reproduced in the World Bank's 2006 performance assessment, found that in 1996 math scores were 0.2 to 0.7 points higher in schools with a project than in schools without one within each of four socioeconomic groups, while language scores were higher in two groups and lower in two (World Bank IEG 2006). The comparison is a cross-section of schools whose teachers chose to propose projects, with no significance tests reported, so the evidence is rated low. The preschool expansion the project financed is evaluated in the catalog's entry on the 1998 Initial Education Law.",
+    "keyOutcomes": [
+     {
+      "metric": "Math score, schools with and without a school improvement project (1996)",
+      "effect": "+0.2 to +0.7 points within each of four socioeconomic groups",
+      "source": "World Bank IEG 2006"
+     },
+     {
+      "metric": "Language score, schools with and without a school improvement project (1996)",
+      "effect": "-0.4 to +0.6 points: higher in two socioeconomic groups, lower in two",
+      "source": "World Bank IEG 2006"
+     }
+    ],
+    "evaluations": [
+     {
+      "authors": "World Bank Independent Evaluation Group",
+      "year": 2006,
+      "title": "Project Performance Assessment Report: Uruguay, Vocational Training and Technological Development Project and First and Second Basic Education Quality Improvement Projects",
+      "methodology": "descriptive",
+      "journal": "World Bank Project Performance Assessment Report 35012 (Annex Table B-3, from ANEP's school improvement project impact study)",
+      "url": "https://documents1.worldbank.org/curated/en/708581468309325444/pdf/35012.pdf",
+      "keyFinding": "Reproducing ANEP's impact study of 266 matched Uruguayan primary schools, the assessment reports that in 1996 schools with a school improvement project (PME) scored 0.2 to 0.7 points higher in math than schools without one within each of four socioeconomic groups, while language differences ranged from -0.4 to +0.6; it describes the relationship with achievement as positive though limited."
+     }
+    ]
+   },
+   "applied": [
+    "Read IEG PPAR 35012: summary, sections 3.1 to 3.8 (MECAEP I design, construction, textbooks, school improvement projects, training), the key project data for loan 3729-UR, and Annex Table B-3.",
+    "Kept the PPAR as the study: it reproduces the numbers of ANEP's 1998 PME impact study (266 matched schools), which is not online; the matching method and significance tests are not reported, so methodology is descriptive and the rating low.",
+    "Related evidence check: the preschool expansion MECAEP I financed is documented in uruguay-ley-de-educacion-inicial-1998 (Berlinski, Galiani and Manacorda 2008); the PME component the study evaluates is not documented, so the loan entry is upgraded on the PME study. The lead may also link the two entries.",
+    "Added PPAR 35012 as a source for the project description."
+   ],
+   "skipped": [
+    {
+     "field": "evaluations",
+     "why": "The PPAR's teacher and student perception percentages for school improvement projects (ANEP 1999b, qualitative) and its 1996 to 2002 national score trends are not effect estimates."
+    }
+   ]
+  }
+ ],
+ "declined": [
+  {
+   "id": "argentina-ley-1420-de-educacion-comun-1884",
+   "why": "Del Barro 2026 reconstructs enrollment and attendance in the city of Buenos Aires from 1880 to 1916 from school council reports and concludes that growth in the child population kept the number of children out of school from falling; it estimates no effect of the law. Category: no effect estimate."
+  },
+  {
+   "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1995",
+   "why": "IEG PPAR 38467 reports polymodal enrollment growth of 30 percent in PRODYMES II schools against 23.2 percent in a control group, but states that the increase cannot be attributed to the project with the existing data (para. 2.13) and that the post-hoc comparison could not separate project effects from student movement (para. 3.8). Category: no effect estimate."
+  },
+  {
+   "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1998",
+   "why": "The same IEG PPAR 38467 compares 50 PRODYMES III schools with 50 post-hoc comparison schools (grade 9 enrollment up 10.9 against 8 percent) and says the comparison could not clarify whether increases were due to the project, to better students moving into better-equipped schools or to migration (paras. 2.13 and 3.8). Category: no effect estimate."
+  },
+  {
+   "id": "brazil-servico-nacional-de-aprendizagem-rural-1991",
+   "why": "SENAR's 2024 impact survey reports the shares of e-Tec graduates, invited by email and WhatsApp, who say the course improved their finances or work (for example 79.6 percent more financial autonomy), with no comparison group: perceptions in a self-selected sample. Category: no effect estimate."
+  },
+  {
+   "id": "chile-decreto-con-fuerza-de-ley-1-3063-1980",
+   "why": "Parry 1997 (abstract read; full text paywalled) and the Winkler and Rounds 1993 World Bank working paper it builds on (full text read) describe spending, staffing and public-private test score differences after the 1981 reform and call the effect on cost-effectiveness ambiguous; neither separates the transfer of schools to municipalities from the voucher reform of the same years. Category: no effect estimate."
+  },
+  {
+   "id": "chile-proyecto-de-mejoramiento-de-la-educacion-basica-1991",
+   "why": "The only proposed study, Cox 2003 (a book chapter comparing 1996 to 1999 Simce trends in MECE-Rural and other rural schools), could not be opened (ResearchGate 403, no other copy found); the 2001 World Bank audit of the loan says the program's own rural evaluation used only univariate tables. Category: could not open the study."
+  },
+  {
+   "id": "paraguay-ley-n-258-1993-1993",
+   "why": "Palacios de Asta 2020 presents national enrollment, repetition and dropout series from 1994 to 2019 (repetition in the first two cycles fell from 8.1 percent in 1994) with no comparison, and cannot link them to a law that declared 1994 the Year of Education Reform. Category: no effect estimate."
+  },
+  {
+   "id": "paraguay-primer-proyecto-de-educacion-1972",
+   "why": "The 1983 World Bank audit (para. 20) reports that 88 and 87 percent of students in the new project schools completed their courses in 1982 against a 1981 national average of 56 percent, an output comparison of new schools with a different population, and says the system's external productivity cannot yet be assessed. Category: no effect estimate."
+  },
+  {
+   "id": "uruguay-centros-regionales-de-profesores-1997",
+   "why": "Rodríguez Zidán and Grilli Silva 2015, a two-page conference abstract, compares the 1996 and 2007 teacher censuses and finds the share of credentialed secondary teachers rose about 40 points in Salto and Maldonado, where centers sit, and least in Montevideo; that rise counts the centers' own graduates (an output) and has no adjustment for baselines or trends. Category: no effect estimate."
+  },
+  {
+   "id": "uruguay-programa-de-alimentacion-escolar-1920",
+   "why": "The 2019 ANEP evaluation monitors canteens and children's nutrition; its comparison of deficit and excess weight by whether the school has a canteen or is full-time is an unadjusted cross-tabulation (no significant differences) with canteens targeted by need and enrollment by parents' request, and it estimates no effect of the program; the 1997 evaluation, as summarized there, describes coverage, management and the lunch's share of daily intake. Category: no effect estimate."
+  }
+ ]
+}
