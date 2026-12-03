@@ -65,3 +65,18 @@ export function buildYearChart(
     ticks: Array.from({ length: AXIS_DIVISIONS + 1 }, (_, index) => (AXIS_DIVISIONS - index) * step),
   };
 }
+
+/** How much of a period a start-year range covers. */
+export type PeriodCoverage = 'all' | 'part' | 'none';
+
+// A bar is selected only when the range covers all of its years. A range that
+// starts or ends inside a period covers part of it, and the catalog lists only
+// that part of the bar's policies.
+export function periodCoverage(
+  period: Pick<YearPeriod, 'start' | 'end'>,
+  [from, to]: YearRange
+): PeriodCoverage {
+  if (period.start >= from && period.end <= to) return 'all';
+  if (period.start <= to && period.end >= from) return 'part';
+  return 'none';
+}

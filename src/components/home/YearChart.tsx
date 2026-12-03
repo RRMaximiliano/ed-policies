@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { KeyboardEvent, PointerEvent } from 'react';
 import { useT } from '@/i18n/context';
 import { formatCount } from '@/lib/format';
-import { buildYearChart, type YearRange } from '@/lib/yearChart';
+import { buildYearChart, periodCoverage, type YearRange } from '@/lib/yearChart';
 import type { PolicyIndexEntry } from '@/types/policy';
 
 const selectLine =
@@ -14,25 +14,32 @@ const selectLine =
 // five-year bars, the part with evaluation studies in the accent. Selecting a
 // bar, or dragging across bars, sets the start-year filter, so the catalog
 // below lists exactly the policies the selected bars count. The bars count
-// the catalog's other filters and search, not its years.
+// the catalog's other filters and search, not its years. A range typed in
+// the selects, or read from a link, can start or end inside a bar: that bar
+// is partly selected, and draws solid only the part the catalog lists. Every
+// count the chart gives about the selection comes from the catalog's list.
 export function YearChart({
   policies,
+  listed,
   bounds,
   range,
   onChange,
 }: {
   /** The policies every filter but the year range keeps. */
   policies: PolicyIndexEntry[];
-  /** The widest range: the oldest start year to this year. */
+  /** The catalog's list: the policies every filter keeps, the year range too. */
+  listed: PolicyIndexEntry[];
+  /** The widest range: the catalog's earliest to latest year. */
   bounds: YearRange;
+  /** The year range, already within the bounds (src/lib/urlFilters.ts). */
   range: YearRange;
   onChange: (range: YearRange) => void;
 }) {
   const t = useT();
   const [firstYear, lastYear] = bounds;
-  const start = Math.min(lastYear, Math.max(firstYear, range[0]));
-  const end = Math.min(lastYear, Math.max(start, range[1]));
+  const [start, end] = range;
   const { periods, max, ticks } = useMemo(() => buildYearChart(policies, bounds), [policies, bounds]);
+  const listedPeriods = useMemo(() => buildYearChart(listed, bounds).periods, [listed, bounds]);
   const years = useMemo(
     () => Array.from({ length: lastYear - firstYear + 1 }, (_, index) => firstYear + index),
     [firstYear, lastYear]
@@ -50,14 +57,21 @@ export function YearChart({
 
   useEffect(() => () => dragEvents.current?.abort(), []);
 
+  function coverageOf(index: number) {
+    return hasRange ? periodCoverage(periods[index], range) : 'none';
+  }
+
   function describePeriod(index: number) {
     const { start, end, total, evaluated } = periods[index];
-    return t.years.periodCounts(
+    const counts = t.years.periodCounts(
       t.years.range(start, end),
       formatCount(total, t),
       formatCount(evaluated, t),
       t.common.policies(total)
     );
+    return coverageOf(index) === 'part'
+      ? t.years.partlyListed(counts, formatCount(listedPeriods[index].total, t))
+      : counts;
   }
 
   function selectPeriods(anchor: number, edge: number) {
@@ -185,26 +199,38 @@ export function YearChart({
                   />
                 ))}
                 {periods.map((period, index) => {
-                  const selected = brush
+                  // While dragging, the bars under the brush; otherwise the
+                  // bars the range covers. A partly covered bar is faded with
+                  // its listed part solid on top.
+                  const coverage = brush
                     ? index >= Math.min(brush.anchor, brush.edge) &&
                       index <= Math.max(brush.anchor, brush.edge)
-                    : !hasRange || (period.start <= end && period.end >= start);
-                  return (
-                    <g key={period.start} opacity={selected || inspected === index ? 1 : 0.3}>
+                      ? 'all'
+                      : 'none'
+                    : hasRange
+                      ? coverageOf(index)
+                      : 'all';
+                  const isInspected = inspected === index;
+                  const fill = isInspected ? 'fill-foreground' : 'fill-muted-foreground';
+                  const bar = (total: number, evaluated: number) => (
+                    <>
+                      <rect x={index + 0.19} y={max - total} width={0.62} height={total} className={fill} />
                       <rect
                         x={index + 0.19}
-                        y={max - period.total}
+                        y={max - evaluated}
                         width={0.62}
-                        height={period.total}
-                        className={inspected === index ? 'fill-foreground' : 'fill-muted-foreground'}
-                      />
-                      <rect
-                        x={index + 0.19}
-                        y={max - period.evaluated}
-                        width={0.62}
-                        height={period.evaluated}
+                        height={evaluated}
                         className="fill-accent"
                       />
+                    </>
+                  );
+                  return (
+                    <g key={period.start}>
+                      <g opacity={coverage === 'all' ? 1 : isInspected ? 0.6 : 0.3}>
+                        {bar(period.total, period.evaluated)}
+                      </g>
+                      {coverage === 'part' &&
+                        bar(listedPeriods[index].total, listedPeriods[index].evaluated)}
                     </g>
                   );
                 })}
@@ -228,7 +254,9 @@ export function YearChart({
                     type="button"
                     tabIndex={index === tabStop ? 0 : -1}
                     aria-label={describePeriod(index)}
-                    aria-pressed={hasRange && period.start <= end && period.end >= start}
+                    aria-pressed={
+                      { all: true, part: 'mixed' as const, none: false }[coverageOf(index)]
+                    }
                     className="min-w-0 flex-1 cursor-crosshair [--focus-offset:-2px]"
                     onFocus={() => {
                       setTabStop(index);
@@ -284,7 +312,9 @@ export function YearChart({
               {t.years.keys}
             </p>
             <p role="status" className="text-foreground">
-              {hasRange ? t.years.selected(start, end) : null}
+              {hasRange
+                ? t.years.selected(start, end, listed.length, formatCount(listed.length, t))
+                : null}
             </p>
             {hasRange && (
               <button

@@ -251,6 +251,7 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
 
         <YearChart
           policies={policiesAnyYear}
+          listed={policies}
           bounds={DEFAULT_FILTERS.yearRange}
           range={filters.yearRange}
           onChange={filters.setYearRange}

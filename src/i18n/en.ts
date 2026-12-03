@@ -170,10 +170,13 @@ export const en = {
     range: (start: number, end: number) => (start === end ? String(start) : `${start} to ${end}`),
     periodCounts: (period: string, total: string, evaluated: string, policyLabel: string) =>
       `${period}: ${total} ${policyLabel}, ${evaluated} with evaluation studies`,
-    selected: (start: number, end: number) =>
+    /** A bar the year range covers only in part: how many of its policies the catalog lists. */
+    partlyListed: (counts: string, listed: string) => `${counts}, ${listed} listed`,
+    /** The catalog's count for the year range, the same number its list shows. */
+    selected: (start: number, end: number, n: number, count: string) =>
       start === end
-        ? `Listing policies that started in ${start}.`
-        : `Listing policies that started from ${start} to ${end}.`,
+        ? `Listing ${count} ${plural(n, 'policy', 'policies')} that started in ${start}.`
+        : `Listing ${count} ${plural(n, 'policy', 'policies')} that started from ${start} to ${end}.`,
     clear: 'Show all years',
     from: 'From',
     to: 'To',

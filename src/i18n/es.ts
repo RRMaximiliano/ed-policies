@@ -257,10 +257,11 @@ export const es: Dictionary = {
     range: (start, end) => (start === end ? String(start) : `${start} a ${end}`),
     periodCounts: (period, total, evaluated, policyLabel) =>
       `${period}: ${total} ${policyLabel}, ${evaluated} con estudios de evaluación`,
-    selected: (start, end) =>
-      start === end
-        ? `Se muestran las políticas que comenzaron en ${start}.`
-        : `Se muestran las políticas que comenzaron entre ${start} y ${end}.`,
+    partlyListed: (counts, listed) => `${counts}, ${listed} en la lista`,
+    selected: (start, end, n, count) => {
+      const shown = n === 1 ? `Se muestra ${count} política que comenzó` : `Se muestran ${count} políticas que comenzaron`;
+      return start === end ? `${shown} en ${start}.` : `${shown} entre ${start} y ${end}.`;
+    },
     clear: 'Ver todos los años',
     from: 'Desde',
     to: 'Hasta',

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { filterPolicies, startedIn } from '../../src/lib/filterPolicies.ts';
-import { buildYearChart } from '../../src/lib/yearChart.ts';
+import { buildYearChart, periodCoverage } from '../../src/lib/yearChart.ts';
 
 const ALL_YEARS = [1876, 2026];
 
@@ -118,4 +118,30 @@ test('the axis fits small and large counts', () => {
   );
   assert.equal(many.max, 280);
   assert.ok(many.max >= 253);
+});
+
+test('a bar is covered when the range holds all its years, partly when it holds some', () => {
+  const period = { start: 2020, end: 2024 };
+  assert.equal(periodCoverage(period, [2020, 2024]), 'all');
+  assert.equal(periodCoverage(period, [2010, 2026]), 'all');
+  assert.equal(periodCoverage(period, [2022, 2022]), 'part');
+  assert.equal(periodCoverage(period, [2015, 2020]), 'part');
+  assert.equal(periodCoverage(period, [2024, 2026]), 'part');
+  assert.equal(periodCoverage(period, [2025, 2026]), 'none');
+  assert.equal(periodCoverage(period, [1990, 2019]), 'none');
+});
+
+test('the listed part of a partly covered bar is what the catalog lists from it', () => {
+  const bounds = [2000, 2026];
+  const policies = [2020, 2021, 2022, 2022, 2023, 2024].map((year, index) =>
+    entry(`p${index}`, { yearStart: year, studyCount: year === 2022 ? 1 : null })
+  );
+  const range = [2022, 2022];
+  const listed = filterPolicies(policies, filters({ yearRange: range }));
+  const all = buildYearChart(policies, bounds).periods.find((p) => p.start === 2020);
+  const part = buildYearChart(listed, bounds).periods.find((p) => p.start === 2020);
+  assert.equal(periodCoverage(all, range), 'part');
+  assert.deepEqual([all.total, all.evaluated], [6, 2]);
+  assert.deepEqual([part.total, part.evaluated], [listed.length, 2]);
+  assert.equal(listed.length, 2);
 });
