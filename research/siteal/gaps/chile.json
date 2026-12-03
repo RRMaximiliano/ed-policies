@@ -6,19 +6,20 @@
     "nameLocal": "Universidad de Chile",
     "country": "chile",
     "instrument": {
-      "type": "program",
-      "reference": "Ley de 19 de noviembre de 1842; DFL 3 de 2006"
+      "type": "law",
+      "reference": "Ley de 19 de noviembre de 1842"
     },
     "yearStart": 1842,
-    "isActive": true,
-    "implementationStatus": "national",
+    "yearEnd": 1879,
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "governance"
     ],
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Provides public higher education through the national university established in 1842, which originally also oversaw public instruction.",
+    "summaryShort": "Established the University of Chile as a body of faculties and gave it superintendence over public teaching across the country.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
@@ -27,14 +28,14 @@
         "accessed": "2026-12-03"
       },
       {
-        "url": "https://uchile.cl/presentacion/senado-universitario/proceso-de-modificaciones-al-estatuto-vigente/estatuto/historia-del-estatuto-vigente",
-        "label": "Universidad de Chile",
+        "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+        "label": "Biblioteca Nacional de Chile (Memoria Chilena)",
         "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://www.memoriachilena.gob.cl/602/w3-article-92775.html",
-    "_statusUrl": "https://uchile.cl/presentacion/senado-universitario/proceso-de-modificaciones-al-estatuto-vigente/estatuto/historia-del-estatuto-vigente",
-    "_note": "The record follows the institution, whose original 1842 statute has been replaced. The university’s institutional history distinguishes its establishment in 1842 from its inauguration in 1843."
+    "_statusUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+    "_note": "Round 6 second read: the row records the 1842 founding law, not the present university. The university's official history (Mellafe et al., Ediciones de la Universidad de Chile, 1992) closes the period at 1879 and says the 1879 law replaced the old University Council with the Council of Public Instruction; uchile.cl describes the 1842 law as giving the university superintendence of teaching nationwide."
   },
   {
     "id": "chile-ley-general-de-instruccion-primaria-1860",
@@ -76,6 +77,45 @@
     "_note": "The National Education Museum documents the transition from the 1860 primary law to Ley 3654 of 1920. The legal end date is the publication of the successor framework."
   },
   {
+    "id": "chile-ley-de-instruccion-secundaria-y-superior-1879",
+    "entryType": "listed",
+    "name": "Secondary and Higher Education Law",
+    "nameLocal": "Ley de Instrucción Secundaria y Superior",
+    "country": "chile",
+    "instrument": {
+      "type": "law",
+      "reference": "Ley de 9 de enero de 1879"
+    },
+    "yearStart": 1879,
+    "yearEnd": 1931,
+    "isActive": false,
+    "implementationStatus": "ended",
+    "policyTypes": [
+      "governance"
+    ],
+    "affectedPopulations": [
+      "secondary",
+      "tertiary"
+    ],
+    "summaryShort": "Established a public instruction council to direct public secondary and higher education and supervise institutions at those levels.",
+    "evidenceQuality": "not-reviewed",
+    "sources": [
+      {
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-94708.html",
+        "label": "Biblioteca Nacional de Chile (Memoria Chilena)",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+        "label": "Biblioteca Nacional de Chile (Memoria Chilena)",
+        "accessed": "2026-12-03"
+      }
+    ],
+    "_yearUrl": "https://www.memoriachilena.gob.cl/602/w3-article-94708.html",
+    "_statusUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf",
+    "_note": "Recovered in the round 6 second read. The University of Chile's official history (1992) treats the 1879 organic law as in force over 1879-1931; DFL 280 of 1931, the new university statute, repealed contrary provisions. The 1927 reform and the 1931 statute redistributed the council's functions."
+  },
+  {
     "id": "chile-ley-3654-1920",
     "entryType": "listed",
     "name": "Compulsory Primary Education Law of 1920",
@@ -83,12 +123,11 @@
     "country": "chile",
     "instrument": {
       "type": "law",
-      "reference": "Ley 3654"
+      "reference": "Ley 3654; texto definitivo fijado por el Decreto 5291 de 1929"
     },
     "yearStart": 1920,
-    "yearEnd": 1930,
-    "isActive": false,
-    "implementationStatus": "ended",
+    "isActive": true,
+    "implementationStatus": "national",
     "policyTypes": [
       "access",
       "governance"
@@ -96,7 +135,7 @@
     "affectedPopulations": [
       "primary"
     ],
-    "summaryShort": "Required at least four years of primary schooling and made primary education provided by the state and municipalities free.",
+    "summaryShort": "Makes primary education compulsory for children aged 7 to 15 and free when given by the state or municipalities, under the consolidated text fixed by Decreto 5291 of 1929.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
@@ -105,14 +144,14 @@
         "accessed": "2026-12-03"
       },
       {
-        "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=19446.1930-05-19.0.0%23&nombrearchivo=Decreto-5291_19-MAY-1930&radioExportar=Normas",
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446",
         "label": "Biblioteca del Congreso Nacional (Ley Chile)",
         "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=24146",
-    "_statusUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=19446.1930-05-19.0.0%23&nombrearchivo=Decreto-5291_19-MAY-1930&radioExportar=Normas",
-    "_note": "Decreto 5291 was promulgated in November 1929 and published in May 1930 as the consolidated compulsory-primary framework. The yearEnd records that publication."
+    "_statusUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446",
+    "_note": "Round 6 second read: Decreto 5291 (promulgated November 1929, published May 1930) fixed the definitive text of the law; it did not repeal it. Ley Chile lists both Ley 3654 and Decreto 5291 as not repealed and shows a latest version of Decreto 5291 with amendments through DL 2327 of 1978, so under the compiled-decree rule the row stays active. Flag for the lead: no 2024-2026 document applying it was sought."
   },
   {
     "id": "chile-reforma-educacional-1927",
@@ -168,7 +207,7 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Reorganized the University of Chile as a public institution with its own legal personality and defined its governing bodies.",
+    "summaryShort": "Reorganized the University of Chile as an autonomous public-law corporation and set its faculties, rector and university council.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
@@ -184,7 +223,7 @@
     ],
     "_yearUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1040383",
     "_statusUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3380",
-    "_note": "DFL 1 of 1971 issued a new organic statute for the University of Chile, replacing the prior university statute."
+    "_note": "DFL 1 of 1971 issued a new organic statute for the University of Chile, replacing the prior university statute. Its article 81 repealed DFL 280 except Title IV, which stayed in force."
   },
   {
     "id": "chile-universidad-tecnica-del-estado-1947",
@@ -245,18 +284,23 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Coordinates work among member universities and advises the education ministry on higher education.",
+    "summaryShort": "Coordinates the activities of member universities to improve the performance and quality of higher education and prepares yearly plans to coordinate their research.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://consejoderectores.cl/el-consejo/quienes-somos/",
         "label": "Consejo de Rectoras y Rectores de las Universidades Chilenas",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512",
+        "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+        "accessed": "2026-12-03"
       }
     ],
     "_yearUrl": "https://consejoderectores.cl/el-consejo/quienes-somos/",
-    "_statusUrl": "https://consejoderectores.cl/el-consejo/quienes-somos/",
-    "_note": "Records the council as an institution. Ley 11.575 established it in 1954, Ley 15.561 gave it legal personality, and Ley 21.091 updated the framework."
+    "_statusUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3512",
+    "_note": "Records the council as an institution. Ley 11.575 established it in 1954, Ley 15.561 gave it legal personality, and Ley 21.091 updated the framework. Round 6 second read: status rests on the in-force consolidated statute (DFL 2 of 1985), which still cites article 36 letter c of Ley 11.575 as the council's basis; the official text of Ley 11.575 itself was not found online, so the year stays on the council's own page."
   },
   {
     "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967",
@@ -267,34 +311,35 @@
     "country": "chile",
     "instrument": {
       "type": "program",
-      "reference": "Ley 16.617, artículo 50; Ley 20.903"
+      "reference": "Ley 16.617, artículo 50"
     },
     "yearStart": 1967,
-    "isActive": true,
-    "implementationStatus": "national",
+    "yearEnd": 1990,
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "teacher-reform"
     ],
     "affectedPopulations": [
       "teachers"
     ],
-    "summaryShort": "Provides professional development for teachers and supports pedagogical research and experimentation.",
+    "summaryShort": "Created a teacher development and education research centre in the education ministry that took over existing training units and ran required upgrading courses and pedagogical research.",
     "evidenceQuality": "not-reviewed",
     "sources": [
       {
-        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580",
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31",
         "label": "Biblioteca del Congreso Nacional (Ley Chile)",
         "accessed": "2026-12-03"
       },
       {
-        "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/5145%20-%20Formaci%C3%B3n%20para%20el%20Desarrollo%20de%20los%20Profesionales%20de%20la%20Educaci%C3%B3n.html",
-        "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
-        "accessed": "2026-12-01"
+        "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580",
+        "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+        "accessed": "2026-12-03"
       }
     ],
-    "_yearUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580",
-    "_statusUrl": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/5145%20-%20Formaci%C3%B3n%20para%20el%20Desarrollo%20de%20los%20Profesionales%20de%20la%20Educaci%C3%B3n.html",
-    "_note": "Records the centre and its ongoing functions under later teacher-development legislation."
+    "_yearUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580&idVersion=1967-01-31",
+    "_statusUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=28580",
+    "_note": "Round 6 second read: the row records the founding article. Ley Chile shows article 50 of Ley 16.617 repealed by article 20 of Ley 18.956 (D.O. 8 March 1990), the education ministry's organic law, under which the present CPEIP operates."
   },
   {
     "id": "chile-decreto-con-fuerza-de-ley-que-fija-normas-sobre-1981",
