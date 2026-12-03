@@ -867,7 +867,7 @@ const G = [
     active: true,
     types: ["access", "financing"],
     pops: ["primary", "secondary"],
-    summary: "Prohibits public schools from charging families under the label of voluntary contributions and directs school officials to enforce the ban.",
+    summary: "Prohibits public schools nationwide from charging parents so-called voluntary contributions and has the Education Ministry sanction school directors who break the ban.",
     yearUrl: "https://www.leybook.com/doc/1918",
     yearExpect: ["ACUERDO MINISTERIAL N°. 018-2007", "11 de enero de 2007", "aportes voluntarios"],
     statusUrl: "https://canal6.com.ni/19-anos-de-educacon-gratuita-un-derecho-y-no-un-negocio/",
