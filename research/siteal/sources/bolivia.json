@@ -84,6 +84,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://infocaloruro.edu.bo/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": false,
+      "INFOCAL": false
+    },
+    "error": "curl: (6) Could not resolve host: infocaloruro.edu.bo"
+  },
   "https://lapaz.bo/wp-content/uploads/2026/01/Programa-de-Atencion-Integral-a-Estudiantes-con-Talento-Extraordinario-en-el-SEP.pdf": {
     "status": 0,
     "contentType": null,
@@ -100,6 +110,16 @@
     "checks": {
       "Se establece el cierre del Observatorio de la Calidad Educativa": true,
       "creada por el Artículo 83 de la Ley Nº 070": true
+    }
+  },
+  "https://planipolis.iiep.unesco.org/sites/default/files/ressources/bolivia_estrategia_de_la_educacion_2004-2015.pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2004": false,
+      "Estrategia de la Educación Boliviana": false,
+      "2004 - 2015": false
     }
   },
   "https://profocomcierre.minedu.gob.bo/cierre/": {
@@ -130,6 +150,18 @@
     "checks": {
       "3ra Olimpiada de Ajedrez del Sistema Educativo Plurinacional": true,
       "Gestión 2025": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P083965&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P083965": true,
+      "BO-Secondary Education Transformation": true,
+      "2007-10-09": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"3/31/2013": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?id=P006126&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
@@ -294,6 +326,18 @@
       "Plan Nacional de Alfabetización para la Vida y la Producción": false
     }
   },
+  "https://usfx.bo/2026/03/26/402-anos-de-servicio-a-la-educacion-superior-de-bolivia-resena-historica-de-la-universidad-de-san-francisco-xavier/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "27 de marzo de 1624": true,
+      "patente de fundación": true,
+      "Real y Pontificia Universidad de San Francisco Xavier": true,
+      "402 años de servicio a la educación superior de Bolivia": true,
+      "Calendario Académico 2026": true
+    }
+  },
   "https://usfx.bo/Documentos/Libro_400_anos_tomo_3.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -302,6 +346,21 @@
       "1831": true,
       "categoría de Universidad Mayor": true,
       "por ley del 13 de agosto la promovió": true
+    }
+  },
+  "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto de 25 de agosto de 1845": true,
+      "tres Consejos Universitarios": true,
+      "Estatuto de 1874": true,
+      "Con el Estatuto desaparecieron los Consejos Universitarios": true,
+      "Estatuto General de Enseñanza de 1874": true,
+      "Consejos de Instrucción": true,
+      "ley de 1884 desapareció la figura de los inspectores": true,
+      "Consejos Universitarios, nuevamente restituidos": true
     }
   },
   "https://www.defensoria.gob.bo/uploads/files/informe-de-investigacion-defensorial-aprender-con-miedovulneracion-de-derechos-de-internos-y-medicos-residentes-en-el-sistema-nacional-de-salud-en-bolivia%E2%80%9D.pdf": {
@@ -694,6 +753,15 @@
       "Controlar la asistencia del director, maestros y personal administrativo": true
     }
   },
+  "https://www.infocalcbba.edu.bo/inscripciones/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "INFOCAL": true,
+      "Inscripciones Gestión 2026": true
+    }
+  },
   "https://www.lexivox.org/norms/BO-DL-19300725.html": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -719,6 +787,29 @@
     "checks": {
       "4 de marzo de 1952": true,
       "Estatuto de Educación Nacional": true
+    }
+  },
+  "https://www.lexivox.org/norms/BO-DS-22105.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "22105": true,
+      "29 de diciembre de 1988": true,
+      "INFOCAL": true
+    }
+  },
+  "https://www.lexivox.org/norms/BO-DS-24240.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1996": true,
+      "22105": true,
+      "24240": true,
+      "Se abroga": true,
+      "14 de febrero de 1996": true,
+      "FUNDACION NACIONAL PARA LA CAPACITACIÓN LABORAL": true
     }
   },
   "https://www.lexivox.org/norms/BO-DS-N4995.html": {
