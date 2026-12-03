@@ -80,6 +80,7 @@ function label(url) {
   if (h === "secretariageneral.up.ac.pa") return "Universidad de Panamá";
   if (h === "docs.panama.justia.com") return "Gaceta Oficial (copia en Justia)";
   if (h === "search.worldbank.org") return "World Bank Projects and Operations";
+  if (h === "documents.worldbank.org") return "World Bank Documents and Reports";
   if (h === 'infojuridica.procuraduria-admon.gob.pa' && /[?&]numsec=(293|310|5217|7676|7768|14060)$/.test(url)) return 'Infojurídica (Procuraduría de la Administración)';
   if (h === 'centroinvestigacionhumanidades.up.ac.pa') return 'Cátedra (Universidad de Panamá)';
   if (h === 'uphacialaluz.com') return 'Universidad de Panamá (Hacia la Luz)';
@@ -351,16 +352,16 @@ const G = [
     nameLocal: "Proyecto de Mejoramiento de la Calidad de la Educación Básica",
     instrument: {"type":"program","reference":"World Bank P106686"},
     yearStart: 2008,
-    yearEnd: 2014,
+    yearEnd: 2009,
     active: false,
     types: ["access","governance"],
     pops: ["early-childhood","primary","secondary"],
-    summary: "Financed improvements to teaching, curriculum and assessment and supported enrollment and retention in early childhood and basic education.",
+    summary: "Proposed to finance teaching quality, early childhood and basic education enrollment and ministry capacity, but the government canceled the loan in 2009 and no funds were disbursed.",
     yearUrl: "https://search.worldbank.org/api/v2/projects?format=json&id=P106686&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber",
     yearExpect: ["P106686","2008-08-05"],
-    statusUrl: "https://search.worldbank.org/api/v2/projects?format=json&id=P106686&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber",
-    statusExpect: ["P106686","\"status\":\"Closed\"","12/31/2014 12:00:00 AM"],
-    note: "The World Bank project record gives the board approval date and identifies the project as closed with the recorded closing date.",
+    statusUrl: "http://documents.worldbank.org/curated/en/718371474854706558/pdf/000020051-20140624161145.pdf",
+    statusExpect: ["P106686","it was never implemented","canceled it on December 2009","no funds were ever disbursed"],
+    note: "The World Bank project record gives the board approval date. The IEG review of the completion report says the loan became effective in December 2008 but was never implemented: the government canceled it in December 2009 with no funds disbursed. The API closing date (2014) is the original planned date. Round 7 second read.",
   },
   {
     name: "Creation of the National Education Reform Commission",
@@ -415,16 +416,16 @@ const G = [
     nameLocal: "Ley 26 de 1994",
     instrument: {"type":"law","reference":"Ley 26 de 30/08/1994"},
     yearStart: 1994,
-    yearEnd: 2006,
-    active: false,
+    active: true,
     types: ["governance","higher-ed-access"],
     pops: ["tertiary"],
-    summary: "Created the Autonomous University of Chiriquí.",
+    summary: "Creates the Autonomous University of Chiriquí, based in David, as reorganized by Law 4 of 2006.",
     yearUrl: "https://www.unachi.ac.pa/nosotros/base-legal",
     yearExpect: ["Ley 26","30 de agosto de 1994","crea la Universidad Autónoma de Chiriquí"],
-    statusUrl: "https://www.unachi.ac.pa/assets/descargas/vadm/Manual_Prima_Antiguedad_2020.pdf",
-    statusExpect: ["Ley 4 del 16 de enero de 2006","reorganiza la Universidad Autónoma de Chiriquí creada por la Ley 26"],
-    note: "The university names Law 4 as the successor reorganization of its founding framework.",
+    statusUrl: "https://www.unachi.ac.pa/nosotros/base-legal",
+    statusExpect: ["Ley 26 del 30 de agosto de 1994","Ley 4 del 16 de enero de 2006","Que reorganiza la Universidad Autónoma de Chiriquí"],
+    urls: ["https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/2000/2006/LEY/Administrador%20Legispan_25466_2006_1_18_ASAMBLEA%20NACIONAL_4.pdf","https://www.unachi.ac.pa/assets/descargas/vadm/Manual_Prima_Antiguedad_2020.pdf"],
+    note: "Article 93 of Law 4 of 2006 amends and adds articles to Law 26 of 1994 and repeals only contrary provisions, so Law 26 stays in force as amended (Law 4 was itself amended by Law 6 of 2016 and Law 292 of 2022). The university's current legal-basis page lists Law 26 and Law 4. Round 7 second read: was ended in 2006.",
   },
   {
     name: "Repeal of the 1970s Education Reform",
