@@ -448,6 +448,16 @@
     },
     "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
   },
+  "https://mineducacion.gov.co/portal/Ministerio/Informacion-Institucional/85252%3AFunciones-y-deberes": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Actualizado: 13 de agosto de 2026": false,
+      "Formular la política nacional de educación": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
+  },
   "https://mineducacion.gov.co/portal/micrositios-superior/Publicaciones-Educacion-Superior/": {
     "status": 0,
     "contentType": null,
@@ -481,6 +491,15 @@
     "checks": {
       "Última actualización: 14 de diciembre de 2023": true,
       "iniciativa que formará a 896.000 estudiantes y 11.200 docentes en pensamiento computacional": true
+    }
+  },
+  "https://normograma.icfes.gov.co/Compilacion/docs/decreto_1860_1994.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO 1860 DE 1994": true,
+      "(agosto 3)": true
     }
   },
   "https://normograma.icfes.gov.co/compilacion/docs/decreto_0804_1995.htm": {
@@ -720,6 +739,18 @@
       "2000-04-11": true
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P145782&fl=id,project_name,boardapprovaldate,closingdate,status,sectorcode,mjsectorcode,project_abstract,countryshortname": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P145782": true,
+      "2014-04-01": true,
+      "HIGHER EDUCATION PROJECT-ACCES II": true,
+      "3/15/2019": true,
+      "Closed": true
+    }
+  },
   "https://sed.narino.gov.co/2026/04/circular-no-043-del-06-de-abril-de-2026/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -727,6 +758,15 @@
     "checks": {
       "Articulación con el Plan Nacional de Orientación Escolar": true,
       "Plan Institucional de Orientación Escolar 2026": true
+    }
+  },
+  "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201880/Ley%20009%20de%201880.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEI 10.ª DE 1880": false,
+      "De Instruccion pública": false
     }
   },
   "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201935/Ley%2068%20de%201935.pdf": {
@@ -754,6 +794,26 @@
     "checks": {
       "267 del 2006": true,
       "fondo de fomento a la educación media": true
+    }
+  },
+  "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=178900": {
+    "status": 200,
+    "contentType": "text/html;charset=Windows-1252",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO 481 DE 2025": true,
+      "(Abril 30)": true,
+      "Sistema Educativo Ind": true
+    }
+  },
+  "https://www.alimentosparaaprender.gov.co/11-mision-vision-funciones-y-deberes/funciones-y-deberes": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "fijar y desarrollar la política en materia de alimentación escolar": false,
+      "Fijar, desarrollar, hacer seguimiento y evaluar": true,
+      "la política en materia de alimentación escolar": true
     }
   },
   "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=147717": {
@@ -814,6 +874,24 @@
       "articulan y desarrollan en la Estrategia": true
     }
   },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=106634": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ARTÍCULO 2º. Objeto y objetivos": true,
+      "fijar y desarrollar la política en materia de alimentación escolar": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1170": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO 3011 DE 1997": true,
+      "educación de adultos": true
+    }
+  },
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=224010": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -841,6 +919,25 @@
     "checks": {
       "LEY 91 DE 1989": true,
       "Fondo Nacional de Prestaciones Sociales del Magisterio": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=37606": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "deroga el Decreto 1781 de 2003": false,
+      "DECRETO 3963 DE 2009": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=45080": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO 4807 DE 2011": true,
+      "(Diciembre 20)": true,
+      "transición y undécimo": true
     }
   },
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4824": {
@@ -885,6 +982,28 @@
       "Derogado por el Artículo 144 de la Ley 30 de 1992": true
     }
   },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 1860 de 1994, artículo 14": true,
+      "Decreto 1860 de 1994, artículo 20": true,
+      "Decreto 3011 de 1997, artículo 10": true,
+      "ciclos lectivos especiales integrados": true,
+      "Alcance de la gratuidad educativa": true,
+      "Decreto 4807 de 2011, artículo 2": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=93970": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "LEY 1955 DE 2019": true,
+      "Créase la Unidad Administrativa Especial de Alimentación Escolar": true
+    }
+  },
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?nora=79915&i=79915": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -895,6 +1014,16 @@
       "DECRETO 82 DE 1980": true,
       "22 de enero de 1980": true,
       "Derogado por el Artículo 37 del Decreto 1210 de 1993": true
+    }
+  },
+  "https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Intervencion-en-procesos-sociales-saber-pro.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 1781 de 2003": true,
+      "Posteriormente, en 2009, con la Ley 1324": true,
+      "Decreto 3963 de 2009": true
     }
   },
   "https://www.jesuspinzonortiz.com/camara/basedoc/decreto/1976/decreto_0089_1976.html": {
@@ -1033,6 +1162,25 @@
       "Bogotá, Colombia, 2013": true
     }
   },
+  "https://www.mineducacion.gov.co/1759/articles-362792_recurso_63.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1886": true,
+      "Secretaría de Instrucción Pública": true,
+      "seis (6) años": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1759/articles-86039_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "DECRETO NÚMERO 1781 DE 2003": true,
+      "Exámenes de Calidad de la Educación Superior": true
+    }
+  },
   "https://www.mineducacion.gov.co/1759/w3-printer-363197.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1137,6 +1285,17 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Ministerio de Educación Nacional fue creado": true,
+      "agosto 25 de 1886": true,
+      "Secretaría de Instrucción Pública": true,
+      "Ley 10ª de 1880": true
+    }
+  },
   "https://www.mineducacion.gov.co/1780/w3-propertyvalue-48466.html?_noredirect=1": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1144,6 +1303,15 @@
     "checks": {
       "Sistema Colombiano de Formación de Educadores": true,
       "marco de referencia que ofrece las directrices": true
+    }
+  },
+  "https://www.mineducacion.gov.co/portal/Ministerio/Informacion-Institucional/85252:Funciones-y-deberes": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Actualizado: 13 de agosto de 2026": true,
+      "Formular la política nacional de educación": true
     }
   },
   "https://www.mineducacion.gov.co/portal/Preescolar-basica-y-media/Sistema-de-educacion-basica-y-media/": {
