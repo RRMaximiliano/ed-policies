@@ -68,6 +68,7 @@ function label(url) {
   if (h === 'primicia.com.ve') return 'Primicia';
   if (h === 'faolex.fao.org') return 'FAOLEX (FAO)';
   if (h === 'siteal.iiep.unesco.org') return 'SITEAL (IIEP-UNESCO)';
+  if (h === 'diariodelosandes.com') return 'Diario de Los Andes';
   throw new Error(`no label for ${url}`);
 }
 
@@ -562,26 +563,27 @@ const G = [
     types: ["access", "extended-day"],
     pops: ["primary", "secondary"],
     summary: "Opens schools during the August vacation for recreation, cultural activities and student support.",
-    yearUrl: "https://zonaeducativanuevaesparta.blogspot.com/2021/08/70-instituciones-educativas.html",
-    yearExpect: ["26 de agosto de 2021", "Escuelas Abiertas en Agosto Bicentenario", "lineamientos establecidos por el Ministerio del Poder Popular para la Educación"],
+    urls: ["https://zonaeducativanuevaesparta.blogspot.com/2021/08/70-instituciones-educativas.html", "https://diariodelosandes.com/inicio-plan-vacacional-2019-en-el-municipio-san-rafael-de-carvajal"],
     statusUrl: "https://www.mppe.gob.ve/noticias/2026/08/05/inici%C3%B3-el-plan-agosto-de-escuelas-abiertas-en-nueve-municipios-de-cojedes/",
     statusExpect: ["Plan Agosto de Escuelas Abiertas 2026"],
-    note: "The Education Ministry’s state office records the 2021 rollout under national ministry instructions. The Education Ministry records the 2026 edition under the shortened name.",
+    note: "Held in the round 8 second read for the year. The 2021 Nueva Esparta zone page shows a 2021 edition, not the start: a 2019 Trujillo report places a municipal vacation plan within the national plan \"Agosto de Puertas Abiertas\" under the Education Minister, and the school director calls it the tenth consecutive year. No source dates the first national edition.",
   },
   {
     name: "Republican refounding of the Central University of Venezuela",
     nameLocal: "Universidad Central de Venezuela",
     instrument: {"type": "decree", "reference": "Decreto de 24 de junio de 1827 (Estatutos Republicanos)"},
     yearStart: 1827,
-    active: true,
+    yearEnd: 1843,
+    active: false,
     types: ["higher-ed-access", "governance"],
     pops: ["tertiary"],
-    summary: "Reconstitutes the University of Caracas as a secular national university with broader admissions and its own assets.",
+    summary: "Replaced the colonial University of Caracas's rules with republican statutes that ended admission by skin color, added new chairs and gave the university its own estates.",
     yearUrl: "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
     yearExpect: ["decreto del 24 de junio de 1827", "Estatutos Republicanos de la Universidad Central de Venezuela"],
-    statusUrl: "https://noticiencias.ucv.ve/gaceta-universitaria-ordinaria-trimestre-iii-ano-2026/",
-    statusExpect: ["Gaceta Universitaria Ordinaria Trimestre III Año 2026"],
-    note: "The row covers the post-independence refounding of the operating university. The 1827 statutes replaced the colonial university’s ordinances.",
+    statusUrl: "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
+    statusExpect: ["Tomando por norma este decreto del Libertador, el Congreso de Venezuela sancionó en 1843 el Código de Instrucción Pública"],
+    urls: ["https://noticiencias.ucv.ve/gaceta-universitaria-ordinaria-trimestre-iii-ano-2026/"],
+    note: "The row covers the post-independence refounding of the operating university. The 1827 statutes replaced the colonial university’s ordinances. Round 8 second read: the statutes are the founding instrument, not the university, so the row ends when the 1843 Code of Public Instruction, which the history names as built on Bolívar's decree, replaced them as the university's governing law. The university still exists under the 1970 Universities Law.",
     acronym: "UCV",
   },
 ];
