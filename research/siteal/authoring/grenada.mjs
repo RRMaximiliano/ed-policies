@@ -4,6 +4,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
   if (host === "conven.org") return "Grenada Ministry of Education, official CPEA results (reproduced by Conven)";
   if (host === "api.parliament.uk") return "UK Parliament, Historic Hansard";
   if (host === "pesaagora.com") return "Rosa María Torres, ACCESS";
@@ -28,16 +29,16 @@ function label(url) {
 const gaps = [
   {
     name: "Elementary Education Ordinance (1888)",
-    nameLocal: "Elementary Education Ordinance",
-    instrument: { type: "law" },
+    nameLocal: "Elementary Instruction Ordinance",
+    instrument: { type: "law", reference: "Ordinance No. 11 of 1888" },
     yearStart: 1888,
     active: false,
     types: ["governance", "access"],
     pops: ["primary"],
-    summary: "Established a school attendance requirement for children of primary school age.",
-    yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
-    yearExpect: ["the Elementary Education Ordinance of 1888"],
-    note: "The historical account identifies the ordinance. The later attendance measures do not establish repeal of its wider school-administration provisions.",
+    summary: "Required parents to provide elementary instruction and authorized courts to order attendance in specified circumstances.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    yearExpect: ["THE ELEMENTARY INSTRUCTION ORDINANCE, 1888", "No. 11— of 1888"],
+    note: "The Board of Education survey reproduces No. 11 of 1888 under its official short title, Elementary Instruction Ordinance. It describes the duty to provide instruction and reports that enforcement failed. Smith identifies the 1920 law as repeating the attendance requirement, without identifying repeal of No. 11.",
   },
   {
     name: "Primary Education Ordinance (1907)",
@@ -50,7 +51,7 @@ const gaps = [
     summary: "Reclassified primary schools eligible for public support and extended pension eligibility to teachers in combined and lower division schools.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1907 the colonial government reclassified schools", "1907 ordinance"],
-    note: "The history identifies this as the replacement for the 1906 ordinance. The later sources do not date replacement or repeal of the 1907 text.",
+    note: "Smith and the UWI education bibliography identify No. 14 of 1907. The 1936 consolidating ordinance appears in NYU’s Grenada finding aid, whose description supplies no repeal clause or reference to No. 14.",
   },
   {
     name: "Compulsory Education Ordinance (1920)",
@@ -63,7 +64,7 @@ const gaps = [
     summary: "Required school attendance from ages 6 to 14.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1920 the Compulsory Education Ordinance made school attendance mandatory"],
-    note: "The history describes another compulsory-attendance ordinance in 1947. It does not state when the 1920 text ceased to govern.",
+    note: "Smith identifies the 1947 measure as another compulsory ordinance and says its officers enforced the existing attendance rule. That account leaves open whether the 1920 statute was replaced or retained alongside the 1947 measure.",
   },
   {
     name: "Compulsory Education Ordinance (1947)",
@@ -76,7 +77,7 @@ const gaps = [
     summary: "Appointed attendance officers to enforce compulsory school attendance.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1947 under another Compulsory Education Ordinance", "School Attendance Officers were appointed"],
-    note: "Section 185 of the current Act repeals a compulsory-primary-education chapter. A statutory table linking Chapter 85 to the 1947 ordinance is still needed.",
+    note: "The UWI bibliography identifies Chapter 85 in the 1990 revision and section 185 repeals it in 2005. The UN survey records district enforcement in 1952, but does not identify the 1947 ordinance as the source of Chapter 85.",
   },
   {
     name: "Grenada Teachers College",
@@ -106,7 +107,7 @@ const gaps = [
     summary: "Provided training in agriculture at Mirabeau.",
     statusUrl: "https://www.tamcc.edu.gd/about/",
     statusExpect: ["July 1, 1988", "The Mirabeau Agricultural Training School (MATS)"],
-    note: "The college confirms the 1988 merger and calls the institution Mirabeau Agricultural Training School. The historical study dates the Farm School at Mirabeau to 1970 and a newspaper history gives 1968. No founding record settles whether these dates mark the same establishment.",
+    note: "The World Bank identifies Mirabeau Agricultural Training School in the contemporary training system. Smith dates the Farm School at Mirabeau to 1970, while the national retrospective gives 1968 and the college dates the merger to 1988. No founding record reconciles 1968 and 1970.",
   },
   {
     name: "Domestic Arts Institute",
@@ -120,7 +121,7 @@ const gaps = [
     summary: "Provided training in domestic arts.",
     statusUrl: "https://www.tamcc.edu.gd/about/",
     statusExpect: ["July 1, 1988", "The Domestic Arts Institute (DAI)"],
-    note: "The college confirms the 1988 merger under the name Domestic Arts Institute. The historical study dates the Commercial and Domestic Arts Institute to 1966 and a newspaper history gives 1968. The available sources do not date a split or renaming.",
+    note: "Smith distinguishes the Commercial and Domestic Arts Institute, initiated in 1966, from the college’s 1988 merger name. The national retrospective gives 1968. No founding instrument or record of a change in name establishes which year applies to the merger predecessor.",
   },
   {
     name: "Education Ordinance (1936)",
@@ -133,7 +134,7 @@ const gaps = [
     summary: "Consolidated education law and exempted teachers in government schools from a requirement to provide religious instruction.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["the Education Ordinance of 1936 laid down that religious instruction"],
-    note: "The history identifies the 1936 ordinance, but the revised Education Act identifies the 1976 predecessor only as Chapter 84 and gives no chain back to 1936.",
+    note: "NYU’s Grenada finding aid identifies a 1936 ordinance amending and consolidating education law. The revised Act and Grenada’s UN report identify the 1976 Act as Chapter 84 without dating the repeal of the 1936 ordinance.",
   },
   {
     name: "Head Teachers’ Pension Ordinance",
@@ -146,7 +147,7 @@ const gaps = [
     summary: "Made pensions automatic for head teachers.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["in 1931 was the Head Teachers' Pension Ordinance passed"],
-    note: "The historical account distinguishes the 1931 pension law from the 1907 pension provisions. Neither the later education statute nor the available consolidated material identifies the repeal or current operation of the 1931 ordinance.",
+    note: "Smith distinguishes the automatic 1931 benefit from the 1907 pension provisions. The Parliament’s revised education law and the indexed historical collections do not identify the 1931 ordinance’s repeal or continuation.",
   },
   {
     name: "Island Scholarship",
@@ -159,7 +160,7 @@ const gaps = [
     summary: "Awarded a scholarship for university study in Britain based on results in the Cambridge Senior examination.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1916 Grenada established an annual scholarship tenable at British universities"],
-    note: "The historical account records the 1916 creation and 1926 switch to biennial awards. Recent scholarship announcements name separate awards and give no link to this scheme.",
+    note: "Smith records a British university scholarship in 1916 and changes to the award frequency in 1926. The UWI bibliography and current education listings do not connect it to a successor or date its final award.",
   },
   {
     name: 'National School Feeding Programme',
@@ -342,8 +343,13 @@ const gaps = [
     active: true,
     types: ['school-feeding', 'governance'],
     pops: ['early-childhood', 'primary', 'secondary'],
-    summary: 'Sets out proposed school nutrition standards and how schools could implement them.',
-    note: "The Food and Nutrition Council provides the 2015 text and the Healthy Caribbean Coalition reports implementation in 2017. Current evidence for the policy itself remains unverified.",
+    summary: 'Sets school nutrition standards and priorities for food service, physical activity and health promotion.',
+    note: "The policy is dated December 2015. The council’s annual report records its implementation work and the council published the policy in its current policy resources in July 2024.",
+    yearUrl: "https://gfnc.gov.gd/wp-content/uploads/2024/07/Grenada-Schools-nutrition-policy-.pdf",
+    yearExpect: ["NATIONAL SCHOOL NUTRITION POLICY", "Dec, 2015"],
+    statusUrl: "https://gfnc.gov.gd/wp-json/wp/v2/pages?slug=national-school-nutrition-policy-grenada",
+    statusExpect: ["2024-07-30", "Grenada’s National School Nutrition Policy"],
+    urls: ["https://gfnc.gov.gd/wp-content/uploads/2022/10/ANNUAL-REPORT-19-Final-2.pdf"],
   },
   {
     name: 'Grenada Education Enhancement Project, Phase II',
