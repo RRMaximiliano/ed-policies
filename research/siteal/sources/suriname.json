@@ -1,10 +1,38 @@
 {
+  "https://cambodia.vvob.org/sites/cambodja/files/vvob.jaarverslag.en_.2013.hr_edited.pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Between 2008 and 2013 the Ministry of Education": false,
+      "Schools in Suriname, or PROGRESS": false,
+      "From 2014 onwards, VVOB will": false
+    }
+  },
   "https://ecois.sr/wp-content/uploads/2018/01/report-of-current-status-of-ict-in-education.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "Suriname). PROGRESS started in 2008.": true
+      "Suriname). PROGRESS started in 2008.": true,
+      "PROGRESS started in 2008": true,
+      "Programma Effectievere Scholen Suriname": true
+    }
+  },
+  "https://evaluationreports.unicef.org/GetDocument?documentID=576&fileID=35141": {
+    "status": 200,
+    "contentType": "application/pdf; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Implementatieplan Onderwijs Binnenland 2008-2015": true
+    }
+  },
+  "https://gem-report-education-profiles.unesco.org/latin-america-and-the-caribbean/suriname/_financing-for-equity-in-primary-and-secondary-education.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Although the plan was halted in 2012": true
     }
   },
   "https://gov.sr/ansu-zet-zich-in-voor-bewustwording-rond-arbeidsomstandigheden/": {
@@ -52,6 +80,16 @@
       "Het ministerie van Onderwijs bestaat sedert 1948": true,
       "Het Onderwijssysteem van Suriname is gecentraliseerd": true,
       "Ministerie van Onderwijs, Wetenschap en Cultuur": true
+    }
+  },
+  "https://gov.sr/nationale-onderwijsvisie-2035-en-actieplan-aangeboden-aan-president/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Nationale Onderwijsvisie 2035 en het Onderwijs Actieplan Suriname 2026-2031": true,
+      "september 2026": true,
+      "met de opdracht om te starten met de uitvoering": true
     }
   },
   "https://gov.sr/officiele-launch-nationaal-onderwijsbeleidsplan-2024-2031/": {
@@ -113,6 +151,16 @@
       "in 1981 werd opgericht": true
     }
   },
+  "https://gov.sr/wp-content/uploads/2023/12/poly-technisch-college-ptc-jaarrekening-2018.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Stichting Polytechnic College Suriname": false,
+      "21 februari 1997": false,
+      "145/RvM": false
+    }
+  },
   "https://gov.sr/wp-content/uploads/2024/12/SB-2017-No-8-Staatsbesluit-Opvanginstellingen.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -149,9 +197,10 @@
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000489-1542173383-15": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Phase I of the 2nd BEIP was completed in 2014": true
+      "Phase I of the 2nd BEIP was completed in 2014": true,
+      "At the time of the project’s closure in 2024": true
     }
   },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1855086169-4439": {
@@ -193,6 +242,40 @@
       "om de opleiding te heropenen": true,
       "resolutie No 2616": true,
       "werd de school gesloten": true
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gouvernementsblad_Van_Suriname_%28IA_bub_gb_mmAMAAAAYAAJ_2%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ALGEMEENE SCHOOLWETTEN": false,
+      "16den Mei 1817": false,
+      "PUBLICATIE van den 19den November 1834": false,
+      "Reglement op het Lager Schoolwezen en Onderwijs": false
+    }
+  },
+  "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1817": true,
+      "1834": true,
+      "Ingevolge art. 160": true,
+      "het jaar van de invoering van den leerplicht": true,
+      "Algemeene Schoolwetten voor de Schoolhouders en Onderwijzers der jeugd": true,
+      "een nieuw reglement op het Lager Schoolwezen en Onderwijs afgekondigd": true,
+      "De onderscheiding van de onderwijzers in 4 rangen werd uit het reglement van 1834 behouden": true
+    }
+  },
+  "https://www.dbnl.org/tekst/vlie062bekn01_01/vlie062bekn01_01_0033.php": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ter vervanging der vroegere verordeningen": true,
+      "nieuw reglement op het lager schoolwezen": true
     }
   },
   "https://www.dna.sr/media/dfolbeeb/26-2009-pres-rep-sur-aanb-initiatiefvoorstellen-wet-accredidatie-hoger-onderwijs-adekus-wet-2026-en-wet-hoger-onderwijs.pdf": {
@@ -320,6 +403,43 @@
       "Stichting Natuurtechnisch Instituut": true
     }
   },
+  "https://www.nationaalarchief.nl/onderzoeken/archief/2.19.114/download/pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Als uitvoerend orgaan kende de stichting het Taalbureau": true,
+      "1 juli 1962 werd opgericht": true,
+      "Op 31 juli 1972 werd het Taalbureau": true,
+      "de taak ondergebracht bij het Ministerie van Onderwijs en Volksontwikkeling": true
+    }
+  },
+  "https://www.oas.org/summit/sisca/countriesdetails.aspx?c=SUR&lang=en": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Educational Implementation Plan for the Interior 2008": true
+    }
+  },
+  "https://www.ptc.edu.sr/inschrijven/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Inschrijvingsperiode collegejaar 2027": true,
+      "Polytechnic College Suriname": true
+    }
+  },
+  "https://www.ptc.edu.sr/over-polytech-college/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Polytechnic College Suriname": true,
+      "21 februari 1997": true
+    }
+  },
   "https://www.sivis-suriname.org/images/trainingen/2024_Programma_BO.pdf": {
     "status": 404,
     "contentType": "text/html; charset=utf-8",
@@ -336,6 +456,24 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "Geneeskundige School van Paramaribo werd op 26 september 1969 omgezet in de Medische Faculteit": true
+    }
+  },
+  "https://www.vvob.org/sites/belgium/files/vvob_jaarverslag_2013_0.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2013 samen aan de capaciteitsversterking": false,
+      "Programma Effectievere Scholen Suriname": false
+    }
+  },
+  "https://www.vvob.org/sites/default/files/2025-10/Annual-report-2014_NL_Web-single-pages.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "startten in januari 2014": true,
+      "Lager Beroepsonderwijs": true
     }
   }
 }

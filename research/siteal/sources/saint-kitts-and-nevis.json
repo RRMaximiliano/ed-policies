@@ -25,10 +25,19 @@
     "contentType": "application/pdf;charset=utf-8",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "Education Development Project": true,
+      "06/30/2009": true,
       "Approval Date: June 13, 2002": true,
       "Closing:": true,
-      "06/30/2009": true
+      "Education Development Project": true
+    }
+  },
+  "https://education.gov.kn/2025/03/21/cotton-thomas-comprehensive-school-hosts-concert-in-celebration-of-down-syndrome-week/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Cotton Thomas Comprehensive School": true,
+      "March 21, 2025": true
     }
   },
   "https://education.gov.kn/2026/05/06/wfp-technical-mission-engages-stakeholders-to-strengthen-st-kitts-school-meals-programme/": {
@@ -65,6 +74,15 @@
       "at a public school under section 26": true
     }
   },
+  "https://gem-report-education-profiles.unesco.org/node/562.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Cotton Thomas Comprehensive School": true,
+      "One of the units began operating in 1982": true
+    }
+  },
   "https://lawcommission.gov.kn/wp-content/documents/Act02and09TOC/Ch-13_01-Education-Act.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -91,30 +109,61 @@
   "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf": {
     "status": 0,
     "contentType": null,
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
+      "Act 9 of 2008": false,
       "Clarence Fitzroy Bryant College Act": false,
-      "Act 9 of 2008": false
+      "Revised Edition": false,
+      "To provide for the establishment and operation of an educational institution": false
     },
     "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?v=2026": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Act 9 of 2008": false,
+      "Clarence Fitzroy Bryant College Act": false,
+      "Revised Edition": false,
+      "provide for the establishment and operation of an educational institution": false
+    },
+    "error": "curl: (52) Empty reply from server"
   },
   "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_06-St-Christopher-and-Nevis-Accreditation-of-Inst-Act.pdf": {
     "status": 0,
     "contentType": null,
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "Accreditation of Institutions Act": false,
       "Act 9 of 2017": false,
+      "Revised Edition": false,
+      "Saint Christopher and Nevis Accreditation of Institutions Act": false,
+      "in force 3rd August 2017": false,
       "repeal": false
     },
     "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_06-St-Christopher-and-Nevis-Accreditation-of-Inst-Act.pdf?v=2026": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Act 9 of 2017": false,
+      "Revised Edition": false,
+      "Saint Christopher and Nevis Accreditation of Institutions Act": false,
+      "in force 3rd August 2017": false
+    },
+    "error": "curl: (52) Empty reply from server"
   },
   "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2017-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2017.pdf": {
     "status": 0,
     "contentType": null,
     "fetchedAt": "2026-12-03",
     "checks": {
-      "6/1964 Education Ordinance Repealed by Act No. 18/1975": false
+      "21/1999": false,
+      "6/1964 Education Ordinance Repealed by Act No. 18/1975": false,
+      "Saint Christopher and Nevis Accreditation of Institutions Act": false
     },
     "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
@@ -130,6 +179,27 @@
       "Repealed by Act No. 18/1975": true
     }
   },
+  "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2020-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2020.pdf?v=2026": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "21/1999": false,
+      "Saint Christopher and Nevis Accreditation of Institutions Act": false
+    },
+    "error": "curl: (52) Empty reply from server"
+  },
+  "https://media.unesco.org/sites/default/files/webform/ed3002/St.%2520Kitts%2520%2526%2520Nevis%2520National%2520Statement%2520of%2520Commitment.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Laptop Project, a government initiative": false,
+      "computers during the period 2011 to 2013": false,
+      "discontinuation of the One-2-One Laptop project in 2015": false
+    },
+    "error": "curl: (56) Recv failure: Connection reset by peer"
+  },
   "https://media.unesco.org/sites/default/files/webform/r2e002/b38ea9156aebe96a7dde71c508e8ebfcb3b85e3a.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -142,6 +212,12 @@
       "respect the rights of students to be heard in their own defense": true
     }
   },
+  "https://nevisblog.com/cotton-thomas-school-holds-first-pageant.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://old.ecseonline.com/issuer_profiles/documents/StKittsandNevis2008BudgetAddress.pdf": {
     "status": 503,
     "contentType": "text/html; charset=utf-8",
@@ -149,6 +225,14 @@
     "checks": {
       "our comprehensive education system that was introduced by the Education Act, 1966": false,
       "universal secondary education": false
+    }
+  },
+  "https://planipolis.iiep.unesco.org/sites/default/files/ressources/st_kitts_nevis_white_paper_ed_development_and_policy_2009-2019.pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Learning and Growing - The Long Term Education Plan 1998-2013": false
     }
   },
   "https://skndb.com/student-loan/": {
@@ -159,6 +243,15 @@
       "Graduate Finance Project - Phase 1": true,
       "Graduate Finance Project - Phase 2": true,
       "Interest Rate 5% per annum": true
+    }
+  },
+  "https://sknis.gov.kn/2016/08/17/computer-labs-in-st-kitts-and-nevis-to-be-upgraded/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "A decision was made to discontinue the programme after the elections of 2015": true,
+      "One-to-One Laptop Project that was implemented from 2011 to 2014": true
     }
   },
   "https://sknis.gov.kn/2017/11/17/education-sector-plan-2017-2021-underscores-importance-of-change-and-sustainability/": {
@@ -298,6 +391,30 @@
       "Clarence Fitzroy Bryant College": true,
       "committed to providing affordable and accessible education": true
     }
+  },
+  "https://www.lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Act 9 of 2008": false,
+      "Clarence Fitzroy Bryant College Act": false,
+      "Revised Edition": false,
+      "provide for the establishment and operation of an educational institution": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
+  },
+  "https://www.lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_06-St-Christopher-and-Nevis-Accreditation-of-Inst-Act.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Act 9 of 2017": false,
+      "Revised Edition": false,
+      "Saint Christopher and Nevis Accreditation of Institutions Act": false,
+      "in force 3rd August 2017": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_ERROR (err 1)"
   },
   "https://www.sknis.gov.kn/2017/05/24/st-christopher-and-nevis-accreditation-of-institutions-bill-2017/": {
     "status": 200,

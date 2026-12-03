@@ -20,6 +20,28 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 21,
+    items: [
+      {
+        en: 'Each of the 32 countries other than Nicaragua was checked against a list of the policies a historian of its education would expect, drawn from at least two overviews: 1,790 items, of which 1,241 were already in the catalog. 198 entries were added, for 2,024 in all. The lists, with the reason for every item left out, are in research/audit/.',
+        es: 'Cada uno de los 32 países distintos de Nicaragua se comparó con una lista de las políticas que un historiador de su educación esperaría encontrar, tomada de al menos dos panoramas: 1,790 elementos, de los cuales 1,241 ya estaban en el catálogo. Se agregaron 198 entradas, para un total de 2,024. Las listas, con el motivo de cada elemento que quedó fuera, están en research/audit/.',
+      },
+      {
+        en: '11 Cuban ministerial resolutions were removed because they set procedures (academic rules, staff evaluation, inspection) rather than create a program, right or system. 12 existing entries were corrected, among them the years of Chile\'s school vouchers (1980), Guatemala\'s PRONADE (1993) and Grenada\'s 1976 Education Act (ended 2005).',
+        es: 'Se retiraron 11 resoluciones ministeriales de Cuba porque fijan procedimientos (normas académicas, evaluación del personal, inspección) en lugar de crear un programa, un derecho o un sistema. Se corrigieron 12 entradas existentes, entre ellas los años de los vales escolares de Chile (1980), el PRONADE de Guatemala (1993) y la Ley de Educación de Granada de 1976 (terminada en 2005).',
+      },
+      {
+        en: 'A second model read every new entry against its sources. Each was searched for evaluation studies: 14 now have an evidence rating, among them Brazil\'s nine-year primary schooling law (moderate), 177 show no evaluation found and 7 point to a documented entry. Peru\'s Primero la Infancia strategy, already listed, also gained a rating.',
+        es: 'Un segundo modelo leyó cada entrada nueva contra sus fuentes. Se buscaron estudios de evaluación para cada una: 14 tienen ahora una calificación de evidencia, entre ellas la ley de enseñanza primaria de nueve años de Brasil (moderada), 177 muestran que no se encontró evaluación y 7 remiten a una entrada documentada. La estrategia Primero la Infancia de Perú, que ya estaba en el catálogo, también recibió una calificación.',
+      },
+      {
+        en: 'The new entries have Spanish text, reviewed by a second model.',
+        es: 'Las entradas nuevas tienen texto en español, revisado por un segundo modelo.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 17,
     items: [
       {

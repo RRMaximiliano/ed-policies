@@ -19,6 +19,15 @@
       "Con la creación de Simce, en 1988": true
     }
   },
+  "https://ayuda.anid.gob.cl/hc/es/articles/4411532293140-Decreto-664-2008-del-Ministerio-de-Educaci%C3%B3n": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 664/2008": false,
+      "Becas Chile": false
+    }
+  },
   "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/14483/160%20a_educchile.pdf?isAllowed=y&sequence=1": {
     "status": 0,
     "contentType": null,
@@ -333,6 +342,24 @@
       "coordinación": true
     }
   },
+  "https://documents1.worldbank.org/curated/en/099052824123039870/pdf/BOSIB10952a17c03d196971c749611ea0d5.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/198481493996537590/pdf/P111661-ICR-Main-Document-2017-04-27-05022017.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://documents1.worldbank.org/curated/en/385861468014982049/pdf/ICR4910ICR0P071isclosed0Feb02802008.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://dpptierradelfuego.dpp.gob.cl/2022/10/25/presidente-gabriel-boric-anuncio-el-plan-de-fortalecimiento-de-la-educacionrural-gabriela-mistral/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -400,6 +427,16 @@
       "se comenzó a implementar el año 2018": false
     },
     "error": "curl: (28) Failed to connect to estudiantesextranjeros.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-entrega-resultados-de-levantamiento-de-datos-a-becas-chile-y-anuncian-ajustes-del-instrumento": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Becas Chile": true,
+      "convocatoria 2026": true,
+      "suspensión temporal": true
+    }
   },
   "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=19446.1930-05-19.0.0%23&nombrearchivo=Decreto-5291_19-MAY-1930&radioExportar=Normas": {
     "status": 200,
@@ -1277,6 +1314,42 @@
       "Cuenta Pública 2025": false
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P077282&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P077282": true,
+      "CL: Science for the Knowledge Economy Project": true,
+      "2003-05-22": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"3/31/2007": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P111661&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P111661": true,
+      "Tertiary Education Finance for Results Project III": true,
+      "2012-03-13": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"10/31/2016": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P163437&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P163437": true,
+      "Strengthening of State Universities in Chile": true,
+      "2017-10-20": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"6/30/2023": true
+    }
+  },
   "https://search.worldbank.org/api/v2/projects?id=P006589&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
     "status": 200,
     "contentType": "text/plain; charset=utf-8",
@@ -1556,6 +1629,17 @@
     },
     "error": "curl: (28) Failed to connect to valparaiso.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://volvamosaclases.mineduc.cl/custom/pdf/Ley-21728_2025.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": false,
+      "21728": false,
+      "aporte único": false
+    },
+    "error": "curl: (28) Failed to connect to volvamosaclases.mineduc.cl port 443 after 20011 ms: Timeout was reached"
+  },
   "https://web.archive.org/web/20240201171549/https://www.gob.cl/noticias/ministerio-de-educacion-lanza-plan-nacional-de-lenguajes-digitales/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1590,6 +1674,45 @@
     "checks": {
       "Características del proceso de aplicación Simce 2026": true,
       "Resultados SIMCE e IDPS 2025": true
+    }
+  },
+  "https://www.bancomundial.org/es/results/2018/02/19/tertiary-education-finance-for-results-project-iii": {
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210857&idParte=&idVersion=2025-02-06": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": false,
+      "21728": false,
+      "aporte único": false,
+      "profesionales de la educación": false
+    }
+  },
+  "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=3750&idVersion=1985-09-04": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1981": false,
+      "Academia Superior de Ciencias Pedagógicas de Santiago": false,
+      "DFL 7": false
+    }
+  },
+  "https://www.bcn.cl/leychile/Navegar?idNorma=288053": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "PROGRAMA BECAS BICENTENARIO DE POSTGRADO": false,
+      "29.12.2008": false
     }
   },
   "https://www.bcn.cl/leychile/navegar?idNorma=1006043": {
@@ -2145,6 +2268,24 @@
       "6 de noviembre de 2026": true
     }
   },
+  "https://www.conicyt.cl/becasconicyt/bases-normas/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto 664 de 2008": true,
+      "Becas Chile": true
+    }
+  },
+  "https://www.conicyt.cl/becasconicyt/files/2012/10/Decreto.664.2008.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "29.12.2008": false,
+      "BECAS BICENTENARIO DE POSTGRADO": false
+    }
+  },
   "https://www.cpeip.cl/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -2171,6 +2312,25 @@
     "checks": {
       "La Biblioteca Migrante se implementa desde el año 2018": true,
       "se ejecuta en todas": true
+    }
+  },
+  "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/06/44068/01/2607260.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": true,
+      "21.728": true,
+      "aporte único": true
+    }
+  },
+  "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/25/44182/01/2662029.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "21.728": true,
+      "aporte único": true
     }
   },
   "https://www.dipres.gob.cl/597/articles-139503_informe_final.pdf": {
@@ -2401,6 +2561,15 @@
       "Enlaces": true
     }
   },
+  "https://www.memoriachilena.gob.cl/602/w3-article-100627.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1842": true,
+      "Escuela Normal de Preceptores": true
+    }
+  },
   "https://www.memoriachilena.gob.cl/602/w3-article-636812.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -2408,6 +2577,15 @@
     "checks": {
       "1877": true,
       "Decreto Amunátegui": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-716.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1839": true,
+      "cambia el nombre de Real Universidad de San Felipe por el de Universidad de Chile": true
     }
   },
   "https://www.memoriachilena.gob.cl/602/w3-article-92775.html": {
@@ -2428,6 +2606,12 @@
       "instrucción secundaria y superior": true
     }
   },
+  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0001319.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2438,6 +2622,17 @@
       "La ley de 1879 reemplazd el antiguo Consejo de la Universidad": true,
       "Durante la vigencia de la Ley Orginica de 1879": true,
       "1879-1931": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "28 de julio de 1738": true,
+      "Universidad de San Felipe": true,
+      "17 de abril de 1839": true,
+      "Queda extinguido desde hoy": true
     }
   },
   "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=MxUtJqW2ED70JPZnk%2FMN0Q%3D%3D": {
@@ -2485,6 +2680,15 @@
       "3.654, 1920": false,
       "Ley General de Instrucción Primaria": true,
       "reformar la educación chilena a través de un nuevo cuerpo legal": true
+    }
+  },
+  "https://www.museodelaeducacion.gob.cl/colecciones/el-proceso-de-cierre-de-las-escuelas-normales-en-chile-1961-1974": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1974": true,
+      "cierre definitivo de las escuelas normales": true
     }
   },
   "https://www.portal.usach.cl/historia-resumen": {
@@ -2558,6 +2762,42 @@
       "2020": true,
       "2026": true,
       "Estrategia Nacional de Educación y Formación Técnico Profesional": true
+    }
+  },
+  "https://www.umce.cl/files/uploads/2025/07/LEY-18433_04-SEP-1985-1.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1985": true,
+      "18433": true,
+      "continuadora legal": true,
+      "CREA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION": false,
+      "Academia Superior de Ciencias Pedagógicas de Santiago": true,
+      "decreto con fuerza de ley N° 7, de 1981": true,
+      "Suprímese la Academia Superior": true,
+      "04-09-1985": true,
+      "23-08-1985": true,
+      "CREA LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION": true,
+      "Ley 18433": true,
+      "CREA LA UNIVERSIDAD METROPOLITANA": true
+    }
+  },
+  "https://www.umce.cl/files/uploads/2026/01/RESOLUCION-EXENTA-N%C2%B02026-00-0014-ESTABLECE-PLAZOS-ENTREGA-DE-INFORMACION-A-DGDP-Y-FIJA-FECHAS-DE-PAGO-REMUNERACIONES-ANO-2026.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "18.433/85": true,
+      "07 de enero de 2026": true
+    }
+  },
+  "https://www.umce.cl/universidad/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Universidad Metropolitana de Ciencias de la Educación": true
     }
   }
 }

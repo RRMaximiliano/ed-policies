@@ -1,0 +1,115 @@
+{
+  "base": "8d4bf5a8",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T18:00:00Z",
+  "results": [
+    {
+      "id": "chile-voucher-system",
+      "entry": {
+        "id": "chile-voucher-system",
+        "entryType": "documented",
+        "name": "School Voucher System",
+        "nameLocal": "Sistema de Subvenciones Escolares",
+        "country": "chile",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto Ley 3.476 de 1980 (29/08/1980, Diario Oficial 04/09/1980); texto refundido en el DFL 2 de 1998 (Educación)"
+        },
+        "yearStart": 1980,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "vouchers"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary",
+          "all"
+        ],
+        "summaryShort": "Chile's nationwide school voucher system allowing families to choose between public and private subsidized schools, with per-student funding following students.",
+        "summaryLong": "Chile introduced one of the world's broadest school voucher systems with Decreto Ley 3.476 of August 1980, which set a per-student subsidy for free private schools and took effect in November 1980. From 1981, private subsidized schools received the same per-student payment as public schools, which were being transferred to municipalities, creating a market-based system where public and private subsidized schools compete for students. All schools receive per-student subsidies, and families can choose any participating school. The system led to significant growth in the private subsidized sector. However, concerns about increasing socioeconomic segregation led to reforms including the 2008 Preferential School Subsidy (SEP) and the 2015 Inclusion Law.",
+        "objectives": [
+          "Increase school choice for families",
+          "Improve educational quality through competition",
+          "Expand private sector participation in education",
+          "Improve efficiency of education spending"
+        ],
+        "mechanisms": "Universal voucher system where funding follows students. Schools (public and private subsidized) receive per-student subsidies. Families can freely choose schools. Private schools could charge additional fees (co-payment) until recent reforms restricted this practice.",
+        "coverage": "Approximately 90% of students attend voucher-funded schools",
+        "evidenceQuality": "emerging",
+        "impactSummary": "After the 1981 reform more than 1,000 private schools entered and private enrollment rose by 20 percentage points, more in larger, more urban and wealthier municipalities. Using this differential impact across about 150 municipalities, Hsieh and Urquiola (2006) find no evidence that choice improved average test scores, repetition rates or years of schooling, and find increased sorting as the best public school students moved to private schools. Descriptive work finds that socioeconomic school segregation was very high and rose slightly over the 2000s, especially in high schools (Valenzuela, Bellei and de los Ríos 2014). Evidence on the later SEP and Inclusion Law reforms is covered in their own entries.",
+        "keyOutcomes": [
+          {
+            "metric": "Private enrollment",
+            "effect": "+20 percentage points after the 1981 reform",
+            "source": "Hsieh and Urquiola 2006"
+          },
+          {
+            "metric": "Average educational outcomes",
+            "effect": "No evidence of improvement in average test scores, repetition rates or years of schooling",
+            "source": "Hsieh and Urquiola 2006"
+          },
+          {
+            "metric": "Student sorting",
+            "effect": "Increased, as the best public school students left for the private sector",
+            "source": "Hsieh and Urquiola 2006"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Hsieh, Chang-Tai and Urquiola, Miguel",
+            "year": 2006,
+            "title": "The effects of generalized school choice on achievement and stratification: Evidence from Chile's voucher program",
+            "methodology": "quasi-experimental",
+            "journal": "Journal of Public Economics",
+            "doi": "10.1016/j.jpubeco.2005.11.002",
+            "keyFinding": "Using differential private-school entry across about 150 municipalities after 1981, the study finds no evidence that choice improved average test scores, repetition rates or years of schooling, and finds increased sorting as the best public school students left for private schools.",
+            "url": "https://www.columbia.edu/~msu2101/Hsieh-Urquiola%282006%29.pdf"
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Elacqua, Gregory",
+            "year": 2012,
+            "title": "The impact of school choice and public policy on segregation: Evidence from Chile",
+            "source": "International Journal of Educational Development",
+            "doi": "10.1016/j.ijedudev.2011.08.003"
+          },
+          {
+            "authors": "Valenzuela, Juan Pablo; Bellei, Cristián; de los Ríos, Danae",
+            "year": 2014,
+            "title": "Socioeconomic school segregation in a market-oriented educational system. The case of Chile",
+            "source": "Journal of Education Policy",
+            "doi": "10.1080/02680939.2013.806995"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2478
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19462",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=3525",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-03"
+          }
+        ]
+      },
+      "applied": [
+        "yearStart: 1981 to 1980. Decreto Ley 3.476 of 29 August 1980 (Diario Oficial 4 September 1980) created the per-student subsidy, paid on attendance, that is the voucher; under the settled rule yearStart is the promulgation year of the creating instrument. Decreto 8.144 of 25 September 1980, which regulates it (Ley Chile idNorma 19462), cites the decree law's date and publication; DFL 2 of 1989 (idNorma 3525), article 55, carried over article 24 of DL 3.476: in force from the first day of the month after next following 4 September 1980, that is 1 November 1980. The regulation put its payment title (Título IV) in force on 1 January 1981, which is why Hsieh and Urquiola (2006) date the reform to 1981.",
+        "summaryLong: the first sentence said the system was introduced in 1981. It now names Decreto Ley 3.476 of August 1980 and its entry into force in November 1980, and says that private subsidized schools received the same per-student payment as the newly municipal public schools from 1981 (Hsieh and Urquiola 2006, section 2).",
+        "instrument and sources: added Decreto Ley 3.476 de 1980 as the instrument, with the current consolidated text (DFL 2 de 1998, SITEAL nid 2478, already in provenance), and the two Ley Chile records above as sources."
+      ],
+      "skipped": [
+        "impactSummary, keyOutcomes and keyFinding keep \"the 1981 reform\" and \"after 1981\": they describe the period the study measures, when payments under the new rules began, not the year the policy was created."
+      ]
+    }
+  ]
+}

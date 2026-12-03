@@ -1,0 +1,460 @@
+{
+  "country": "guatemala",
+  "checkedAt": "2026-12-03",
+  "overviews": [
+    {
+      "title": "Universidad del Valle de Guatemala, historical compilation of education laws",
+      "url": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+      "covers": "19th and 20th centuries"
+    },
+    {
+      "title": "Guatemala MINEDUC, Informe de revisión nacional de la Educación para Todos",
+      "url": "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/24460-InformederevisionnacionaldelaEducacionparaTodosGuatemala2000-2013Revisionnacional2015.pdf",
+      "covers": "Historical background and 2000-2013"
+    },
+    {
+      "title": "IIEP-UNESCO SITEAL, Perfil de Educación: Guatemala",
+      "url": "https://siteal.iiep.unesco.org/pais/educacion-pdf/guatemala",
+      "covers": "1990s to current system"
+    },
+    {
+      "title": "SEGEPLAN, Informe de la Política de Desarrollo Social y Población",
+      "url": "https://www.segeplan.gob.gt/downloads/PDSP/InfPD2015.pdf",
+      "covers": "Education reform from the 1990s to 2015"
+    }
+  ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/guatemala-round8.json",
+    "presentSpotChecked": [
+      "guatemala-ley-organica-de-educacion-publica-1933",
+      "guatemala-primer-proyecto-de-educacion-1968",
+      "guatemala-ley-de-alfabetizacion-1986",
+      "guatemala-acuerdo-gubernativo-526-2003-creacion-del-2003",
+      "guatemala-plan-de-implementacion-estrategica-de-educacion-2012"
+    ],
+    "result": "No wrong present item found. The present-wrong PRONADE item was fixed in research/documented/fixes-10.json."
+  },
+  "items": [
+    {
+      "name": "Ley de Instrucción Pública de la época de Manuel Francisco Pavón",
+      "year": 1852,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The chronology identifies a conservative-era education law but the promulgation and the instrument that superseded it need confirmation."
+    },
+    {
+      "name": "Ley Orgánica y Reglamentaria de Instrucción Pública",
+      "year": 1879,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-y-reglamentaria-de-instruccion-1879"
+    },
+    {
+      "name": "Ley Orgánica de Educación Pública",
+      "year": 1927,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-educacion-publica-1927"
+    },
+    {
+      "name": "Ley Orgánica de Educación Pública",
+      "year": 1933,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-educacion-publica-1933"
+    },
+    {
+      "name": "Ley Orgánica de Educación Pública",
+      "year": 1937,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-educacion-publica-1937"
+    },
+    {
+      "name": "Decreto Número 12 de 1944 (autonomía de la USAC)",
+      "year": 1944,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The university history proves the grant and its date. The later organic laws are documented, but the sequence alone does not establish that they repealed or superseded Decree 12.",
+      "url": "https://soy.usac.edu.gt/autonomia-universitaria-el-trayecto-hacia-una-universidad-para-el-pueblo/"
+    },
+    {
+      "name": "Ley Orgánica de la Universidad de San Carlos de Guatemala",
+      "year": 1945,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-la-universidad-de-san-carlos-de-1945"
+    },
+    {
+      "name": "Escuelas Tipo Federación",
+      "year": 1946,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "A national history dates the Arévalo initiative and identifies individual schools. The national authorization and closure dates remain unverified.",
+      "url": "https://nuevo.agn.gt/las-escuelas-tipo-federacion-legado-de-la-revolucion-de-1944"
+    },
+    {
+      "name": "Ley Orgánica de la Universidad de San Carlos de Guatemala",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-la-universidad-de-san-carlos-de-1947"
+    },
+    {
+      "name": "Ley Orgánica de Educación Nacional",
+      "year": 1956,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-educacion-nacional-1956"
+    },
+    {
+      "name": "Ley de Dignificación y Catalogación del Magisterio Nacional",
+      "year": 1961,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-dignificacion-y-catalogacion-del-1961"
+    },
+    {
+      "name": "Ley Orgánica de Educación Nacional",
+      "year": 1965,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-de-educacion-nacional-1965"
+    },
+    {
+      "name": "Decreto-Ley Número 421",
+      "year": 1966,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-decreto-ley-numero-421-1966"
+    },
+    {
+      "name": "Primer Proyecto de Educación",
+      "year": 1968,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-primer-proyecto-de-educacion-1968"
+    },
+    {
+      "name": "Ley Orgánica del Instituto Técnico de Capacitación y Productividad",
+      "year": 1972,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-organica-del-instituto-tecnico-de-1972"
+    },
+    {
+      "name": "Programa de Educación de Adultos por Correspondencia",
+      "year": 1973,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-de-educacion-de-adultos-por-1973"
+    },
+    {
+      "name": "Ley de Educación Nacional",
+      "year": 1976,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-educacion-nacional-1976"
+    },
+    {
+      "name": "Segundo Proyecto de Educación",
+      "year": 1976,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-segundo-proyecto-de-educacion-1976"
+    },
+    {
+      "name": "Primer Proyecto de Educación Básica",
+      "year": 1983,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-primer-proyecto-de-educacion-basica-1983"
+    },
+    {
+      "name": "Programa Nacional de Educación Bilingüe",
+      "year": 1984,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-bilingual-intercultural"
+    },
+    {
+      "name": "Constitución Política de la República de Guatemala",
+      "year": 1985,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The catalog scopes constitutional instruments to stand-alone education provisions or amendments, so the full constitution is outside this audit’s inclusion rule.",
+      "url": "https://siteal.iiep.unesco.org/politicas?eje=17&pais=11"
+    },
+    {
+      "name": "Ley de Alfabetización",
+      "year": 1986,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-alfabetizacion-1986"
+    },
+    {
+      "name": "Ley de Universidades Privadas",
+      "year": 1987,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-universidades-privadas-1987"
+    },
+    {
+      "name": "Segundo Proyecto de Educación Básica",
+      "year": 1988,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-segundo-proyecto-de-educacion-basica-1988"
+    },
+    {
+      "name": "Ley de Educación Nacional",
+      "year": 1991,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-educacion-nacional-1991"
+    },
+    {
+      "name": "Programa Nacional de Autogestión para el Desarrollo Educativo",
+      "year": 1993,
+      "kind": "program",
+      "id": "guatemala-pronade",
+      "verdict": "present",
+      "problem": "The summary says PRONADE was formalized in 1996 after the Peace Accords. Acuerdo 457-96 superseded an earlier formal agreement, 768-93. Acuerdo 457-96 is dated 22 October, and the final peace agreement was signed on 29 December 1996.",
+      "url": "https://biblioteca.usac.edu.gt/tesis/04/04_8033.pdf#page=67",
+      "supportingUrl": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/gt961229agreementonfirmandlastingpeace28esp29.pdf",
+      "note": "Round 8 second read: fixed in research/documented/fixes-10.json. Acuerdo Gubernativo 768-93 of 17 December 1993 created the program and Acuerdo 457-96 of 22 October 1996 replaced it, before the final peace agreement of 29 December 1996; the start year is now 1993, the creating instrument."
+    },
+    {
+      "name": "Dirección General de Educación Bilingüe Intercultural (DIGEBI)",
+      "year": 1995,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "guatemala-bilingual-intercultural",
+      "url": "https://www.segeplan.gob.gt/downloads/PDSP/InfPD2015.pdf",
+      "note": "The PRONEBI entry expressly covers its institutionalization as DIGEBI."
+    },
+    {
+      "name": "Ley de Institutos de Educación por Cooperativa de Enseñanza",
+      "year": 1995,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-institutos-de-educacion-por-cooperativa-1995"
+    },
+    {
+      "name": "Acuerdo Gubernativo 165-96",
+      "year": 1996,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "guatemala-acuerdo-gubernativo-165-96-1996"
+    },
+    {
+      "name": "Programa Proescolar",
+      "year": 1996,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "MINEDUC dates the pilot that formed Juntas Escolares. The formal closeout or transition to the subsequent parent organizations remains unverified.",
+      "url": "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/24460-InformederevisionnacionaldelaEducacionparaTodosGuatemala2000-2013Revisionnacional2015.pdf"
+    },
+    {
+      "name": "Comisión Paritaria para la Reforma Educativa",
+      "year": 1997,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "guatemala-comision-paritaria-para-la-reforma-educativa-1997"
+    },
+    {
+      "name": "Proyecto de Reforma de la Educación Básica",
+      "year": 1997,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-proyecto-de-reforma-de-la-educacion-basica-1997"
+    },
+    {
+      "name": "Ley de Administración de Edificios Escolares",
+      "year": 1998,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The 1998 promulgation is documented. The recent university minutes cited in search results did not return a usable copy to the checker, and copied ministry legal-framework lists do not establish status.",
+      "url": "https://secgen.usac.edu.gt/actascsu/archivos/ACTA_No_14-2025.pdf#page=171"
+    },
+    {
+      "name": "Proyecto de Universalización de la Educación Básica",
+      "year": 2001,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "guatemala-proyecto-de-universalizacion-de-la-educacion-2001"
+    },
+    {
+      "name": "Acuerdo Gubernativo 526-2003, Creación del Viceministerio de Educación Bilingüe e Intercultural",
+      "year": 2003,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "guatemala-acuerdo-gubernativo-526-2003-creacion-del-2003"
+    },
+    {
+      "name": "Acuerdo Gubernativo 22-2004, Generalización de la Educación Bilingüe Multicultural e Intercultural en el Sistema Educativo Nacional",
+      "year": 2004,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "guatemala-acuerdo-gubernativo-22-2004-generalizacion-de-la-2004"
+    },
+    {
+      "name": "Evaluación de Graduandos",
+      "year": 2004,
+      "kind": "exam",
+      "verdict": "present",
+      "id": "guatemala-evaluacion-de-graduandos-2004"
+    },
+    {
+      "name": "Currículo Nacional Base",
+      "year": 2005,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Curriculum document, cited as a product of the education reform.",
+      "url": "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/24460-InformederevisionnacionaldelaEducacionparaTodosGuatemala2000-2013Revisionnacional2015.pdf"
+    },
+    {
+      "name": "Ley de Educación Especial para las Personas con Capacidades Especiales",
+      "year": 2007,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-educacion-especial-para-las-personas-con-2007"
+    },
+    {
+      "name": "Proyecto de Calidad Educativa y Ampliación de la Educación Secundaria",
+      "year": 2007,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "guatemala-proyecto-de-calidad-educativa-y-ampliacion-de-la-2007"
+    },
+    {
+      "name": "Acuerdo Gubernativo 225-2008",
+      "year": 2008,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Round 8 second read: the ministry’s internal organic regulation assigns functions among its own units, an operating rule (internal organization of a ministry).",
+      "url": "https://digef.edu.gt/marco-legal/"
+    },
+    {
+      "name": "Acuerdo Gubernativo 226-2008, La prestación del servicio público de educación es gratuita",
+      "year": 2008,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "guatemala-acuerdo-gubernativo-226-2008-la-prestacion-del-2008"
+    },
+    {
+      "name": "Consejo Nacional de Educación",
+      "year": 2008,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "guatemala-consejo-nacional-de-educacion-2008"
+    },
+    {
+      "name": "Mi Familia Progresa",
+      "year": 2008,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-mi-familia-progresa-2008"
+    },
+    {
+      "name": "Política de Educación Inclusiva para la Población con Necesidades Educativas Especiales con y sin Discapacidad",
+      "year": 2008,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-politica-de-educacion-inclusiva-para-la-2008"
+    },
+    {
+      "name": "Programa Académico de Desarrollo Profesional Docente",
+      "year": 2009,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-academico-de-desarrollo-profesional-2009"
+    },
+    {
+      "name": "Programa de Educación Primaria para Niñas y Niños con Sobreedad",
+      "year": 2009,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-de-educacion-primaria-para-ninas-y-2009"
+    },
+    {
+      "name": "Políticas Educativas",
+      "year": 2010,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-politicas-educativas-2010"
+    },
+    {
+      "name": "Programa Modalidades Flexibles para la Educación Media",
+      "year": 2011,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-modalidades-flexibles-para-la-educacion-2011"
+    },
+    {
+      "name": "Plan de Implementación Estratégica de Educación 2012-2016",
+      "year": 2012,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-plan-de-implementacion-estrategica-de-educacion-2012"
+    },
+    {
+      "name": "Programa Nacional de Lectura \"Leamos Juntos\"",
+      "year": 2013,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-nacional-de-lectura-leamos-juntos-2013"
+    },
+    {
+      "name": "Plan Estratégico de Educación 2016-2020",
+      "year": 2016,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-plan-estrategico-de-educacion-2016-2020-2016"
+    },
+    {
+      "name": "Ley de Alimentación Escolar",
+      "year": 2017,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-alimentacion-escolar-2017"
+    },
+    {
+      "name": "Programa Nacional de Educación Alternativa",
+      "year": 2017,
+      "kind": "program",
+      "verdict": "present",
+      "id": "guatemala-programa-nacional-de-educacion-alternativa-2017"
+    },
+    {
+      "name": "Plan Nacional de Educación para el Desarrollo Sostenible 2022-2035",
+      "year": 2022,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The planning horizon is documented. The date of formal approval still needs a source."
+    },
+    {
+      "name": "Acuerdo Nacional de Educación 2024-2035",
+      "year": 2024,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-acuerdo-nacional-de-educacion-2024-2035-2024"
+    },
+    {
+      "name": "Plan Estratégico Institucional 2025-2029",
+      "year": 2025,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "guatemala-plan-estrategico-institucional-2025-2029-2025"
+    },
+    {
+      "name": "Ley de Escuelas e Institutos Normales con Especialidades",
+      "year": 2026,
+      "kind": "law",
+      "verdict": "present",
+      "id": "guatemala-ley-de-escuelas-e-institutos-normales-con-2026"
+    }
+  ]
+}

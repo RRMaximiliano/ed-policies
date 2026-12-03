@@ -1,0 +1,164 @@
+{
+  "base": "9dac5b40",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T21:30:00Z",
+  "scope": "The 15 entries round 8 upgraded to documented (research/documented/upgrades-r8-1.json to upgrades-r8-4.json), every Spanish field read side by side with the English for hedges, effect sizes, units (percent, percentage points, standard deviations), populations, designs, tense and official names. Two of them also carry the Spanish updates for the English corrections in research/documented/fixes-14.json.",
+  "results": [
+    {
+      "id": "argentina-proyecto-de-formacion-continua-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-i-1998",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "Un estudio compara las escuelas que adoptaron el plan de desarrollo escolar con las que no lo adoptaron, a partir de una encuesta longitudinal de 176 escuelas de seis estados entre 1999 y 2001 (Carnoy et al. 2008). No encontró evidencia de que la participación mejorara los puntajes de portugués o matemáticas de una cohorte seguida de cuarto a sexto grado. Sin embargo, en regresiones a nivel de escuela que controlan por las tasas de promoción de 1998 y las características de las escuelas, las tasas de promoción en 2000 fueron más altas en las escuelas con plan (casi un 10 por ciento más altas en los grados 5 a 8 de las escuelas que se incorporaron en 1998), sin diferencias estadísticamente significativas en el abandono escolar para la mayoría de los grupos. Las escuelas optaron por participar o fueron seleccionadas y, para 2001, pocas seguían fuera del programa. Los autores señalan que las mayores tasas de promoción podrían reflejar que era más fácil pasar de grado, sin que hubiera más aprendizaje. La muestra reúne escuelas de Goiás, Mato Grosso do Sul, Pará y Rondônia, que se incorporaron en este proyecto, y escuelas de Pernambuco y Sergipe, que se incorporaron a partir de 1999 con FUNDESCOLA II. El estudio solo cubre el plan de desarrollo escolar y deja fuera el componente de normas mínimas, al que se destinó la mayor parte de los fondos.",
+          "after": "Un estudio compara las escuelas que adoptaron el plan de desarrollo escolar con las que no lo adoptaron, a partir de una encuesta longitudinal de 176 escuelas de seis estados entre 1999 y 2001 (Carnoy et al. 2008). No encontró evidencia de que la participación mejorara los puntajes de portugués o matemáticas de una cohorte seguida de cuarto a sexto grado. Sin embargo, en regresiones a nivel de escuela que controlan por las tasas de promoción de 1998 y las características de las escuelas, las tasas de promoción en 2000 fueron más altas en las escuelas con plan (casi un 10 por ciento más altas en los grados 5 a 8 de las escuelas que se incorporaron en 1998), sin diferencias estadísticamente significativas en el abandono escolar para la mayoría de los grupos. Las escuelas optaron por participar o fueron seleccionadas y, para 2001, pocas seguían fuera del programa. Los autores señalan que las mayores tasas de promoción podrían reflejar que era más fácil pasar de grado, y no que se aprendiera más. La muestra reúne escuelas de Goiás, Mato Grosso do Sul, Pará y Rondônia, que se incorporaron en este proyecto, y escuelas de Pernambuco y Sergipe, que se incorporaron a partir de 1999 con FUNDESCOLA II. El estudio solo cubre el plan de desarrollo escolar y deja fuera el componente de normas mínimas, al que se destinó la mayor parte de los fondos.",
+          "why": "English: higher pass rates \"may reflect easier promotion rather than more learning\". \"Sin que hubiera más aprendizaje\" read as a statement that there was no more learning; the new wording keeps the contrast inside the hedge."
+        }
+      ]
+    },
+    {
+      "id": "brazil-lei-n-11-274-2006",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-programa-um-computador-por-aluno-2009",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "Dos estudios sobre la distribución de 2010 no encuentran un efecto en los puntajes de las pruebas. Resende y Zoghbi (2017) comparan las escuelas participantes con escuelas públicas emparejadas antes y después de 2010. Encuentran que el número de computadoras por escuela y el uso pedagógico de las computadoras por parte de los docentes aumentaron en 2011 y 2012, y que esas mejoras luego se disiparon. No encuentran efectos estadísticamente significativos en los puntajes de matemáticas o portugués ni en el abandono escolar. Ferreira et al. (2026) aprovechan el límite de elegibilidad de 500 estudiantes y docentes en una regresión discontinua difusa y no encuentran efectos estadísticamente significativos en los puntajes de portugués o matemáticas de noveno grado en 2011. Muchas escuelas por encima del límite recibieron portátiles, por lo que esas estimaciones son imprecisas. Ningún estudio abarca las portátiles que compraron los estados y municipios bajo el régimen tributario.",
+          "after": "Ninguno de los dos estudios sobre la distribución de 2010 encuentra un efecto estadísticamente significativo en los puntajes de las pruebas en sus estimaciones preferidas. Resende y Zoghbi (2017) comparan las escuelas participantes con escuelas públicas emparejadas antes y después de 2010. Encuentran que el número de computadoras por escuela y el uso pedagógico de las computadoras por parte de los docentes aumentaron en 2011 y 2012, y que esas mejoras luego se disiparon. Sus estimaciones con emparejamiento por vecino más cercano para los puntajes de matemáticas y portugués y para el abandono escolar, que consideran las más robustas, son pequeñas, de signo variable y no estadísticamente significativas. Las estimaciones sin emparejamiento y con emparejamiento por kernel muestran una caída de unos 3 a 4 puntos en los puntajes de portugués en los grados 6 a 9, significativa al 5%, que las estimaciones por vecino más cercano no reproducen. Ferreira et al. (2026) aprovechan el límite de elegibilidad de 500 estudiantes y docentes en una regresión discontinua difusa y obtienen estimaciones positivas, pero no estadísticamente significativas, para los puntajes de portugués y matemáticas de noveno grado en 2011: de unos 107 a 131 puntos en la escala del Saeb, con intervalos de confianza del 95% tan amplios (de alrededor de -290 a 537 puntos) que incluyen efectos grandes tanto negativos como positivos. Ningún estudio abarca las portátiles que compraron los estados y municipios bajo el régimen tributario.",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        },
+        {
+          "field": "keyOutcomes[0].effect",
+          "before": "Sin efecto estadísticamente significativo",
+          "after": "Pequeño, de signo variable y no significativo en las estimaciones con emparejamiento preferidas",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        },
+        {
+          "field": "keyOutcomes[1].effect",
+          "before": "Sin efecto estadísticamente significativo",
+          "after": "No significativo en ningún año ni especificación; estimaciones mayormente negativas",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        },
+        {
+          "field": "keyOutcomes[3].effect",
+          "before": "Sin efecto estadísticamente significativo",
+          "after": "Positivo pero no significativo, con intervalos de confianza muy amplios",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "Al comparar las escuelas que recibieron el programa en 2010 con escuelas públicas emparejadas por puntaje de propensión, antes y después del programa, el estudio encuentra que el número de computadoras por escuela y el uso pedagógico de las computadoras e internet por parte de los docentes aumentaron en los primeros años y que esas mejoras luego se disiparon. No encuentra efectos estadísticamente significativos en los puntajes de matemáticas o portugués ni en las tasas de abandono escolar.",
+          "after": "Al comparar las escuelas que recibieron el programa en 2010 con escuelas públicas emparejadas por puntaje de propensión, antes y después del programa, el estudio encuentra que el número de computadoras por escuela y el uso pedagógico de las computadoras e internet por parte de los docentes aumentaron en los primeros años y que esas mejoras luego se disiparon, mientras que sus estimaciones preferidas para los puntajes de matemáticas y portugués y las tasas de abandono escolar son pequeñas, de signo variable y no estadísticamente significativas.",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        },
+        {
+          "field": "keyFindings[1]",
+          "before": "Mediante una regresión discontinua difusa que aprovecha el límite de 500 estudiantes y docentes por escuela, con 164 escuelas participantes en la evaluación nacional de 2011, el estudio no encuentra efectos estadísticamente significativos en los puntajes de portugués o matemáticas de noveno grado.",
+          "after": "Mediante una regresión discontinua difusa que aprovecha el límite de 500 estudiantes y docentes por escuela, con 164 escuelas participantes en la evaluación nacional de 2011, el estudio obtiene estimaciones positivas, pero no estadísticamente significativas, para los puntajes de portugués y matemáticas de noveno grado, con intervalos de confianza que incluyen efectos grandes de cualquier signo.",
+          "why": "English correction in research/documented/fixes-14.json: the studies report estimates that are not statistically significant, with their sign and size (Resende and Zoghbi: small, mixed sign in the preferred matched estimates; Ferreira et al.: positive, 107 to 131 Saeb points, very wide intervals), not \"no effect\"."
+        }
+      ]
+    },
+    {
+      "id": "mexico-proyecto-de-financiamiento-de-la-educacion-1998",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "En junio de 1998, el Banco Mundial aprobó un préstamo de US$180.2 millones para promover la equidad y la calidad en la educación superior mexicana. El proyecto buscaba ampliar el acceso de estudiantes que cumplían los requisitos académicos y necesitaban apoyo económico, y desarrollar instituciones de crédito educativo eficaces y financieramente sostenibles. El proyecto entró en vigor en octubre de 1999 y cerró en diciembre de 2006 tras dos prórrogas. Su componente principal financió créditos, un fondo de reserva, capacitación de personal, estudios y equipamiento para la Sociedad de Fomento a la Educación Superior (SOFES), una entidad de crédito educativo fundada en 1998 por universidades privadas de la federación FIMPES que para 2004 abarcaba a más de 40 de ellas. El segundo componente financió lo mismo para una entidad pública, el Instituto de Crédito Educativo del Estado de Sonora (ICEES).\n\nEl informe de cierre registra a 38,695 estudiantes que recibieron créditos, el 45 por ciento de ellos procedentes de familias de bajos ingresos según el criterio de focalización del proyecto.",
+          "after": "En junio de 1998, el Banco Mundial aprobó un préstamo de US$180.2 millones para promover la equidad y la calidad en la educación superior mexicana. Para ello debía mejorar el acceso de los estudiantes que cumplían los requisitos académicos pero necesitaban apoyo económico y crear instituciones de crédito educativo eficaces y financieramente sostenibles. El proyecto entró en vigor en octubre de 1999 y cerró en diciembre de 2006 tras dos prórrogas. Su componente principal financió créditos, un fondo de reserva, capacitación de personal, estudios y equipamiento para la Sociedad de Fomento a la Educación Superior (SOFES), una entidad de crédito educativo fundada en 1998 por universidades privadas de la federación FIMPES que para 2004 abarcaba a más de 40 de ellas. El segundo componente financió lo mismo para una entidad pública, el Instituto de Crédito Educativo del Estado de Sonora (ICEES).\n\nEl informe de cierre registra a 38,695 estudiantes que recibieron créditos, el 45 por ciento de ellos procedentes de familias de bajos ingresos según el criterio de focalización del proyecto.",
+          "why": "The style rules keep \"busca\" out unless the English says it; the English says the loan was \"to promote equity and quality ... by improving access ... and by building\" institutions. \"Ampliar\" also overstated \"improving\"."
+        }
+      ]
+    },
+    {
+      "id": "uruguay-programa-compromiso-educativo-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-becas-bicentenario-de-postgrado-2008",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-proyecto-ciencia-para-la-economia-del-2003",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-1781-de-2003-2003",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "Dos estudios cuasiexperimentales estiman cómo los exámenes cambiaron los resultados laborales de los egresados. MacLeod et al. (2017) aprovecharon la introducción escalonada de los exámenes por campo entre 2004 y 2007 para comparar a 146,052 egresados de 2003 a 2009 en programas con y sin un examen correspondiente. Una vez disponible el examen, los ingresos laborales de los egresados dependían menos de la reputación de su institución y más de sus propios puntajes en la prueba de admisión. Los ingresos laborales aumentaron alrededor de un 7 por ciento más en los programas que tuvieron un examen antes, un resultado que, según los autores, solo apunta a una posible mejora. Busso et al. (2025) compararon a quienes rindieron los exámenes entre 2006 y 2009 y quedaron justo por encima y por debajo del umbral para recibir la distinción nacional otorgada a los diez mejores puntajes. Encontraron que la distinción elevó los primeros ingresos laborales de quienes la recibieron entre un 7 y un 10 por ciento, con aumentos de alrededor del 16 por ciento para los egresados de instituciones de menor reputación y sin aumentos estadísticamente significativos para los de instituciones de élite. Los efectos duraron hasta cinco años. Ambos estudios miden el valor de los exámenes como señal para los empleadores. Ninguno mide si mejoraron el aprendizaje o la calidad de los programas, los objetivos declarados del decreto. La estimación del efecto de la distinción solo se aplica a estudiantes cercanos a los primeros puestos de cada campo. Dos estudios con diseños sólidos que responden a preguntas distintas respaldan una calificación de evidencia emergente.",
+          "after": "Dos estudios cuasiexperimentales estiman cómo los exámenes cambiaron los resultados laborales de los egresados. MacLeod et al. (2017) aprovecharon la introducción escalonada de los exámenes por campo entre 2004 y 2007 para comparar a 146,052 egresados de 2003 a 2009 en programas con y sin un examen correspondiente. Una vez disponible el examen, los ingresos laborales de los egresados dependían menos de la reputación de su institución y más de sus propios puntajes en la prueba de admisión. Los ingresos laborales aumentaron alrededor de un 7 por ciento más en los programas que tuvieron un examen antes, un resultado que los autores califican de indicativo. Busso et al. (2025) compararon a quienes rindieron los exámenes entre 2006 y 2009 y quedaron justo por encima y por debajo del umbral para recibir la distinción nacional otorgada a los diez mejores puntajes. Encontraron que la distinción elevó los primeros ingresos laborales de quienes la recibieron entre un 7 y un 10 por ciento, con aumentos de alrededor del 16 por ciento para los egresados de instituciones de menor reputación y sin aumentos estadísticamente significativos para los de instituciones de élite. Los efectos duraron hasta cinco años. Ambos estudios miden el valor de los exámenes como señal para los empleadores. Ninguno mide si mejoraron el aprendizaje o la calidad de los programas, los objetivos declarados del decreto. La estimación del efecto de la distinción solo se aplica a estudiantes cercanos a los primeros puestos de cada campo. Dos estudios con diseños sólidos que responden a preguntas distintas respaldan una calificación de evidencia emergente.",
+          "why": "The English hedge is \"a result the authors call suggestive\"; \"solo apunta a una posible mejora\" added \"mejora\" and changed the hedge. \"Indicativo\" is the plain equivalent."
+        },
+        {
+          "field": "keyOutcomes[2].effect",
+          "before": "Alrededor de un 7 por ciento más altos (resultado que apunta a una posible mejora)",
+          "after": "Alrededor de un 7 por ciento más altos (resultado indicativo)",
+          "why": "Same hedge as impactSummary: English \"(suggestive)\"."
+        }
+      ]
+    },
+    {
+      "id": "colombia-decreto-4807-de-2011-2011",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "El Decreto Supremo 003-2019-MIDIS de julio de 2019 aprobó la Estrategia de Gestión Territorial Primero la Infancia, a cargo del Ministerio de Desarrollo e Inclusión Social (MIDIS). La estrategia coordina a los gobiernos nacional, regionales y locales que prestan los servicios para garantizar que todos los niños, desde la gestación hasta los cinco años, reciban de forma prioritaria un paquete de servicios que contribuyen al desarrollo infantil temprano. El paquete integrado, definido en el marco de los programas presupuestales por resultados, abarca pruebas y controles prenatales para las gestantes. Para los menores de dos años incluye el documento nacional de identidad, los controles completos de crecimiento y desarrollo, las vacunas contra el neumococo y el rotavirus, la suplementación con hierro y las pruebas de hemoglobina. Incluye además acceso a la educación inicial a los tres años y agua clorada para consumo humano para los menores de cinco años. El decreto se aplica en todo el país y a todas las entidades públicas cuyas funciones guardan relación con la estrategia. La implementación se concentra en los distritos de los dos quintiles más pobres de cada departamento.\n\nDespués de realizar talleres con gobiernos regionales y locales en 2019 y probar sus herramientas en algunos distritos en 2020, el MIDIS puso a prueba el modelo operativo de la estrategia en 234 distritos de Cusco, Huancavelica, Piura y Ucayali entre enero y julio de 2021. En julio de 2021 comenzó a ampliarlo a todo el país (Macroconsult 2022). La aprobación de la estrategia fue una acción previa del préstamo para políticas de desarrollo Invertir en Capital Humano del Banco Mundial de 2020.",
+          "after": "El Decreto Supremo 003-2019-MIDIS de julio de 2019 aprobó la Estrategia de Gestión Territorial Primero la Infancia, a cargo del Ministerio de Desarrollo e Inclusión Social (MIDIS). La estrategia coordina a los gobiernos nacional, regionales y locales que prestan los servicios para garantizar que todos los niños, desde la gestación hasta los cinco años, reciban de forma prioritaria un paquete de servicios que contribuyen al desarrollo infantil temprano. El paquete integrado, definido en el marco de los programas presupuestales por resultados, abarca pruebas y controles prenatales para las gestantes. Para los menores de dos años incluye el documento nacional de identidad, los controles completos de crecimiento y desarrollo, las vacunas contra el neumococo y el rotavirus, la suplementación con hierro y las pruebas de hemoglobina. Incluye además acceso a la educación inicial a los tres años y agua clorada para consumo humano para los menores de cinco años. El decreto se aplica en todo el país y a todas las entidades públicas cuyas funciones guardan relación con la estrategia. La implementación se concentra en los distritos de los dos quintiles más pobres de cada departamento.\n\nDespués de realizar talleres con gobiernos regionales y locales en 2019 y probar sus herramientas en algunos distritos en 2020, el MIDIS puso a prueba el modelo operativo de la estrategia en 234 distritos de Cusco, Huancavelica, Piura y Ucayali entre enero y julio de 2021. En julio de 2021 comenzó a ampliarlo a todo el país (Macroconsult 2022). La evaluación considera el período de abril a julio de 2021 como el piloto propiamente dicho, porque hasta entonces no todos los distritos piloto podían usar aún el portal de datos de la estrategia. La aprobación de la estrategia fue una acción previa del préstamo para políticas de desarrollo Invertir en Capital Humano del Banco Mundial de 2020.",
+          "why": "English correction in research/documented/fixes-14.json: the pilot ran from January to July 2021, but the evaluation treats April to July as the pilot period proper, the about four months of exposure before the scale-up."
+        },
+        {
+          "field": "impactSummary",
+          "before": "Una evaluación del piloto de 2021 encargada por el MIDIS comparó los distritos piloto con distritos vecinos justo fuera de las cuatro regiones piloto (Macroconsult 2022). Una regresión discontinua en los límites regionales encontró que, durante el piloto, las instancias de articulación local de los distritos piloto fueron mucho más activas. La probabilidad de que tuvieran un miembro activo fue de 56 a 58 puntos porcentuales mayor, y tuvieron más sesiones y acuerdos. La mayoría de estas diferencias se disipó cuando la estrategia se amplió a los distritos de comparación. Un análisis de diferencias en diferencias de los registros mensuales de salud de enero de 2020 a agosto de 2021 (6,943 observaciones de distrito por mes) encontró un aumento de alrededor de 2.7 puntos porcentuales en la proporción de niños que recibieron suplementación oportuna con hierro. No encontró efectos en la obtención del documento de identidad, los controles, la vacunación ni la proporción de niños que recibieron el paquete completo. También encontró una disminución en la proporción que inició tratamiento contra la anemia, que los autores atribuyen a tendencias preexistentes. Los autores consideran que los resultados son preliminares. El piloto duró unos cuatro meses, los datos se agregan por distrito y tienen problemas de calidad, y los distritos de comparación empezaron a implementar la estrategia durante su ampliación. La evidencia se califica como emergente.",
+          "after": "Una evaluación del piloto de 2021 encargada por el MIDIS comparó los distritos piloto con distritos vecinos justo fuera de las cuatro regiones piloto (Macroconsult 2022). Una regresión discontinua en los límites regionales encontró que, durante el período del piloto de abril a julio de 2021, las instancias de articulación local de los distritos piloto fueron mucho más activas. La probabilidad de que tuvieran un miembro activo fue de 56 a 58 puntos porcentuales mayor, y tuvieron más sesiones y acuerdos. La mayoría de estas diferencias se disipó cuando la estrategia se amplió a los distritos de comparación. Un análisis de diferencias en diferencias de los registros mensuales de salud de enero de 2020 a agosto de 2021 (6,943 observaciones de distrito por mes) encontró un aumento de alrededor de 2.7 puntos porcentuales en la proporción de niños que recibieron suplementación oportuna con hierro. No encontró efectos en la obtención del documento de identidad, los controles, la vacunación ni la proporción de niños que recibieron el paquete completo. También encontró una disminución en la proporción que inició tratamiento contra la anemia, que los autores atribuyen a tendencias preexistentes. Los autores consideran que los resultados son preliminares. Los distritos piloto tuvieron solo unos cuatro meses de exposición (de abril a julio de 2021) antes de que comenzara la ampliación, los datos se agregan por distrito y tienen problemas de calidad, y los distritos de comparación empezaron a implementar la estrategia durante su ampliación. La evidencia se califica como emergente.",
+          "why": "English correction in research/documented/fixes-14.json: the pilot ran from January to July 2021, but the evaluation treats April to July as the pilot period proper, the about four months of exposure before the scale-up."
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "Una regresión discontinua difusa en los límites de las cuatro regiones piloto encontró que la probabilidad de que las instancias de articulación local tuvieran un miembro activo fue de 56 a 58 puntos porcentuales mayor en los distritos piloto durante el piloto de 2021. Un análisis de diferencias en diferencias con 6,943 observaciones de distrito por mes entre enero de 2020 y agosto de 2021 encontró un aumento de 2.7 puntos porcentuales en la proporción de niños que recibieron suplementación oportuna con hierro (cuadro 16), sin efecto en los demás indicadores de cobertura de servicios ni en el paquete integrado completo.",
+          "after": "Una regresión discontinua difusa en los límites de las cuatro regiones piloto encontró que la probabilidad de que las instancias de articulación local tuvieran un miembro activo fue de 56 a 58 puntos porcentuales mayor en los distritos piloto durante el período del piloto de abril a julio de 2021. Un análisis de diferencias en diferencias con 6,943 observaciones de distrito por mes entre enero de 2020 y agosto de 2021 encontró un aumento de 2.7 puntos porcentuales en la proporción de niños que recibieron suplementación oportuna con hierro (cuadro 16), sin efecto en los demás indicadores de cobertura de servicios ni en el paquete integrado completo.",
+          "why": "English correction in research/documented/fixes-14.json: the pilot ran from January to July 2021, but the evaluation treats April to July as the pilot period proper, the about four months of exposure before the scale-up."
+        }
+      ]
+    },
+    {
+      "id": "costa-rica-programa-de-informatica-educativa-1988",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-segundo-prestamo-individual-para-el-2012",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "El análisis con modelos multinivel comparó las 70 escuelas que el préstamo financió para adaptar a la Jornada Escolar Extendida y 85 escuelas elegidas por sus características comparables, sin selección aleatoria (27 de ellas también pasaron a la jornada extendida). Se aplicaron pruebas en mayo de 2015 y mayo de 2017 (unos 4,800 estudiantes de cuarto grado y 6,500 de octavo evaluados en 2017). No encontraron diferencias estadísticamente significativas entre los dos grupos en el cambio de los puntajes de comprensión lectora y matemáticas en cuarto grado (p = 0.75) ni en español, matemáticas, ciencias sociales y ciencias naturales en octavo grado (p de 0.26 a 0.77). Los autores señalan que muchas escuelas se habían adaptado un año escolar o menos antes de la segunda prueba.",
+          "after": "El análisis con modelos multinivel comparó las 70 escuelas que el préstamo financió para adaptar a la Jornada Escolar Extendida y 85 escuelas elegidas por sus características comparables, sin selección aleatoria (27 de ellas también pasaron a la jornada extendida). Se aplicaron pruebas en mayo de 2015 y mayo de 2017 (unos 4,800 estudiantes de cuarto grado y 6,500 de octavo evaluados en 2017). Los modelos no encontraron diferencias estadísticamente significativas entre los dos grupos en el cambio de los puntajes de comprensión lectora y matemáticas en cuarto grado (p = 0.75) ni en español, matemáticas, ciencias sociales y ciencias naturales en octavo grado (p de 0.26 a 0.77). Los autores señalan que muchas escuelas se habían adaptado un año escolar o menos antes de la segunda prueba.",
+          "why": "Verb agreement: the subject of the sentence was the singular \"El análisis\", with a passive sentence in between; the plural verb now has \"Los modelos\" as subject."
+        }
+      ]
+    },
+    {
+      "id": "trinidad-and-tobago-common-entrance-examination-1961",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-secondary-entrance-assessment-2001",
+      "verdict": "OK"
+    }
+  ]
+}

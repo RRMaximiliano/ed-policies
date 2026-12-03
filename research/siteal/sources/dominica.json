@@ -84,10 +84,18 @@
   "https://dsc.edu.dm/about/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Through an Act of Parliament": true,
+      "1972 : The Technical College commenced operations": true,
+      "1972: The Technical College commenced operations": false,
+      "1975 : The Sixth Form College was officially established": true,
+      "1975: The Sixth Form College was officially established": false,
+      "1983 : A merger between the Sixth Form College and the Technical College": true,
+      "1983: A merger between the Sixth Form College and the Technical College": false,
       "Board of Governors appointed by the Ministry of Education": true,
+      "Clifton Dupigny Community College (CDCC)": true,
+      "Through an Act of Parliament": true,
+      "established in 2002 through the amalgamation of the Clifton Dupigny Community College": true,
       "new academic semester starting January 20th": true
     }
   },
@@ -147,6 +155,14 @@
     "fetchedAt": "2026-12-02",
     "checks": {
       "Education Act 1997 Act 11 of 1997": true
+    }
+  },
+  "https://emonewsdm.com/story/budget-address-2026-27": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "the School Feeding Programme, the Textbook Programme, school transfer grants, and the Uniform Assistance Programme": true
     }
   },
   "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=48075": {
@@ -226,6 +242,15 @@
       "May-09": true
     }
   },
+  "https://www.dol.gov/sites/dolgov/files/ILAB/child_labor_reports/tda2024/Dominica.pdf": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "primary and secondary school children across the island": false,
+      "the Ministry of Education implements a Uniform and Textbook Assistance program": false
+    }
+  },
   "https://www.dominica.gov.dm/laws/1997/act11-1997.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -235,10 +260,10 @@
   "https://www.dominica.gov.dm/laws/2002/act4-2002.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Dominica State College Act 2002": true,
-      "9th May, 2002": true
+      "9th May, 2002": true,
+      "Dominica State College Act 2002": true
     }
   },
   "https://www.dominica.gov.dm/laws/2006/act13-2006.pdf": {
@@ -268,6 +293,15 @@
       "Education Trust Fund Act": true,
       "The Board may grant financial assistance to any student": true,
       "Parents requiring assistance complete an application form": true
+    }
+  },
+  "https://www.elibrary.imf.org/view/journals/002/2006/289/article-A001-en.xml": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programme established in 1996, to assist primary and secondary school students": true,
+      "Textbook Scheme": true
     }
   },
   "https://www.nab.gov.dm/index.php/about-us": {

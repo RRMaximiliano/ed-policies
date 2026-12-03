@@ -4,6 +4,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "conven.org") return "Grenada Ministry of Education, official CPEA results (reproduced by Conven)";
   if (host === "api.parliament.uk") return "UK Parliament, Historic Hansard";
   if (host === "pesaagora.com") return "Rosa María Torres, ACCESS";
   if (host === "cls-uk.org.uk") return "Anne Hickling-Hudson, University of the West Indies thesis";
@@ -36,7 +37,7 @@ const gaps = [
     summary: "Established a school attendance requirement for children of primary school age.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["the Elementary Education Ordinance of 1888"],
-    note: "The historical study reports that the 1920 instrument repeated the compulsory-attendance requirement. The 1888 law also addressed school administration. The search found no repeal or history showing that the 1920 measure superseded that broader law.",
+    note: "The historical account identifies the ordinance. The later attendance measures do not establish repeal of its wider school-administration provisions.",
   },
   {
     name: "Primary Education Ordinance (1907)",
@@ -49,7 +50,7 @@ const gaps = [
     summary: "Reclassified primary schools eligible for public support and extended pension eligibility to teachers in combined and lower division schools.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1907 the colonial government reclassified schools", "1907 ordinance"],
-    note: "Hansard and the historical study establish that this law succeeded the 1906 ordinance. The later sources identify the 1936 and 1976 framework laws but do not trace the replacement of the 1907 instrument itself.",
+    note: "The history identifies this as the replacement for the 1906 ordinance. The later sources do not date replacement or repeal of the 1907 text.",
   },
   {
     name: "Compulsory Education Ordinance (1920)",
@@ -62,7 +63,7 @@ const gaps = [
     summary: "Required school attendance from ages 6 to 14.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1920 the Compulsory Education Ordinance made school attendance mandatory"],
-    note: "The historical study calls the 1947 ordinance a further compulsory-attendance measure and links it to attendance officers. The sources do not state when the 1920 ordinance ceased to govern.",
+    note: "The history describes another compulsory-attendance ordinance in 1947. It does not state when the 1920 text ceased to govern.",
   },
   {
     name: "Compulsory Education Ordinance (1947)",
@@ -75,7 +76,7 @@ const gaps = [
     summary: "Appointed attendance officers to enforce compulsory school attendance.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1947 under another Compulsory Education Ordinance", "School Attendance Officers were appointed"],
-    note: "The historical account identifies the adoption of attendance officers under the 1947 ordinance and their abolition in 1958. The 2002 Act repeals Chapter 85. The identification of the 1947 ordinance as that chapter remains unverified.",
+    note: "Section 185 of the current Act repeals a compulsory-primary-education chapter. A statutory table linking Chapter 85 to the 1947 ordinance is still needed.",
   },
   {
     name: "Grenada Teachers College",
@@ -132,7 +133,7 @@ const gaps = [
     summary: "Consolidated education law and exempted teachers in government schools from a requirement to provide religious instruction.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["the Education Ordinance of 1936 laid down that religious instruction"],
-    note: "Grenada’s report to the UN confirms that the 1976 Education Act was Chapter 84 and was repealed in 2002. The available text does not identify the 1936 ordinance as the 1976 Act’s predecessor.",
+    note: "The history identifies the 1936 ordinance, but the revised Education Act identifies the 1976 predecessor only as Chapter 84 and gives no chain back to 1936.",
   },
   {
     name: "Head Teachers’ Pension Ordinance",
@@ -342,7 +343,7 @@ const gaps = [
     types: ['school-feeding', 'governance'],
     pops: ['early-childhood', 'primary', 'secondary'],
     summary: 'Sets out proposed school nutrition standards and how schools could implement them.',
-    note: "A 2023 research review dates establishment to December 2015 but cites the ministry’s final submission. The approval instrument and recent implementation evidence for this policy remain unverified.",
+    note: "The Food and Nutrition Council provides the 2015 text and the Healthy Caribbean Coalition reports implementation in 2017. Current evidence for the policy itself remains unverified.",
   },
   {
     name: 'Grenada Education Enhancement Project, Phase II',
@@ -447,7 +448,7 @@ const gaps = [
     nameLocal: "Education Act",
     instrument: { type: "law", reference: "Chapter 84, Laws of Grenada" },
     yearStart: 1976,
-    yearEnd: 2002,
+    yearEnd: 2005,
     active: false,
     types: ["governance"],
     pops: ["all"],
@@ -455,8 +456,8 @@ const gaps = [
     yearUrl: "https://digitallibrary.un.org/record/662417/files/CRC_C_GRD_2-EN.pdf",
     yearExpect: ["The Education Act of 1976 Chapter 84 Laws of Grenada", "was repealed in 2002"],
     statusUrl: "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap86-EDUCATION-ACT.pdf",
-    statusExpect: ["The Education Act (Chapter 84) is repealed", "Act No. 21 of 2002"],
-    note: "UNESCO identifies the 1976 law as the predecessor of Act 21 of 2002. The replacement expressly repeals Chapter 84. Grenada’s national report dates the repeal to 2002.",
+    statusExpect: ["The Education Act (Chapter 84) is repealed", "Act No. 21 of 2002", "4th April, 2005"],
+    note: "Act 21 of 2002 expressly repeals Chapter 84 (section 185) and commences on a date set by the Minister (section 186). The revised edition gives that commencement as 4 April 2005, so the repeal took effect in 2005. Grenada's national report gives 2002, the year the repealing Act was passed.",
   },
   {
     name: "Centre for Popular Education",
@@ -573,6 +574,53 @@ const gaps = [
     statusUrl: "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf",
     statusExpect: ["Actual Closing", "30-Sep-2019"],
     note: "The World Bank completion report names all four participating ministries and documents their joint work under the grant.",
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Student Loan Scheme (sixth loan)",
+    nameLocal: "Student Loan Scheme (Sixth Loan)",
+    instrument: { type: "program", reference: "Caribbean Development Bank board approval, 10 October 2002" },
+    yearStart: 2002,
+    yearEnd: 2012,
+    active: false,
+    types: ["higher-ed-access", "financing"],
+    pops: ["tertiary", "low-income"],
+    summary: "Financed loans for tertiary study and earmarked part of the funding for eligible students from low-income households.",
+    yearUrl: "https://www.caribank.org/sites/default/files/publication-resources/PCVR_Student-Loan-Scheme-Sixth-Loan_Grenada.pdf",
+    yearExpect: ["Student Loan Scheme (Sixth Loan)", "2002-10-10"],
+    statusUrl: "https://www.caribank.org/sites/default/files/publication-resources/PCVR_Student-Loan-Scheme-Sixth-Loan_Grenada.pdf",
+    statusExpect: ["Completion Date", "2012-04-27"],
+    note: "CDB records April 2012 as both actual completion and terminal disbursement. This is the sixth financing operation.",
+  },
+  {
+    name: "Caribbean Primary Exit Assessment (Grenada)",
+    nameLocal: "Caribbean Primary Exit Assessment",
+    instrument: { type: "program", reference: "Ministry of Education and Caribbean Examinations Council" },
+    yearStart: 2012,
+    active: true,
+    types: ["assessment"],
+    pops: ["primary"],
+    summary: "Combines classroom work with external tests to assess pupils at the end of primary school.",
+    yearUrl: "https://accreditation.gd/primary/",
+    yearExpect: ["In 2012, the Caribbean Primary Exit Assessment (CPEA) was introduced as a replacement for the CEE"],
+    statusUrl: "https://conven.org/grenada/news/official-summary-results-of-the-2026-caribbean-primary-exit-assessment/",
+    statusExpect: ["2026 Caribbean Primary Exit Assessment", "Internal Assessment", "External Assessment"],
+    note: "The National Accreditation Board dates introduction to 2012 and the first round to 2014. The row dates introduction.",
+  },
+  {
+    name: "Universal Secondary Education (2023 reinstatement)",
+    nameLocal: "Universal Secondary Education Policy",
+    instrument: { type: "program", reference: "Ministry of Education reinstatement, May 2023" },
+    yearStart: 2023,
+    active: true,
+    types: ["access"],
+    pops: ["secondary"],
+    summary: "Provides secondary school places to students who sit the primary exit assessment.",
+    yearUrl: "https://conven.org/grenada/news/official-summary-results-of-the-2026-caribbean-primary-exit-assessment/",
+    yearExpect: ["In May 2023, the Ministry of Education reinstated the policy of Universal Secondary Education"],
+    statusUrl: "https://conven.org/grenada/news/official-summary-results-of-the-2026-caribbean-primary-exit-assessment/",
+    statusExpect: ["in alignment with the Government of Grenada’s Universal Secondary Education Policy", "2026 Caribbean Primary Exit Assessment"],
+    note: "The 2026 official results statement explicitly dates the reinstatement. The catalog year is for that reinstatement.",
   },
 ];
 

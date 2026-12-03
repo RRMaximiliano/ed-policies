@@ -1,4 +1,12 @@
 {
+  "https://archivo.revistas.ucr.ac.cr/index.php/dialogos/article/download/18349/21299?inline=1": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Molina Jiménez": true
+    }
+  },
   "https://cgrfiles.cgr.go.cr/publico/docs_cgr/2023/SIGYD_D/SIGYD_D_2023014179.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -8,12 +16,32 @@
       "Ruta de la Educación 2022-2026": true
     }
   },
+  "https://costa-rica.justia.com/nacionales/leyes/ley-4770/gdoc/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1231 de 20 de noviembre de 1950": true,
+      "Ley Orgánica del Colegio de Licenciados en": true
+    }
+  },
   "https://ddc.mep.go.cr/sites/all/files/ddc_mep_go_cr/archivos/politica_educativa_para_la_promocion_de_idiomas_1.pdf": {
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
     "fetchedAt": "2026-12-01",
     "checks": {
       "2021-2040": false
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/464591468033272123/pdf/multi0page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "11/12/1991": true,
+      "BASIC EDUCATION": true,
+      "P006938": true,
+      "the Project, finally closed on September 30, 2000": true
     }
   },
   "https://idp.mep.go.cr/sites/all/files/idp_mep_go_cr/publicaciones/pnfp2025_idpugs.pdf": {
@@ -72,6 +100,16 @@
       "sesion ordinaria 11-2023": true,
       "lunes 17 de abril de 2023": true,
       "AC-CSE-94-11-2023": true
+    }
+  },
+  "https://mep.go.cr/sites/default/files/2023-09/dm-0561-04-2023-comunicaci%C3%B3n-fod-finalizaci%C3%B3n-pronie.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2023": true,
+      "Programa Nacional de Informática Educativa": true,
+      "dejar sin efecto el artículo": true
     }
   },
   "https://mep.go.cr/sites/default/files/2023-10/ruta-educacion.pdf": {
@@ -228,6 +266,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "PLANES 2026-2030": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53586&param2=58487&param3=3&param4=10": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley 4770": false,
+      "Ley Orgánica del Colegio de Licenciados y Profesores": false
     }
   },
   "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=10147&version=10857": {
@@ -845,6 +892,24 @@
       "13 de agosto del 2018": true
     }
   },
+  "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23244&param2=": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley Fundamental de Instrucción Pública": true,
+      "Ley N° 53 de 12 de agosto de 1885": true
+    }
+  },
+  "https://siteal.iiep.unesco.org/pais/costa_rica": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Plan de trabajo prioritario estratégico": true,
+      "Subsistema de Educación Indígena": true
+    }
+  },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/6126.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -955,6 +1020,35 @@
       "Escuela Normal Superior (1968)": true
     }
   },
+  "https://www.colypro.com/asamblea-general-ordinaria-n-o-115/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": true,
+      "Ley Orgánica Nº 4770": true,
+      "reformada mediante ley 9420": true
+    }
+  },
+  "https://www.colypro.com/wp-content/uploads/2025/09/POL-PRO-INC01-INCORPORACIONES-ve7-1.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "4770": false,
+      "9420": false,
+      "solicitud de incorporación": false
+    }
+  },
+  "https://www.imprentanacional.go.cr/editorialdigital/libros/historiaygeografia/cronologia_de_la_educacion_costarricense_edincr.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley General de Educación Común": true,
+      "Plan Nacional de Desarrollo Educativo": true
+    }
+  },
   "https://www.imprentanacional.go.cr/pub/2021/10/21/COMP_21_10_2021.html": {
     "status": 200,
     "contentType": "text/html",
@@ -970,8 +1064,10 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "10285": true,
-      "Ley General de Educación Común": true,
-      "26 de febrero de 1886": true
+      "26 de febrero de 1886": true,
+      "53 de 12 de agosto de 1885": true,
+      "Ley Fundamental de Instrucción Pública": true,
+      "Ley General de Educación Común": true
     }
   },
   "https://www.mep.go.cr/becas-postsecundaria": {
@@ -1288,6 +1384,18 @@
       "Artículo 23.-Transición": false
     }
   },
+  "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1950-1959/1950-1954/1950/D15F/7817D.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "20 de noviembre de 1950": false,
+      "4770 de 13 de octubre de 1972": true,
+      "Ley Nº 1231": true,
+      "Ley Orgánica del Colegio de Licenciados y Profesores": true,
+      "derogada en su totalidad por la ley": true
+    }
+  },
   "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1960-1969/1965-1969/1968/81FB/2C9BD.HTML": {
     "status": 200,
     "contentType": "text/html",
@@ -1295,6 +1403,14 @@
     "checks": {
       "DEROGADA TÁCITAMENTE EN SU TOTALIDAD": true,
       "Ley N° 5182 de 15 de febrero de 1973": true
+    }
+  },
+  "https://www.scielo.sa.cr/scielo.php?lng=en&nrm=iso&pid=S1409-47032025000300150&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "En 1988 la FOD pone en marcha el Programa de Informática Educativa": true
     }
   },
   "https://www.unacomunica.una.ac.cr/index.php/noviembre-2014/1481-Escuela_Normal_cumple_100_a%C3%B1os": {

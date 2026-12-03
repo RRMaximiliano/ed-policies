@@ -1,0 +1,548 @@
+{
+  "base": "be93db5c",
+  "model": "claude-opus-5-5 (group r8-2)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 8 group 2: FOUND results from research/evaluations/r8-2.json (8). Four upgraded; the Peru development policy loan's study was placed on the Primero la Infancia entry it evaluates, which is upgraded here instead. Four declined: three with no effect estimate, one whose evidence sits on that entry.",
+  "results": [
+    {
+      "id": "chile-programa-becas-bicentenario-de-postgrado-2008",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-becas-bicentenario-de-postgrado-2008",
+        "entryType": "documented",
+        "name": "Becas Chile Postgraduate Scholarship Program",
+        "nameLocal": "Programa Becas Bicentenario de Postgrado",
+        "country": "chile",
+        "instrument": {
+          "type": "program",
+          "reference": "Decreto Supremo 664 de 2008, Ministerio de Educación"
+        },
+        "yearStart": 2008,
+        "isActive": true,
+        "implementationStatus": "scaled-down",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Awards scholarships for postgraduate study abroad and sets conditions for returning to Chile after study.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://www.conicyt.cl/becasconicyt/files/2012/10/Decreto.664.2008.pdf",
+            "label": "CONICYT",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.conicyt.cl/becasconicyt/bases-normas/",
+            "label": "CONICYT",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-entrega-resultados-de-levantamiento-de-datos-a-becas-chile-y-anuncian-ajustes-del-instrumento",
+            "label": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-341575_informe_final.pdf",
+            "label": "Dirección de Presupuestos (impact evaluation)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/chile-round8.json"
+        },
+        "summaryLong": "Becas Chile was created in 2008 to bring Chile's public scholarships for study abroad into a single system. A presidential instruction of September 2008 set up a Committee of Ministers for advanced human capital training abroad, chaired by the Minister of Education and served by an executive secretariat, and Supreme Decree 664 of December 2008 set the rules for the 2009 awards: scholarships for study or research in any field and in any country other than Chile. CONICYT, the national science agency, ran the doctoral, master's, postdoctoral, medical subspecialty and doctoral internship scholarships, and units of the Ministry of Education ran scholarships for technicians, internships abroad for mathematics and science teachers, and a semester abroad for students of English teaching. Scholarships pay tuition and fees, a monthly allowance for the scholar and for a spouse or civil partner and children under 18, health insurance, return airfare for the scholar and family, language courses and visa costs. Since 2011 applicants must already be admitted to a program, and since 2020 the program has been run by ANID, the agency that replaced CONICYT.\n\nBetween 2008 and 2019 the program awarded 4,581 doctoral and 5,185 master's scholarships abroad (Araya et al. 2024). In 2026 the Ministry of Science reported that Becas Chile had awarded 12,589 scholarships to 11,340 people since its creation and that 1,666 former scholars were in declared breach of their obligations, owing the state about 92 billion pesos. It suspended the 2026 calls for master's and postdoctoral scholarships abroad while it reviews the program's design; doctoral scholarships abroad continue.",
+        "objectives": [
+          "Award scholarships for study or research in all fields of knowledge in any country other than Chile",
+          "Improve the coordination, management and dissemination of the public system of scholarships for study abroad",
+          "Increase the advanced human capital that Chile's science, technology and innovation need"
+        ],
+        "mechanisms": "Applicants apply to annual calls for each type of scholarship. Each application is scored, and for each call the program sets a cutoff score, not known to applicants, above which applicants are offered a scholarship. CONICYT, now ANID, ran most calls and Ministry of Education units ran those for technicians and teachers, under the policies of the Committee of Ministers. Scholars sign an agreement under which the state pays their study and living costs abroad, and they commit to return to Chile within a set period after their studies and to meet the other conditions of the scholarship; those in breach must repay it.",
+        "impactSummary": "The one evaluation is a regression discontinuity study by Chile's budget office of applicants from 2008 to 2019, comparing applicants just above and just below each call's cutoff score (Araya et al. 2024). Being offered a doctoral scholarship abroad had positive but statistically insignificant estimated effects on publications and citations five to ten years later (0.41 more publications after five years, 95 percent confidence interval -0.25 to 1.07), and no significant effect on winning Fondecyt research grants, formal employment or earnings; offers of master's scholarships abroad had no significant effects either. The study measures the effect of the offer, not of completing a degree, observes only Chilean records and formal private-sector jobs, so it misses work abroad and in the public sector, and recent cohorts have short follow-up. One well-identified but imprecise study supports an emerging rating.",
+        "keyOutcomes": [
+          {
+            "metric": "Publications five years after the offer, doctoral scholarships abroad",
+            "effect": "0.41 more, not statistically significant (95% CI -0.25 to 1.07)",
+            "source": "Araya et al. 2024"
+          },
+          {
+            "metric": "Citations ten years after the offer, doctoral scholarships abroad",
+            "effect": "21.9 more, not statistically significant",
+            "source": "Araya et al. 2024"
+          },
+          {
+            "metric": "Fondecyt research grants won within five years, doctoral scholarships abroad",
+            "effect": "No significant effect",
+            "source": "Araya et al. 2024"
+          },
+          {
+            "metric": "Worked at least six months in a formal private-sector job in year 8, doctoral scholarships abroad",
+            "effect": "7.6 percentage points higher, not statistically significant",
+            "source": "Araya et al. 2024"
+          },
+          {
+            "metric": "Monthly formal earnings in years 8 and 10, doctoral scholarships abroad",
+            "effect": "No significant effect",
+            "source": "Araya et al. 2024"
+          },
+          {
+            "metric": "Publications, citations, employment and earnings, master's scholarships abroad",
+            "effect": "No significant effect",
+            "source": "Araya et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Daniel Araya, Javier Peñafiel, Gonzalo Gaete and Sebastián Gallegos",
+            "year": 2024,
+            "title": "Evaluación de impacto: Programa Becas de Capital Humano Avanzado",
+            "methodology": "regression-discontinuity",
+            "journal": "Dirección de Presupuestos, Evaluación de Impacto",
+            "url": "https://www.dipres.gob.cl/597/articles-341575_informe_final.pdf",
+            "keyFinding": "A sharp regression discontinuity at each call's cutoff score, for applicants from 2008 to 2019, found that the offer of a doctoral scholarship abroad had positive but statistically insignificant effects on publications and citations (0.41 more publications after five years, 5,129 observations, 95% CI -0.25 to 1.07) and no significant effects on Fondecyt grants, formal private-sector employment or earnings; offers of master's scholarships abroad and of national scholarships had no significant effects either."
+          }
+        ]
+      },
+      "applied": [
+        "Read the DIPRES impact evaluation (sections 2, 4 to 8 and annex tables A.1, A.2 and A.9), Supreme Decree 664 of 2008 (scanned; read articles 1 to 3 from the page images) and the Ministry of Science's 2026 review of the program.",
+        "Kept Araya et al. 2024: a regression discontinuity at the award cutoff that reports Becas Chile's doctoral and master's scholarships abroad separately from the national scholarships. Rewrote the key finding from table 2 and the conclusions; the estimates are intention to treat and mostly not significant.",
+        "Rated emerging: one quasi-experimental study, well identified but imprecise, with null results on labor outcomes.",
+        "Added the DIPRES report as a source for the description (benefits, application rules, awards by year).",
+        "Duplicate check: no documented entry covers Becas Chile; the documented Chilean scholarship entries (Beca Vocación de Profesor, Decree 97 of 2013) are undergraduate programs."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "chile-proyecto-ciencia-para-la-economia-del-2003",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-proyecto-ciencia-para-la-economia-del-2003",
+        "entryType": "documented",
+        "name": "Science for the Knowledge Economy Project",
+        "nameLocal": "Proyecto Ciencia para la Economía del Conocimiento",
+        "country": "chile",
+        "instrument": {
+          "type": "program",
+          "reference": "World Bank project P077282"
+        },
+        "yearStart": 2003,
+        "yearEnd": 2007,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Funded research teams, doctoral training and links between researchers and industry.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://documents1.worldbank.org/curated/en/385861468014982049/pdf/ICR4910ICR0P071isclosed0Feb02802008.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P077282&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-141169_informe_final.pdf",
+            "label": "Dirección de Presupuestos (evaluation of the Associative Research Program)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/chile-round8.json"
+        },
+        "summaryLong": "The World Bank approved a US$25.26 million loan in May 2003 for the first phase of a planned six and a half year program to move Chile toward a knowledge-based economy; with the government's counterpart funds the project cost US$50.26 million. CONICYT, Chile's science and technology agency, carried it out as the Bicentennial Science and Technology Program (Programa Bicentenario de Ciencia y Tecnología, PBCT) from 2004. The project had three components: a stronger science, technology and innovation policy framework, with an independent advisory board, strategy work and monitoring and evaluation capacity; a stronger science base, through competitive grants for research teams known as research rings (Anillos), doctoral scholarships and research equipment; and links between researchers and industry, through research consortia with firms, scholarships for doctoral students doing thesis work in industry and support for Chilean researchers in international projects.\n\nBy the time the loan closed in March 2007, the project had set up 34 multidisciplinary research rings in science and technology, social sciences and Antarctic science and eight research consortia, placed 55 researchers in industry and awarded 575 doctoral scholarships, 517 in Chilean programs and 58 abroad. The government did not take up the planned second phase; it asked the World Bank for a new stand-alone operation instead and kept the program's instruments running with that loan or its own funds. In 2009 CONICYT merged the research rings and consortia into its new Associative Research Program (Programa de Investigación Asociativa, PIA).",
+        "objectives": [
+          "Support the development of an effective innovation system, with a coherent policy framework, high-quality and relevant science and technology activities, and links between the public and private sectors and with other countries",
+          "Improve the stock of human capital in Chile's science and technology sector"
+        ],
+        "mechanisms": "CONICYT ran the project through competitive calls. Research rings, groups of researchers from different institutions and disciplines, received about US$300,000 a year for three-year projects. Consortia joined universities, government laboratories and firms or regional agencies, which had to contribute cash or in kind. Doctoral students placed in industry received temporary scholarships that declined over time as the firm paid a growing share of their salary. Doctoral scholarships went to priority scientific fields, and competitive grants financed major research equipment. An advisory board and the project's monitoring system tracked indicators such as annual doctoral graduates, the private share of research spending and patent applications.",
+        "impactSummary": "The only comparison is an exploratory bibliometric study in the budget office's 2010 evaluation of CONICYT's Associative Research Program, which inherited the project's research rings and consortia (Salas et al. 2010). It compared the ISI publications, citations and journal impact of Chilean lead researchers in rings and consortia that began by 2007 with those of researchers on FONDECYT's review panels, matched by hand on field, in the three years before and after a common date. None of the difference-in-differences estimates was statistically significant: researchers in science and technology rings published 0.6 more ISI articles than their comparison group, with similar results for social science and Antarctic rings and for consortia. The authors call the study exploratory: samples were small (59 ring researchers and 56 comparisons in science and technology), matching on observed characteristics was not possible, the common date ignores the projects' different start years, and the study covers only rings and consortia, not the scholarships or other components. The evidence is rated low.",
+        "keyOutcomes": [
+          {
+            "metric": "ISI publications, lead researchers in science and technology rings against matched FONDECYT panel researchers",
+            "effect": "0.6 more, not statistically significant",
+            "source": "Salas et al. 2010"
+          },
+          {
+            "metric": "Accumulated journal impact index, science and technology rings",
+            "effect": "0.5 lower, not statistically significant",
+            "source": "Salas et al. 2010"
+          },
+          {
+            "metric": "ISI publications, researchers in consortia",
+            "effect": "1.5 more, not statistically significant",
+            "source": "Salas et al. 2010"
+          },
+          {
+            "metric": "Publications, citations and journal impact, all four groups (science and technology, social science and Antarctic rings, consortia)",
+            "effect": "No statistically significant difference from the comparison groups",
+            "source": "Salas et al. 2010"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Víctor Salas Opazo, Hugo Campos de Quiroz and Verónica Loewe Muñoz",
+            "year": 2010,
+            "title": "Informe final de evaluación: Programa Investigación Asociativa (PIA)",
+            "methodology": "difference-in-differences",
+            "journal": "Dirección de Presupuestos, Evaluación de Programas Gubernamentales",
+            "url": "https://www.dipres.gob.cl/597/articles-141169_informe_final.pdf",
+            "keyFinding": "An exploratory complementary study (annex 10) compared the ISI output of Chilean lead researchers in research rings and consortia that began by 2007, inherited from the Bicentennial Science and Technology Program, with researchers on FONDECYT review panels matched by hand on field, before and after a common date; no difference-in-differences estimate was statistically significant (0.6 more publications for the 59 science and technology ring researchers against 56 comparisons)."
+          }
+        ]
+      },
+      "applied": [
+        "Read the 2007 Implementation Completion and Results Report (data sheet, sections 1 to 3 on objectives, components, phases and research rings) and the 2010 DIPRES evaluation of the Associative Research Program (executive summary, program history and annex 10).",
+        "Kept Salas et al. 2010, annex 10: a difference-in-differences comparison with a hand-matched comparison group for the research rings and consortia the program inherited from the PBCT, which this loan financed from 2004. All estimates are null and the authors call the study exploratory; impactSummary says it covers only that component.",
+        "Rated low: one exploratory comparison with small samples, hand matching and a common date for projects that started in different years.",
+        "Added the DIPRES report as a source for the program's later history.",
+        "Duplicate check: no documented entry covers the PBCT, the research rings or the Associative Research Program."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-decreto-1781-de-2003-2003",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-decreto-1781-de-2003-2003",
+        "entryType": "documented",
+        "name": "Higher education quality examinations (ECAES)",
+        "nameLocal": "Decreto 1781 de 2003",
+        "acronym": "ECAES",
+        "country": "colombia",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 1781 de 2003"
+        },
+        "yearStart": 2003,
+        "yearEnd": 2009,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "assessment"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Regulated ECAES, mandatory national exams for final-year undergraduates, to assess their competencies and supply indicators on higher education quality.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://www.mineducacion.gov.co/1759/articles-86039_archivo_pdf.pdf",
+            "label": "Ministerio de Educación Nacional",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Intervencion-en-procesos-sociales-saber-pro.pdf",
+            "label": "Instituto Colombiano para la Evaluación de la Educación",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/colombia-round8.json"
+        },
+        "summaryLong": "Decree 1781 of June 2003 regulated the State Examinations of Higher Education Quality (Exámenes de Estado de Calidad de la Educación Superior, ECAES), official and compulsory tests for students in the final year of undergraduate programs, and repealed three earlier decrees of 2001 and 2002. The tests were to cover the core areas of knowledge of each profession or discipline. ICFES, the national testing agency, designed, administered and analyzed them, set their dates and called students through their institutions, which had to register all final-year students or face administrative action. The government publicly recognized the ten best scores in each core field of knowledge with a certificate, made excellence in the exams a criterion for public scholarships and gave top scorers priority for postgraduate loans; graduates could also sit the exams for a fee.\n\nField-specific exams were introduced in 55 fields between 2004 and 2007, starting with popular majors such as economics and industrial engineering, and institution-level scores were used in college rankings (MacLeod et al. 2017). The Constitutional Court struck down the article of Law 749 of 2002 on which the exams rested, in rulings of 2005 and 2007, which weakened enforcement; about 80 percent of eligible seniors took the exams in 2006 to 2009 (Busso et al. 2025). In 2009 Law 1324 and Decree 3963 replaced ECAES with the Saber Pro exam, a graduation requirement for all undergraduates.",
+        "objectives": [
+          "Check how far students in the final year of undergraduate programs have developed the competencies of their field",
+          "Supply information to build indicators of higher education quality that encourage institutional improvement and inform policy and decisions across the education system"
+        ],
+        "mechanisms": "ICFES, drawing on academic and professional communities, designed a test for each field and set the dates; institutions registered all their final-year students and passed results on to them. The exams had a general component, covering reading and English, and a field-specific one. The ten best scores in each field won a national distinction, handed out at a Ministry of Education ceremony and widely publicized, which gave priority for public scholarships and education loans. Institutions that did not register their students faced administrative action.",
+        "impactSummary": "Two quasi-experimental studies estimate how the exams changed graduates' labor market outcomes. MacLeod et al. (2017) used the staggered introduction of field exams between 2004 and 2007 to compare 146,052 graduates of 2003 to 2009 in programs with and without a matching exam: once an exam was available, graduates' earnings depended less on their college's reputation and more on their own admission test scores, and earnings rose about 7 percent more in programs with early exams, a result the authors call suggestive. Busso et al. (2025) compared 2006 to 2009 test-takers just above and below the cutoff for the national distinction for top-ten scores and found that it raised recipients' first earnings by 7 to 10 percent, with gains of about 16 percent for graduates of lower-reputation colleges and no significant gain for those of elite colleges, lasting up to five years. Both studies measure the exams' value as a signal to employers; neither measures whether the exams improved learning or program quality, the decree's stated aims, and the distinction estimate applies only to students near the top of each field. Two strong designs that answer different questions support an emerging rating.",
+        "keyOutcomes": [
+          {
+            "metric": "Earnings return to college reputation once a field exam existed (log daily earnings per unit of reputation)",
+            "effect": "Fell by 0.041",
+            "source": "MacLeod et al. 2017"
+          },
+          {
+            "metric": "Earnings return to the graduate's own admission test score (per 10 percentile points)",
+            "effect": "Rose by 0.017",
+            "source": "MacLeod et al. 2017"
+          },
+          {
+            "metric": "Average earnings in programs with early exam fields",
+            "effect": "About 7 percent higher (suggestive)",
+            "source": "MacLeod et al. 2017"
+          },
+          {
+            "metric": "Time to graduation in programs with exam fields",
+            "effect": "About a quarter of a year longer",
+            "source": "MacLeod et al. 2017"
+          },
+          {
+            "metric": "First formal earnings of national distinction recipients",
+            "effect": "7 to 10 percent higher",
+            "source": "Busso et al. 2025"
+          },
+          {
+            "metric": "First formal earnings of distinction recipients from lower-reputation colleges",
+            "effect": "About 16 percent higher",
+            "source": "Busso et al. 2025"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "W. Bentley MacLeod, Evan Riehl, Juan E. Saavedra and Miguel Urquiola",
+            "year": 2017,
+            "title": "The Big Sort: College Reputation and Labor Market Outcomes",
+            "methodology": "difference-in-differences",
+            "journal": "American Economic Journal: Applied Economics",
+            "doi": "10.1257/app.20160126",
+            "url": "https://evanriehl.github.io/papers/mrsu_bigsort.pdf",
+            "keyFinding": "Using the staggered introduction of field-specific exit exams in 2004 to 2007, for 146,052 graduates of 2003 to 2009 in 39 programs (581,802 earnings observations), exam availability reduced the earnings return to college reputation by 0.041 log points per unit of reputation and raised the return to graduates' own admission scores by 0.017 per 10 percentile points; earnings rose about 7 percent more and time to graduation lengthened by about a quarter of a year in programs with early exams."
+          },
+          {
+            "authors": "Matias Busso, Sebastián Montaño and Juan Muñoz-Morales",
+            "year": 2025,
+            "title": "Signaling Specific Skills and the Labor Market of College Graduates",
+            "methodology": "regression-discontinuity",
+            "journal": "Review of Economics and Statistics",
+            "doi": "10.1162/rest.a.1635",
+            "url": "https://juansmunoz.github.io/Distinction_Effect.pdf",
+            "keyFinding": "A regression discontinuity at the cutoff for the national distinction given to the top ten scores in each field-specific exit exam, for 198,742 graduates who took the exam in 2006 to 2009 and have formal earnings records, found that the award raised recipients' first earnings by 7 to 10 percent, and by about 16 percent for graduates of lower-reputation colleges, with effects lasting up to five years."
+          }
+        ]
+      },
+      "applied": [
+        "Read Decree 1781 of 2003 in full, MacLeod et al. 2017 (introduction, sections II.C and II.D, tables 1 to 3 and 6) and Busso et al. 2025 (abstract, sections 2 and 3, appendix A on the legal background and the award); checked both DOIs on Crossref.",
+        "Kept both studies. MacLeod et al. evaluate the rollout of the ECAES field exams this decree regulates; Busso et al. evaluate the top-ten distinction of article 7, using 2006 to 2009 ECAES takers (the second 2009 sitting was already held under Decree 3963).",
+        "Rated emerging rather than the search's moderate: both designs are strong, but each covers one channel (labor market signaling), they do not replicate each other, and neither measures the decree's stated aims.",
+        "Duplicate check: no documented entry covers ECAES or Saber Pro; the 2009 law that created Saber Pro (colombia-ley-1324-de-2009-2009) is a separate listed entry, rated none."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "colombia-decreto-4807-de-2011-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-decreto-4807-de-2011-2011",
+        "entryType": "documented",
+        "name": "Public school tuition and fee exemption",
+        "nameLocal": "Decreto 4807 de 2011",
+        "country": "colombia",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 4807 de 2011 (compiled into Decreto 1075 de 2015)"
+        },
+        "yearStart": 2011,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Exempts public school students from transition grade through grade 11 from academic and supplementary service fees.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=45080",
+            "label": "Función Pública, Gestor Normativo",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913",
+            "label": "Función Pública, Gestor Normativo",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/colombia-round8.json"
+        },
+        "summaryLong": "Decree 4807 of December 2011 made schooling free for all students enrolled from the transition grade, the last year of preschool, to grade 11 in state schools. Free schooling meant exemption from academic fees and from charges for complementary services, so state schools could no longer charge for either. Adult education cycles, the complementary cycle of teacher training schools, grades 12 and 13 and students in state schools not financed by the General System of Transfers (Sistema General de Participaciones) were left out of the allocation, and private providers contracted to teach public students could not charge them either. The decree cited Constitutional Court rulings that education is a fundamental right that must become free progressively, and Article 140 of Law 1450 of 2011, which required the transfers for free schooling to go directly to schools.\n\nThe exemption is financed from the quality share of the General System of Transfers for education, to which territorial governments may add their own funds. The Ministry of Education transfers the money directly to each school's Educational Services Fund, following a distribution method set by the National Planning Department with the Ministry and approved through the Conpes Social. The decree was later compiled into Decree 1075 of 2015, the education sector's single regulatory decree.",
+        "objectives": [
+          "Make education free in state schools from the transition grade to grade 11 by exempting students from academic fees and charges for complementary services",
+          "Remove fees as a barrier to access to and retention in preschool, primary and secondary education"
+        ],
+        "mechanisms": "Schools receive the free-schooling transfer in a separate account of their Educational Services Fund and spend it under the existing rules for those funds, plus new uses the decree added: school transport, extended and complementary school days with their food, transport and materials, the cost of issuing secondary school diplomas, and certificates, report cards, planners, codes of conduct and student cards. The money may not pay for school meals outside extended days, ICFES test-preparation courses, staff training or luxury spending. Principals must make sure no fee is charged at any point in the year and report spending every quarter to the education secretariat; governors and mayors of certified municipalities monitor its use through the Free Schooling Monitoring Information System. Principals, education secretaries, governors and mayors are jointly responsible for the information used to allocate the money.",
+        "impactSummary": "The only estimate of the decree's effect is an undergraduate thesis that applies differences in differences to household survey data for Colombia's 13 largest metropolitan areas from 2008 to 2019, comparing children aged 5 to 20 in the poorest three income deciles with those in deciles four to six before and after January 2012 (Rodríguez Hernández 2019). It finds that attendance rose 0.35 percentage points more among the poorest children, significant only at the 10 percent level, and no significant change in years of over-age for grade; the estimates for over-age by more than two years and for attendance at public rather than private schools failed the check for parallel pre-trends. Because the exemption covered every income group, the comparison measures only how much more the poorest gained, and the sample leaves out rural areas and smaller cities. The evidence is rated low.",
+        "keyOutcomes": [
+          {
+            "metric": "School attendance, children in income deciles 1 to 3 against deciles 4 to 6",
+            "effect": "0.35 percentage points higher (significant at the 10 percent level)",
+            "source": "Rodríguez Hernández 2019"
+          },
+          {
+            "metric": "Years of over-age for grade",
+            "effect": "No significant change",
+            "source": "Rodríguez Hernández 2019"
+          },
+          {
+            "metric": "Over-age by more than two years",
+            "effect": "2.4 percentage points lower, but pre-trends were not parallel",
+            "source": "Rodríguez Hernández 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Laura Camila Rodríguez Hernández",
+            "year": 2019,
+            "title": "Efectos de corto plazo del programa de gratuidad educativa básica y media en Colombia en cobertura y calidad",
+            "methodology": "difference-in-differences",
+            "journal": "Universidad de los Andes, undergraduate thesis (memoria de grado) in economics and political science",
+            "url": "https://repositorio.uniandes.edu.co/server/api/core/bitstreams/8fafde07-3712-4a99-9b0f-bef840759a83/content",
+            "keyFinding": "Differences in differences on the Gran Encuesta Integrada de Hogares for the 13 largest metropolitan areas, July 2008 to June 2019, comparing children in the three poorest income deciles with those in deciles four to six, found that attendance rose 0.35 percentage points more among the poorest after the January 2012 exemption (541,502 observations, significant at the 10 percent level) and no significant effect on years of over-age; the estimates for public-school attendance and for over-age by more than two years failed the parallel pre-trends check."
+          }
+        ]
+      },
+      "applied": [
+        "Read Decree 4807 of 2011 in full (Función Pública) and the Rodríguez Hernández thesis (sections IV to VII, the parallel-trends figures and the results table).",
+        "Kept the thesis: differences in differences with an income-based comparison group. Both groups were exempt, so the estimate is a differential effect; impactSummary says so and reports which outcomes failed the pre-trend check.",
+        "Dropped Castellar Paternina 2015 (Zona Próxima, doi 10.14482/zp.23.6239): a qualitative case study of one Barranquilla school whose quantitative part is six years of enrollment and dropout counts and simple correlations; dropout was falling from 2008, and the author concludes it is not directly related to the exemption. Not an effect estimate.",
+        "Rated low: one undergraduate thesis with a marginally significant differential estimate.",
+        "Duplicate check: no documented entry covers free schooling in Colombia; the Bogotá fee exemption studied by Barrera et al. is a separate, earlier program with no catalog entry."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+      "upgrade": true,
+      "entry": {
+        "id": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+        "entryType": "documented",
+        "name": "First Childhood Territorial Management Strategy",
+        "nameLocal": "Estrategia de Gestión Territorial Primero la Infancia",
+        "country": "peru",
+        "instrument": {
+          "type": "plan",
+          "reference": "Decreto Supremo 003-2019-MIDIS"
+        },
+        "yearStart": 2019,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "early-childhood"
+        ],
+        "summaryShort": "Coordinates national, regional and local governments to deliver a package of early childhood development services to children under six and pregnant women.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/2006/decreto-supremo-003-2019-midis2019-aprueba-estrategia-gestion-territorial-primero-infancia",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gob.pe/institucion/midis/normas-legales/285219-003-2019-midis",
+            "label": "MIDIS",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://busquedas.elperuano.pe/dispositivo/NL/2578189-3",
+            "label": "Diario Oficial El Peruano",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://evidencia.midis.gob.pe/wp-content/uploads/2022/08/IFE-EGTPI.pdf",
+            "label": "MIDIS, Serie Evaluaciones (pilot impact evaluation)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            2006
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/peru-round2.json"
+        },
+        "summaryLong": "Supreme Decree 003-2019-MIDIS of July 2019 approved the Primero la Infancia territorial management strategy, led by the Ministry of Development and Social Inclusion (MIDIS), to make sure that every child from gestation to age five receives, as a priority, a package of services that contribute to early childhood development, by coordinating the national, regional and local governments that provide them. The integrated package, defined under the results-based budget programs, covers prenatal tests and checkups for pregnant women; for children under two, a national identity document, complete growth and development checkups, pneumococcal and rotavirus vaccines, iron supplements and hemoglobin tests; access to preschool at age three; and chlorinated drinking water for children under five. The decree applies nationwide and to every public entity whose work bears on the strategy, with implementation focused on districts in the two poorest quintiles of their department.\n\nAfter workshops with regional and local governments in 2019 and tests of its tools in a few districts in 2020, MIDIS piloted the strategy's operating model in 234 districts of Cusco, Huancavelica, Piura and Ucayali between January and July 2021, and began scaling it up nationwide from July 2021 (Macroconsult 2022). Approval of the strategy was a prior action of the World Bank's Investing in Human Capital development policy loan of 2020.",
+        "objectives": [
+          "Ensure, as a priority, that every child from gestation to age five receives the integrated package of priority services for early childhood development",
+          "Coordinate the national, regional and local governments that deliver those services, strengthening synergies and eliminating duplication according to their roles and capacities",
+          "Follow each child by name so that local governments can see who is missing a service and act on it"
+        ],
+        "mechanisms": "Each local government organizes and leads a Local Coordination Body (Instancia de Articulación Local) that brings together service providers and civil society, divides the district into sectors, keeps the nominal register of children up to date and follows each child, raising alerts when a child or pregnant woman lacks a service and agreeing on solutions with providers or passing them to the region. Each regional government leads a Regional Coordination Body that organizes the supply of health, education and water services, finds coverage gaps and bottlenecks, and responds to local demands. At the national level the Interministerial Commission for Social Affairs coordinates the sectors, and MIDIS trains and advises subnational governments and provides data platforms and tools to monitor service delivery.",
+        "impactSummary": "An evaluation of the 2021 pilot commissioned by MIDIS compared pilot districts with neighboring districts just outside the four pilot regions (Macroconsult 2022). A regression discontinuity at the regional borders found that during the pilot, local coordination bodies in pilot districts were far more active, 56 to 58 percentage points more likely to have an active member and with more sessions and agreements, though most of these differences faded once the strategy was scaled up to the comparison districts. A difference-in-differences analysis of monthly health records from January 2020 to August 2021 (6,943 district-months) found a rise of about 2.7 percentage points in the share of children receiving timely iron supplementation, but no effect on identity documents, checkups, vaccination or the share of children receiving the full package, and a fall in the share starting anemia treatment that the authors attribute to pre-existing trends. The authors call the results early: the pilot lasted about four months, the data are district aggregates with quality problems, and comparison districts began implementing the strategy during the scale-up. The evidence is rated emerging.",
+        "keyOutcomes": [
+          {
+            "metric": "Local coordination body with at least one active member, pilot period",
+            "effect": "56 to 58 percentage points more likely",
+            "source": "Macroconsult 2022"
+          },
+          {
+            "metric": "Agreements formulated by the local coordination body, pilot period",
+            "effect": "About 2.8 more",
+            "source": "Macroconsult 2022"
+          },
+          {
+            "metric": "Share of children with timely iron supplementation",
+            "effect": "2.7 percentage points higher",
+            "source": "Macroconsult 2022"
+          },
+          {
+            "metric": "Share of children under 12 and under 24 months receiving the full integrated package",
+            "effect": "No significant effect",
+            "source": "Macroconsult 2022"
+          },
+          {
+            "metric": "Identity document by 30 days, complete checkups and rotavirus and pneumococcal vaccination",
+            "effect": "No significant effect",
+            "source": "Macroconsult 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Macroconsult",
+            "year": 2022,
+            "title": "Evaluación de impacto del Piloto de la Estrategia de Gestión Territorial “Primero la Infancia” (EGTPI)",
+            "methodology": "difference-in-differences",
+            "journal": "Ministerio de Desarrollo e Inclusión Social, Serie Evaluaciones",
+            "url": "https://evidencia.midis.gob.pe/wp-content/uploads/2022/08/IFE-EGTPI.pdf",
+            "keyFinding": "A fuzzy regression discontinuity at the borders of the four pilot regions found that pilot districts' local coordination bodies were 56 to 58 percentage points more likely to have an active member during the 2021 pilot, and a difference-in-differences analysis of 6,943 district-month observations from January 2020 to August 2021 found a 2.7 percentage point rise in the share of children receiving timely iron supplementation (table 16), with no effect on the other service coverage indicators or on the full integrated package."
+          }
+        ]
+      },
+      "applied": [
+        "The search log proposed this study for peru-inversion-en-capital-humano-2020, the World Bank development policy loan whose prior action was the approval of Supreme Decree 003-2019-MIDIS. Following the round 8 rule on loans and the programs they finance, the study is placed on the entry that best matches what it evaluates, this strategy, and the loan is declined with relatedId pointing here.",
+        "This entry was listed as none from the round g search (research/evaluations/g.json), which missed the MIDIS evaluation; the upgrade drops evidenceSearch, a listed-only field.",
+        "Read Supreme Decree 003-2019-MIDIS (articles 1 to 5, El Peruano copy at SITEAL), the Macroconsult report (executive summary, sections 4 and 5, tables 9, 10, 16 and 17; the PDF has outlined text, read by OCR from an Internet Archive copy because evidencia.midis.gob.pe did not respond) and the IEG review of the loan's completion report (PA 5).",
+        "Rated emerging: two quasi-experimental designs from one early evaluation, with short exposure and district-level data.",
+        "Note for the lead: the El Peruano link among this entry's sources now opens a later decree on nominal tracking for early childhood, not Decree 003-2019; left as it was."
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "chile-proyecto-de-financiamiento-para-resultados-en-la-2012",
+      "why": "The completion report's only comparison is first-year retention at project close, 73.8 percent at supported institutions against 67.4 percent at unsupported ones, with no baseline for each group and no adjustment for which institutions signed performance agreements, so it cannot separate the project from the type of institution; no effect estimate."
+    },
+    {
+      "id": "peru-inversion-en-capital-humano-2020",
+      "why": "The only effect evidence is the Macroconsult 2022 evaluation of the Primero la Infancia pilot, whose approval by Supreme Decree 003-2019-MIDIS was this loan's prior action; that strategy has its own entry, upgraded in this file, so the loan should link to it.",
+      "relatedId": "peru-estrategia-de-gestion-territorial-primero-la-2019"
+    },
+    {
+      "id": "peru-proyecto-para-la-mejora-de-la-calidad-de-la-2012",
+      "why": "The completion report's comparison, compiled by the project unit, is the change in institutions' own accreditation self-evaluation scores for 94 that received project services and 136 that did not, with no account of why institutions sought services and no measure of uncertainty; a self-rated score that the financed improvement plans target directly is not an effect estimate."
+    },
+    {
+      "id": "venezuela-centro-nacional-para-el-mejoramiento-de-la-1973",
+      "why": "The IDB note is written by the founder and the coordinator of Matemática Interactiva, a radio mathematics program CENAMEC ran in the 1990s, and reproduces group means from unpublished evaluations with no sample sizes, assignment or tests; it does not evaluate the center, and it gives no effect estimate that can be checked."
+    }
+  ]
+}

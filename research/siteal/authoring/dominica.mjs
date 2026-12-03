@@ -4,6 +4,8 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "emonewsdm.com") return "Dominica Ministry of Finance, 2026/27 budget address (EmoNews copy)";
+  if (host === "www.elibrary.imf.org") return "Government of Dominica, Growth and Social Protection Strategy (IMF copy)";
   if (host === "ufdcimages.uflib.ufl.edu") return "Dominica Herald, University of Florida collection";
   if (host === 'printery.dominica.gov.dm') return 'Dominica Official Gazette';
   if (host.endsWith('education.gov.dm')) return 'Dominica Ministry of Education';
@@ -30,7 +32,7 @@ const gaps = [
     summary: "Replaced the elementary education law and made provision for secondary education.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/10/28/78/00093/UF00102878_00093.pdf",
     yearExpect: ["Education Ordinance, 1949", "No. 3 of 1949"],
-    note: "The colonial return identifies the 1949 replacement of the Elementary Education Act. The 1997 Act repeals Cap. 103. The accessible versions and indexes do not link Cap. 103 to Ordinance No. 3 of 1949.",
+    note: "The UK return confirms the 1949 enactment. The 1997 Act repeals Chapter 103, but no revised-law table ties that chapter to Ordinance No. 3 of 1949.",
   },
   {
     name: "Dominica Agricultural Scholarship Ordinance",
@@ -41,7 +43,7 @@ const gaps = [
     types: ["tvet", "financing"],
     pops: ["tertiary"],
     summary: "Provided for an agricultural scholarship.",
-    note: "The UK colonial return lists the scholarship ordinance among the 1949 legislation. The early reports do not supply a reliable checked text of the ordinance’s title or a repeal or replacement.",
+    note: "The 1949 colonial return now supplies the ordinance title. A later scholarship law or history establishing repeal or replacement remains missing.",
   },
   {
     name: 'Education Trust Fund Act',
@@ -173,7 +175,7 @@ const gaps = [
     summary: 'Amends school attendance provisions and authorizes school searches in specified circumstances.',
     yearUrl: 'https://education.gov.dm/images/documents/education_laws/Education%20Amendment%20Act%202008%20Act%2010%20of%202008.pdf',
     yearExpect: ['Education (Amendment) Act, 2008', '27th November, 2008'],
-    note: "The ministry’s signed Act shows the 2008 changes, including the school search provision. UNESCO’s 2026 country study cites the 1997 Act as amended in 2008, but the checked public text of the principal Act predates these clauses. A current consolidated text is still needed.",
+    note: "The 2026 GEM country study confirms the 2008 amendment to the 1997 Act. No current consolidation verifies its operative clauses.",
   },
   {
     name: "Dominica Education Enhancement Project",
@@ -203,7 +205,7 @@ const gaps = [
     summary: 'Sets rules for school admissions, attendance, administration, staffing and school records.',
     yearUrl: 'https://www.dominica.gov.dm/laws/2011/Education%20Regulations%20No.7.pdf',
     yearExpect: ['Education Regulations', 'Gazetted 31st March, 2011'],
-    note: "The official ministry listings give the 2011 regulations. The 2025 Gazette located concerns the separate early childhood regulations. No qualifying current text or recent official citation to the 2011 regulations was found.",
+    note: "The government serves the 2011 instrument. Later preschool regulations are a separate instrument and a current consolidation or dated legal citation remains missing.",
   },
   {
     name: 'Education Sector Plan of the Commonwealth of Dominica 2020-2025',
@@ -316,6 +318,71 @@ const gaps = [
     statusUrl: "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf",
     statusExpect: ["Actual Closing", "30-Sep-2019"],
     note: "The World Bank completion report names all four participating ministries and documents their joint work under the grant.",
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Dominica Technical College",
+    nameLocal: "Technical College",
+    instrument: { type: "program", reference: "Government establishment at Stock Farm" },
+    yearStart: 1972,
+    yearEnd: 1983,
+    active: false,
+    types: ["tvet", "higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Provided postsecondary technical training at the Stock Farm campus.",
+    yearUrl: "https://dsc.edu.dm/about/",
+    yearExpect: ["1972 : The Technical College commenced operations"],
+    statusUrl: "https://dsc.edu.dm/about/",
+    statusExpect: ["1983 : A merger between the Sixth Form College and the Technical College"],
+    note: "The successor institution distinguishes the start of operations in 1972 from the formal inauguration in 1973. No founding instrument is online, so the year comes from the successor college's history.",
+  },
+  {
+    name: "Dominica Sixth Form College",
+    nameLocal: "Sixth Form College",
+    instrument: { type: "program", reference: "Government establishment of the Sixth Form College" },
+    yearStart: 1975,
+    yearEnd: 1983,
+    active: false,
+    types: ["higher-ed-access", "access"],
+    pops: ["secondary"],
+    summary: "Provided sixth-form education before merging with the Technical College.",
+    yearUrl: "https://dsc.edu.dm/about/",
+    yearExpect: ["1975 : The Sixth Form College was officially established"],
+    statusUrl: "https://dsc.edu.dm/about/",
+    statusExpect: ["1983 : A merger between the Sixth Form College and the Technical College"],
+    note: "The successor institution distinguishes the 1974 start of teaching from formal establishment in 1975. No founding instrument is online, so the year comes from the successor college's history.",
+  },
+  {
+    name: "Clifton Dupigny Community College",
+    nameLocal: "Clifton Dupigny Community College",
+    instrument: { type: "program", reference: "Government merger of the Sixth Form and Technical Colleges" },
+    yearStart: 1983,
+    yearEnd: 2002,
+    active: false,
+    types: ["higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Combined academic and technical studies in a public postsecondary college.",
+    yearUrl: "https://dsc.edu.dm/about/",
+    yearExpect: ["1983 : A merger between the Sixth Form College and the Technical College", "Clifton Dupigny Community College (CDCC)"],
+    statusUrl: "https://dsc.edu.dm/about/",
+    statusExpect: ["established in 2002 through the amalgamation of the Clifton Dupigny Community College"],
+    note: "No instrument for the 1983 merger is online, so the year comes from the successor college's history. The Dominica State College Act 2002 names the Clifton Dupigny Community College in its college system.",
+    urls: ["https://www.dominica.gov.dm/laws/2002/act4-2002.pdf"],
+  },
+  {
+    name: "National Textbook Scheme",
+    nameLocal: "National Textbook Scheme",
+    instrument: { type: "program", reference: "Ministry of Education textbook assistance scheme" },
+    yearStart: 1996,
+    active: true,
+    types: ["access", "financing"],
+    pops: ["primary", "secondary", "low-income"],
+    summary: "Helps primary and secondary school pupils obtain textbooks their families cannot afford.",
+    yearUrl: "https://www.elibrary.imf.org/view/journals/002/2006/289/article-A001-en.xml",
+    yearExpect: ["Textbook Scheme", "Programme established in 1996, to assist primary and secondary school students"],
+    statusUrl: "https://emonewsdm.com/story/budget-address-2026-27",
+    statusExpect: ["the School Feeding Programme, the Textbook Programme, school transfer grants, and the Uniform Assistance Programme"],
+    note: "The government dates the original assistance scheme to 1996 in its poverty strategy. Its 1999 UN report describes a later, expanded textbook-loan proposal.",
   },
 ];
 

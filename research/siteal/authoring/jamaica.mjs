@@ -32,6 +32,7 @@ function label(url) {
   if (host.endsWith('japarliament.gov.jm')) return 'Houses of Parliament of Jamaica';
   if (host.endsWith('heart-nsta.org')) return 'HEART/NSTA Trust';
   if (host.endsWith('vision2030.gov.jm')) return 'Planning Institute of Jamaica';
+  if (host.endsWith('iadb.org')) return 'Inter-American Development Bank';
   if (host.endsWith('worldbank.org')) return 'World Bank';
   if (host.endsWith('uwi.edu')) return 'University of the West Indies (ministry plan copy)';
   if (host.endsWith('un.org')) return 'United Nations in Jamaica';
@@ -584,6 +585,71 @@ export const G = [
     statusExpect: ["deemed in need of support by the National Education Inspectorate", "National School Learning and Intervention Programme"],
     urls: ["https://www.nei.org.jm/Inspection-Findings/Cycle-1-School-Inspection-Reports"],
     note: "Round 7 second read: the NEI report listing page carries no date, so status rests on an August 2026 Gleaner report of schools the NEI rated as needing support.",
+  },
+
+  // Round 8 landmark audit.
+  {
+    name: "Secondary school cost-sharing scheme",
+    nameLocal: "Cost Sharing Programme",
+    instrument: { "type":"program", "reference":"Ministry of Education and Culture, secondary school fees policy" },
+    yearStart: 1994,
+    yearEnd: 2007,
+    active: false,
+    types: ["financing", "access"],
+    pops: ["secondary"],
+    summary: "Required secondary schools to collect fees toward operating costs and provided financial assistance to students who could not pay.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/830691468771888579/pdf/multi-page.pdf",
+    yearExpect: ["cost-sharing scheme", "1994/95 school year"],
+    statusUrl: "https://jis.gov.jm/education-ministry-on-target-to-refund-tuition-fees-finance-ministry-allocates-750-million/",
+    statusExpect: ["Effective September 2007, the Government of Jamaica removed the obligatory mandated school fee charge"],
+    note: "The World Bank education sector review dates institutionalization to 1994/95. The 2007 removal applied to compulsory tuition.",
+  },
+  {
+    name: "Primary Education Support Project",
+    nameLocal: "Primary Education Support Project",
+    instrument: { "type":"program", "reference":"IDB operations JA0059 (1264/OC-JA) and JA-L1021 (2100/OC-JA)" },
+    yearStart: 2000,
+    yearEnd: 2015,
+    active: false,
+    types: ["access", "infrastructure"],
+    pops: ["primary"],
+    summary: "Funded school expansion and repairs, quality assurance and better administration of primary education.",
+    yearUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-585753267-7",
+    yearExpect: ["Primary Education Support Project", "in September 2000"],
+    statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-585753267-7",
+    statusExpect: ["Current Date of Final Disbursement: 31 December 2015"],
+    note: "The supplemental loan continued the original primary education project’s unfinished works and financed additional classrooms. The end year follows the supplemental operation.",
+  },
+  {
+    name: "Support for Education Sector Reform",
+    nameLocal: "Support for Education Sector Reform",
+    instrument: { "type":"program", "reference":"IDB operations JA-L1002, JA-L1024, JA-L1069 and JA-L1033" },
+    yearStart: 2008,
+    yearEnd: 2016,
+    active: false,
+    types: ["governance", "assessment", "teacher-reform"],
+    pops: ["primary", "secondary", "teachers"],
+    summary: "Provided policy-based loans tied to reforms of the education ministry, curriculum, teaching, school management and community relations, with some funds for schools and data systems.",
+    yearUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-72587807-4",
+    yearExpect: ["SUPPORT FOR EDUCATION SECTOR REFORM I, II, III", "DEC-02-2008"],
+    statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-72587807-4",
+    statusExpect: ["CURRENT DATE OF FINAL DISBURSEMENT", "JUL-30-2016"],
+    note: "One completion report covers the three linked operations. The latest actual disbursement was from the investment component of the second operation.",
+  },
+  {
+    name: "HEART training and youth-service merger law",
+    nameLocal: "Human Employment and Resource Training (Change of Name and Amendment) Act, 2019",
+    instrument: { "type":"law", "reference":"Act No. 20 of 2019 amending the Human Employment and Resource Training Act" },
+    yearStart: 2019,
+    active: true,
+    types: ["governance", "tvet"],
+    pops: ["secondary", "all"],
+    summary: "Renames the HEART Trust as the HEART/NSTA Trust and adds the functions of the National Youth Service, the Jamaican Foundation for Lifelong Learning and the Apprenticeship Board.",
+    yearUrl: "https://www.mof.gov.jm/wp-content/uploads/Public-Bodies-Approved-Estimates-of-Revenue-and-Expenditure-2025-26-comp._.pdf",
+    yearExpect: ["Human Employment and Resource Training (Change of Name and Amendment) Act, 2019"],
+    statusUrl: "https://www.mof.gov.jm/wp-content/uploads/Public-Bodies-Approved-Estimates-of-Revenue-and-Expenditure-2025-26-comp._.pdf",
+    statusExpect: ["HEART/NSTA Trust", "National Youth Service"],
+    note: "The amendment integrated national youth service and adult education into the training authority, expanding the original mandate.",
   },
 ];
 

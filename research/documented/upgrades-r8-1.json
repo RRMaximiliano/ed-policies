@@ -1,0 +1,680 @@
+{
+  "base": "be93db5c",
+  "model": "claude-opus-5-5 (group r8-1)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 8 group 1: FOUND results from research/evaluations/r8-1.json (11). Six upgraded, five declined (four with no effect estimate, one whose evidence sits on the upgraded FUNDESCOLA I entry).",
+  "results": [
+    {
+      "id": "argentina-proyecto-de-formacion-continua-2007",
+      "upgrade": true,
+      "entry": {
+        "id": "argentina-proyecto-de-formacion-continua-2007",
+        "entryType": "documented",
+        "name": "Lifelong Learning and Training Project",
+        "nameLocal": "Proyecto de Formación Continua",
+        "country": "argentina",
+        "instrument": {
+          "type": "program",
+          "reference": "World Bank project P095514"
+        },
+        "yearStart": 2007,
+        "yearEnd": 2013,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "adult-ed",
+          "tvet",
+          "access"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Supported vocational skills certification and basic education completion for adults and expanded training opportunities for unemployed youth.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P095514",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://documents1.worldbank.org/curated/en/563001468002422068/pdf/ICR29370P095510IC0disclosed07010140.pdf",
+            "label": "World Bank (Implementation Completion and Results Report)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/argentina-round8.json"
+        },
+        "summaryLong": "The World Bank approved a US$200 million loan in June 2007 to help Argentina's Ministry of Labor, Employment and Social Security consolidate and expand a lifelong learning and competency-based training system for disadvantaged adults aged 18 or older. The project ran from January 2008 to December 2013 in three areas. The first set competency-based occupational standards with sector bodies, certified training institutions, and trained, assessed and certified workers. The second financed provincial education ministries and subprojects so that out-of-school adults could finish primary or secondary school. The third, known in Argentina as Jóvenes con Más y Mejor Trabajo, served young people aged 18 to 24 with incomplete secondary schooling and little work experience through municipal employment offices, with career orientation workshops, second-chance education, vocational training and internships.\n\nBy closing, 109,143 workers had been certified against occupational standards and 94,194 adults had received primary or secondary education certificates, short of the 100,000 target. The youth program enrolled 602,050 young people, of whom 476,971 attended an orientation workshop, 377,475 went back to school, 80,060 took vocational training and 81,190 took internships, against a target of 145,600 internships. Two restructurings raised the funds for youth stipends from US$43 million to US$73 million.",
+        "objectives": [
+          "Consolidate, strengthen and increase the coverage of a lifelong learning and competency-based training system for disadvantaged adults aged 18 or older",
+          "Enhance the employability of participants who were unemployed",
+          "Improve the career opportunities of participants who were employed"
+        ],
+        "mechanisms": "The Ministry of Labor ran the project with its own staff and information systems. In each economic sector, occupational standards were developed, validated and registered with employers and workers, training institutes aligned their courses with them, and third-party assessment centers and certification bodies assessed and certified workers. Provincial education ministries and approved subprojects offered adult primary and secondary courses, paid partly against certificates awarded. Municipal employment offices enrolled young people in the youth program, which paid stipends for attending orientation workshops, school, training courses and internships with employers, and later paid bonuses for completing studies rather than attendance alone. A management information system linked participant records with social security data so the ministry could track formal employment after each activity.",
+        "impactSummary": "The planned impact evaluations were not carried out, and no study covers the adult basic education component. A Ministry of Labor evaluation of the sectoral vocational training courses taken in 2010 compared unemployed or informally employed participants registered at employment offices with nonparticipants matched on their characteristics, and found that participants were 3 percentage points more likely to hold a registered wage job in the following year (13 against 10 percent) and kept it longer (Castillo, Ohaco and Schleser 2014). It covers only part of the training financed by the project and cannot rule out differences in motivation between the groups. For the youth program, the completion report compares the 19.1 percent of young people who left it in 2008 to 2012 and found formal private jobs within a year with 9.6 percent of similar young people in the household survey, a comparison across data sources that the report itself says may overstate the effect (World Bank 2014).",
+        "keyOutcomes": [
+          {
+            "metric": "Probability of registered wage employment in the year after sectoral training, 2010 participants against matched nonparticipants",
+            "effect": "13 percent against 10 percent, 3 percentage points higher",
+            "source": "Castillo, Ohaco and Schleser 2014"
+          },
+          {
+            "metric": "Duration of registered employment after sectoral training",
+            "effect": "21 percent longer than for matched nonparticipants",
+            "source": "Castillo, Ohaco and Schleser 2014"
+          },
+          {
+            "metric": "Formal private employment within 12 months of leaving the youth program, 2008 to 2012",
+            "effect": "19.1 percent against 9.6 percent in a household survey comparison group, unadjusted",
+            "source": "World Bank 2014"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Victoria Castillo, Moira Ohaco and Diego Schleser",
+            "year": 2014,
+            "title": "Evaluación de impacto en la inserción laboral de los beneficiarios de los cursos sectoriales de formación profesional",
+            "methodology": "propensity-score",
+            "journal": "Oficina de País de la OIT para la Argentina, Documento de trabajo N° 6",
+            "url": "https://www.argentina.gob.ar/sites/default/files/evaluacion_de_impacto_en_la_insercion_laboral_de_los_beneficiarios_de_los_cursos_sectoriales_de_formacion_profesional.pdf",
+            "keyFinding": "Among unemployed or informally employed people registered at employment offices, those who took a sectoral vocational training course in 2010 had a 13 percent probability of registered wage employment in the following year, against 10 percent for nonparticipants matched by propensity score, and stayed in formal employment 21 percent longer."
+          },
+          {
+            "authors": "World Bank",
+            "year": 2014,
+            "title": "Argentina: Lifelong Learning and Training Project (P095514), Implementation Completion and Results Report",
+            "methodology": "descriptive",
+            "journal": "World Bank Implementation Completion and Results Report ICR2937",
+            "url": "https://documents1.worldbank.org/curated/en/563001468002422068/pdf/ICR29370P095510IC0disclosed07010140.pdf",
+            "keyFinding": "On average over 2008 to 2012, 19.1 percent of young people who left the youth employment program found a formal private sector job within 12 months, against 9.6 percent of a comparison group of similar young people followed in the household survey panel; the report notes that the two groups come from different sources and the gap may be an upper bound."
+          }
+        ]
+      },
+      "applied": [
+        "Read the 2014 Implementation Completion and Results Report: data sheet, objectives, components, outputs, monitoring and evaluation section (paragraphs 25 to 28 and 47 to 49) and Annex 3.",
+        "Read the 2014 ILO and Ministry of Labor working paper by Castillo, Ohaco and Schleser (summary, sections 3 and 4.1). Kept it as propensity-score: it matches 2010 sectoral training participants with nonparticipants registered at employment offices.",
+        "Kept the completion report as a descriptive study for the youth component only: it compares program leavers with a household survey group selected on age, schooling and employment status, without adjustment.",
+        "Rated low rather than emerging: the one matching study covers a subgroup of the trainees, the World Bank review of it asked for a difference-in-differences check for unobserved differences, and the youth comparison is unadjusted across data sources. Single matching studies are rated low in most of the catalog.",
+        "Duplicate check: no documented Argentine entry covers the project, its sectoral training or Jóvenes con Más y Mejor Trabajo.",
+        "Added the completion report to sources for the project description."
+      ],
+      "skipped": [
+        {
+          "field": "affectedPopulations",
+          "why": "Kept ['all']; the project served disadvantaged adults and youth aged 18 to 24, and no population value fits better."
+        }
+      ]
+    },
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-i-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-fundo-de-fortalecimento-da-escola-i-1998",
+        "entryType": "documented",
+        "name": "First School Improvement Project",
+        "nameLocal": "Fundo de Fortalecimento da Escola I",
+        "acronym": "FUNDESCOLA I",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "World Bank project P050762, loan 4311-BR"
+        },
+        "yearStart": 1998,
+        "yearEnd": 2001,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance",
+          "infrastructure",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Introduced school development plans and funded facilities and equipment for public primary schools in priority areas of northern and central-western Brazil.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://documents1.worldbank.org/curated/en/868611468021253213/pdf/multi0page.pdf",
+            "label": "World Bank",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/brazil-round8.json"
+        },
+        "summaryLong": "FUNDESCOLA I was the first of three World Bank loans in a program to improve public primary schools (grades 1 to 8) in Brazil's three poorest regions, the North, Northeast and Center-West. Approved in April 1998 with a US$62.5 million loan toward US$125 million in costs, it ran until June 2001 in the capital microregions of the North and Center-West, called Priority Attention Zones, where groups of neighboring municipalities worked with their state governments and the Ministry of Education. Most of the money (72 percent) went to bringing schools up to minimum operational standards: certification courses for uncertified teachers (Proformação), classroom furniture and equipment, and school-managed renovation. A smaller component launched the school development process, in which each school prepared a School Development Plan (Plano de Desenvolvimento da Escola, PDE) and received a grant for a School Improvement Project (Projeto de Melhoria da Escola, PME). The other components planned new school places and strengthened state and municipal education management.\n\nBy closing, 1,724 schools had development plans against a target of 401, 1,513 had received grants for their improvement projects, and the schools with plans enrolled about 1.2 million students, 54 percent of the children in the targeted areas. Classrooms meeting the minimum standards served 558,447 students, 41 percent against a target of more than half. The school development plan spread to municipal schools and was carried into FUNDESCOLA II, which extended the program to the Northeast.",
+        "objectives": [
+          "Strengthen primary schools and the public institutions responsible for them within a coordinated management framework",
+          "Increase participation, promotion and graduation rates and achievement levels of children in the North and Center-West capital microregions",
+          "Pilot the minimum operational standards model and launch a school-based development process to make schools more effective"
+        ],
+        "mechanisms": "The federal Ministry of Education ran the project with state and municipal education secretariats. Schools were checked against minimum operational standards for materials, staffing, equipment, furniture and facilities and received the inputs they lacked. For the school development process, a team of teachers, parents and the school council identified the school's main problems, wrote a development plan, and proposed an improvement project that the project funded directly to the school; municipal secretariats helped schools prepare the plans and technical advisers hired by the project monitored them. Microregion action programs coordinated state and municipal priorities.",
+        "impactSummary": "One study compares schools that adopted the school development plan with schools that did not, using a longitudinal survey of 176 schools in six states from 1999 to 2001 (Carnoy et al. 2008). It found no evidence that taking part improved the Portuguese or mathematics scores of a cohort followed from fourth to sixth grade, but in school-level regressions that control for 1998 pass rates and school characteristics, pass rates in 2000 were higher in plan schools (almost 10 percent higher in grades 5 to 8 for schools that joined in 1998), with no significant difference in dropout for most groups. The schools chose or were chosen to join, few schools remained outside the program by 2001, and the authors note that higher pass rates may reflect easier promotion rather than more learning. The sample pools schools in Goiás, Mato Grosso do Sul, Pará and Rondônia, which joined under this project, with schools in Pernambuco and Sergipe that joined from 1999 under FUNDESCOLA II, and covers only the school development plan, not the minimum standards component that took most of the funds.",
+        "keyOutcomes": [
+          {
+            "metric": "Portuguese and mathematics achievement, cohort followed from fourth to sixth grade",
+            "effect": "No evidence of an effect of participation",
+            "source": "Carnoy et al. 2008"
+          },
+          {
+            "metric": "Pass rate in grades 5 to 8 in 2000, schools that joined in 1998 against non-participating schools",
+            "effect": "Almost 10 percent higher, controlling for 1998 pass rates",
+            "source": "Carnoy et al. 2008"
+          },
+          {
+            "metric": "School dropout rate",
+            "effect": "Lower in plan schools, but few differences statistically significant",
+            "source": "Carnoy et al. 2008"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Martin Carnoy, Amber K. Gove, Susanna Loeb, Jeffery H. Marshall and Miguel Socias",
+            "year": 2008,
+            "title": "How schools and students respond to school improvement programs: The case of Brazil's PDE",
+            "methodology": "descriptive",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2006.04.005",
+            "keyFinding": "In a longitudinal survey of 176 participating and non-participating schools in six states from 1999 to 2001, the study found no evidence that the school development plan improved Portuguese or mathematics achievement, while pass rates rose more in participating schools; in regressions controlling for 1998 pass rates, the 2000 pass rate in grades 5 to 8 was almost 10 percent higher in schools that joined in 1998."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2001,
+            "title": "Brazil: Fundescola I, Implementation Completion Report",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/868611468021253213/pdf/multi0page.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read the FUNDESCOLA I Implementation Completion Report (objectives, components, outcomes and the school development process component) and the IEG review of FUNDESCOLA II.",
+        "Read Carnoy et al. 2008 in full from the archived CEPA copy of the article (the search URL now returns an HTML page; the DOI resolves to the publisher). Kept it as descriptive: it compares participating and non-participating schools with regression controls for baseline pass rates, without a design that handles how schools were selected. The search proposed quasi-experimental.",
+        "Rated low, not emerging, for the same reason, and because the achievement result is a null and the pass-rate result may reflect promotion policy.",
+        "Loan versus program: the study evaluates the school development plan (PDE), which FUNDESCOLA I introduced in 1998 and FUNDESCOLA II extended. No documented entry covers the PDE. Upgraded this entry as the one that launched the plan and that covers four of the six sample states, and said in impactSummary that the estimates pool both phases. FUNDESCOLA II is declined with relatedId pointing here.",
+        "Rewrote the keyFinding from the paper: the search draft did not give the size of the pass-rate difference."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations[0].url",
+          "why": "The CEPA URL in the search log now returns an HTML page; the paper was read from a web archive copy, so only the DOI is given."
+        }
+      ]
+    },
+    {
+      "id": "brazil-lei-n-11-274-2006",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-lei-n-11-274-2006",
+        "entryType": "documented",
+        "name": "Nine-Year Primary Education Law",
+        "nameLocal": "Lei nº 11.274",
+        "country": "brazil",
+        "instrument": {
+          "type": "law",
+          "reference": "Lei nº 11.274/2006"
+        },
+        "yearStart": 2006,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "access",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Extends compulsory primary education to nine years starting at age six and keeps it free in public schools.",
+        "evidenceQuality": "moderate",
+        "sources": [
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11274.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394compilado.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/brazil-round8.json"
+        },
+        "summaryLong": "Law 11.274 of 6 February 2006 amended Brazil's national education guidelines law (Lei 9.394) so that compulsory primary education (ensino fundamental) lasts nine years instead of eight, begins at age six instead of seven, and is free in public schools. It requires public authorities to enroll every child in primary education from age six and to count school-age children, with attention to those aged 6 to 14 and 15 to 16. Municipalities, states and the Federal District had until 2010 to make the change.\n\nThe 2001 National Education Plan (Lei 10.172) had already set nine years of primary education as a goal, and a few systems, including the states of Minas Gerais and Goiás, adopted it before the law. Under the law, school systems and schools chose when to switch between 2006 and 2010, which is the variation the evaluations use. Every student gained a year of primary school; students born between the old and new birthday cutoffs also started a year younger, and for many of them the new first year replaced the last year of preschool.",
+        "objectives": [
+          "Extend compulsory primary education from eight to nine years, free in public schools",
+          "Lower the starting age of compulsory primary education from seven to six",
+          "Require public authorities to enroll all children in primary education from age six"
+        ],
+        "mechanisms": "The law changed the national education guidelines law and left implementation to the municipal, state and Federal District school systems, which had until 2010 to reorganize primary schooling into nine grades starting at age six. Systems set the birthday cutoff for entry (states chose their own dates at first) and adapted curricula, teachers and classrooms for the added first year, often by moving six-year-olds out of preschool.",
+        "impactSummary": "Two studies use the staggered timing with which schools adopted the nine-year system, comparing schools that switched earlier with those that switched later in national test data, and both find gains in fifth-grade achievement of about a tenth of a standard deviation. Ryu, Helfand and Moreira (2020) estimate increases of 0.10 standard deviations in Portuguese and 0.12 in mathematics in the fifth year and about 0.06 in both subjects in the ninth year, along with lower grade repetition; Rosa, Martins and Carnoy (2019) estimate 0.10 in mathematics and 0.12 in reading in fifth grade. Schools and local governments chose when to adopt, so the estimates rest on the assumption that early and late adopters would otherwise have followed the same trends, which both studies test. The effects combine starting school a year earlier and spending a year longer in primary school before the test.",
+        "keyOutcomes": [
+          {
+            "metric": "Fifth-year Portuguese and mathematics test scores",
+            "effect": "0.10 and 0.12 standard deviations higher",
+            "source": "Ryu, Helfand and Moreira 2020"
+          },
+          {
+            "metric": "Ninth-year Portuguese and mathematics test scores",
+            "effect": "About 0.06 standard deviations higher in both subjects",
+            "source": "Ryu, Helfand and Moreira 2020"
+          },
+          {
+            "metric": "Grade repetition, fifth-year students",
+            "effect": "3.7 percentage points lower, from a base of 26 percent",
+            "source": "Ryu, Helfand and Moreira 2020"
+          },
+          {
+            "metric": "Fifth-grade mathematics and reading scores",
+            "effect": "0.10 and 0.12 standard deviations higher than in untreated schools",
+            "source": "Rosa, Martins and Carnoy 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Hanbyul Ryu, Steven M. Helfand and Roni Barbosa Moreira",
+            "year": 2020,
+            "title": "Starting early and staying longer: The effects of a Brazilian primary schooling reform on student performance",
+            "methodology": "difference-in-differences",
+            "journal": "World Development",
+            "doi": "10.1016/j.worlddev.2020.104924",
+            "url": "https://economics.ucr.edu/docs/helfand/Helfand%20Starting%20Early.pdf",
+            "keyFinding": "Using differences in the year public schools adopted the nine-year system, with school fixed effects and school-specific trends, the reform raised fifth-year Portuguese and mathematics scores by 0.10 and 0.12 standard deviations and ninth-year scores by about 0.06, and lowered grade repetition by 3.7 percentage points in the fifth year and 2.7 in the ninth."
+          },
+          {
+            "authors": "Leonardo Rosa, Marcelo Martins and Martin Carnoy",
+            "year": 2019,
+            "title": "Achievement gains from reconfiguring early schooling: The case of Brazil's primary education reform",
+            "methodology": "difference-in-differences",
+            "journal": "Economics of Education Review",
+            "doi": "10.1016/j.econedurev.2018.10.010",
+            "keyFinding": "Using the timing of national tests and of schools' adoption in a triple-difference design, the reform increased fifth-grade students' mathematics scores by 0.10 standard deviations and reading scores by 0.12 over gains in untreated schools, robust across treated cohorts and samples."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Marcelo L. Martins and Martin Carnoy",
+            "year": 2015,
+            "title": "The \"Quality of Quantity\": Achievement Gains from Adding a Year to Brazilian Primary Schooling",
+            "source": "Lemann Center, Stanford University, working paper",
+            "url": "https://lemanncenter.stanford.edu/sites/default/files/Brazil%20Additional%20Year%20Paper2_July_2015_Final.docx_0.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read the law on Planalto (articles 3 to 5; articles 1 and 2 were vetoed).",
+        "Read the Ryu, Helfand and Moreira manuscript (abstract, sections 3 and 6, Tables 2 and 3) and confirmed the World Development DOI on Crossref.",
+        "The search proposed the 2015 Martins and Carnoy working paper (0.22 to 0.26 standard deviations). It was published as Rosa, Martins and Carnoy (2019) in Economics of Education Review with smaller estimates (0.10 and 0.12). Cited the published article from its abstract (read through the Semantic Scholar record of the publisher abstract; the ScienceDirect page did not load) and kept the working paper, which I read, as a key reference only.",
+        "Rated moderate: two independent difference-in-differences studies in peer-reviewed journals, on national administrative test data, with pre-trend and robustness checks, agree on the size of the fifth-grade effect. Both rely on schools' choice of adoption year.",
+        "Duplicate check: no documented Brazilian entry covers the nine-year primary reform."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations[1].url",
+          "why": "The published article is paywalled; only the DOI is given."
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-um-computador-por-aluno-2009",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-um-computador-por-aluno-2009",
+        "entryType": "documented",
+        "name": "One Computer per Student Program",
+        "nameLocal": "Programa Um Computador por Aluno",
+        "acronym": "PROUCA",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Medida Provisória nº 472/2009, convertida na Lei nº 12.249/2010"
+        },
+        "yearStart": 2009,
+        "yearEnd": 2013,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "digital-inclusion"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Gave laptops and teacher training to more than 300 public schools in 2010 and let states and municipalities buy low-cost laptops through national purchasing and tax incentives.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/949/programa-computadora-estudiante-prouca-regimen-especial-adquisicion-computadoras-uso",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/mpv/472.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/publicacoes/avaliacao_de_politicas_publicas_expost.pdf/%40%40download/file",
+            "label": "Governo do Brasil",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            949
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/brazil-round8.json"
+        },
+        "summaryLong": "Brazil's federal government created the One Computer per Student Program (PROUCA) and a special tax regime for buying educational computers (RECOMPE) through Medida Provisória 472 of December 2009, converted into Lei 12.249 in 2010 and regulated by Decreto 7.243 of July 2010. PROUCA's stated objective was digital inclusion in federal, state and municipal public schools through the purchase and use of laptops with installed software and technical support, for use by students and teachers as a learning tool. Equipment had to be bought by public tender. Manufacturers that won the tender were relieved of IPI, PIS/PASEP, COFINS and import taxes on inputs, and laptops shipped directly to schools were exempt from IPI; states and municipalities could buy them through a federal electronic auction with a credit line from the development bank BNDES.\n\nThe program grew out of the One Computer per Student pilot (Um Computador por Aluno, UCA), tested in five schools in 2007. In its 2010 phase the federal government distributed about 150,000 laptops to more than 300 public schools across all states, with training for their teachers, and in six municipalities (the UCA Total experiment) gave a laptop to every student and teacher in every school. State or municipal secretariats chose the schools, which were to have at most 500 students and teachers, electricity, and the agreement of their staff.",
+        "objectives": [
+          "Promote digital inclusion in federal, state, Federal District and municipal public schools through the purchase and use of laptops, software and technical support",
+          "Provide laptops for educational use by public school students and teachers as a learning tool",
+          "Lower the cost of educational laptops for public school systems through a special tax regime for manufacturers"
+        ],
+        "mechanisms": "Laptops were bought through a public tender to minimum specifications set jointly by the Ministers of Education and Finance. In 2010 it sent laptops to schools chosen by state and municipal secretariats, which signed an adherence agreement, and paid for training of the schools' teachers. Under RECOMPE, the winning manufacturer bought inputs free of federal taxes and sold laptops to schools free of IPI, and state and municipal systems could buy further laptops from the national auction with BNDES financing. Each school and secretariat decided how the laptops were used, including whether students could take them home.",
+        "impactSummary": "Two studies of the 2010 distribution find no effect on test scores. Resende and Zoghbi (2017) compare participating schools with matched public schools before and after 2010 and find that computers per school and teachers' pedagogical use of computers rose in 2011 and 2012 and then faded, with no significant effect on mathematics or Portuguese scores or dropout. Ferreira et al. (2026) use the 500 students and teachers eligibility limit in a fuzzy regression discontinuity and find no significant effect on ninth-grade Portuguese or mathematics scores in 2011; many schools above the limit received laptops, so those estimates are imprecise. Neither study covers laptops bought by states and municipalities under the tax regime.",
+        "keyOutcomes": [
+          {
+            "metric": "Mathematics and Portuguese test scores, participating against matched schools",
+            "effect": "No significant effect",
+            "source": "Resende and Zoghbi 2017"
+          },
+          {
+            "metric": "School dropout rate",
+            "effect": "No significant effect",
+            "source": "Resende and Zoghbi 2017"
+          },
+          {
+            "metric": "Teachers reporting pedagogical use of computers, early grades, 2009 to 2011",
+            "effect": "19 to 22 percentage points higher, gone by 2015",
+            "source": "Resende and Zoghbi 2017"
+          },
+          {
+            "metric": "Ninth-grade Portuguese and mathematics scores, 2011",
+            "effect": "No significant effect",
+            "source": "Ferreira et al. 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Caio Cordeiro de Resende and Ana Carolina Zoghbi",
+            "year": 2017,
+            "title": "Tecnologia e Desempenho Escolar: Uma Avaliação de Impacto do Programa Um Computador por Aluno",
+            "methodology": "difference-in-differences",
+            "journal": "Economics and Politics Research Group, University of Brasília, Working Paper 78/2017",
+            "url": "https://econpolrg.com/wp-content/uploads/2017/08/eprg-wp-2017-78.pdf",
+            "keyFinding": "Comparing schools in the 2010 rollout with public schools matched by propensity score, before and after the program, the study finds that computers per school and teachers' pedagogical use of computers and the internet rose in the first years and then faded, with no significant effect on mathematics or Portuguese scores or dropout rates."
+          },
+          {
+            "authors": "Jayane Freires Ferreira, Edward Martins Costa, Ahmad Saeed Khan, Guilherme Irffi, Alex Felipe Rodrigues Lima and Felipe Resende Oliveira",
+            "year": 2026,
+            "title": "Avaliação de impacto do Programa Um Computador por Aluno no desempenho escolar",
+            "methodology": "regression-discontinuity",
+            "journal": "Estudos em Avaliação Educacional",
+            "doi": "10.18222/eae.v37.11072",
+            "url": "https://educa.fcc.org.br/scielo.php?lng=pt&nrm=iso&pid=S0103-68312026000100203&script=sci_arttext&tlng=pt",
+            "keyFinding": "Using the program's limit of 500 students and teachers per school in a fuzzy regression discontinuity, with 164 participating schools in the 2011 national assessment, the study finds no significant effect on ninth-grade Portuguese or mathematics scores."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Presidência da República",
+            "year": 2009,
+            "title": "Medida Provisória nº 472, de 15 de dezembro de 2009",
+            "source": "Presidência da República (Planalto)",
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/mpv/472.htm"
+          }
+        ]
+      },
+      "applied": [
+        "Read articles 6 to 14 of Medida Provisória 472 on Planalto (PROUCA and RECOMPE).",
+        "Read the Resende and Zoghbi working paper (abstract, sections 3 to 5, Tables 1 and 2) and the full text of Ferreira et al. 2026 on SciELO (program background, design, Tables 3 to 7).",
+        "Kept both studies. Resende and Zoghbi combine matching with difference-in-differences; mapped to difference-in-differences. Ferreira et al. is a fuzzy regression discontinuity with very wide confidence intervals, said in impactSummary.",
+        "Rated emerging, not the moderate the search proposed: one unpublished matched difference-in-differences and one imprecise discontinuity design, both on the 2010 federal distribution.",
+        "Rewrote summaryShort: the listed sentence described only the tax-incentive purchasing scheme, while the program also distributed laptops and teacher training to schools in 2010, which is what both studies evaluate.",
+        "Duplicate check: no documented Brazilian entry covers PROUCA or UCA; Plan Ceibal and Conectar Igualdad are other countries."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "mexico-proyecto-de-financiamiento-de-la-educacion-1998",
+      "upgrade": true,
+      "entry": {
+        "id": "mexico-proyecto-de-financiamiento-de-la-educacion-1998",
+        "entryType": "documented",
+        "name": "Higher Education Financing Project",
+        "nameLocal": "Proyecto de Financiamiento de la Educación Superior",
+        "country": "mexico",
+        "instrument": {
+          "type": "program",
+          "reference": "World Bank project P049895"
+        },
+        "yearStart": 1998,
+        "yearEnd": 2006,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access",
+          "financing"
+        ],
+        "affectedPopulations": [
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Financed a national student-loan agency for private higher education and strengthened a public student-loan agency in Sonora.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://documents1.worldbank.org/curated/en/262671468299088872/pdf/ICR0000436.pdf",
+            "label": "World Bank project database",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P049895&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
+            "label": "World Bank project database",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/mexico-round8.json"
+        },
+        "summaryLong": "The World Bank approved a US$180.2 million loan in June 1998 to promote equity and quality in Mexican higher education by improving access for academically qualified but financially needy students and by building effective, financially sustainable student loan institutions. The project became effective in October 1999 and closed in December 2006 after two extensions. Its larger component financed loans and a reserve fund for the Society for the Promotion of Higher Education (Sociedad de Fomento a la Educación Superior, SOFES), a student loan agency founded in 1998 by private universities of the federation FIMPES and covering more than 40 of them by 2004, together with staff training, studies and equipment. A second component did the same for the Student Loan Institute of the State of Sonora (Instituto de Crédito Educativo del Estado de Sonora, ICEES), a public agency.\n\nThe completion report counts 38,695 students who received loans, 45 percent of them from low-income families by the project's targeting measure.",
+        "objectives": [
+          "Improve access to higher education, particularly for academically qualified but financially needy students",
+          "Develop more effective and financially sustainable student loan institutions",
+          "Promote greater equity and quality in higher education"
+        ],
+        "mechanisms": "SOFES lent to students of its member private universities who had at least a 7 out of 10 grade average in upper secondary school; the universities administered the loans with it and carried the default risk. The share of tuition financed, between 20 and 80 percent, rose in steps with an economic need factor (the family income available per dependent child relative to tuition), and was higher for students offering property as collateral and in engineering and natural sciences. Students reapplied each semester, and a loan was renewed only if the student had passed the previous term and paid the interest due. ICEES lent to students in Sonora. The project funded both agencies' loan capital and reserve funds and their training, studies and equipment.",
+        "impactSummary": "The one effect estimate covers SOFES only (Canton and Blom 2004). A regression discontinuity among SOFES bachelor's students, comparing students just above and below the need-factor thresholds where the share of tuition financed steps up, found no systematic effect of a larger loan on grades at two thresholds; at the third, grades were 0.234 points higher on a 10-point scale in a sample of 270 students, but the difference lost significance once educational background was controlled for. In the authors' survey, SOFES borrowers had grade averages 0.175 points higher than students without a SOFES loan, with no difference in exams repeated, a comparison that may reflect who applies and is selected. The paper's estimate that financial aid raises university entry by 24 percentage points comes from a household survey question on any financial support, not from SOFES, and nothing estimates the effect of the Sonora loans.",
+        "keyOutcomes": [
+          {
+            "metric": "Grade average of SOFES bachelor's students just above against just below loan-size thresholds",
+            "effect": "No systematic effect at two thresholds; 0.234 points higher on a 10-point scale at the third, not significant with educational controls",
+            "source": "Canton and Blom 2004"
+          },
+          {
+            "metric": "Grade average, SOFES borrowers against students without a SOFES loan (survey)",
+            "effect": "0.175 points higher on a 10-point scale, observational",
+            "source": "Canton and Blom 2004"
+          },
+          {
+            "metric": "Share of exams repeated, SOFES borrowers against non-borrowers (survey)",
+            "effect": "No significant difference",
+            "source": "Canton and Blom 2004"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Erik Canton and Andreas Blom",
+            "year": 2004,
+            "title": "Can Student Loans Improve Accessibility to Higher Education and Student Performance? An Impact Study of the Case of SOFES, Mexico",
+            "methodology": "regression-discontinuity",
+            "journal": "World Bank Policy Research Working Paper 3425",
+            "url": "https://documents1.worldbank.org/curated/en/784811468753011040/pdf/wps3425.pdf",
+            "keyFinding": "Among SOFES bachelor's students near the need-factor thresholds that set the share of tuition financed, a larger loan had no systematic effect on grades at two thresholds and raised grades by 0.234 points on a 10-point scale at the third, an estimate that lost significance with educational background controls; in a survey, borrowers had 0.175-point higher grade averages than non-borrowers, which the authors say may reflect selection."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "World Bank",
+            "year": 2007,
+            "title": "Mexico: Higher Education Financing Project (P049895), Implementation Completion and Results Report",
+            "source": "World Bank",
+            "url": "https://documents1.worldbank.org/curated/en/262671468299088872/pdf/ICR0000436.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read the Implementation Completion and Results Report (data sheet, objectives, components, beneficiaries and indicators).",
+        "Read Canton and Blom 2004 (abstract, sections 5 and 6, Tables 2 to 4).",
+        "Kept the paper as a regression discontinuity, but rated low rather than emerging (the search's proposal): the discontinuity compares loan sizes among borrowers, not borrowing against not borrowing; its one significant estimate disappears with controls; the survey comparison is observational; and the 24 percentage point enrollment effect is for any financial aid in a household survey, not SOFES, so it is not reported as an effect of this project.",
+        "Nothing evaluates the Sonora (ICEES) component; said so in impactSummary.",
+        "Duplicate check: no documented Mexican entry covers SOFES, ICEES or student loans."
+      ],
+      "skipped": []
+    },
+    {
+      "id": "uruguay-programa-compromiso-educativo-2011",
+      "upgrade": true,
+      "entry": {
+        "id": "uruguay-programa-compromiso-educativo-2011",
+        "entryType": "documented",
+        "name": "Educational Commitment Program",
+        "nameLocal": "Programa Compromiso Educativo",
+        "country": "uruguay",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 2011,
+        "yearEnd": 2018,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "access",
+          "tutoring"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "low-income"
+        ],
+        "summaryShort": "Provided study grants, peer mentoring and education agreements to help upper secondary students stay in school.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/565/programa-compromiso-educativo",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://archivo.mides.gub.uy/33720/compromiso-cumplido",
+            "label": "Ministerio de Desarrollo Social",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://visualizador.gobiernoabierto.gub.uy/visualizador/api/repos/%3Apublic%3Aorganismos%3Amides%3AObservatorio_Afrodescendiente.wcdf/generatedContent",
+            "label": "MIDES (Observatorio Afrodescendiente)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            565
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/uruguay-round8.json"
+        },
+        "summaryLong": "Compromiso Educativo was an interinstitutional program of Uruguay's public education administration (ANEP), the Ministry of Social Development (MIDES), the Ministry of Education and Culture, the University of the Republic and the child and adolescent institute INAU, meant to help upper secondary students stay in public education and finish the second cycle of secondary school. Its first edition in 2011 served students entering the first year of upper secondary in 39 general and technical schools in eight departments; in 2012 it reached 63 schools in ten departments and added the second year.\n\nThe program had three parts. Peer reference spaces were weekly two-hour sessions, open to every student in a participating school, led by university or teacher-training students acting as peer mentors. Study grants (8,000 pesos a year in 2011 and 2012, paid in four installments) went to applicants ranked by a household deprivation index, with at least ten per school. Education agreements, signed by the student, the family and the school, set out each party's commitments; a follow-up agreement was required to collect the grant, and a closer accompaniment agreement was used for the most vulnerable students. In 2012, 4,343 of 6,946 applicants received a grant. The program ran until 2018.",
+        "objectives": [
+          "Improve the conditions for upper secondary students to stay in public education and complete the second cycle of secondary school",
+          "Develop educational strategies suited to each student, with peer learning based on cooperation among students",
+          "Help the most socioeconomically vulnerable students meet the direct and indirect costs of studying"
+        ],
+        "mechanisms": "Schools joined voluntarily, and in 2012 those with higher repetition and disengagement were given priority. Within each school, students applied for the grant online; MIDES computed a critical deprivation index for each applicant, each school received at least ten grants for its highest-ranked applicants, and the remaining grants were allocated by rank with 30 percent for Montevideo and 70 percent for the rest of the country. Schools could change the order only in writing and within their quota. Payment of the grant was conditional on the follow-up agreement, monitored through interviews and attendance. A pedagogical coordinator in each school ran the components and supervised the peer mentors, and regional coordinators supported groups of schools.",
+        "impactSummary": "One study compares 2012 grant recipients with applicants who did not receive a grant, matched on the characteristics used to rank them (Aguirre 2016). Among students on common support, receiving the grant lowered repetition for non-attendance, the study's measure of dropout, by more than 12 percentage points and raised the probability of passing the year by more than 14 points, with no detectable effect on enrollment in public education the following year; the effects were concentrated among students who were older for their grade and more vulnerable. The estimates cover the grant and its agreement, not the peer spaces, which were open to non-recipients, and rest on applicants being assigned by observable characteristics. An earlier ANEP and MIDES evaluation reports higher pass rates for participants than for other students in the same schools, but says the difference cannot be attributed to the program.",
+        "keyOutcomes": [
+          {
+            "metric": "Repetition for non-attendance, 2012 grant recipients against matched non-recipient applicants",
+            "effect": "More than 12 percentage points lower",
+            "source": "Aguirre 2016"
+          },
+          {
+            "metric": "Probability of passing the school year",
+            "effect": "More than 14 percentage points higher",
+            "source": "Aguirre 2016"
+          },
+          {
+            "metric": "Enrollment in public education the following year",
+            "effect": "No significant effect",
+            "source": "Aguirre 2016"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emilio Aguirre Imbriaco",
+            "year": 2016,
+            "title": "Impacto de ser becado del Programa Compromiso Educativo",
+            "methodology": "propensity-score",
+            "journal": "Universidad de la República, Departamento de Economía, Documentos de Trabajo 16/16",
+            "url": "https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/23417/1/DT%20E%202016-16.pdf",
+            "keyFinding": "Comparing 2012 grant recipients with applicants who did not receive a grant, matched by propensity score and exactly by school type, grade, sex and years behind, receiving the grant lowered repetition for non-attendance by more than 12 percentage points and raised promotion by more than 14 points, with no significant effect on enrollment in public education the next year."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Administración Nacional de Educación Pública and Ministerio de Desarrollo Social",
+            "year": 2014,
+            "title": "Informe de evaluación del programa Compromiso Educativo (Ediciones 2011-2012)",
+            "source": "ANEP (DIEE) and MIDES (DINEM)",
+            "url": "https://www.gub.uy/ministerio-desarrollo-social/sites/ministerio-desarrollo-social/files/documentos/publicaciones/1229.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read the Aguirre 2016 working paper (abstract, sections 4, 6.2 and 7) from a web archive copy; the University of the Republic repository refused the connection.",
+        "Read the 2014 ANEP and MIDES evaluation report (program description, objectives, selection and the 2012 results for technical schools).",
+        "Kept Aguirre 2016 as propensity-score. Grants were assigned by a deprivation index ranking among applicants, so matching on observables has a stated basis.",
+        "Dropped the ANEP and MIDES 2014 comparison (76.6 against 58.7 percent passing) as an evaluation study: it is unadjusted and the report says the difference cannot be attributed to the program. Kept the report as a key reference for the program description.",
+        "Rated low rather than emerging (the search proposal): one matching study in an unpublished master's thesis working paper, for the grant only; single matching studies are rated low in most of the catalog.",
+        "Duplicate check: no documented Uruguayan entry covers Compromiso Educativo."
+      ],
+      "skipped": []
+    }
+  ],
+  "declined": [
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-ii-1999",
+      "why": "The only study, Carnoy et al. 2008 on the school development plan (PDE), pools schools that joined under FUNDESCOLA I and II and is written up on brazil-fundo-de-fortalecimento-da-escola-i-1998, which introduced the plan; the IEG review of this loan says no effort was made to measure its effects, so this entry should name that one in relatedDocumented.",
+      "relatedId": "brazil-fundo-de-fortalecimento-da-escola-i-1998"
+    },
+    {
+      "id": "brazil-lei-n-15-100-2025",
+      "why": "The only study is the Ministry of Education's 2026 survey of teachers' perceptions of the first year of the restriction, with no comparison group; a perception survey is not an effect estimate."
+    },
+    {
+      "id": "mexico-primer-prestamo-para-politicas-de-desarrollo-de-2010",
+      "why": "The only evidence is an indicator in the 2016 completion report that correlates how far schools implemented the upper secondary reform (RIEMS) with graduates' employment, from an unpublished 2014 analysis shared with the Bank; the report gives no estimates and the comparison is cross-sectional and concerns the reform, not the loan."
+    },
+    {
+      "id": "mexico-segundo-prestamo-para-politicas-de-desarrollo-de-2012",
+      "why": "Same evidence as the first loan: a completion-report indicator correlating RIEMS implementation with graduates' employment, with no reported estimates and no comparison that separates the reform, let alone this loan."
+    },
+    {
+      "id": "mexico-tercer-prestamo-para-politicas-de-desarrollo-de-2013",
+      "why": "Both studies are cross-sectional correlations: the 2015 SEP and INSP study relates dropout to how many of six anti-dropout actions a school reported, actions chosen because they were significant in earlier models, and the 2017 SEMS note compares dropout in schools with and without dropout-scholarship recipients by pooled OLS with no baseline; neither separates the effect of the programs, and the scholarship would in any case sit better on mexico-programa-nacional-de-becas-2014."
+    }
+  ]
+}

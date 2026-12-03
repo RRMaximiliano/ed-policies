@@ -1,0 +1,78 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "colombia-decreto-1781-de-2003-2003",
+      "verdict": "UNDERSTATES",
+      "current": "Regulated national higher education examinations to assess students’ competencies and inform quality monitoring.",
+      "proposedSummary": "Regulated ECAES, mandatory national exams for final-year undergraduates, to assess their competencies and supply indicators on higher education quality.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1759/articles-86039_archivo_pdf.pdf",
+      "evidenceQuote": "son pruebas académicas de carácter oficial y obligatorio",
+      "note": "End year checked: Decree 3963 of 2009 has no express repeal clause, but the ICFES Saber Pro framework names Law 1324 and Decree 3963 of 2009 as the successor regulation of the exam, so 2009 stands under the successor rule."
+    },
+    {
+      "id": "colombia-decreto-1860-de-1994-1994",
+      "verdict": "OK",
+      "current": "Regulates school organization, institutional education projects, governing bodies and the provision of formal education.",
+      "note": "In scope: it regulates the General Education Law for a whole level of schooling. Decreto 1075 de 2015 compiles articles 14 and 20, so it stays active under the compiled-decree rule."
+    },
+    {
+      "id": "colombia-decreto-3011-de-1997-1997",
+      "verdict": "OK",
+      "current": "Regulates literacy and formal basic and upper secondary education for adults, including special integrated study cycles.",
+      "note": "In scope: it sets the rules of adult education as a level; compiled into Decreto 1075 de 2015."
+    },
+    {
+      "id": "colombia-decreto-4807-de-2011-2011",
+      "verdict": "OK",
+      "current": "Exempts public school students from transition grade through grade 11 from academic and supplementary service fees.",
+      "note": "In scope: it creates the fee exemption (gratuidad educativa); compiled into Decreto 1075 de 2015."
+    },
+    {
+      "id": "colombia-decreto-481-de-2025-2025",
+      "verdict": "OK",
+      "current": "Recognizes Indigenous communities’ own education system and sets rules for its governance, teaching and financing.",
+      "note": "Article 3 establishes the SEIP as state education policy; titles III to V set the political-organizational, pedagogical and administrative components and chapter VII its financing. Issued in 2025 with no repeal found."
+    },
+    {
+      "id": "colombia-ministerio-de-instruccion-publica-1886",
+      "verdict": "UNDERSTATES",
+      "current": "Establishes a ministry for public instruction, the predecessor of the current Ministry of National Education.",
+      "proposedSummary": "Creates the Ministry of Public Instruction, renamed the Ministry of National Education in 1928, which still formulates national education policy.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1",
+      "evidenceQuote": "El Ministerio de Educación Nacional fue creado mediante la ley 7ª de agosto 25 de 1886.",
+      "note": "The ministry dates its own creation to Law 7 of 1886 and records only renamings in 1923 and 1928 (Law 56 of 1927), so it is the same ministry, not a predecessor."
+    },
+    {
+      "id": "colombia-prestamo-birf-8354-co-2014",
+      "verdict": "DUPLICATE",
+      "current": "Financed student loans to improve access to higher education for disadvantaged students.",
+      "note": "Removed from the authoring table. ACCES II (P145782) is the second World Bank phase of ACCES, which the documented entry colombia-proyecto-acceso-con-calidad-a-la-educacion-2002 already covers (its summaryLong describes the second phase and the 2019 close; its source is the ACCES II completion report). Documented entries win. Audit item set to present with that id."
+    },
+    {
+      "id": "colombia-secretaria-de-instruccion-publica-1880",
+      "verdict": "OVERSTATES",
+      "current": "Established a national secretariat for public instruction and assigned its secretary oversight of public instruction and the national university.",
+      "proposedSummary": "Created a Secretariat of Public Instruction to take over education matters from the foreign affairs secretariat until the 1886 ministry replaced it.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1",
+      "evidenceQuote": "se creó la Secretaría de Instrucción Pública por la Ley 10ª de 1880 que reemplazó a la Secretaría del Exterior",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ley 10 de 1880, artículos 1 y 3",
+          "correct": "Ley 10 de 1880",
+          "evidenceUrl": "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1",
+          "note": "No source on the row shows the text of articles 1 and 3 or the national university oversight the summary claimed."
+        }
+      ]
+    },
+    {
+      "id": "colombia-unidad-administrativa-especial-de-alimentacion-2019",
+      "verdict": "OK",
+      "current": "Creates a unit within the education sector to set and develop national school feeding policy.",
+      "note": "Not a duplicate of the documented PAE entry (colombia-pae): Law 1955 of 2019, article 189, creates a new institution that runs the program."
+    }
+  ]
+}

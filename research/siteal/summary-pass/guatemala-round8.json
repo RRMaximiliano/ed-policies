@@ -1,0 +1,40 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "guatemala-acuerdo-gubernativo-165-96-1996",
+      "verdict": "OK",
+      "current": "Establishes education directorates in Guatemala’s departments to plan, direct, coordinate and implement ministry education actions.",
+      "evidenceUrl": "https://library.mineduc.gob.gt/mineduc/images/portal/ZACAPA/documents/Acuerdo_Gubernativo_165-96_-_Creacion_Direcciones_Departamentales.pdf",
+      "evidenceQuote": "como los órganos encargados de planificar, dirigir, coordinar y ejecutar las acciones educativas de cada departamento de la Republica",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://www.mineduc.gob.gt/mineduc/es/quienessomos/direcciones-departamentales/sacatepequez-cat/sacatepequez-baselegal",
+          "correct": "https://agn.gt/directores-departamentales-de-educacion-fechas-requisitos-y-como-aplicar-a-puestos-ofrecidos-por-el-mineduc",
+          "evidenceUrl": "https://agn.gt/directores-departamentales-de-educacion-fechas-requisitos-y-como-aplicar-a-puestos-ofrecidos-por-el-mineduc",
+          "note": "A directorate's base-legal list is a copied legal list, not status evidence. The June 2024 notice applies article 3 of the agreement to the current selection of departmental directors."
+        }
+      ],
+      "note": "Scope: kept. The agreement creates new deconcentrated bodies in every department to carry out the 1996 deconcentration of the education system, not a procedure or an internal assignment of functions."
+    },
+    {
+      "id": "guatemala-proyecto-de-calidad-educativa-y-ampliacion-de-la-2007",
+      "verdict": "OK",
+      "current": "Supported primary completion for overage students, flexible lower-secondary schooling and school management in low-income communities.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/372611468252263464/pdf/Guatemala000ED0Report000Sequence020.pdf",
+      "evidenceQuote": "through improved primary education completion rates for overage students, strengthened flexible lower secondary education",
+      "note": "Education share 85% (Secondary 74, Primary 11). Approval 6 March 2007, closing 30 November 2015."
+    },
+    {
+      "id": "guatemala-acuerdo-gubernativo-225-2008-2008",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Assigns responsibilities across the Education Ministry, including assessment, accreditation, bilingual education and education quality.",
+      "evidenceUrl": "https://digef.edu.gt/marco-legal/",
+      "evidenceQuote": "Acuerdo Gubernativo 225-2008, Reglamento Orgánico Interno del Ministerio de Educación",
+      "note": "Removed from the authoring table. The ministry's internal organic regulation assigns functions among its own units: an operating rule (internal organization of a ministry), not a policy."
+    }
+  ]
+}

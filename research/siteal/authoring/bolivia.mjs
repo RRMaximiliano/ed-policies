@@ -30,6 +30,8 @@ const RM0884 = 'https://www.minedu.gob.bo/files/publicaciones/veaye/dgee/RM-884-
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.cambridge.org') return 'Revista de Historia Económica (Cambridge University Press)';
+  if (h === 'www.infocalcbba.edu.bo') return 'Instituto Tecnológico INFOCAL Cochabamba';
   if (h === "www.derechoteca.com") return "Derechoteca (copy of Bolivian law)";
   if (h === "www.mariscalsucre.edu.bo") return "Escuela Superior de Formación de Maestros Mariscal Sucre";
   if (h === "usfx.bo") return "Universidad San Francisco Xavier de Chuquisaca";
@@ -357,6 +359,72 @@ const G = [
     statusExpect: ["4688", "Escalafón"],
     note: "The Education Ministry’s 2024 ministerial resolution cites the regulation in its operative legal context.",
   },
+  // Round 8 landmark audit.
+  {
+    name: "University Councils Education Decree",
+    nameLocal: "Decreto de 25 de agosto de 1845",
+    instrument: { type: "decree", reference: "Decreto de 25 de agosto de 1845" },
+    yearStart: 1845,
+    yearEnd: 1874,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Created university councils in Sucre, La Paz and Cochabamba to direct and inspect education at all levels in their districts.",
+    yearUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
+    yearExpect: ["Decreto de 25 de agosto de 1845", "tres Consejos Universitarios"],
+    statusUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
+    statusExpect: ["Estatuto de 1874", "Con el Estatuto desaparecieron los Consejos Universitarios"],
+    note: "The education history traces the abolition of the councils to the General Teaching Statute of 1874.",
+  },
+  {
+    name: "General Teaching Statute",
+    nameLocal: "Estatuto General de Enseñanza",
+    instrument: { type: "decree", reference: "Estatuto General de Enseñanza de 1874" },
+    yearStart: 1874,
+    yearEnd: 1884,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Expanded the 1872 freedom of teaching law and replaced university councils with government inspectors and departmental instruction councils that oversaw public schools.",
+    yearUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
+    yearExpect: ["Estatuto General de Enseñanza de 1874", "Consejos de Instrucción"],
+    statusUrl: "https://www.cambridge.org/core/journals/revista-de-historia-economica-journal-of-iberian-and-latin-american-economic-history/article/el-estado-docente-en-bolivia-durante-el-siglo-xix-razones-institucionales-del-fracaso-educativo/1872F30C17552771EAA9356FAE2D90B8",
+    statusExpect: ["ley de 1884 desapareció la figura de los inspectores", "Consejos Universitarios, nuevamente restituidos"],
+    note: "The education history dates the governance succession to the 1882 law and its 1884 expansion, which removed the inspector structure.",
+  },
+  {
+    name: "National Institute for Labor Training",
+    nameLocal: "Decreto Supremo N.º 22105",
+    instrument: { type: "decree", reference: "Decreto Supremo 22105" },
+    yearStart: 1988,
+    yearEnd: 1996,
+    active: false,
+    types: ["tvet", "governance"],
+    pops: ["all"],
+    summary: "Established a public institute to coordinate and provide technical and vocational training for workers.",
+    yearUrl: "https://www.lexivox.org/norms/BO-DS-22105.html",
+    yearExpect: ["22105", "29 de diciembre de 1988", "INFOCAL"],
+    statusUrl: "https://www.lexivox.org/norms/BO-DS-24240.html",
+    statusExpect: ["Se abroga", "22105", "1996"],
+    acronym: "INFOCAL",
+  },
+  {
+    name: "National Foundation for Labor Training",
+    nameLocal: "Decreto Supremo N.º 24240",
+    instrument: { type: "decree", reference: "Decreto Supremo 24240" },
+    yearStart: 1996,
+    active: true,
+    types: ["tvet", "governance", "financing"],
+    pops: ["all"],
+    summary: "Approves the agreement establishing a privately funded nonprofit foundation to provide technical and vocational training.",
+    yearUrl: "https://www.lexivox.org/norms/BO-DS-24240.html",
+    yearExpect: ["24240", "14 de febrero de 1996", "FUNDACION NACIONAL PARA LA CAPACITACIÓN LABORAL"],
+    statusUrl: "https://www.infocalcbba.edu.bo/inscripciones/",
+    statusExpect: ["INFOCAL", "Inscripciones Gestión 2026"],
+    note: "The successor decree abrogated the 1988 public institute decree and approved a nonprofit financed by voluntary employer contributions.",
+    acronym: "INFOCAL",
+  },
+
 ];
 
 await author({ country: 'bolivia', label, dup: DUP, drop: DROP, kept: K, gaps: G });

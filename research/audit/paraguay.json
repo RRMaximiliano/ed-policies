@@ -1,0 +1,603 @@
+{
+  "country": "paraguay",
+  "checkedAt": "2026-12-03",
+  "overviews": [
+    {
+      "title": "CEPAL, La reforma educativa en el Paraguay",
+      "url": "https://repositorio.cepal.org/handle/11362/5972",
+      "covers": "Historical background and the early 1990s democratic education reform."
+    },
+    {
+      "title": "Paraguay Ministry of Education, Educación para Todos 2000-2015",
+      "url": "https://desarrollo.org.py/admin/app/webroot/pdf/publications/08-10-2015-14-58-25-265246542.pdf",
+      "covers": "1990s reform context and national programs from 2000 through the 2014 review."
+    },
+    {
+      "title": "Walder et al., El plan es no tener Plan",
+      "url": "https://periodicos.ufal.br/debateseducacao/article/download/17880/11870/72941",
+      "covers": "National education plans and their implementation, 2010-2024."
+    },
+    {
+      "title": "FEEI seminar dossiers on Paraguayan education policy",
+      "url": "https://feei.gov.py/programas-y-proyectos/diseno-de-la-estrategia-de-transformacion-educativa-del-paraguay-2030/",
+      "covers": "Historical education from the nineteenth century to the 1990s and accounts of post-1990 programs."
+    },
+    {
+      "title": "OECD, Multi-dimensional Review of Paraguay, education and skills chapter",
+      "url": "https://www.oecd.org/en/publications/multi-dimensional-review-of-paraguay_9789264306202-en/full-report/component-8.html",
+      "covers": "1990s reforms and education, teacher, language and skills policies through 2018."
+    },
+    {
+      "title": "World Bank Projects and Operations country project records",
+      "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=PY&rows=500",
+      "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    }
+  ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/paraguay-round8.json",
+    "presentSpotChecked": [
+      "paraguay-decreto-24-063-1956",
+      "paraguay-primer-proyecto-de-formacion-profesional-1976",
+      "paraguay-proyecto-de-mejoramiento-de-la-educacion-1995",
+      "paraguay-escuela-viva",
+      "paraguay-ley-de-educacion-superior-2013"
+    ],
+    "result": "No wrong present item found; Escuela Viva II maps to the documented Escuela Viva entry, which covers both phases."
+  },
+  "items": [
+    {
+      "name": "Real Colegio Seminario de San Carlos",
+      "year": 1780,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The founding and status sources passed the checks. The catalog validator requires a start year of 1800 or later. The documented end year is 1823.",
+      "sourceUrl": "https://www.portalguarani.com/2016_olinda_massare_de_kostianovsky_/15039_la_instruccion_publica_en_la_epoca_colonial_olinda_massare_de_kostianovsky_.html",
+      "statusSourceUrl": "https://www.historiaconstitucional.com/index.php/historiaconstitucional/article/download/1083/178178524/178180186"
+    },
+    {
+      "name": "Academia Literaria",
+      "year": 1841,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The historical literature covers creation and operation under Carlos Antonio López. A specific closure or effective institutional succession still needs confirmation.",
+      "sourceUrl": "https://www.institutodehistoria.org.ar/uploadsarchivos/res_gesta_56_-_n__mero_completo.pdf"
+    },
+    {
+      "name": "Colegio Nacional de la Capital",
+      "year": 1877,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "paraguay-colegio-nacional-de-la-capital-1877"
+    },
+    {
+      "name": "Universidad Nacional de Asunción",
+      "year": 1889,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "paraguay-universidad-nacional-de-asuncion-1889"
+    },
+    {
+      "name": "Ley de 15 de julio de 1899 (Consejo Nacional de Educación y Dirección General de Escuelas)",
+      "year": 1899,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The archive identifies both founding provisions. The sources consulted provide no named successor or date of repeal.",
+      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
+    },
+    {
+      "name": "Ley 1.048",
+      "year": 1929,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-1-048-1929"
+    },
+    {
+      "name": "Decreto Ley N.º 19.392 (organización ministerial)",
+      "year": 1943,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The ministry history establishes reorganization. Later ministry charters did not settle when this decree-law ceased to apply.",
+      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
+    },
+    {
+      "name": "Carta Orgánica de la Universidad Nacional de Asunción",
+      "year": 1956,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-carta-organica-de-la-universidad-nacional-de-1956"
+    },
+    {
+      "name": "Decreto 24.063",
+      "year": 1956,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "paraguay-decreto-24-063-1956"
+    },
+    {
+      "name": "Decreto N.º 29.594 (reforma preescolar y primaria)",
+      "year": 1957,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1957 primary reform is documented. The 1973 instrument mainly covers secondary schooling and does not prove the end of the earlier primary framework.",
+      "sourceUrl": "https://ojs.mec.gov.py/index.php/rpe/article/download/104/194/708?inline=1"
+    },
+    {
+      "name": "Decreto 9.350",
+      "year": 1960,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "paraguay-decreto-9-350-1960"
+    },
+    {
+      "name": "Colegio Experimental Paraguay-Brasil",
+      "year": 1964,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "paraguay-colegio-experimental-paraguay-brasil-1964"
+    },
+    {
+      "name": "Decreto Ley N.º 31.003",
+      "year": 1968,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "paraguay-decreto-ley-n-31-003-1968"
+    },
+    {
+      "name": "Plan de Desarrollo Educacional 1969-1980",
+      "year": 1970,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-plan-de-desarrollo-educacional-1969-1980-1970"
+    },
+    {
+      "name": "Ley que crea el Servicio Nacional de Promoción Profesional",
+      "year": 1971,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-servicio-nacional-de-promocion-1971"
+    },
+    {
+      "name": "Primer Proyecto de Educación",
+      "year": 1972,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-primer-proyecto-de-educacion-1972"
+    },
+    {
+      "name": "Innovaciones Educacionales",
+      "year": 1973,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-innovaciones-educacionales-1973"
+    },
+    {
+      "name": "Primer Proyecto de Formación Profesional",
+      "year": 1976,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-primer-proyecto-de-formacion-profesional-1976"
+    },
+    {
+      "name": "Tercer Proyecto de Educación",
+      "year": 1976,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-tercer-proyecto-de-educacion-1976"
+    },
+    {
+      "name": "Proyecto de Educación Primaria Rural",
+      "year": 1981,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-proyecto-de-educacion-primaria-rural-1981"
+    },
+    {
+      "name": "Segundo Proyecto de Formación Profesional",
+      "year": 1984,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-segundo-proyecto-de-formacion-profesional-1984"
+    },
+    {
+      "name": "Consejo Asesor de la Reforma Educativa (CARE)",
+      "year": 1990,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "Contemporary and later accounts identify the council and its relation to the later CONEC. The first authorizing instrument was not settled across accounts that use 1990 and 1991.",
+      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
+    },
+    {
+      "name": "Constitución de la República del Paraguay",
+      "year": 1992,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The item is the complete national constitution.",
+      "sourceUrl": "https://siteal.iiep.unesco.org/pais/paraguay"
+    },
+    {
+      "name": "Ley de Universidades",
+      "year": 1993,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-de-universidades-1993"
+    },
+    {
+      "name": "Ley N.º 258/1993",
+      "year": 1993,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-n-258-1993-1993"
+    },
+    {
+      "name": "Educación Bilingüe Guaraní-Castellano de la Reforma Educativa",
+      "year": 1994,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-bilingual-education"
+    },
+    {
+      "name": "Ley que crea el Programa de Complemento Nutricional Escolar",
+      "year": 1995,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-programa-de-complemento-1995"
+    },
+    {
+      "name": "Proyecto de Mejoramiento de la Educación Secundaria",
+      "year": 1995,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-proyecto-de-mejoramiento-de-la-educacion-1995"
+    },
+    {
+      "name": "Sistema Nacional de Evaluación del Proceso Educativo",
+      "year": 1995,
+      "kind": "exam",
+      "verdict": "present",
+      "id": "paraguay-sistema-nacional-de-evaluacion-del-proceso-1995"
+    },
+    {
+      "name": "Paraguay 2020. Enfrentemos el Desafío Educativo",
+      "year": 1996,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "paraguay-paraguay-2020-enfrentemos-el-desafio-educativo-1996"
+    },
+    {
+      "name": "Ley General de Educación",
+      "year": 1998,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-general-de-educacion-1998"
+    },
+    {
+      "name": "Ley que crea el Consejo Nacional de Becas",
+      "year": 1999,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-consejo-nacional-de-becas-1999"
+    },
+    {
+      "name": "Ley que crea el Sistema de Complemento Nutricional y Control Sanitario en las Escuelas",
+      "year": 1999,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-sistema-de-complemento-1999"
+    },
+    {
+      "name": "Ley que crea el Sistema Nacional de Formación y Capacitación Laboral",
+      "year": 2000,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-sistema-nacional-de-formacion-y-2000"
+    },
+    {
+      "name": "Programa de Educación Básica Bilingüe y Media PRODEPA Ko'ẽ Pyahu",
+      "year": 2000,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-programa-de-educacion-basica-bilingue-y-media-2000"
+    },
+    {
+      "name": "Estatuto del Educador",
+      "year": 2001,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-estatuto-del-educador-2001"
+    },
+    {
+      "name": "Ley N.º 1692",
+      "year": 2001,
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-ley-n-1692-2001"
+    },
+    {
+      "name": "Programa Escuela Viva Hekokatúva",
+      "year": 2001,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-escuela-viva"
+    },
+    {
+      "name": "Ley de creación de la Agencia Nacional de Evaluación y Acreditación de la Educación Superior",
+      "year": 2003,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "paraguay-ley-de-creacion-de-la-agencia-nacional-de-2003"
+    },
+    {
+      "name": "Programa de Mejoramiento de la Educación Inicial y Preescolar",
+      "year": 2003,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "paraguay-programa-de-mejoramiento-de-la-educacion-inicial-2003"
+    },
+    {
+      "name": "Proyecto de Reforma Educativa con Énfasis en la Educación Media",
+      "year": 2003,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-proyecto-de-reforma-educativa-con-enfasis-en-la-2003"
+    },
+    {
+      "name": "Tekoporã (Bienestar en Guaraní)",
+      "year": 2005,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-tekopora"
+    },
+    {
+      "name": "Ley que crea la Dirección General de Educación Escolar Indígena",
+      "year": 2007,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-la-direccion-general-de-educacion-2007"
+    },
+    {
+      "name": "Programa Escuela Viva II (PR-L1017)",
+      "year": 2007,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-escuela-viva",
+      "note": "The documented Escuela Viva record covers both phases.",
+      "sourceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=37967667"
+    },
+    {
+      "name": "Plan Estratégico de Educación Paraguay 2020. La Educación Sigue Siendo Compromiso de Todos",
+      "year": 2008,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "paraguay-plan-estrategico-de-educacion-paraguay-2020-la-2008"
+    },
+    {
+      "name": "Plan Nacional de Educación 2024 \"Hacia el centenario de la Escuela Nueva de Ramón Indalecio Cardozo\"",
+      "year": 2009,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-plan-nacional-de-educacion-2024-hacia-el-2009"
+    },
+    {
+      "name": "Ley N.º 4251 de Lenguas",
+      "year": 2010,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The law establishes a general language regime. The national Guaraní-Spanish schooling program has a catalog entry.",
+      "sourceUrl": "https://www.bacn.gov.py/leyes-paraguayas/2895/ley-n-4251-de-lenguas"
+    },
+    {
+      "name": "Ley que establece la gratuidad de la educación inicial y de la educación media",
+      "year": 2010,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-establece-la-gratuidad-de-la-educacion-2010"
+    },
+    {
+      "name": "Plan Nacional de Lectura 2010-2015",
+      "year": 2010,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-plan-nacional-de-lectura-2010-2015-2010"
+    },
+    {
+      "name": "Plan Nacional de Desarrollo Integral de la Primera Infancia 2011-2020",
+      "year": 2011,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-plan-nacional-de-desarrollo-integral-de-la-2011"
+    },
+    {
+      "name": "Ley contra el acoso escolar en instituciones educativas públicas, privadas o privadas subvencionadas",
+      "year": 2012,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-contra-el-acoso-escolar-en-instituciones-2012"
+    },
+    {
+      "name": "Ley que crea el Fondo Nacional de Inversión Pública y Desarrollo (FONACIDE) y el Fondo para la Excelencia de la Educación y la Investigación",
+      "year": 2012,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-crea-el-fondo-nacional-de-inversion-2012"
+    },
+    {
+      "name": "Plan Nacional de Educación en Derechos Humanos (PLANEDH)",
+      "year": 2012,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The adoption and the later retrospective legal references are identifiable. Documented current implementation or a dated successor was not found.",
+      "sourceUrl": "https://siteal.iiep.unesco.org/bdnp/443/plan-nacional-educacion-derechos-humanos"
+    },
+    {
+      "name": "Ley de Educación Inclusiva",
+      "year": 2013,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-de-educacion-inclusiva-2013"
+    },
+    {
+      "name": "Ley de Educación Superior",
+      "year": 2013,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-de-educacion-superior-2013"
+    },
+    {
+      "name": "Agenda Educativa 2013-2018",
+      "year": 2014,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "paraguay-agenda-educativa-2013-2018-2014"
+    },
+    {
+      "name": "Ley de Alimentación Escolar y Control Sanitario",
+      "year": 2014,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-de-alimentacion-escolar-y-control-sanitario-2014"
+    },
+    {
+      "name": "Dotación de textos a estudiantes y guías didácticas a docentes de la educación media de instituciones de gestión oficial y privada subvencionada del Paraguay",
+      "year": 2015,
+      "kind": "program",
+      "verdict": "added",
+      "id": "paraguay-dotacion-de-textos-a-estudiantes-y-guias-2015",
+      "note": "Round 8 second read: renamed from paraguay-resolucion-cafeei-n-29-2015-2015 (nameLocal is the program title). Kept in scope as a funded program, like the FEEI programs already listed."
+    },
+    {
+      "name": "Expansión de la atención educativa oportuna para el desarrollo integral de niños y niñas desde la gestación hasta los 5 años a nivel nacional",
+      "year": 2015,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-expansion-de-la-atencion-educativa-oportuna-para-2015"
+    },
+    {
+      "name": "Mejoramiento de las condiciones de aprendizaje mediante la incorporación de TIC en establecimientos educativos y unidades de gestión educativa",
+      "year": 2015,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-mejoramiento-de-las-condiciones-de-aprendizaje-2015"
+    },
+    {
+      "name": "Programa Nacional de Becas de Postgrado en el Exterior \"Don Carlos Antonio López\"",
+      "year": 2015,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-programa-nacional-de-becas-de-postgrado-en-el-2015"
+    },
+    {
+      "name": "Diseño de la estrategia de transformación educativa del Paraguay 2030",
+      "year": 2017,
+      "kind": "program",
+      "verdict": "out-of-scope",
+      "reason": "Round 8 second read: a funded project to commission studies and consultations and draft a plan is a planning process, not a policy. The plan it produced, the Plan Nacional de Desarrollo Educativo 2040, is a separate item (held).",
+      "url": "https://feei.gov.py/programas-y-proyectos/diseno-de-la-estrategia-de-transformacion-educativa-del-paraguay-2030/"
+    },
+    {
+      "name": "Ley que establece la Carta Orgánica del Ministerio de Educación y Ciencias",
+      "year": 2017,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-establece-la-carta-organica-del-2017"
+    },
+    {
+      "name": "Ley N.º 6223",
+      "year": 2018,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-n-1692-2001",
+      "note": "Round 8 second read: Ley 6223 (promulgated 21 November 2018) amends Ley 1692/2001; the separate row was removed as a duplicate and the Ley 1692 entry covers the amendment."
+    },
+    {
+      "name": "Plan de Acción Educativa 2018-2023",
+      "year": 2018,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-plan-de-accion-educativa-2018-2023-2018"
+    },
+    {
+      "name": "Construcción de una red de telecomunicaciones para la implementación de las TIC en el mejoramiento de las condiciones de aprendizaje y la gestión en instituciones educativas del Paraguay",
+      "year": 2020,
+      "kind": "program",
+      "verdict": "added",
+      "id": "paraguay-construccion-de-una-red-de-telecomunicaciones-2020",
+      "note": "Round 8 second read: renamed from paraguay-resolucion-cafeei-n-02-2020-2020 (nameLocal is the program title). Kept in scope as a funded program executed by MITIC."
+    },
+    {
+      "name": "Ley que establece la gratuidad de los cursos de admisión y de grado en todas las universidades públicas del país",
+      "year": 2020,
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-ley-que-establece-la-gratuidad-de-los-cursos-de-2020"
+    },
+    {
+      "name": "Plan Tu Escuela en Casa",
+      "year": 2020,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The academic overview documents the 2020 remote-learning response. The official adoption and national closeout still need to be pinned to specific records.",
+      "sourceUrl": "https://periodicos.ufal.br/debateseducacao/article/download/17880/11870/72941"
+    },
+    {
+      "name": "Plan Nacional de Transformación Educativa 2040 (borrador)",
+      "year": 2022,
+      "kind": "plan",
+      "verdict": "out-of-scope",
+      "reason": "FEEI identifies the 2022 text as a consultation draft. Resolución MEC 1208 separately approved the Plan Nacional de Desarrollo Educativo 2040 in 2023.",
+      "sourceUrl": "https://feei.gov.py/programas-y-proyectos/diseno-de-la-estrategia-de-transformacion-educativa-del-paraguay-2030/"
+    },
+    {
+      "name": "Plan Nacional de Desarrollo Educativo 2040 (Resolución MEC 1208)",
+      "year": 2023,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "FEEI verifies formal approval on 11 August 2023. The 2024 study reports little institutional use, and further evidence is needed for current application or formal replacement.",
+      "sourceUrl": "https://feei.gov.py/programas-y-proyectos/diseno-de-la-estrategia-de-transformacion-educativa-del-paraguay-2030/"
+    },
+    {
+      "name": "Programa de Mejoramiento de la Educación Paraguaya \"Ñamombarete Tekombo'e\" 2023-2028",
+      "year": 2023,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "paraguay-programa-de-mejoramiento-de-la-educacion-2023"
+    },
+    {
+      "name": "Programa Nacional de Lectura, Escritura y Oralidad Ñe'ẽry",
+      "year": 2023,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-programa-nacional-de-lectura-escritura-y-2023"
+    },
+    {
+      "name": "Tejiendo Apoyos para la Excelencia Educativa en Paraguay",
+      "year": 2023,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "paraguay-tejiendo-apoyos-para-la-excelencia-educativa-en-2023"
+    },
+    {
+      "name": "Hambre Cero en Nuestras Escuelas",
+      "year": 2024,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-hambre-cero-en-nuestras-escuelas-2024"
+    },
+    {
+      "name": "Programa Becas Gobierno del Paraguay",
+      "year": 2024,
+      "kind": "program",
+      "verdict": "present",
+      "id": "paraguay-programa-becas-gobierno-del-paraguay-2024"
+    },
+    {
+      "name": "Programa de Kits Escolares",
+      "year": null,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The Comptroller documents distribution in 2005 and the Education for All report confirms later operation. Neither identifies the initial authorization.",
+      "sourceUrl": "https://desarrollo.org.py/admin/app/webroot/pdf/publications/08-10-2015-14-58-25-265246542.pdf"
+    }
+  ]
+}

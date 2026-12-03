@@ -1,0 +1,632 @@
+{
+  "country": "chile",
+  "checkedAt": "2026-12-03",
+  "overviews": [
+    {
+      "title": "Biblioteca Nacional, Memoria Chilena, Primeras universidades en Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-716.html",
+      "covers": "Colonial and early republican higher education, 1622-1843."
+    },
+    {
+      "title": "Biblioteca Nacional, Memoria Chilena, Reforma Educacional iniciada en 1965",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-97353.html",
+      "covers": "Twentieth-century reform antecedents and the 1965 restructuring."
+    },
+    {
+      "title": "Biblioteca Nacional, Memoria Chilena, Escuelas Normales en Chile",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-100627.html",
+      "covers": "Teacher training and normal schools from 1842 to 1974."
+    },
+    {
+      "title": "OECD, Reviews of National Policies for Education: Chile 2004",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2004/02/reviews-of-national-policies-for-education-chile-2004_g1gh3f1d/9789264106352-en.pdf",
+      "covers": "The late twentieth-century changes and school reform programs through 2004."
+    },
+    {
+      "title": "OECD, Education in Chile",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2017/11/education-in-chile_g1g83cd5/9789264284425-en.pdf",
+      "covers": "Historical setting and school, early childhood, higher education and teacher reforms through 2017."
+    },
+    {
+      "title": "IIEP UNESCO SITEAL, Perfil de educación de Chile",
+      "url": "https://siteal.iiep.unesco.org/pais/chile",
+      "covers": "Contemporary education framework, policies and regulations."
+    },
+    {
+      "title": "World Bank Projects and Operations country project records",
+      "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=CL&rows=500",
+      "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    }
+  ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/chile-round8.json",
+    "presentSpotChecked": [
+      "chile-decreto-con-fuerza-de-ley-280-1931",
+      "chile-prueba-nacional-1968",
+      "chile-voucher-system",
+      "chile-programa-enlaces-1992",
+      "chile-crece-contigo"
+    ],
+    "result": "No wrong present item found. Note: Decreto Ley 3476 is dated 1980 while the documented voucher entry starts in 1981; the year is left for a documented-entry check."
+  },
+  "items": [
+    {
+      "name": "Real Universidad de San Felipe",
+      "year": 1738,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The founding and status sources passed the checks. The catalog validator requires a start year of 1800 or later. The documented end year is 1839.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf",
+      "statusSourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf"
+    },
+    {
+      "name": "Instituto Nacional (fundación y reapertura)",
+      "year": 1813,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The National Library dates the foundation and subsequent reopening. The original national charter’s legal succession under later education arrangements needs verification.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
+    },
+    {
+      "name": "Escuela Normal de Preceptores",
+      "year": 1842,
+      "kind": "institution",
+      "verdict": "added",
+      "id": "chile-escuela-normal-de-preceptores-1842"
+    },
+    {
+      "name": "Universidad de Chile",
+      "year": 1842,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-universidad-de-chile-1842"
+    },
+    {
+      "name": "Ley General de Instrucción Primaria",
+      "year": 1860,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-general-de-instruccion-primaria-1860"
+    },
+    {
+      "name": "Decreto Amunátegui (acceso de las mujeres a exámenes universitarios)",
+      "year": 1877,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The BCN chronology confirms the decree. It does not date its repeal or name a formal successor.",
+      "sourceUrl": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf"
+    },
+    {
+      "name": "Ley de Instrucción Secundaria y Superior",
+      "year": 1879,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-de-instruccion-secundaria-y-superior-1879"
+    },
+    {
+      "name": "Ley 3654",
+      "year": 1920,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-3654-1920"
+    },
+    {
+      "name": "Reforma Educacional",
+      "year": 1927,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-reforma-educacional-1927"
+    },
+    {
+      "name": "Decreto 5291 (texto definitivo de la Ley de Educación Primaria Obligatoria)",
+      "year": 1929,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-ley-3654-1920",
+      "note": "The catalog entry covers the founding statute and its consolidated text.",
+      "sourceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 280",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-280-1931"
+    },
+    {
+      "name": "Universidad Técnica del Estado",
+      "year": 1947,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-universidad-tecnica-del-estado-1947"
+    },
+    {
+      "name": "Consejo de Rectores de las Universidades Chilenas",
+      "year": 1954,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-consejo-de-rectores-de-las-universidades-1954"
+    },
+    {
+      "name": "Ley 15.720",
+      "year": 1964,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-15-720-1964"
+    },
+    {
+      "name": "Programa de Alimentación Escolar",
+      "year": 1964,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-de-alimentacion-escolar-1964"
+    },
+    {
+      "name": "Decreto 27952 (estructura de educación básica y media)",
+      "year": 1965,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical record explains the eight-year basic and four-year secondary structure. The status of the decree itself is unresolved.",
+      "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/97/DTO-27952_20-DIC-1965.pdf?isAllowed=y&sequence=4"
+    },
+    {
+      "name": "Primer Proyecto de Formación Profesional",
+      "year": 1965,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "chile-primer-proyecto-de-formacion-profesional-1965"
+    },
+    {
+      "name": "Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas",
+      "year": 1967,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967"
+    },
+    {
+      "name": "Prueba Nacional",
+      "year": 1968,
+      "kind": "exam",
+      "verdict": "present",
+      "id": "chile-prueba-nacional-1968"
+    },
+    {
+      "name": "Ley que crea corporación denominada Junta Nacional de Jardines Infantiles",
+      "year": 1970,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-ley-que-crea-corporacion-denominada-junta-1970"
+    },
+    {
+      "name": "Decreto Ley 353 (sistema de formación docente y cierre de escuelas normales)",
+      "year": 1974,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The ministry museum documents the closures. The status of the decree as a whole, including its teacher qualification provisions, still needs confirmation.",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=6010"
+    },
+    {
+      "name": "Constitución Política de la República de Chile",
+      "year": 1980,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The complete national constitution is outside scope. Its education-specific reforms are recorded separately.",
+      "sourceUrl": "https://siteal.iiep.unesco.org/pais/chile"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 1 de 1980",
+      "year": 1980,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-1-de-1980-1980"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 1-3063",
+      "year": 1980,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-1-3063-1980"
+    },
+    {
+      "name": "Decreto Ley 3476 (subvención a establecimientos particulares)",
+      "year": 1980,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-voucher-system",
+      "note": "The law sets the legal framework for the documented voucher policy whose implementation the catalog dates to 1981.",
+      "sourceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=7138"
+    },
+    {
+      "name": "Decreto Ley 3541",
+      "year": 1980,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-ley-3541-1980"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 24 de 1981",
+      "year": 1981,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-24-de-1981-1981"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 5 de 1981",
+      "year": 1981,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-5-de-1981-1981"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 7 de 1981",
+      "year": 1981,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "chile-decreto-con-fuerza-de-ley-7-de-1981-1981"
+    },
+    {
+      "name": "Decreto con fuerza de ley que fija normas sobre financiamiento de las universidades",
+      "year": 1981,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-que-fija-normas-sobre-1981"
+    },
+    {
+      "name": "Sistema de Subvenciones Escolares",
+      "year": 1981,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-voucher-system"
+    },
+    {
+      "name": "Ley 18.433",
+      "year": 1985,
+      "kind": "law",
+      "verdict": "added",
+      "id": "chile-ley-18-433-1985"
+    },
+    {
+      "name": "Sistema de Medición de la Calidad de la Educación",
+      "year": 1988,
+      "kind": "exam",
+      "verdict": "present",
+      "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988"
+    },
+    {
+      "name": "CPEIP as a technical advisory department under Ley 18.956, arts. 13, 24 and 25",
+      "year": 1990,
+      "kind": "institution",
+      "verdict": "present",
+      "id": "chile-ley-que-reestructura-el-ministerio-de-educacion-1990",
+      "note": "The law repealed the 1967 founding article and named the department its legal successor, with an express research and policy-advice mandate. DIPRES traces the same entity to 1967. The founding instrument and the ministry restructuring law each already have an entry.",
+      "sourceUrl": "https://www.dipres.gob.cl/597/articles-141105_informe_final.pdf"
+    },
+    {
+      "name": "Ley Orgánica Constitucional de Enseñanza",
+      "year": 1990,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-organica-constitucional-de-ensenanza-1990"
+    },
+    {
+      "name": "Ley que reestructura el Ministerio de Educación Pública",
+      "year": 1990,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-reestructura-el-ministerio-de-educacion-1990"
+    },
+    {
+      "name": "Programa de las 900 Escuelas",
+      "year": 1990,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-p900"
+    },
+    {
+      "name": "Estatuto de los Profesionales de la Educación",
+      "year": 1991,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-estatuto-de-los-profesionales-de-la-educacion-1991"
+    },
+    {
+      "name": "Proyecto de Mejoramiento de la Educación Básica (préstamo MECE)",
+      "year": 1991,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "chile-proyecto-de-mejoramiento-de-la-educacion-basica-1991"
+    },
+    {
+      "name": "Programa Enlaces",
+      "year": 1992,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-enlaces-1992"
+    },
+    {
+      "name": "Financiamiento compartido (Ley 19.247)",
+      "year": 1993,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "Ley 20.845 phases out school copayments subject to funding conditions. The specific final phase-out date applicable to the 1993 education regime remains unresolved.",
+      "sourceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=30614&idParte=8668621&idVersion=2222-02-02"
+    },
+    {
+      "name": "Bibliotecas Escolares CRA (Centro de Recursos para el Aprendizaje)",
+      "year": 1994,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994"
+    },
+    {
+      "name": "Ley que modifica la Ley 18.591 y establece normas sobre fondos solidarios de crédito universitario",
+      "year": 1994,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-modifica-la-ley-18-591-y-establece-1994"
+    },
+    {
+      "name": "Ley 19.410",
+      "year": 1995,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-19-410-1995"
+    },
+    {
+      "name": "Proyecto de Mejoramiento de la Calidad de la Educación Media (préstamo MECE)",
+      "year": 1995,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "chile-proyecto-de-mejoramiento-de-la-calidad-de-la-1995"
+    },
+    {
+      "name": "Programa de Educación Intercultural Bilingüe",
+      "year": 1996,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-de-educacion-intercultural-bilingue-1996"
+    },
+    {
+      "name": "Jornada Escolar Completa",
+      "year": 1997,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-jornada-escolar-completa"
+    },
+    {
+      "name": "Programa de Integración Escolar",
+      "year": 1998,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-de-integracion-escolar-1998"
+    },
+    {
+      "name": "Programa de Mejoramiento de la Calidad y Equidad de la Educación Superior (MECESUP)",
+      "year": 1998,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "chile-programa-de-mejoramiento-de-la-calidad-y-equidad-1998"
+    },
+    {
+      "name": "Red Maestros de Maestros",
+      "year": 2001,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-red-maestros-de-maestros-2001"
+    },
+    {
+      "name": "Programa de Educación y Capacitación Permanente (Chilecalifica)",
+      "year": 2002,
+      "kind": "loan",
+      "verdict": "present",
+      "id": "chile-programa-de-educacion-y-capacitacion-permanente-2002"
+    },
+    {
+      "name": "Proyecto Ciencia para la Economía del Conocimiento",
+      "year": 2003,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "chile-proyecto-ciencia-para-la-economia-del-2003"
+    },
+    {
+      "name": "Reforma constitucional que establece la obligatoriedad y gratuidad de la educación media",
+      "year": 2003,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-reforma-constitucional-que-establece-la-2003"
+    },
+    {
+      "name": "Evaluación del Desempeño Profesional Docente",
+      "year": 2004,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-teacher-evaluation"
+    },
+    {
+      "name": "Ley que establece normas para el financiamiento de estudios de educación superior",
+      "year": 2005,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-establece-normas-para-el-financiamiento-2005"
+    },
+    {
+      "name": "Ley que establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior",
+      "year": 2006,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-establece-un-sistema-nacional-de-2006"
+    },
+    {
+      "name": "Chile Crece Contigo",
+      "year": 2007,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-crece-contigo"
+    },
+    {
+      "name": "Programa Becas Bicentenario de Postgrado",
+      "year": 2008,
+      "kind": "program",
+      "verdict": "added",
+      "id": "chile-programa-becas-bicentenario-de-postgrado-2008"
+    },
+    {
+      "name": "Subvención Escolar Preferencial (Ley 20.248)",
+      "year": 2008,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-sep"
+    },
+    {
+      "name": "Ley General de Educación",
+      "year": 2009,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-general-de-educacion-2009"
+    },
+    {
+      "name": "Programa Yo Elijo Mi PC",
+      "year": 2009,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-yo-elijo-mi-pc-2009"
+    },
+    {
+      "name": "Liceos Bicentenario de Excelencia",
+      "year": 2010,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-liceos-bicentenario-de-excelencia-2010"
+    },
+    {
+      "name": "Ley del Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvularia, Básica y Media y su Fiscalización",
+      "year": 2011,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011"
+    },
+    {
+      "name": "Plan Apoyo Compartido",
+      "year": 2011,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The decree, the 2014 MINEDUC evaluation and reports of later operation are identifiable. A national closure or replacement date was not verified.",
+      "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18542/EV14-0006.pdf"
+    },
+    {
+      "name": "Proyecto de Financiamiento para Resultados en la Educación Terciaria III",
+      "year": 2012,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "chile-proyecto-de-financiamiento-para-resultados-en-la-2012"
+    },
+    {
+      "name": "Programa de Acompañamiento y Acceso Efectivo a la Educación Superior",
+      "year": 2014,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-programa-de-acompanamiento-y-acceso-efectivo-a-2014"
+    },
+    {
+      "name": "Programa Más Salas Cuna y Jardines Infantiles",
+      "year": 2014,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The ministry documents expansion. Loan closure does not establish the end of the entire national program.",
+      "sourceUrl": "https://siteal.iiep.unesco.org/bdnp/1062/programa-mas-salas-cuna-jardines-infantiles-chile"
+    },
+    {
+      "name": "Ley de Inclusión Escolar",
+      "year": 2015,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-inclusion"
+    },
+    {
+      "name": "Ley que crea la Subsecretaría de Educación Parvularia, la Intendencia de Educación Parvularia y modifica diversos cuerpos legales",
+      "year": 2015,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-crea-la-subsecretaria-de-educacion-2015"
+    },
+    {
+      "name": "Gratuidad (Free Tuition)",
+      "year": 2016,
+      "kind": "program",
+      "verdict": "present",
+      "id": "chile-gratuidad"
+    },
+    {
+      "name": "Ley que crea el Sistema de Desarrollo Profesional Docente y modifica otras normas",
+      "year": 2016,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-crea-el-sistema-de-desarrollo-2016"
+    },
+    {
+      "name": "Ley que crea quince centros de formación técnica estatales",
+      "year": 2016,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-crea-quince-centros-de-formacion-tecnica-2016"
+    },
+    {
+      "name": "Proyecto de Fortalecimiento de las Universidades Estatales",
+      "year": 2017,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "chile-proyecto-de-fortalecimiento-de-las-universidades-2017"
+    },
+    {
+      "name": "Sistema de Educación Pública (Ley 21.040)",
+      "year": 2017,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-nueva-educacion-publica"
+    },
+    {
+      "name": "Ley sobre Educación Superior",
+      "year": 2018,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-sobre-educacion-superior-2018"
+    },
+    {
+      "name": "Ley sobre universidades estatales",
+      "year": 2018,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-sobre-universidades-estatales-2018"
+    },
+    {
+      "name": "Estrategia Nacional de Educación Pública 2020-2028",
+      "year": 2020,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "chile-estrategia-nacional-de-educacion-publica-2020-2020"
+    },
+    {
+      "name": "Ley que establece Sistema Único de Evaluación Docente",
+      "year": 2023,
+      "kind": "law",
+      "verdict": "present",
+      "id": "chile-ley-que-establece-sistema-unico-de-evaluacion-2023"
+    },
+    {
+      "name": "Plan de Reactivación Educativa",
+      "year": 2023,
+      "kind": "plan",
+      "verdict": "present",
+      "id": "chile-plan-de-reactivacion-educativa-2023"
+    },
+    {
+      "name": "Ley 21.728",
+      "year": 2025,
+      "kind": "law",
+      "verdict": "added",
+      "id": "chile-ley-21-728-2025"
+    }
+  ]
+}

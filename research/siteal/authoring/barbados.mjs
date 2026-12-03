@@ -1,6 +1,9 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const sourceLabels = {
+  "uwispace.sta.uwi.edu": "Barbados Ministry of Education (UWI repository copy)",
+  "transportboard.com": "Barbados Transport Board",
+  "oag.gov.bb": "Office of the Attorney General of Barbados",
   "ettc.edu.bb": "Erdiston Teachers’ Training College",
   "digitallibrary.un.org": "Barbados national report to the United Nations",
   "sjpi.edu.bb": "Samuel Jackman Prescod Institute of Technology",
@@ -26,6 +29,16 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url.includes('M-Barbados-Education-for-All-2015-National-Review.pdf')) {
+    return 'Barbados Ministry of Education, Education for All 2015 National Review';
+  }
+  if (url.includes('REPORT_ON_THE_IMPLEMENTATION_OF_THE_CONVENTION')) {
+    return 'Barbados national report to UNESCO';
+  }
+  if (url.includes('Inclusive%20Education%20Policy%20Final%20Draft')) {
+    return 'Barbados Ministry of Educational Transformation, draft inclusion policy';
+  }
+  if (url.includes('mrd.gov.bb/School?')) return 'Barbados Media Resource Department';
   const hostname = new URL(url).hostname;
   return Object.entries(sourceLabels).find(([domain]) =>
     hostname === domain || hostname.endsWith(`.${domain}`))?.[1] ?? hostname;
@@ -539,6 +552,127 @@ const G = [
     statusExpect: ["12/31/2000", "\"status\":\"Closed\""],
     note: "The World Bank project record gives Board approval and closure, and the completion report describes the education and training components.",
     urls: ["https://documents1.worldbank.org/curated/en/597701468201269944/pdf/multi0page.pdf"],
+  },
+  // Round 8 landmark audit.
+  {
+    name: "Student Revolving Loan Fund Act (2025)",
+    nameLocal: "Student Revolving Loan Fund Act, 2025",
+    instrument: { type: "law", reference: "Act 2025-17" },
+    yearStart: 2025,
+    active: true,
+    types: ["higher-ed-access", "financing"],
+    pops: ["tertiary"],
+    summary: "Continues the student loan fund under a new board and sets rules for education loans, their repayment and the fund's finances.",
+    yearUrl: "https://library.barbadosparliament-laws.com/laws/2025%20Acts%20and%20SIs%20by%20Title%20and%20Number/Acts/Student%20Revolving%20Loan%20Fund%20Act%2C%202025-17.pdf",
+    yearExpect: ["2025-17", "Student Revolving Loan Fund Act"],
+    statusUrl: "https://library.barbadosparliament-laws.com/gazettes/2026/Gazette%20January%2016_%202026%20Part%20A%20VOL.%20CLXI%20No.%208%20with%20S.I_%206%20-%2064b28f5d.pdf",
+    statusExpect: ["Act 2025-17", "hereby appoint the 19th day of January, 2026 as the day on which the Act shall come into operation"],
+    note: "The 2025 Act replaced Cap. 54A, continues the Fund as a separate body corporate and sets its governance and lending rules. It took effect on 19 January 2026.",
+  },
+  {
+    name: "Criterion Referenced Test",
+    nameLocal: "Criterion Referenced Test",
+    instrument: { type: "program" },
+    yearStart: 1997,
+    active: true,
+    types: ["assessment"],
+    pops: ["primary"],
+    summary: "Assesses language skills and mathematics in Infants B and Class 2 to identify pupils who need support early in primary school.",
+    yearUrl: "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download",
+    yearExpect: ["1997", "Criterion Reference Testing was introduced"],
+    statusUrl: "https://education.gov.bb/about/departments/examinations/",
+    statusExpect: ["Infants B", "Class 2", "Criterion Referenced Test"],
+  },
+  {
+    name: "Edna Nicholls Centre",
+    nameLocal: "Edna Nicholls Centre",
+    instrument: { type: "program" },
+    yearStart: 1998,
+    active: true,
+    types: ["inclusive-ed", "access"],
+    pops: ["secondary"],
+    summary: "Runs a suspension centre where secondary students serve 10-day suspensions with counselling, anger management and other support before returning to their schools.",
+    yearUrl: "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download",
+    yearExpect: ["1998", "The Edna Nicholls Centre"],
+    statusUrl: "https://mrd.gov.bb/attachments/Inclusive%20Education%20Policy%20Final%20Draft%20-%20Updated%20%2822.05.25%29.pdf",
+    statusExpect: ["The Edna Nicholls Centre", "is a suspension centre for secondary-aged students"],
+    urls: ["https://mrd.gov.bb/School?school=41"],
+  },
+  {
+    name: "Free Transport Board travel for students",
+    nameLocal: "Free bus fares for students",
+    instrument: { type: "program", reference: "Transport Authority (Fares and Tolls) Regulations, 2020, regulation 6" },
+    yearStart: 2008,
+    active: true,
+    types: ["access"],
+    pops: ["primary", "secondary"],
+    summary: "Exempts eligible students from fares on Transport Board buses when they wear a school uniform or show the required proof of enrolment.",
+    yearUrl: "https://www.unesco.org/education/edurights/media/resources/file/New_revised_REPORT_ON_THE_IMPLEMENTATION_OF_THE_CONVENTION_AND_RECOMMENDATION_AGAINST_DISCRIMINATION_IN_EDU1%282%29.pdf",
+    yearExpect: ["free bus fares for all students in school uniform instituted in 2008"],
+    statusUrl: "https://www.transportboard.com/about-us/fare-policy/",
+    statusExpect: ["School Children under eighteen (18) years of age and wearing a school uniform"],
+    urls: ["https://oag.gov.bb/attachments/Transport%20Authority%20%28Fares%20and%20Tolls%29%20Regulations%2C%202020%20No%2020.pdf"],
+    note: "The government's UNESCO report dates the fare policy to 2008. The 2020 regulations are the current governing instrument.",
+  },
+  {
+    name: "Restoration of undergraduate tuition support",
+    nameLocal: "Resumption of Payment of Tuition Fees",
+    instrument: { type: "program", reference: "Ministerial statement to the House of Assembly on the resumption of payment of tuition fees, 2018" },
+    yearStart: 2018,
+    active: true,
+    types: ["higher-ed-access", "financing"],
+    pops: ["tertiary"],
+    summary: "Pays undergraduate tuition for eligible Barbadian students at UWI, Barbados Community College and Erdiston Teachers' Training College.",
+    yearUrl: "https://www.barbadosparliament.com/uploads/sittings/attachments/161008f6660d8c7000ced4400188d869.pdf",
+    yearExpect: ["The Resumption of Payment of Tuition Fees", "September 2018"],
+    statusUrl: "https://www.cavehill.uwi.edu/newstudents/paying-fees/information-for-sponsored-students/",
+    statusExpect: ["The Barbados Government pays the Economic Cost and Tuition Fees for its citizens pursuing their first government-funded undergraduate degree"],
+    urls: ["https://www.cavehill.uwi.edu/wp-content/uploads/sites/39/Resources/Reports/cavehill-report-2017-2018.pdf"],
+    note: "The ministerial statement covers UWI, BCC and Erdiston; its cover is dated 24 June 2018 (a Sunday) while an earlier note gave 24 July 2018, so the reference keeps only the year. The statement sets a September 2018 start, and UWI's current page confirms continued tuition support.",
+  },
+  {
+    name: "Education Act (1858)",
+    nameLocal: "Education Act",
+    instrument: { type: "law" },
+    yearStart: 1858,
+    yearEnd: 1878,
+    active: false,
+    types: ["governance"],
+    pops: ["primary", "secondary"],
+    summary: "Put school inspection under a full-time inspector.",
+    yearUrl: "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download",
+    yearExpect: ["1858", "A new Education Act was passed at this time providing for a full-time"],
+    statusUrl: "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download",
+    statusExpect: ["1878", "A new Education Act was passed"],
+    note: "The ministry's historical chronology identifies the 1858 Act and the next Education Act in 1878.",
+  },
+  {
+    name: "Education Sectoral Plan 1993-2000",
+    nameLocal: "Education Sectoral Plan 1993-2000",
+    instrument: { type: "plan", reference: "Education sector of the National Development Plan 1993-2000" },
+    yearStart: 1993,
+    yearEnd: 2000,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["all"],
+    summary: "Set a sector strategy to strengthen links between education and productive sectors.",
+    note: "Round 8 second read: held. The only checked source is a reference-list entry in the 2015 EFA national review (\"Barbados. Ministry of Education. (1993). Education Sectoral Plan 1993-2000\"), which dates the plan but says nothing about its content; the 2002-2012 strategic plan on Planipolis returned a bot check. The summary cannot be checked against any source until the plan or an account of it is found.",
+  },
+  {
+    name: "Tuition charges for Barbadian students at UWI",
+    nameLocal: "University of the West Indies tuition fees measure",
+    instrument: { type: "program", reference: "Government decision announced in the 2013 Financial Statement and Budgetary Proposals" },
+    yearStart: 2013,
+    yearEnd: 2018,
+    active: false,
+    types: ["higher-ed-access", "financing"],
+    pops: ["tertiary"],
+    summary: "Required Barbadian students at UWI to pay their own tuition from the 2014-2015 academic year while the government continued to pay the economic cost.",
+    yearUrl: "https://www.barbadosparliament.com/uploads/sittings/attachments/161008f6660d8c7000ced4400188d869.pdf",
+    yearExpect: ["2013", "tuition fees"],
+    statusUrl: "https://www.barbadosparliament.com/uploads/sittings/attachments/161008f6660d8c7000ced4400188d869.pdf",
+    statusExpect: ["September 2018", "we will resume payments of tuition fees"],
+    note: "The 2018 ministerial statement dates the earlier decision to the 13 July 2013 budget, dates its implementation to the 2014-2015 academic year and announces the 2018 reversal. Round 8 second read: the measure applied to all Barbadian students at UWI (the statement reports the fall in graduate as well as undergraduate enrolment), so the name no longer says undergraduate; the measure has no official title.",
   },
 ];
 

@@ -1,0 +1,77 @@
+{
+  "commit": "a7a49451",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "venezuela-centro-nacional-para-el-mejoramiento-de-la-1973",
+      "verdict": "OK",
+      "current": "Supports improved science and mathematics teaching through research, materials and teacher development.",
+      "note": "Year from Decree 1365 of 6 August 1973 as cited in the 2009 budget law; the November 2025 gazette names CENAMEC as a foundation attached to the ministry. The 1995 change to a state foundation kept the mandate, so one entry covers it."
+    },
+    {
+      "id": "venezuela-decreto-3-800-2019",
+      "verdict": "OK",
+      "current": "Restores a separate ministry for university education and assigns science and technology policy to a separate ministry.",
+      "note": "In scope: the decree creates a ministry. The 2026 gazette names the minister for university education."
+    },
+    {
+      "id": "venezuela-educate-en-venezuela-2024",
+      "verdict": "OK",
+      "current": "Provides an online education platform with digital materials and courses, including options for secondary students out of school or on the move.",
+      "note": "UNICEF's 2023-2024 report places the launch in its 2024 support to the national assessment system; the ministry's live platform page lists digital resources and courses at every level."
+    },
+    {
+      "id": "venezuela-ministerio-del-poder-popular-para-educacion-2014",
+      "verdict": "OK",
+      "current": "Merged the ministries responsible for university education and science and technology into a single ministry.",
+      "note": "Decree 1226 of 3 September 2014; ended by Decree 3.800 of 1 April 2019."
+    },
+    {
+      "id": "venezuela-plan-agosto-de-escuelas-abiertas-2021",
+      "verdict": "OK",
+      "current": "Opens schools during the August vacation for recreation, cultural activities and student support.",
+      "evidenceUrl": "https://diariodelosandes.com/inicio-plan-vacacional-2019-en-el-municipio-san-rafael-de-carvajal",
+      "evidenceQuote": "enmarcado en el plan nacional “Agosto de Puertas Abiertas”, siguiendo lineamientos del Ministro de Educación Aristóbulo Isturiz",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": "2021 (Nueva Esparta education zone page)",
+          "correct": "held: no source dates the first national edition",
+          "evidenceUrl": "https://diariodelosandes.com/inicio-plan-vacacional-2019-en-el-municipio-san-rafael-de-carvajal",
+          "note": "The 2021 page reports that year's edition. A 2019 report places a vacation plan within the national plan \"Agosto de Puertas Abiertas\" under the Education Minister and calls it the tenth consecutive year, so 2021 is not the start."
+        }
+      ],
+      "note": "Moved to held (yearUrl removed). Audit item set to held."
+    },
+    {
+      "id": "venezuela-universidad-bolivariana-de-las-comunas-2019",
+      "verdict": "OK",
+      "current": "Created a public university to provide higher education for communal organizations and their communities.",
+      "note": "Decree 3.833 of 25 April 2019; Decree 5.130 of 28 May 2025 transformed it. Two rows kept because the 2025 decree refounds it as a specialized national university with legal personality, its own assets and a new governing council."
+    },
+    {
+      "id": "venezuela-universidad-central-de-venezuela-1827",
+      "verdict": "UNDERSTATES",
+      "current": "Reconstitutes the University of Caracas as a secular national university with broader admissions and its own assets.",
+      "proposedSummary": "Replaced the colonial University of Caracas's rules with republican statutes that ended admission by skin color, added new chairs and gave the university its own estates.",
+      "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
+      "evidenceQuote": "la eliminación del odioso procedimiento de seleccionar los alumnos por el color de la piel",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/statusUrl",
+          "current": "none, true (UCV gazette 2026)",
+          "correct": "1843, false",
+          "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
+          "note": "The row is the 1827 statutes, not the university. The university's 2026 gazette shows the institution exists, not that the 1827 statutes apply; it is governed by the 1970 Universities Law. The history names the 1843 Code of Public Instruction as the law Congress passed on the model of Bolívar's decree, so the round 6 successor rule ends the statutes in 1843."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-universidad-nacional-de-las-comunas-2025",
+      "verdict": "OK",
+      "current": "Reconstitutes the former Bolivarian university as a specialized national university with its own assets and a mandate for communal education and research.",
+      "note": "Decree 5.130 articles 1 and 12; UNACOM opened its 2026-II term."
+    }
+  ]
+}

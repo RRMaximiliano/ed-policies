@@ -36,6 +36,38 @@
       "Decreto de Instrucción Pública, Gratuita y Obligatoria": true
     }
   },
+  "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/u/universidades/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "la vieja universidad colonial": true,
+      "será reemplazada por la universidad republicana": true,
+      "Durante el primer semestre de 1827": true
+    }
+  },
+  "https://comisionpresidencialucv.gob.ve/1827-bolivar-y-los-estatutos-republicanos-de-la-universidad/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "24 de junio de 1827": false,
+      "estatutos republicanos de la Universidad Central de Venezuela": false
+    },
+    "error": "curl: (52) Empty reply from server"
+  },
+  "https://comisionpresidencialucv.gob.ve/de-la-real-y-pontificia-de-caracas-a-la-casa-que-vence-la-sombra-304-anos-de-historia/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "22 de diciembre de 1721": false,
+      "Real Universidad de Caracas": false,
+      "en 1827": false,
+      "La Universidad dejó de ser pontificia y real para ser secular": false
+    },
+    "error": "curl: (52) Empty reply from server"
+  },
   "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D": {
     "status": 200,
     "contentType": "application/json;charset=utf-8",
@@ -67,6 +99,16 @@
       "2005-11-30": true,
       "\"publc_sts_nm\": \"Cancelado\"": false,
       "\"publc_sts_nm\":\"Cancelado\"": true
+    }
+  },
+  "https://diariodelosandes.com/inicio-plan-vacacional-2019-en-el-municipio-san-rafael-de-carvajal": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Agosto de Puertas Abiertas": true,
+      "Ministro de Educación Aristóbulo Isturiz": true,
+      "por décimo año consecutivo": true
     }
   },
   "https://docs.venezuela.justia.com/federales/decretos/decreto-n-115.pdf": {
@@ -157,6 +199,14 @@
     "checks": {
       "UNIVERSIDAD NACIONAL ABIERTA (GESTIÓN PÚBLICA)": true,
       "UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA DE LA FUERZA ARMADA NACIONAL (GESTIÓN PÚBLICA)": true
+    }
+  },
+  "https://noticiencias.ucv.ve/gaceta-universitaria-ordinaria-trimestre-iii-ano-2026/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Gaceta Universitaria Ordinaria Trimestre III Año 2026": true
     }
   },
   "https://poz.unexpo.org/web/pdf/leyes_y_reglamentos/Gaceta_Oficial.pdf": {
@@ -305,6 +355,26 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://tile.loc.gov/storage-services/service/ll/llflg/sv/87/00/96/29/_2/01/90/40/1_/01/sv87009629_20190401_01/sv87009629_20190401_01.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto N° 3.800": true,
+      "01 de abril de 2019": true,
+      "se ordena la reorganización del Ministerio del Poder Popular para la Educación Universitaria": true
+    }
+  },
+  "https://transparenciave.org/wp-content/uploads/2016/11/02.1.-Ley-de-Presupuesto-2009-T%C3%ADtulo-I-II-1.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto Nº 1365": true,
+      "06 de agosto de 1973": true,
+      "Centro Nacional para el Mejoramiento de la Enseñanza de la Ciencia": true
+    }
+  },
   "https://unearte.edu.ve/wp-content/uploads/2025/07/Mision-Alma-Mater.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -312,6 +382,35 @@
     "checks": {
       "Decreto 6.650 del 24 de marzo de 2009": true,
       "transforma progresivamente los 29 Institutos y Colegios Universitarios": true
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gaceta_Oficial_de_Venezuela_N%C2%BA_41660.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "21 de junio de 2019": true,
+      "Ministerio del Poder Popular para la Educación Universitaria": true
+    }
+  },
+  "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "decreto del 24 de junio de 1827": true,
+      "Estatutos Republicanos de la Universidad Central de Venezuela": true,
+      "Tomando por norma este decreto del Libertador, el Congreso de Venezuela sancionó en 1843 el Código de Instrucción Pública": true,
+      "la eliminación del odioso procedimiento de seleccionar los alumnos por el color de la piel": true
+    }
+  },
+  "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "disposición real que decretó su erección en 1721": true,
+      "Universidad de Caracas": true
     }
   },
   "https://venezuela.justia.com/estatales/miranda/leyes/ley-organica-de-educacion-2009/gdoc": {
@@ -389,6 +488,15 @@
       "Caracas, Agosto 2003": true
     }
   },
+  "https://www.aporrea.org/media/2025/11/go-43247.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "3 de noviembre de 2025": true,
+      "la Ciencia (CENAMEC), Fundación adscrita": true
+    }
+  },
   "https://www.cidep.online/files/rldv/20/20-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -460,6 +568,17 @@
     "checks": {
       "Ley de Universidades de 1970": true,
       "propuestas para fortalecer la Ley de Universidades": true
+    }
+  },
+  "https://www.gacetaoficial.io/gaceta-oficial-41607-2019-04-01": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2019": true,
+      "3.800": false,
+      "Educación Universitaria": false,
+      "Ciencia y Tecnología": false
     }
   },
   "https://www.gacetaoficialvenezuela.com/gaceta-oficial-de-venezuela-38077-del-miercoles-1-diciembre-2004": {
@@ -542,6 +661,15 @@
       "se implementó durante la pandemia de COVID-19": true
     }
   },
+  "https://www.mppe.gob.ve/educate-principal/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "EDÚCATE EN VENEZUELA": true,
+      "Crear cuenta": true
+    }
+  },
   "https://www.mppe.gob.ve/marco-legal/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -584,6 +712,14 @@
     "checks": {
       "25 de mayo de 2024": true,
       "Esta iniciativa responde al Plan Victoria Bicentenaria": true
+    }
+  },
+  "https://www.mppe.gob.ve/noticias/2026/08/05/inici%C3%B3-el-plan-agosto-de-escuelas-abiertas-en-nueve-municipios-de-cojedes/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Plan Agosto de Escuelas Abiertas 2026": true
     }
   },
   "https://www.mppe.gob.ve/noticias/2026/09/17/programa-de-alimentaci%C3%B3n-escolar-incrementa-a-25-millones-de-platos/": {
@@ -633,6 +769,15 @@
       "Se deroga la Ley de Educación del 22 de julio de 1955, la Ley de Escalafón del Magisterio Federal del 20 de julio de 1944": true
     }
   },
+  "https://www.simplifica.gob.ve/assets/gaceta-oficial-7018.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": true,
+      "La Ministra del Poder Popular para la Educación Universitaria": true
+    }
+  },
   "https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2023/10-octubre/2023-10-18-42737.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -656,12 +801,37 @@
   "https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/05-mayo/2025-05-28-43137.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "28 de mayo de 2025": true,
       "artículo 6º de la Ley Orgánica de Educación": true,
       "Decreto N° 6.650 de fecha 24 de marzo de 2009": true,
-      "mediante el cual se crea la Misión Alma Mater": true
+      "mediante el cual se crea la Misión Alma Mater": true,
+      "Decreto N° 3.833": true,
+      "25 de abril de 2019": true,
+      "Universidad Bolivariana de las Comunas": true,
+      "Se transforma la Universidad Bolivariana de las Comunas": true,
+      "Universidad Nacional Especializada": true,
+      "Decreto N° 5.130": true,
+      "Universidad Nacional de las Comunas": true
+    }
+  },
+  "https://www.unacom.edu.ve/2026/09/04/unacom-inicia-el-periodo-academico-2026-ii-con-enfasis-en-la-practica-territorial/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Unacom inicia el período académico 2026-II": true
+    }
+  },
+  "https://www.unicef.org/venezuela/media/8891/file/INFORME_UNICEF_VENEZUELA_2023_2024_web.pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "UNICEF apoyó en 2024": false,
+      "lanzó la plataforma Edúcate en Venezuela": true,
+      "apoyó en 2024 la implementación": true
     }
   },
   "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/": {
@@ -695,6 +865,34 @@
       "Ley de Universidades del 2 de agosto de 1953": true,
       "ya había sido derogada por el Decreto Ley No.458 de 5 de Diciembre de 1958": true,
       "Se deroga la Ley de Universidades del 2 de agosto de 1953": true
+    }
+  },
+  "https://www.web.fundayacucho.gob.ve/noticias/9": {
+    "status": 404,
+    "contentType": "text/html; charset=iso-8859-1",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "25 de septiembre de 2026": false,
+      "ministra del Poder Popular para la Educación Universitaria": false
+    }
+  },
+  "https://www.zaibertlegal.com/wp-content/uploads/2014/10/315-03-09-2014-Creaci%C3%B3n-Ministerio-del-Poder-Popular-para-Educaci%C3%B3n-Universitaria-Ciencia-y-Tecnolog%C3%ADa.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "03 de septiembre de 2014": true,
+      "Decreto número 1226": true
+    }
+  },
+  "https://zonaeducativanuevaesparta.blogspot.com/2021/08/70-instituciones-educativas.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "26 de agosto de 2021": true,
+      "Escuelas Abiertas en Agosto Bicentenario": true,
+      "lineamientos establecidos por el Ministerio del Poder Popular para la Educación": true
     }
   }
 }

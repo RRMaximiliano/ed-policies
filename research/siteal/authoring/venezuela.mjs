@@ -25,6 +25,15 @@ const EPT_2003 = 'https://web.archive.org/web/20091214201851/http://www.oei.es/q
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.zaibertlegal.com") return "Zaibert Legal (gazette digest)";
+  if (h === "www.simplifica.gob.ve") return "Gaceta Oficial (copy at Simplifica)";
+  if (h === "www.unicef.org") return "UNICEF Venezuela";
+  if (h === "www.unacom.edu.ve") return "Universidad Nacional de las Comunas";
+  if (h === "transparenciave.org") return "Presupuesto nacional de Venezuela (copy at Transparencia Venezuela)";
+  if (h === "www.aporrea.org") return "Gaceta Oficial (copy at Aporrea)";
+  if (h === "zonaeducativanuevaesparta.blogspot.com") return "Zona Educativa de Nueva Esparta";
+  if (h === "noticiencias.ucv.ve") return "Universidad Central de Venezuela";
+  if (h === "ve.scielo.org") return "Educere (SciELO Venezuela)";
   if (h === "data.iadb.org") return "Inter-American Development Bank";
   if (h === "tile.loc.gov") return "Gaceta Oficial (Library of Congress copy)";
   if (h === "www.upel.edu.ve") return "Universidad Pedagógica Experimental Libertador";
@@ -59,6 +68,7 @@ function label(url) {
   if (h === 'primicia.com.ve') return 'Primicia';
   if (h === 'faolex.fao.org') return 'FAOLEX (FAO)';
   if (h === 'siteal.iiep.unesco.org') return 'SITEAL (IIEP-UNESCO)';
+  if (h === 'diariodelosandes.com') return 'Diario de Los Andes';
   throw new Error(`no label for ${url}`);
 }
 
@@ -454,6 +464,127 @@ const G = [
     statusUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D",
     statusExpect: ["VE0138", "\"publc_sts_nm\":\"Cancelado\""],
     note: "The IDB dates loan approval and records cancellation without a date. Implementation under this loan is unverified.",
+  },
+  {
+    name: "Higher education and science ministry merger",
+    nameLocal: "Ministerio del Poder Popular para Educación Universitaria, Ciencia y Tecnología",
+    instrument: {"type": "decree", "reference": "Decreto 1.226, Gaceta Oficial 40.489"},
+    yearStart: 2014,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Merged the ministries responsible for university education and science and technology into a single ministry.",
+    yearUrl: "https://www.zaibertlegal.com/wp-content/uploads/2014/10/315-03-09-2014-Creaci%C3%B3n-Ministerio-del-Poder-Popular-para-Educaci%C3%B3n-Universitaria-Ciencia-y-Tecnolog%C3%ADa.pdf",
+    yearExpect: ["03 de septiembre de 2014", "Decreto número 1226"],
+    statusUrl: "https://tile.loc.gov/storage-services/service/ll/llflg/sv/87/00/96/29/_2/01/90/40/1_/01/sv87009629_20190401_01/sv87009629_20190401_01.pdf",
+    statusExpect: ["Decreto N° 3.800", "01 de abril de 2019", "se ordena la reorganización del Ministerio del Poder Popular para la Educación Universitaria"],
+    yearEnd: 2019,
+  },
+  {
+    name: "Separation of the higher education and science ministries",
+    nameLocal: "Decreto 3.800",
+    instrument: {"type": "decree", "reference": "Decreto 3.800, Gaceta Oficial 41.607"},
+    yearStart: 2019,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Restores a separate ministry for university education and assigns science and technology policy to a separate ministry.",
+    yearUrl: "https://tile.loc.gov/storage-services/service/ll/llflg/sv/87/00/96/29/_2/01/90/40/1_/01/sv87009629_20190401_01/sv87009629_20190401_01.pdf",
+    yearExpect: ["Decreto N° 3.800", "01 de abril de 2019", "se ordena la reorganización del Ministerio del Poder Popular para la Educación Universitaria"],
+    statusUrl: "https://www.simplifica.gob.ve/assets/gaceta-oficial-7018.pdf",
+    statusExpect: ["2026", "La Ministra del Poder Popular para la Educación Universitaria"],
+  },
+  {
+    name: "Edúcate en Venezuela online education platform",
+    nameLocal: "Edúcate en Venezuela",
+    instrument: {"type": "program", "reference": "Ministerio del Poder Popular para la Educación"},
+    yearStart: 2024,
+    active: true,
+    types: ["digital-inclusion", "access"],
+    pops: ["secondary"],
+    summary: "Provides an online education platform with digital materials and courses, including options for secondary students out of school or on the move.",
+    yearUrl: "https://www.unicef.org/venezuela/media/8891/file/INFORME_UNICEF_VENEZUELA_2023_2024_web.pdf.pdf",
+    yearExpect: ["apoyó en 2024 la implementación", "lanzó la plataforma Edúcate en Venezuela"],
+    statusUrl: "https://www.mppe.gob.ve/educate-principal/",
+    statusExpect: ["EDÚCATE EN VENEZUELA", "Crear cuenta"],
+  },
+  {
+    name: "Founding of the Bolivarian University of the Communes",
+    nameLocal: "Universidad Bolivariana de las Comunas",
+    instrument: {"type": "decree", "reference": "Decreto 3.833, Gaceta Oficial 6.453 Extraordinario"},
+    yearStart: 2019,
+    active: false,
+    types: ["higher-ed-access", "governance"],
+    pops: ["tertiary"],
+    summary: "Created a public university to provide higher education for communal organizations and their communities.",
+    yearUrl: "https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/05-mayo/2025-05-28-43137.pdf",
+    yearExpect: ["Decreto N° 3.833", "25 de abril de 2019", "Universidad Bolivariana de las Comunas"],
+    statusUrl: "https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/05-mayo/2025-05-28-43137.pdf",
+    statusExpect: ["Se transforma la Universidad Bolivariana de las Comunas", "28 de mayo de 2025", "Universidad Nacional Especializada"],
+    yearEnd: 2025,
+  },
+  {
+    name: "Refounding of the National University of the Communes",
+    nameLocal: "Universidad Nacional de las Comunas",
+    instrument: {"type": "decree", "reference": "Decreto 5.130, Gaceta Oficial 43.137"},
+    yearStart: 2025,
+    active: true,
+    types: ["higher-ed-access", "governance"],
+    pops: ["tertiary"],
+    summary: "Reconstitutes the former Bolivarian university as a specialized national university with its own assets and a mandate for communal education and research.",
+    yearUrl: "https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/05-mayo/2025-05-28-43137.pdf",
+    yearExpect: ["Decreto N° 5.130", "28 de mayo de 2025"],
+    statusUrl: "https://www.unacom.edu.ve/2026/09/04/unacom-inicia-el-periodo-academico-2026-ii-con-enfasis-en-la-practica-territorial/",
+    statusExpect: ["Unacom inicia el período académico 2026-II"],
+    acronym: "UNACOM",
+  },
+  {
+    name: "National Center for Improving Science Teaching",
+    nameLocal: "Centro Nacional para el Mejoramiento de la Enseñanza de la Ciencia",
+    instrument: {"type": "decree", "reference": "Decreto 1.365, Gaceta Oficial 30.171"},
+    yearStart: 1973,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers", "primary", "secondary"],
+    summary: "Supports improved science and mathematics teaching through research, materials and teacher development.",
+    yearUrl: "https://transparenciave.org/wp-content/uploads/2016/11/02.1.-Ley-de-Presupuesto-2009-T%C3%ADtulo-I-II-1.pdf",
+    yearExpect: ["Decreto Nº 1365", "06 de agosto de 1973", "Centro Nacional para el Mejoramiento de la Enseñanza de la Ciencia"],
+    statusUrl: "https://www.aporrea.org/media/2025/11/go-43247.pdf",
+    statusExpect: ["3 de noviembre de 2025", "la Ciencia (CENAMEC), Fundación adscrita"],
+    note: "The official history dates the creation decree to 1973. The center began operating in 1974 and became a state foundation in 1995 with its science-teaching mandate intact.",
+    acronym: "CENAMEC",
+  },
+  {
+    name: "Open Schools August holiday program",
+    nameLocal: "Plan Agosto de Escuelas Abiertas",
+    instrument: {"type": "program", "reference": "Ministerio del Poder Popular para la Educación"},
+    yearStart: 2021,
+    active: true,
+    types: ["access", "extended-day"],
+    pops: ["primary", "secondary"],
+    summary: "Opens schools during the August vacation for recreation, cultural activities and student support.",
+    urls: ["https://zonaeducativanuevaesparta.blogspot.com/2021/08/70-instituciones-educativas.html", "https://diariodelosandes.com/inicio-plan-vacacional-2019-en-el-municipio-san-rafael-de-carvajal"],
+    statusUrl: "https://www.mppe.gob.ve/noticias/2026/08/05/inici%C3%B3-el-plan-agosto-de-escuelas-abiertas-en-nueve-municipios-de-cojedes/",
+    statusExpect: ["Plan Agosto de Escuelas Abiertas 2026"],
+    note: "Held in the round 8 second read for the year. The 2021 Nueva Esparta zone page shows a 2021 edition, not the start: a 2019 Trujillo report places a municipal vacation plan within the national plan \"Agosto de Puertas Abiertas\" under the Education Minister, and the school director calls it the tenth consecutive year. No source dates the first national edition.",
+  },
+  {
+    name: "Republican refounding of the Central University of Venezuela",
+    nameLocal: "Universidad Central de Venezuela",
+    instrument: {"type": "decree", "reference": "Decreto de 24 de junio de 1827 (Estatutos Republicanos)"},
+    yearStart: 1827,
+    yearEnd: 1843,
+    active: false,
+    types: ["higher-ed-access", "governance"],
+    pops: ["tertiary"],
+    summary: "Replaced the colonial University of Caracas's rules with republican statutes that ended admission by skin color, added new chairs and gave the university its own estates.",
+    yearUrl: "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
+    yearExpect: ["decreto del 24 de junio de 1827", "Estatutos Republicanos de la Universidad Central de Venezuela"],
+    statusUrl: "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext",
+    statusExpect: ["Tomando por norma este decreto del Libertador, el Congreso de Venezuela sancionó en 1843 el Código de Instrucción Pública"],
+    urls: ["https://noticiencias.ucv.ve/gaceta-universitaria-ordinaria-trimestre-iii-ano-2026/"],
+    note: "The row covers the post-independence refounding of the operating university. The 1827 statutes replaced the colonial university’s ordinances. Round 8 second read: the statutes are the founding instrument, not the university, so the row ends when the 1843 Code of Public Instruction, which the history names as built on Bolívar's decree, replaced them as the university's governing law. The university still exists under the 1970 Universities Law.",
+    acronym: "UCV",
   },
 ];
 

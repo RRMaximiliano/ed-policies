@@ -16,6 +16,16 @@
       "Programa Académico de Desarrollo Profesional Docente (PADEP/D) atiende": true
     }
   },
+  "https://agn.gt/directores-departamentales-de-educacion-fechas-requisitos-y-como-aplicar-a-puestos-ofrecidos-por-el-mineduc": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Artículo 3 del Acuerdo Gubernativo 165-96": true,
+      "Creación de las Direcciones Departamentales de Educación": true,
+      "12 de junio de 2024": true
+    }
+  },
   "https://agn.gt/gobierno-aprueba-la-politica-de-desarrollo-integral-de-la-primera-infancia/": {
     "status": 200,
     "contentType": "text/html",
@@ -143,6 +153,16 @@
       "Disciplinario 01-2011": false
     },
     "error": "curl: (28) Connection timed out after 20002 milliseconds"
+  },
+  "https://biblioteca.usac.edu.gt/tesis/04/04_8033.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "768-93": true,
+      "22 de octubre de 1996": true,
+      "457-96": true
+    }
   },
   "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf": {
     "status": 200,
@@ -355,6 +375,17 @@
       "LEY DE ESCUELAS E INSTITUTOS NORMALES CON ESPECIALIDADES": false
     }
   },
+  "https://digef.edu.gt/marco-legal/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Acuerdo Gubernativo 225-2008": true,
+      "funciones de la DIGEF": true,
+      "Acuerdo Gubernativo 225-2008, Reglamento Orgánico Interno del Ministerio de Educación": true,
+      "Su artículo 14 define a la DIGEF como la dependencia del Ministerio": true
+    }
+  },
   "https://digitallibrary.un.org/record/1326625/files/CRC_C_GTM_Q_5-6_Add-1-ES.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -373,6 +404,12 @@
       "Acuerdo Ministerial No. 04-2012": true,
       "En ese mismo año se institucionaliza dentro del ministerio": true
     }
+  },
+  "https://documents1.worldbank.org/curated/en/372611468252263464/pdf/Guatemala000ED0Report000Sequence020.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
   },
   "https://edu.mineduc.gob.gt/DIGEDUCA/documents/2014/preguntasFrecuentes/FAQ6.pdf": {
     "status": 200,
@@ -599,6 +636,21 @@
       "Ley de Alimentacion Escolar": true
     }
   },
+  "https://library.mineduc.gob.gt/mineduc/es/quienessomos/departamentos/digemoca-cat/digemoca-baselegal": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://library.mineduc.gob.gt/mineduc/images/portal/ZACAPA/documents/Acuerdo_Gubernativo_165-96_-_Creacion_Direcciones_Departamentales.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "ACUERDO GUBERNATIVO No. 165-96": true,
+      "21 DE MAYO DE 1996": true
+    }
+  },
   "https://mcd.gob.gt/wp-content/uploads/2013/07/Breviario_deLegislacionCulturalporMaxAraujo.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -661,6 +713,20 @@
       "Crear el Programa de prevención de violencia CUIDA": true,
       "1341-2025": true,
       "PROESVI": true
+    }
+  },
+  "https://peacemaker.un.org/es/node/9258": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://peacemaker.un.org/sites/default/files/document/files/2024/05/gt961229agreementonfirmandlastingpeace28esp29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "29 de diciembre de 1996": true
     }
   },
   "https://portal.segeplan.gob.gt/segeplan/wp-content/uploads/2026/02/Listado_PPublicas_vigentes_actualizado_170226.pdf": {
@@ -805,6 +871,18 @@
       "2001-05-22": true,
       "\"projectstatusdisplay\":\"Closed\"": true,
       "\"closingdate\":\"12/31/2008": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P089898&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P089898": true,
+      "\"projectstatusdisplay\":\"Closed\"": true,
+      "\"closingdate\":\"11/30/2015": true,
+      "EDUCATION QUALITY AND SECONDARY EDUCATION": true,
+      "2007-03-06": true
     }
   },
   "https://secgen.usac.edu.gt/actascsu/archivos/ACTA_No_14-2025.pdf": {
@@ -1058,6 +1136,15 @@
       "Ley Orgánica de la Universidad de San Carlos de Guatemala. Decreto No. 325": true
     }
   },
+  "https://www.acnur.org/fileadmin/Documentos/BDL/2008/6704.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "22 OCTUBRE 1996": false,
+      "768-93": false
+    }
+  },
   "https://www.congreso.gob.gt/assets/uploads/info_legislativo/diario_de_sesiones/a733b-diario-final-027-2007__14-08-07.pdf": {
     "status": 200,
     "blocked": true,
@@ -1166,6 +1253,15 @@
       "Mi Beca Segura": false
     }
   },
+  "https://www.mineduc.gob.gt/mineduc/es/quienessomos/direcciones-departamentales/sacatepequez-cat/sacatepequez-baselegal": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Acuerdo Gubernativo Número 165-96": true,
+      "creación de las Direcciones Departamentales de Educación": true
+    }
+  },
   "https://www.mineduc.gob.gt/mineduc/es/saladeprensa/informacion-publica-noticias/mineducfortalecelademocraciayelliderazgoenlasaulas": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1231,6 +1327,15 @@
       "continuaran impulsando cambios al Decreto 1485": true,
       "reajuste para cada clase escalafonaria del magisterio": true,
       "4 de junio": true
+    }
+  },
+  "https://www.refworld.org/es/leg/legislation/unhcr/1996/es/132118": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "457 de 1996": false,
+      "PRONADE": false
     }
   }
 }
