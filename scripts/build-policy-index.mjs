@@ -56,12 +56,22 @@ export function toIndexEntry(policy) {
 }
 
 // The latest date any entry was checked against its sources or searched for
-// evaluations (the date the catalog last changed for a reader), and the earliest
-// start year (where the year filter opens). Shared by every language.
+// evaluations (the date the catalog last changed for a reader), and the year
+// filter's bounds: the earliest start year, and the later of the latest start
+// year and the year of that date. The bounds come from the data, never from
+// the clock, so the prerendered page and a visitor in a later year agree, and
+// a saved link means the same years until the catalog changes. Shared by
+// every language.
 export function catalogMeta(policies) {
   const dates = policies.flatMap((p) => [p.lastChecked?.date, p.evidenceSearch?.searchedAt]).filter(Boolean);
-  const years = policies.map((p) => p.yearStart);
-  return { updated: dates.sort().at(-1) ?? null, earliestYear: years.length ? Math.min(...years) : null };
+  const updated = dates.sort().at(-1) ?? null;
+  const starts = policies.map((p) => p.yearStart);
+  const latest = updated ? [...starts, Number(updated.slice(0, 4))] : starts;
+  return {
+    updated,
+    earliestYear: starts.length ? Math.min(...starts) : null,
+    latestYear: latest.length ? Math.max(...latest) : null,
+  };
 }
 
 // Rewrite only on change so a running dev server does not reload for nothing.

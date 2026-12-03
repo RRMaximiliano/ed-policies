@@ -109,6 +109,25 @@ test('loadTranslations reads every country file and tolerates a missing folder',
   assert.deepEqual([...loaded.keys()].sort(), [jamaica.id, listed.id].sort());
 });
 
-test('catalog meta carries the earliest start year', () => {
-  assert.deepEqual(catalogMeta([listed, { ...jamaica, yearStart: 1990 }]), { updated: null, earliestYear: 1990 });
+test('catalog meta carries the year bounds: the earliest start year and the latest start year', () => {
+  assert.deepEqual(catalogMeta([listed, { ...jamaica, yearStart: 1990 }]), {
+    updated: null,
+    earliestYear: 1990,
+    latestYear: 2019,
+  });
+});
+
+test('the latest year reaches the year the catalog was updated, if that is later', () => {
+  const checked = { ...listed, lastChecked: { date: '2026-03-01', log: 'x' } };
+  assert.deepEqual(catalogMeta([checked, { ...jamaica, yearStart: 1990 }]), {
+    updated: '2026-03-01',
+    earliestYear: 1990,
+    latestYear: 2026,
+  });
+  const future = { ...jamaica, yearStart: 2028 };
+  assert.equal(catalogMeta([checked, future]).latestYear, 2028);
+});
+
+test('an empty catalog has no bounds', () => {
+  assert.deepEqual(catalogMeta([]), { updated: null, earliestYear: null, latestYear: null });
 });

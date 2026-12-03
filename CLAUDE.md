@@ -36,7 +36,10 @@ with no research is a first-class entry, never second-class.
   them; its `INDEX_FIELDS` must match `PolicyIndexEntry`. The same script writes
   `generated/catalog-meta.json`, read through `src/data/catalogMeta.ts` as
   `CATALOG_UPDATED` (the latest check or evaluation search on any entry, for the hero's
-  "Updated" line) and `EARLIEST_POLICY_YEAR`. Static route handlers under
+  "Updated" line) and the year filter's bounds, `EARLIEST_POLICY_YEAR` (the oldest start
+  year) and `LATEST_POLICY_YEAR` (the latest start year, or the year of `CATALOG_UPDATED`
+  if later). The bounds never come from the clock, so the prerendered page hydrates in any
+  year and a saved `?yearStart=` link keeps its meaning. Static route handlers under
   `src/app/data/` emit the rest, per language (English under `/data/`, Spanish under
   `/data/es/`): `policies/<id>.json` (one full record, fetched when the dialog opens
   and by `/compare`) and `search-text.json` (summaryLong, objectives and

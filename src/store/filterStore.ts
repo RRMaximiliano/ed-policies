@@ -7,10 +7,10 @@ import {
   EvidenceQuality,
   InstrumentType,
 } from '@/types/policy';
-import { EARLIEST_POLICY_YEAR } from '@/data/catalogMeta';
+import { EARLIEST_POLICY_YEAR, LATEST_POLICY_YEAR } from '@/data/catalogMeta';
 
-// "All years": the range opens at the oldest policy in the data, so no entry
-// is hidden by default however far back the catalog reaches.
+// "All years": the range spans the catalog's start years (src/data/catalogMeta.ts),
+// so no entry is hidden by default however far back the catalog reaches.
 export const DEFAULT_FILTERS: FilterState = {
   searchQuery: '',
   countries: [],
@@ -19,7 +19,7 @@ export const DEFAULT_FILTERS: FilterState = {
   evidenceQuality: [],
   instrumentTypes: [],
   activeOnly: false,
-  yearRange: [EARLIEST_POLICY_YEAR, new Date().getFullYear()],
+  yearRange: [EARLIEST_POLICY_YEAR, LATEST_POLICY_YEAR],
 };
 
 interface FilterStore extends FilterState {
