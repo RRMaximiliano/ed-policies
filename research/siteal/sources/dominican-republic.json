@@ -58,7 +58,13 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-03",
     "checks": {
-      "Esta Leyfiíederogada por la N o . 139-01 de agosto del 2001": true
+      "Esta Leyfiíederogada por la N o . 139-01 de agosto del 2001": true,
+      "Decreto 259-96": true,
+      "15 de julio del 1996": true,
+      "Decreto 517-96": true,
+      "sustitu": true,
+      "el 14 de octubre de 1996 se promulga el Decreto 517-96": true,
+      "Decreto 259-96, del 15 de julio del 1996": true
     }
   },
   "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf": {
@@ -81,6 +87,45 @@
       "Código Orgánico y Reglamentario de Educación Común": true,
       "El 21 de junio de 1895 se aprobó la Ley General de Instrucción Pública, que creó en Santo Domingo el Seminario Conciliar y el Instituto Profesional": true,
       "Instituto Profesional creado el 31 de diciembre de 1866": true
+    }
+  },
+  "https://do.vlex.com/vid/decreto-n-259-96-1112588664": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1255": true,
+      "259-96": true,
+      "instrumento legal regule": true
+    }
+  },
+  "https://documents.worldbank.org/curated/en/326781506445736108/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "3351-DO": true,
+      "February 7, 1997": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/364291568980303552/pdf/Dominican-Republic-Vocational-Training-Project.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006995": true,
+      "November 1986": true,
+      "project never became effective": true
+    }
+  },
+  "https://documents1.worldbank.org/curated/en/909211468746819710/pdf/multi-page.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1991": true,
+      "3351-DO": true,
+      "Primary Education Development Project": true
     }
   },
   "https://ene.one.gob.do/media/lh0hiflk/primer-censo-nacional-de-la-republica-dominicana-1920.pdf": {
@@ -220,6 +265,15 @@
     "checks": {
       "Decreto num. 406-24 que deroga el literal c) del articulo 3": true,
       "Decreto num. 645-12, 12 de noviembre de 2012, Reglamento Organico del Ministerio de Educacion": true
+    }
+  },
+  "https://map.gob.do/transparencia/download/82/instructivos-procedimentales/562/manual-de-organizacion-y-funciones-del-estado.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Decreto Núm. 1255": true,
+      "25 de julio del 1983": true
     }
   },
   "https://memorias.minpre.gob.do/api/documents/4327/download/": {
@@ -579,6 +633,40 @@
       "PLAN ESTRATEGICO 2021-2024": true
     }
   },
+  "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Programa Especial de Educación Ciudadana": true,
+      "creado mediante decreto en el año 1982": true,
+      "al término del cual, en 1986": true,
+      "desapareció el interés gubernamental por la continuación del Programa.": true,
+      "Programa de Alfabetización de la Zona Fronteriza y Samaná": true,
+      "PROALFSA se implementó en el período 2000": true
+    }
+  },
+  "https://oei.int/wp-content/uploads/2015/05/plan-nacional-de-alfabetizacion.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Programa de Alfabetización y Educación Básica de Adultos (PRALEB) (1993-2001)": true,
+      "Programa de Alfabetización en Zonas Fronterizas y Samaná (2000-2004)": true,
+      "Programa Nacional de Alfabetización: Patria Letrada": true,
+      "(2008-2011)": true
+    }
+  },
+  "https://paisdominicanotematico.com/wp-content/uploads/2022/11/Pais-Dominicano-Ed-15-digital.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ley 5130 del 15 de mayo de 1959": false,
+      "ganización Universitaria No. 1398 del 1937": false
+    },
+    "error": "curl: (6) Could not resolve host: paisdominicanotematico.com"
+  },
   "https://presidencia.gob.do/decretos/616-22": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -696,6 +784,66 @@
       "Ley de Organización Universitaria 1398 del 28 de octubre de 1937": true
     }
   },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P006979": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project": true,
+      "P006979": true,
+      "1970-11-24": true,
+      "12/31/1977": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P006981": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Project (02)": true,
+      "P006981": true,
+      "1975-04-29": true,
+      "6/30/1983": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P006995": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Vocational Training - Education Project (04)": true,
+      "P006995": true,
+      "1985-05-28": true,
+      "12/31/1990": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P035494": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Basic Education Development (02) Project": true,
+      "P035494": true,
+      "1995-11-09": true,
+      "6/30/2003": true,
+      "Closed": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P054937": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Early Childhood Education Project": true,
+      "P054937": true,
+      "2002-09-05": true,
+      "8/30/2011": true,
+      "Closed": true
+    }
+  },
   "https://siteal.iiep.unesco.org/bdnp/3965/resolucion-1322013-establece-gratuidad-educacion-media-personas-jovenes-adultas-prepara": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -721,6 +869,15 @@
     "checks": {
       "Gaceta Oficial No. 9522 del 20 de enero de 1980": true,
       "Instituto Nacional de Formacion Tecnico Profesional (INFOTEP)": true
+    }
+  },
+  "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "primeros PAEBA se aprobaron en 1993": true,
+      "República Dominicana": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/3324.pdf": {
@@ -805,9 +962,11 @@
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan_decenal_de_educacion_superior_2008-2018_0.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Plan Decenal de Educacion Superior 2008-2018": true
+      "Plan Decenal de Educacion Superior 2008-2018": true,
+      "Este organismo quedó sustituido": true,
+      "Ley 139-01": true
     }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/rd_decreto-546-12.pdf": {
@@ -1053,6 +1212,14 @@
       "la Comisión Ejecutiva coordinará sus trabajos con la Comisión Nacional": true,
       "Decreto 173-16": true,
       "24 de junio de 2016": true
+    }
+  },
+  "https://www.sismap.gob.do/Educacion/uploads/evidencias/639041642215227552-Gua-Autoevaluacin-CAF-Escuela-Inicial-y-Primaria-Manuel-Emilio-Pea.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Ordenanza 02.2018 que deroga la 02-2008": true
     }
   },
   "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/637885545869108970-RESOLUCION-APROBATORIA-Y-MOyF-ISFODOSU.pdf": {
