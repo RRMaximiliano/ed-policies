@@ -82,6 +82,18 @@
       "Ruta de la Educacion": true
     }
   },
+  "https://mep.go.cr/sites/default/files/2024-05/EscuelasUnidocentes.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Plan Nacional de Desarrollo Educativo": true,
+      "3333-E": true,
+      "21 de noviembre de 1973": true,
+      "En el año 1976": true,
+      "Programa de Nuclearización Educativa": true
+    }
+  },
   "https://mep.go.cr/sites/default/files/2024-09/A3-InstructivoAulaEdad2025.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -99,6 +111,15 @@
       "Plan de trabajo prioritario": false
     }
   },
+  "https://mep.go.cr/transparencia-institucional/planes-institucionales/pol%C3%ADtica%20educativa": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2017": false,
+      "La persona: centro del proceso educativo y sujeto transformador de la sociedad": true
+    }
+  },
   "https://nexuspj.poder-judicial.go.cr/document/sen-1-0007-1288921": {
     "status": 200,
     "blocked": true,
@@ -107,6 +128,35 @@
     "checks": {
       "23 de Abril del 2025": false,
       "mantendrán el derecho de pensionarse o jubilarse al amparo de la Ley Nº 2248": false
+    }
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P006909": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P057857": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P123146": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://recursos.mep.go.cr/2024/semana-interculturalidad/marco_normativo_que_respalda_la_celebracin_de_la_semana_de_educacin_intercultural.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Política Educativa La persona: centro del proceso educativo y sujeto transformador de la sociedad": true
     }
   },
   "https://repositorio.conare.ac.cr/handle/20.500.12337/11633": {
@@ -137,6 +187,39 @@
     "checks": {
       "Plan nacional de la educacion superior 2026-2030": true,
       "07-2026": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P006909&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P006909": true,
+      "1973-06-19": true,
+      "\"status\":\"Closed\"": true,
+      "3/31/1981 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P057857&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P057857": true,
+      "2005-03-29": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/2013 12:00:00 AM": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P123146&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P123146": true,
+      "2012-09-27": true,
+      "\"status\":\"Closed\"": true,
+      "12/31/2019 12:00:00 AM": true
     }
   },
   "https://siesue.conare.ac.cr/wp-content/uploads/2026/05/OPES_O_14_metodologia_monitoreo_planes_2026_2030.pdf": {
@@ -901,6 +984,15 @@
       "lineamientos 2026": true
     }
   },
+  "https://www.mep.go.cr/noticias/130-mil-personas-estudian-educacion-personas-jovenes-adultas": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2026": true,
+      "CINDEA": true
+    }
+  },
   "https://www.mep.go.cr/noticias/ruta-educacion-plantea-nuevo-abordaje-educacion-basado-ciudadano-queremos-sistema-forme?page=186": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1028,6 +1120,35 @@
       "sesión N° 16-2016 del 14 de marzo de 2016": true
     }
   },
+  "https://www.mep.go.cr/sites/default/files/2022-07/inf-21-18-cindea.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "se crea en 1993": true,
+      "Centros Integrados de Educación de Adultos": true
+    }
+  },
+  "https://www.mep.go.cr/sites/default/files/2022-07/inf-66-gcm-sgcse-2017-2018.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "La persona: centro del proceso educativo y sujeto transformador de la sociedad": false,
+      "13 de noviembre de 2017": false
+    }
+  },
+  "https://www.mep.go.cr/sites/default/files/2022-07/informe-2017-sector-educativo-pnd-2015-2018-final_0.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Política Educativa hacia el Siglo XXI": true,
+      "en 1994": true,
+      "En el 2017 se estableció una nueva política educativa": true,
+      "La persona: centro del proceso educativo y sujeto transformador de la sociedad": true
+    }
+  },
   "https://www.mep.go.cr/sites/default/files/2022-07/memoria-2014-2018_1.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1153,6 +1274,18 @@
     "checks": {
       "Ley general de Educación Común": true,
       "11 de junio de 1886": true
+    }
+  },
+  "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2020-2029/2020-2024/2022/17A54/14E647.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "27113": true,
+      "Sistema Integrado Nacional de Educación Técnica para la Competitividad (SINETEC)": true,
+      "del 19 de junio de 1998": true,
+      "Deróguense los Decretos Ejecutivos": true,
+      "Artículo 23.-Transición": false
     }
   },
   "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/L/1960-1969/1965-1969/1968/81FB/2C9BD.HTML": {
