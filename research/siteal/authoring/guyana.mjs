@@ -695,7 +695,7 @@ const G = [
   },
   // Round 9 held-item recoveries.
   {
-    name: "Guyana Basic Education Teacher Training",
+    name: "Guyana Basic Education Teacher Training (CIDA project)",
     nameLocal: "Guyana Basic Education Teacher Training Programme",
     acronym: "GBET",
     instrument: { type: "program", reference: "Canadian International Development Agency project A020252001" },
@@ -704,12 +704,12 @@ const G = [
     active: false,
     types: ["teacher-reform", "access"],
     pops: ["teachers", "rural"],
-    summary: "Supported in-service teacher training through distance education and prepared unqualified teachers in hinterland communities for formal teacher training.",
+    summary: "Used Canadian aid to train unqualified hinterland teachers by distance education for entry to teacher college, until CIDA funding ended in 2011 and the programme passed to other funding.",
     yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/a856211f-af42-49ce-a139-485cd42dda3f/content",
     yearExpect: ["In 1998 the Guyana Basic Education Teacher Training Programme (GBET) was established"],
     statusUrl: "https://documents1.worldbank.org/curated/en/602911468274767596/pdf/ICR25470ICR0Gu00Box377377B00PUBLIC0.pdf",
     statusExpect: ["and GBET in 2011, respectively", "The GBET, initially financed by CIDA from 2002–2011"],
-    note: "The UNESCO teacher-education study dates establishment to 1998, consistent with Global Affairs Canada's project start date. The World Bank completion report dates the end of the CIDA project to 2011 and distinguishes the later cohorts funded separately.",
+    note: "The UNESCO teacher-education study dates establishment to 1998, consistent with Global Affairs Canada's project start date. The World Bank completion report dates the end of the CIDA project to 2011 and says its EFA-FTI project financed the GBET distance programme in 2012 after CIDA funding ended, so this row covers the CIDA-financed project only; the programme's later life is not dated.",
   },
   {
     name: "National Literacy Programmes",

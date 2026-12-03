@@ -1,0 +1,33 @@
+{
+  "commit": "6d3b0032",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "guyana-guyana-basic-education-teacher-training-1998",
+      "verdict": "UNDERSTATES",
+      "current": "Supported in-service teacher training through distance education and prepared unqualified teachers in hinterland communities for formal teacher training.",
+      "proposedSummary": "Used Canadian aid to train unqualified hinterland teachers by distance education for entry to teacher college, until CIDA funding ended in 2011 and the programme passed to other funding.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/602911468274767596/pdf/ICR25470ICR0Gu00Box377377B00PUBLIC0.pdf",
+      "evidenceQuote": "Prior to 2012, the Learning Resource Centers ... facilitated the Guyana Basic Education Teacher Training (GBET) project, which was financed by CIDA at that time. In 2012, the Project financed the GBET distance education program after the CIDA funding period was ended.",
+      "recordProblems": [
+        {
+          "field": "name",
+          "current": "Guyana Basic Education Teacher Training",
+          "correct": "Guyana Basic Education Teacher Training (CIDA project)",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/602911468274767596/pdf/ICR25470ICR0Gu00Box377377B00PUBLIC0.pdf",
+          "note": "The ended row is the CIDA-financed project. Fixed in the authoring table."
+        }
+      ],
+      "note": "The 2011 end is the end of CIDA funding, not of the programme: the Bank's EFA-FTI project financed the GBET distance programme from 2012 and the completion report describes it in the present tense. Kept as the CIDA project (its instrument reference already is the CIDA project), renamed and with a summary that says so. The programme's later life is not dated."
+    },
+    {
+      "id": "guyana-new-and-revised-national-literacy-programmes-2025",
+      "verdict": "OK",
+      "current": "Provides structured reading instruction from nursery through secondary school, with small-group support for struggling readers.",
+      "evidenceUrl": "https://en.education.gov.gy/news/historic-national-literacy-programmes-launched",
+      "evidenceQuote": "the Ministry of Education on Thursday launched the New and Revised National Literacy Programmes ... will span from nursery through secondary school, with targeted support for struggling readers",
+      "note": "Held for current evidence. The National Literacy Department hosts the programme materials and held a benchmarking workshop in November 2026. The materials page still carries template placeholder text, so it is thin; accepted for a programme that began in September 2025."
+    }
+  ]
+}
