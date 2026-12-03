@@ -594,7 +594,7 @@ const G = [
     active: false,
     types: ["assessment"],
     pops: ["primary"],
-    summary: "Tested primary pupils to identify pandemic-related learning gaps, especially in literacy and numeracy.",
+    summary: "Tested primary pupils in every grade in the 2021-22 school year, in place of the suspended Primary School Examination, to find weak areas, especially literacy and numeracy.",
     yearUrl: "https://www.moecst.gov.bz/wp-content/uploads/2026/02/MoE-Std-Astmt-Policy_Design-WEB-pgs.pdf",
     yearExpect: ["briefly replaced in 2021 by the Belize Diagnostic Assessment Test"],
     statusUrl: "https://www.moecst.gov.bz/wp-content/uploads/2025/01/Abstract-of-Education-Statistics-2023-2024.pdf",
