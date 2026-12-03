@@ -347,19 +347,19 @@ const G = [
   },
   // Round 8 landmark audit.
   {
-    name: "Special Education Unit (Saint Kitts)",
+    name: "Special Education Units",
     nameLocal: "Special Education Unit",
-    instrument: { type: "program", reference: "Government special education provision on Saint Kitts" },
+    instrument: { type: "program", reference: "Government special education units on Saint Kitts and on Nevis" },
     yearStart: 1982,
     active: true,
     types: ["inclusive-ed", "access"],
     pops: ["primary", "secondary"],
-    summary: "Provides education and training for learners with disabilities through the national special education school on Saint Kitts.",
+    summary: "Provides education and training for learners with disabilities through special education units on Saint Kitts and on Nevis, the first of which opened in 1982.",
     yearUrl: "https://gem-report-education-profiles.unesco.org/node/562.html",
     yearExpect: ["One of the units began operating in 1982", "Cotton Thomas Comprehensive School"],
     statusUrl: "https://education.gov.kn/2025/03/21/cotton-thomas-comprehensive-school-hosts-concert-in-celebration-of-down-syndrome-week/",
     statusExpect: ["March 21, 2025", "Cotton Thomas Comprehensive School"],
-    note: "The row follows the original Saint Kitts unit and its later name. It does not date the separate provision on Nevis.",
+    note: "UNESCO says one of the two units (one on Saint Kitts, one on Nevis) began in 1982 but does not say which. The row therefore covers the national special education units from the first one's opening; the Saint Kitts unit is now the Cotton Thomas Comprehensive School.",
     urls: ["https://nevisblog.com/cotton-thomas-school-holds-first-pageant.html"],
   },
   {
