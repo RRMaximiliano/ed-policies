@@ -125,6 +125,8 @@ export const en = {
     withStudies: 'With studies',
     updated: (date: string) => `Updated ${date}.`,
     howChecked: 'How entries are checked',
+    download: 'Download the data (CSV, JSON)',
+    whatChanged: 'What changed',
   },
 
   sample: {
@@ -171,6 +173,9 @@ export const en = {
     placeholder: 'Search by name, country, or acronym',
     clear: 'Clear search',
     shortcut: 'Ctrl K',
+    /** The line under the search field; each term fills the field. */
+    examplesLabel: 'Try:',
+    examples: ['school feeding', 'teacher careers', 'cash transfers', 'Jamaica'],
   },
 
   sort: {

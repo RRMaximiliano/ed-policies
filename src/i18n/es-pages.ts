@@ -275,6 +275,15 @@ export const esPages: PagesDictionary = {
     questionsBody: 'Abra un issue en GitHub si tiene preguntas sobre cómo contribuir o necesita ayuda con un envío.',
   },
 
+  changes: {
+    metaTitle: 'Qué cambió',
+    metaDescription:
+      'Cambios fechados en el catálogo de políticas educativas de América Latina y el Caribe y en este sitio, del más reciente al más antiguo.',
+    title: 'Qué cambió',
+    lede: 'Cambios en el catálogo y en este sitio, del más reciente al más antiguo. Cada grupo es un pull request integrado, con un enlace a su descripción en GitHub.',
+    pullRequest: (n) => `Pull request ${n} en GitHub`,
+  },
+
   notFound: {
     title: 'Página no encontrada',
     body: 'No hay ninguna página en esta dirección. Puede que la política se haya movido o que el enlace tenga un error.',

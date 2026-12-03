@@ -214,6 +214,8 @@ export const es: Dictionary = {
     withStudies: 'Con estudios',
     updated: (date) => `Actualizado el ${date}.`,
     howChecked: 'Cómo se verifican las entradas',
+    download: 'Descargar los datos (CSV, JSON)',
+    whatChanged: 'Qué cambió',
   },
 
   sample: {
@@ -260,6 +262,8 @@ export const es: Dictionary = {
     placeholder: 'Buscar por nombre, país o sigla',
     clear: 'Borrar la búsqueda',
     shortcut: 'Ctrl K',
+    examplesLabel: 'Pruebe:',
+    examples: ['alimentación escolar', 'carrera docente', 'transferencias condicionadas', 'Jamaica'],
   },
 
   sort: {
