@@ -1,5 +1,5 @@
 {
-  "commit": "2063f194",
+  "commit": "b6a64b27",
   "model": "claude-opus-5-5",
   "checkedAt": "2026-12-02",
   "results": [
@@ -11,7 +11,81 @@
       "currentName": "Law on the National Institute for Socialist Training and Education (2014)",
       "proposedName": "Decree-law on the National Institute for Socialist Training and Education (2014)",
       "evidenceUrl": "https://www.inces.gob.ve/que-es-el-inces/",
-      "note": "Flagged in the Spanish review: the instrument is Decreto 1.414, a Decreto con Rango, Valor y Fuerza de Ley (nameLocal, instrument.type decree), not a law passed by the legislature. The English name now says decree-law, as the 2008 entry's name does. The summary is unchanged. The name was edited in research/siteal/authoring/venezuela.mjs by hand, since apply-summaries.mjs only replaces summaries."
+      "note": "Flagged in the Spanish review: the instrument is Decreto 1.414, a Decreto con Rango, Valor y Fuerza de Ley (nameLocal, instrument.type decree), not a law passed by the legislature. The English name now says decree-law, as the 2008 entry's name does. The summary is unchanged. The name was edited in research/siteal/authoring/venezuela.mjs by hand, since apply-summaries.mjs only replaces summaries. (Earlier result from commit 2063f194, kept.)"
+    },
+    {
+      "id": "venezuela-decreto-de-instruccion-publica-gratuita-y-1870",
+      "verdict": "OK",
+      "current": "Made public primary instruction free and compulsory.",
+      "evidenceUrl": "https://www.cidep.online/files/rldv/20/20-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf",
+      "evidenceQuote": "Se derogan los Decretos de 27 de junio de 1870"
+    },
+    {
+      "id": "venezuela-decreto-ley-de-universidades-1958",
+      "verdict": "WRONG",
+      "current": "Restored university autonomy and established the rules for university governance that were revised by the 1970 Universities Law.",
+      "proposedSummary": "Recognizes the autonomy of universities and sets the rules for their governance, in the text partly reformed and republished as the 1970 Universities Law.",
+      "evidenceUrl": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/2533/2395/3889",
+      "evidenceQuote": "Hasta la fecha el sistema se rige por la Ley de Universidades de 1970, la cual reforma el decreto ley N° 458 del 5 de diciembre de 1958.",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive",
+          "current": "1970, ended",
+          "correct": "no end year, active (national)",
+          "evidenceUrl": "https://www.viceacademico.uc.edu.ve/leyes/universidades",
+          "note": "Current text at the University of Carabobo; the separate 1970 entry stays as it is."
+        }
+      ],
+      "note": "The 1970 law is a reform of the 1958 decree-law, not a replacement; its republished text keeps the 1958 article repealing the 1953 law (\"Se deroga la Ley de Universidades del 2 de agosto de 1953\"). Under the amending-law rule the decree-law is in force in its 1970 text."
+    },
+    {
+      "id": "venezuela-estatuto-provisional-de-educacion-1949",
+      "verdict": "OK",
+      "current": "Regulated supervision of schools, guaranteed free official schooling, and established qualifications and training provisions for teachers.",
+      "evidenceUrl": "https://www.idpucv.net/wp-content/uploads/2025/05/5.pdf",
+      "evidenceQuote": "Se deroga el E statuto Provisional de Educación de 25 de mayo de 1949"
+    },
+    {
+      "id": "venezuela-instituto-pedagogico-nacional-1936",
+      "verdict": "OK",
+      "current": "Established a national institute to train teachers for secondary and normal schools.",
+      "evidenceUrl": "https://revistas.upel.edu.ve/index.php/revinvformpedag/article/download/1604/1530/3121",
+      "evidenceQuote": "En 1988 los Institutos Oficiales de Formación Docente"
+    },
+    {
+      "id": "venezuela-ley-de-educacion-1940",
+      "verdict": "OK",
+      "current": "Defined the state’s role in education and allowed private schools to operate within the national legal framework.",
+      "evidenceUrl": "https://vlexvenezuela.com/vid/atilio-agelviz-472135238",
+      "evidenceQuote": "Con ella se derogó la Ley de Educación del 24 de Julio de 1940"
+    },
+    {
+      "id": "venezuela-ley-de-educacion-1955",
+      "verdict": "OK",
+      "current": "Regulated schooling, kept official non-university education free, and provided for state-subsidized schools and parent and teacher associations.",
+      "evidenceUrl": "https://www.oas.org/juridico/spanish/mesicic2_ven_anexo_33_sp.pdf",
+      "evidenceQuote": "Se deroga la Ley de Educación del 22 de julio de 1955"
+    },
+    {
+      "id": "venezuela-ley-de-escalafon-del-magisterio-federal-1944",
+      "verdict": "OK",
+      "current": "Classified federal teachers by career grade and established a salary scale.",
+      "evidenceUrl": "https://www.oas.org/juridico/spanish/mesicic2_ven_anexo_33_sp.pdf",
+      "evidenceQuote": "Se deroga la Ley de Educación del 22 de julio de 1955, la Ley de Escalafón del Magisterio Federal del 20 de julio de 1944"
+    },
+    {
+      "id": "venezuela-ley-de-universidades-1953",
+      "verdict": "OK",
+      "current": "Set rules for university governance and authorized private universities.",
+      "evidenceUrl": "https://www.viceacademico.uc.edu.ve/leyes/universidades",
+      "evidenceQuote": "La Ley de 1953 ya había sido derogada por el Decreto Ley No.458 de 5 de Diciembre de 1958."
+    },
+    {
+      "id": "venezuela-ley-organica-de-educacion-1948",
+      "verdict": "OK",
+      "current": "Defined education as an essential state function, joined preschool through university in one framework, and established teacher employment protections.",
+      "evidenceUrl": "https://vlexvenezuela.com/vid/atilio-agelviz-472135238",
+      "evidenceQuote": "El 25 de Mayo del 1949 y mediante Decreto 139"
     }
   ]
 }
