@@ -20,6 +20,8 @@ function label(url) {
   if (host === "digitallibrary.un.org") return "Trinidad and Tobago report to the United Nations";
   if (host === "costaatt.edu.tt") return "College of Science, Technology and Applied Arts of Trinidad and Tobago";
   if (host === "mona.uwi.edu") return "Ministry of Education (University of the West Indies copy)";
+  if (host === "planipolis.iiep.unesco.org") return "Ministry of Tertiary Education and Skills Training (UNESCO IIEP Planipolis copy)";
+  if (host === "books.google.com") return "Laws of Trinidad and Tobago (Google Books copy)";
   throw new Error(`Unknown source host: ${host}`);
 }
 
@@ -110,13 +112,17 @@ const G = [
     nameLocal: "Ordinance No. 6 of 1870",
     instrument: { type: "law", reference: "Ordinance No. 6 of 1870, An Ordinance with regard to Education" },
     yearStart: 1870,
+    yearEnd: 1909,
     active: false,
     types: ["governance", "access"],
-    pops: ["primary"],
-    summary: "Provided for government support of denominational schools alongside government schools.",
-    note: "Schedule A of Ordinance No. 17 of 1890 in the British Board of Education’s contemporary reprint expressly repeals only the first sixteen sections and sections 19 and 26 of No. 6 of 1870. The 1909 Secondary Education Ordinance identifies the original college under No. 6 of 1870 but names No. 231 in its repeal clause. A source identifying when the remaining provisions of No. 6 were fully repealed or superseded remains unverified.",
+    pops: ["primary", "secondary"],
+    summary: "Governed public aid and oversight for primary schools and established the Royal College of Trinidad for secondary education.",
     yearUrl: "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1770",
     yearExpect: ["No. 6 of 1870 Education Ordinance"],
+    statusUrl: "https://laws.gov.tt/ttdll-web/revision/download/67923?type=amendment",
+    statusExpect: ["nancE No. 6 of 1870", "The Secondary Education Ordinance No. 231 is hereby repealed.", "6th April, 1909"],
+    urls: ["https://laws.gov.tt/ttdll-web/revision/download/65969?type=amendment", "https://ia802801.us.archive.org/33/items/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt", "https://books.google.com/books?id=iMwoAAAAYAAJ&pg=PA163"],
+    note: "The 1890 ordinance repealed the primary-school provisions and sections 19 and 26. The revised laws, volume V, print the remaining Royal College provisions as Secondary Education Ordinance No. 231. The 1909 ordinance names the college founded under No. 6 of 1870 in section 2 and repeals No. 231 in section 13.",
   },
   {
     name: "Elementary Education Ordinance (1891)",
@@ -687,7 +693,45 @@ const G = [
     types: ["governance", "tvet", "higher-ed-access"],
     pops: ["tertiary"],
     summary: "Set priorities for tertiary education and skills training in funding, access, quality, governance, labour-market relevance and research.",
-    note: "Round 8 second read: held. The only checked source is one citation in the Education Policy 2023-2027 (\"The Future of Tertiary Education and Skills Training 2015-2025 A National Policy Framework (MTEST 2015)\"), which gives the title and year but nothing about content, approval or replacement; the framework itself was not found online. The summary cannot be checked until the document or an account of it is found.",
+    yearUrl: "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad_and_tobago_testnationalpolicyframework2015-2025.pdf",
+    yearExpect: ["TERTIARY EDUCATION AND SKILLS TRAINING 2015-2025", "AUGUST 2015"],
+    statusUrl: "https://planipolis.iiep.unesco.org/sites/default/files/ressources/trinidad_and_tobago_testnationalpolicyframework2015-2025.pdf",
+    statusExpect: ["TERTIARY EDUCATION AND SKILLS TRAINING 2015-2025"],
+    note: "The issued framework is dated August 2015 and names 2025 as the end of its term. The 2023-2027 education policy cites it without recording an extension.",
+  },
+  // Round 9 held-item recoveries.
+  {
+    name: "Elementary Education Ordinance (1906)",
+    nameLocal: "Elementary Education Ordinance, 1906",
+    instrument: { type: "law", reference: "Ordinance No. 2 of 1906" },
+    yearStart: 1906,
+    yearEnd: 1920,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Applied government-school managers' duties to managers of aided schools and set appointment and removal powers for denominational authorities and the Board of Education.",
+    yearUrl: "https://laws.gov.tt/ttdll-web/revision/download/67767?type=amendment",
+    yearExpect: ["Elementary Education", "1906", "Local Managers of Government Schools"],
+    statusUrl: "https://laws.gov.tt/ttdll-web2/revision/download/44096?type=act",
+    statusExpect: ["The Elementary Education Ordinance, 1906 The whole."],
+    urls: ["https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act"],
+    note: "The original amendment, assented to in February 1906, changed the statutory powers governing aided elementary schools. The 1918 ordinance expressly repealed it in full. Its 1925 revised text dates commencement of the replacement to 1 January 1920.",
+  },
+  {
+    name: "Education Strategic Plan 2002-2006",
+    nameLocal: "Strategic Plan 2002-2006",
+    instrument: { type: "plan", reference: "Ministry of Education Strategic Plan 2002-2006" },
+    yearStart: 2002,
+    yearEnd: 2006,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Set national priorities for access to schooling, education quality and aligning education policy with national development goals.",
+    yearUrl: "https://www.ttparliament.org/wp-content/uploads/2022/01/hh20031013.pdf",
+    yearExpect: ["in 2002 moved swiftly to complete a strategic plan for the period 2002—2006", "sustainable policy development for the education sector"],
+    statusUrl: "https://www.ttparliament.org/wp-content/uploads/2022/01/hs20030318.pdf",
+    statusExpect: ["The Strategic Plan 2002—2006"],
+    note: "The education minister dates completion to 2002 in the October 2003 House debate and describes all four objectives. Her March 2003 Senate statement gives the plan's formal 2002-2006 term.",
   },
 ];
 
