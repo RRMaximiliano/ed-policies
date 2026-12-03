@@ -1,0 +1,71 @@
+{
+  "commit": "b6a64b27",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "paraguay-carta-organica-de-la-universidad-nacional-de-1956",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.bacn.gov.py/leyes-paraguayas/2613/establece-la-carta-organica-de-la-",
+      "evidenceQuote": "La Universidad Nacional de Asunción es una entidad autónoma, de derecho público",
+      "note": "Promulgated 9 July 1956; Ley 1.291 (promulgated and published 18 December 1987) modified, extended and repealed provisions of Ley 356 and set a new organic charter, so the 1987 end holds.",
+      "current": "Established the National University of Asunción as an autonomous public entity and regulated its governing bodies and faculties."
+    },
+    {
+      "id": "paraguay-colegio-experimental-paraguay-brasil-1964",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.cepb.una.py/web/index.php/home",
+      "evidenceQuote": "Res. Nº 316/2026 - Protocolo de Seguridad",
+      "note": "The 1964 cultural agreement is the founding instrument; no replacement found and the school operates in 2026 under UNA.",
+      "current": "Provides school education through an experimental institution attached to the National University of Asunción and established through cooperation with Brazil."
+    },
+    {
+      "id": "paraguay-colegio-nacional-de-la-capital-1877",
+      "verdict": "OK",
+      "evidenceUrl": "https://diputados.gov.py/noticias/noticias/1564",
+      "evidenceQuote": "Colegio Nacional de la Capital, fundado el 4 de enero de 1877",
+      "note": "Founding law of 4 January 1877 (National Archive). No later organic law replacing the founding instrument was found, so the row follows the open-ended founding instrument; the 2026 declaration only shows the school continues. Flag for the lead: weak status evidence for the law itself.",
+      "current": "Provides public secondary education in Asunción through the national school established by law in 1877."
+    },
+    {
+      "id": "paraguay-decreto-24-063-1956",
+      "verdict": "OK",
+      "evidenceUrl": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/4372/10506/47780",
+      "note": "Peer-reviewed history names the 1973 Innovaciones Educacionales as the successor secondary framework; no express repeal found (row note).",
+      "current": "Divided secondary education into a three-year basic cycle followed by a three-year upper secondary cycle and provided for phased implementation."
+    },
+    {
+      "id": "paraguay-ley-1-048-1929",
+      "verdict": "OK",
+      "evidenceUrl": "https://www.una.py/wp-content/uploads/2024/11/Guia-Academica-2023-01-01-2024.pdf",
+      "evidenceQuote": "Se reforma el régimen universitario, otorgándose autonomía a la Universidad y reconociéndose su personería jurídica, por Ley Nº 1048 del 25 de junio de 1929",
+      "note": "End 1956 at Ley 356 holds.",
+      "current": "Granted the National University of Asunción autonomy and recognized its legal personality."
+    },
+    {
+      "id": "paraguay-universidad-nacional-de-asuncion-1889",
+      "verdict": "WRONG",
+      "current": "Provides public higher education through Paraguay’s first university, originally authorized to establish faculties of law, medicine and mathematics.",
+      "proposedSummary": "Created the National University of Asunción with faculties of law, medicine and mathematics, under a law that also set up a council for secondary and higher education.",
+      "evidenceUrl": "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es",
+      "evidenceQuote": "El Consejo Nacional de Enseñanza Secundaria y Superior y la Universidad Nacional creados por ley del 24 de setiembre de 1889.",
+      "recordProblems": [
+        {
+          "field": "yearEnd/isActive/implementationStatus",
+          "current": "none / true / national",
+          "correct": "1929 / false / ended",
+          "evidenceUrl": "https://www.una.py/wp-content/uploads/2024/11/Guia-Academica-2023-01-01-2024.pdf",
+          "note": "UNA chronology: 'Se reforma el régimen universitario ... por Ley Nº 1048 del 25 de junio de 1929'. Addendum rule: the founding instrument ends at its replacement."
+        },
+        {
+          "field": "instrument",
+          "current": "program; Ley de Enseñanza Secundaria y Superior de 1889; Estatuto de la Universidad Nacional de Asunción",
+          "correct": "law; Ley de Enseñanza Secundaria y Superior de 24 de septiembre de 1889",
+          "evidenceUrl": "https://www.una.py/wp-content/uploads/2024/11/Guia-Academica-2023-01-01-2024.pdf",
+          "note": "The current statute is not the founding instrument."
+        }
+      ],
+      "note": "The old row followed the present university."
+    }
+  ]
+}
