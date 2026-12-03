@@ -369,6 +369,17 @@
       "Plan de Fortalecimiento de la Educación Rural": true
     }
   },
+  "https://educacion.uahurtado.cl/wpsite/wp-content/uploads/2024/06/PLAN-DE-ACCION-TP-2024.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "el año 2022 la Divi": true,
+      "Plan de Acción Equidad e Igualdad de Género": true,
+      "MARZO 2024": true,
+      "ACTUALIZACIÓN DEL PLAN DE ACCIÓN": true
+    }
+  },
   "https://educacion.uc.cl/actualidad/noticias/como-ensenar-programacion-y-pensamiento-computacional/": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -377,6 +388,29 @@
       "desarrolló el Plan Nacional de Lenguajes Digitales": false,
       "en el 2019, el Ministerio de Educación": false
     }
+  },
+  "https://educacionsuperior.mineduc.cl/2024/03/21/subsecretaria-de-educacion-superior-presenta-plan-de-accion-que-fomenta-la-igualdad-de-genero-y-la-inclusion-en-la-formacion-superior-tecnico-profesional/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "actualización del plan de acción lanzado en 2022": false,
+      "21 de marzo de 2024": false,
+      "Formación Superior Técnico Profesional": false,
+      "inclusión": false
+    },
+    "error": "curl: (28) Failed to connect to educacionsuperior.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://educacionsuperior.mineduc.cl/plan-de-accion-genero-e-inclusion/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2022": false,
+      "2024": false,
+      "Plan de Acción Equidad e Igualdad de Género": false
+    },
+    "error": "curl: (28) Failed to connect to educacionsuperior.mineduc.cl port 443 after 20010 ms: Timeout was reached"
   },
   "https://educacionsuperior.mineduc.cl/wp-content/uploads/sites/49/2020/12/Estrategia-FTP.pdf": {
     "status": 0,
@@ -1265,6 +1299,25 @@
       "\"fecha_publicacion\":\"1980-12-13\"": true
     }
   },
+  "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F36908%2F1%2FHL18962.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1990": true,
+      "27.952, de 1965": true,
+      "Ley Orgánica Constitucional de Enseñanza": true
+    }
+  },
+  "https://oei.int/wp-content/uploads/2023/06/infancia-en-iberoamerica-experiencias-de-colaboracion-entre-familia-y-escuela.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Jardín Comunicacional": true,
+      "desde 1996": true
+    }
+  },
   "https://oei.org.ar/caeu/wp-content/uploads/2018/05/Anexo-4-Informe-EPJA-Planes-y-programas-OEI-PIA-2015.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1273,6 +1326,15 @@
       "Campaña de Alfabetización Contigo Aprendo": true,
       "Futuras acciones para la Alfabetización en Chile": true,
       "se llevó a cabo entre los años 2003 a 2009 y 2011": true
+    }
+  },
+  "https://parvularia.mineduc.cl/wp-content/uploads/2026/02/Informe-Caracterizacion-2025.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Modalidad Jardín Comunicacional": false,
+      "Número de unidades educativas y matrícula de Educación no formal JUNJI 2025": false
     }
   },
   "https://parvularia.mineduc.cl/wp-content/uploads/2026/02/PBM-LEC.pdf": {
@@ -1589,6 +1651,15 @@
       "Programa de Aumento de Cobertura 2014-2018": true
     }
   },
+  "https://sitios.mineduc.cl/lenguajesdigitales/que-es-el-plan.html": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "El Plan Nacional de Lenguajes Digitales es una iniciativa que desarrolla el Centro de Innovación": false
+    },
+    "error": "curl: (28) Failed to connect to sitios.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
   "https://subeduc.mineduc.cl/centro-de-innovacion/": {
     "status": 0,
     "contentType": null,
@@ -1598,6 +1669,14 @@
       "La transformación de Enlaces a Centro de Innovación": false
     },
     "error": "curl: (28) Failed to connect to subeduc.mineduc.cl port 443 after 20006 ms: Timeout was reached"
+  },
+  "https://traspaso.digital.gob.cl/ministerio-de-educacion/subsecretaria-de-educacion-superior/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Actualización del Plan de Acción Equidad e Igualdad de Género": true
+    }
   },
   "https://uchile.cl/dam/jcr%3Ac7e8dfef-1dc1-40a8-bbc6-4abaeee3c7eb/estatuto-u-de-chile-1842-pdf-975-kb.pdf": {
     "status": 200,
@@ -1676,11 +1755,39 @@
       "Resultados SIMCE e IDPS 2025": true
     }
   },
+  "https://www.ayudamineduc.cl/ficha/plan-nacional-de-lenguajes-digitales": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Plan Nacional de Lenguajes Digitales": false,
+      "inscribir": false
+    }
+  },
   "https://www.bancomundial.org/es/results/2018/02/19/tertiary-education-finance-for-results-project-iii": {
     "status": 404,
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-03",
     "checks": {}
+  },
+  "https://www.bcn.cl/laborparlamentaria/documento?id=639698": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "27 de julio de 1813": true,
+      "fundación del Instituto Nacional": true,
+      "decreto de la Junta de Gobierno": true
+    }
+  },
+  "https://www.bcn.cl/laborparlamentaria/documento?id=687148": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "programa Meta Presidencial": true,
+      "debía concluir": true
+    }
   },
   "https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1210857&idParte=&idVersion=2025-02-06": {
     "status": 200,
@@ -2154,6 +2261,17 @@
       "Ley Chile": true
     }
   },
+  "https://www.biobiochile.cl/static/documentos/2026/03/informe-caracterizacion-2025.pdf?title=Informe-Caracterizacion-2025": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "607": true,
+      "Modalidad Jardín Comunicacional": false,
+      "Número de unidades educativas y matrícula de Educación no formal JUNJI 2025": true,
+      "Jardín Comunicacional": true
+    }
+  },
   "https://www.chileatiende.gob.cl/fichas/10502-beca-de-acceso-a-tecnologia-informacion-y-comunicacion-tic": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -2534,13 +2652,23 @@
       "Descontinuado": true
     }
   },
+  "https://www.dipres.gob.cl/598/articles-383686_doc_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2025": true,
+      "Jardín Comunicacional": false
+    }
+  },
   "https://www.gob.cl/noticias/ministerio-de-educacion-lanza-plan-nacional-de-lenguajes-digitales/": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "2019": false,
-      "Ministerio de Educación lanza plan nacional de Lenguajes Digitales": false
+      "Ministerio de Educación lanza plan nacional de Lenguajes Digitales": false,
+      "Plan Nacional de Lenguajes Digitales": false
     }
   },
   "https://www.innovacion.mineduc.cl/iniciativas": {
@@ -2577,6 +2705,16 @@
     "checks": {
       "1877": true,
       "Decreto Amunátegui": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-651.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1819": true,
+      "octubre de 1814": true,
+      "clausurar el Instituto Nacional": true
     }
   },
   "https://www.memoriachilena.gob.cl/602/w3-article-716.html": {
@@ -2662,6 +2800,16 @@
     },
     "error": "curl: (28) Failed to connect to www.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://www.mineduc.cl/plan-nacional-de-lenguajes-digitales/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "2019": false,
+      "Plan Nacional de Lenguajes Digitales": false
+    },
+    "error": "curl: (28) Failed to connect to www.mineduc.cl port 443 after 20002 ms: Timeout was reached"
+  },
   "https://www.museodelaeducacion.gob.cl/colecciones/construccion-del-estado-docente-en-chile-1860-1920/ley-de-educacion-primaria": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -2716,6 +2864,15 @@
     "checks": {
       "1877": false,
       "Decreto Amunátegui": false
+    }
+  },
+  "https://www.senado.cl/site/presupuesto/2020/cumplimiento/Glosas%202020/09%20Educacion/0076%20Educacion.PDF": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "culminar el proceso de aumento de cobertura": false,
+      "quedo pendiente": false
     }
   },
   "https://www.subtel.gob.cl/cpe2030/": {
