@@ -4,6 +4,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "ufdcimages.uflib.ufl.edu") return "Dominica Herald, University of Florida collection";
   if (host === 'printery.dominica.gov.dm') return 'Dominica Official Gazette';
   if (host.endsWith('education.gov.dm')) return 'Dominica Ministry of Education';
   if (host.endsWith('news.gov.dm')) return 'Dominica Government Information Service';
@@ -18,6 +19,30 @@ function label(url) {
 }
 
 const gaps = [
+  {
+    name: "Education Ordinance (1949)",
+    nameLocal: "Education Ordinance",
+    instrument: { type: "law", reference: "Ordinance No. 3 of 1949" },
+    yearStart: 1949,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "secondary"],
+    summary: "Replaced the elementary education law and made provision for secondary education.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/10/28/78/00093/UF00102878_00093.pdf",
+    yearExpect: ["Education Ordinance, 1949", "No. 3 of 1949"],
+    note: "The Dominica Herald reported the Board constituted under Ordinance No. 3 of 1949. The UK colonial report attributes the replacement of the Elementary Education Act to the 1949 ordinance. The 1997 Act repeals Cap. 103, but a source tying that chapter to Ordinance No. 3 is still needed.",
+  },
+  {
+    name: "Dominica Agricultural Scholarship Ordinance",
+    nameLocal: "Dominica Agricultural Scholarship Ordinance",
+    instrument: { type: "law" },
+    yearStart: 1949,
+    active: false,
+    types: ["tvet", "financing"],
+    pops: ["tertiary"],
+    summary: "Provided for an agricultural scholarship.",
+    note: "The UK report A/1269/Add.3 lists it under important legislation in 1949. Its PDF text layer does not reliably reproduce the title and a repeal or current text was not located.",
+  },
   {
     name: 'Education Trust Fund Act',
     nameLocal: 'Education Trust Fund Act',
