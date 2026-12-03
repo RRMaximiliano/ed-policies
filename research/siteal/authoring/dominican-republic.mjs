@@ -57,6 +57,13 @@ const COEDOM = 'https://map.gob.do/COEDOM/Home/Details/98?Ruta=2';
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === "biblioteca.isfodosu.edu.do") return "ISFODOSU library (SEESCyT and IESALC legislative history)";
+  if (h === "unicda.edu.do") return "Universidad Dominico Americana (Law 139-01 copy)";
+  if (h === "graduacion.pucmm.edu.do") return "Pontificia Universidad Católica Madre y Maestra";
+  if (h === "pucmm.edu.do") return "Pontificia Universidad Católica Madre y Maestra";
+  if (h === "do.municipiosaldia.com") return "Municipios al Día (UASD history by Plácido Gómez Ramírez)";
+  if (h === "www.bibliotecadelcongreso.gob.do") return "Biblioteca del Congreso Nacional";
+  if (h === "bibliotecadelcongreso.gob.do") return "Biblioteca del Congreso Nacional";
   if (h.endsWith('ministeriodeeducacion.gob.do') || h.endsWith('minerd.gob.do')) return 'MINERD';
   if (h === 'memorias.minpre.gob.do') {
     if (u.pathname.includes('/4327/')) return 'INABIE';
@@ -174,6 +181,104 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Historical additions through 1969.
+  // Existing catalog entries skipped as duplicates:
+  // dominican-republic-ley-organica-de-educacion-1951 and dominican-republic-ley-5778-1961
+  {
+    name: "Professional Institute (creation decree)", nameLocal: "Decreto de 31 de diciembre de 1866",
+    instrument: {"type":"decree","reference":"Decreto de 31 de diciembre de 1866"},
+    yearStart: 1866, yearEnd: 1914, active: false,
+    types: ["governance"], pops: ["tertiary"],
+    summary: "Created the Professional Institute to provide higher education in place of the former University of Santo Domingo.",
+    yearUrl: "https://apps.uasd.edu.do/sites/default/files/el20universitario20_octubre_2016_-_aniversario_0.pdf",
+    yearExpect: ["en 1866se establece en Santo Domingo el Instituto Profesional"],
+    statusUrl: "https://apps.uasd.edu.do/sites/default/files/el20universitario20_octubre_2016_-_aniversario_0.pdf",
+    statusExpect: ["En 1914, por decreto","oﬁcialmente transformado y constituido en Universidad de Santo Domingo"],
+    note: "The university’s official history identifies the creation decree and the decree that converted the institute into the University of Santo Domingo.",
+  },
+  {
+    name: "Organic and Regulatory Code of Common Education", nameLocal: "Código Orgánico y Reglamentario de Educación Común",
+    instrument: {"type":"decree","reference":"Decreto de 23 de noviembre de 1914"},
+    yearStart: 1914, yearEnd: 1918, active: false,
+    types: ["governance","access"], pops: ["primary","secondary","tertiary"],
+    summary: "Set a common framework for schooling, including compulsory primary education and the organization of university studies.",
+    yearUrl: "https://do.municipiosaldia.com/opinion/item/10035-la-uasd-hacia-su-consolidacin-como-la-universidad-nacional",
+    yearExpect: ["El 23 de noviembre de 1914","Código Orgánico y Reglamentario de Educación Común"],
+    statusUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1922-1923.pdf",
+    statusExpect: ["Educación Común fué derogado por la Orden Ejecutiva No. 145","5 de Abril de 1918"],
+    note: "A 1923 executive resolution records that Executive Order 145 repealed the code in 1918. The National Archive’s biography of Ercilia Pepín dates the code to 1914; the official printed edition dates to 1915.",
+  },
+  {
+    name: "Compulsory Instruction Law", nameLocal: "Ley de Instrucción Obligatoria",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 114 de 29 de diciembre de 1917"},
+    yearStart: 1917, yearEnd: 1951, active: false,
+    types: ["access","governance"], pops: ["primary"],
+    summary: "Required primary education and established enforcement rules for school attendance.",
+    yearUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    yearExpect: ["derogada la Ley de Instrucció11 Obligato1ia","29 de Diciembre de 1917"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["derogada la Ley de Instrucció11 Obligato1ia","29 de Diciembre de 1917"],
+    note: "Article 31 of the separate 1951 compulsory education law expressly repealed the 1917 instrument.",
+  },
+  {
+    name: "Public Education Administration Law (Executive Order 145)", nameLocal: "Ley para la Dirección de la Enseñanza Pública",
+    instrument: {"type":"decree","reference":"Orden Ejecutiva núm. 145 de 5 de abril de 1918"},
+    yearStart: 1918, yearEnd: 1951, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Established the National Education Council to set policies and regulations for public education.",
+    yearUrl: "https://map.gob.do/COEDOM/Home/Details/23?Ruta=2",
+    yearExpect: ["5 de abril de 1918","Orden Ejecutiva Núm. 145","se creó el Consejo Nacional de Educación"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["Enseñanza Pública y la Ley General de","del 5 de abril de 1918"],
+    note: "Article 89 of Law 2909 expressly repealed the Public Education Administration Law, one of the statutes promulgated by Executive Order 145.",
+  },
+  {
+    name: "Transfer of public instruction to the General Superintendency", nameLocal: "Ley núm. 89",
+    instrument: {"type":"law","reference":"Ley núm. 89 de 21 de febrero de 1931"},
+    yearStart: 1931, yearEnd: 1934, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Transferred responsibility for public instruction and fine arts to the General Superintendency of Education.",
+    yearUrl: "https://www.ministeriodeeducacion.gob.do/sobre-nosotros/historia",
+    yearExpect: ["Ley No. 89 del 21 de febrero","1931","Superintendencia General de Enseñanza"],
+    statusUrl: "https://www.ministeriodeeducacion.gob.do/sobre-nosotros/historia",
+    statusExpect: ["El 30 de noviembre de 1934 con la Ley 786, fue creada la Secretaría de Estado de Educación y Bellas Artes"],
+    note: "MINERD’s institutional history traces the transfer to the Superintendency and its replacement by the education secretariat in 1934.",
+  },
+  {
+    name: "University Organization Law", nameLocal: "Ley núm. 1398 sobre Organización Universitaria",
+    instrument: {"type":"law","reference":"Ley núm. 1398 de 1937"},
+    yearStart: 1937, active: false,
+    types: ["governance"], pops: ["tertiary"],
+    summary: "Organized the University of Santo Domingo into faculties and schools.",
+    yearUrl: "https://revistas.intec.edu.do/index.php/ciene/article/download/2741/3205?inline=1",
+    yearExpect: ["Ley de Organización Universitaria 1398 del 28 de octubre de 1937"],
+    note: "UASD identifies subsequent reorganizations under Laws 5130 of 1959 and 5768 of 1961. A source establishing full repeal or replacement of Law 1398 remains unverified.",
+  },
+  {
+    name: "Legal recognition of Universidad Católica Madre y Maestra", nameLocal: "Ley núm. 6150",
+    instrument: {"type":"law","reference":"Ley núm. 6150 de 31 de diciembre de 1962"},
+    yearStart: 1962, active: true,
+    types: ["governance","higher-ed-access"], pops: ["tertiary"],
+    summary: "Recognizes the legal personality of Universidad Católica Madre y Maestra and authorizes it to award degrees.",
+    yearUrl: "https://pucmm.edu.do/somos/resena-historica/",
+    yearExpect: ["1962","mediante la Ley 6150 reconoce personalidad jurídica a la Universidad"],
+    statusUrl: "https://graduacion.pucmm.edu.do/wp-content/uploads/2025/06/programa-graduacion-112-CSTI.pdf",
+    statusExpect: ["por Ley N.º 6150","la validez de los títulos que confiere"],
+    note: "The university cites Law 6150 in its 2025 graduation program as the instrument conferring legal personality and academic degree powers.",
+  },
+  {
+    name: "Private Higher Education Law", nameLocal: "Ley núm. 273",
+    instrument: {"type":"law","reference":"Ley núm. 273 de 27 de junio de 1966, modificada por Ley núm. 236 de 1967"},
+    yearStart: 1966, yearEnd: 2001, active: false,
+    types: ["governance","higher-ed-access"], pops: ["tertiary"],
+    summary: "Regulated private universities and other higher education institutions and established the equivalence of their degrees with public institutions’ degrees.",
+    yearUrl: "https://unicda.edu.do/wp-content/uploads/2022/09/LEY_139-01-DE-EDUCACION-SUPERIOR.pdf",
+    yearExpect: ["la 273, del 27 de junio del 1966","equivalencia de sus"],
+    statusUrl: "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/17305-EvolucionyorientacionesdelalegislacionenlaeducacionsuperiorDominicana.pdf",
+    statusExpect: ["Esta Leyfiíederogada por la N o . 139-01 de agosto del 2001"],
+    note: "The Law 139-01 preamble identifies Law 273 and its 1967 amendment. The secretariat and IESALC legislative history documents their replacement by Law 139-01.",
+  },
+
   { name: 'Organic Education Law (1951)', nameLocal: 'Ley Orgánica de Educación', instrument: { type: 'law', reference: 'Ley 2909, G.O. 7302 del 27/06/1951' }, yearStart: 1951, yearEnd: 1997, active: false, types: ['governance'], pops: ['all'], summary: 'Governed public and private education and made primary school compulsory for children ages 7 to 13 where official schools offered it, until the 1997 General Education Law replaced it.', yearUrl: L2909, yearExpect: ['LEY ORGANICA DE EDUCACION', 'G. O. No. 7302, del 27/6/1951', 'NUMERO: 2909'], statusUrl: BL_LEYES, statusExpect: ['Rigio la Vida Institucional del Sistema Educativo Dominicano hasta 1997'], note: 'The MINERD legal base lists it as the law that governed the education system until 1997.' },
   { name: 'Ten-Year Education Plan 1992-2002', nameLocal: 'Plan Decenal de Educación 1992-2002', instrument: { type: 'plan' }, yearStart: 1992, yearEnd: 2002, active: false, types: ['governance', 'teacher-reform', 'curriculum'], pops: ['primary', 'secondary', 'teachers'], summary: 'Set five goals for 1992 to 2002: better teacher conditions, curriculum reform, more efficient institutions, community participation in schools and 2 percent of GDP for education.', yearUrl: PDE0818, yearExpect: ['El Plan Decenal 1992-2002 coincide con una reforma tributaria'], statusUrl: HORIZONTE, statusExpect: ['Al Plan Decenal de Educacion 1992-2002, le siguieron el Plan Estrategico de Desarrollo de la Educacion Dominicana 2003-2012, el Plan Decenal de Educacion 2008-2018'], note: 'Fixed term 1992-2002; Horizonte 2034 says the 2003-2012 strategic plan followed it.' },
   { name: 'Strategic Plan for the Development of Dominican Education 2003-2012', nameLocal: 'Plan Estratégico de Desarrollo de la Educación Dominicana 2003-2012', instrument: { type: 'plan' }, yearStart: 2003, yearEnd: 2012, active: false, types: ['governance'], pops: ['primary', 'secondary'], summary: 'Set the 2003 to 2012 pre-university education strategy for equitable access, education quality, teacher development, decentralization and financing.', yearUrl: HORIZONTE, yearExpect: ['El Plan Estrategico de Desarrollo de la Educacion Dominicana 2003-2012 fue el segundo plan de largo plazo'], statusUrl: HORIZONTE, statusExpect: ['El Plan Estrategico de Desarrollo de la Educacion Dominicana 2003-2012 fue el segundo plan de largo plazo', 'Al Plan Decenal de Educacion 1992-2002, le siguieron el Plan Estrategico de Desarrollo de la Educacion Dominicana 2003-2012, el Plan Decenal de Educacion 2008-2018'], note: 'Horizonte 2034 (MINERD, February 2025) calls it the second long-term plan approved by the State; fixed term 2003-2012, followed by the 2008-2018 ten-year plan.' },

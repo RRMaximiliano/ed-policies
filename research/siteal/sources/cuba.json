@@ -45,6 +45,50 @@
     },
     "error": "curl: (28) Failed to connect to dialnet.unirioja.es port 443 after 20006 ms: Timeout was reached"
   },
+  "https://investigacion.utpl.edu.ec/sites/default/files/2023-12/La%20investigacio%CC%81n%20al%20servicio%20Tomo%20II%20interactivo%20%281%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Plan la Escuela al Campo": true,
+      "forma piloto en 1966": true
+    }
+  },
+  "https://publicaciones.filo.uba.ar/sites/publicaciones.filo.uba.ar/files/Historia%20de%20la%20Educaci%C3%B3n%20Popular%20en%20Latinoam%C3%A9rica_interactivo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1 de febrero de 1962 nació la primera Facultad Obrera y Campesina": true
+    }
+  },
+  "https://repositorio.cepal.org/server/api/core/bitstreams/7cbadab9-c79f-4d2b-ad56-c1dc43e5522e/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "a principios de 1961 el plan de educación": true,
+      "Ana Betancourt": true
+    }
+  },
+  "https://revistas.ucpejv.edu.cu/index.php/rOrb/article/download/3003/3421": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "el año 1915": false,
+      "se fundaron las Escuelas Normales": false
+    },
+    "error": "curl: (6) Could not resolve host: revistas.ucpejv.edu.cu"
+  },
+  "https://siteal.iiep.unesco.org/pais/cuba": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "constituye el nivel medio superior para personas adultas": true
+    }
+  },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11161.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -190,6 +234,15 @@
       "RESOLUCIÓN No. 16 /2021": true
     }
   },
+  "https://somehide.org/wp-content/uploads/2024/10/RHMEvol12n24-606.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "16 de marzo de 1915": true,
+      "Ley sobre creación de Escuelas Normales en Cuba": true
+    }
+  },
   "https://t.me/UCLVCU/2234": {
     "status": 200,
     "blocked": true,
@@ -209,6 +262,15 @@
       "oferta de asignaturas electivas para el curso escolar 2025-2026": true
     }
   },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00069/Revista%20BNJM_1972_enero-abril.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "909, suplanta": true,
+      "orden 368": true
+    }
+  },
   "https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2025-ex101.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -218,13 +280,45 @@
       "Tercer Perfeccionamiento del Sistema Nacional de Educacion": true
     }
   },
+  "https://www.eumed.net/libros-gratis/2013a/1295/trabajo-metodologico.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Resolución Ministerial No.10349 del 20 de abril del año 1960": true,
+      "Instituto Superior de Educación": true
+    }
+  },
   "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-03",
     "checks": {
       "los planes de escuelas Minas, Topes, Tarará (1961-1974)": true,
-      "escuelas formadoras de maestros primarios (1974- 1998)": true
+      "escuelas formadoras de maestros primarios (1974- 1998)": true,
+      "se declaran extinguidas las antiguas Escuelas Normales de Maestros": true,
+      "680 de 24 de diciembre de 1959": true
+    }
+  },
+  "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html#reforma": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "se declaran extinguidas las antiguas Escuelas Normales de Maestros": true,
+      "680 de 24 de diciembre de 1959": true
+    }
+  },
+  "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "civil order No. 226, Headquarters Division of Cuba, December 6, 1899": true,
+      "order No. 226, series of 1899, which preceded the present school law": true,
+      "Each board of education shall have the management and control of the public schools": true,
+      "In August, 1900, the time of the publication of this order": true,
+      "order No. 368": true
     }
   },
   "https://www.granma.cu/cuba/2017-05-22/breves-apuntes-sobre-el-nivel-medio-22-05-2017-10-05-57": {

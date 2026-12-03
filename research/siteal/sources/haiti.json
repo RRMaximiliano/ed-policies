@@ -168,6 +168,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://education.persee.fr/doc/revpe_2021-4111_1920_num_76_1_10354": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "30 août 1919": true,
+      "réorganisant l’enseignement primaire": true
+    }
+  },
   "https://financesone.worldbank.org/countries/Haiti": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -324,6 +333,16 @@
       "Décembre 2020": false
     }
   },
+  "https://planipolis.iiep.unesco.org/sites/default/files/ressources/haiti_pacte_national_education.pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "en 1947, le gouvernement haïtien soumettait à l’UNESCO une requête": false,
+      "Marbial": false,
+      "Cette expérience initiée en 1947 durera jusqu’en 1954": false
+    }
+  },
   "https://planipolis.iiep.unesco.org/sites/default/files/ressources/haiti_plan_operationnel_2010-2015.pdf": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -338,6 +357,16 @@
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-01",
     "checks": {}
+  },
+  "https://planipolis.iiep.unesco.org/upload/Haiti/Haiti_Pacte_national_education.pdf": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "en 1947, le gouvernement haïtien soumettait à l’UNESCO une requête": false,
+      "Marbial": false,
+      "Cette expérience initiée en 1947 durera jusqu’en 1954": false
+    }
   },
   "https://ueh.edu.ht/ueh/news/14411": {
     "status": 200,
@@ -355,12 +384,66 @@
       "30 Mars 1982": false
     }
   },
+  "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/00725/1870-08-20.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1860": true,
+      "Décembre": true,
+      "7 Décembre": true,
+      "Port-au-Prince": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/00928/1901-11-11.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "notamment celle du 7": true,
+      "notamment celle du 7 Dt'icembre": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "23 Janvier 1969": true,
+      "est désormais dénommé OFFICE NATIONAL D'ALPHABETISATION": true,
+      "1958 proclamant la Campagne d’Alphabétisation des Adultes": true,
+      "Loi du 14 Septembre 1961, créant l’Office National": true,
+      "ON.E.C., est désormais dénommé OFFICE NATIONAL D'ALPHABETISATION": true,
+      "Donné au Palais National, à Port.au.Prince, le 23 Janvier 1969": true
+    }
+  },
+  "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "L’ONAAC aura vécue jusqu’en 1986 pour être remplacé": true,
+      "En 1944 fut donc lancée la première campagne": true,
+      "Campagne de désanalphabétisation": true,
+      "s’acheva en l’année 1948": true,
+      "Campagne d’alphabétisation": true,
+      "prendra fin en 1961": true
+    }
+  },
   "https://www.elibrary.imf.org/view/journals/002/2001/004/article-A005-en.xml": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {
       "National Education and Training Plan (PNEF) in early 1997": true
+    }
+  },
+  "https://www.gbv.de/dms/spk/iai/toc/735525323.pdf": {
+    "status": 429,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Loi du 7 décembre 1860 sur l’instruction publique": false
     }
   },
   "https://www.globalpartnership.org/fr/blog/nourrir-lespoir-lexperience-haitienne-dune-politique-nationale-dalimentation-scolaire": {
@@ -534,14 +617,34 @@
       "2025-2026": true
     }
   },
-  "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf": {
-    "status": 0,
-    "contentType": null,
-    "fetchedAt": "2026-12-01",
+  "https://www.ueh.edu.ht/pages/histoire": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
     "checks": {
-      "Octobre 1997": false,
-      "Plan national d’éducation et de formation (PNEF)": false
-    },
-    "error": "curl: (56) Recv failure: Connection reset by peer"
+      "décret-loi du 27 décembre 1944": true,
+      "fut abrogé par un autre décret daté du 16 décembre 1960": true,
+      "décret daté du 16 décembre 1960": true,
+      "institué sous François DUVALIER l’Université d’État d’Haïti": true,
+      "L’année 1997": true,
+      "consacrent la caducité de la loi du 16 décembre 1960": true
+    }
+  },
+  "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Octobre 1997": true,
+      "Plan national d’éducation et de formation (PNEF)": true,
+      "loi du 4 juillet 1820 sur l’instruction publique": true,
+      "loi du 18 octobre 1901": true,
+      "l’instruction primaire est obligatoire": true,
+      "décret du 8 décembre 1960": true,
+      "sous peine de sanction": true,
+      "En 1947, sous l’impulsion de la Direction générale": true,
+      "Marbial": true,
+      "dure jusqu’en 1954": true
+    }
   }
 }
