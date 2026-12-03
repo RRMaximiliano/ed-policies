@@ -1,0 +1,151 @@
+{
+  "commit": "62203423",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T00:00:00Z",
+  "results": [
+    {
+      "id": "argentina-campana-de-reactivacion-educativa-del-adulto-1973",
+      "verdict": "OK",
+      "current": "Ran community literacy and basic education activities for adults through the national adult education directorate.",
+      "evidenceUrl": "https://cdsa.aacademica.org/000-061/881.pdf",
+      "evidenceQuote": "La Educación Popular en la Historia Reciente de la Argentina: el caso de la CREAR (1973-1974)",
+      "note": "Launch 8 September 1973 (UNLP study). The 1974 end is the study's stated period; the national literacy manual also dates CREAR to 1973."
+    },
+    {
+      "id": "argentina-direccion-nacional-de-educacion-del-adulto-1968",
+      "verdict": "OK",
+      "current": "Administered national adult education and took over adult schools from the National Education Council.",
+      "evidenceUrl": "https://bnm.educacion.gob.ar/digital/documentos/EL001421.pdf",
+      "evidenceQuote": "en 1968 se constituyó la antes mencionada DINEA ... hasta su cierre en 1993 con la reestructuración del Ministerio de Cultura y Educación"
+    },
+    {
+      "id": "argentina-ley-1420-de-educacion-comun-1884",
+      "verdict": "OK",
+      "current": "Established compulsory, free and graded primary education in the federal capital and national territories and confined religious instruction to outside class hours.",
+      "evidenceUrl": "https://epaa.asu.edu/index.php/epaa/article/download/113/239/402",
+      "evidenceQuote": "Hasta el año 1993, la educación argentina se regía por la Ley de Enseñanza Común 1420 del año 1884",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://cendie.abc.gob.ar/revistas/index.php/revistaanales/article/download/2201/3582/3449?inline=1",
+          "correct": "https://epaa.asu.edu/index.php/epaa/article/download/113/239/402",
+          "evidenceUrl": "https://epaa.asu.edu/index.php/epaa/article/download/113/239/402",
+          "note": "The old source names the successor but not its year; the new one gives both."
+        }
+      ],
+      "note": "Recovered by the GPT model with 1993 as the successor year. Its status source (Anales de la Educación Común) names the Ley Federal de Educación as ending Ley 1420 but gives no year, so the row did not meet the rule on its own. Replaced with a peer-reviewed source (EPAA 13(8)) that dates the change to 1993 and names Ley Federal 24.195 of 1993; checked with check-urls. Kept published, end 1993."
+    },
+    {
+      "id": "argentina-ley-19-682-1972",
+      "verdict": "OK",
+      "current": "Created a federal education council to coordinate education policy among the national government and the jurisdictions.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-19682-302274",
+      "evidenceQuote": "DEROGADA POR LEY 22047 ... CREA CONSEJO FEDERAL DE EDUCACION"
+    },
+    {
+      "id": "argentina-ley-20-654-1974",
+      "verdict": "OK",
+      "current": "Set the governance and autonomy rules for national universities and defined their teaching, research and public service functions.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-20654-195302",
+      "evidenceQuote": "ABROGADA POR ART. 80 DE LA LEY N° 22.207 - B.O. 24/04/1980"
+    },
+    {
+      "id": "argentina-ley-21-276-1976",
+      "verdict": "OK",
+      "current": "Placed national university governance under the education ministry and empowered the executive to appoint university authorities.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-21276-232849",
+      "evidenceQuote": "ABROGADA POR ART. 80 DE LA LEY N° 22.207 - B.O. 24/04/1980"
+    },
+    {
+      "id": "argentina-ley-21-809-1978",
+      "verdict": "OK",
+      "current": "Authorized the national executive to transfer national preschool and primary schools, supervisory offices and teacher classification boards to the provinces.",
+      "evidenceUrl": "https://pcient.uner.edu.ar/index.php/cdyt/es/article/download/998/1229?inline=1",
+      "evidenceQuote": "El 19 de julio de 1978 ... se formalizó el traspaso",
+      "note": "InfoLEG lists no repeal; the 1978 end records that the one-time transfer it authorized was carried out in 1978."
+    },
+    {
+      "id": "argentina-ley-21-810-1978",
+      "verdict": "OK",
+      "current": "Authorized transfers of national preschool and primary services to the City of Buenos Aires and the national territory of Tierra del Fuego.",
+      "evidenceUrl": "https://pcient.uner.edu.ar/index.php/cdyt/es/article/download/998/1229?inline=1",
+      "evidenceQuote": "a la Municipalidad de la Ciudad de Buenos Aires y a la Gobernación de Tierra del Fuego ... (Ley 21.810/78)",
+      "note": "Same transfer round as Ley 21.809."
+    },
+    {
+      "id": "argentina-ley-22-207-1980",
+      "verdict": "OK",
+      "current": "Set the organization and governing framework for national universities and rules for their academic staff and students.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-22207-232852",
+      "evidenceQuote": "ABROGADA POR ARTICULO 3 DE LA LEY 23068, B.O. 29/06/1984"
+    },
+    {
+      "id": "argentina-ley-25-864-2004",
+      "verdict": "DUPLICATE",
+      "current": "Sets a national minimum of 180 effective class days and requires jurisdictions to make up days lost to interruptions.",
+      "note": "Removed from the authoring table. Same instrument as the existing listed entry argentina-ciclo-lectivo-anual-2004 (SITEAL nid 2258, Ley 25.864), which stays."
+    },
+    {
+      "id": "argentina-plan-nacional-de-alfabetizacion-1984",
+      "verdict": "OK",
+      "current": "Organized literacy and follow-on basic education for youth and adults through a federal plan implemented with provincial authorities.",
+      "evidenceUrl": "https://bnm.educacion.gob.ar/digital/documentos/EL001421.pdf",
+      "evidenceQuote": "el Plan Nacional de Alfabetización (PNA) entre 1985 y 1989",
+      "note": "EL006134 dates approval to 28 December 1984. Decreto 4.136/84 is cited in a university staff record as the plan decree; the plan was declared finished on 31 December 1989."
+    },
+    {
+      "id": "argentina-programa-de-apoyo-a-la-politica-federal-de-2024",
+      "verdict": "OK",
+      "current": "Finances provincial literacy plans through teacher training, learning materials and stronger assessment of early reading.",
+      "note": "World Bank P505179 approved 2024-11-27, active, closing 2029. Distinct from the listed 2024 national literacy plan (Decreto 579/2024)."
+    },
+    {
+      "id": "argentina-programa-federal-de-alfabetizacion-y-educacion-1990",
+      "verdict": "OK",
+      "current": "Provided literacy and basic education for adults through a federal program with participating jurisdictions.",
+      "evidenceUrl": "https://bnm.educacion.gob.ar/digital/documentos/EL001421.pdf",
+      "evidenceQuote": "el Programa Federal de Alfabetización y Educación Básica de Adultos (PFAEBA) en 1990/92"
+    },
+    {
+      "id": "argentina-programa-nacional-de-salud-escolar-2008",
+      "verdict": "OK",
+      "current": "Coordinates school health checks, referrals and health promotion for school-age children and adolescents.",
+      "note": "Resolución MS 439/2008; the Ministry of Health page describes current PROSANE activity."
+    },
+    {
+      "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1994",
+      "verdict": "OK",
+      "current": "Financed school facilities, education improvements and stronger provincial management following the transfer of secondary schools.",
+      "note": "World Bank register: board approval 1994-09-15, closing 2001-06-30, status Closed. Summary checked against the project abstract."
+    },
+    {
+      "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1995",
+      "verdict": "OK",
+      "current": "Supported provincial education administration, school facilities and the transition to polymodal upper secondary education.",
+      "note": "World Bank register: board approval 1995-12-21, closing 2004-04-30, status Closed. Summary checked against the project abstract."
+    },
+    {
+      "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1998",
+      "verdict": "OK",
+      "current": "Supported education quality and access improvements in the Province of Buenos Aires, including school infrastructure and classroom interventions.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/263681468205792884/pdf/38467.pdf",
+      "evidenceQuote": "PRODYMES I11concentrated o n the EGB3 and polymodal schools o f the Buenos Aires province",
+      "note": "World Bank register: board approval 1998-04-09, closing 2002-12-31, status Closed. Summary checked against the project abstract."
+    },
+    {
+      "id": "argentina-proyecto-de-formacion-profesional-y-educacion-1980",
+      "verdict": "UNDERSTATES",
+      "current": "Supported improvements to technical education and vocational training.",
+      "proposedSummary": "Financed vocational training centers and mobile training units for the national technical education council (CONET), new technical education curricula and staff training.",
+      "evidenceUrl": "https://search.worldbank.org/api/v2/projects?id=P005938&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency",
+      "evidenceQuote": "The project would finance construction and equipment of 30, and equipment of 5, vocational training centers, and purchase of 50 mobile units, thus doubling CONET's vocational training capacity.",
+      "note": "World Bank register: board approval 1980-10-07, closing 1988-06-30, status Closed. Summary checked against the project abstract. The current summary named no component."
+    },
+    {
+      "id": "argentina-proyecto-de-reforma-de-la-educacion-superior-1995",
+      "verdict": "OK",
+      "current": "Supported university assessment and management reform and provided competitive funding to improve university teaching and graduate training.",
+      "note": "World Bank register: board approval 1995-07-06, closing 2004-06-30, status Closed. Summary checked against the project abstract. Components: institutional strengthening and the FOMEC fund."
+    }
+  ]
+}
