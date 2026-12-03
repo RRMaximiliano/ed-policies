@@ -1,4 +1,5 @@
 import type { PolicyType } from '@/types/policy';
+import type { ColonialInstrumentType, ColonialPower } from '@/types/colonial';
 
 // English prose that only server-rendered pages read (policy, country and topic
 // pages, About, Contribute, the 404). Kept apart from en.ts so client bundles,
@@ -42,6 +43,7 @@ export const enPages = {
       link: (country: string) => `open ${country} in the browser`,
       after: '.',
     },
+    colonial: (n: number) => `${n} colonial-era ${plural(n, 'policy', 'policies')}`,
   },
 
   topicPage: {
@@ -229,6 +231,13 @@ export const enPages = {
       link: 'repository',
       after: ' has a CITATION.cff file, so GitHub can export this citation as APA or BibTeX.',
     },
+    colonialTitle: 'Colonial era',
+    colonialBody: {
+      before:
+        'The catalog starts in 1800. Education policies made under colonial rule before then, and the catalog policies a country adopted while it was still a colony, are on a separate page: ',
+      link: 'colonial-era policies',
+      after: '. It is new and still growing, and its pre-1800 entries are not counted in the catalog or its downloads.',
+    },
     limitsTitle: 'Limitations',
     limitsBody:
       'The catalog aims to include every policy, but it has gaps. Many policies have no rigorous evaluation, and we may have missed relevant studies. Evidence ratings are our own judgment, and other reviewers could rate a policy differently. Read impact findings in context. Effects depend on how well a policy was implemented, whom it reached, and local conditions.',
@@ -287,6 +296,57 @@ export const enPages = {
     title: 'What changed',
     lede: 'Changes to the catalog and to this site, newest first. Each group is one merged pull request, linked to its description on GitHub.',
     pullRequest: (n: number) => `Pull request ${n} on GitHub`,
+  },
+
+  colonialPage: {
+    metaTitle: 'Colonial-era education policies',
+    metaDescription:
+      'Education policies made under colonial rule in Latin America and the Caribbean, from the first universities to the colonial ordinances in the main catalog, with sources.',
+    title: 'Colonial-era education policies',
+    lede: 'Education laws, decrees and institutions made under colonial rule in what are now the 33 countries of the catalog.',
+    aboutTitle: 'What this page covers',
+    intro: (before1800: string, inCatalog: string) => [
+      `This page is a separate, smaller part of the database. The main catalog starts in 1800, so it cannot hold the royal decrees, charters and ordinances that came before. They are listed here, ${before1800} so far, together with ${inCatalog} catalog policies that a country adopted while it was still a colony.`,
+      'It is new and still growing. It does not yet cover most colonial instruments, schools that no ruler decreed, or places outside the 33 countries. Its pre-1800 entries are never counted in the main catalog, its filters or its downloads.',
+    ],
+    checks: {
+      before:
+        'Every entry from before 1800 was read against at least one official or scholarly source, and shows the date of that check with a link to its log. Catalog policies are checked the way ',
+      link: 'the About page describes',
+      after: '.',
+    },
+    ruleTitle: 'Which catalog policies appear here',
+    rule: 'A catalog policy appears here when it started before its country\'s independence year, the year its colonial rule ended. Its name links to its own page, with its sources and checks.',
+    independenceTitle: 'Independence years and their sources',
+    counts: { policies: (n: number) => plural(n, 'Policy', 'Policies'), before1800: 'Before 1800', inCatalog: 'In the main catalog' },
+    filters: 'Narrow the list',
+    byPower: 'Colonial power',
+    byCountry: 'Present-day country',
+    all: 'All',
+    filtered: { before: 'Showing one colonial power or country. ', link: 'Show all', after: '.' },
+    century: (century: number) => `${century}th century`,
+    issuedBy: 'Issued by ',
+    inCatalog: 'In the main catalog',
+    successor: { before: 'Continued in the main catalog by ', after: '.' },
+    sources: 'Sources',
+    powers: {
+      spain: 'Spain',
+      portugal: 'Portugal',
+      britain: 'Britain',
+      france: 'France',
+      netherlands: 'The Netherlands',
+      denmark: 'Denmark',
+      other: 'Other',
+    } as Record<ColonialPower, string>,
+    instruments: {
+      law: 'Law',
+      decree: 'Decree',
+      charter: 'Charter',
+      ordinance: 'Ordinance',
+      program: 'Program',
+      institution: 'Institution',
+      plan: 'Plan',
+    } as Record<ColonialInstrumentType, string>,
   },
 
   notFound: {

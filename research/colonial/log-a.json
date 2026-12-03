@@ -1,0 +1,1524 @@
+{
+  "checkedAt": "2026-12-03",
+  "scope": "Forty colonial education instruments from 1492 to 1799 in present-day Spanish-speaking catalog countries. Coverage is selective.",
+  "urlChecks": "research/siteal/sources/colonial-a.json",
+  "catalogDuplicateCheck": "Compared normalized ids and searched for named continuations in src/data/policies.json. The main catalog starts in 1800. The Chilean and Venezuelan successor laws are linked from their colonial precursors.",
+  "entries": [
+    {
+      "id": "argentina-universidad-de-cordoba-1621",
+      "country": "argentina",
+      "yearStart": 1621,
+      "summary": "Authorized university degrees at the Jesuit college in Córdoba under privileges confirmed by the Spanish crown the following year.",
+      "year": {
+        "finding": "The university distinguishes the 1613 college, the 1621 papal brief and the 1622 royal confirmation.",
+        "evidence": [
+          {
+            "url": "https://www.unc.edu.ar/sites/default/files/Libro%20de%20Estad%C3%ADsticas%20%281%29.pdf",
+            "expect": [
+              "1621",
+              "Gregorio XV",
+              "1622"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the National University of Córdoba.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "argentina-real-colegio-de-san-carlos-1783",
+      "country": "argentina",
+      "yearStart": 1783,
+      "summary": "Established the Royal College of San Carlos in Buenos Aires using the property of the former Jesuit college.",
+      "year": {
+        "finding": "The local historical study identifies the Vértiz foundation on 3 November 1783.",
+        "evidence": [
+          {
+            "url": "https://buenosaireshistoria.org/juntas/transformaciones-urbanas-y-edilicias-de-buenos-aires-bajo-la-gobernacion-del-virrey-vertiz/",
+            "expect": [
+              "3 de noviembre de 1783",
+              "Real Colegio de San Carlos"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1817,
+        "finding": "Anuario Argentino de Derecho Canónico and the La Plata University repository independently date the post-independence reorganization and new name to 1817.",
+        "evidence": [
+          {
+            "url": "https://repositorio.uca.edu.ar/bitstream/123456789/15763/2/aadc26.pdf",
+            "expect": [
+              "1817",
+              "Colegio de la Unión del Sud"
+            ]
+          },
+          {
+            "url": "https://sedici.unlp.edu.ar/bitstream/handle/10915/34564/Documento_completo.C.pdf?isAllowed=y&sequence=1",
+            "expect": [
+              "1817",
+              "Colegio de la Unión del Sud"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "argentina-academia-de-nautica-1799",
+      "country": "argentina",
+      "yearStart": 1799,
+      "summary": "Established an academy in Buenos Aires to train students in navigation under the Royal Consulate.",
+      "year": {
+        "finding": "University of La Plata Press records the academy in 1799 and quotes its inaugural discourse. National historical studies identify the Royal Consulate as the establishing body.",
+        "evidence": [
+          {
+            "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/1046/1032/3397-1",
+            "expect": [
+              "1799",
+              "Academia de Náutica",
+              "1806"
+            ]
+          },
+          {
+            "url": "https://superior-infd.mendoza.edu.ar/sitio/belgrano-y-la-educacion/",
+            "expect": [
+              "1799",
+              "Academia de Náutica",
+              "cerró sus puertas al producirse la primera invasión inglesa en 1806"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1806,
+        "finding": "The Mendoza Directorate of Higher Education explicitly identifies the closure during the first British invasion in 1806. The La Plata University account documents the academy’s teaching activity earlier that year.",
+        "evidence": [
+          {
+            "url": "https://libros.unlp.edu.ar/index.php/unlp/catalog/download/1046/1032/3397-1",
+            "expect": [
+              "1799",
+              "Academia de Náutica",
+              "1806"
+            ]
+          },
+          {
+            "url": "https://superior-infd.mendoza.edu.ar/sitio/belgrano-y-la-educacion/",
+            "expect": [
+              "1799",
+              "Academia de Náutica",
+              "cerró sus puertas al producirse la primera invasión inglesa en 1806"
+            ]
+          }
+        ]
+      },
+      "unresolved": [
+        "Sources disagree over the date of formal closure. The end year refers to the cessation of teaching in 1806."
+      ]
+    },
+    {
+      "id": "bolivia-real-y-pontificia-universidad-de-san-francisco-xavier-1624",
+      "country": "bolivia",
+      "yearStart": 1624,
+      "summary": "Established the university at La Plata, now Sucre, with authority to grant degrees under earlier papal and royal instruments.",
+      "year": {
+        "finding": "The university identifies the local founding patent of 27 March 1624. The entry dates the patent specific to La Plata and the earlier papal and royal authorization is background.",
+        "evidence": [
+          {
+            "url": "https://usfx.bo/2026/03/26/402-anos-de-servicio-a-la-educacion-superior-de-bolivia-resena-historica-de-la-universidad-de-san-francisco-xavier/",
+            "expect": [
+              "1624",
+              "patente de fundación",
+              "San Francisco Xavier"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the University of San Francisco Xavier of Chuquisaca.",
+        "evidence": []
+      },
+      "unresolved": [
+        "The university history gives inconsistent details for earlier general authorizations. The entry follows its date for the local founding patent."
+      ]
+    },
+    {
+      "id": "chile-real-universidad-de-san-felipe-1738",
+      "country": "chile",
+      "yearStart": 1738,
+      "summary": "Established a royal university in Santiago with privileges modeled on the University of San Marcos.",
+      "year": {
+        "finding": "The National Archive dates the decree to 1738 and distinguishes the start of classes in 1758.",
+        "evidence": [
+          {
+            "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf",
+            "expect": [
+              "1738",
+              "1839"
+            ]
+          },
+          {
+            "url": "https://www.archivonacional.gob.cl/la-real-universidad-de-san-felipe-inicia-sus-clases",
+            "expect": [
+              "1738",
+              "1839",
+              "Real Universidad de San Felipe",
+              "declaró extinguida"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1839,
+        "finding": "The National Archive dates the dissolution and transfers to 1839. The linked successor catalog entry is the University of Chile’s subsequent 1842 organic law.",
+        "evidence": [
+          {
+            "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf",
+            "expect": [
+              "1738",
+              "1839"
+            ]
+          },
+          {
+            "url": "https://www.archivonacional.gob.cl/la-real-universidad-de-san-felipe-inicia-sus-clases",
+            "expect": [
+              "1738",
+              "1839",
+              "Real Universidad de San Felipe",
+              "declaró extinguida"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "colombia-universidad-de-santo-tomas-de-aquino-1580",
+      "country": "colombia",
+      "yearStart": 1580,
+      "summary": "Granted the Dominican institution of Santo Tomás in Santafé authority to confer university degrees.",
+      "year": {
+        "finding": "The Dominican order attributes the university privilege to the 1580 bull of Gregory XIII.",
+        "evidence": [
+          {
+            "url": "https://www.opcolombia.org/institucional/universidades",
+            "expect": [
+              "1580",
+              "Santo Tomás"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1861,
+        "finding": "The Dominican chronology identifies the closure decree of 5 November 1861.",
+        "evidence": [
+          {
+            "url": "https://opcolombia.org/institucional/quienes-somos/historia-y-cronologia",
+            "expect": [
+              "1861",
+              "suprime y clausura"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "colombia-academia-javeriana-1623",
+      "country": "colombia",
+      "yearStart": 1623,
+      "summary": "Recognized the degree-granting authority of the Jesuit college in Santafé, allowing the Javeriana Academy to award its first university degrees.",
+      "year": {
+        "finding": "The university dates local legal recognition by the Audiencia to 13 June 1623. The earlier 1621 papal privilege and 1622 royal confirmation applied more broadly to Jesuit colleges.",
+        "evidence": [
+          {
+            "url": "https://www.javerianacali.edu.co/sites/default/files/2020-03/Estatutos-Pontificia_Universidad_Javeiana_Cali.pdf",
+            "expect": [
+              "1623",
+              "1767",
+              "Cédula"
+            ]
+          },
+          {
+            "url": "https://idpc.gov.co/publicaciones/descargas/valenzuela.pdf",
+            "expect": [
+              "13 de junio de 1623",
+              "Academia Javeriana",
+              "1767"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1767,
+        "finding": "The university history dates the end of the original institution to 31 July 1767.",
+        "evidence": [
+          {
+            "url": "https://www.javerianacali.edu.co/sites/default/files/2020-03/Estatutos-Pontificia_Universidad_Javeiana_Cali.pdf",
+            "expect": [
+              "1623",
+              "1767",
+              "Cédula"
+            ]
+          },
+          {
+            "url": "https://idpc.gov.co/publicaciones/descargas/valenzuela.pdf",
+            "expect": [
+              "13 de junio de 1623",
+              "Academia Javeriana",
+              "1767"
+            ]
+          }
+        ]
+      },
+      "unresolved": [
+        "The university’s history describes the local recognition and citation to the broader instruments. The original local act is unavailable."
+      ]
+    },
+    {
+      "id": "colombia-colegio-mayor-de-nuestra-senora-del-rosario-1651",
+      "country": "colombia",
+      "yearStart": 1651,
+      "summary": "Authorized the foundation of the College of Our Lady of the Rosary in Santafé.",
+      "year": {
+        "finding": "The historical archive identifies the original royal license and dates it to 1651. The university dates founding operations to 1653.",
+        "evidence": [
+          {
+            "url": "https://urosario.edu.co/archivo-historico/fondos",
+            "expect": [
+              "1651",
+              "Licencia de Fundación"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the University of Rosario.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "costa-rica-bando-de-buen-gobierno-del-gobernador-flores-1783",
+      "country": "costa-rica",
+      "yearStart": 1783,
+      "summary": "Ordered parents in Cartago to send their children to the school established at the governor’s urging.",
+      "year": {
+        "finding": "The historical study quotes article 15 and dates the bando to March 1783. The National Archive identifies the bando in its colonial records.",
+        "evidence": [
+          {
+            "url": "https://www.angelruizz.com/wp-content/uploads/2024/09/Ciencia-y-Tecnologia-en-la-construccion-del-futuro.pdf",
+            "expect": [
+              "1783",
+              "Bando del Gobernador Flores",
+              "pongan sus hijos en la escuela"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "cuba-real-y-pontificia-universidad-de-san-jeronimo-de-la-habana-1721",
+      "country": "cuba",
+      "yearStart": 1721,
+      "summary": "Authorized a university at the Dominican convent in Havana under a papal brief later ratified by the Council of the Indies.",
+      "year": {
+        "finding": "The state archives census gives 12 September 1721 for the brief and distinguishes the university’s later opening.",
+        "evidence": [
+          {
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=1743453",
+            "expect": [
+              "1721",
+              "Inocencio XIII",
+              "1842"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1842,
+        "finding": "The archives census dates the change from religious administration to secular administration to 1842.",
+        "evidence": [
+          {
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=1743453",
+            "expect": [
+              "1721",
+              "Inocencio XIII",
+              "1842"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "cuba-real-colegio-seminario-de-san-carlos-y-san-ambrosio-1772",
+      "country": "cuba",
+      "yearStart": 1772,
+      "summary": "Transferred a former Jesuit church and college in Havana to establish a new seminary that incorporated the older San Ambrosio seminary.",
+      "year": {
+        "finding": "The scholarly article identifies the 3 March 1772 transfer order. The archdiocesan chronology also dates royal approval of the statutes to 1772 and distinguishes the opening.",
+        "evidence": [
+          {
+            "url": "https://dialnet.unirioja.es/descarga/articulo/1201488.pdf",
+            "expect": [
+              "1772",
+              "nuevo seminario conciliar"
+            ]
+          },
+          {
+            "url": "https://www.arquidiocesisdelahabana.org/contens/webs/Seminario/contens/web/historia.htm",
+            "expect": [
+              "1772",
+              "Estatutos"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The archdiocese continues to operate the San Carlos and San Ambrosio seminary.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "dominican-republic-leyes-de-burgos-1512",
+      "country": "dominican-republic",
+      "yearStart": 1512,
+      "summary": "Required selected Indigenous children in Hispaniola, including sons of caciques, to be taught reading, writing and Catholic doctrine under colonial supervision.",
+      "year": {
+        "finding": "The University of Valencia transcription dates the original ordinances to 27 December 1512 and gives the provisions for literacy and Catholic instruction. The 1513 additions are a separate instrument.",
+        "evidence": [
+          {
+            "url": "https://www.uv.es/correa/troncal/resources/leyesburgos1512.pdf",
+            "expect": [
+              "1512",
+              "leher y a escriuir",
+              "frayles"
+            ]
+          },
+          {
+            "url": "https://espejosennahuatl.historicas.unam.mx/pdf/nahuas-que-saben-latin.pdf",
+            "expect": [
+              "1512",
+              "Leyes de Burgos",
+              "franciscanos"
+            ]
+          },
+          {
+            "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/246509/imprimir",
+            "expect": [
+              "1512",
+              "Ordenanzas para el tratamiento de los indios"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "dominican-republic-in-apostolatus-culmine-1538",
+      "country": "dominican-republic",
+      "yearStart": 1538,
+      "summary": "Authorized a university at the Dominican convent in Santo Domingo under the papal bull cited by the modern university.",
+      "year": {
+        "finding": "The UASD publication identifies the 28 October 1538 bull and gives the original university name as Universidad de Santo Domingo. Maticorena documents the controversy over the bull and the later royal recognition.",
+        "evidence": [
+          {
+            "url": "https://sisbib.unmsm.edu.pe/BibVirtual/libros/historia/San_marcos/Fund_Uni_Sto_Domin.htm",
+            "expect": [
+              "1538",
+              "1747"
+            ]
+          },
+          {
+            "url": "https://apps.uasd.edu.do/sites/default/files/el20universitario_octubre_2014_especial.pdf",
+            "expect": [
+              "1538",
+              "Apostolatus Culmine"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "The modern university recognizes the 1538 bull. The original and a contemporary royal pass remain unlocated. Royal recognition came in 1747.",
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "dominican-republic-universidad-de-santiago-de-la-paz-1558",
+      "country": "dominican-republic",
+      "yearStart": 1558,
+      "summary": "Raised the College of Santiago de la Paz in Santo Domingo, funded by Hernando Gorjón’s bequest, to university status.",
+      "year": {
+        "finding": "Maticorena quotes the 23 February 1558 charter signed by Princess Joanna, acting for Philip II, and distinguishes Santiago de la Paz from the Dominican university.",
+        "evidence": [
+          {
+            "url": "https://sisbib.unmsm.edu.pe/BibVirtual/libros/historia/San_marcos/Fund_Uni_Sto_Domin.htm",
+            "expect": [
+              "1558",
+              "Santiago de la Paz",
+              "1602"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1602,
+        "finding": "Maticorena identifies the first conversion into a seminary in 1602, a new authorization in 1704 and a final closure in 1767.",
+        "evidence": [
+          {
+            "url": "https://sisbib.unmsm.edu.pe/BibVirtual/libros/historia/San_marcos/Fund_Uni_Sto_Domin.htm",
+            "expect": [
+              "1558",
+              "Santiago de la Paz",
+              "1602"
+            ]
+          }
+        ]
+      },
+      "unresolved": [
+        "Some comparative histories give 1604 as the end of the first university. The entry follows Maticorena’s documentary study for the conversion in 1602."
+      ]
+    },
+    {
+      "id": "ecuador-universidad-de-san-fulgencio-1586",
+      "country": "ecuador",
+      "yearStart": 1586,
+      "summary": "Authorized the Augustinian convent in Quito to establish a university of general studies for lay and ecclesiastical students.",
+      "year": {
+        "finding": "The institutional journal identifies the papal instrument of 20 August 1586. It describes the later withdrawal of degree authority.",
+        "evidence": [
+          {
+            "url": "https://revistadigital.uce.edu.ec/index.php/CIENCIAS_MEDICAS/article/download/1464/1405",
+            "expect": [
+              "1586",
+              "Universidad de San Fulgencio",
+              "1786"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1786,
+        "finding": "The Central University historical account explicitly dates the withdrawal to 1786.",
+        "evidence": [
+          {
+            "url": "https://revistadigital.uce.edu.ec/index.php/CIENCIAS_MEDICAS/article/download/1464/1405",
+            "expect": [
+              "1586",
+              "Universidad de San Fulgencio",
+              "1786"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "ecuador-universidad-de-san-gregorio-magno-1620",
+      "country": "ecuador",
+      "yearStart": 1620,
+      "summary": "Authorized the establishment of a university with degree-granting privileges at the Jesuit college in Quito.",
+      "year": {
+        "finding": "The archival study identifies and transcribes the institution-specific 1620 cédula and distinguishes it from subsequent general papal and royal permissions.",
+        "evidence": [
+          {
+            "url": "https://www.dspace.uce.edu.ec/bitstreams/b27faf49-ce90-44e5-9f41-5cf9b2398158/download",
+            "expect": [
+              "1620",
+              "San Gregorio",
+              "1769"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1769,
+        "finding": "The Interuniversity Council history identifies the 9 July 1769 decree extinguishing the Jesuit university.",
+        "evidence": [
+          {
+            "url": "https://www.dspace.uce.edu.ec/bitstreams/b27faf49-ce90-44e5-9f41-5cf9b2398158/download",
+            "expect": [
+              "1620",
+              "San Gregorio",
+              "1769"
+            ]
+          },
+          {
+            "url": "https://uees.edu.ec/wp-content/uploads/2022/04/Libro-Educacion-Superior-Ecuatoriana-CIN-UEES_compressed.pdf",
+            "expect": [
+              "1769",
+              "declara extinguida"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "el-salvador-auto-acordado-relativo-al-establecimiento-de-escuelas-de-yndios-1799",
+      "country": "el-salvador",
+      "yearStart": 1799,
+      "summary": "Ordered royal officials to establish primary schools in towns with at least 100 tribute payers and to locate schoolrooms apart from town halls.",
+      "year": {
+        "finding": "Herrera cites El Salvador’s National Archive, colonial file 39a, for the 19 February provision implementing the Audiencia’s January decision. The study documents implementation in Sonsonate and San Salvador.",
+        "evidence": [
+          {
+            "url": "https://revistas.uca.edu.sv/index.php/eca/article/download/5188/5157/16915",
+            "expect": [
+              "1799",
+              "establecimiento de escuelas",
+              "tributarios"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "guatemala-universidad-de-san-carlos-de-borromeo-1676",
+      "country": "guatemala",
+      "yearStart": 1676,
+      "summary": "Ordered the establishment of a university at the College of Santo Tomás de Aquino in Santiago de Guatemala.",
+      "year": {
+        "finding": "The official gazette’s history and the university’s history date the creating decree to 31 January 1676 and identify its first premises.",
+        "evidence": [
+          {
+            "url": "https://dca.gob.gt/noticias-guatemala-diario-centro-america/la-usac-es-un-legado-de-350-anos/",
+            "expect": [
+              "1676",
+              "cédula real",
+              "Colegio de Santo Tomás de Aquino"
+            ]
+          },
+          {
+            "url": "https://soy.usac.edu.gt/wp-content/uploads/2016/02/aniversario.pdf",
+            "expect": [
+              "1676",
+              "San Carlos de Borromeo"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the University of San Carlos of Guatemala.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "honduras-catedra-de-gramatica-de-comayagua-1602",
+      "country": "honduras",
+      "yearStart": 1602,
+      "summary": "Established a grammar chair in Comayagua on royal authority after the bishop closed an earlier chair.",
+      "year": {
+        "finding": "The history dates the royal decree to 29 September 1602 and distinguishes the chair from the bishop’s earlier one.",
+        "evidence": [
+          {
+            "url": "https://revistas.uca.edu.sv/eca/article/download/13134/13719",
+            "expect": [
+              "1602",
+              "Real Cédula",
+              "cátedra de Gramática"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "The history says the chair later passed to the seminary. The effective transfer year is unclear.",
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-real-colegio-de-san-nicolas-obispo-1543",
+      "country": "mexico",
+      "yearStart": 1543,
+      "summary": "Placed the existing College of San Nicolás Obispo in Pátzcuaro under royal patronage.",
+      "year": {
+        "finding": "The archives distinguish Vasco de Quiroga’s 1540 foundation from the 1 May 1543 royal decree that placed the college under crown patronage.",
+        "evidence": [
+          {
+            "url": "https://www.uplzc.umich.mx/universidad/historiaums.html",
+            "expect": [
+              "1543",
+              "Real Colegio de San Nicolás Obispo",
+              "1845",
+              "Patronato"
+            ]
+          },
+          {
+            "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2020/01/asun_3988617_20200122_1579795143.pdf",
+            "expect": [
+              "1543",
+              "Real Colegio de San Nicolás Obispo",
+              "1845",
+              "Patronato"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1845,
+        "finding": "The university history dates the transfer of patronage to 21 October 1845 after a lengthy interruption. This is the end of the patronage arrangement.",
+        "evidence": [
+          {
+            "url": "https://www.uplzc.umich.mx/universidad/historiaums.html",
+            "expect": [
+              "1543",
+              "Real Colegio de San Nicolás Obispo",
+              "1845",
+              "Patronato"
+            ]
+          },
+          {
+            "url": "https://sil.gobernacion.gob.mx/Archivos/Documentos/2020/01/asun_3988617_20200122_1579795143.pdf",
+            "expect": [
+              "1543",
+              "Real Colegio de San Nicolás Obispo",
+              "1845",
+              "Patronato"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "mexico-real-universidad-de-mexico-1551",
+      "country": "mexico",
+      "yearStart": 1551,
+      "summary": "Established the University of Mexico to educate Indigenous students and children of Spaniards.",
+      "year": {
+        "finding": "The archive identifies the 21 September 1551 founding decree. The UNAM historian distinguishes it from the opening in 1553.",
+        "evidence": [
+          {
+            "url": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailSession.htm?id=559478",
+            "expect": [
+              "1551",
+              "naturales e hijos de españoles"
+            ]
+          },
+          {
+            "url": "https://www.dgcs.unam.mx/boletin/bdboletin/2024_052.html",
+            "expect": [
+              "1551",
+              "Real Cédula"
+            ]
+          },
+          {
+            "url": "https://www.defensoria.unam.mx/web/publicaciones/AutonomiaUniversitaria.pdf",
+            "expect": [
+              "1551",
+              "Real Universidad de México"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1865,
+        "finding": "UNAM’s documentary history reproduces the 1865 suppression of the university and explains that the closure was definitive.",
+        "evidence": [
+          {
+            "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/historia_documental/v02/593t2c_04_03_reforma_imperio.pdf",
+            "expect": [
+              "1865",
+              "Queda suprimida desde esta fecha la Universidad de México"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "mexico-ordenanzas-de-maestros-del-noble-arte-de-leer-y-escribir-1601",
+      "country": "mexico",
+      "yearStart": 1601,
+      "summary": "Required examination and licensing of primary-school teachers in Mexico City and set qualifications for the trade.",
+      "year": {
+        "finding": "The study reproduces provisions and identifies the viceregal approval and publication on 5 January 1601. Its account distinguishes enactment of the qualifications from their implementation.",
+        "evidence": [
+          {
+            "url": "https://portal.amelica.org/ameli/journal/608/6082969004/",
+            "expect": [
+              "1601",
+              "Ordenanzas de maestros",
+              "examinados"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-real-cedula-de-6-de-abril-de-1691-1691",
+      "country": "mexico",
+      "yearStart": 1691,
+      "summary": "Ordered authorities in New Spain and Peru to provide schools and teachers to teach Castilian to Indigenous pupils.",
+      "year": {
+        "finding": "The journal notice gives the date and quotes both jurisdictions in the order reproduced by Edmundo O’Gorman. The INAH monograph discusses the order and funding in New Spain. Filed once under Mexico.",
+        "evidence": [
+          {
+            "url": "https://investigacion.inah.gob.mx/_flysystem/fedora/2024-07/ml-la-unificacion-linguistica-como-meta.pdf",
+            "expect": [
+              "1691",
+              "escuelas de lengua castellana"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-pragmatica-sancion-de-2-de-abril-de-1767-1767",
+      "country": "mexico",
+      "yearStart": 1767,
+      "summary": "Expelled the Jesuits from the Spanish dominions and seized their assets, closing colleges in New Spain and elsewhere in Spanish America.",
+      "year": {
+        "finding": "The printed collection names the underlying 27 February decree and the 2 April 1767 sanction with force of law. Guadalajara’s institutional history documents the school closures in New Spain. Filed once under Mexico for the empire-wide measure.",
+        "evidence": [
+          {
+            "url": "https://udg.mx/nuestra/presentacion/historia/periodos/periodo-i",
+            "expect": [
+              "1767",
+              "se clausuraron los Colegios"
+            ]
+          },
+          {
+            "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/732/732_05_10_laideanacion.pdf",
+            "expect": [
+              "1767",
+              "Pragmática sanción",
+              "ocupación de sus Temporalidades"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-real-cedula-de-1778-1778",
+      "country": "mexico",
+      "yearStart": 1778,
+      "summary": "Provided for the use of Indigenous community funds to pay teachers in local schools.",
+      "year": {
+        "finding": "Dorothy Tanck de Estrada identifies a 1778 royal decree requiring payment from Indigenous community funds and distinguishes Mayorga’s implementation in 1782.",
+        "evidence": [
+          {
+            "url": "https://repositorio.colmex.mx/downloads/1j92g813g?locale=es",
+            "expect": [
+              "1778",
+              "fondos comunales"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-real-academia-de-san-carlos-de-nueva-espana-1783",
+      "country": "mexico",
+      "yearStart": 1783,
+      "summary": "Formalized the Royal Academy of San Carlos to teach fine arts in Mexico City.",
+      "year": {
+        "finding": "The academy dates the royal formalization to 1783, following the provisional school opened in 1781 and preceding the formal inauguration in 1785.",
+        "evidence": [
+          {
+            "url": "https://academiasancarlos.unam.mx/conoce-la-academia/historia/",
+            "expect": [
+              "1783",
+              "1785"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-reales-ordenanzas-de-mineria-de-1783-1783",
+      "country": "mexico",
+      "yearStart": 1783,
+      "summary": "Established the legal basis for the Royal Mining Seminary in New Spain, including a college to train mining specialists.",
+      "year": {
+        "finding": "The faculty history distinguishes the 1776 decree for organizing the mining guild, the 1783 ordinances providing for the college, and its opening in 1792.",
+        "evidence": [
+          {
+            "url": "https://www.ingenieria.unam.mx/historia.php",
+            "expect": [
+              "1783",
+              "Real Seminario de Minería",
+              "1792"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "mexico-real-universidad-de-guadalajara-1791",
+      "country": "mexico",
+      "yearStart": 1791,
+      "summary": "Authorized a university in Guadalajara and assigned it the building and endowment of the former Jesuit College of Santo Tomás.",
+      "year": {
+        "finding": "The university history quotes the 18 November 1791 charter. Its period heading ends in 1821, which marks independence and is not used as evidence of closure.",
+        "evidence": [
+          {
+            "url": "https://udg.mx/nuestra/presentacion/historia/periodos/periodo-i",
+            "expect": [
+              "1791",
+              "Cédula Real de Fundación",
+              "se clausuraron los Colegios"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "nicaragua-real-cedula-de-15-de-julio-de-1683-1683",
+      "country": "nicaragua",
+      "yearStart": 1683,
+      "summary": "Authorized and endowed chairs of grammar and moral instruction at the seminary of San Ramón in León.",
+      "year": {
+        "finding": "The university chronology identifies the 15 July 1683 cédula and its endowment for grammar and moral instruction. The seminary’s diocesan foundation is a separate event.",
+        "evidence": [
+          {
+            "url": "https://sajurin.enriquebolanos.org/docs/RC_1977_07a09_N156.pdf",
+            "expect": [
+              "1683",
+              "Gramática y Moral"
+            ]
+          },
+          {
+            "url": "https://archivo.revistas.ucr.ac.cr/index.php/RDMCP/article/download/12578/11824/20418",
+            "expect": [
+              "1683",
+              "Gramática"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "panama-real-y-pontificia-universidad-de-san-javier-1749",
+      "country": "panama",
+      "yearStart": 1749,
+      "summary": "Authorized the Jesuit-run University of San Javier in Panama City.",
+      "year": {
+        "finding": "Two sources identify the charter year and distinguish it from colonial recognition in 1750.",
+        "evidence": [
+          {
+            "url": "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+            "expect": [
+              "1749",
+              "Universidad de San Javier",
+              "1767"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1767,
+        "finding": "The Societas study explicitly dates the institution’s end to the expulsion in 1767.",
+        "evidence": [
+          {
+            "url": "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+            "expect": [
+              "1749",
+              "Universidad de San Javier",
+              "1767"
+            ]
+          }
+        ]
+      },
+      "unresolved": [
+        "The Societas article dates the royal decree to 3 June and the National Library chronology to 13 June. The entry uses their agreed year."
+      ]
+    },
+    {
+      "id": "paraguay-real-cedula-que-ordena-que-en-los-reinos-de-indias-y-filipinas-se-hable-solo-el-castellano-1770",
+      "country": "paraguay",
+      "yearStart": 1770,
+      "summary": "Directed authorities in the Spanish Indies and the Philippines to promote Castilian as the sole language and displace Indigenous languages.",
+      "year": {
+        "finding": "The Asunción archive dates this copy to 10 May 1770 and identifies its scope as the Indies and Philippines. Filed once under Paraguay because its national archive preserves the copy.",
+        "evidence": [
+          {
+            "url": "https://historia.archivonacional.gov.py/index.php/real-cedula-que-ordeno-que-en-los-reinos-de-indias-y-filipinas-se-hable-solo-el-castellano",
+            "expect": [
+              "1770-05-10",
+              "se hable sólo el Castellano"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "Some scholarship dates a related instruction to 16 April 1770. This entry follows the date in the Asunción archive for the cataloged instrument.",
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "paraguay-real-colegio-seminario-de-san-carlos-1780",
+      "country": "paraguay",
+      "yearStart": 1780,
+      "summary": "Approved the use of former Jesuit assets to endow the royal seminary college in Asunción and ordered its establishment expedited.",
+      "year": {
+        "finding": "Massare de Kostianovsky reproduces the 28 February 1780 approval and the crown’s later description of it as a real cédula. The National Archive identifies the distinct 1766 order to found a seminary.",
+        "evidence": [
+          {
+            "url": "https://www.portalguarani.com/2016_olinda_massare_de_kostianovsky_/15039_la_instruccion_publica_en_la_epoca_colonial_olinda_massare_de_kostianovsky_.html",
+            "expect": [
+              "28 de febrero de 1780",
+              "Real Colegio Seminario de San Carlos"
+            ]
+          },
+          {
+            "url": "https://riobranco.archivonacional.gov.py/index.php/real-colegio-seminario-san-carlos?sf_culture=es",
+            "expect": [
+              "1766",
+              "1780",
+              "1823",
+              "clausura definitiva"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1823,
+        "finding": "The National Archive dates the definitive closure to 1823.",
+        "evidence": [
+          {
+            "url": "https://riobranco.archivonacional.gov.py/index.php/real-colegio-seminario-san-carlos?sf_culture=es",
+            "expect": [
+              "1766",
+              "1780",
+              "1823",
+              "clausura definitiva"
+            ]
+          }
+        ]
+      },
+      "unresolved": [
+        "The record is the 1780 endowment and establishment order specified by the seed. The earlier founding directive dates to 1766, and the college opened in 1783."
+      ]
+    },
+    {
+      "id": "peru-real-universidad-de-la-ciudad-de-los-reyes-1551",
+      "country": "peru",
+      "yearStart": 1551,
+      "summary": "Established a university in Lima that later took the name San Marcos.",
+      "year": {
+        "finding": "The university archive identifies the 12 May 1551 royal provision and the contemporary name. The university anniversary site is the prior audit’s continuity source.",
+        "evidence": [
+          {
+            "url": "https://sisbib.unmsm.edu.pe/archivo_historico?archivo=0",
+            "expect": [
+              "1551",
+              "Real Universidad de la Ciudad de los Reyes",
+              "1579",
+              "Cátedra general de lengua de indios"
+            ]
+          },
+          {
+            "url": "https://minasfigmmg.unmsm.edu.pe/?p=6148",
+            "expect": [
+              "1551",
+              "San Marcos"
+            ]
+          },
+          {
+            "url": "https://unmsm-web-static-files.s3.sa-east-1.amazonaws.com/fondo-editorial/open-access-book/257C.pdf",
+            "expect": [
+              "1551",
+              "Real Provisión",
+              "1579",
+              "Cátedra General de Lengua"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the National University of San Marcos.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "peru-real-provision-del-principe-de-esquilache-1620",
+      "country": "peru",
+      "yearStart": 1620,
+      "summary": "Ordered the establishment of colleges in Lima and Cusco to educate the sons of Indigenous chiefs under Jesuit direction.",
+      "year": {
+        "finding": "The National Archive’s documentary index and the university edition identify a 1620 provision for both cities. The year refers to the provision, with local establishments occurring separately.",
+        "evidence": [
+          {
+            "url": "https://revista.agn.gob.pe/ojs/index.php/ragn/article/download/116/281?inline=1",
+            "expect": [
+              "1620",
+              "Real Provisión del Príncipe de Esquilache"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "peru-recopilacion-de-leyes-de-los-reynos-de-las-indias-1680",
+      "country": "peru",
+      "yearStart": 1680,
+      "summary": "Compiled rules governing universities, degree privileges, colleges and seminaries in the Spanish Indies.",
+      "year": {
+        "finding": "The Congress of Peru dates the royal sanction to 1680 and indexes Book I, titles XXII and XXIII. This empire-wide instrument is filed once under Peru, whose Congress hosts the cited text.",
+        "evidence": [
+          {
+            "url": "https://leyes.congreso.gob.pe/leyes_indias.aspx",
+            "expect": [
+              "1680",
+              "Recopilación",
+              "De los Colegios, y Seminarios",
+              "De las Vniversidades y Estudios generales"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "peru-universidad-de-san-cristobal-de-huamanga-1680",
+      "country": "peru",
+      "yearStart": 1680,
+      "summary": "Granted royal recognition to the university founded by the bishop in Huamanga.",
+      "year": {
+        "finding": "Galdo Gutiérrez dates the royal decree to 31 December 1680, after the bishop’s foundation and before the papal bull.",
+        "evidence": [
+          {
+            "url": "https://oficinas.unsch.edu.pe/vri/wp-content/uploads/2021/08/df_2133270.001_COLEGIO-DE-CURACAS-ISBN-FINAL-FINAL-1.pdf",
+            "expect": [
+              "1680",
+              "Universidad de San Cristóbal de Huamanga"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1886,
+        "finding": "The university statute dates its closure to 1886 and return to teaching to 1959.",
+        "evidence": [
+          {
+            "url": "https://cdn.www.gob.pe/uploads/document/file/4024603/ESTATUT-UNSCH-2016.pdf.pdf",
+            "expect": [
+              "1886",
+              "1959"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "peru-universidad-regia-y-pontificia-del-colegio-seminario-de-san-antonio-abad-del-cusco-1692",
+      "country": "peru",
+      "yearStart": 1692,
+      "summary": "Authorized the seminary university in Cusco to grant bachelor’s, licentiate, master’s and doctoral degrees.",
+      "year": {
+        "finding": "The current university’s history identifies the papal brief and royal ratification of 1692.",
+        "evidence": [
+          {
+            "url": "https://www.unsaac.edu.pe/historia/",
+            "expect": [
+              "1692",
+              "Universidad Regia y Pontificia",
+              "execuátur"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": "The institution continues as the National University of San Antonio Abad of Cusco.",
+        "evidence": []
+      },
+      "unresolved": []
+    },
+    {
+      "id": "peru-real-convictorio-de-san-carlos-1770",
+      "country": "peru",
+      "yearStart": 1770,
+      "summary": "Established a college in Lima using former Jesuit educational property after the expulsion.",
+      "year": {
+        "finding": "The appendix transcribes the 7 July 1770 act of the allocation board convened under Amat.",
+        "evidence": [
+          {
+            "url": "https://cybertesis.unmsm.edu.pe/backend/api/core/bitstreams/44fe0d8b-faaa-4432-9696-65465cd323a8/content",
+            "expect": [
+              "Real Convictorio de San Carlos",
+              "1770"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1866,
+        "finding": "The San Marcos Cultural Center dates the incorporation to 1866.",
+        "evidence": [
+          {
+            "url": "https://centrocultural.unmsm.edu.pe/nosotros/casona-de-san-marcos",
+            "expect": [
+              "1866",
+              "se incorpora a la Universidad de San Marcos"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "id": "uruguay-escuelas-de-primeras-letras-y-latinidad-1772",
+      "country": "uruguay",
+      "yearStart": 1772,
+      "summary": "Reorganized public elementary and Latin instruction at the former Jesuit residence in Montevideo using revenues from confiscated Jesuit property.",
+      "year": {
+        "finding": "Araújo documents the school reorganization, institutional reopening on 11 July 1772 and a contemporaneous allocation by the provincial board. Barbagelata also dates the Cabildo’s action to 1772.",
+        "evidence": [
+          {
+            "url": "https://catalogobibliotecas.buenosaires.gob.ar/media/PDF/40-00811_D.pdf",
+            "expect": [
+              "1772",
+              "escuela pública y gratuita",
+              "latinidad"
+            ]
+          },
+          {
+            "url": "https://repositorio.cfe.edu.uy/bitstream/handle/123456789/1576/Boletin%20Mensual%203.pdf?isAllowed=y&sequence=2",
+            "expect": [
+              "1772",
+              "fundó el Cabildo"
+            ]
+          },
+          {
+            "url": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/76059/1/historiadealescu00arau.pdf",
+            "expect": [
+              "1772",
+              "Pliego de condiciones",
+              "Montevideo"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": null,
+        "finding": null,
+        "evidence": []
+      },
+      "unresolved": [
+        "Earlier decisions and interim Franciscan teaching preceded the reorganization. The entry dates the public reorganization in 1772.",
+        "No effective repeal, closure or replacement date was established."
+      ]
+    },
+    {
+      "id": "venezuela-real-universidad-de-caracas-1721",
+      "country": "venezuela",
+      "yearStart": 1721,
+      "summary": "Established a degree-granting university in Caracas on the basis of the Seminary of Santa Rosa de Lima.",
+      "year": {
+        "finding": "The Educere study and the University of Salamanca archival history date the university’s royal creation to 1721. The Educere study describes its relationship to the seminary.",
+        "evidence": [
+          {
+            "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+            "expect": [
+              "1721",
+              "1827",
+              "Universidad"
+            ]
+          },
+          {
+            "url": "https://eusal.es/omp/index.php/eusal/es/catalog/download/2090/5014/3868?inline=1",
+            "expect": [
+              "1721",
+              "Real Cédula de Felipe V",
+              "1827"
+            ]
+          }
+        ]
+      },
+      "end": {
+        "year": 1827,
+        "finding": "The Educere study dates the republican statutes to 1827. The main catalog lists the statute as the successor.",
+        "evidence": [
+          {
+            "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+            "expect": [
+              "1721",
+              "1827",
+              "Universidad"
+            ]
+          },
+          {
+            "url": "https://eusal.es/omp/index.php/eusal/es/catalog/download/2090/5014/3868?inline=1",
+            "expect": [
+              "1721",
+              "Real Cédula de Felipe V",
+              "1827"
+            ]
+          }
+        ]
+      },
+      "unresolved": []
+    }
+  ],
+  "held": [
+    {
+      "id": "costa-rica-real-cedula-de-5-de-noviembre-de-1782-1782",
+      "country": "costa-rica",
+      "name": "Royal decree on elementary schools and voluntary attendance",
+      "year": 1782,
+      "reason": "The Costa Rican archive’s reissue record failed retrieval. The usable INAH source discusses the original decree directed to the corregidor of Paria, so it does not independently establish the scope of the Costa Rican reissue.",
+      "sources": [
+        "https://www.archivodigital.go.cr/index.php/real-cedula-fecha-en-madrid-que-repite-la-de-5-de-noviembre-de-1782-fecha-en-san-lorenzo-de-real-sobre-que-se-procure-en-america-el-establecimiento-de-escuelas-donde-no-las-hubiere-como-esta-mandado-por-leyes-y-ordenanzas-que-se-persua/informationobject/reports?sf_culture=en",
+        "https://biblioteca-repositorio.clacso.edu.ar/bitstream/CLACSO/251477/1/Ensayos-historia.pdf",
+        "https://archivodigital.go.cr/index.php/real-cedula-fecha-en-madrid-que-repite-la-de-5-de-noviembre-de-1782-fecha-en-san-lorenzo-de-real-sobre-que-se-procure-en-america-el-establecimiento-de-escuelas-donde-no-las-hubiere-como-esta-mandado-por-leyes-y-ordenanzas-que-se-persua",
+        "https://bibliotecadigital.inah.gob.mx/janium/Documentos/TSER/P_INAH/000F16642.pdf",
+        "https://investigacion.inah.gob.mx/_flysystem/fedora/2024-07/ml-la-unificacion-linguistica-como-meta.pdf"
+      ]
+    },
+    {
+      "country": "costa-rica",
+      "name": "Primary school of La Puebla in Cartago",
+      "year": 1788,
+      "reason": "Peer-reviewed histories date the school’s opening, but the specific authorizing act and its date remain unresolved.",
+      "sources": [
+        "https://www.scielo.org.mx/scielo.php?pid=S1607-050X2011000300009&script=sci_arttext"
+      ]
+    },
+    {
+      "id": "costa-rica-bando-de-tomas-de-acosta-1798",
+      "country": "costa-rica",
+      "name": "Compulsory schooling order in Cartago",
+      "year": 1798,
+      "reason": "The Siwô article dates a Cartago attendance order to 1798, while another historical account places a very similar order in 1803. The cited archival item needs inspection before assigning a separate 1798 instrument.",
+      "sources": [
+        "https://www.revistas.una.ac.cr/index.php/siwo/article/download/12763/19159?inline=1",
+        "https://www.revistas.una.ac.cr/index.php/siwo/article/download/12763/17792/",
+        "https://revistas.una.ac.cr/index.php/siwo/article/download/12763/17792/",
+        "https://www.redalyc.org/pdf/7623/762381355002.pdf"
+      ]
+    },
+    {
+      "country": "honduras",
+      "name": "Royal approval of the Comayagua seminary’s additional chairs",
+      "year": 1738,
+      "reason": "The consulted histories use different dates for episcopal foundation, building, opening and royal approval. The specific approval instrument could not be independently confirmed in the available archive.",
+      "sources": [
+        "https://biblioteca.unah.edu.hn/assets/SB/Revistas-Publicaciones/3.Revista-Biblioteac-Ano-2-no.1-ene-dic2020.pdf"
+      ]
+    },
+    {
+      "id": "mexico-real-cedula-de-18-de-mayo-de-1553-1553",
+      "country": "mexico",
+      "name": "Royal funding for the College of Santa Cruz in Tlatelolco",
+      "year": 1553,
+      "reason": "The UNAM study identifies the order paying a balance to the College of Santa Cruz. Deferred under the 40-entry cap because the action pays an existing grant to one institution.",
+      "sources": [
+        "https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78185/69141"
+      ]
+    },
+    {
+      "id": "mexico-real-y-mas-antiguo-colegio-de-san-pedro-san-pablo-y-san-ildefonso-1618",
+      "country": "mexico",
+      "name": "Royal patronage of the College of San Ildefonso",
+      "year": 1618,
+      "reason": "UNAM archival staff and the documentary collection verify royal patronage. Deferred under the 40-entry cap in favor of founding, school access and systemwide instruments.",
+      "sources": [
+        "https://www.gaceta.unam.mx/el-fondo-colegio-de-san-ildefonso-al-programa-memoria-del-mundo/",
+        "https://www.iisue.unam.mx/publicaciones/libros/el-colegio-de-san-ildefonso-de-mexico-documentos-de-fundacion-y-reglamentos-1573-1867"
+      ]
+    },
+    {
+      "id": "nicaragua-cedula-real-para-fundar-dos-catedras-en-leon-1677",
+      "country": "nicaragua",
+      "name": "Royal decree establishing teaching chairs in León",
+      "year": 1677,
+      "reason": "Velázquez Bonilla identifies the grammar and Indigenous-language chairs, but the journal and mirror URLs failed retrieval. The independently sourced 1683 endowment is a distinct instrument.",
+      "sources": [
+        "https://www.revistas.una.ac.cr/index.php/historia/article/download/1788/1694/0",
+        "https://www.unanleon.edu.ni/institucion/historia/",
+        "https://revistas.una.ac.cr/index.php/historia/article/download/1788/1694/0",
+        "https://www.academia.edu/43454695/La_Di%C3%B3cesis_de_Nicaragua_y_Costa_Rica_su_conformaci%C3%B3n_y_sus_conflictos_1531_1850",
+        "https://dokumen.pub/espacios-de-saber-espacios-de-poder-iglesia-universidades-y-colegios-en-hispanoamerica-siglos-xvi-xix-9783954879175.html",
+        "https://www.revistas.una.ac.cr/index.php/historia/article/download/1788/1694",
+        "https://www.revistas.una.ac.cr/index.php/historia/article/view/1788/1694",
+        "https://revistas.una.ac.cr/index.php/historia/article/download/1788/1694"
+      ]
+    },
+    {
+      "country": "nicaragua",
+      "name": "Founding of the San Ramón seminary in León",
+      "year": 1680,
+      "reason": "UNAN dates the episcopal foundation to 1680. The separate 1683 royal endowment is included, and no colonial authority’s instrument founding the seminary in 1680 was established.",
+      "sources": [
+        "https://www.unanleon.edu.ni/institucion/historia/"
+      ]
+    },
+    {
+      "id": "peru-ordenanza-para-la-universidad-acerca-de-la-catedra-general-de-lengua-general-de-indios-1579",
+      "country": "peru",
+      "name": "Chair of the General Language of the Indians",
+      "year": 1579,
+      "reason": "San Marcos documents Toledo’s general Indigenous-language chair. Deferred under the 40-entry cap in favor of broader and separately constituted education measures.",
+      "sources": [
+        "https://sisbib.unmsm.edu.pe/archivo_historico?archivo=0",
+        "https://unmsm-web-static-files.s3.sa-east-1.amazonaws.com/fondo-editorial/open-access-book/257C.pdf"
+      ]
+    },
+    {
+      "country": "uruguay",
+      "name": "Cabildo approval of the free school for girls in Montevideo",
+      "year": 1795,
+      "reason": "The private deed, its presentation to the Cabildo and the reported authorization are dated inconsistently. The approving minute was not located.",
+      "sources": [
+        "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/108912/1/Pena_2.pdf",
+        "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/100754/1/PP_CPRP_SSUHM_v24.pdf"
+      ]
+    }
+  ],
+  "leastCertain": [
+    {
+      "id": "dominican-republic-in-apostolatus-culmine-1538",
+      "reason": "The modern university recognizes the 1538 bull. The original and a contemporary royal pass remain unlocated. Royal recognition came in 1747."
+    },
+    {
+      "id": "dominican-republic-universidad-de-santiago-de-la-paz-1558",
+      "reason": "Some comparative histories give 1604 as the end of the first university. The entry follows Maticorena’s documentary study for the conversion in 1602."
+    },
+    {
+      "id": "bolivia-real-y-pontificia-universidad-de-san-francisco-xavier-1624",
+      "reason": "The university history gives inconsistent details for earlier general authorizations. The entry follows its date for the local founding patent."
+    },
+    {
+      "id": "panama-real-y-pontificia-universidad-de-san-javier-1749",
+      "reason": "The Societas article dates the royal decree to 3 June and the National Library chronology to 13 June. The entry uses their agreed year."
+    },
+    {
+      "id": "uruguay-escuelas-de-primeras-letras-y-latinidad-1772",
+      "reason": "Earlier decisions and interim Franciscan teaching preceded the reorganization. The entry dates the public reorganization in 1772."
+    }
+  ]
+}

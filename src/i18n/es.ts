@@ -74,6 +74,7 @@ export const es: Dictionary = {
     browse: 'Explorar políticas',
     about: 'Acerca de y metodología',
     contribute: 'Contribuir',
+    colonial: 'Políticas de la época colonial',
     github: 'GitHub',
     sourcesTitle: 'Fuentes',
     sources: [

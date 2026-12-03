@@ -81,6 +81,7 @@ export const en = {
     browse: 'Browse policies',
     about: 'About and methodology',
     contribute: 'Contribute',
+    colonial: 'Colonial-era policies',
     github: 'GitHub',
     sourcesTitle: 'Sources',
     sources: [
