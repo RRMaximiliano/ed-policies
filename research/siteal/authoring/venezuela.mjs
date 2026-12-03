@@ -190,7 +190,7 @@ const G = [
     active: false,
     types: ["teacher-reform"],
     pops: ["teachers"],
-    summary: "Trained teachers in mathematics and natural sciences, then added other subjects to address staffing needs in secondary education.",
+    summary: "Trained university graduates and teachers without a secondary teaching degree as secondary school teachers, first in mathematics and natural sciences and from 2015 in other subjects, to fill teacher shortages.",
     yearUrl: "https://www.revistas.upel.edu.ve/index.php/actividadfisicayciencias/article/download/127/180/517",
     yearExpect: ["Micromisión Simón Rodríguez", "la primera cohorte se inició el 4 de agosto del año 2014"],
     statusUrl: "https://uba.edu.ve/wp-content/uploads/2022/03/2.-DOSSIER-IV-JORNADAS-CON-ISBN-08-11-2021.pdf",

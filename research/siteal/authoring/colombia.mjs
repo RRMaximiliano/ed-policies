@@ -347,7 +347,7 @@ const G = [
     active: true,
     types: ["tvet", "access"],
     pops: ["secondary"],
-    summary: "Establishes diversified secondary education and lets students choose among several academic and vocational fields of study.",
+    summary: "Establishes diversified secondary education, taught in national INEM institutes and other authorized schools, where students choose among academic and vocational areas and earn a bachiller diploma.",
     yearUrl: "https://www.mineducacion.gov.co/1759/articles-102583_archivo_pdf.pdf",
     yearExpect: ["Decreto número 1962", "1969", "enseñanza media"],
     statusUrl: "https://normograma.icfes.gov.co/Compilacion/docs/decreto_1962_1969.htm",
