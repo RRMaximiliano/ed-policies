@@ -231,6 +231,16 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </p>
         </ReadingSection>
 
+        <ReadingSection title={a.colonialTitle} id="colonial">
+          <p>
+            {a.colonialBody.before}
+            <Link href={localizeHref(lang, '/colonial')} className="text-accent underline-offset-4 hover:underline">
+              {a.colonialBody.link}
+            </Link>
+            {a.colonialBody.after}
+          </p>
+        </ReadingSection>
+
         <ReadingSection title={a.limitsTitle}>
           <p>{a.limitsBody}</p>
         </ReadingSection>

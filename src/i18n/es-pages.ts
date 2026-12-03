@@ -41,6 +41,7 @@ export const esPages: PagesDictionary = {
       link: (country) => `abra ${country} en el explorador`,
       after: '.',
     },
+    colonial: (n) => `${n} ${plural(n, 'política', 'políticas')} de la época colonial`,
   },
 
   topicPage: {
@@ -227,6 +228,13 @@ export const esPages: PagesDictionary = {
       link: 'repositorio',
       after: ' tiene un archivo CITATION.cff, de modo que GitHub puede exportar esta cita en formato APA o BibTeX.',
     },
+    colonialTitle: 'Época colonial',
+    colonialBody: {
+      before:
+        'El catálogo comienza en 1800. Las políticas educativas adoptadas bajo dominio colonial antes de esa fecha, y las políticas del catálogo que un país adoptó cuando todavía era colonia, están en una página aparte: ',
+      link: 'políticas de la época colonial',
+      after: '. Es una sección nueva que sigue creciendo, y sus entradas anteriores a 1800 no cuentan en el catálogo ni en sus descargas.',
+    },
     limitsTitle: 'Limitaciones',
     limitsBody:
       'El catálogo busca incluir todas las políticas, pero tiene vacíos. Muchas políticas no tienen una evaluación rigurosa, y es posible que hayamos pasado por alto estudios relevantes. Las calificaciones de evidencia son nuestro propio juicio, y otros revisores podrían calificar una política de otra manera. Lea los hallazgos de impacto en su contexto. Los efectos dependen de qué tan bien se implementó una política, a quién llegó y de las condiciones locales.',
@@ -288,6 +296,57 @@ export const esPages: PagesDictionary = {
     title: 'Qué cambió',
     lede: 'Cambios en el catálogo y en este sitio, del más reciente al más antiguo. Cada grupo es un pull request integrado, con un enlace a su descripción en GitHub.',
     pullRequest: (n) => `Pull request ${n} en GitHub`,
+  },
+
+  colonialPage: {
+    metaTitle: 'Políticas educativas de la época colonial',
+    metaDescription:
+      'Políticas educativas adoptadas bajo dominio colonial en América Latina y el Caribe, desde las primeras universidades hasta las ordenanzas coloniales del catálogo principal, con sus fuentes.',
+    title: 'Políticas educativas de la época colonial',
+    lede: 'Leyes, decretos e instituciones educativas creados bajo dominio colonial en lo que hoy son los 33 países del catálogo.',
+    aboutTitle: 'Qué abarca esta página',
+    intro: (before1800, inCatalog) => [
+      `Esta página es una parte aparte y más pequeña de la base de datos. El catálogo principal comienza en 1800, así que no puede incluir las reales cédulas, cartas y ordenanzas anteriores. Se reúnen aquí, ${before1800} por ahora, junto con ${inCatalog} políticas del catálogo que un país adoptó cuando todavía era colonia.`,
+      'Es una sección nueva y sigue creciendo. Todavía no cubre la mayoría de los instrumentos coloniales, las escuelas que ninguna autoridad decretó ni los lugares fuera de los 33 países. Sus entradas anteriores a 1800 nunca cuentan en el catálogo principal, sus filtros ni sus descargas.',
+    ],
+    checks: {
+      before:
+        'Cada entrada anterior a 1800 se contrastó con al menos una fuente oficial o académica, y muestra la fecha de esa verificación con un enlace a su registro. Las políticas del catálogo se verifican como ',
+      link: 'explica la página Acerca de',
+      after: '.',
+    },
+    ruleTitle: 'Qué políticas del catálogo aparecen aquí',
+    rule: 'Una política del catálogo aparece aquí cuando comenzó antes del año de independencia de su país, el año en que terminó su dominio colonial. Su nombre enlaza a su propia página, con sus fuentes y verificaciones.',
+    independenceTitle: 'Años de independencia y sus fuentes',
+    counts: { policies: (n) => plural(n, 'Política', 'Políticas'), before1800: 'Anteriores a 1800', inCatalog: 'En el catálogo principal' },
+    filters: 'Acotar la lista',
+    byPower: 'Potencia colonial',
+    byCountry: 'País actual',
+    all: 'Todas',
+    filtered: { before: 'Se muestra una potencia colonial o un país. ', link: 'Mostrar todas', after: '.' },
+    century: (century) => `Siglo ${['XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'][century - 16] ?? century}`,
+    issuedBy: 'Emitido por ',
+    inCatalog: 'En el catálogo principal',
+    successor: { before: 'Continúa en el catálogo principal como ', after: '.' },
+    sources: 'Fuentes',
+    powers: {
+      spain: 'España',
+      portugal: 'Portugal',
+      britain: 'Gran Bretaña',
+      france: 'Francia',
+      netherlands: 'Países Bajos',
+      denmark: 'Dinamarca',
+      other: 'Otra',
+    },
+    instruments: {
+      law: 'Ley',
+      decree: 'Decreto',
+      charter: 'Carta',
+      ordinance: 'Ordenanza',
+      program: 'Programa',
+      institution: 'Institución',
+      plan: 'Plan',
+    },
   },
 
   notFound: {

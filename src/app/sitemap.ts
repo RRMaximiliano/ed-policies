@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/compare', changeFrequency: 'monthly', priority: 0.4 },
     { path: '/contribute', changeFrequency: 'monthly', priority: 0.5 },
     { path: '/changes', changeFrequency: 'weekly', priority: 0.4 },
+    { path: '/colonial', changeFrequency: 'monthly', priority: 0.4 },
     ...allPolicies.map((policy): Page => ({
       path: `/policies/${policy.id}`,
       changeFrequency: 'monthly',

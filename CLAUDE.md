@@ -82,6 +82,13 @@ with no research is a first-class entry, never second-class.
   returns null for listed entries (the index carries the same value as `studyCount`),
   and the table shows "-". `provenance.siteal` keys
   entries merged from the SITEAL policy database.
+- **Colonial page**: `/colonial` lists `src/data/colonial.json` (education instruments
+  made under colonial rule before 1800, typed by `src/types/colonial.ts`) and the catalog
+  entries that started before their country's year in `src/data/colonial-independence.json`.
+  Read both through `src/data/colonial.ts`. They never feed the home page, its counts,
+  filters, search or downloads. `scripts/validate-colonial.mjs` (in `npm run verify`)
+  duplicates the enums. Spanish text is in `translations/es/colonial.json` and
+  `colonial-independence.json` (same source hash rule; `--stamp --country colonial`).
 - **Validation**: `scripts/validate-policies.mjs` duplicates the enum lists on purpose
   (runs without TS). **Any schema change in `src/types/policy.ts` must update this
   script in the same commit.**

@@ -11,14 +11,22 @@
 
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { SPANISH_SPEAKING, checkEntry } from '../check-translations.mjs';
+import {
+  COLONIAL_FILES,
+  SPANISH_SPEAKING,
+  checkColonialEntry,
+  checkEntry,
+  checkIndependenceRow,
+} from '../check-translations.mjs';
+
+const COLONIAL_FILE_NAMES = new Set(Object.values(COLONIAL_FILES).map((f) => `${f}.json`));
 
 /** Every translation for a language, keyed by policy id. A missing folder is no translations. */
 export function loadTranslations(root, lang) {
   const dir = join(root, 'src/data/translations', lang);
   const out = new Map();
   if (!existsSync(dir)) return out;
-  for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+  for (const file of readdirSync(dir).filter((f) => f.endsWith('.json') && !COLONIAL_FILE_NAMES.has(f)).sort()) {
     const data = JSON.parse(readFileSync(join(dir, file), 'utf8'));
     for (const [id, translation] of Object.entries(data)) out.set(id, translation);
   }
@@ -70,4 +78,43 @@ export function localizeCatalog(policies, translations) {
     return record;
   });
   return { records, translated };
+}
+
+// Colonial-era entries (src/data/colonial.json) and independence rows
+// (src/data/colonial-independence.json) follow the same rule: a current, complete
+// translation replaces the text fields; otherwise the English stays and the entry
+// is marked `untranslated`. Names, sources and instrument references stay as written
+// apart from the translated `name`.
+
+function readJson(file) {
+  return existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+}
+
+/** The colonial translations for a language: { entries, independence }, each a Map. */
+export function loadColonialTranslations(root, lang) {
+  const dir = join(root, 'src/data/translations', lang);
+  return {
+    entries: new Map(Object.entries(readJson(join(dir, `${COLONIAL_FILES.entries}.json`)))),
+    independence: new Map(Object.entries(readJson(join(dir, `${COLONIAL_FILES.independence}.json`)))),
+  };
+}
+
+/** One colonial entry as a page in the language shows it. */
+export function localizeColonialEntry(entry, translation) {
+  if (!translation || checkColonialEntry(entry, translation).length > 0) return { ...entry, untranslated: true };
+  const record = {
+    ...entry,
+    name: translation.name,
+    summaryShort: translation.summaryShort,
+    territory: translation.territory,
+    issuer: translation.issuer,
+  };
+  if (entry.endNote) record.endNote = translation.endNote;
+  return record;
+}
+
+/** One independence row as a page in the language shows it. */
+export function localizeIndependenceRow(row, translation) {
+  if (!translation || checkIndependenceRow(row, translation).length > 0) return { ...row, untranslated: true };
+  return { ...row, event: translation.event };
 }

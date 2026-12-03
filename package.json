@@ -14,10 +14,11 @@
     "pretypecheck": "npm run data",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-policies.mjs",
+    "validate-colonial": "node scripts/validate-colonial.mjs",
     "check-design": "node scripts/check-design.mjs",
     "recheck": "node scripts/recheck-sources.mjs",
     "check-translations": "node scripts/check-translations.mjs --allow-missing",
-    "verify": "npm run validate && npm run check-translations && npm run check-design && npm run typecheck && npm run lint",
+    "verify": "npm run validate && npm run validate-colonial && npm run check-translations && npm run check-design && npm run typecheck && npm run lint",
     "export-data": "node scripts/export-data.mjs",
     "test": "node --test scripts/siteal/test/ scripts/documented/test/ scripts/test/"
   },
