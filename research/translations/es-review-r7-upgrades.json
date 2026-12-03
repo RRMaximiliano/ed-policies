@@ -1,0 +1,180 @@
+{
+  "base": "1fc31805",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T16:30:00Z",
+  "scope": "The 21 entries round 7 upgraded to documented (research/documented/upgrades-r7-1.json to upgrades-r7-4.json), every Spanish field read side by side with the English for hedges, effect sizes, units (percent, percentage points, standard deviations), populations, tense and official names. Four of them also carry the Spanish updates for the English corrections in research/documented/fixes-8.json.",
+  "results": [
+    {
+      "id": "brazil-programa-saude-na-escola-2007",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-projeto-de-educacao-basica-para-o-nordeste-rural-1980",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "fue un programa integral para mejorar",
+          "after": "fue un programa integrado para mejorar",
+          "why": "The English says \"integrated\" (a coordinated package of inputs), not \"integral\"; the style rules keep \"integral\" for where the English says it."
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-de-educacion-y-capacitacion-permanente-2002",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-programa-de-mejoramiento-de-la-calidad-y-equidad-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-sistema-de-medicion-de-la-calidad-de-la-1988",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "A partir de 1995, el Simce publicó los resultados de las escuelas en los medios de comunicación para orientar la elección de escuela de las familias.",
+          "after": "El Simce hizo públicos por primera vez los resultados de las escuelas a fines de abril de 1996, con los resultados de la prueba de 1995, cuando las familias ya habían elegido escuela para ese año. Desde entonces los publicó en los medios de comunicación para orientar la elección de escuela de las familias.",
+          "why": "English correction in fixes-8: the first results (1995 test) were made public at the end of April 1996, after families had chosen schools."
+        },
+        {
+          "field": "impactSummary",
+          "before": "en 1996, antes de que los resultados de las escuelas fueran ampliamente conocidos, y en 2003, tras siete años de publicación.",
+          "after": "en 1996, cuando las familias eligieron escuela antes de que los primeros resultados de las escuelas (de la prueba de 1995) se hicieran públicos a fines de abril, y en 2003, cuando ya se habían publicado los resultados de siete pruebas.",
+          "why": "English correction in fixes-8: 1996 choices preceded the April 1996 publication; by 2003 the results of seven tests had been published."
+        },
+        {
+          "field": "keyFindings[0]",
+          "before": "en 1996, antes de que los resultados fueran públicos.",
+          "after": "en 1996, cuando eligieron escuela antes de que los primeros resultados se hicieran públicos en abril de ese año.",
+          "why": "English correction in fixes-8: in 1996 parents chose schools before the first results were made public that April."
+        }
+      ]
+    },
+    {
+      "id": "colombia-prestamo-birf-552-co-1968",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-programa-de-ampliacion-de-cobertura-de-la-1991",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-proyecto-de-educacion-rural-2000",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-mejoramiento-de-la-calidad-de-la-educacion-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-proyecto-de-mejoramiento-de-la-calidad-de-la-2011",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyOutcomes[3].metric",
+          "before": "Tasa de transición entre el tercer ciclo de educación básica y la educación media",
+          "after": "Tasa de transición entre ciclos, tercer ciclo de educación básica y educación media",
+          "why": "The English measures transition between cycles in lower and upper secondary (objectives[0] uses it to measure access to both levels); the Spanish narrowed it to the single transition from tercer ciclo into media."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-programa-academico-de-desarrollo-profesional-2009",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-decret-du-30-mars-1982-1982",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "La brecha podría explicarse porque se derivaba",
+          "after": "Según los evaluadores, la brecha podría explicarse porque se derivaba",
+          "why": "The English attributes this explanation to the evaluators (\"They also report ... that weaker pupils being channelled ... could explain the gap\"); the split Spanish sentence had dropped the attribution."
+        }
+      ]
+    },
+    {
+      "id": "honduras-programa-de-educacion-para-todos-1995",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "por lo que solo se atribuyen al programa los aumentos en los centros piloto.",
+          "after": "por lo que el estudio de caso considera atribuibles al programa solo los aumentos en los centros piloto, aunque estos aumentos entre la prueba inicial y la final carecen de un grupo de comparación.",
+          "why": "English correction in fixes-8: the attribution is the case study's, and the before-and-after gains have no comparison group."
+        },
+        {
+          "field": "summaryShort",
+          "before": "Ofrece a jóvenes y adultos opciones de educación básica y media mediante",
+          "after": "Ofrece a jóvenes y adultos opciones alternativas de educación primaria y del tercer ciclo de educación básica mediante",
+          "why": "The program covers grades one to nine (the English \"secondary\" here is grades seven to nine). \"Educación media\" in Honduras is upper secondary, which the entry's own mechanisms field uses for what passing grade nine gives access to; the Spanish now names the tercer ciclo, as objectives[0] does, and keeps \"alternative\"."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-grade-six-achievement-test-1999",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-national-youth-service-1973",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "impactSummary",
+          "before": "emparejó a 598 jóvenes, entre participantes y jóvenes de comparación, según características observadas.",
+          "after": "emparejó a participantes y jóvenes de comparación según características observadas (598 jóvenes en total, sumando ambos grupos).",
+          "why": "English correction in fixes-8: 598 is the total across the program and comparison groups."
+        },
+        {
+          "field": "keyFindings[1]",
+          "before": "Al comparar a 598 jóvenes, entre participantes del Corps no residencial del National Youth Service y jóvenes emparejados por puntaje de propensión (edad promedio de 19.0 años, 66.1 por ciento mujeres),",
+          "after": "Al comparar a participantes del Corps no residencial del National Youth Service con jóvenes emparejados por puntaje de propensión (598 jóvenes en total, sumando ambos grupos; edad promedio de 19.0 años, 66.1 por ciento mujeres),",
+          "why": "English correction in fixes-8: 598 is the total across the program and comparison groups."
+        }
+      ]
+    },
+    {
+      "id": "mexico-decreto-estableciendo-una-secretaria-de-estado-1921",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-programa-para-abatir-el-rezago-educativo-1991",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryLong",
+          "before": "operó desde 1992 hasta 1996 y 1997 en escuelas primarias",
+          "after": "operó de 1992 a 1997 en escuelas primarias",
+          "why": "English correction in fixes-8: the period the sources give is 1992 to 1997."
+        }
+      ]
+    },
+    {
+      "id": "mexico-programa-para-abatir-el-rezago-en-educacion-1998",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-proyecto-de-capacitacion-de-mano-de-obra-1987",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-youth-training-and-employment-1988",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "keyFindings[0]",
+          "before": "y sin aumentos en los percentiles superiores. Alrededor de 12.4 por ciento más egresados trabajaban que en ausencia del programa.",
+          "after": "y sin aumentos en los percentiles superiores, y alrededor de 12.4 por ciento más egresados trabajaban que en ausencia del programa.",
+          "why": "The English reports the employment estimate as the audit's (\"the audit says ... and that about 12.4 percent more graduates were working\"); the separate Spanish sentence stated it without attribution."
+        }
+      ]
+    },
+    {
+      "id": "uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-1994",
+      "verdict": "OK"
+    }
+  ]
+}
