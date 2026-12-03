@@ -515,6 +515,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://documents1.worldbank.org/curated/en/099122324125027054/pdf/P17629712cdbc6451148514b8318bee1d56c201a4c35.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P176297": true,
+      "Capacity development for the generation of knowledge in Strategic Areas": true,
+      "Strengthening Industry-academia linkages": true
+    }
+  },
   "https://documents1.worldbank.org/curated/en/099345003162222963/pdf/Disclosable0Re0em0in0Peru000P156250.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -682,6 +692,16 @@
       "DECRETO SUPREMO N° 020-2026-MINEDU": true
     }
   },
+  "https://proyectofortalecimientodelsinacti.prociencia.gob.pe/wp-content/uploads/2026/08/informe-semestral-i-2026_f.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Contrato de Préstamo BM N.° 9334-PE: Informe de Resultados al Primer Semestre de 2026": true,
+      "POA 2026": true,
+      "054-2022-EF": true
+    }
+  },
   "https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/5175/Evaluaci%C3%B3n%20de%20Dise%C3%B1o%20y%20Ejecuci%C3%B3n%20Presupuestal%20EDEP%2C%20Programa%20Una%20Laptop%20por%20Ni%C3%B1o.pdf?isAllowed=y&sequence=1": {
     "status": 403,
     "contentType": "text/html",
@@ -757,6 +777,18 @@
       "2020-03-24": true,
       "\"projectstatusdisplay\":\"Closed\"": true,
       "\"closingdate\":\"6/30/2021": true
+    }
+  },
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P176297&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "P176297": true,
+      "STRENGTHENING PERU'S NATIONAL SCIENCE, TECHNOLOGY AND INNOVATION SYSTEM": true,
+      "2022-02-17": true,
+      "Active": true,
+      "Tertiary Education": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P176387&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {

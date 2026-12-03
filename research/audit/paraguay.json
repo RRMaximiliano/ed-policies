@@ -33,6 +33,19 @@
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
     }
   ],
+  "secondRead": {
+    "checkedAt": "2026-12-03",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/paraguay-round8.json",
+    "presentSpotChecked": [
+      "paraguay-decreto-24-063-1956",
+      "paraguay-primer-proyecto-de-formacion-profesional-1976",
+      "paraguay-proyecto-de-mejoramiento-de-la-educacion-1995",
+      "paraguay-escuela-viva",
+      "paraguay-ley-de-educacion-superior-2013"
+    ],
+    "result": "No wrong present item found; Escuela Viva II maps to the documented Escuela Viva entry, which covers both phases."
+  },
   "items": [
     {
       "name": "Real Colegio Seminario de San Carlos",
@@ -450,7 +463,8 @@
       "year": 2015,
       "kind": "program",
       "verdict": "added",
-      "id": "paraguay-resolucion-cafeei-n-29-2015-2015"
+      "id": "paraguay-dotacion-de-textos-a-estudiantes-y-guias-2015",
+      "note": "Round 8 second read: renamed from paraguay-resolucion-cafeei-n-29-2015-2015 (nameLocal is the program title). Kept in scope as a funded program, like the FEEI programs already listed."
     },
     {
       "name": "Expansión de la atención educativa oportuna para el desarrollo integral de niños y niñas desde la gestación hasta los 5 años a nivel nacional",
@@ -477,8 +491,9 @@
       "name": "Diseño de la estrategia de transformación educativa del Paraguay 2030",
       "year": 2017,
       "kind": "program",
-      "verdict": "added",
-      "id": "paraguay-diseno-de-la-estrategia-de-transformacion-2017"
+      "verdict": "out-of-scope",
+      "reason": "Round 8 second read: a funded project to commission studies and consultations and draft a plan is a planning process, not a policy. The plan it produced, the Plan Nacional de Desarrollo Educativo 2040, is a separate item (held).",
+      "url": "https://feei.gov.py/programas-y-proyectos/diseno-de-la-estrategia-de-transformacion-educativa-del-paraguay-2030/"
     },
     {
       "name": "Ley que establece la Carta Orgánica del Ministerio de Educación y Ciencias",
@@ -491,8 +506,9 @@
       "name": "Ley N.º 6223",
       "year": 2018,
       "kind": "law",
-      "verdict": "added",
-      "id": "paraguay-ley-n-6223-2018"
+      "verdict": "present",
+      "id": "paraguay-ley-n-1692-2001",
+      "note": "Round 8 second read: Ley 6223 (promulgated 21 November 2018) amends Ley 1692/2001; the separate row was removed as a duplicate and the Ley 1692 entry covers the amendment."
     },
     {
       "name": "Plan de Acción Educativa 2018-2023",
@@ -506,7 +522,8 @@
       "year": 2020,
       "kind": "program",
       "verdict": "added",
-      "id": "paraguay-resolucion-cafeei-n-02-2020-2020"
+      "id": "paraguay-construccion-de-una-red-de-telecomunicaciones-2020",
+      "note": "Round 8 second read: renamed from paraguay-resolucion-cafeei-n-02-2020-2020 (nameLocal is the program title). Kept in scope as a funded program executed by MITIC."
     },
     {
       "name": "Ley que establece la gratuidad de los cursos de admisión y de grado en todas las universidades públicas del país",

@@ -2871,13 +2871,17 @@
   {
     "id": "bolivia-indigenous-education",
     "entryType": "documented",
-    "name": "Indigenous Education Reform",
-    "nameLocal": "Educación intercultural bilingüe e intracultural, intercultural y plurilingüe",
+    "name": "Intercultural Bilingual Education Reform of 1994",
+    "nameLocal": "Ley 1565 de Reforma Educativa",
+    "instrument": {
+      "type": "law",
+      "reference": "Ley 1565 de Reforma Educativa, 7 de julio de 1994; abrogada por la Ley 070 de 20 de diciembre de 2010"
+    },
     "country": "bolivia",
     "yearStart": 1994,
-    "yearEnd": null,
-    "isActive": true,
-    "implementationStatus": "national",
+    "yearEnd": 2010,
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "indigenous-ed",
       "governance"
@@ -2887,15 +2891,15 @@
       "secondary",
       "indigenous"
     ],
-    "summaryShort": "Bolivia's indigenous-centered education reform emphasizing community participation, bilingual instruction, and decolonization of education.",
-    "summaryLong": "Bolivia has undertaken significant education reforms centered on indigenous rights and intercultural education. The 1994 Education Reform (Law 1565) made intercultural bilingual education national policy; from 1998 to 2003 a project trained teachers in it at teacher training institutes, and from 1997 Educational Councils of Indigenous Peoples (CEPOs) took part in shaping education policy. In December 2010 the Avelino Siñani - Elizardo Pérez Law (Law 070) replaced the 1994 framework with intra-cultural, intercultural, and plurilingual education, with strong community and indigenous participation in educational governance. The reform is unique in Latin America for its emphasis on decolonization and indigenous epistemologies.",
+    "summaryShort": "Bolivia's 1994 Education Reform Law made intercultural bilingual education national policy and gave councils of Indigenous peoples a role in education policy, until Law 070 abrogated it in 2010.",
+    "summaryLong": "The Education Reform Law (Law 1565) of 7 July 1994 defined Bolivian education as intercultural and bilingual and made intercultural bilingual education national policy. Among its popular participation bodies it created the Educational Councils of Indigenous Peoples (CEPOs), national councils for the Aymara, Quechua, Guaraní and Amazonian peoples that took part in formulating education policy and overseeing its execution, particularly on interculturality and bilingualism. The CEPOs were active from 1997, and from 1998 to 2003 a project trained teachers in intercultural bilingual education at teacher training institutes. In December 2010 the Avelino Siñani - Elizardo Pérez Law (Law 070) abrogated Law 1565 and replaced its framework with intra-cultural, intercultural and plurilingual education; that law has its own entry.",
     "objectives": [
-      "Recognize and value indigenous knowledge systems",
-      "Provide education in indigenous languages",
-      "Enable community participation in education",
-      "Decolonize education content and practices"
+      "Make the national education system intercultural and bilingual",
+      "Provide education in indigenous languages alongside Spanish",
+      "Give Indigenous peoples a role in education policy through their education councils",
+      "Train teachers for intercultural bilingual education"
     ],
-    "mechanisms": "Mandatory instruction in indigenous languages. Community education councils (CEPOs) for indigenous participation. Curriculum incorporating indigenous knowledge. Training of indigenous and intercultural teachers. Decolonization as cross-cutting theme.",
+    "mechanisms": "Bilingual instruction in indigenous languages and Spanish within an intercultural curriculum. Educational Councils of Indigenous Peoples (CEPOs), organized nationally by people, took part in formulating education policy and overseeing its execution, alongside school, cluster and district boards and municipal councils. Teacher training institutes prepared intercultural bilingual teachers.",
     "coverage": "All public schools, with special emphasis on indigenous communities",
     "evidenceQuality": "low",
     "impactSummary": "Qualitative and historical accounts of the 1994 reform describe indigenous participation through the CEPOs and the introduction of intercultural bilingual teaching, with implementation that varied by region. No evaluation study in this record measures effects on learning, enrollment or participation.",
@@ -2933,8 +2937,8 @@
       }
     ],
     "lastChecked": {
-      "date": "2026-12-02",
-      "log": "research/documented/fixes-6.json"
+      "date": "2026-12-03",
+      "log": "research/documented/fixes-10.json"
     }
   },
   {
@@ -5915,7 +5919,11 @@
     "nameLocal": "Programa Nacional de Autogestión para el Desarrollo Educativo",
     "acronym": "PRONADE",
     "country": "guatemala",
-    "yearStart": 1992,
+    "instrument": {
+      "type": "program",
+      "reference": "Acuerdo Gubernativo 768-93 (17 December 1993), replaced by Acuerdo Gubernativo 457-96 (22 October 1996)"
+    },
+    "yearStart": 1993,
     "yearEnd": 2008,
     "isActive": false,
     "implementationStatus": "ended",
@@ -5929,8 +5937,8 @@
       "indigenous",
       "low-income"
     ],
-    "summaryShort": "Guatemala's community-managed schools program, formalized in 1996 after the Peace Accords, funded parent committees (COEDUCAs) to run schools in remote, mostly indigenous communities. It grew to more than 4,600 schools and over 445,000 children before being dismantled from 2008.",
-    "summaryLong": "PRONADE began in 1992 as a pilot in 19 rural communities and was formally established by Governmental Agreement 457-96 in 1996, the year Guatemala signed its Peace Accords, which committed the state to expanding rural education. Communities at least three kilometers from the nearest government school, with at least 25 primary-age children and no teachers already on the public payroll, formed Education Committees (Comités Educativos, COEDUCAs) that received funds directly from the Ministry of Education to hire, pay, and dismiss teachers, set the school calendar, and buy materials and school snacks. Contracted NGOs (ISEs) supported and monitored the committees instead of the regular ministry bureaucracy.\n\nThe program expanded from 19 pilot communities in Chimaltenango to more than 4,631 schools serving over 445,000 pre-primary and primary children, concentrated in rural indigenous areas. Primary enrollment in Guatemala rose about 26 percent between 1996 and 2000, and enrollment in PRONADE schools accounted for roughly half of that increase, an accounting comparison rather than an estimate of how many children would not otherwise have enrolled. The model was praised for expanding access cheaply but criticized by teacher unions over precarious contracts and by researchers over quality. Following a campaign promise by President Álvaro Colom, the government decided in 2008 to absorb PRONADE schools into the regular system, and its teachers were transferred during 2008 and 2009.",
+    "summaryShort": "Guatemala's community-managed schools program, created by government agreement in 1993 and reissued in October 1996, funded parent committees (COEDUCAs) to run schools in remote, mostly indigenous communities. It grew to more than 4,600 schools and over 445,000 children before being dismantled from 2008.",
+    "summaryLong": "PRONADE began in 1992 as a pilot in 19 rural communities. Governmental Agreement 768-93 of 17 December 1993 created the program, and Governmental Agreement 457-96 of 22 October 1996 replaced that agreement to update and simplify it, two months before Guatemala signed the final agreement of its Peace Accords, which committed the state to expanding rural education. Communities at least three kilometers from the nearest government school, with at least 25 primary-age children and no teachers already on the public payroll, formed Education Committees (Comités Educativos, COEDUCAs) that received funds directly from the Ministry of Education to hire, pay, and dismiss teachers, set the school calendar, and buy materials and school snacks. Contracted NGOs (ISEs) supported and monitored the committees instead of the regular ministry bureaucracy.\n\nThe program expanded from 19 pilot communities in Chimaltenango to more than 4,631 schools serving over 445,000 pre-primary and primary children, concentrated in rural indigenous areas. Primary enrollment in Guatemala rose about 26 percent between 1996 and 2000, and enrollment in PRONADE schools accounted for roughly half of that increase, an accounting comparison rather than an estimate of how many children would not otherwise have enrolled. The model was praised for expanding access cheaply but criticized by teacher unions over precarious contracts and by researchers over quality. Following a campaign promise by President Álvaro Colom, the government decided in 2008 to absorb PRONADE schools into the regular system, and its teachers were transferred during 2008 and 2009.",
     "objectives": [
       "Expand education coverage in remote rural and indigenous communities not reached by the traditional system",
       "Transfer school management and teacher hiring to organized parent committees",
@@ -5979,8 +5987,8 @@
       }
     ],
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/documented/fixes-3.json"
+      "date": "2026-12-03",
+      "log": "research/documented/fixes-10.json"
     }
   },
   {
