@@ -1,0 +1,147 @@
+{
+  "base": "b9ca00aa",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T23:15:00Z",
+  "results": [
+    {
+      "id": "brazil-programa-ciencia-sem-fronteiras-2011",
+      "entry": {
+        "id": "brazil-programa-ciencia-sem-fronteiras-2011",
+        "entryType": "documented",
+        "name": "Science without Borders",
+        "nameLocal": "Programa Ciência sem Fronteiras",
+        "country": "brazil",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto 7.642/2011"
+        },
+        "yearStart": 2011,
+        "yearEnd": 2016,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "higher-ed-access"
+        ],
+        "affectedPopulations": [
+          "tertiary"
+        ],
+        "summaryShort": "Funded scholarships for study and research abroad and supported visiting researchers in Brazil.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/941/programa-ciencia-sin-fronteras-decreto-76422011",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7642.htm",
+            "label": "Presidência da República (Planalto)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/auditorias/RelatriodeGesto2017.pdf",
+            "label": "CNPq",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-49-impact-studying-abroad-evidence-government-sponsored-scholarship-programme-Brazil.pdf",
+            "label": "UNU-WIDER",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            941
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/upgrades-r9-1.json"
+        },
+        "summaryLong": "Science without Borders (Ciência sem Fronteiras) was created by Decree 7.642 of December 2011 to train highly qualified Brazilians at leading universities, technical institutions and research centers abroad and to bring young talent and foreign researchers to Brazil, in areas the government set as priorities. The two federal agencies that fund research and graduate study, CAPES in the Education Ministry and CNPq in the Science and Technology Ministry, ran it, and the government's stated goal was about 100,000 scholarships for undergraduate and graduate students. Undergraduates in science, technology, engineering, mathematics and health fields received 79 percent of the scholarships (73,353). Each paid for an academic year at a foreign university, with a monthly stipend, airfare, housing, health insurance and allowances for settling in and for materials. Other modalities funded graduate study abroad and visiting researchers in Brazil.\n\nBetween 2011 and 2014 the program issued 102 calls for undergraduates, each for a single destination country, in more than 20 countries. Its cost has been estimated at more than 15 billion reais. The undergraduate modality was formally ended in 2017, after most recipients had returned.",
+        "objectives": [
+          "Train Brazilian students through scholarships for educational and professional experience abroad in priority and strategic areas",
+          "Expand the international mobility of students, teachers, researchers and technical staff for research, study and training at leading institutions abroad",
+          "Promote cooperation between Brazilian and foreign research groups and bring leading researchers to Brazil as visiting or permanent researchers",
+          "Contribute to the internationalization of Brazilian universities and research centers"
+        ],
+        "mechanisms": "Undergraduates applied to a call for one destination country. Their home university checked eligibility first: Brazilian nationality, enrollment in a priority field at an accredited institution, a score of at least 600 on the national secondary school exam (ENEM), good grades, 20 to 90 percent of course credits completed and a minimum score on a language test such as TOEFL or IELTS. CAPES and CNPq then ranked the approved candidates nationally by ENEM score, and partner agencies abroad placed them in host universities. Recipients signed a commitment to return to Brazil within 30 days of the end of the scholarship and stay at least as long as it lasted, or repay its cost; they were not required to pass a minimum number of courses abroad. A separate program, Languages without Borders, was created later because few applicants had the required language skills.",
+        "impactSummary": "Three studies estimate effects on undergraduate recipients, and none finds that the program raised graduate study or employment in Brazil. Using differences in approval rates across calls for the same country and year, Conceição, Oliveira and Souza (2023) followed applicants from a group of Brazilian universities for up to six years: approved applicants were 12.5 percentage points less likely to enroll in a Brazilian graduate program in the first three years after the call and 7.1 points less likely in years four to six, and 3.8 points less likely to hold a formal job in the first three years; the formal employment estimate for years four to six, 4.2 points lower, was not statistically significant. Two matching studies of the national higher education exam (ENADE) find modest score gains: STEM students tested in 2014 who had held the scholarship scored about 2.5 points higher on the subject component than students who had studied abroad without it, with no significant difference in the other fields examined (Conceição 2017), and 2019 test takers scored 4 to 5 points higher on the general component but not on the subject component (Teixeira and Soares Júnior 2022). The matching studies rely on observed characteristics only, and the 2017 study also found that recipients more often suspended their studies and took longer to graduate.",
+        "keyOutcomes": [
+          {
+            "metric": "Enrollment in a Brazilian graduate program in the first three years after the call, approved against rejected applicants",
+            "effect": "12.5 percentage points lower",
+            "source": "Conceição, Oliveira and Souza 2023"
+          },
+          {
+            "metric": "Enrollment in a Brazilian graduate program four to six years after the call",
+            "effect": "7.1 percentage points lower",
+            "source": "Conceição, Oliveira and Souza 2023"
+          },
+          {
+            "metric": "Formal employment in the first three years after the call",
+            "effect": "3.8 percentage points lower; 4.2 points lower in years four to six, not statistically significant",
+            "source": "Conceição, Oliveira and Souza 2023"
+          },
+          {
+            "metric": "ENADE 2014 subject component score, STEM recipients against matched students who studied abroad without the scholarship",
+            "effect": "2.5 to 2.7 points higher",
+            "source": "Conceição 2017"
+          },
+          {
+            "metric": "ENADE 2019 general component score, recipients against matched nonparticipants",
+            "effect": "4 to 5 points higher (13 to 14 percent); no significant difference on the subject component",
+            "source": "Teixeira and Soares Júnior 2022"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Otavio Conceição, Rodrigo Oliveira and André Portela Souza",
+            "year": 2023,
+            "title": "The impacts of studying abroad: Evidence from a government-sponsored scholarship programme in Brazil",
+            "methodology": "instrumental-variables",
+            "journal": "UNU-WIDER Working Paper 2023/49",
+            "doi": "10.35188/UNU-WIDER/2023/357-4",
+            "url": "https://www.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2023-49-impact-studying-abroad-evidence-government-sponsored-scholarship-programme-Brazil.pdf",
+            "keyFinding": "Among applicants for undergraduate scholarships from 13 Brazilian universities (14,271 observations), with scholarship approval instrumented by the approval rate of applicants from other universities in the same call, compared across calls for the same destination country and year, approval lowered enrollment in a Brazilian graduate program by 12.5 percentage points in the first three years after the call and by 7.1 points in years four to six, and lowered formal employment by 3.8 points in the first three years; the formal employment estimate for years four to six (4.2 points lower) was not statistically significant."
+          },
+          {
+            "authors": "Otavio Canozzi Conceição",
+            "year": 2017,
+            "title": "Uma avaliação do Programa Ciência sem Fronteiras: efeitos sobre desempenho, trancamento e conclusão",
+            "methodology": "propensity-score",
+            "journal": "Cadernos de Finanças Públicas 17(2)",
+            "doi": "10.55532/1806-8944.2017.17",
+            "url": "https://publicacoes.tesouro.gov.br/index.php/cadernos/article/view/17",
+            "keyFinding": "Among STEM students who took ENADE in 2014, former recipients scored 2.5 (kernel) to 2.7 (nearest neighbor) points higher on the subject component than matched students who studied abroad without the scholarship (11,182 observations); there was no significant difference in the other fields examined, and recipients suspended their studies more often and took longer to graduate."
+          },
+          {
+            "authors": "Guilherme Gomes Teixeira and Walcir Soares Júnior",
+            "year": 2022,
+            "title": "Impacto do Programa Ciência sem Fronteiras: evidências a partir do ENADE 2019",
+            "methodology": "propensity-score",
+            "journal": "ANPEC Sul 2022, Área 8: Econometria",
+            "url": "https://www.anpec.org.br/sul/2022/submissao/files_I/i8-6172c1c32ae85becc11326203533fde8.pdf",
+            "keyFinding": "Among 2019 ENADE takers in engineering, health, natural and earth sciences (394,110 students, 3,541 of them recipients), recipients scored 4 to 5 points (13 to 14 percent) higher on the general component than matched nonparticipants, with no significant difference on the subject component."
+          }
+        ]
+      },
+      "applied": [
+        "evaluations[0].keyFinding: \"had no effect later\" replaced. Conceição, Oliveira and Souza 2023 (UNU-WIDER WP 2023/49), Table 6, panel A (contracts started after the call), column 8 (pooled years four to six): -0.042, standard error 0.028, 14,271 observations, 97 call clusters, no significance star; the introduction says \"we do not find a statistically significant effect between four to six years after the call\". The finding now gives the sign, size and that it is not significant. Panel B (all contracts) is close: -0.045 [0.029].",
+        "evaluations[0].keyFinding: \"instrumented by differences in approval rates\" read as modifying the applicants. Section 4 of the paper: the endogenous variable is approval in a call, and the instrument is that call's approval rate computed without the 13 sample universities (the discounted rate), with destination country and call year fixed effects. The clause now says scholarship approval is instrumented by the approval rate of applicants from other universities in the same call, compared across calls for the same destination country and year. \"A group of Brazilian universities\" became \"13 Brazilian universities\" (sections 3 and 4), and the observation count moved next to the sample it describes.",
+        "impactSummary: \"with no difference later\" replaced with the years four to six estimate (4.2 points lower, not statistically significant), from the same Table 6 cell. The rest of the paragraph is unchanged.",
+        "keyOutcomes[2].effect: \"no significant difference in years four to six\" now gives the estimate: \"4.2 points lower in years four to six, not statistically significant\". The graduate enrollment estimates (12.5 and 7.1 points, Table 5 columns 7 and 8: -0.125 at p<0.01 and -0.071 at p<0.05) and the 3.8-point formal employment estimate (Table 6 panel A column 7: -0.038 at p<0.05) were checked and stay."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations[0].keyFinding",
+          "why": "The years seven to eight estimates (Tables 5 and 6, column 9, a reduced sample of 10,881 observations and 71 clusters) are not added: graduate enrollment -0.002, not significant; formal employment -0.049 at p<0.1 in panel A and -0.046, not significant, in panel B. The entry reports the two periods the whole sample covers, as the paper's introduction does."
+        },
+        {
+          "field": "impactSummary",
+          "why": "The paper's conclusion says \"no effect on the probability of having a formal job\"; the entry follows its tables and introduction, which report a significant 3.8-point drop in years one to three and a non-significant estimate in years four to six, so it does not repeat that phrase."
+        }
+      ]
+    }
+  ]
+}
