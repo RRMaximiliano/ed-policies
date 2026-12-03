@@ -37,6 +37,31 @@
       "Closed (All the loans are closed)": true
     }
   },
+  "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1350": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "No. 12 of 1891 Elementary Education Ordinance": true
+    }
+  },
+  "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1770": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "No. 6 of 1870 Education Ordinance": true
+    }
+  },
+  "https://laws.gov.tt/ttdll-web/revision/download/68807?type=amendment": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Education Ordinance, 1921": true,
+      "to provide for compulsory education": true
+    }
+  },
   "https://laws.gov.tt/ttdll-web2/revision/download/106109?type=act": {
     "status": 200,
     "contentType": "application/octet-stream;charset=utf-8",
@@ -84,13 +109,29 @@
       "School Teachers' Pensions Act, 1963": true
     }
   },
+  "https://laws.gov.tt/ttdll-web2/revision/download/44096?type=act": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1918": true,
+      "Department of Education": true,
+      "Director of Education": true,
+      "Extent of": true,
+      "The Secondary Education Ordinance, 1909": true,
+      "The Secondary Education Ordinance, 1909 The whole.": true
+    }
+  },
   "https://laws.gov.tt/ttdll-web2/revision/download/44100?type=act": {
     "status": 200,
     "contentType": "application/octet-stream;charset=utf-8",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-03",
     "checks": {
+      "(a) the Education Ordinance;": true,
+      "(b) the Compulsory Education Ordinance;": true,
+      "Assented to 22nd January, 1966": true,
       "Education Act, 1966": true,
-      "Assented to 22nd January, 1966": true
+      "Ordinances are hereby repealed": true
     }
   },
   "https://laws.gov.tt/ttdll-web2/revision/download/47052?type=act": {
@@ -103,6 +144,46 @@
       "Caribbean Examinations": true
     }
   },
+  "https://laws.gov.tt/ttdll-web2/revision/download/8668?type=act": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
+  "https://laws.gov.tt/ttdll-web2/revision/download/8712?type=amendment": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "AN ORDINANCE relating to Education": true,
+      "No. 28-1933": true
+    }
+  },
+  "https://laws.gov.tt/ttdll-web2/revision/download/8766?type=amendment": {
+    "status": 200,
+    "contentType": "application/octet-stream;charset=utf-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "5th May, 1951": true,
+      "AN ORDINANCE relating to Education": true,
+      "The Education Ordinance is hereby repealed.": true
+    }
+  },
+  "https://laws.gov.tt/ttdll-web2/revision/list?currentid=986&offset=0&q=educ": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "No 12 of 1891-Repealed by No.13 of 1918": true,
+      "No 13 of 1918-Repealed by No.28 of 1933": true
+    }
+  },
   "https://mtest.gov.tt/news/cabinet-approves-national-policy-on-apprenticeship-to-strengthen-skills-development-and-workforce-readiness/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -113,12 +194,40 @@
       "The Policy establishes national standards for structured apprenticeships": true
     }
   },
+  "https://papers.ttparliament.org/wp-content/uploads/2025/05/The-Annual-Report-of-the-Teaching-Service-Commission-for-the-year-2023.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "Article 4, Concordat": false,
+      "Boards return recommended applicants": false,
+      "in alignment with the Concordat to ensure denominational schools can operate": true,
+      "input from Boards in keeping with the Concordat": true
+    }
+  },
   "https://privateschoolregistration.moe.gov.tt/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-01",
     "checks": {
       "All private schools operating in Trinidad and Tobago must be registered": true
+    }
+  },
+  "https://sta.uwi.edu/ffa/100-years-agriculture/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The West Indies Agricultural College was founded on August 30th 1921": true
+    }
+  },
+  "https://sta.uwi.edu/news/releases/release.asp?id=22902": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "1960": true,
+      "the transfer of the Imperial College of Tropical Agriculture": true
     }
   },
   "https://storage.moe.gov.tt/corporate/2022/09/Expansion-of-GATE-Programme_.pdf": {
@@ -216,12 +325,35 @@
       "as part of the broader Digital Transformation Programme": true
     }
   },
+  "https://www.moe.gov.tt/admission-of-infant-year-1-2024/": {
+    "status": 502,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "application procedure for the admission of Infant Year 1 students for 2024": false,
+      "the Concordat of 1960": false
+    }
+  },
+  "https://www.moe.gov.tt/policy-documents/": {
+    "status": 502,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-03",
+    "checks": {}
+  },
   "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s3-J-20180427-PAEC-R12-NTA.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-01",
     "checks": {
       "Cabinet Minute No. 1143 of May 5, 1994, the National Training Agency (NTA) was established": true
+    }
+  },
+  "https://www.ttparliament.org/wp-content/uploads/2021/11/p11-s5-J-20200325-HRED-R15.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-03",
+    "checks": {
+      "The Concordat of 1960": true
     }
   },
   "https://www.ttparliament.org/wp-content/uploads/2021/12/P10-S2-J-20120605-JSC1-R4.pdf": {
