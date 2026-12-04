@@ -139472,17 +139472,13 @@
         "accessed": "2026-12-04"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-04",
-      "log": "research/siteal/summary-pass/ecuador-round16.json"
-    },
-    "summaryLong": "The Education and Culture Law (Ley de Educación y Cultura), issued by Ecuador's military government as Decreto 1903 in Registro Oficial 461 of November 1977, extended free and compulsory schooling from the six years of primary school through the three-year first cycle (ciclo básico) of secondary school, forming a basic education of nine years. Falco (2015) dates its entry into force to 12 January 1978. It followed a decade in which oil revenue let the state open more schools and colleges, hire more teachers and raise the education budget.\n\nThe law governed the education system until Ley 127 of April 1983, the Education Law, replaced it. The 1983 law kept official education free at every level and compulsory through the primary level and the basic cycle of secondary school, so the nine compulsory years set in 1977 stayed in force.",
+    "summaryLong": "The Education and Culture Law (Ley de Educación y Cultura), issued by Ecuador's military government as Decreto 1903 in Registro Oficial 461 of November 1977, extended free and compulsory schooling from the six years of primary school through the three-year first cycle (ciclo básico) of secondary school, forming a basic education of nine years. Falco (2015) dates its entry into force to 12 January 1978. It followed the oil boom that began in 1972, which let the state open more schools and colleges, hire more teachers and raise the education budget.\n\nThe law governed the education system until Ley 127 of April 1983, the Education Law, replaced it. The 1983 law kept official education free at every level and compulsory through the primary level and the basic cycle of secondary school, so the nine compulsory years set in 1977 stayed in force.",
     "objectives": [
       "Make schooling compulsory for nine years, through the first cycle of secondary education",
       "Extend free public education through that cycle, joining primary school and lower secondary into one basic education"
     ],
     "mechanisms": "The law made the six years of primary school and the three-year basic cycle of secondary school compulsory and free in public schools, so that children were required to stay in school through lower secondary instead of leaving after grade 6. De Paoli (2011) describes it as setting the minimum school-leaving age at 15, which meant that the requirement reached children who were young enough in 1977 and 1978 to still be in school. The Ministry of Education ran the public schools that offered the added grades. The available sources do not describe how attendance was enforced.",
-    "impactSummary": "Two working papers compare Ecuadorian birth cohorts just young enough to fall under the nine-year requirement with slightly older cohorts. With the 1990 census, De Paoli (2011) finds that women in the covered cohorts completed about 0.3 more years of schooling, and no effect at placebo cutoffs one and two years earlier. With a 2006 household survey and a cutoff one cohort later, Falco (2015) finds the law raised completion of lower secondary school by about 4.5 percentage points, while its effect on years of schooling was small and significant only for women (0.29 years, at the 10% level). Both papers use the law mainly as an instrument for schooling (to study teenage motherhood and emigration), rest on cohort comparisons that can also pick up other changes of the late 1970s, and do not measure learning.",
+    "impactSummary": "Two working papers compare Ecuadorian birth cohorts just young enough to fall under the nine-year requirement with slightly older cohorts. With the 1990 census, De Paoli (2011) finds that women in the covered cohorts completed about 0.3 more years of schooling, and placebo cutoffs one and two years earlier gave estimates statistically indistinguishable from zero. With a 2006 household survey and a cutoff one cohort later, Falco (2015) finds the law raised completion of lower secondary school by about 4.5 percentage points, while its effect on years of schooling was small and significant only for women (0.29 years, at the 10% level). Both papers use the law mainly as an instrument for schooling (to study teenage motherhood and emigration), rest on cohort comparisons that can also pick up other changes of the late 1970s, and do not measure learning.",
     "keyOutcomes": [
       {
         "metric": "Years of schooling, women aged 24 to 31 in 1990",
@@ -139508,7 +139504,7 @@
         "methodology": "regression-discontinuity",
         "journal": "Centro Studi Luca d’Agliano Development Studies Working Paper No. 319",
         "url": "https://www.dagliano.unimi.it/media/WP2011_319.pdf",
-        "keyFinding": "In the 1990 census (29,162 women aged 24 to 31 in the main specification), a cohort discontinuity at the age cutoff of the 1977 law finds that women covered by it completed 0.29 to 0.32 more years of schooling, with no effect at placebo cutoffs one and two years earlier. Using the law as an instrument, each added year of schooling lowered the probability of a first birth before age 19 by about 1 percentage point."
+        "keyFinding": "In the 1990 census (29,162 women aged 24 to 31 in the main specification), a cohort discontinuity at the age cutoff of the 1977 law finds that women covered by it completed 0.29 to 0.32 more years of schooling, and placebo cutoffs one and two years earlier gave estimates statistically indistinguishable from zero. Using the law as an instrument, each added year of schooling lowered the probability of a first birth before age 19 by about 1 percentage point."
       },
       {
         "authors": "Chiara Falco",
@@ -139519,7 +139515,11 @@
         "url": "http://repec.dems.unimib.it/repec/pdf/mibwpaper297.pdf",
         "keyFinding": "In the December 2006 ENEMDU household survey (27,132 people aged 27 to 57), a cohort discontinuity at the 1964 birth cohort finds that the 1977 law raised the probability of completing lower secondary school by 4.5 percentage points; its effect on years of schooling was 0.16 years and not significant overall, and 0.29 years for women (significant at the 10% level). Using the law as an instrument, completing lower secondary raised the probability of emigrating for women (about 22 percentage points) but not significantly for men."
       }
-    ]
+    ],
+    "lastChecked": {
+      "date": "2026-12-04",
+      "log": "research/documented/fixes-35.json"
+    }
   },
   {
     "id": "costa-rica-decreto-ley-369-de-1949-1949",
