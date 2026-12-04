@@ -63,6 +63,11 @@ function label(url) {
   if (h === 'diputados.gov.py') return 'Cámara de Diputados del Paraguay';
   if (h === 'reference-global.com') return 'Middle Atlantic Review of Latin American Studies';
   if (h === 'revistas.uptc.edu.co') return 'Revista Historia de la Educación Latinoamericana';
+  if (h === 'unves.edu.py') return 'Revista Científica de la Universidad Nacional de Villarrica del Espíritu Santo';
+  if (h === 'investigacioninaes.edu.py' || h === 'www.investigacioninaes.edu.py') return 'Instituto Nacional de Educación Superior Dr. Raúl Peña';
+  if (h === 'treaties.un.org') return 'United Nations Treaty Series';
+  if (h === 'files.eric.ed.gov') return 'USAID evaluation (ERIC archive)';
+  if (h === 'www.desarrollo.org.py') return 'Instituto Desarrollo';
   if (h === 'feei.gov.py') return 'Fondo para la Excelencia de la Educación y la Investigación';
   if (h.endsWith('una.py')) return 'Universidad Nacional de Asunción';
   if (h.endsWith('aneaes.gov.py')) return 'ANEAES';
@@ -511,6 +516,93 @@ const G = [
     note: "Round 8 second read: nameLocal is the program title, shortened from the FEEI title (over 150 characters), which continues “en el mejoramiento de las condiciones de aprendizaje y la gestión en instituciones educativas del Paraguay”.",
   },
 
+
+  // Round 12 period landmark audit.
+  {
+    name: "Organic Statute of the Teaching Profession",
+    nameLocal: "Decreto-Ley Nº 6.436",
+    instrument: {"type": "decree", "reference": "Decreto-Ley Nº 6.436"},
+    yearStart: 1941,
+    yearEnd: 2001,
+    active: false,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers", "primary"],
+    summary: "Amended the organic teaching statute, classified primary and normal-school teaching staff and set rules on their employment and retirement.",
+    yearUrl: "https://unves.edu.py/application/files/8916/0614/3745/Revista_Cientifica_de_la_UNVES_N_1.pdf",
+    yearExpect: ["6.436/41", "25 de abril de 1941"],
+    statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/769/establece-el-estatuto-del-educador",
+    statusExpect: ["Deróganse el Decreto Ley N° 6436 de fecha 25 de abril de 1941", "Fecha de Promulgación: 13-09-2001"],
+    note: "The UNVES history quotes the classification in article 2. Article 66 of the 2001 Education Workers Statute expressly repealed the decree-law.",
+  },
+  {
+    name: "Inter-American Cooperative Education Service",
+    nameLocal: "Servicio Cooperativo Interamericano de Educación",
+    instrument: {"type": "program", "reference": "Decreto-Ley Nº 8.635/1945"},
+    yearStart: 1945,
+    yearEnd: 1962,
+    active: false,
+    types: ["tvet", "teacher-reform", "infrastructure"],
+    pops: ["primary", "rural", "teachers"],
+    summary: "Supported vocational schools, rural teacher training, curriculum materials and school construction through cooperation between Paraguay and the United States.",
+    yearUrl: "https://treaties.un.org/doc/publication/unts/volume%20162/v162.pdf",
+    yearExpect: ["8635 de fecha 10 de Mayo de 1945", "programa cooperativo de educaci6n en el Paraguay"],
+    statusUrl: "https://www.desarrollo.org.py/admin/app/webroot/pdf/publications/01-10-2015-10-50-19-1849350728.pdf",
+    statusExpect: ["El SCIDE finalizó en", "1962 y un nuevo proyecto, Desarrollo de la Educación Rural (REDP) tomó su lugar"],
+    note: "The UN treaty series identifies the decree-law approving the basic agreement. USAID’s retrospective evaluation reports the service ended in 1962.",
+    acronym: "SCIDE",
+    urls: ["https://files.eric.ed.gov/fulltext/ED250138.pdf"],
+  },
+  {
+    name: "Experimental Rural Normal School of San Lorenzo",
+    nameLocal: "Escuela Normal Rural Experimental de San Lorenzo",
+    instrument: {"type": "program", "reference": "Convenio del 29 de junio de 1954 entre el MEC y el Gobierno de los Estados Unidos"},
+    yearStart: 1954,
+    yearEnd: 1963,
+    active: false,
+    types: ["teacher-reform", "access"],
+    pops: ["rural", "teachers"],
+    summary: "Established a rural teacher-training school in San Lorenzo through cooperation between Paraguay’s education ministry and the United States.",
+    yearUrl: "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9",
+    yearExpect: ["En 1954 se fundó la Escuela Normal Rural Experimental de San Lorenzo"],
+    statusUrl: "https://www.abc.com.py/edicion-impresa/interior/el-primer-centro-regional-del-pais-cumple-50-anos-de-creacion-899908.html",
+    statusExpect: ["Decreto 28.343 del 22 de abril", "se transformó en el Centro Regional"],
+    note: "The 1954 cooperation agreement preceded the start of classes in 1956. USAID’s evaluation and the school anniversary account date the reorganization into a regional education center to 1963.",
+    urls: ["https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/4372/5782", "https://files.eric.ed.gov/fulltext/ED250138.pdf"],
+  },
+  {
+    name: "Rural Education Development Project",
+    nameLocal: "Proyecto de Desarrollo de la Educación Rural",
+    instrument: {"type": "program", "reference": "Programa de cooperación educativa Paraguay–Estados Unidos (1962)"},
+    yearStart: 1962,
+    yearEnd: 1970,
+    active: false,
+    types: ["teacher-reform", "infrastructure", "curriculum"],
+    pops: ["primary", "rural", "teachers"],
+    summary: "Supported regional education centers, rural classrooms, teacher training and instructional materials under a cooperative agreement with the United States.",
+    yearUrl: "https://www.desarrollo.org.py/admin/app/webroot/pdf/publications/01-10-2015-10-50-19-1849350728.pdf",
+    yearExpect: ["1962 y un nuevo proyecto, Desarrollo de la Educación Rural (REDP) tomó su lugar"],
+    statusUrl: "https://www.desarrollo.org.py/admin/app/webroot/pdf/publications/01-10-2015-10-50-19-1849350728.pdf",
+    statusExpect: ["El REDP fue seguido por el primer proyecto de préstamo externo", "Programa de Desarrollo Educativo (1970)"],
+    note: "The historical study identifies the 1962 successor to SCIDE and distinguishes it from the loan-funded program launched in 1970. USAID’s evaluation describes the earlier grant-funded work.",
+    acronym: "REDP",
+    urls: ["https://files.eric.ed.gov/fulltext/ED250138.pdf"],
+  },
+  {
+    name: "National University of Asunción Expansion Project",
+    nameLocal: "Proyecto de Expansión de la Universidad Nacional de Asunción",
+    instrument: {"type": "program", "reference": "IDB loan 106/TF-PR (PR0062)"},
+    yearStart: 1965,
+    yearEnd: 1971,
+    active: false,
+    types: ["infrastructure", "governance"],
+    pops: ["tertiary"],
+    summary: "Financed university buildings, laboratory and library equipment, and technical assistance for academic and administrative reforms at the National University of Asunción.",
+    yearUrl: "https://web.archive.org/web/20240605211206id_/https://publications.iadb.org/publications/english/document/Inter-American-Development-Bank-Sixth-Annual-Report-1965.pdf",
+    yearExpect: ["loan of April 8, 1965", "UNIVERSIDAD NACIONAL DE ASUNCION", "provide scientific equipment"],
+    statusUrl: "https://web.archive.org/web/20240530094659id_/https://publications.iadb.org/publications/english/document/Inter-american-development-bank-annual-report-1971.pdf",
+    statusExpect: ["the projects completed in 1971 were", "University of Asunción in Para"],
+    note: "The IDB’s 1965 annual report gives the approval date and components. Its 1971 annual report lists the expansion among the projects completed that year.",
+  },
 ];
 
 await author({ country: 'paraguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });
