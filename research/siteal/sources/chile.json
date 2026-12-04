@@ -724,7 +724,20 @@
     "fetchedAt": "2026-12-04",
     "checks": {
       "1997": true,
-      "Derógase a partir de igual fecha, el decreto ley Nº 1.446": true
+      "Derógase a partir de igual fecha, el decreto ley Nº 1.446": true,
+      "Ley 19518": true,
+      "FIJA NUEVO ESTATUTO DE CAPACITACION Y EMPLEO": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=76201.2026-11-01.0.0%23&nombrearchivo=Ley-19518_14-OCT-1997&radioExportar=Normas": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2026": true,
+      "Ley 19518": true,
+      "Fondo Nacional de Capacitación": true,
+      "Servicio Nacional de Capacitación y Empleo": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1006043": {
@@ -1112,6 +1125,16 @@
       "\"fecha_promulgacion\":\"1998-01-13\"": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1206775": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "21.689": true,
+      "Capitán Prat y Chiloé": true,
+      "o resulten insuficientes": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1207635": {
     "status": 200,
     "contentType": "application/json; charset=utf-8",
@@ -1382,6 +1405,15 @@
       "Crea corporacion denominada Junta Nacional de Jardines Infantiles": true,
       "\"compuesto\":\"LEY-17301\"": true,
       "\"fecha_promulgacion\":\"1970-04-20\"": true
+    }
+  },
+  "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=30067": {
+    "status": 200,
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Capitán Prat y Chiloé": true,
+      "o resulten insuficientes": true
     }
   },
   "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=30325": {
@@ -1840,6 +1872,15 @@
       "accountability for performance": true,
       "12/31/2010": true,
       "\"status\":\"Closed\"": true
+    }
+  },
+  "https://sence.gob.cl/empresas/franquicia-tributaria": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "31 de diciembre de 2026": true,
+      "franquicia tributaria que establece el artículo 36 de la ley N°19.518": true
     }
   },
   "https://serviciomigraciones.cl/wp-content/uploads/2025/08/Avances-Politica-Migratoria-Chile-2024-2025.pdf": {
