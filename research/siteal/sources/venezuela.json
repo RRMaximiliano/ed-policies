@@ -27,6 +27,17 @@
     },
     "error": "Command failed: curl -sSL --connect-timeout 20 --max-time 600 -A Mozilla/5.0 (compatible; ed-policies-catalog/1.0) -o /var/folders/v8/x9lzz55x4271yzgdzddkjxdm0000gn/T/siteal-RfHBX8/body -w %{http_code}\t%{content_type} http://www.gacetaoficial.gob.ve/storage/2023/T028700044090-0-GO_42.737-000.pdf"
   },
+  "https://aveda.org.ve/wp-content/uploads/2022/11/4.-Capitulo-III.-Codificacion-del-derecho-administrativo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "que mantuvo su vigencia hasta 1915": false,
+      "promulgado a 4 de julio de 1912": false,
+      "fueron sustituidas por otras en 1924": false,
+      "Ley de Instrucción Primaria, Secundaria y Normalista": false
+    }
+  },
   "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/d/decreto-de-instruccion-publica-gratuita-y-obligatoria/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -65,6 +76,16 @@
       "12 de enero de 2026": false
     }
   },
+  "https://cidep.online/files/recopilacion/tomo-28-1905.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Código de Instrucción Pública, de 18 de agosto de 1905": true,
+      "Se derogan los Códigos": true,
+      "de 1904, y todas las Leyes": true
+    }
+  },
   "https://comisionpresidencialucv.gob.ve/1827-bolivar-y-los-estatutos-republicanos-de-la-universidad/": {
     "status": 0,
     "contentType": null,
@@ -86,6 +107,15 @@
       "La Universidad dejó de ser pontificia y real para ser secular": false
     },
     "error": "curl: (52) Empty reply from server"
+  },
+  "https://correodelcaroni.com/sociedad/educacion/conmemoraron-los-67-anos-de-la-udo-en-bolivar/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": true,
+      "su decreto el 21 de noviembre de 1958": true
+    }
   },
   "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0042%22%7D": {
     "status": 200,
@@ -143,6 +173,16 @@
       "Se crea la Universidad Nacional Experimental Politécnica": true
     }
   },
+  "https://docs.venezuela.justia.com/federales/leyes/ley-del-instituto-nacional-de-nutricion.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "286 de la fecha 11 de mayo de 1946": true,
+      "el Patronato Nacional de Comedores Escolares": true,
+      "enero del año 1969": true
+    }
+  },
   "https://elsistema.org.ve/category/noticias/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -191,6 +231,15 @@
       "Universidad Pedagógica Experimental Libertador": true
     }
   },
+  "https://faces.uc.edu.ve/historia/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1958": true,
+      "Decreto No. 100": true
+    }
+  },
   "https://faolex.fao.org/docs/pdf/ven192715.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -199,6 +248,16 @@
       "Número 35.991": true,
       "18 de junio de 1996": true,
       "NORMAS QUE RIGEN EL PROGRAMA DE ALIMENTACION ESCOLAR": true
+    }
+  },
+  "https://fcs.ucna.uc.edu.ve/uc-aragua-fortalece-su-estructura-institucional-en-sesion-ordinaria-del-consejo-universitario/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2026": true,
+      "21 de marzo de 1958": true,
+      "Decreto N° 100": true
     }
   },
   "https://kimera.com/data/redlocal/ver_demos/RLWAYUU_ANT/VERSION/RECURSOS/BIBLIOTECA%20GENERAL/LITERATURA%20VENEZOLANA/Libros%20Venezuela/Historia_de_la_educacion_venezolana.pdf": {
@@ -229,6 +288,25 @@
       "UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA DE LA FUERZA ARMADA NACIONAL (GESTIÓN PÚBLICA)": true
     }
   },
+  "https://mail.gacetaoficial.org/1969-08-19-gaceta-oficial-venezuela-28999": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "120": true,
+      "1969": true,
+      "Reglamento para la Educación Secundaria y la Educación Técnica": true
+    }
+  },
+  "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=3161": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto núm. 975": false,
+      "educación media diversificada y profesional": false
+    }
+  },
   "https://noticiencias.ucv.ve/gaceta-universitaria-ordinaria-trimestre-iii-ano-2026/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -254,6 +332,15 @@
       "año escolar 2021-2022": true
     }
   },
+  "https://produccioncientifica.luz.edu.ve/index.php/kasmera/article/download/4682/4676/": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de junio de 1946": true,
+      "Decreto No. 334": true
+    }
+  },
   "https://revistas.upel.edu.ve/index.php/revinvformpedag/article/download/1604/1530/3121": {
     "status": 200,
     "contentType": "application/pdf",
@@ -276,10 +363,14 @@
   "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/5862/6772": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "Instituto Pedagógico Nacional": true,
-      "decreto presidencial el 30 de septiembre de 1936": true
+      "decreto presidencial el 30 de septiembre de 1936": true,
+      "Ley Orgánica de la Instrucción del 25 de junio de 1921": true,
+      "promulgada el 30 de mayo de 1924": true,
+      "Ley de Instrucción primaria, secundaria y normalista": true,
+      "4 de junio de 1924": true
     }
   },
   "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/2533/2395/3889": {
@@ -288,6 +379,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "la cual reforma el decreto ley N° 458 del 5 de diciembre de 1958": true
+    }
+  },
+  "https://revistasonline.inap.es/index.php/REALA/article/download/8442/8491": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Código de Instrucción Pública de 1897 (con reformas en 1904, 1905, 1910 y 1912)": true,
+      "en 1915 se promulgan, en sustitución del Código": true,
+      "1904, 1905, 1910 y 1912": true
     }
   },
   "https://saber.ucv.ve/bitstream/10872/18797/1/PAE.pdf": {
@@ -302,8 +403,11 @@
   "https://servicio.bc.uc.edu.ve/educacion/revista/a3n5/3-5-13.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
-    "checks": {}
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley de Educación de 1940": true,
+      "Recoge los cambios introducidos en la legislación gomecista de 1924": true
+    }
   },
   "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/10213.pdf": {
     "status": 200,
@@ -443,12 +547,17 @@
   "https://ve.scielo.org/scielo.php?pid=S1316-49102008000200015&script=sci_arttext": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
+      "1953": true,
       "decreto del 24 de junio de 1827": true,
       "Estatutos Republicanos de la Universidad Central de Venezuela": true,
       "Tomando por norma este decreto del Libertador, el Congreso de Venezuela sancionó en 1843 el Código de Instrucción Pública": true,
-      "la eliminación del odioso procedimiento de seleccionar los alumnos por el color de la piel": true
+      "la eliminación del odioso procedimiento de seleccionar los alumnos por el color de la piel": true,
+      "Decreto No 408 del 28 de septiembre de 1946": true,
+      "Estatuto Orgánico de las Universidades Nacionales": true,
+      "Ley de Universidades": true,
+      "dejando de esta forma, sin efecto la aplicación del Estatuto": true
     }
   },
   "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext": {
@@ -553,6 +662,92 @@
       "ochocientos noventa y siete": true
     }
   },
+  "https://www.cidep.online/files/rldv/27a/27a-08.%20C%c3%b3digo%20de%20Instrucci%c3%b3n%20P%c3%bablica..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/files/rldv/33/33-06.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/files/rldv/35/35-16.%20Codigo%20de%20instrucci%C3%B3n%20p%C3%BAblica..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Se deroga el Código de 25 de junio de 1910": true
+    }
+  },
+  "https://www.cidep.online/files/rldv/38/38-28.%20Instrucci%C3%B3n%20normalista%20p%C3%BAblica..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/files/rldv/38/38-32.%20Instrucci%C3%B3n..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/files/rldv/38/38-33.%20Instrucci%C3%B3n%20obligatoria..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/files/rldv/44/44-13.%20Instrucci%c3%b3n..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-27a/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Código de instrucción pública (18-04-1904)": true
+    }
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-33/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Código de instrucción pública (25-06-1910)": true
+    }
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-35/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Código de instrucción pública (04-07-1912)": true
+    }
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-38/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley orgánica de la instrucción (30-06-1915)": true,
+      "Ley de la instrucción obligatoria (30-06-1915)": true,
+      "Ley de la instrucción normalista pública (30-06-1915)": true
+    }
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-44/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley orgánica de la instrucción (25-06-1921)": true
+    }
+  },
   "https://www.ciencias.ula.ve/Ley/documentos/LeydeUniversidadesVigente.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -587,6 +782,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Plan Victoria Bicentenaria": true
+    }
+  },
+  "https://www.espacio.digital.upel.edu.ve/index.php/TGM/article/download/1537/1455": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley Orgánica de la Instrucción de 1924": true,
+      "30 de Mayo de 1924": true
     }
   },
   "https://www.fundayacucho.gob.ve/becarios": {
@@ -635,6 +839,16 @@
     "checks": {
       "Decreto 3279, que autoriza la creacion de la Fundacion que se denominara «Mision Vuelvan Caras»": true,
       "1 diciembre 2004": true
+    }
+  },
+  "https://www.idpucv.net/wp-content/uploads/2025/05/16.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "459": true,
+      "21 de noviembre de 1958": true,
+      "Se crea la Universidad de Oriente": true
     }
   },
   "https://www.idpucv.net/wp-content/uploads/2025/05/5.pdf": {
@@ -829,13 +1043,26 @@
   "https://www.oas.org/juridico/spanish/mesicic2_ven_anexo_33_sp.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "Ley de Educación del 22 de julio de 1955": true,
       "Ley de Escalafón del Magisterio Federal del 20 de julio de 1944": true,
       "Se deroga la Ley de Educación del 22 de julio de 1955": true,
-      "Se deroga la Ley de Educación del 22 de julio de 1955, la Ley de Escalafón del Magisterio Federal del 20 de julio de 1944": true
+      "Se deroga la Ley de Educación del 22 de julio de 1955, la Ley de Escalafón del Magisterio Federal del 20 de julio de 1944": true,
+      "Gaceta Oficial Nº 2.635 del 28 de julio de 1980": true,
+      "nueve años": true,
+      "educación media diversificada y profesional": true
     }
+  },
+  "https://www.produccioncientifica.luz.edu.ve/index.php/kasmera/article/download/4682/4676/": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de junio de 1946": false,
+      "Decreto No. 334": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'www.produccioncientifica.luz.edu.ve'"
   },
   "https://www.revistas.upel.edu.ve/index.php/actividadfisicayciencias/article/download/127/180/517": {
     "status": 200,
@@ -844,6 +1071,15 @@
     "checks": {
       "Micromisión Simón Rodríguez": true,
       "la primera cohorte se inició el 4 de agosto del año 2014": true
+    }
+  },
+  "https://www.sedluz.net/noticias/coordinador-general-de-sedluz-participo-en-acto-de-ofrenda-floral-por-el-80-aniversario-de-la-reapertura-de-luz": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "02 Octubre, 2026": true,
+      "80 de la reapertura de la Universidad del Zulia": true
     }
   },
   "https://www.simplifica.gob.ve/assets/gaceta-oficial-7018.pdf": {
