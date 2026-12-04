@@ -32,7 +32,7 @@ function label(url) {
   const h = new URL(url).hostname;
   if (h === 'cidh.oas.org') return 'Inter-American Commission on Human Rights';
   if (h === 'www.pixilegal.com') return 'Pixi Legal (copy of Bolivian law)';
-  if (h === 'www.ceub.edu.bo') return 'Comité Ejecutivo de la Universidad Boliviana';
+  if (h === 'www.ceub.edu.bo' || h === 'ceub.edu.bo') return 'Comité Ejecutivo de la Universidad Boliviana';
   if (h === 'www.unsxx.bo') return 'Universidad Nacional Siglo XX';
   if (h === 'www.scielo.org.bo' && url.includes('pid=S0040-2915')) return 'Estudios Bolivianos (SciELO Bolivia)';
   if (h === "www.uabjb.edu.bo") return "Universidad Autónoma del Beni José Ballivián";
@@ -153,7 +153,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Ordered the temporary closure of universities and created a commission to study how to reorganize the university system.",
+    summary: "Closed all universities until February 1972, dismissed their authorities and professors, put their funds under state control and created a commission to plan the restructuring of the university system.",
     yearUrl: "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/4543",
     yearExpect: ["09873","1971","Comisión Nacional de Reforma Universitaria"],
     statusUrl: "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/4868",
@@ -213,7 +213,7 @@ const G = [
     name: "National Technical Education and Training Service",
     nameLocal: "Decreto Supremo 15367",
     acronym: "SENET",
-    instrument: {"type":"decree","reference":"Decreto Supremo 15367"},
+    instrument: {"type":"decree","reference":"Decreto Supremo 15367, with organic statute Decreto Supremo 18020 of 1981"},
     yearStart: 1978,
     yearEnd: 1995,
     active: false,
@@ -229,17 +229,18 @@ const G = [
     name: "Executive Committee of the Bolivian University System",
     nameLocal: "Comité Ejecutivo de la Universidad Boliviana",
     acronym: "CEUB",
-    instrument: {"type":"decree","reference":"V Congreso Nacional de Universidades de 1978"},
+    instrument: {"type":"decree","reference":"Resolución del V Congreso Nacional de Universidades (Cochabamba, 11 a 16 de diciembre de 1978)"},
     yearStart: 1978,
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Restores a national coordinating committee for autonomous universities as part of the return to joint teacher and student governance.",
-    yearUrl: "https://www.scielo.org.bo/scielo.php?lng=es&nrm=isoHolmann&pid=S0040-29151991000100011&script=sci_arttext",
-    yearExpect: ["diciembre de 1978","creandose el CEUB"],
+    summary: "Establishes the Executive Committee of the Bolivian University as the central body that coordinates and plans the academic, administrative and financial work of the public university system.",
+    yearUrl: "https://ceub.edu.bo/historia/",
+    yearExpect: ["Del 11 al 16 de diciembre de 1978","se constituyó el Comité Ejecutivo","como su organismo central"],
     statusUrl: "https://www.ceub.edu.bo/",
     statusExpect: ["Comité Ejecutivo de la Universidad Boliviana"],
-    note: "The Fifth University Congress restored a national coordination body after the military government’s CNES was dissolved. The historical account records the founding resolution’s setting. The original congress text was not located.",
+    note: "Round 14 second read: the Fifth National University Congress (Cochabamba, 11 to 16 December 1978) constituted the committee as the central body of the public university system after autonomy was restored and the military government's CNES was disowned. CEUB's own history is now the year source; the 1991 Estudios Bolivianos article stays as a source. The congress resolution itself was not located. Kept in scope as the founding act of the national coordinating body of the public universities, as the catalog already treats the university system's own instruments (Resolución 03/2014 of the university conference).",
+    urls: ["https://www.scielo.org.bo/scielo.php?lng=es&nrm=isoHolmann&pid=S0040-29151991000100011&script=sci_arttext"],
   },
   {
     name: "Second National Education Congress",
@@ -256,23 +257,6 @@ const G = [
     statusUrl: "https://cpe.minedu.gob.bo/doc/documentoCPE2024.pdf",
     statusExpect: ["De este Congreso participaron la Confederación de Trabajadores","Segundo Congreso Pedagógico Nacional"],
     note: "The 1979 decree called a single congress. The ministry’s historical account confirms it took place.",
-  },
-  {
-    name: "Technical education subsystem and SENET statute",
-    nameLocal: "Decreto Supremo 18020",
-    instrument: {"type":"decree","reference":"Decreto Supremo 18020"},
-    yearStart: 1981,
-    yearEnd: 1995,
-    active: false,
-    types: ["tvet","governance"],
-    pops: ["secondary","tertiary"],
-    summary: "Organized the national technical education subsystem and assigned its regulation and oversight to the technical education service.",
-    yearUrl: "https://www.lexivox.org/norms/BO-DS-23950.html",
-    yearExpect: ["Nº 15367 y Nº 18020","20 de febrero de 1981","Servicio Nacional de Educación Técnica"],
-    statusUrl: "https://www.lexivox.org/norms/BO-DS-23950.html",
-    statusExpect: ["1 de febrero de 1995","quedan derogados los Decretos Supremos Nº 15367 y Nº 18020"],
-    note: "The statute defines the national subsystem and its governing body. The founding decree established SENET three years earlier.",
-    urls: ["https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/6331"],
   },
   {
     name: "National Literacy and Popular Education Service",
