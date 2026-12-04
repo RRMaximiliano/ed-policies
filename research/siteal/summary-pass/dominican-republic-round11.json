@@ -1,0 +1,52 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "dominican-republic-programa-de-alfabetizacion-y-educacion-1993",
+      "verdict": "OVERSTATES",
+      "current": "Provided adult literacy and basic education, initially in rural communities and low-income urban neighborhoods, before expanding nationally.",
+      "proposedSummary": "Provided literacy and basic education for adults in two phases, the second of which extended the program across the country from late 1998.",
+      "evidenceUrl": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
+      "evidenceQuote": "La segunda fase del PRALEB se desarrolla armoniosamente con la estructura curricular creada en el año 1995. Esta fase empezó en los últimos meses del año 1998 extendiéndose por todo el país.",
+      "recordProblems": [
+        {
+          "field": "affectedPopulations",
+          "current": [
+            "rural",
+            "low-income"
+          ],
+          "correct": [
+            "all"
+          ],
+          "evidenceUrl": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
+          "note": "No source supports the rural and low-income targeting."
+        },
+        {
+          "field": "sources",
+          "current": "PRODEPA evaluation and OEI plan",
+          "correct": "add the OEI 2009 report",
+          "evidenceUrl": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
+          "note": "Supports the two phases and the national expansion."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (ERROR). No source says the program started in rural communities and low-income urban neighborhoods. The OEI 2009 report on youth and adult education says PRALEB began instruction in 1994, ran a first phase to 1997, was made official by the national education council in 1996, and from late 1998 extended across the country (about 274,552 people). Added to sources. The populations rural and low-income rested on the same unsupported claim and become all. Year (1993 approval, PRODEPA evaluation) and end (OEI plan) unchanged."
+    },
+    {
+      "id": "dominican-republic-resolucion-132-2013-que-establece-la-2013",
+      "verdict": "OK",
+      "current": "Makes the PREPARA distance and blended secondary program for youth and adults free of charge from the 2013-2014 school year, in its regular and accelerated modes.",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "SITEAL record URL twice",
+          "correct": "once",
+          "evidenceUrl": "https://siteal.iiep.unesco.org/bdnp/3965/resolucion-1322013-establece-gratuidad-educacion-media-personas-jovenes-adultas-prepara",
+          "note": "Duplicate removed."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The SITEAL record URL was listed twice because the row's yearUrl is the record page that every SITEAL row already cites. Fixed at the source: scripts/siteal/author.mjs no longer repeats the record page among a row's other URLs. This was the only entry in the catalog with a repeated source URL. Content unchanged."
+    }
+  ]
+}
