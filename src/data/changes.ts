@@ -20,6 +20,20 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 28,
+    items: [
+      {
+        en: 'The colonial page now holds 110 education instruments from before 1800, up from 68, in 25 countries. The 42 new ones include Peru\'s 1579 ordinance requiring priests for indigenous parishes to complete the course of the chair in the general indigenous language, Bucareli\'s 1768 instruction for Castilian schools in the Guaraní missions, Bourbon-era municipal schools of first letters, the first Jesuit colleges of Brazil and the rules for schoolteachers in colonial Saint-Domingue. A second model checked each against its sources.',
+        es: 'La página colonial reúne ahora 110 instrumentos educativos anteriores a 1800, frente a 68, en 25 países. Entre los 42 nuevos están la ordenanza de 1579 que exigió a los sacerdotes de parroquias de indios del Perú completar el curso de la cátedra de la lengua general, la instrucción de Bucareli de 1768 para escuelas de castellano en las misiones guaraníes, las escuelas municipales de primeras letras de la época borbónica, los primeros colegios jesuitas de Brasil y las normas para los maestros del Saint-Domingue colonial. Un segundo modelo revisó cada uno contra sus fuentes.',
+      },
+      {
+        en: 'Dominica\'s school feeding programme now has an evidence rating (low), from a study read through the Harvard Library: schools with and without the programme showed no significant difference in growth or nutrient intake. Jamaica\'s 2016 non-mandatory secondary school fee policy was added, for 2,102 policies in all, and Saint Kitts and Nevis\'s 1988 college entry now ends in 2009.',
+        es: 'El programa de alimentación escolar de Dominica tiene ahora una calificación de evidencia (baja), a partir de un estudio consultado en la Biblioteca de Harvard: las escuelas con y sin el programa no mostraron diferencias significativas en crecimiento ni en ingesta de nutrientes. Se agregó la política de 2016 de Jamaica que hizo voluntarias las cuotas de la secundaria pública, para un total de 2,102 políticas, y la entrada de 1988 del colegio de San Cristóbal y Nieves termina ahora en 2009.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 25,
     items: [
       {

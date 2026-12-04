@@ -65418,7 +65418,7 @@
   },
   {
     "id": "dominica-school-feeding-programme-1991",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "School Feeding Programme",
     "nameLocal": "School Feeding Programme",
     "country": "dominica",
@@ -65436,8 +65436,8 @@
       "primary",
       "low-income"
     ],
-    "summaryShort": "Provides meals to students through the Ministry of Education's school safety net.",
-    "evidenceQuality": "not-reviewed",
+    "summaryShort": "Serves a daily lunch to pupils in a growing set of primary schools, which the Ministry of Education adds by community poverty and how far pupils walk to school.",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://news.gov.dm/news/news-items/governments-school-feeding-programme-a-costly-necessity",
@@ -65448,12 +65448,75 @@
         "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2FWG.6%2F47%2FDMA%2F1&t=pdf",
         "label": "United Nations, national report",
         "accessed": "2026-12-02"
+      },
+      {
+        "url": "https://doi.org/10.1097/TIN.0b013e3182542139",
+        "label": "Topics in Clinical Nutrition",
+        "accessed": "2026-12-03"
       }
     ],
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/dominica-round4.json"
-    }
+      "date": "2026-12-03",
+      "log": "research/documented/upgrades-r10-1.json"
+    },
+    "summaryLong": "Dominica's School Feeding Programme serves a cooked lunch in public primary schools. The Ministry of Education runs it; the government information service dates it to 1991, when it was set up under the World Food Programme, while a 2012 study by researchers working with the ministry says school feeding in Dominica began in the 1980s. The programme has never covered every school. It operated in 7 primary schools in the mid-2000s and in 30 in 2014, with more schools added each year as funds allowed, because each new school needs a kitchen, water, refrigerators and stoves that meet the standards of the Environmental Health Department.\n\nSchools join the programme on the basis of the poverty of their community, as measured in the national poverty assessment, and the distance pupils walk to school. Within a school the meal is open to every pupil regardless of family income. In 2014 parents paid one dollar a day per child, and the government spent over 200,000 dollars a year on food, plus the cost of kitchen equipment and repairs. The government lists school feeding among the safety net programmes it uses to widen access to education.",
+    "objectives": [
+      "Provide one third of pupils' daily protein and energy needs through an affordable lunch",
+      "Improve food security and the availability of food for primary school children",
+      "Keep pupils who live far from school at school under supervision over lunch, so they return for the afternoon lessons"
+    ],
+    "mechanisms": "The Ministry of Education's programme coordinator trains the cooks and reviews the menus with them. Each participating school has a head cook supervised by the principal, and parents are recruited as helpers and certified as food handlers. Menus are built on local, healthy and balanced food. Parents pay a small daily fee per child and the government pays the rest of the food bill and the kitchen equipment. The ministry adds schools each year in order of priority, set by community poverty and the distance pupils walk, and once a school joins, all its pupils can eat.",
+    "impactSummary": "One study compares children in schools with and without the programme. Wall-Bassett and coauthors measured height, weight and triceps skinfold and took 24-hour diet recalls of pupils in grades 2 to 5 at 10 primary schools in three parishes, chosen by the Ministry of Education: 4 schools with the programme and 6 without it of similar enrollment, with 199 children in October 2005 and 197 in November 2006 (172 in both years). They found no significant difference between the two groups in any body measure (the paper gives no estimates for this comparison) or in intake of energy or any of 14 nutrients in either year. The design cannot show whether the meals work: the programme schools were chosen because their communities were poorer and their pupils walked farther, there is no measure from before the programme, the sample is small and was not drawn at random, and the authors note that the meals were not standardized across schools.",
+    "keyOutcomes": [
+      {
+        "metric": "Height, weight, body mass index and triceps skinfold, programme schools against schools without the programme",
+        "effect": "No significant difference in 2005 or 2006; no estimates reported",
+        "source": "Wall-Bassett et al. 2012"
+      },
+      {
+        "metric": "Daily energy intake from a 24-hour recall, 2005, programme schools against schools without",
+        "effect": "1,898 against 2,265 kcal (76 and 110 children), not significant",
+        "source": "Wall-Bassett et al. 2012"
+      },
+      {
+        "metric": "Daily energy intake from a 24-hour recall, 2006, programme schools against schools without",
+        "effect": "1,810 against 1,872 kcal (78 and 108 children), not significant",
+        "source": "Wall-Bassett et al. 2012"
+      },
+      {
+        "metric": "Intake of 14 nutrients, including protein, calcium, iron, folate and vitamin A",
+        "effect": "No significant difference in either year",
+        "source": "Wall-Bassett et al. 2012"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Elizabeth D. Wall-Bassett, M. Elizabeth Kunkel, Pamela K. Guiste, Patrick D. Gerard, Xiangming Fang and Jacqueline Lancaster Prevost",
+        "year": 2012,
+        "title": "Anthropometric Status and Nutrient Intake of Dominican Children in Schools With and Without School Feeding Programs",
+        "methodology": "descriptive",
+        "journal": "Topics in Clinical Nutrition 27(2): 85-94",
+        "doi": "10.1097/TIN.0b013e3182542139",
+        "url": "https://doi.org/10.1097/TIN.0b013e3182542139",
+        "keyFinding": "In 10 primary schools in three parishes, 4 with the programme and 6 without it, matched on enrollment, children in grades 2 to 5 measured in 2005 (199) and 2006 (197) showed no significant difference by programme in height, weight, body mass index or skinfold, or in intake of energy and 14 nutrients from 24-hour recalls. Programme schools were selected for poverty and walking distance and there is no baseline."
+      }
+    ],
+    "keyReferences": [
+      {
+        "authors": "Government Information Service, Dominica",
+        "year": 2014,
+        "title": "Government's school feeding programme: a costly necessity",
+        "source": "Dominica News Online, Government Information Service, 19 February 2014",
+        "url": "https://news.gov.dm/news/news-items/governments-school-feeding-programme-a-costly-necessity"
+      },
+      {
+        "authors": "Government of Dominica",
+        "year": 2024,
+        "title": "National report submitted to the Universal Periodic Review, fourth cycle (A/HRC/WG.6/47/DMA/1)",
+        "source": "United Nations Human Rights Council",
+        "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2FWG.6%2F47%2FDMA%2F1&t=pdf"
+      }
+    ]
   },
   {
     "id": "dominica-windward-islands-sector-transformation-for-2025",
@@ -94089,8 +94152,8 @@
       "reference": "Government of Saint Kitts and Nevis establishment of the College of Further Education"
     },
     "yearStart": 1988,
-    "isActive": true,
-    "implementationStatus": "national",
+    "isActive": false,
+    "implementationStatus": "ended",
     "policyTypes": [
       "higher-ed-access",
       "tvet"
@@ -94098,23 +94161,39 @@
     "affectedPopulations": [
       "tertiary"
     ],
-    "summaryShort": "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
+    "summaryShort": "Established a public tertiary college by combining four existing institutions.",
     "evidenceQuality": "none",
     "sources": [
+      {
+        "url": "https://www.mof.gov.kn/wp-content/uploads/2016/02/2010_Budget_Address_20100323-1.pdf",
+        "label": "Ministry of Finance, Saint Kitts and Nevis",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://digitallibrary.un.org/record/4038039/files/CRC_C_KNA_2-EN.pdf",
+        "label": "Government of Saint Kitts and Nevis submission to the UN",
+        "accessed": "2026-12-04"
+      },
       {
         "url": "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
         "label": "Government of Saint Kitts and Nevis",
         "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
+        "label": "Saint Kitts and Nevis Law Commission",
+        "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round7.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 4,
       "log": "research/evaluations/r7-2.json"
+    },
+    "yearEnd": 2009,
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round7.json"
     }
   },
   {
@@ -109832,6 +109911,70 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/venezuela-round9.json"
+    }
+  },
+  {
+    "id": "jamaica-non-mandatory-fee-policy-2016",
+    "entryType": "listed",
+    "name": "Non-mandatory fee policy for public secondary schools",
+    "nameLocal": "Non-mandatory fee policy",
+    "country": "jamaica",
+    "instrument": {
+      "type": "program",
+      "reference": "Ministry of Education, Youth and Information, Statement of the New Funding Arrangements for Schools, 26 July 2016"
+    },
+    "yearStart": 2016,
+    "isActive": true,
+    "implementationStatus": "national",
+    "policyTypes": [
+      "financing",
+      "access"
+    ],
+    "affectedPopulations": [
+      "secondary"
+    ],
+    "summaryShort": "Replaces mandatory auxiliary fees at public secondary schools with government funding for core operations and allows voluntary contributions from parents.",
+    "evidenceQuality": "none",
+    "sources": [
+      {
+        "url": "https://www.mof.gov.jm/wp-content/uploads/Public-Expenditure-Review-of-the-Education-Sector-in-Jamaica-2.pdf",
+        "label": "Ministry of Finance and the Public Service",
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://jamaica-gleaner.com/article/news/20260701/education-ministry-warns-schools-not-deny-students-access-over-registration",
+        "label": "The Gleaner",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://opm.gov.jm/?p=7529",
+        "label": "Office of the Prime Minister of Jamaica",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://jis.gov.jm/public-schools-to-get-additional-757-million-for-2026-27-academic-year/",
+        "label": "Jamaica Information Service",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://moey.gov.jm/govt-has-honoured-financial-commitments-to-secondary-schools/",
+        "label": "Education ministry of Jamaica",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://jis.gov.jm/education-minister-reiterates-that-payment-of-school-fees-not-mandatory/",
+        "label": "Jamaica Information Service",
+        "accessed": "2026-12-04"
+      }
+    ],
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/jamaica-round10.json"
+    },
+    "evidenceSearch": {
+      "searchedAt": "2026-12-03",
+      "searches": 18,
+      "log": "research/evaluations/r10-1.json"
     }
   }
 ]

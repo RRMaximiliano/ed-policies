@@ -710,6 +710,25 @@ export const G = [
     statusExpect: ["Prior to 2007 and between 2011 and 2016, there was a policy of cost sharing"],
     note: "The Jamaica Information Service dates the removal of tuition charges to September 2007. The expenditure review dates the return of cost sharing to 2011 and distinguishes the separate non-mandatory fee policy introduced in 2016.",
   },
+  {
+    name: "Non-mandatory fee policy for public secondary schools",
+    nameLocal: "Non-mandatory fee policy",
+    instrument: { type: "program", reference: "Ministry of Education, Youth and Information, Statement of the New Funding Arrangements for Schools, 26 July 2016" },
+    yearStart: 2016, active: true,
+    types: ["financing", "access"], pops: ["secondary"],
+    summary: "Replaces mandatory auxiliary fees at public secondary schools with government funding for core operations and allows voluntary contributions from parents.",
+    yearUrl: "https://moey.gov.jm/govt-has-honoured-financial-commitments-to-secondary-schools/",
+    yearExpect: ["start of the 2016-17 school year in September", "abolishes the payment of auxiliary fees"],
+    statusUrl: "https://jis.gov.jm/education-minister-reiterates-that-payment-of-school-fees-not-mandatory/",
+    statusExpect: ["September 5, 2024", "payment of fees for student enrolment is not mandatory"],
+    urls: [
+      "https://www.mof.gov.jm/wp-content/uploads/Public-Expenditure-Review-of-the-Education-Sector-in-Jamaica-2.pdf",
+      "https://jamaica-gleaner.com/article/news/20260701/education-ministry-warns-schools-not-deny-students-access-over-registration",
+      "https://opm.gov.jm/?p=7529",
+      "https://jis.gov.jm/public-schools-to-get-additional-757-million-for-2026-27-academic-year/",
+    ],
+    note: "The finance ministry review dates the return of cost sharing to 2011 after the 2007 removal of tuition fees. It describes coverage of infant, primary and secondary schools under the 2016 policy. This row tracks the September 2016 change in secondary school funding. The Gleaner quotes the ministry's June 2026 bulletin reiterating that schools may not deny access based on inability to pay. Round 10 second read: the ministry's statement of 26 July 2016, posted by the Office of the Prime Minister, is the policy text (removal of auxiliary fees at all secondary institutions, high school funding raised from 2.6 to 5.3 billion dollars). Status rests on the minister's September 2024 statement (JIS), the ministry's June 2026 bulletin and the July 2026 JIS report that secondary schools are still funded at 17,000 dollars per student, the grant the finance ministry review calls the allocation in lieu of fees since 2017.",
+  },
 ];
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

@@ -30,6 +30,7 @@ function label(url) {
   if (host === "gem-report-education-profiles.unesco.org") return "UNESCO Global Education Monitoring Report";
   if (host === "www.gov.kn") return "Government of Saint Kitts and Nevis";
   if (host === "lawcommission.gov.kn") return "Saint Kitts and Nevis Law Commission";
+  if (host === "www.mof.gov.kn") return "Ministry of Finance, Saint Kitts and Nevis";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
   if (host.endsWith('education.gov.kn')) return "Ministry of Education, Saint Kitts and Nevis";
   if (host.endsWith('sknis.gov.kn')) return "St. Kitts and Nevis Information Service";
@@ -313,16 +314,19 @@ const G = [
     name: "College of Further Education (Saint Kitts and Nevis)",
     nameLocal: "College of Further Education",
     instrument: { type: "program", reference: "Government of Saint Kitts and Nevis establishment of the College of Further Education" },
-    yearStart: 1988,
-    active: true,
+    yearStart: 1988, yearEnd: 2009, active: false,
     types: ["higher-ed-access", "tvet"],
     pops: ["tertiary"],
-    summary: "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
+    summary: "Established a public tertiary college by combining four existing institutions.",
     yearUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
     yearExpect: ["Established in 1988, under the name College of Further Education"],
-    statusUrl: "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
-    statusExpect: ["Clarence Fitzroy Bryant College", "committed to providing affordable and accessible education"],
-    note: "The government’s college profile dates the original institution to 1988 and describes its operation under the Clarence Fitzroy Bryant College name. The 2008 Act is a separate instrument.",
+    statusUrl: "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
+    statusExpect: ["in force 19th August 2009", "College Board of Governors"],
+    urls: [
+      "https://www.mof.gov.kn/wp-content/uploads/2016/02/2010_Budget_Address_20100323-1.pdf",
+      "https://digitallibrary.un.org/record/4038039/files/CRC_C_KNA_2-EN.pdf",
+    ],
+    note: "Sections 3 and 7 of the 2008 Act, in force 19 August 2009, establish the Clarence Fitzroy Bryant College as a body corporate and vest its general direction in a College Board of Governors. The Act does not name the College of Further Education, and its transitional sections on transferring the government's property and undertakings (33 and 34) were not yet in force at the 2017 revision; the succession rests on the college's name and on the 2010 budget address, which reports the CFBC board established and operational. The government's UN report says the ministry ran the college until 2012 and dates staff secondment and the start of subvention to 2012-2013, so 2012 is the alternative end year if the administrative handover is preferred to the statutory one.",
   },
   {
     name: "OECS Education Development Project (Saint Kitts and Nevis)",

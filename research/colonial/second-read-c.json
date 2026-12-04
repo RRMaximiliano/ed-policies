@@ -1,0 +1,324 @@
+{
+  "reviewedAt": "2026-12-04",
+  "reviewer": "Second read, round 2, group c (Claude Opus 5.5)",
+  "input": "research/colonial/entries-c.json (branch catalog/round-10, 3c900432)",
+  "output": "research/colonial/entries-c-reviewed.json",
+  "method": "Downloaded every cited source (29 of 31 on the first try, the rest on retry) and read the passage for each entry: year, instrument, issuer, summary claims, end. Checked against the 68 live entries in src/data/colonial.json and ids in src/data/policies.json. No new URLs were added, so check-urls was not rerun.",
+  "counts": {
+    "OK": 0,
+    "FIXED": 25,
+    "REMOVED": 0
+  },
+  "severity": {
+    "substantive": 5,
+    "minor": 16,
+    "form": 4
+  },
+  "severityKey": "substantive: a date, end, instrument or claim was wrong or missing; minor: summary or field wording brought in line with the source; form: only territory, issuer or endNote written in the live file form, content unchanged",
+  "duplicates": "None. Near neighbours checked and kept distinct: nicaragua 1683 (live) vs 1677; honduras 1602 (live) vs 1738; mexico 1691 and 1778 (live) vs 1715; colombia-academia-javeriana-1623 (live) vs 1602; argentina-academia-de-nautica-1799 (live) vs the drawing academy; paraguay-real-cedula-solo-el-castellano-1770 (live) vs Bucareli 1768.",
+  "dates": "accessed and lastChecked use 2026-12-04, the UTC date of this review and of the authors' URL checks.",
+  "entries": [
+    {
+      "id": "argentina-academia-de-dibujo-del-consulado-1799",
+      "verdict": "FIXED",
+      "severity": "substantive",
+      "fieldsChanged": [
+        "endNote",
+        "instrument.reference",
+        "issuer",
+        "policyTypes",
+        "summaryShort",
+        "yearEnd"
+      ],
+      "read": "Dosio, Anales de la Educación Común: Gaspar Hernández asked the Real Consulado for the academy; \"Con el visto bueno del virrey, se tramitó en 1799 el expediente para su aprobación real y las clases se iniciaron en mayo de ese año\"; \"En la Real Orden del 4 de abril de 1800 las autoridades españolas habían ... determinado la suspensión de la escuela, reiterada en una segunda orden el 26 de julio de 1804\"; in August 1800 \"la escuela no reabrió\".",
+      "notes": "The source dates the end: the 1800 royal order suspended the school (repeated 1804), so yearEnd 1800 is added. \"access\" removed: the regulation excluded Black and mulatto pupils and the source gives no access provision beyond free classes in the founder's request. The reference \"Establecimiento de la Academia de Dibujo del Consulado, 1799\" was not a citation the source gives, so it is dropped."
+    },
+    {
+      "id": "argentina-real-colegio-convictorio-de-monserrat-1685",
+      "verdict": "FIXED",
+      "severity": "form",
+      "fieldsChanged": [
+        "endNote",
+        "issuer",
+        "territory"
+      ],
+      "read": "UNC page on the Colegio Nacional de Monserrat: \"El Rey de España expidió una Cédula Real con fecha 15 de junio de 1685 a los fines de autorizar la creación del establecimiento. Su fundación fue llevada a cabo en 1687 por ... Ignacio Duarte y Quirós\"; the college still operates under the UNC.",
+      "notes": "Year and summary match the official page. A web search found no second source giving the day; one secondary account says the college opened only in 1693. The summary does not claim an opening date, so it stands. Territory and issuer written in the live file's form."
+    },
+    {
+      "id": "bolivia-real-cedula-al-corregidor-de-paria-1782",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "INAH, La unificación lingüística como meta: Charles III issued on 5 November 1782 \"la Real Cédula al corregidor de Paria\"; civil authorities choose teachers and their pay, church authorities ensure attendance so that Castilian is learned; parents to be invited \"con los medios más suaves ... evitando cualquier tipo de coacción\".",
+      "notes": "The summary now names the clergy's role, which the source gives alongside the civil one. A Costa Rican archive item (held in log-c) records a later reissue of the 5 November 1782 decree for America at large; that reissue is not this entry and is not entered."
+    },
+    {
+      "id": "chile-colegio-de-naturales-1697",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "endNote",
+        "issuer"
+      ],
+      "read": "Memoria Chilena, Colegio de Naturales: created by Real Cédula of 11 May 1697 for the sons of the caciques of Arauco; began 23 September 1700 under the Jesuits until 1767; moved to Santiago in 1723, back to Chillán under the Franciscans in 1786; worked until 1811 when the first Congress removed the state subsidy.",
+      "notes": "Year, content and end confirmed. endNote adds the moves the page gives."
+    },
+    {
+      "id": "chile-real-academia-de-san-luis-1797",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort"
+      ],
+      "read": "Dougnac (Memoria Chilena MC0037101, p. 126): school of grammar, Latin, arithmetic, drawing and geometry proposed by Salas in 1796 \"aprobada por real orden de 24 de julio de ese año\"; Governor Avilés \"decretó la fundación de la Real Academia de San Luis el 6 de marzo de 1797\"; real orden of 31 January 1798 on mining-board funding. Memoria Chilena article 97682: merger into the Instituto Nacional in 1813.",
+      "notes": "The earlier royal order is now dated (24 July 1796) as Dougnac gives it. Successor chile-decreto-de-fundacion-del-instituto-nacional-1813 exists in policies.json."
+    },
+    {
+      "id": "colombia-real-cedula-del-colegio-maximo-de-santafe-1602",
+      "verdict": "FIXED",
+      "severity": "form",
+      "fieldsChanged": [
+        "issuer",
+        "territory"
+      ],
+      "read": "Revista de la Facultad de Medicina (UNAL), p. 57: \"Por Real Cédula de 30 de diciembre de 1602 obtuvieron licencia los jesuítas Medrano y Figueroa para fundar un colegio en Santafé\". Archivo de Bogotá, p. 79: \"Colegio Máximo, colegio ignaciano fundado en Santafé en 1604\".",
+      "notes": "The UNAL text also says the college was raised to a university by a papal bull in 1604, which is wrong (degrees came under the 1621 brief, live entry colombia-academia-javeriana-1623); the summary rightly does not repeat it. Summary unchanged."
+    },
+    {
+      "id": "cuba-colegio-san-jose-de-la-habana-1721",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "endNote",
+        "issuer",
+        "summaryShort"
+      ],
+      "read": "Revista Hispano Cubana, p. 89: \"En 19 de diciembre de 1721 se expidió la Real Cédula que aprobaba la fundación del colegio San José\". Castro Viguera (Zaragoza thesis), pp. 56-58: a college \"autorizado por una Real Cédula de 1721 e instaurado en 1724\"; the Jesuits of San José were expelled in 1767.",
+      "notes": "\"began teaching in 1724\" was stronger than the source (\"instaurado en 1724\"). The endowment by Díaz Ángel is from the Revista Hispano Cubana passage."
+    },
+    {
+      "id": "cuba-real-cedula-cursos-del-seminario-san-basilio-1774",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "instrument",
+        "issuer",
+        "summaryShort"
+      ],
+      "read": "RIDROM (Dialnet 8431786), pp. 432-434: a Real Cédula dated at Aranjuez \"a doce de junio de 1774\", original in the University of Havana archive, \"dirigida a la Universidad de la Habana encargándola que en lo sucesivo y en casos de iguales circunstancias ... admitan todos los cursos de derecho y sagrados cánones ganados en el Seminario de Cuba\"; the seminary is San Basilio Magno of Santiago de Cuba.",
+      "notes": "Summary now keeps the source's limit (\"en casos de iguales circunstancias\")."
+    },
+    {
+      "id": "dominican-republic-real-cedula-estatutos-de-santo-tomas-1754",
+      "verdict": "FIXED",
+      "severity": "substantive",
+      "fieldsChanged": [
+        "instrument",
+        "issuer",
+        "nameLocal",
+        "sources.label",
+        "summaryShort"
+      ],
+      "read": "Alonso Marañón and Casado Arbonies, La estructura organizativa de la primera universidad de América (Sigüenza symposium, AEA 2007), pp. 98-102: statutes signed by the doctors of the claustro in December 1751, \"aprobados definitivamente por Real Cédula de 26 de marzo de 1754\"; note 60: \"1754, marzo, 26. Buen Retiro. Real Cédula ... aprobando con ciertas adiciones y modificaciones las constituciones\", AGI Santo Domingo 999. Catharum 10: \"Estatutos que se aprobaron por Real Cédula del 26 de Enero de 1754\".",
+      "notes": "Reference now carries the archival citation and day. Catharum gives 26 January; the year agrees. The archival note names Philip V, who died in 1746; Ferdinand VI reigned in 1754, so the issuer stays \"Spanish Crown\" rather than either name. The first source label named only one of the two authors; corrected. id unchanged."
+    },
+    {
+      "id": "ecuador-real-cedula-de-las-becas-de-san-luis-1676",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Jouanen, t. I, pp. 551-552: cédula of Madrid, 23 June 1676, adds four scholarships at the Jesuit seminary in Quito for sons of ministers of the Audiencia and royal officials, failing them descendants of conquistadors, with \"quinientos pesos de renta cada año situados en pensiones de encomiendas de indios\", the president of the Audiencia to fill them.",
+      "notes": "Summary now says who the scholarships were for, as the text sets it."
+    },
+    {
+      "id": "ecuador-real-cedula-del-seminario-de-san-luis-1595",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Jouanen, Historia de la Compañía de Jesús en la antigua provincia de Quito, t. I, pp. 542-543 (BVMC text served at letrasgalegas.org; the cervantesvirtual.com copy returns 403 to scripts): cédula to the Audiencia of Quito, El Pardo, 30 November 1595, on the seminary of San Luis with forty poor students taught by the Jesuits; \"tengáis mucha cuenta con su aumento, sin consentir que la sede vacante altere cosa alguna\".",
+      "notes": "Text read in full; summary aligned with it."
+    },
+    {
+      "id": "honduras-real-cedula-del-seminario-de-comayagua-1738",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Vergara, Anuario de Historia de la Iglesia 14 (2005), p. 275: Seminario Conciliar de San Agustín of Comayagua; Bishop Antonio López de Guadalupe (arrived 1731) added chairs and a new building; \"El prelado elaboró sendas constituciones que fueron aprobada mediante real cédula de 7 de noviembre de 1738\".",
+      "notes": "Distinct from the live honduras-catedra-de-gramatica-de-comayagua-1602."
+    },
+    {
+      "id": "mexico-escuelas-gratuitas-de-san-luis-potosi-1786",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "instrument.reference",
+        "issuer",
+        "summaryShort"
+      ],
+      "read": "Tanck de Estrada, RMIE, p. 261: \"En el mismo año de 1786 el ayuntamiento de San Luis Potosí, con dinero de los jesuitas expulsados, fundó una escuela gratuita para niños y otra para niñas.\"",
+      "notes": "The reference \"Fundación municipal de escuelas gratuitas en 1786\" was not a citation the source gives; dropped. Only one sentence of evidence; the council's act is the instrument."
+    },
+    {
+      "id": "mexico-escuelas-municipales-de-primeras-letras-1786",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "instrument.reference",
+        "issuer",
+        "name",
+        "summaryShort"
+      ],
+      "read": "Tanck de Estrada, RMIE, pp. 260-261: in 1786 the Mexico City cabildo, citing royal cédulas, \"ordenó a las 14 parroquias y los conventos de frailes que abrieran colegios gratuitos\" offering reading and writing to children who wished; \"el ayuntamiento estableció una escuela para niños y otra para niñas ... cuyos maestros recibieron sus salarios de los fondos municipales\".",
+      "notes": "Reference \"Disposiciones del Ayuntamiento de México de 1786\" was not a citation the source gives; dropped."
+    },
+    {
+      "id": "mexico-real-cedula-de-18-de-mayo-de-1553-1553",
+      "verdict": "FIXED",
+      "severity": "substantive",
+      "fieldsChanged": [
+        "endNote",
+        "summaryShort",
+        "yearEnd"
+      ],
+      "read": "Estudios de Cultura Náhuatl (article on Martín de la Cruz), pp. 494-495: \"Por cédula del 18 de mayo de 1553 fueron establecidos los socorros ... del Colegio de Santa Cruz de Tlatelolco\"; it ordered Luis de Velasco to deliver \"ochocientos pesos de oro anuales\"; the grant was to run to 1554 \"pero la nueva cédula corría la fecha hasta 1558\".",
+      "notes": "The amount and the decree's own term (to 1558) are in the source, so yearEnd 1558 is the term of the grant."
+    },
+    {
+      "id": "mexico-real-cedula-de-29-de-mayo-de-1612-1612",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "summaryShort"
+      ],
+      "read": "Flores Padilla and Hidalgo Pego, El Colegio de San Ildefonso de México: documentos de fundación y reglamentos (UNAM IISUE): patrons of San Pedro y San Pablo, advised by the viceroys, ceded their patronage to the king, who \"mediante cédula real fechada el 29 de mayo de 1612, aceptaba tomar bajo su amparo la institución y ordenaba la unión de San Pedro y San Pablo con San Ildefonso\"; union of 4 February 1618 reproduced.",
+      "notes": "Summary named \"the college\" without saying which; fixed."
+    },
+    {
+      "id": "mexico-real-cedula-de-7-de-febrero-de-1627-1627",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "summaryShort"
+      ],
+      "read": "Del Paso y Troncoso, Estudios de Cultura Náhuatl 43, p. 194: \"Felipe IV, por cédula real del 7 de febrero de 1627, mandó que hubiera en México cátedras de las lenguas de la tierra más generalmente usadas\"; renewed by cédula of 11 August 1637; competition opened 1640 for one chair of Mexican and Otomí, filled 15 May 1640.",
+      "notes": "Summary now says the order was not carried out until the 1637 renewal, as the source does."
+    },
+    {
+      "id": "mexico-real-cedula-de-escuelas-en-los-pueblos-1715",
+      "verdict": "FIXED",
+      "severity": "substantive",
+      "fieldsChanged": [
+        "issuer",
+        "name",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Arredondo López, Historia Mexicana (Redalyc 60049401), p. 555 n. 9: \"Desde 1715 se expidió una real cédula en la que se ordenaba la apertura de escuelas en todos los pueblos para los indios y en población en general, AHMCH, Colonia, c. 1, exp. 5, este mandato se reiteró en 1778, 1782 y 1784.\"",
+      "notes": "Weakest entry kept: one footnote gives the year and content, no day or addressee. A web search and the UNAM education-legislation chapters found no other mention of a 1715 decree (they list 1686, 1688, 1691 and later). The name no longer says the decree was for New Spain only, since the source does not say so; the summary says where the copy is. Lead may prefer to hold it."
+    },
+    {
+      "id": "nicaragua-real-cedula-para-dos-catedras-en-leon-1677",
+      "verdict": "FIXED",
+      "severity": "form",
+      "fieldsChanged": [
+        "issuer",
+        "territory"
+      ],
+      "read": "Velázquez Bonilla, Revista de Historia 49-50, p. 271: \"hasta octubre de 1677 que la Corte de Madrid, por medio de Cédula Real ..., dio instrucciones al obispo de Nicaragua para que fundara dos cátedras en la ciudad de León, una de Gramática ... y otra de la lengua materna de los indios\"; endowments \"sobre los tributos de encomiendas sin beneficiarios\"; the seminary of San Ramón opened in 1680.",
+      "notes": "Distinct from the live nicaragua-real-cedula-de-15-de-julio-de-1683-1683 (grammar and moral theology). Summary unchanged."
+    },
+    {
+      "id": "paraguay-instruccion-de-bucareli-para-misiones-1768",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "sources.label",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Brabo, Colección de documentos relativos a la expulsión de los jesuitas (1872), doc. III, pp. 200-212: \"Instrucción á que se deberán arreglar los Gobernadores interinos que dejo nombrados en los pueblos de indios guaranís del Uruguay y Paraná\", signed \"Candelaria y Agosto 23 de 1768. BUCARELI\"; p. 204: \"habrá en todos los pueblos una escuela ... se les ha de enseñar la doctrina cristiana, á leer, escribir y contar en nuestro idioma ... y no se permitirá que los muchachos hablen la lengua guaraní durante el tiempo que asistan\"; teaching in the care of the priests.",
+      "notes": "Date confirmed from the signature (23 August; a different document signed 25 August follows). The towns lie in present Paraguay, Argentina and Brazil; country left as Paraguay, as the author chose; the lead may prefer Argentina (signed at Candelaria)."
+    },
+    {
+      "id": "paraguay-instruccion-para-el-pueblo-de-emboscada-1783",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Archivo Nacional de Asunción, PY-ANA-SH-148n7-47-68: \"Instrucción formada por el Gobernador del Paraguay para el pueblo de Emboscada\", 1783-11-29, producer Governor Pedro Melo de Portugal (gobernador intendente). Telesca, p. 167: instruction \"dictada por Pedro de Melo de Portugal el 29 de noviembre de 1783\". RMHE (2026), p. 11: \"una instrucción sobre la creación de una escuela de primeras letras en San Agustín de Emboscada, un pueblo de negros y mulatos libres, para que los niños de cinco a once años reciban instrucción en castellano\".",
+      "notes": "Summary now names the instrument as an instruction for governing the town, as Telesca describes it."
+    },
+    {
+      "id": "peru-ordenanza-de-la-catedra-general-de-lengua-de-indios-1579",
+      "verdict": "FIXED",
+      "severity": "substantive",
+      "fieldsChanged": [
+        "instrument",
+        "issuer",
+        "name",
+        "sources.label",
+        "summaryShort"
+      ],
+      "read": "UNMSM, San Marcos: testimonio histórico-documental, fols. 11-13 (facsimile and transcription): \"Ordenanças para la Universidad acerca de la cathedra de la lengua de los indios, fechas por el señor Virrey Don Francisco de Toledo\", 7 July 1579. The text says the chair is already among those Toledo \"tengo fundadas e ynstituidas\" and that he has named Juan de Balboa to it; it then orders that bishops ordain no priest without the language and a certificate of a full course in the chair, that those who know it best be preferred for parishes, and that priests without the certificate not be presented to Indigenous parishes.",
+      "notes": "The entry said the ordinance established the chair; the ordinance itself says Toledo had already founded it and named Juan de Balboa. Its new content is the course and certificate requirement, now the summary. Distinct from the live peru-universidad-nacional-mayor-de-san-marcos-1551."
+    },
+    {
+      "id": "uruguay-escuela-de-primeras-letras-de-soriano-1799",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "issuer",
+        "policyTypes",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Araújo, Historia de la escuela uruguaya, pp. 93-94: the Soriano cabildo asked Viceroy Avilés to authorize a public school of first letters, to make schooling compulsory with fines on well-off parents who neglected it, a fee of four reales a month per child (payable in produce), and council support for poor children; \"á todo lo que accedió ... el virrey ... con un lacónico Como se pide fechado en Buenos Aires á 14 de Noviembre de 1799\". Bibliotecas coloniales, p. 175: Avilés approved 14 November 1799; references to the teacher in 1800.",
+      "notes": "The viceroy approved the whole request, including compulsory attendance with fines, which the summary had left out."
+    },
+    {
+      "id": "venezuela-catedra-de-latinidad-de-cumana-1759",
+      "verdict": "FIXED",
+      "severity": "form",
+      "fieldsChanged": [
+        "issuer",
+        "territory"
+      ],
+      "read": "Nava, Cuadernos de Filología Clásica (UCM), p. 182: \"la creación de Cátedra de Latinidad de Cumaná, creada por Real Cédula en 1759\".",
+      "notes": "One sentence of evidence: year and subject only, and the summary says no more. Kept."
+    },
+    {
+      "id": "venezuela-real-colegio-seminario-de-san-buenaventura-1789",
+      "verdict": "FIXED",
+      "severity": "minor",
+      "fieldsChanged": [
+        "endNote",
+        "summaryShort",
+        "territory"
+      ],
+      "read": "Felice Cardot and Leal, Boletín de la Academia Nacional de la Historia 68 (1985), pp. 271-273: seminary founded by Bishop Ramos de Lora on 29 March 1785, royal approval as seminary 9 June 1787; \"Por Real Cédula de 20 de marzo de 1789 el Rey aprobó la construcción de aquél\", named it Seminario de San Buenaventura, gave it conciliar-seminary faculties and allowed theology, canon law and royal law, with studies valid \"en cualquiera universidad y audiencia para la recepción de grados\"; Real Cédula of 18 June 1806 to grant degrees; Mérida junta raised it to a university on 21 September 1810. Nava (CFC), p. 182, also cites the 1789 cédula.",
+      "notes": "endNote added from the same source, which calls the Universidad de Los Andes the continuer of this tradition. No main-catalog entry for the 1810 university exists, so no successor."
+    }
+  ]
+}
