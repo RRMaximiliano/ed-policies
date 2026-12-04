@@ -633,7 +633,9 @@
         "Web search | Guatemala \"MOGAL\" \"alfabetización\" 1982 resultados evaluación movimiento estudio analfabetismo UNESCO",
         "Web search | Guatemala \"Movimiento Guatemalteco de Alfabetización\" efectos \"alfabetizados\" evaluación MOGAL 1981 1982",
         "Opened CONALFA history | https://conalfa.edu.gt/wp/alfabetizacion/historia/",
-        "Attempted ERIC abstract and PDF | https://eric.ed.gov/?id=ED230913"
+        "Attempted ERIC abstract and PDF | https://eric.ed.gov/?id=ED230913",
+        "Web search | \"Comparison of Literacy Campaigns in Socialistic and Democratic Countries\" Guatemala MOGAL full text 1982",
+        "Tried the ERIC full-text PDF via direct HTTP (404) | https://files.eric.ed.gov/fulltext/ED230913.pdf"
       ]
     },
     {
@@ -706,8 +708,8 @@
     },
     {
       "id": "guatemala-proyecto-de-educacion-bilingue-1980",
-      "verdict": "NONE_FOUND",
-      "note": "The 1980–1984 pilot had evaluations by Stewart, Troike and Kelly, cited by Richards (1989) and López (1998). The accessible accounts describe 40 pilot and 40 comparison schools and summarize outcome differences, but the underlying original evaluations could not be opened. The catalog’s PRONEBI entry covers the distinct national rollout from 1984. Hold this pilot for original-report retrieval before applying a no-evidence rating.",
+      "verdict": "FOUND",
+      "note": "Separate pilot-era reports by Stewart and Townsend and Newman or Kelly were cited in opened publications but their full texts were not located. Troike’s catalog abstract describes implementation rather than enough outcome data to verify the reported estimates. The catalog’s PRONEBI entry covers the separate national rollout from 1984.",
       "searched": [
         "Web search | \"Proyecto de Educación Bilingüe\" Guatemala USAID 1980 1984 piloto PEBI Guatemala evaluación efectos matrícula resultados",
         "Web search | Guatemala Bilingual Education Project pilot 1980 1984 USAID Mayan comparison achievement impact historical research",
@@ -720,8 +722,29 @@
         "Opened Richards’s account of the pilot’s comparison schools and its reference to Troike report LAC-C-1398 | https://www.academia.edu/112870658/Mayan_language_planning_for_bilingual_education_in_Guatemala",
         "Opened López’s review of Stewart, Troike and Kelly | https://rieoei.org/historico/oeivirt/rie17a03.htm",
         "Opened USAID’s program review | https://pdf.usaid.gov/pdf_docs/pnabl296.pdf#page=18",
-        "Checked documented successor guatemala-bilingual-intercultural"
-      ]
+        "Checked documented successor guatemala-bilingual-intercultural",
+        "Web search | Cifuentes Navarro Héctor Eliú actitud padres Kekchi programa educación bilingüe comparamos tesis Guatemala 1984 pdf Universidad Rafael Landivar",
+        "Opened Cifuentes Navarro’s full thesis, sampling and Tables 5.3–5.6 | https://repositorio.uvg.edu.gt/server/api/core/bitstreams/b13bfc08-27dc-4fdc-8ace-6dab8a37103a/content",
+        "Opened Troike’s report abstract | https://eurekamag.com/research/001/378/001378828.php",
+        "Opened World Bank account citing the 1983 cohort results | https://documents.worldbank.org/curated/en/968311468768692129/pdf/multi-page.pdf#page=20"
+      ],
+      "studies": [
+        {
+          "authors": [
+            "Héctor Eliú Cifuentes Navarro"
+          ],
+          "year": 1984,
+          "title": "Actitud de los padres de familia del área k'ekchí hacia la enseñanza escolar en lengua materna",
+          "journal": "Universidad del Valle de Guatemala, master's thesis",
+          "url": "https://repositorio.uvg.edu.gt/server/api/core/bitstreams/b13bfc08-27dc-4fdc-8ace-6dab8a37103a/content#page=14",
+          "methodology": "correlational",
+          "sampleSize": 146,
+          "keyFinding": "In a survey of 146 Q’eqchi’ parents in Alta Verapaz, the reported 1983 grade promotion rate for children ages 6–15 was 72.7% in pilot communities and 61.3% in comparison communities, while the attendance difference was not statistically significant.",
+          "evidenceQuote": "el impacto del currículum bilingüe, incide positivamente en la tasa de promoción"
+        }
+      ],
+      "proposedEvidence": "low",
+      "reason": "The thesis compares the original pilot and comparison communities directly, using a one-time parent survey and unadjusted tests."
     },
     {
       "id": "guatemala-reglamento-de-la-ley-de-educacion-nacional-1977",
