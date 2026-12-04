@@ -1,0 +1,108 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-7-912-1927",
+      "verdict": "WRONG",
+      "current": "Established a separate Ministry of Public Education to direct state education, supervise private education and support specified cultural institutions.",
+      "proposedSummary": "Named the existing Ministry of Public Instruction the Ministry of Public Education and set its functions, from running state education to supervising private schools.",
+      "evidenceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "evidenceQuote": "La Ley Nº 1.296 separó al Ministerio de Instrucción Pública del de Justicia",
+      "note": "The ministry existed separately since 1899; the 1927 law was the third Ley de Ministerios for all ministries and gave the education ministry its new name and the functions in article 5. Name changed from \"Ministry of Public Education founding decree\" to \"Ministries Law of 1927 (Ministry of Public Education)\". Not a duplicate of chile-reforma-educacional-1927 (DFL 7.500 of December 1927, the education reform itself). End 1990 kept: the chronology names Ley 18.956 as the restructuring law."
+    },
+    {
+      "id": "chile-ley-5-989-1937",
+      "verdict": "OVERSTATES",
+      "current": "Authorized state participation in a company to construct and equip educational establishments under a national building plan.",
+      "proposedSummary": "Authorized the state to buy shares in a mixed company to build and convert school buildings under an annual construction plan set by the president.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=257739.1937-01-18.0.0%23&nombrearchivo=LEY-5989_18-ENE-1937&radioExportar=Normas",
+      "evidenceQuote": "El objeto será la construcción y transformación de propiedades destinadas a establecimientos educacionales",
+      "note": "The law covers building and converting school premises, not equipping them. End 1987 kept: the architectural history gives the company's operation as 1937 to 1987; note now records the consolidated texts (Ley 7.869, Decreto 5.619)."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-4-129-1949",
+      "verdict": "OK",
+      "current": "Set common eligibility and competitive appointment rules for teachers and school directors across the public school system.",
+      "note": "Renamed from chile-decreto-4-129-1949 (nameLocal was Decreto 4.129).",
+      "recordProblems": [
+        {
+          "field": "nameLocal",
+          "current": "Decreto 4.129",
+          "correct": "Decreto con Fuerza de Ley 4.129",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1063749.1951-03-09.0.0%23&nombrearchivo=Decreto-227_09-MAR-1951&radioExportar=Normas",
+          "note": "Decreto 227 of 1951 fixes \"el texto definitivo del decreto con fuerza de ley N.o 4,129, de 12 de Mayo de 1949\"."
+        },
+        {
+          "field": "yearEnd",
+          "current": 1951,
+          "correct": 1953,
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1041304.1953-08-05.0.0%23&nombrearchivo=Decreto-con+Fuerza+de+Ley-280_05-AGO-1953&radioExportar=Normas",
+          "note": "Decreto 227 of 1951 only fixed the statute's definitive text (compiled-decree rule), so the statute ran on until DFL 280 of 1953, which replaced it and declared \"quedarán derogados el decreto con fuerza de ley N.o 227\"."
+        },
+        {
+          "field": "yearUrl",
+          "current": "https://www.redalyc.org/pdf/1710/171015625004.pdf",
+          "correct": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1063749.1951-03-09.0.0%23&nombrearchivo=Decreto-227_09-MAR-1951&radioExportar=Normas",
+          "note": "Official LeyChile text naming the instrument and its date; the Redalyc study (which dates it 23 August 1949) stays as a source."
+        }
+      ]
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-227-1951",
+      "verdict": "DUPLICATE",
+      "current": "Revised the public education career statute, including qualifications for teaching and school leadership.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=1063749.1951-03-09.0.0%23&nombrearchivo=Decreto-227_09-MAR-1951&radioExportar=Normas",
+      "evidenceQuote": "El texto definitivo del decreto con fuerza de ley N.o 4,129, de 12 de Mayo de 1949, del Ministerio de Educación, será el siguiente",
+      "note": "Removed from the authoring table. The 1951 instrument fixes the definitive text of the 1949 statute, so it is the same instrument as chile-decreto-con-fuerza-de-ley-4-129-1949, which now ends in 1953 at DFL 280. Layer line removed from r12-g3.json."
+    },
+    {
+      "id": "chile-ley-10-259-1952",
+      "verdict": "UNDERSTATES",
+      "current": "Established the organic statute of the State Technical University and defined its legal status, powers and academic organization.",
+      "proposedSummary": "Made the State Technical University, created by decree in 1947, an autonomous public-law corporation and set its aims, schools and governing bodies.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=26329.1952-02-27.0.0%23&nombrearchivo=Ley-10259_27-FEB-1952&radioExportar=Normas",
+      "evidenceQuote": "La Universidad Técnica del Estado es persona jurídica de derecho público, autónoma",
+      "note": "Kept as distinct from chile-universidad-tecnica-del-estado-1947 (the 1947 founding decree): the law gave the university autonomy and legal personality, which is the round 12 scope for university autonomy laws. Ended 1971 by DFL 2 of 1971, a new organic statute."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-104-1953",
+      "verdict": "OK",
+      "current": "Created a public education superintendency to direct and inspect the national system and advise the education minister.",
+      "note": "LeyChile: \"CREA LA SUPERINTENDENCIA DE EDUCACION PUBLICA\", promulgated 3 June 1953; repealed by Ley 18.956 (08-MAR-1990)."
+    },
+    {
+      "id": "chile-plan-extraordinario-de-ensenanza-primaria-1964",
+      "verdict": "OVERSTATES",
+      "current": "Expanded primary school capacity by building classrooms and bringing more primary teachers into service.",
+      "proposedSummary": "Expanded primary school enrollment during 1965 by enlarging school buildings.",
+      "evidenceUrl": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf",
+      "evidenceQuote": "consistió en la expansión de la matrícula mediante la ampliación de los establecimientos educacionales",
+      "note": "The BCN study does not mention bringing more teachers into service."
+    },
+    {
+      "id": "chile-decreto-2-541-1966",
+      "verdict": "OVERSTATES",
+      "current": "Grants legal personality and approves the statutes of the National Vocational Training Institute to train workers.",
+      "proposedSummary": "Grants legal personality to the National Vocational Training Institute (INACAP), a training corporation created by CORFO in 1966, and approves its statutes.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=246519",
+      "evidenceQuote": "Concédese personalidad jurídica a la corporación denominada \"INSTITUTO NACIONAL DE CAPACITACION PROFESIONAL INACAP\"",
+      "note": "The decree grants personality and approves statutes; the training mandate is the corporation's, not the decree's.",
+      "recordProblems": [
+        {
+          "field": "yearUrl",
+          "current": "https://www.bcn.cl/laborparlamentaria/documento?id=659530",
+          "correct": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=246519",
+          "note": "The old year source (a Senate debate) never named Decreto 2.541. LeyChile has the decree: Nº 2541, 21 October 1966, Ministerio de Justicia, no repeal recorded (\"derogado\": false), which is now also the status source. The debate and the 2024 accreditation report stay as sources; CORFO withdrew in 1989 and the corporation is private today."
+        }
+      ]
+    },
+    {
+      "id": "chile-prueba-de-aptitud-academica-1966",
+      "verdict": "OK",
+      "current": "Introduced a common aptitude test for university admission, first given nationally in 1967.",
+      "note": "UDP thesis: approved by the Universidad de Chile council on 7 September 1966, last given in 2002."
+    }
+  ]
+}
