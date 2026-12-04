@@ -1,0 +1,46 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "haiti-arrete-du-4-mai-1939-instituant-une-ecole-1939",
+      "verdict": "OK",
+      "current": "Established a higher normal school in Port-au-Prince.",
+      "note": "The 1947 law's preamble cites the Arrêté du 4 mai 1939 instituting a higher normal school in Port-au-Prince; the 1947 law recreated it inside the University of Haiti."
+    },
+    {
+      "id": "haiti-loi-du-15-octobre-1946-reformant-l-enseignement-1946",
+      "verdict": "OK",
+      "current": "Created a general directorate to organize urban and rural education and brought school inspection under its authority.",
+      "note": "Le Moniteur 98 of 21 October 1946: article 1 creates the Direction Générale de l'Enseignement, article 2 attaches inspection of all schools to it. The August 1947 law cites it and replaces the directorate."
+    },
+    {
+      "id": "haiti-loi-du-28-juillet-1947-creant-une-ecole-normale-1947",
+      "verdict": "OK",
+      "current": "Established a university-affiliated higher normal school to prepare teachers for secondary schools and higher education in arts and sciences.",
+      "note": "Le Moniteur of 1 September 1947, article 1. UEH: became the Faculty of Letters and Pedagogy in 1969."
+    },
+    {
+      "id": "haiti-decret-du-23-janvier-1969-creant-la-faculte-des-1969",
+      "verdict": "OK",
+      "current": "Replaced the Higher Normal School with a faculty offering theoretical and practical training in letters, arts and pedagogy.",
+      "note": "Le Moniteur nº 9 of 30 January 1969; UEH dates the return to normal-school status to 9 October 1973."
+    },
+    {
+      "id": "haiti-decret-du-23-janvier-1969-1969",
+      "verdict": "FIXED",
+      "current": "Reorganized the community education office as an autonomous office for adult literacy and community development.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Décret du 23 janvier 1969, Le Moniteur nº 10, 30 janvier 1969",
+          "correct": "Décret du 23 janvier 1969, Le Moniteur nº 9, 30 janvier 1969",
+          "evidenceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",
+          "note": "The masthead of the 30 January 1969 issue reads \"124-ème. Année No. 9\"."
+        }
+      ],
+      "note": "Flagged present-wrong item; summary, years and status unchanged."
+    }
+  ]
+}
