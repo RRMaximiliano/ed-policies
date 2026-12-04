@@ -41,7 +41,7 @@ const gaps = [
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Incorporates the regional Council of Legal Education in Grenada and gives domestic effect to provisions of the agreement establishing the Council.",
+    summary: "Incorporates the regional Council of Legal Education in Grenada and makes its Legal Education Certificate a requirement for admission to practise law, with transitional savings.",
     yearUrl: "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap71-COUNCIL-OF-LEGAL-EDUCATION-ACT.pdf",
     yearExpect: ["COUNCIL OF LEGAL EDUCATION ACT", "Act No. 19 of 1972"],
     statusUrl: "https://laws.gov.gd/index.php/chapters/c-39a-75d",
