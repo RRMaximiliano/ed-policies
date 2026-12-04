@@ -1382,7 +1382,6 @@ const G = [
     nameLocal: "Ley de libertad de estudios",
     instrument: {"type": "law", "reference": "Decreto legislativo de 28 de octubre de 1853"},
     yearStart: 1853,
-    yearEnd: 1861,
     active: false,
     types: ["access", "governance"],
     pops: ["secondary", "tertiary"],
@@ -1391,24 +1390,12 @@ const G = [
     yearExpect: ["28 de octubre de 1853", "decreto de libertad de estudios"],
     statusUrl: "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
     statusExpect: ["estuvo en vigencia ocho largos años", "de 1853 a 1861"],
-    note: "Terán Najas dates promulgation and describes the examination rules. Tobar Donoso dates the law's operation to 1853-1861. The successor was the Ley de Instrucción Pública of 25 May 1861, as identified in Toscano Vizcaíno's history.",
+    note: "Terán Najas dates promulgation (28 October 1853) and describes the examination rules. Tobar Donoso says the decree was in force eight years (1853 to 1861) but names no instrument that repealed or replaced it. The Ley de Instrucción Pública of 25 May 1861 credited to Toscano Vizcaíno is not among the sources and was not found on the Tobar Donoso page, so yearEnd is left out under the successor rule (round 15 second read).",
   },
-  {
-    name: "Education Guarantees in Article 36 of the 1897 Constitution",
-    nameLocal: "Artículo 36 de la Constitución Política de 1897",
-    instrument: {"type": "law", "reference": "Constitución Política de la República del Ecuador, 14 de enero de 1897, artículo 36"},
-    yearStart: 1897,
-    yearEnd: 1906,
-    active: false,
-    types: ["access", "governance", "financing"],
-    pops: ["primary"],
-    summary: "Guaranteed freedom to teach and establish schools, made primary education free and compulsory while preserving parental choice, and funded primary and vocational instruction.",
-    yearUrl: "https://constitutionnet.org/sites/default/files/1897.pdf",
-    yearExpect: ["14 de enero de 1897", "Artículo 36.- La enseñanza es libre", "La enseñanza primaria es gratuita y obligatoria"],
-    statusUrl: "https://constitutionnet.org/sites/default/files/1906.pdf",
-    statusExpect: ["23 de diciembre de 1906", "Artículo 16.- La enseñanza es libre", "esencialmente seglares y laicas"],
-    note: "Article 36 contains the education guarantees. Article 37 addresses foreigners' constitutional rights and religious immigration. Article 16 of the 1906 constitution replaced the education provision.",
-  },
+  // Round 15 second read: Article 36 of the 1897 Constitution was removed. It restated Article 34 of the 1884
+  // Constitution (freedom to found schools, free and compulsory primary schooling, public funding of primary and
+  // arts and trades instruction), itself carried from Article 17.12 of the 1878 Constitution, adding only the
+  // phrase "La enseñanza es libre": no material change under the constitution-article rule.
   {
     name: "Founding of Chimborazo Polytechnic",
     nameLocal: "Ley 69-09",
