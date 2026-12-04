@@ -26,6 +26,26 @@
       "title": "World Bank Projects and Operations country project records",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=PE&rows=500",
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    },
+    {
+      "title": "Consejo Nacional de Educación, Perú. Reformas y cambios normativos en la educación secundaria en los siglos XX y XXI",
+      "url": "https://cdn.www.gob.pe/uploads/document/file/5888279/5217289-peru-reformas-y-cambios-normativos-en-la-educacion-secundaria-en-los-siglos-xx-y-xxi%282%29.pdf",
+      "covers": "Twentieth- and twenty-first-century educational legislation, including primary and secondary schooling and free education in 1901-1969."
+    },
+    {
+      "title": "Cardó Franco et al., Planificación y desarrollo de la educación en el Perú, IIEP-UNESCO",
+      "url": "https://www.iiep.unesco.org/es/publication/planificacion-y-desarrollo-de-la-educacion-en-el-peru-un-analisis-de-la-experiencia-del-periodo-1948",
+      "covers": "National planning, school provision and educational administration, 1948-1985."
+    },
+    {
+      "title": "Universidad Nacional de Ingeniería, Historia de la UNI, volumen IV",
+      "url": "https://ww2.fondoeditorial.uni.edu.pe/Historia%20de%20la%20UNI%20Vol%20IV.pdf",
+      "covers": "Twentieth-century national university regimes, including the 1946 statute, 1949 repeal and later reforms."
+    },
+    {
+      "title": "PUCP, Escuelas públicas para más peruanos",
+      "url": "https://museo-escuelaperuana.pucp.edu.pe/escuelas-publicas-para-mas-peruanos/",
+      "covers": "National school expansion, rural education, planning and teacher training in 1946-1967."
     }
   ],
   "secondRead": {
@@ -84,14 +104,16 @@
       "year": 1901,
       "kind": "law",
       "verdict": "present",
-      "id": "peru-ley-organica-de-instruccion-publica-1901"
+      "id": "peru-ley-organica-de-instruccion-publica-1901",
+      "period": "1900-1969"
     },
     {
       "name": "Escuela Normal de Varones",
       "year": 1905,
       "kind": "institution",
-      "verdict": "added",
-      "id": "peru-escuela-normal-de-varones-1905"
+      "verdict": "present",
+      "id": "peru-escuela-normal-de-varones-1905",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 162 (centralización de la instrucción primaria)",
@@ -99,14 +121,16 @@
       "kind": "law",
       "verdict": "held",
       "reason": "Congress confirms the promulgation. PUCP and the ministry history describe later organic education laws without identifying when Law 162 ceased to apply. Round 9: Pardo’s 1918 presidential message to Congress says he asked Congress to restore Ley 162. The later organic law documented by the National Education Council cannot date the prior interruption or show whether the requested restoration occurred.",
-      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/00162.pdf"
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/00162.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Ley Orgánica de Enseñanza",
       "year": 1920,
       "kind": "law",
       "verdict": "present",
-      "id": "peru-ley-organica-de-ensenanza-1920"
+      "id": "peru-ley-organica-de-ensenanza-1920",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 8124 (Ministerio de Educación Pública)",
@@ -114,65 +138,74 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The official chronology identifies the separate ministry and later reorganizations in 1972 and 1992. It does not date replacement of the 1935 law. Round 9: The ministry’s 2025 PEI historical introduction confirms the 1935 creation and traces the later organic laws. Its stated 2021 repeal refers to Decreto Ley 25762, not Ley 8124.",
-      "sourceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion"
+      "sourceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 9359",
       "year": 1941,
       "kind": "law",
       "verdict": "present",
-      "id": "peru-ley-n-9359-1941"
+      "id": "peru-ley-n-9359-1941",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 12502",
       "year": 1955,
       "kind": "law",
-      "verdict": "added",
-      "id": "peru-ley-n-12502-1955"
+      "verdict": "present",
+      "id": "peru-ley-n-12502-1955",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 13417",
       "year": 1960,
       "kind": "law",
       "verdict": "present",
-      "id": "peru-ley-n-13417-1960"
+      "id": "peru-ley-n-13417-1960",
+      "period": "1900-1969"
     },
     {
       "name": "Servicio Nacional de Aprendizaje y Trabajo Industrial",
       "year": 1961,
       "kind": "institution",
       "verdict": "present",
-      "id": "peru-servicio-nacional-de-aprendizaje-y-trabajo-1961"
+      "id": "peru-servicio-nacional-de-aprendizaje-y-trabajo-1961",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 14693 (gratuidad de la enseñanza)",
       "year": 1963,
       "kind": "law",
-      "verdict": "added",
+      "verdict": "present",
       "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/14693.pdf",
       "id": "peru-ley-n-14693-1963",
-      "statusSourceUrl": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/411A452365FF5E54052580FA007178D2/%24FILE/ProcesoConsolidacionEspectroNormativoPeruano.pdf"
+      "statusSourceUrl": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/411A452365FF5E54052580FA007178D2/%24FILE/ProcesoConsolidacionEspectroNormativoPeruano.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Ley N.º 15519",
       "year": 1965,
       "kind": "law",
-      "verdict": "added",
-      "id": "peru-ley-n-15519-1965"
+      "verdict": "present",
+      "id": "peru-ley-n-15519-1965",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto Ley N.º 17437",
       "year": 1969,
       "kind": "law",
       "verdict": "present",
-      "id": "peru-decreto-ley-n-17437-1969"
+      "id": "peru-decreto-ley-n-17437-1969",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto Supremo N.º 006-69-EP",
       "year": 1969,
       "kind": "decree",
       "verdict": "present",
-      "id": "peru-decreto-supremo-n-006-69-ep-1969"
+      "id": "peru-decreto-supremo-n-006-69-ep-1969",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto Ley N.º 19326",
@@ -605,6 +638,162 @@
       "sourceUrl": "https://repositorio.up.edu.pe/backend/api/core/bitstreams/f992bb76-cfae-4849-b2e8-3a8dd80b7625/content",
       "id": "peru-instituto-nacional-de-becas-y-credito-educativo-1972",
       "statusSourceUrl": "https://www.minedu.gob.pe/normatividad/decretos/DS-009-2007-ED.php"
+    },
+    {
+      "name": "Ley N.º 2690 (Comisión de revisión de la instrucción pública)",
+      "year": 1918,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "Constituted a legislative study commission to prepare a draft and did not enact the proposed reorganization.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/02690.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley N.º 4002 (reforma de las cátedras universitarias)",
+      "year": 1919,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The Congress scan supports the temporary authority to reorganize university chairs. The replacement or sunset of its original provisions was not verified.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/04002.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley N.º 4004 (autorización de la reforma de la enseñanza)",
+      "year": 1919,
+      "kind": "law",
+      "verdict": "present",
+      "id": "peru-ley-organica-de-ensenanza-1920",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/04004.pdf",
+      "note": "The 1919 authorization is cited in the 1920 organic law record.",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto Universitario de 1928",
+      "year": 1928,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The historical source identifies the instrument, but its date or title could not be verified through the source gate.",
+      "sourceUrl": "https://repositorio.minedu.gob.pe/bitstream/handle/20.500.12799/4786/La%20educaci%C3%B3n%20universitaria%20en%20el%20Per%C3%BA%20democracia%2C%20expansi%C3%B3n%20y%20desigualdades.pdf?isAllowed=y&sequence=1",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Constitución Política del Perú",
+      "year": 1933,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "Contains an education chapter within the constitution. The chapter was not a separately enacted instrument.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/constituciones_ordenado/CONSTIT_1933/Cons1933_TEXTO.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto Universitario",
+      "year": 1935,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "peru-estatuto-universitario-1935",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Servicio Cooperativo Peruano Norteamericano de Educación (SECPANE)",
+      "year": 1944,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "A contemporary U.S. education survey reports organization in 1944. Archival scholarship distinguishes that agreement from formal constitution in 1946, and accounts differ on whether operations ended in 1961 or 1962.",
+      "sourceUrl": "https://files.eric.ed.gov/fulltext/ED544161.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley N.º 10555",
+      "year": 1946,
+      "kind": "law",
+      "verdict": "added",
+      "id": "peru-ley-n-10555-1946",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Núcleos Escolares Campesinos",
+      "year": 1946,
+      "kind": "program",
+      "verdict": "added",
+      "id": "peru-nucleos-escolares-campesinos-1946",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Fondo de Educación Nacional",
+      "year": 1948,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The IIEP history identifies this national school construction fund. A verified creating legal text and a dated closure or organizational successor were not located.",
+      "sourceUrl": "https://www.iiep.unesco.org/es/publication/planificacion-y-desarrollo-de-la-educacion-en-el-peru-un-analisis-de-la-experiencia-del-periodo-1948",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Condecoración de Palmas Magisteriales",
+      "year": 1949,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "peru-condecoracion-de-palmas-magisteriales-1949",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto Ley N.º 11003 (restitución de la Sección II de la Ley N.º 9359)",
+      "year": 1949,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The Congress scan expressly repeals the 1946 statute and restores the 1941 university rules. The 1960 law replaced those rules, but the status of this decree’s separate recognition of the Catholic university needs verification.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/Leyes/11003.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan de Educación Nacional",
+      "year": 1950,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The original plan is reproduced in facsimile. No closure or successor date was established from the education ministry chronology.",
+      "sourceUrl": "https://fuenteshistoricasdelperu.com/2021/10/20/plan-de-educacion-nacional-aprobado-por-decreto-supremo-del-13-de-enero-de-1950-por-ministerio-de-educacion-publica-lima-1950/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto Orgánico del Magisterio de 1956",
+      "year": 1956,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The national chronology identifies the 1956 teacher statute, but the creating instrument and effective replacement date could not be verified in the archive.",
+      "sourceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Creación del Departamento de Ciencias Básicas",
+      "year": 1962,
+      "kind": "loan",
+      "verdict": "added",
+      "id": "peru-creacion-del-departamento-de-ciencias-basicas-1962",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley N.º 15215",
+      "year": 1964,
+      "kind": "law",
+      "verdict": "added",
+      "id": "peru-ley-n-15215-1964",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan de Desarrollo Educativo, 1965-1969",
+      "year": 1964,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "peru-plan-de-desarrollo-educativo-1965-1969-1964",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan de Emergencia de Educación Pública para el año 1964",
+      "year": 1964,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The historical source identifies the instrument, but its date or title could not be verified through the source gate.",
+      "sourceUrl": "https://fernandobelaundeterry.com.pe/libros/1-primer-gobierno/3-peru-construye/ELPERUCONSTRUYE1964TOMOII.pdf",
+      "period": "1900-1969"
     }
   ]
 }

@@ -30,6 +30,8 @@ const RM0884 = 'https://www.minedu.gob.bo/files/publicaciones/veaye/dgee/RM-884-
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.uabjb.edu.bo") return "Universidad Autónoma del Beni José Ballivián";
+  if (h === "ariadnaediciones.cl") return "Ariadna Ediciones";
   if (h === 'www.cambridge.org') return 'Revista de Historia Económica (Cambridge University Press)';
   if (h === 'www.infocalcbba.edu.bo') return 'Instituto Tecnológico INFOCAL Cochabamba';
   if (h === "www.derechoteca.com") return "Derechoteca (copy of Bolivian law)";
@@ -136,6 +138,119 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Round 12: historical landmarks, 1900 to 1969.
+  {
+    name: "Indigenous Teacher Training School in La Paz",
+    nameLocal: "Escuela Normal de Preceptores Indígenas",
+    instrument: {"type":"decree", "reference":"Decreto de 8 de abril de 1911"},
+    yearStart: 1911,
+    active: false,
+    types: ["teacher-reform", "indigenous-ed"],
+    pops: ["teachers", "indigenous", "rural"],
+    summary: "Organized a normal school in La Paz to train teachers for fixed and itinerant Indigenous schools, with practical instruction for rural settings.",
+    yearUrl: "https://ariadnaediciones.cl/images/pdf/HistoriaPoliticaDeLosDiscursosEducativos.pdf",
+    yearExpect: ["1911", "Escuela Normal de Preceptores Indígenas"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/curriculo_base_0.pdf",
+    statusExpect: ["Escuela Normal de Preceptores Indígenas", "todas estas fueron clausuradas"],
+    note: "The decree date comes from the historical monograph’s archival citation. The ministry’s histories disagree on when the first rural normal schools closed, so the end year is omitted.",
+  },
+  {
+    name: "Education Reform Commission of 1953",
+    nameLocal: "Comisión de Reforma Educacional",
+    instrument: {"type":"decree", "reference":"Decreto Supremo 3441"},
+    yearStart: 1953,
+    yearEnd: 1955,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Created a commission to study the education system and prepare proposals for a national education reform.",
+    yearUrl: "https://www.derechoteca.com/legal-tech-bolivia-bo-d-lex-norma/decreto-supremo-3441-del-30-junio-1953",
+    yearExpect: ["3441", "1953", "COMISIÓN REFORMA EDUCACIONAL"],
+    statusUrl: "https://www.lexivox.org/norms/BO-DL-19550120.xhtml",
+    statusExpect: ["Comisión", "20 de enero de 1955"],
+    note: "The 1955 code records completion of the commission’s mandate. The ministry historical volume identifies its creating decree.",
+    urls: ["https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content"],
+  },
+  {
+    name: "Regulation of Education Associations",
+    nameLocal: "Reglamento de Asociaciones Educativas",
+    instrument: {"type":"decree", "reference":"Decreto Supremo 8600"},
+    yearStart: 1968,
+    yearEnd: 1969,
+    active: false,
+    types: ["governance"],
+    pops: ["teachers", "all"],
+    summary: "Set national rules for professional and trade-union associations of teachers, as well as student and parent organizations.",
+    yearUrl: "https://www.lexivox.org/norms/BO-DS-8600.xhtml",
+    yearExpect: ["8600", "1968", "Asociaciones Educativas"],
+    statusUrl: "https://www.lexivox.org/norms/BO-DS-8978.xhtml",
+    statusExpect: ["Derógase el Decreto de Asociación Sindical del magisterio", "08600"],
+    note: "Decreto Supremo 8978 expressly repeals it. The full title concerns associations across the educational system.",
+  },
+  {
+    name: "National Teacher Education Reform of 1963",
+    nameLocal: "Nueva estructura y plan innovado de la educación normal boliviana",
+    instrument: {"type":"decree", "reference":"Decreto de 1963 sobre la nueva estructura de la educación normal"},
+    yearStart: 1963,
+    yearEnd: 1969,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Reorganized teacher education and set out a revised structure for the normal school system.",
+    yearUrl: "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+    yearExpect: ["A principios de 1963", "Nueva estructura y plan innovado de la educación normal boliviana"],
+    statusUrl: "https://www.lexivox.org/norms/BO-DS-8717.xhtml",
+    statusExpect: ["Sistema de Educación Normal", "1969"],
+    note: "The ministry history identifies the 1963 decree. The 1969 statute replaced the structure of the national normal school system.",
+  },
+  {
+    name: "Technical University of Beni founding law",
+    nameLocal: "Ley N.º 352",
+    instrument: {"type":"law", "reference":"Ley N.º 352"},
+    yearStart: 1967,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Creates a technical university in Trinidad and assigns it public revenues for its operation.",
+    yearUrl: "https://www.lexivox.org/norms/BO-L-352.xhtml",
+    yearExpect: ["18 de noviembre de 1967", "Universidad Técnica"],
+    statusUrl: "https://www.uabjb.edu.bo/index.php/uabjb/quienes-somos",
+    statusExpect: ["creada el 18 de noviembre de 1967", "Ley de la República de Bolivia N° 352"],
+    note: "The university’s current site identifies the founding law. A later amendment changed its name and corrected provisions without replacing the entire law.",
+  },
+  {
+    name: "School System Structure Decree",
+    nameLocal: "Decreto Supremo 8601",
+    instrument: {"type":"decree", "reference":"Decreto Supremo 8601"},
+    yearStart: 1969,
+    yearEnd: 1994,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Set the structure of regular school, adult, special and extracurricular education and divided regular schooling into basic, intermediate and middle cycles.",
+    yearUrl: "https://www.lexivox.org/norms/BO-DS-8601.xhtml",
+    yearExpect: ["8601", "1969", "La estructura del sistema escolar"],
+    statusUrl: "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+    statusExpect: ["cinco años para el nivel educativo básico", "reforma neoliberal de 1994"],
+    note: "The ministry history identifies the decree and dates replacement of its 5-3-4 grade structure to the 1994 reform. The end year records replacement of that framework.",
+  },
+  {
+    name: "First National Pedagogical Congress",
+    nameLocal: "Primer Congreso Pedagógico Nacional",
+    instrument: {"type":"decree", "reference":"Decreto Supremo 8903"},
+    yearStart: 1969,
+    yearEnd: 1970,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Called a national congress to examine Bolivia’s education system and propose changes.",
+    yearUrl: "https://www.lexivox.org/norms/BO-DS-8903.xhtml",
+    yearExpect: ["8903", "1969", "Primer Congreso Pedagógico Nacional"],
+    statusUrl: "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+    statusExpect: ["primer Congreso Pedagógico Nacional que se lleva a cabo en 1970"],
+    note: "The decree was issued in 1969 and scheduled the meeting for November. The ministry’s history documents that the event took place in 1970.",
+  },
+
   // Round 7.
   // Law 1565 already appears in the documented Indigenous Education Reform entry.
   {
