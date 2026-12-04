@@ -51,6 +51,52 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act 1973-16, Cap. 366A"},
+    yearStart: 1973,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Incorporates the regional Council of Legal Education and gives force to provisions of the regional agreement on admission to legal practice.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/a90e0e71-1c2e-410f-a178-5dbf89460004/content",
+    yearExpect: ["Council of Legal Education Act", "1973"],
+    statusUrl: "https://www.barbadoslawcourts.gov.bb/laws/consolidated-laws/statutes-of-barbados",
+    statusExpect: ["Council of Legal Education CAP366A"],
+    note: "The revised chapter identifies the 1973 instrument. The judiciary continues to list it in the consolidated statutes.",
+  },
+  {
+    name: "Caribbean Examinations Council (Examinations) Act",
+    nameLocal: "Caribbean Examinations Council (Examinations) Act",
+    instrument: {"type": "law", "reference": "Act 1978-26, Cap. 39A"},
+    yearStart: 1978,
+    active: true,
+    types: ["assessment", "governance"],
+    pops: ["secondary"],
+    summary: "Creates offences for obtaining or disclosing restricted papers, impersonating candidates and forging results in Caribbean Examinations Council examinations.",
+    yearUrl: "https://oag.gov.bb/attachments/Caribbean%20Examinations%20Council%20%28Examinations%29%20CAP039A.pdf",
+    yearExpect: ["1978-26", "Unlawfully obtaining certain papers"],
+    statusUrl: "https://www.barbadoslawcourts.gov.bb/laws/consolidated-laws/statutes-of-barbados",
+    statusExpect: ["Caribbean Examinations Council (Examinations) CAP039A"],
+    note: "The published chapter identifies the 1978 Act and its commencement. The Barbados judiciary lists Cap. 39A separately from the incorporation Act.",
+  },
+  {
+    name: "Caribbean Examinations Council (Incorporation) Act",
+    nameLocal: "Caribbean Examinations Council (Incorporation) Act",
+    instrument: {"type": "law", "reference": "Act 1983-20, Cap. 39B"},
+    yearStart: 1983,
+    active: true,
+    types: ["assessment", "governance"],
+    pops: ["secondary"],
+    summary: "Incorporates the Caribbean Examinations Council in Barbados and gives legal effect to provisions on its capacity, privileges and immunities.",
+    yearUrl: "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/CaribbeanExaminationsCouncil%28Incorporation%29CAP039B.pdf",
+    yearExpect: ["12th May, 1983", "Council (Incorporation) Act"],
+    statusUrl: "https://www.barbadoslawcourts.gov.bb/laws/consolidated-laws/statutes-of-barbados",
+    statusExpect: ["Caribbean Examinations Council (Incorporation) CAP039B"],
+    note: "Section 4 implements Article 8 and agreements under Article 5(5) of the regional agreement.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "Legislative Grant for Popular Education",

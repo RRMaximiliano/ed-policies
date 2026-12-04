@@ -5,6 +5,7 @@ function label(url) {
   if (url === "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf") return "British Guiana Ministry of Education and Social Development, Triennial Report";
   if (url === "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt") return "A. J. Pound, Supplement to the Magisterial Law of British Guiana";
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "tvet.gov.gy") return "Guyana national technical and vocational education directory";
   if (host === "stabroeknews.com") return "Stabroek News";
   if (host === "agriculture.gov.gy") return "Ministry of Agriculture";
   if (host === "carnegieguyana.com") return "Carnegie School of Home Economics";
@@ -29,6 +30,54 @@ function label(url) {
 }
 
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "New Amsterdam Technical Institute",
+    nameLocal: "New Amsterdam Technical Institute",
+    instrument: {"type": "program", "reference": "Guyana-Canada public technical education project"},
+    yearStart: 1971,
+    acronym: "NATI",
+    active: true,
+    types: ["tvet"],
+    pops: ["tertiary"],
+    summary: "Provides public technical and vocational training in trades, engineering and business.",
+    yearUrl: "https://tvet.gov.gy/institution-details?institution=68",
+    yearExpect: ["New Amsterdam Technical Institute", "officially opened on September 11, 1971"],
+    statusUrl: "https://portal.gov.gy/agencies/new-amsterdam-technical-institute",
+    statusExpect: ["New Amsterdam Technical Institute", "September 2026"],
+    note: "The national TVET directory dates the opening and identifies both governments. The founding instrument was not located.",
+  },
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 3 of 1973, Cap. 4:04"},
+    yearStart: 1973,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gives domestic effect to provisions of the regional Council of Legal Education agreement, including the recognition of its certificate for admission to practice.",
+    yearUrl: "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785165875.pdf",
+    yearExpect: ["COUNCIL OF LEGAL EDUCATION ACT", "3 of 1973"],
+    statusUrl: "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785165875.pdf",
+    statusExpect: ["Certain provisions of the Agreement to have the force of law in Guyana", "LAWS OF GUYANA"],
+    note: "The Ministry of Legal Affairs publishes the consolidated chapter. The parliamentary bill title used 1972, while the enacted chapter identifies Act No. 3 of 1973.",
+  },
+  {
+    name: "Teachers’ Pensions (Amendment) Act 1979",
+    nameLocal: "Teachers’ Pensions (Amendment) Act 1979",
+    instrument: {"type": "law", "reference": "Act No. 7 of 1979, amending Cap. 39:05"},
+    yearStart: 1979,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Recognizes qualifying service in schools taken over by the state in 1976 and revises eligibility rules for teachers’ pensions and gratuities.",
+    yearUrl: "https://www.mola.gov.gy/public/laws/Volume%209%20Cap.%2036.02%20-%2046.071696884391.pdf",
+    yearExpect: ["Teachers’ Pensions (Amendment) Act 1979", "7 of 1979"],
+    statusUrl: "https://www.mola.gov.gy/public/laws/Volume%209%20Cap.%2036.02%20-%2046.071696884391.pdf",
+    statusExpect: ["TEACHERS’ PENSIONS ACT", "Saving of application of the Pensions Act"],
+    note: "The consolidated Act cites the amendment by name and identifies provisions it changed. The 30 March 1979 Hansard explains the treatment of teachers in taken-over schools.",
+    urls: ["https://parliament.gov.gy/documents/hansards/188th_sitting_30th_march%2C_1979.pdf"],
+  },
   // Nineteenth-century education instruments.
   {
     name: "First Board of Education",

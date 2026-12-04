@@ -4,6 +4,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "pressroomopm.gov.dm") return "Dominica Office of the Prime Minister";
   if (host === "emonewsdm.com") return "Dominica Ministry of Finance, 2026/27 budget address (EmoNews copy)";
   if (host === "www.elibrary.imf.org") return "Government of Dominica, Growth and Social Protection Strategy (IMF copy)";
   if (host === "ufdcimages.uflib.ufl.edu") return "Dominica Herald, University of Florida collection";
@@ -21,6 +22,39 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 18 of 1975, Chap. 28:09"},
+    yearStart: 1975,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gives domestic force to provisions of the regional Council of Legal Education agreement, including the recognition of its certificate for admission to practice.",
+    yearUrl: "https://www.unesco.org/es/right-education/observatory/list",
+    yearExpect: ["Council of Legal Education Act - 1975"],
+    statusUrl: "https://www.education.gov.dm/services/education-laws.html",
+    statusExpect: ["Council of Legal Education Act Chapter 2809"],
+    note: "The ministry links the revised Act, which identifies Act No. 18 of 1975. The Act incorporates a later supplemental agreement and the UNESCO index dates the principal instrument to 1975.",
+    urls: ["https://www.education.gov.dm/images/documents/education_laws/Council%20of%20Legal%20Education%20Act%20Chapter%202809.pdf"],
+  },
+  {
+    name: "Youth Skills Training Programme",
+    nameLocal: "Youth Skills Training Programme",
+    instrument: {"type": "program", "reference": "Government-supported USAID and OAS Youth Skills Training Programme"},
+    yearStart: 1982,
+    acronym: "YSTP",
+    active: true,
+    types: ["tvet", "adult-ed"],
+    pops: ["all"],
+    summary: "Trains out-of-school young people for work through practical vocational and life-skills courses.",
+    yearUrl: "https://news.gov.dm/news/news-items/dlp-government-maintaining-skills-training-programmes",
+    yearExpect: ["The Youth Skills Training Programme in Dominica started in 1982"],
+    statusUrl: "https://pressroomopm.gov.dm/youth-development-division-reaffirms-commitment-to-empowering-dominicas-youth-through-skills-and-leadership-programmes/",
+    statusExpect: ["Youth Skills Training Programme (YSTP)", "2025–2026 Training Plan"],
+    note: "The ministry dates the original programme to 1982 and full government takeover to 1988. The Prime Minister’s Office reports current operations.",
+  },
   // Round 12 historical instruments.
   {
     name: "Dominica Teachers’ Training College",
