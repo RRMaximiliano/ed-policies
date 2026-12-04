@@ -1,0 +1,24 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "belize-bliss-school-of-nursing-1963",
+      "verdict": "HELD",
+      "current": "Established tertiary-level nursing education through the government’s Bliss School of Nursing.",
+      "evidenceUrl": "https://archives.gov.bz/british-honduras-newsletter/",
+      "evidenceQuote": "1957 – November– No.5 ... Belize Hospital School of Nursing to improve training ... 1963-December 9th-No.49 ... $1/4 million School of Nursing opened ... 1968-December9th No.50 ... B.C.H. School of Nursing graduates 65 nurses",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": "1963",
+          "correct": "unknown",
+          "evidenceUrl": "https://ub.edu.bz/wp-content/uploads/2026/04/UB-ACADEMIC-CATALOG-2025-2026-0.pdf",
+          "note": "The UB catalog says nursing education predates 1948 by half a century and became tertiary only around 1963 with the opening of the Bliss School; the newsletter shows the hospital nursing school before and after 1963 and a new building opened in December 1963. Neither is a founding year or an instrument."
+        }
+      ],
+      "note": "Moved back to held (yearUrl and yearExpect removed; layer removed from research/layers/r16-g1.json; audit item reset to held with the searches and leads). The original held reason, no reliable founding date, still stands: 1963 is the opening of a new Bliss-funded building for an existing hospital training school. Without a creating instrument, it is also close to the single-school precedent; the Belize Technical College (1952) and St. George's college (1954) rows are the precedent for keeping a government college without one, but each has a founding year."
+    }
+  ]
+}
