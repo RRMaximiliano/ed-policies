@@ -71,7 +71,7 @@ const G = [
     active: false,
     types: ["adult-ed"],
     pops: ["all"],
-    summary: "Provided literacy instruction to adult learners through community classes and trained facilitators.",
+    summary: "Offered adults courses in English, numeracy, skills training, agricultural science and civics, reaching 30 mostly rural communities by 1994.",
     yearUrl: "https://digitallibrary.un.org/record/565380/files/CEDAW_C_LCA_1-6-EN.pdf",
     yearExpect: ["From its inception in 1984, the Adult Literacy Programme"],
     statusUrl: "https://archive.stlucia.gov.lc/pr2001/adult_education_assumes_new_focus.htm",
