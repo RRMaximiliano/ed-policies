@@ -1,0 +1,888 @@
+{
+ "base": "28278c26",
+ "sample": "research/quality/sample-records.json (seed 20261205, n 80 of 1,813 listed entries, sampled at d45f05cd)",
+ "auditor": "Claude Opus 5.5 (claude-opus-5-5), independent record audit, round 11",
+ "checkedAt": "2026-12-03",
+ "method": "Each entry's cited sources and its authoring yearUrl and statusUrl were fetched (curl, desktop browser user agent) and read as text; failed or thin sources were searched for replacements. Verdicts follow the settled rules for listed entries (port brief 'Apply every finding') and the round 6 second-read addendum. ERROR: wrong year, wrong status, a claim no cited or found source supports, wrong instrument, out of scope, duplicate. MINOR: wording, a dead or weak source with a working replacement, a label or reference problem.",
+ "summary": {
+  "n": 80,
+  "byVerdict": {
+   "OK": 69,
+   "MINOR": 9,
+   "ERROR": 2
+  },
+  "byField": {
+   "instrument.reference": 2,
+   "sources": 5,
+   "summaryShort": 6,
+   "yearStart": 1
+  },
+  "byFieldAndVerdict": {
+   "MINOR": {
+    "summaryShort": 4,
+    "sources": 5,
+    "yearStart": 1,
+    "instrument.reference": 2
+   },
+   "ERROR": {
+    "summaryShort": 2
+   }
+  },
+  "errorRate": 0.025,
+  "minorOrErrorRate": 0.1375,
+  "sourcesFetched": 163,
+  "sourcesFailing": {
+   "https://siteal.iiep.unesco.org/bdnp/172/plan-2015-2018-educacion-igualdad-genero": "404"
+  },
+  "notes": [
+   "Every failing source was rechecked. The DOU URL for PROLIND (pesquisa.in.gov.br) returned 502 on the first fetch and 200 with the PDF on retry, so it is not counted. The SITEAL record 172 (Chile gender plan) returns 404 on both fetches.",
+   "No sampled entry had a wrong yearStart, yearEnd or status under the settled rules. The two ERRORs are summaryShort claims that no cited or found source supports.",
+   "Borderline calls left to the lead: PANEA yearStart 1987 (a renaming year, MINOR), the Honduras IDB HO0141 summary (MINOR), and FANTEL yearStart 2000 versus the 1999 fund law (OK)."
+  ]
+ },
+ "results": [
+  {
+   "id": "antigua-and-barbuda-education-act-2008-2008",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Act No. 21 of 2008 text (UNESCO copy): 'I Assent ... 31st December, 2008'; sections 83-86 on special education and determination of special educational needs. UN national report (17 Aug 2026) cites the Act as the basis of current inclusion work. Amended 2021 (separate entry), not repealed.",
+   "urls": [
+    "https://www.unesco.org/education/edurights/media/docs/b2ad2917e01e51c377fb22f3007c14b522bb04b5.pdf",
+    "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2FWG.6%2F53%2FATG%2F1&t=pdf"
+   ]
+  },
+  {
+   "id": "argentina-plan-aprender-conectados-2018",
+   "verdict": "MINOR",
+   "fields": [
+    "summaryShort"
+   ],
+   "evidence": "InfoLEG: Decreto 386/2018 of 27-abr-2018 creates the plan; 'ABROGADO POR EL ARTICULO 1 DEL DECRETO 11/2022'. Year, end and content (digital skills, programming, robotics in the decree text) are right. The entry is ended but summaryShort is in the present tense ('Equips ... and trains'); the round 6 rule asks for the past tense for ended instruments.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2279/plan-aprender-conectados",
+    "https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=309610",
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/305000-309999/309610/norma.htm"
+   ]
+  },
+  {
+   "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1994",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "World Bank API P005992: board approval 1994-09-15, closing 6/30/2001, Closed. IEG PPAR: Loan 3794 (PRODYMES I) approved September 1994, closed June 30, 2001; financed facilities, books, equipment and management systems.",
+   "urls": [
+    "https://documents1.worldbank.org/curated/en/263681468205792884/pdf/38467.pdf",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P005992"
+   ]
+  },
+  {
+   "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1995",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "World Bank API P006057: approval 1995-12-21, closing 2004, 'Decentralization & Improvement of Secondary Educ. & Polymodal Education Development Project'. PPAR: Loan 3971 (PRODYMES II) approved December 1995, closed June 30, 2004 (the API gives 4/30/2004; same year).",
+   "urls": [
+    "https://documents1.worldbank.org/curated/en/263681468205792884/pdf/38467.pdf",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P006057"
+   ]
+  },
+  {
+   "id": "barbados-barbados-accreditation-council-act-2004",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Cap. 38A (L.R.O. 2007): council registers and accredits institutions and programmes and examines and verifies Certificates of Recognition of Caribbean Community Skills. bac.gov.bb: 'In November 2004 ... established by ... Act 2004-11'; the council's current site describes it operating.",
+   "urls": [
+    "https://bac.gov.bb/about-us/",
+    "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/BarbadosAccreditationCouncilCAP038A.pdf"
+   ]
+  },
+  {
+   "id": "barbados-barbados-school-nutrition-policy-2022",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "CARPHA bulletin (Jul-Dec 2024): 'The Barbados School Nutrition Policy (BSNP) was approved by the Cabinet of Barbados in May 2022 and officially launched ... on February 15, 2023' and the School Meals Department is implementing its recommendations. Policy text covers food standards and restrictions on marketing in schools.",
+   "urls": [
+    "https://nutritioncentre.health.gov.bb/wp-content/uploads/2023/02/The_Barbados_School_Nutrition-Policy.pdf",
+    "https://carpha.org/Portals/0/Publications/Food%20and%20Nutrition%20Surveillance%20Bulletin_Jul_Dec%202024.pdf"
+   ]
+  },
+  {
+   "id": "barbados-erdiston-teachers-training-college-1948",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "ettc.edu.bb: 'Founded in 1948'; the Ministry of Educational Transformation page names ETTC as an accredited teacher-training institution (current). No founding instrument is cited (instrument type program, no reference); the round 6 rule allows a founding year from an official history when no official text is online, but the note does not say none was found.",
+   "urls": [
+    "https://ettc.edu.bb/About/Erdiston-at-a-Glance/",
+    "https://education.gov.bb/elementor-4292/"
+   ]
+  },
+  {
+   "id": "belize-belize-education-sector-plan-2021-2025-2021",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "BESPlan 2021-2025: minister's message dated September 2021; four domains as in the summary. The Google Drive source is the BESPlan 2026-2030, which builds on the 2021-2025 plan (successor). Titled term passed.",
+   "urls": [
+    "https://www.moecst.gov.bz/wp-content/uploads/2022/02/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
+    "https://drive.google.com/uc?export=download&id=1RddIj6r3rvy-Yp0aZkoi47UbxrSx-sLX"
+   ]
+  },
+  {
+   "id": "belize-belize-national-examination-1980",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "BESPlan 2021-2025 (edc.gov.bz copy): 'The Belize National Examination (BNE), introduced in 1980, was the first attempt to replace the Common Entrance Examination. In 1982, the Belize National Selection Examination (BNSE) replaced the BNE.' The 1982 successor is a separate entry.",
+   "urls": [
+    "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf"
+   ]
+  },
+  {
+   "id": "belize-university-of-belize-act-2000",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Cap. 37, Revised Edition 2020 (Attorney General's Ministry): commencement [1st August, 2000], Act 19 of 2000, amended by Act 11 of 2019; Part II establishes the university and its Board. Official consolidated text, no repeal.",
+   "urls": [
+    "https://agm.gov.bz/uploads/laws/63976e069ecad_Cap_37_University_of_Belize_Act.pdf"
+   ]
+  },
+  {
+   "id": "bolivia-plan-nacional-de-desarrollo-universitario-2014-2014",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Universidad del Magdalena book: 'El PNDU 2014-2018 fue aprobado en la II Conferencia Nacional Ordinaria de Universidades, según Resolución N° 03/2014'. UMSS PEI: the PNDU 2014-2018 was updated by the 2020-2025 PDU framework approved in August-September 2019. Titled term passed.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/1117/plan-nacional-desarrollo-universitario-proyeccion-estrategica",
+    "https://editorial.unimagdalena.edu.co/Content/ArchivosLibros/tempx1x2x3x4x5x6x7x8x9x0/librox1x2x3-4208/5e2c9acd0f6fc8c17a5a2eb8de18b952.pdf",
+    "https://www.umss.edu.bo/wp-content/uploads/2026/03/C-PEI-UMSS-2025-ajustado-con-matriz-estrategica-2023.pdf"
+   ]
+  },
+  {
+   "id": "brazil-politica-de-educacao-do-campo-e-programa-2010",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Planalto compiled text of Decreto 7.352/2010: art. 13 lists PRONERA beneficiaries (settlement families and Programa Nacional de Crédito Fundiário); only art. 17 (pedagogical commission) is revoked by Decreto 10.087/2019.",
+   "urls": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7352.htm"
+   ]
+  },
+  {
+   "id": "brazil-programa-de-apoio-a-formacao-superior-e-2005",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "DOU 30/06/2005 p. 49 (502 on first fetch, loads on retry): Edital 2005 of PROLIND, 'apoiará projetos de Cursos de Licenciaturas específicas para a formação de docentes indígenas' at public HEIs. CAPES 2025 news: MEC 'está realizando' Prolind.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3551/programa-apoyo-educacion-superior-licenciaturas-indigenas",
+    "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=30%2F06%2F2005&jornal=3&pagina=49",
+    "https://www.gov.br/capes/pt-br/assuntos/noticias/conheca-as-acoes-do-mec-para-os-profissionais-da-educacao"
+   ]
+  },
+  {
+   "id": "brazil-programa-nacional-de-tecnologia-educacional-1997",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SITEAL copy of the MEC/SEED ProInfo Diretrizes, July 1997 (start year). Planalto: Decreto 6.300 of 12/12/2007 governs ProInfo, no revocation shown. Art. 4 puts the infrastructure and staff duties on the adhering states and municipalities, so 'schools that supply rooms and staff' is loose wording but not wrong in substance.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/947/programa-nacional-tecnologia-educativa-proinfo-decreto-63002007",
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/programa_nacional_de_informatica_na_educacao.pdf",
+    "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6300.htm"
+   ]
+  },
+  {
+   "id": "chile-plan-2015-2018-educacion-para-la-igualdad-de-2015",
+   "verdict": "MINOR",
+   "fields": [
+    "sources"
+   ],
+   "evidence": "The SITEAL record page https://siteal.iiep.unesco.org/bdnp/172/plan-2015-2018-educacion-igualdad-genero now returns 404 (checked twice). The plan PDF on SITEAL (second source) loads and supports the term and content. Year, end (titled term) and summary are fine. Fix: drop or replace the dead record URL.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/172/plan-2015-2018-educacion-igualdad-genero",
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/educacion_para_la_igualdad_de_genero._plan_2015-2018.pdf"
+   ]
+  },
+  {
+   "id": "chile-plan-de-aseguramiento-de-la-calidad-de-la-2024",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Plan SAC 2024-2027 (Mineduc, June 2024). DIPRES Balance de Gestión Integral 2025 reports adjustments to the implementation of 'Plan SAC 2024-2027' and regional committees. Term runs to 2027.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/5085/plan-aseguramiento-calidad-educacion-2024-2027",
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/plan-sac-2024-2027.pdf",
+    "https://www.dipres.gob.cl/597/articles-406579_doc_pdf.pdf"
+   ]
+  },
+  {
+   "id": "chile-plan-nacional-de-escritura-2020",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "BIPS 2023 sheet: 'PLAN NACIONAL DE ESCRITURA ... Año de inicio: 2020 Año de término: Permanente'. BIPS 2026 return of the Plan Nacional de Tutorías lists joint work with the Plan Nacional de Escritura. Thin but current status evidence.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4227/plan-nacional-escritura",
+    "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_144781.pdf",
+    "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/134048%20-%20Plan%20Nacional%20de%20Tutor%C3%ADas.html"
+   ]
+  },
+  {
+   "id": "chile-politica-nacional-de-convivencia-escolar-2019",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SITEAL copy of the 2019 policy (Mineduc, March 2019). The Política Nacional de Convivencia Educativa 2024 calls itself the fourth update of the policy, replacing it.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2939/politica-nacional-convivencia-escolar",
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11009.pdf",
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/politica-nacional-de-convivencia-educativa-mineduc-2024.pdf"
+   ]
+  },
+  {
+   "id": "chile-proyecto-biblioteca-migrante-2018",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Culture Ministry reading-plan report: 'La Biblioteca Migrante se implementa desde el año 2018 ... se ejecuta por dos años consecutivos en establecimientos escolares que cuentan con alta matrícula de estudiantes migrantes'. Mineduc parvularia guidance, January 2026, puts the program in use.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3029/proyecto-biblioteca-migrante",
+    "https://www.cultura.gob.cl/wp-content/uploads/2025/12/memoria-plan-de-lectura_cm_marzo26-1.pdf",
+    "https://parvularia.mineduc.cl/wp-content/uploads/2026/02/PBM-LEC.pdf"
+   ]
+  },
+  {
+   "id": "chile-reforma-constitucional-que-establece-la-2007",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Ley Chile JSON: Ley 20.162 promulgated 2007-01-22; its single article replaces art. 19 No. 10 para. 4 with the State duty to promote preschool and guarantee free access and public funding to the second transition level. Ley 20.710 (promulgated 2013-11-25, published 2013-12-11) rewrote the provision.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2934/ley-201622007-obligatoriedad-educacion-parvularia",
+    "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=258379",
+    "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=1057032"
+   ]
+  },
+  {
+   "id": "chile-universidad-de-chile-1842",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Memoria Chilena: Congress debated and created the University of Chile in 1842. Mellafe et al. (Memoria Chilena PDF): the arrangement lasted 'hasta la promulgación de una nueva ley orgánica, en 1879'.",
+   "urls": [
+    "https://www.memoriachilena.gob.cl/602/w3-article-92775.html",
+    "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0017510.pdf"
+   ]
+  },
+  {
+   "id": "colombia-decreto-ley-1210-de-1993-1993",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Función Pública: Decreto Ley 1210, expedited 28 June 1993, restructures the National University's special organic regime (autonomy, organization, staff and assets). UNAL June 2025 financial report cites it as the regime in force.",
+   "urls": [
+    "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4824",
+    "https://gerencia.unal.edu.co/fileadmin/Gestion-Financiera/contable/Estados_Financieros/2025/INFORME_FINANCIERO_Y_CONTABLE_A_JUNIO_DE_2025.pdf"
+   ]
+  },
+  {
+   "id": "colombia-ley-2307-de-2023-2023",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Senate base (updated 30 Nov 2026): Ley 2307 of 31 July 2023, arts. 2-3: tuition-free public undergraduate programs, progressive and subject to budget, with living-cost support prioritizing vulnerable groups. MEN 2025 report runs it as 'Puedo Estudiar'.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/5041/politica-gratuidad-programas-pregrado",
+    "https://www.mineducacion.gov.co/1780/articles-385377_recurso_31.pdf",
+    "http://www.secretariasenado.gov.co/senado/basedoc/ley_2307_2023.html"
+   ]
+  },
+  {
+   "id": "colombia-programa-nuevo-sistema-escolar-1999",
+   "verdict": "MINOR",
+   "fields": [
+    "summaryShort",
+    "sources"
+   ],
+   "evidence": "IDB open data: CO0142 'Programa Nuevo Sistema Escolar', approved 1999-09-22, closed. The record has no objective, so 'changes to school management' is not in the cited source. The IDB project page names the loan proposal 'Programa nuevo sistema escolar: Transformación de la gestión y participación educativa', which supports it. Fix: cite the project page.",
+   "urls": [
+    "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO0142%22%7D",
+    "https://www.iadb.org/es/proyecto/CO0142"
+   ]
+  },
+  {
+   "id": "costa-rica-programa-de-alimentacion-y-nutricion-del-escolar-1987",
+   "verdict": "MINOR",
+   "fields": [
+    "yearStart"
+   ],
+   "evidence": "MEP study: school canteens from 1905; Ley 5662 of 23 Dec 1974 consolidated the Programa de Comedores Escolares; 'En 1987 el Programa de Comedores Escolares se convierte en ... PANEA'. 1987 is a renaming with no instrument cited, while the rule takes the year of the creating instrument (compare ProInfo, dated to its 1997 creation, not its 2007 rename). Status and summary are right (SINALEVI: Decreto Ejecutivo 44940-MEP in force from 10/04/2025; MEP page). Lead decision: keep 1987 as the start of PANEA in its current form, or move to 1974.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2250/programa-alimentacion-nutricion-escolar-adolescente-panea-comedores-escolares",
+    "https://www.mep.go.cr/programas-proyectos/programa-de-alimentacion-y-nutricion",
+    "https://mep.go.cr/sites/default/files/2022-08/estudio-sobre-efecto-de-la-asignacion-recursos.pdf",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=104222&version=145554"
+   ]
+  },
+  {
+   "id": "costa-rica-proyecto-de-mejoramiento-de-la-educacion-2012",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "World Bank API P123146: approval 2012-09-27, closing 12/31/2019, Closed; abstract covers university infrastructure, faculty qualifications, research and accreditation.",
+   "urls": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P123146&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber"
+   ]
+  },
+  {
+   "id": "costa-rica-reforma-constitucional-articulo-78-1973-1973",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SINALEVI: Ley 5202 of 30/05/1973 rewrote art. 78: 'La Educación General Básica es obligatoria, ésta, la preescolar y la educación diversificada son gratuitas y costeadas por la Nación'. Ley 7676 (in force 04/08/1997) rewrote it again. The cited fichas show metadata only; the full text is at the SINALEVI text URL below.",
+   "urls": [
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=28648&version=30302",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=9276&version=9943",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=9276&version=9943&busqueda="
+   ]
+  },
+  {
+   "id": "costa-rica-reforma-constitucional-articulo-78-1997-1997",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SINALEVI full text of Ley 7676 (23/07/1997): preschool and general basic compulsory; public spending on state education including higher not below 6% of GDP. Ley 8954 (in force 16/08/2011) replaced the text (8%); the current constitution shows the 8954 wording.",
+   "urls": [
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=70834&version=85778",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=28648&version=30302",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=871&version=147492&busqueda=",
+    "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=28648&version=30302&busqueda="
+   ]
+  },
+  {
+   "id": "dominica-accreditation-act-2006-2007",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Act No. 13 of 2006: 'I assent ... 23rd January, 2007', gazetted 1 February 2007; establishes the National Accreditation Board. yearStart 2007 is the assent year, correct under the rule. NAB site describes current operation.",
+   "urls": [
+    "https://www.dominica.gov.dm/laws/2006/act13-2006.pdf",
+    "https://www.nab.gov.dm/index.php/about-us"
+   ]
+  },
+  {
+   "id": "dominican-republic-programa-de-alfabetizacion-y-educacion-1993",
+   "verdict": "ERROR",
+   "fields": [
+    "summaryShort"
+   ],
+   "evidence": "Year and end are supported: the PRODEPA evaluation says the first PAEBAs were approved in 1993 for El Salvador and the Dominican Republic; the OEI plan lists 'PRALEB (1993-2001)'. The summary's claim that the program ran 'initially in rural communities and low-income urban neighborhoods' is in neither source and I found it in no other source. The OEI 2009 report on youth and adult education describes a first phase to 1997 and a second phase from late 1998 'extendiéndose por todo el país', which supports only the national expansion. Fix: drop the rural and urban targeting claim or cite a source for it.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf",
+    "https://oei.int/wp-content/uploads/2015/05/plan-nacional-de-alfabetizacion.pdf",
+    "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf"
+   ]
+  },
+  {
+   "id": "dominican-republic-resolucion-132-2013-que-establece-la-2013",
+   "verdict": "MINOR",
+   "fields": [
+    "sources"
+   ],
+   "evidence": "SITEAL: Resolución 132/2013 makes PREPARA Regular and Acelerada free from the 2013-2014 school year. MINERD service page: 'Costo del servicio: Gratis'. The same SITEAL URL is listed twice in sources. Fix: remove the duplicate.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3965/resolucion-1322013-establece-gratuidad-educacion-media-personas-jovenes-adultas-prepara",
+    "https://www.ministeriodeeducacion.gob.do/servicios/padres-y-alumnos/prepara-educacion-secundaria-de-personas-jovenes-y-adultas"
+   ]
+  },
+  {
+   "id": "ecuador-pruebas-aprendo-1996",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Presidency speech (Dec 2009): 'Desde 1996 hasta el año 2007, se aplicaron, en cuatro ocasiones, las pruebas APRENDO ... tercero, séptimo y décimo ... Matemática, y Lenguaje y Comunicación ... de manera muestral'; SER Ecuador replaced it in 2008.",
+   "urls": [
+    "https://www.presidencia.gob.ec/wp-content/uploads/downloads/2013/03/2009-12-15-DISCURSO-ESTUDIANTES-PRUEBAS-SER-WEB.pdf"
+   ]
+  },
+  {
+   "id": "el-salvador-ley-general-de-educacion-1971",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Candray (Realidad y Reflexión 2024): LGE/1971 published 19/7/1971, lasted 'Dieciocho años y once meses' until the LGE/1990; basic education 9 years, free preschool and basic, compulsory basic.",
+   "urls": [
+    "https://www.camjol.info/index.php/RyR/article/download/18716/22624"
+   ]
+  },
+  {
+   "id": "el-salvador-programa-de-becas-fantel-2000",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Decreto Ejecutivo 54 (2022), Art. 37: repeals the regulation of the FANTEL scholarship program 'aprobado por Decreto Ejecutivo No. 93[1] de fecha 09 de noviembre de 2000, publicado en el Diario Oficial No. 224, Tomo No. 349' and creates the Roque Dalton scholarships (separate entry). Note: the FANTEL law (Decreto Legislativo 605, 6 May 1999) set up the fund with a higher education scholarship area; the 2000 decree is the program's own regulation, so 2000 is defensible.",
+   "urls": [
+    "https://transparencia.gob.sv/descarga_archivo.php?id=NTI2MTE5"
+   ]
+  },
+  {
+   "id": "grenada-basic-education-reform-project-1995",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "IDA financial statements June 1996: Grenada Basic Education Reform Project, loan and credit approved December 21, 1995. ICR review P043923: L3970/C2804, actual closing 12/31/2001; components teacher training, curriculum, measurement, school construction and rehabilitation.",
+   "urls": [
+    "https://thedocs.worldbank.org/en/doc/770591586793841575-0040012020/original/IDAFinancialStatementsJune1996.pdf",
+    "https://documents1.worldbank.org/curated/en/725711475072295117/pdf/000020051-20140607145658.pdf"
+   ]
+  },
+  {
+   "id": "grenada-education-ordinance-1906",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Smith, Education and Society in the Creole Caribbean: 'its ordinance of 1906 reserved the right to apply for pensions to teachers in government schools ... took away the power of appointing and dismissing teachers from those managers who were ministers of religion ... rapid suspension of the ordinance and its replacement by that of 1907'. Hansard 10 Dec 1906 lists 'The Grenada Education Ordinance'.",
+   "urls": [
+    "https://api.parliament.uk/historic-hansard/commons/1906/dec/10",
+    "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf"
+   ]
+  },
+  {
+   "id": "guatemala-ley-de-escuelas-e-institutos-normales-con-2026",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Diario de Centro América, 24 Feb 2026: Decreto 4-2026 published that day, regulates the specialized normal schools and institutes. DIGEACE page lists Decreto 4-2026 and its 2026 ministerial agreements as the legal basis. A 2026 instrument with no repeal.",
+   "urls": [
+    "https://dca.gob.gt/noticias-guatemala-diario-centro-america/educacion-se-fortalecera-con-escuelas-e-institutos-normales-con-especialidades/",
+    "https://digeace.mineduc.gob.gt/creacion-de-las-escuelas-e-institutos-normales-con-especialidades-sector-privado-por-cooperativa-y-publico/"
+   ]
+  },
+  {
+   "id": "guatemala-ley-organica-de-educacion-nacional-1956",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "USAC thesis: Decreto Gubernativo 558 of 25 February 1956 approved the Ley Orgánica de Educación Nacional; Peralta Azurdia repealed it and replaced it with Decreto-Ley 317 of 12 January 1965.",
+   "urls": [
+    "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+    "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf"
+   ]
+  },
+  {
+   "id": "guatemala-ley-organica-de-educacion-publica-1927",
+   "verdict": "MINOR",
+   "fields": [
+    "instrument.reference"
+   ],
+   "evidence": "UVG study: 'Ley Orgánica de Educación Pública, promulgada el 14 de diciembre de 1927 por el presidente Lázaro Chacón'; the 1933 law (Decreto 1923, 11 May 1933) followed. Year, end and summary are right. The instrument number is uncertain: the appendix gives 'Decreto Legislativo 1500' and the table gives 'Decreto Número 960'. The note records the conflict, but the reader sees 'Decreto Legislativo 1500' as fact.",
+   "urls": [
+    "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download"
+   ]
+  },
+  {
+   "id": "guatemala-programa-centros-municipales-de-capacitacion-y-2025",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Diario de Centro America: Mineduc 'creó, mediante el Acuerdo Ministerial 860-2025, el programa ... Cemucaf'; centers in municipalities, churches and NGOs, supervised by DIGEEX. SITEAL shows earlier operation under the same name (2015 document); the row correctly takes the creating instrument's year.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3423/programa-centros-municipales-capacitacion-formacion-humana-cemucaf",
+    "https://dca.gob.gt/noticias-guatemala-diario-centro-america/jovenes-y-adultos-podran-capacitarse-en-los-cemucaf/"
+   ]
+  },
+  {
+   "id": "guatemala-programa-de-proteccion-especial-de-estudiantes-2025",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "AGN, 24 Apr 2025: Acuerdo Ministerial 1341-2025 creates PROESVI, 'apoyo psicosocial no especializado con pertinencia cultural y lingüística' for students who are victims of violence or neglect. Mineduc 2026 protocol references PROESVI staff.",
+   "urls": [
+    "https://agn.gt/mineduc-crea-el-programa-de-proteccion-de-estudiantes-victimas-de-violencia-proesvi/",
+    "https://open.mineduc.gob.gt/mineduc/images/portal/documents/recursos/Protocolo_de_Identificacion_y_Referencia_de_Casos_de_Violencia_dentro_del_Sistema_Educativo_Nacional_2026.pdf"
+   ]
+  },
+  {
+   "id": "guyana-first-education-project-1969",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "World Bank API P007227: approval 1969-01-28, closing 6/30/1976, Closed. Appraisal: one primary teacher training college and multilateral secondary schools, with technical assistance and fellowships.",
+   "urls": [
+    "https://documents1.worldbank.org/curated/en/691281468250787434/pdf/multi0page.pdf",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P007227"
+   ]
+  },
+  {
+   "id": "haiti-loi-du-14-septembre-1961-1961",
+   "verdict": "ERROR",
+   "fields": [
+    "summaryShort"
+   ],
+   "evidence": "Le Moniteur, 30 Jan 1969: the decree of 23 Jan 1969 cites 'la Loi du 14 Septembre 1961, créant l'Office National d'Education Communautaire, ONEC', renames it ONAAC (Office National d'Alphabétisation et d'Action Communautaire) and repeals contrary laws (art. 32). Year and end are supported. The summary says the 1961 law set up an office 'for community education and adult literacy'; the cited source shows only community education for 1961, and literacy appears in the 1969 name and tasks. A search found no text of the 1961 law. Fix: describe the 1961 office as one for community education, or cite the 1961 text.",
+   "urls": [
+    "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf"
+   ]
+  },
+  {
+   "id": "honduras-acuerdo-numero-dos-del-consejo-de-educacion-1989",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "CES Acta 10 (6 Feb 1990): 'mediante Acuerdo Número Dos este Consejo ... el pasado 14 de diciembre de 1989, acordó aprobar ... la creación de la Universidad Pedagógica Nacional Francisco Morazán'. UPNFM statute (La Gaceta 2024), art. 1-2: created 14 Dec 1989 under art. 47 of the Higher Education Law, replacing the Escuela Superior del Profesorado.",
+   "urls": [
+    "https://des.unah.edu.hn/dmsdocument/305-acta-ces-010",
+    "https://www.tsc.gob.hn/web/leyes/Acuerdo-5215-389-2024.pdf"
+   ]
+  },
+  {
+   "id": "honduras-programa-de-transformacion-de-la-educacion-2000",
+   "verdict": "MINOR",
+   "fields": [
+    "summaryShort",
+    "sources"
+   ],
+   "evidence": "IDB institutional-factors paper (2011) lists 1069/SF-HO HO0141 'Programa Transformación 3er' approved 06/12/2000, closed 19/12/2009; year and end are right. The cited document says nothing about the program's content, and the IDB open-data record has no objective, so 'expansion of lower secondary schooling and reforms to ... basic and upper secondary education' rests on the program title alone. Borderline: no source found states the objective. Fix: cite the IDB project page and loan proposal, or reduce the summary to what the title supports.",
+   "urls": [
+    "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35789286",
+    "https://www.iadb.org/es/proyecto/HO0141"
+   ]
+  },
+  {
+   "id": "jamaica-education-tax-act-1983",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Laws of Jamaica: The Education Tax Act, operational date July 1, 1983, last amendment October 1, 2014; text sets the tax on employed persons, self-employed and employers.",
+   "urls": [
+    "https://laws.moj.gov.jm/library/statute/the-education-tax-act/download",
+    "https://laws.moj.gov.jm/library/statute/the-education-tax-act"
+   ]
+  },
+  {
+   "id": "jamaica-education-transformation-capacity-building-2009",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "ICR (IBRD 7815-JM, P107407): approval 11/24/2009, closing extended to 03/31/2015; components on MoE capacity, the National Education Inspectorate and accountability.",
+   "urls": [
+    "https://documents1.worldbank.org/curated/en/367021467998197399/pdf/ICR3352-P107407-Box393218B-OUO-9.pdf"
+   ]
+  },
+  {
+   "id": "jamaica-national-council-on-education-act-1993",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Laws of Jamaica: National Council on Education Act, operational date March 9, 1993, last amendment January 1, 2017; s. 3 establishes the Council, s. 12 the National Education Trust Fund. MOEY 2024 sectoral presentation: the NCE is being strengthened.",
+   "urls": [
+    "https://laws.moj.gov.jm/library/statute/the-national-council-on-education-act/download",
+    "https://laws.moj.gov.jm/library/statute/the-national-council-on-education-act",
+    "https://jis.gov.jm/media/2024/05/MOEY-Sectoral-Presentation-2024-Full.pdf"
+   ]
+  },
+  {
+   "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966",
+   "verdict": "MINOR",
+   "fields": [
+    "summaryShort",
+    "sources"
+   ],
+   "evidence": "JIS 2009 speech: 'the New Deal in Education 1966'. World Education Encyclopedia: Independence Plan superseded by the New Deal in 1966; teacher training expanded; 'The New Deal gave way to the Education Thrust in 1973'. The summary's 'junior secondary schooling' and 'agricultural and technical training' are not in the cited sources, but the World Bank appraisal of the 1966 Jamaica education project (50 junior secondary schools, Jamaica School of Agriculture expansion, technical education) supports them. Fix: add that source.",
+   "urls": [
+    "https://jis.gov.jm/speeches/sectoral-presentation-20092010-by-the-minister-of-education-hon-andrew-holness/",
+    "https://www.encyclopedia.com/places/latin-america-and-caribbean/caribbean-political-geography/jamaica",
+    "https://documents1.worldbank.org/curated/ru/311301468262491638/pdf/multi0page.pdf"
+   ]
+  },
+  {
+   "id": "jamaica-third-education-project-1981",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "World Bank API P007429 'Education Project (03)': approval 1981-12-15, closing 6/30/1988; CAST technical and science expansion, VTDI places and two pilot Industrial Production Centers.",
+   "urls": [
+    "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007429"
+   ]
+  },
+  {
+   "id": "mexico-prepa-en-linea-sep-2014",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "DOF 24/09/2014: Acuerdo 09/09/14 sets the study plan of the Servicio Nacional de Bachillerato en Línea, 'gratuito'. SEP 2nd informe de labores (2024-2030): 'Prepa en Línea-SEP es un servicio ... gratuito, con validez oficial y cobertura nacional ... modalidad no escolarizada, con opción virtual'.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4996/prepa-linea",
+    "https://dof.gob.mx/nota_detalle.php?codigo=5361362&fecha=24/09/2014",
+    "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2024-2030/2do_informe_de_labores.pdf"
+   ]
+  },
+  {
+   "id": "mexico-programa-expansion-de-la-educacion-inicial-2018",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "ASF audit 2018: U031 'Expansión de la Educación Inicial' as a new program from fiscal 2018. DOF 28/12/2023 operating rules for 2024: ages 0 days to 2 years 11 months, school and non-school modes. SEP 2nd informe reports the program.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4987/programa-expansion-educacion-inicial-peei",
+    "https://dof.gob.mx/nota_detalle.php?codigo=5712747&fecha=28/12/2023",
+    "https://www.asf.gob.mx/Trans/Informes/IR2018i/Documentos/Auditorias/2018_0109_a.pdf",
+    "https://www.planeacion.sep.gob.mx/Doc/informes/labores/2024-2030/2do_informe_de_labores.pdf"
+   ]
+  },
+  {
+   "id": "mexico-programa-institucional-del-consejo-nacional-de-2026",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SIDOF 5800549: 'PROGRAMA Institucional del Consejo Nacional de Fomento Educativo 2026-2030' with objectives on community education, early childhood and administrative processes. Term current.",
+   "urls": [
+    "https://sidof.segob.gob.mx/notas/5800549",
+    "https://sidof.segob.gob.mx/notas/docFuente/5800549"
+   ]
+  },
+  {
+   "id": "mexico-programa-nacional-de-ingles-2016",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "DOF 27/12/2015: operating rules of PRONI for fiscal 2016. DOF 17/02/2026: operating guidelines of U270 Programa Nacional de Inglés for fiscal 2026. SEP 2nd informe reports it.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4986/programa-nacional-ingles-proni",
+    "https://dof.gob.mx/nota_detalle.php?codigo=5421425&fecha=27/12/2015",
+    "https://dof.gob.mx/nota_detalle.php?codigo=5780255&fecha=17/02/2026",
+    "https://www.coneval.org.mx/Evaluacion/Documents/EVALUACIONES/FMyE_2017_2018/FMyE_11_S270.pdf"
+   ]
+  },
+  {
+   "id": "nicaragua-crease-la-universidad-catolica-de-nicaragua-1960",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Asamblea Nacional: Decreto Legislativo 518 (approved 19 July 1960, La Gaceta 13/08/1960) gives the Universidad Católica Centro Americana, Sección de Nicaragua, legal personality once statutes are approved; marked 'Sin Vigencia'. Ley 1162 (La Gaceta 25/08/2023) repeals it.",
+   "urls": [
+    "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/25f7a9ee10d4e86906258a0f00736647?OpenDocument",
+    "https://www.leybook.com/doc/31623",
+    "https://sajurin.enriquebolanos.org/docs/G-1960-08-13.pdf",
+    "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/f2b77173ff1ca92b06258a160068d35f?OpenDocument"
+   ]
+  },
+  {
+   "id": "nicaragua-ley-de-carrera-docente-1990",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Asamblea Nacional: Ley 114 approved 10 Oct 1990, published 22 Nov 1990; consolidated text in La Gaceta 21/04/2022 marked in force; art. 2 covers public and private teachers below higher education, job stability, training and promotion.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2925/ley-1141990-carrera-docente",
+    "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/ed28791a218a6aca062570a10057f8f3?OpenDocument",
+    "http://legislacion.asamblea.gob.ni/normaweb.nsf/b92aaea87dac762406257265005d21f7/792d59e9eb4c0b0006258ad300739cc4?OpenDocument"
+   ]
+  },
+  {
+   "id": "nicaragua-ley-de-creacion-del-sistema-nacional-de-1980",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Leybook (La Gaceta transcription): Decreto 398 of 10 May 1980 creates the training system under the Ministerio del Trabajo, with a compulsory employer contribution of 1% to 2% of payroll (arts. 35-36). Decreto 223 (2 Sept 1986), art. 12: 'Queda derogado el Decreto No. 398'.",
+   "urls": [
+    "https://www.leybook.com/doc/8057",
+    "https://www.leybook.com/doc/5773"
+   ]
+  },
+  {
+   "id": "nicaragua-programa-nacional-de-vocacion-productiva-para-el-2022",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Hacienda 2026 budget framework, Ministerio de Educación: 'En el 2022, de inició el Programa Vocación Productiva para el Trabajo y la Vida' with vocational courses for distance rural secondary students and field courses for teachers, with INATEC, INTA and CNU; continued in 2023-2025.",
+   "urls": [
+    "https://www.hacienda.gob.ni/presupuesto2026/src/mpmp/223.MinisterioEducacion.pdf"
+   ]
+  },
+  {
+   "id": "panama-programa-padrino-empresario-1986",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "MIDES (Nov 2024): program 'desde su fundación en septiembre de 1986'. Gaceta Oficial 30593-A: MIDES Resolución 170 of 15 May 2026 replaces Resolution 347 of 2022 and regulates the program for adolescents 15 to 17 at social risk.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3835/programa-padrino-empresario",
+    "https://www.mides.gob.pa/2024/11/29/mides-entrega-las-primeras-tarjetas-de-corresponsabilidad-que-permitira-medir-el-alcance-del-programa-padrino-empresario/",
+    "https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2026/30593-A_2026.pdf"
+   ]
+  },
+  {
+   "id": "paraguay-estatuto-del-educador-2001",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "BACN: Ley 1725, promulgated 13-09-2001, published 17-09-2001. MEC Resolución 1963/2024 applies its article 7 to the 2025 school calendar.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3512/ley-17252001-estatuto-educador",
+    "https://www.bacn.gov.py/leyes-paraguayas/769/ley-n-1725-establece-el-estatutodeleducador",
+    "https://informacionpublica.paraguay.gov.py/public/2025/1740418989_1_89.7691963-2024-RAMIREZ.pdf"
+   ]
+  },
+  {
+   "id": "paraguay-innovaciones-educacionales-1973",
+   "verdict": "MINOR",
+   "fields": [
+    "instrument.reference"
+   ],
+   "evidence": "UNA teacher-training diagnostic: 'En el año 1973 se aplica una nueva Reforma Educacional ... denominada Innovaciones Educacionales que suspende las escuelas normales y crea por Decreto del Poder Ejecutivo el Sistema de Formación Docente'; it contrasts the 1973 innovations with the 1993 reform. Ley 258 (18 Nov 1993) declares 1994 the year of the education reform. Year, end and summary are supported. instrument.reference reads 'Ministerio de Educación y Culto', which names a body, not an instrument; the creating executive decree is not identified.",
+   "urls": [
+    "https://paraguay.justia.com/nacionales/leyes/ley-258-nov-18-1993/gdoc/",
+    "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf"
+   ]
+  },
+  {
+   "id": "paraguay-programa-de-mejoramiento-de-la-educacion-2023",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "SITEAL: Resolución 825/2023 approves the Programa de Mejoramiento de la Educación Paraguaya 2023-2028 'Ñamombarete Tekombo'e'. 2025 budget bill memo (29/08/2024) names it as MEC's institutional strategic plan. Term runs to 2028.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4786/resolucion-8252023-programa-mejoramiento-educacion-paraguaya-2023-2028",
+    "https://bicameral.congreso.gov.py/index.php/download_file/21749/375"
+   ]
+  },
+  {
+   "id": "peru-proyecto-educativo-nacional-al-2021-la-educacion-2007",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "MINEDU: RS 001-2007-ED, Lima, 6 January 2007, approves the PEN al 2021 drawn up by the CNE. El Peruano 29/07/2020: DS 009-2020-MINEDU, single repealing provision: 'Derogar la Resolución Suprema Nº 001-2007-ED'.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3876/proyecto-educativo-nacional-al-2021-educacion-queremos-peru",
+    "https://www.minedu.gob.pe/normatividad/resoluciones/rs_001-2007ed.php",
+    "https://busquedas.elperuano.pe/dispositivo/NL/1873877-3"
+   ]
+  },
+  {
+   "id": "peru-proyecto-educativo-nacional-al-2036-el-reto-de-2020",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "El Peruano 29/07/2020: DS 009-2020-MINEDU approves the PEN al 2036. gob.pe/cne presents the PEN 2036 as current.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/2890/proyecto-educativo-nacional-al-2036-reto-ciudadania-plena",
+    "https://busquedas.elperuano.pe/dispositivo/NL/1873877-3",
+    "https://www.gob.pe/cne"
+   ]
+  },
+  {
+   "id": "peru-proyecto-especial-de-inversion-publica-escuelas-2020",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "PEIP-EB legal framework page lists DS 011-2020-MINEDU (creation) and DS 020-2026-MINEDU. El Peruano 04/11/2026: DS 020-2026 removes the 17 projects added by DS 013-2025 and restores article 1 to 'setenta y cinco (75) proyectos de inversión', so the 75-school summary is current.",
+   "urls": [
+    "https://peip-eb.gob.pe/marco-legal/",
+    "https://busquedas.elperuano.pe/dispositivo/NL/2571425-12"
+   ]
+  },
+  {
+   "id": "saint-kitts-and-nevis-school-meal-programme-1982",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "FAO school food hub: 'a national School Meal Programme that was first set up in 1982 to provide a free daily hot lunch to all primary schoolchildren, and to targeted students from vulnerable households in secondary schools in Saint Kitts'; Nevis is community-based and primary only. Ministry of Education, May 2026: WFP mission to strengthen the programme.",
+   "urls": [
+    "https://www.fao.org/platforms/school-food/around-the-world/latin-america-and-the-caribbean/saint-kitts-and-nevis/en",
+    "https://education.gov.kn/2026/05/06/wfp-technical-mission-engages-stakeholders-to-strengthen-st-kitts-school-meals-programme/"
+   ]
+  },
+  {
+   "id": "saint-lucia-support-to-implementation-of-the-regional-2016",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "ICR P158836: TF-A2937 approved 05-Jul-2016, closed 30-Sep-2019; common learning standards, teacher and leader professional development, school performance tools. The regional grant is listed once per participating country (Dominica, Grenada, Saint Lucia, Saint Vincent); not a within-country duplicate.",
+   "urls": [
+    "https://documents1.worldbank.org/curated/en/348351585251407757/pdf/Implementation-Completion-and-Results-Report-ICR-Document-Support-to-Implementation-of-the-Regional-Education-Strategy-P158836.pdf"
+   ]
+  },
+  {
+   "id": "saint-lucia-teaching-service-commission-act-1970",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Revised Laws of Saint Lucia (2023): Act 28 of 1970, in force 8 March 1971, amended 1976 and 1998; establishes the Teaching Service Commission and a Board of Appeal.",
+   "urls": [
+    "https://attorneygeneralchambers.com/laws-of-saint-lucia/teaching-service-commission-act/act"
+   ]
+  },
+  {
+   "id": "saint-vincent-and-the-grenadines-education-sector-2002",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "UWISpace record: 'Education Sector Development Plan 2002 to 2007: Volume 1', 10 sub-sectors listed (management, early childhood, primary, secondary, tertiary, special, adult, teaching profession, TVET, libraries). Titled term passed.",
+   "urls": [
+    "https://uwispace.sta.uwi.edu/items/99020c1c-77ba-4435-a641-7d1682cb891c/full",
+    "https://hakimwilliams.com/wp-content/uploads/2014/10/jules_williams_2015_edu_reform_caribbean_pub.pdf"
+   ]
+  },
+  {
+   "id": "suriname-besluit-kwaliteitsstandaarden-opvanginstellingen-2017",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "S.B. 2017 No. 8: Staatsbesluit of 27 January 2017 implementing art. 2 of the Wet Opvanginstellingen; Annex A sets ECD standards for children 0 to 8. The 2025 national ECD policy cites the law and implementing decree as the quality norms for childcare.",
+   "urls": [
+    "https://gov.sr/wp-content/uploads/2024/12/SB-2017-No-8-Staatsbesluit-Opvanginstellingen.pdf",
+    "https://gov.sr/wp-content/uploads/2025/03/Samenvatting_NL-Nationaal-Multisectoraal-ECD-Beleid-Suriname_Maart-2025_FINAAL.pdf"
+   ]
+  },
+  {
+   "id": "suriname-wet-nova-2007",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "DNA: 'WET van 22 mei 2007, houdende instelling van het Nationaal Orgaan Voor Accreditatie' (S.B. 2007 no. 74). MinOWC annual report 2025: higher education quality 'via de Wet NOVA die accreditatie en kwaliteitszorg waarborgt'; amendment being prepared.",
+   "urls": [
+    "https://www.dna.sr/wetgeving/surinaamse-wetten/wetten-na-2005/wet-nova/",
+    "https://gov.sr/wp-content/uploads/2026/04/Jaarverslag-2025-Finale.pdf"
+   ]
+  },
+  {
+   "id": "trinidad-and-tobago-education-act-1966-1966",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "Laws of Trinidad and Tobago, Chap. 39:01 (latest revision in the Digital Law Library, amendments to 12 of 2012): Act 1 of 1966, with the Teaching Service regulations and attendance rules.",
+   "urls": [
+    "https://laws.gov.tt/ttdll-web2/revision/download/44100?type=act",
+    "https://laws.gov.tt/ttdll-web2/revision/download/106109?type=act"
+   ]
+  },
+  {
+   "id": "uruguay-beca-docente-acreditado-2022",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "MEC page 'Programa de Formación en Educación (2022-2025)': grants the Beca Docente Acreditado to final-year teacher-training students seeking university recognition. Memorias 2025: the new administration 'culminó con los procesos iniciados, pero descontinuó esta política' (Docente Acreditado). Start year rests on the program's 2022-2025 term.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4887/beca-docente-acreditado",
+    "https://www.gub.uy/ministerio-educacion-cultura/politicas-y-gestion/programa-formacion-educacion",
+    "https://medios.presidencia.gub.uy/legal/2026/proyectos/02/presidencia_347_MEMORIAS%202025%20-%20Tomo%20II.pdf"
+   ]
+  },
+  {
+   "id": "uruguay-ley-de-creacion-de-la-universidad-tecnologica-2012",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "IMPO: Ley 19.043, promulgated 28/12/2012, published 08/01/2013, creates UTEC; updated text with Ley 20.125 (2023) amendments.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3388/ley-190432013-universidad-tecnologica",
+    "https://www.impo.com.uy/bases/leyes/19043-2012"
+   ]
+  },
+  {
+   "id": "uruguay-programa-de-apoyo-a-la-educacion-media-y-a-la-2016",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "IMPO Resolución 1152/016 approves loan contract 3773/OC-UR for the program. MEF 2025 statement to Parliament: 3773/OC-UR approved 19-Oct-16, closed 2-Feb-24.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/4787/programa-apoyo-educacion-media-formacion-educacion-paemfe",
+    "https://www.impo.com.uy/bases/resoluciones/1152-2016",
+    "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/2025-09/Expediente-2025-5-1-0004928%20Marne%20Osorio%20Organismos%20Multilaterales.pdf"
+   ]
+  },
+  {
+   "id": "uruguay-sistema-de-proteccion-de-trayectorias-educativas-2015",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "ANEP Rendición de Cuentas 2016: SPTE group created by Resolución N°80 Acta 95 of 2 December 2015. ANEP 2025 inventory lists the SPTE as current, population 'Estudiantes entre 12 y 17 años', emphasis on those leaving primary and in secondary.",
+   "urls": [
+    "https://siteal.iiep.unesco.org/bdnp/3427/sistema-proteccion-trayectorias-educativas",
+    "https://www.anep.edu.uy/sites/default/files/images/Archivos/presupuestos-rendicion-balances/Rendici%C3%B3n%20de%20Cuentas%202016%20-%20Tomo%20I.pdf",
+    "https://pcentrales.anep.edu.uy/sites/default/files/2025-12/Mapeo%20de%20Oferta%20y%20Dispositivos%20de%20la%20ANEP_Informe%202025.pdf"
+   ]
+  },
+  {
+   "id": "venezuela-instituto-de-mejoramiento-profesional-del-1950",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "UPEL journal article: IMPM created 'por resolución número 2.237 del 17 de noviembre de 1950' to train practising primary teachers without a degree. UPEL site (2024): 36th anniversary of the 1988 consolidation; IMPM is a UPEL constituent institute today, which the summary's 'merged into' reflects.",
+   "urls": [
+    "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/2102/2145/4646",
+    "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/"
+   ]
+  },
+  {
+   "id": "venezuela-programa-de-ampliacion-y-mejoramiento-de-la-2005",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "IDB open data VE0138: approved 2005-11-30, signed 2006-11-14, status 'Cancelado'; objective expanding coverage and quality of initial and basic education.",
+   "urls": [
+    "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0138%22%7D"
+   ]
+  },
+  {
+   "id": "venezuela-programa-de-modernizacion-y-fortalecimiento-de-1993",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "IDB open data VE0090 'Modernización y Fortalecimiento Educación Básica': approved 1993-11-10, closed; no closure date (yearEnd left empty).",
+   "urls": [
+    "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22VE0090%22%7D"
+   ]
+  },
+  {
+   "id": "venezuela-universidad-pedagogica-experimental-libertador-1983",
+   "verdict": "OK",
+   "fields": [],
+   "evidence": "UPEL repository article: UPEL 'fue creada por Decreto No.2176 de fecha 28 de Julio de 1983'. UPEL site (2024) shows the university operating.",
+   "urls": [
+    "https://espacio.digital.upel.edu.ve/index.php/TGM/article/download/917/777/2547",
+    "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/"
+   ]
+  }
+ ]
+}

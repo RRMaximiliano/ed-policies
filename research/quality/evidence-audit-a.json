@@ -1,0 +1,466 @@
+{
+  "base": "28278c26",
+  "auditor": "claude-opus-5-5 (Claude Code), independent of the original GPT searches",
+  "checkedAt": "2026-12-03",
+  "group": "a",
+  "sample": "research/quality/sample-evidence-none.json, first 50 ids in file order (seed 20261204)",
+  "method": "Searched each entry independently first (web search across scholarly indexes and evaluation repositories, opening candidate PDFs), then read the entry's evidenceSearch.log result and any declined-review note and compared.",
+  "summary": {
+    "n": 50,
+    "CONFIRMED_NONE": 48,
+    "MISS": 1,
+    "RELATED_MISS": 0,
+    "UNCLEAR": 1,
+    "missIds": [
+      "chile-bibliotecas-escolares-cra-centro-de-recursos-1994"
+    ],
+    "unclearIds": [
+      "costa-rica-creacion-del-programa-nacional-de-educacion-2001"
+    ],
+    "scopeNotes": [
+      "costa-rica-crea-subsistema-educacion-indigena-1993: check whether Decreto 37801-MEP (2013) repealed 22072 (entry shows active, no end year)",
+      "dominica-dominica-state-college-act-2002-2002: a UWI source cites Act No. 4 of 2000; entry says Act No. 4 of 2002 (unverified)"
+    ],
+    "observation": "Five of the 50 logs were FOUND results later declined as no-effect-estimate (argentina-ley-17-604-1967, argentina-universidad-obrera-nacional-1948, barbados-free-secondary-education-1962, brazil-lei-organica-do-ensino-industrial-1942, chile-bibliotecas-escolares-cra-centro-de-recursos-1994); the miss is on one of these, where a second, stronger study existed."
+  },
+  "results": [
+    {
+      "id": "antigua-and-barbuda-antigua-state-college-1977",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Antigua State College OR Dominica State College OR \"Clifton Dupigny\" evaluation graduates outcomes study",
+        "UWI repositories (uwispace) and COL via the same query"
+      ],
+      "note": "Found only institutional profiles and a UWI-graduate employer survey for Dominica; no outcome study of the college. Agrees with log r7-2."
+    },
+    {
+      "id": "antigua-and-barbuda-universal-secondary-education-2013",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Antigua and Barbuda universal secondary education 2013 impact evaluation enrolment",
+        "CDB Basic Education Project II documents, UWI statistical digests, UNESCO draft sector plan 2013-2018 (via search results)"
+      ],
+      "note": "Enrolment digests and CDB project documents give series but no effect estimate. Agrees with log r8-4."
+    },
+    {
+      "id": "argentina-consejo-nacional-de-educacion-1881",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Consejo Nacional de Educación\" 1881 Argentina escolarización efecto estudio cuantitativo"
+      ],
+      "note": "Histories of the Council and of compulsory schooling in Buenos Aires (1880-1916), qualitative or descriptive enrollment series; no comparison attributable to the 1881 decree. Agrees with log r8-1."
+    },
+    {
+      "id": "argentina-fondo-nacional-de-incentivo-docente-1998",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Fondo Nacional de Incentivo Docente\" efecto impacto salarios docentes evaluación",
+        "web: FONID Argentina teacher incentive fund effect teacher salaries strikes study"
+      ],
+      "note": "Wage trackers (Chequeado), press on the 2024 end of payments, and Jaume and Willén on strikes (not the fund). No study estimates an effect of FONID. Agrees with log b."
+    },
+    {
+      "id": "argentina-ley-1597-1885",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Ley Avellaneda\" 1885 efecto (combined query with Ley 17.604)"
+      ],
+      "note": "Nothing beyond legal and institutional history. Agrees with log r6-2."
+    },
+    {
+      "id": "argentina-ley-17-604-1967",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Argentina Ley 17.604 universidades privadas 1967 efecto matrícula estudio"
+      ],
+      "note": "Only the law text and amendment history. The original search found and a later review declined (declined-review-r6-2, no-effect-estimate) a historical enrollment-share description; I found nothing with a comparison."
+    },
+    {
+      "id": "argentina-plan-aprender-conectados-2018",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Aprender Conectados\" evaluación impacto",
+        "catalog: documented argentina-conectar-igualdad"
+      ],
+      "note": "Chequeado states no impact evaluation exists and that the CIECTI study is survey-based. Conectar Igualdad (documented) evaluations cover the 2010-2018 one-to-one netbook model, not this plan, so no relatedDocumented link is needed; the log made the same distinction."
+    },
+    {
+      "id": "argentina-plan-nacional-de-evaluacion-educativa-2020-2021-2021",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Argentina \"Plan Nacional de Evaluación Educativa\" 2020-2021 OR \"Aprender 2021\" evaluación efecto pandemia estudio"
+      ],
+      "note": "Studies (for example Templado, Económica UNLP) use Aprender 2021 data to estimate pandemic learning loss; none treats the evaluation plan as the intervention. Agrees with log b."
+    },
+    {
+      "id": "argentina-programa-nacional-de-habilidades-2025",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Argentina \"habilidades socioemocionales\" programa nacional 2025 Ministerio Capital Humano evaluación"
+      ],
+      "note": "Started 2025; only announcements. Buenos Aires City runs a separate SEL assessment. Agrees with log g."
+    },
+    {
+      "id": "argentina-programa-nacional-de-orquestas-y-coros-2022",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Programa Nacional de Orquestas y Coros Infantiles y Juveniles Argentina evaluación impacto estudiantes"
+      ],
+      "note": "Program pages and a small ethnographic study of a Buenos Aires orchestra (19 adolescents, no comparison, different program). Agrees with log g."
+    },
+    {
+      "id": "argentina-sistema-de-evaluacion-nacional-de-la-calidad-y-2016",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Aprender evaluación Argentina efecto publicación resultados escuelas devolución estudio causal"
+      ],
+      "note": "CIPPEC and press describe use of Aprender reports; the Ganimian feedback RCT predates Aprender and is the documented Salta trial the log already noted. No study treats the 2016 system as the intervention. Agrees with log b."
+    },
+    {
+      "id": "argentina-universidad-obrera-nacional-1948",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Universidad Obrera Nacional 1948 efecto graduados estudio cuantitativo movilidad"
+      ],
+      "note": "Histories (Koc Muñoz, Malatesta) only. The original search recorded two descriptive histories, later declined (declined-review-r6-2, no-effect-estimate); I agree neither has a comparison."
+    },
+    {
+      "id": "bahamas-education-act-1886-1886",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Bahamas Education Act 1886 OR 1908 OR 1836 Board of Education schools history enrolment effect"
+      ],
+      "note": "Histories (Pegg 1947 thesis, College of the Bahamas journal) only. Agrees with log r6-3."
+    },
+    {
+      "id": "bahamas-education-act-1908-1908",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Bahamas Education Act 1886 OR 1908 OR 1836 Board of Education schools history enrolment effect"
+      ],
+      "note": "Same as the 1886 act: descriptive histories and enrolment totals only. Agrees with log r6-3."
+    },
+    {
+      "id": "bahamas-education-act-of-1836-1836",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Bahamas Education Act 1886 OR 1908 OR 1836 Board of Education schools history enrolment effect"
+      ],
+      "note": "A College of the Bahamas article covers 1821-1836 and the Board of Public Instruction; descriptive. Agrees with log r8-4."
+    },
+    {
+      "id": "barbados-education-act-1890",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Barbados Education Act 1890 compulsory attendance colonial schooling study enrollment effect"
+      ],
+      "note": "Histories and enrolment counts (about 24,145 pupils around 1900) without a pre-1890 comparison. Agrees with log r6-3."
+    },
+    {
+      "id": "barbados-education-act-1981",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Barbados Education Act 1981 evaluation compulsory schooling age 16 effect (combined with Grenada query)"
+      ],
+      "note": "Legal summaries, UNESCO-IBE profile and a reform diagnosis only. Agrees with log e."
+    },
+    {
+      "id": "barbados-free-secondary-education-1962",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Barbados free secondary education 1962 effect enrollment economic study"
+      ],
+      "note": "Central Bank of Barbados growth-accounting papers and Jackman and Bynoe on returns to schooling do not isolate the 1962 fee abolition. The original search recorded Layne (2002), later declined (declined-review-r6-3, no-effect-estimate); I agree."
+    },
+    {
+      "id": "barbados-skills-for-the-future-ii-digital-transformation-2022",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Barbados \"Skills for the Future\" IDB evaluation impact BA-L1053 OR BA-L1018",
+        "IDB project pages BA-L1053, BA-T1142",
+        "catalog: documented barbados-skills-for-the-future-2012"
+      ],
+      "note": "BA-L1053 has only monitoring reports. The documented Skills for the Future (BA-L1016) completion report covers the first loan, a different operation. Agrees with log e."
+    },
+    {
+      "id": "barbados-technical-and-vocational-education-and-training-1993",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Barbados TVET Council evaluation impact training programme outcomes employment"
+      ],
+      "note": "TVET Council annual reports give outputs (persons trained, grants); the CDB TVET evaluation is regional and portfolio-level. Agrees with log e."
+    },
+    {
+      "id": "belize-belize-teachers-training-college-1965",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Belize Teachers' Training College evaluation trained teachers student outcomes study"
+      ],
+      "note": "Mullens (Belize third-grade math, teacher knowledge vs. pedagogical training) does not identify BTTC graduates; IDB Education Quality Program is in-service training. Agrees with log r6-1."
+    },
+    {
+      "id": "bolivia-reglamento-de-las-direcciones-departamentales-de-2011",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Bolivia \"Direcciones Departamentales de Educación\" decreto 813 evaluación (combined query)"
+      ],
+      "note": "Administrative regulation; nothing found. Agrees with log c."
+    },
+    {
+      "id": "bolivia-reglamento-general-de-universidades-privadas-2012",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Bolivia Decreto Supremo 1433 universidades privadas evaluación"
+      ],
+      "note": "Legal texts and press on authorizations only. Agrees with log g."
+    },
+    {
+      "id": "brazil-lei-n-11-645-2008",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Lei 11.645/2008 efeitos avaliação ensino história indígena afro-brasileira impacto estudantes",
+        "web: Brazil law mandatory Afro-Brazilian history curriculum 10.639 11.645 effect racial self-identification students difference-in-differences"
+      ],
+      "note": "Implementation and teaching-practice studies (Educação e Pesquisa 2020, Mneme 2014, theses) without outcome estimates. Agrees with log r8-1."
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-industrial-1942",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Decreto-Lei 4.073 1942 ensino industrial efeito econômico estudo escolas industriais impacto"
+      ],
+      "note": "Histories (Amorim 2013, Lemos Junior) only. The original search recorded a descriptive case study, later declined (declined-review-r6-2, no-effect-estimate); I agree."
+    },
+    {
+      "id": "brazil-pacto-nacional-pela-retomada-de-obras-e-de-2023",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Pacto Nacional pela Retomada de Obras\" avaliação impacto escolas creches"
+      ],
+      "note": "TCU monitoring and press on completion rates (about 20% after three years); no effect estimate. Started 2023. Agrees with log b."
+    },
+    {
+      "id": "brazil-rede-certifica-2024",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Rede Certifica\" avaliação"
+      ],
+      "note": "Nothing found; started 2024. Agrees with log b."
+    },
+    {
+      "id": "brazil-reforma-do-ensino-medio-lei-14-945-2024-2024",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Brazil \"Novo Ensino Médio\" OR \"Lei 14.945\" impact evaluation effect students 2025"
+      ],
+      "note": "MEC 2023-2025 implementation review and a flyer with before-and-after age-grade distortion figures (22.6% to 17.6%), not attributed with a comparison; academic work is documentary. Agrees with log b."
+    },
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "verdict": "MISS",
+      "searched": [
+        "web: bibliotecas escolares CRA impacto SIMCE evaluación",
+        "web: Strasser bibliotecas escolares CRA Simce lectura Concurso Políticas Públicas 2017 pdf",
+        "opened: uc.cl news item; Propuestas para Chile 2017 (Wayback copy of politicaspublicas.uc.cl PDF), chapter II; DIPRES EPG final report CRA (articles-189323)"
+      ],
+      "note": "The original search (log a) recorded only MINEDUC-OEI 2010, and the entry was declined because that study estimates no effect (declined-review.json, upgrades-a.json). It did not record Strasser, Narea and Martínez (2017), which estimates the effect of CRA library staffing on SIMCE with school fixed effects, and which the DIPRES 2019 EPG evaluation of CRA cites. The result is null: by the catalog rules this would support a documented entry with a null or low rating, not a positive one. Caveat for the operator: the treatment is a CRA component (having a CRA librarian), not the presence of a CRA library, and the authors say the associations cannot be read as causal.",
+      "study": {
+        "authors": [
+          "Katherine Strasser",
+          "Marigen Narea",
+          "Claudia Martínez"
+        ],
+        "year": 2017,
+        "title": "Gestión de las bibliotecas escolares y su relación con los resultados de lectura: cómo optimizar el uso de los recursos existentes",
+        "journal": "Propuestas para Chile, Concurso Políticas Públicas 2017, Centro de Políticas Públicas UC, chapter II, starting p. 42",
+        "url": "https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+        "urlOpened": "https://web.archive.org/web/2020id_/https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+        "methodology": "correlational (school panel with school fixed effects and lagged SIMCE, 2010-2015)",
+        "design": "Study 1 links the education-assistants staff database to school SIMCE Lenguaje results 2010-2015 and regresses scores on the presence (and the introduction or removal) of a CRA librarian with school fixed effects. Study 2 uses the 2011 CRA survey to predict later SIMCE change. Study 3 is a quasi-experimental evaluation of a foundation program in 75 schools (not CRA itself).",
+        "comparison": "Within-school changes in CRA staffing over time, across schools that do and do not add or lose a CRA librarian",
+        "mainEstimate": "No systematic relationship: the librarian coefficient changes sign across grades and is significant only in 8th grade; introducing a librarian has no effect on the change in SIMCE in any grade. Abstract: the three studies 'no mostraron una asociación consistente entre ninguna de las variables de las bibliotecas CRA utilizadas y los puntajes de las pruebas del SIMCE'.",
+        "whyQualifies": "It is about this program (CRA libraries in subsidized schools), it was opened, and it estimates an outcome (SIMCE reading) against a comparison (school fixed-effects panel)."
+      }
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-5-de-1981-1981",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Chile 1981 higher education reform institutos profesionales DFL 5 effect enrollment study"
+      ],
+      "note": "Histories (CLACSO, CEP, Donoso 2005) and aggregate enrollment growth; nothing isolates DFL 5. Agrees with log r7-4."
+    },
+    {
+      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Instituto Nacional Chile 1813 OR \"Universidad de Chile\" 1842 fundación efecto estudio cuantitativo élites educación historia económica"
+      ],
+      "note": "Institutional histories only. Agrees with log r9-1."
+    },
+    {
+      "id": "chile-universidad-de-chile-1842",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Instituto Nacional Chile 1813 OR \"Universidad de Chile\" 1842 fundación efecto estudio cuantitativo élites educación historia económica"
+      ],
+      "note": "Institutional histories only. Agrees with log r6-2."
+    },
+    {
+      "id": "colombia-ley-2307-de-2023-2023",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Ley 2307 de 2023\" gratuidad evaluación impacto",
+        "web: \"Matrícula Cero\" OR \"gratuidad\" educación superior pública Colombia efecto matrícula evaluación diferencias en diferencias",
+        "web: \"política de gratuidad\" Colombia educación superior pública efecto deserción acceso estudio econométrico 2024 2025",
+        "catalog: documented colombia-generacion-e"
+      ],
+      "note": "Only MEN coverage figures (96-97% of public undergraduate enrollment). Generación E (documented) holds a MEN 2022 descriptive note on \"Generación E y gratuidad\" that estimates no effect and predates the law, so it is not evidence for this entry. Agrees with log c."
+    },
+    {
+      "id": "colombia-plan-nacional-de-orientacion-escolar-2021",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Colombia \"Plan Nacional de Orientación Escolar\" evaluación orientadores escolares efecto"
+      ],
+      "note": "Plan documents, staffing figures and small local studies of vocational guidance in Bogotá not tied to the plan. Agrees with log h."
+    },
+    {
+      "id": "costa-rica-crea-subsistema-educacion-indigena-1993",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Costa Rica educación indígena subsistema decreto 22072 evaluación resultados estudiantes indígenas",
+        "web: Decreto 37801-MEP deroga Decreto 22072-MEP subsistema educación indígena",
+        "opened: FAOLEX text of Decreto 22072"
+      ],
+      "note": "MEP statistics and Estado de la Educación chapters describe outcomes in indigenous territories without a comparison attributable to the decree. SCOPE (unverified): Decreto 37801-MEP of 2013 reformed the subsystem; I could not confirm whether it repealed 22072, which the entry shows as active with no end year. Worth a check on SCIJ."
+    },
+    {
+      "id": "costa-rica-creacion-del-programa-nacional-de-educacion-2001",
+      "verdict": "UNCLEAR",
+      "searched": [
+        "web: Costa Rica programa prevención drogas escuelas Ley 8093 evaluación efectividad estudiantes",
+        "web: \"Aprendo a valerme por mí mismo\" IAFA evaluación efecto consumo estudiantes",
+        "opened: Bejarano, Ugalde and Morales 2005 (Redalyc PDF); MEP Departamento de Análisis Estadístico 2020 bulletin on prevention programs 2014-2019"
+      ],
+      "note": "Candidate: Bejarano, Ugalde and Morales (2005), \"Evaluación de un programa escolar en Costa Rica basado en habilidades para vivir\", Adicciones 17(1):71-80, https://www.redalyc.org/pdf/2891/289122018008.pdf. Quasi-experimental pretest-posttest of \"Trazando el Camino\" in 12 treatment and 12 control public secondary schools (1,879 pretest, 920 posttest, 7th-9th grade, 2001-2002): life-skill scores improved in both groups, and last-month drug use did not change significantly except alcohol in the treated group. I cannot judge whether it evaluates this policy: Trazando el Camino started in 1999 under IAFA leadership with MEP and CENADRO, before Ley 8093 (2001) created the MEP program; the MEP bulletin lists several separate prevention programs (IAFA, ICD, DARE) without naming Trazando el Camino or the law. The original search (log a) did not record it. If the operator decides the law's program absorbed Trazando el Camino, this becomes a MISS with a null result."
+    },
+    {
+      "id": "costa-rica-ley-de-creacion-de-la-universidad-nacional-1973",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Universidad Nacional Costa Rica creación 1973 efecto acceso educación superior estudio OR evaluación impacto"
+      ],
+      "note": "Histories of the UNA and its regional campuses (Revista de Historia, Diálogo) without a comparison. Agrees with log a."
+    },
+    {
+      "id": "dominica-clifton-dupigny-community-college-1983",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Antigua State College OR Dominica State College OR \"Clifton Dupigny\" evaluation graduates outcomes study"
+      ],
+      "note": "Merger histories only. Agrees with log r8-4."
+    },
+    {
+      "id": "dominica-dominica-state-college-act-2002-2002",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Antigua State College OR Dominica State College OR \"Clifton Dupigny\" evaluation graduates outcomes study"
+      ],
+      "note": "Only descriptive sources. Possible SCOPE (unverified, from a search snippet of a UWI/BNCCDE paper): it cites the \"Dominica State College Act # 4 of 2000\" with establishment in 2002, while the entry says Act No. 4 of 2002. Worth checking against the gazetted act. Agrees with log i on evidence."
+    },
+    {
+      "id": "dominican-republic-decreto-que-declara-de-alta-prioridad-2023",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: República Dominicana \"Decreto 365-23\" reforma educativa (combined query)"
+      ],
+      "note": "Decree text and SITEAL profile only. Agrees with log c."
+    },
+    {
+      "id": "dominican-republic-ordenanza-6-2000-que-establece-el-2000",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: INAFOCAM formación docente evaluación de impacto República Dominicana IDEICE"
+      ],
+      "note": "OEI evaluative study of the Formación Docente de Excelencia program (a specific program, competency assessment of graduates), CAF self-assessments, and a Murcia thesis; none evaluates the ordinance. Agrees with log h."
+    },
+    {
+      "id": "dominican-republic-plan-decenal-de-educacion-superior-2008-2008",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: República Dominicana \"Plan Decenal de Educación Superior 2008-2018\" evaluación resultados"
+      ],
+      "note": "Plan volumes and a CES 2026 report on the 2014 education pact; no outcome evaluation of the plan. Agrees with log c."
+    },
+    {
+      "id": "dominican-republic-plan-nacional-de-alfabetizacion-2012",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: \"Quisqueya Aprende Contigo\" evaluación de impacto",
+        "web: Quisqueya Aprende Contigo participantes aprendizajes evaluación pre post OEI volumen alfabetizandos",
+        "opened: OEI 2020 informe ejecutivo (análisis de resultados); OEI \"Aprendo y construyo futuro\" (2016)"
+      ],
+      "note": "The OEI 2020 results report tracks the national illiteracy rate across ENHOGAR/ENA vintages (down more than eight points in under a decade) without a comparison or measurement by participation, and itself recommends an impact evaluation; the learning systematization is qualitative. Agrees with log h, which saw the same two documents."
+    },
+    {
+      "id": "dominican-republic-programa-de-alfabetizacion-de-la-zona-2000",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Programa de Alfabetización Zona Fronteriza Samaná PROALFSA evaluación"
+      ],
+      "note": "Only listed in the OEI QAC systematization; MEPyD border-zone census trends postdate the program. Agrees with log r7-2."
+    },
+    {
+      "id": "dominican-republic-reglamento-del-estatuto-del-docente-2003",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: República Dominicana Estatuto del Docente concursos de oposición efecto calidad docente evaluación impacto"
+      ],
+      "note": "Regulatory guides, PREAL and World Bank descriptions of the teacher career; no effect estimate. Agrees with log c."
+    },
+    {
+      "id": "dominican-republic-resolucion-132-2013-que-establece-la-2013",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: PREPARA República Dominicana educación de adultos evaluación de impacto",
+        "web: \"PREPARA\" MINERD educación media adultos estudio resultados egresados evaluación IDEICE"
+      ],
+      "note": "IDEICE 2025 \"Educación que cambia vidas\" is a perception study of PREPARA participants (over 80% report positive impact), no comparison and not about the fee abolition. Agrees with log j."
+    },
+    {
+      "id": "ecuador-agenda-educativa-digital-2021-2025-2021",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Ecuador \"Agenda Educativa Digital\" evaluación impacto",
+        "opened: Gallardo Ríos et al. 2025, Magazine de las Ciencias 10(1)"
+      ],
+      "note": "The 2025 article is a qualitative documentary review. The ministry's laptop and tablet impact evaluation concerns device deliveries under the earlier 2017-2021 agenda, not this plan. Agrees with log d."
+    },
+    {
+      "id": "ecuador-ley-organica-reformatoria-a-la-ley-organica-de-2018",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Ecuador reforma LOES 2018 acceso educación superior efecto evaluación examen Ser Bachiller eliminación",
+        "catalog: documented ecuador-ley-organica-de-educacion-superior-2010"
+      ],
+      "note": "A PUCE thesis studies Ser Bachiller as an access barrier in 2018-2020 descriptively; no estimate of the 2018 amendments. The documented 2010 LOES entry covers the original law; the log saw it and did not link it, which I agree with."
+    },
+    {
+      "id": "ecuador-plan-nacional-masivo-de-alfabetizacion-y-1963",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Ecuador \"Plan Nacional Masivo de Alfabetización\" 1963 evaluación resultados analfabetismo"
+      ],
+      "note": "Histories and the 1963 Revista Ecuatoriana de Educación; the UNESCO 2009 overview gives national trends only. Agrees with log r6-2."
+    },
+    {
+      "id": "grenada-accreditation-amendment-act-2014-2014",
+      "verdict": "CONFIRMED_NONE",
+      "searched": [
+        "web: Grenada National Accreditation Board evaluation (combined with Barbados query)"
+      ],
+      "note": "Renaming amendment; only GNAB directory entries and news. Agrees with log i."
+    }
+  ]
+}
