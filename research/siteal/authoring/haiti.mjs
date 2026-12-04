@@ -206,7 +206,7 @@ export const G = [
   },
   {
     name: "National Office for Literacy and Community Action (creation decree)", nameLocal: "Décret du 23 janvier 1969",
-    instrument: {"type":"decree","reference":"Décret du 23 janvier 1969, Le Moniteur nº 10, 30 janvier 1969"},
+    instrument: {"type":"decree","reference":"Décret du 23 janvier 1969, Le Moniteur nº 9, 30 janvier 1969"},
     yearStart: 1969, yearEnd: 1986, active: false,
     types: ["adult-ed","governance"], pops: ["all"],
     summary: "Reorganized the community education office as an autonomous office for adult literacy and community development.",

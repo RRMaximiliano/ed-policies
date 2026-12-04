@@ -1,0 +1,51 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "dominican-republic-ley-organica-de-ensenanza-publica-1918",
+      "verdict": "OK",
+      "current": "Organized public instruction into primary, secondary, normal, vocational, special and university branches.",
+      "note": "OECD 2008 lists the laws that Order 145 put in force and quotes the six branches; Law 2909 of 1951, article 89, repeals it expressly. Separate from the existing administration law entry from the same order."
+    },
+    {
+      "id": "dominican-republic-ley-general-de-estudios-1918",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Set the courses of study for primary, secondary, teacher training, vocational, special and university education.",
+      "evidenceUrl": "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+      "evidenceQuote": "La Ley General de Estudios dispone el currículo de los estudios primarios elementales y superiores; de los estudios secundarios",
+      "note": "Removed from the authoring table. Order 145 split the 1918 system into separate laws: the organic law set the branches, the administration law the governing bodies (both in the catalog) and this law the curriculum of each level. A curriculum statute is out of scope. Audit item set to out-of-scope."
+    },
+    {
+      "id": "dominican-republic-ley-para-la-ensenanza-universitaria-1918",
+      "verdict": "OK",
+      "current": "Organized university teaching by defining the faculties and governing bodies of the University of Santo Domingo.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1937,
+          "correct": null,
+          "evidenceUrl": "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+          "note": "The report describes the 1918 law and then Law 1398 of 1937 but never says the later law replaced or repealed it; the 1937 compilation was not online (bibliotecadelcongreso 1937 volumes return 404). yearEnd dropped; status stays ended."
+        }
+      ]
+    },
+    {
+      "id": "dominican-republic-ley-num-418-1932",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Revised the statutory framework for courses of study established by the 1918 General Studies Law.",
+      "evidenceUrl": "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+      "evidenceQuote": "la Ley General de Estudios, del 5 de abril de 1918, (N9 145) y la modificación que de la última hiciera la Ley N9 418",
+      "note": "Removed from the authoring table. Law 418 amended the 1918 General Studies Law (the curriculum law, also out of scope); the 1951 repeal clause and the UNAPEC thesis describe it only as a new general studies law, and no text shows it did more. Audit item set to out-of-scope."
+    },
+    {
+      "id": "dominican-republic-acuerdo-de-creacion-del-instituto-1962",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established a higher institute for training in agriculture and related fields through an agreement with APEDI and USAID.",
+      "evidenceUrl": "https://www.isa.edu.do/sobre-isa/?section=historia",
+      "evidenceQuote": "Inauguración del Instituto Superior de Agricultura (ISA), para el otorgamiento de títulos de \"Bachiller Agrícola\"",
+      "note": "Removed from the authoring table. An agreement (text not found) among the State, a private association (APEDI) and USAID that set up one private school awarding the secondary-level Bachiller Agrícola; the summary called it a higher institute. A single private school; the instrument type was also wrong (program for an agreement). Its 1986 recognition as a university (Decree 651) would be the higher-education instrument. Audit item set to out-of-scope."
+    }
+  ]
+}

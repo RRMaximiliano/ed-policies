@@ -62,19 +62,6 @@ const G = [
     urls: ["https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1962/1962-0015/1962-0015.pdf"],
     note: "Act 57 of 1963 amended the 1962 framework. The consolidated statute attributes the ministerial transfer and January 1964 transition to that amendment. The 2026 Act revoked the consolidated chapter.",
   },
-  {
-    name: "Education Officers’ Salaries and Allowances Act", nameLocal: "Education (Officers’ Salaries and Allowances) Act",
-    instrument: {"type":"law","reference":"No. 30 of 1964"},
-    yearStart: 1964, active: false,
-    types: ["teacher-reform"], pops: ["teachers"],
-    summary: "Set salaries and allowances for education officers in designated public posts.",
-    yearUrl: "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
-    yearExpect: ["30 of 1964 Education (Officers Salaries and Allowances) Act 1964"],
-    statusUrl: "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
-    statusExpect: ["Education (Officers Salaries and Allowances) Act 1964 R. 9 of 1969"],
-    urls: ["https://bs.vlex.com/vid/education-officers-salaries-allowances-42457176","https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1969/1969-0009/1969-0009.pdf"],
-    note: "The official table records repeal by Public Service Act 9 of 1969. The statutory reprint supplies the salary scales. The revised Public Service Act gives a retrospective commencement date of 1 July 1967, but it omits the repeal clause. The effective repeal date could not be verified.",
-  },
 
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
