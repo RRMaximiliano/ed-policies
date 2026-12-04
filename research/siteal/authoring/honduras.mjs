@@ -38,6 +38,10 @@ const BECAS = `${TSC}Acuerdo-0573-SE-2022.pdf`;
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'cienciassociales.unah.edu.hn') return "Universidad Nacional Autónoma de Honduras (historical study)";
+  if (h === 'digitallibrary.un.org' && url.includes('CRC_C_65_Add.2-ES')) return "Government of Honduras (report to the United Nations)";
+  if (h === 'hn.vlex.com' && url.endsWith('/484577634')) return "Supreme Court of Honduras (vLex copy)";
+  if (h === 'www.tsc.gob.hn' && url.endsWith('/43-2014-DFEP-ESNACIFOR.pdf')) return "Tribunal Superior de Cuentas";
   if (h === 'hdr.undp.org') return "United Nations Development Programme";
   if (h === 'www.fao.org') return "FAO";
   if (h === 'www.iadb.org' || h.endsWith('.iadb.org')) return "Inter-American Development Bank";
@@ -596,6 +600,71 @@ const G = [
     statusExpect: ["La evaluación final de resultados del Plan EFA (EFA, 2003-2015)"],
     urls: ["https://documents.worldbank.org/curated/en/451931468136188771/pdf/35005.pdf"],
     note: "The Fast Track Initiative’s endorsement annex dates Honduras to 2002. The final evaluation cites the September 2002 plan, November selection and the 2003–2015 operating period.",
+  },
+  // Historical instruments, 1900–1969.
+  {
+    name: "First national adult literacy campaign (Gálvez administration)",
+    nameLocal: "Campaña Nacional de Alfabetización de Adultos",
+    instrument: { "type":"program","reference":"Orden del Ministerio de Educación, 1950" },
+    yearStart: 1950,
+    yearEnd: 1951,
+    active: false,
+    types: ["adult-ed"],
+    pops: ["rural"],
+    summary: "Opened literacy centers to teach adults reading, writing and basic arithmetic, with a focus on rural communities.",
+    yearUrl: "https://cienciassociales.unah.edu.hn/dmsdocument/15806-robin-cruz-del-cid-pdf",
+    yearExpect: ["para 1950 se inició una campaña de alfabetización"],
+    statusUrl: "https://cienciassociales.unah.edu.hn/dmsdocument/15806-robin-cruz-del-cid-pdf",
+    statusExpect: ["El trabajo de alfabetización duró tres meses"],
+    note: "The historical study dates the ministry’s November 1950 rollout and records that the first campaign lasted three months. Later work was reorganized around fundamental education.",
+  },
+  {
+    name: "General Primary Education Regulation",
+    nameLocal: "Reglamento General de Educación Primaria",
+    instrument: { "type":"decree","reference":"Acuerdo 4118-EP, 15/12/1967" },
+    yearStart: 1967,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary"],
+    summary: "Regulated compulsory and free primary schooling, including the structure of schools, enrollment, teaching and supervision.",
+    yearUrl: "https://digitallibrary.un.org/record/265347/files/CRC_C_65_Add.2-ES.pdf",
+    yearExpect: ["4118 de 15 de diciembre de 1967","Reglamento General de Educación Primaria"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/reglamento_general_ley_de_educacion.pdf",
+    statusExpect: ["REGLAMENTO DEL NIVEL DE EDUCACIÓN BÁSICA","17 DE SEPTIEMBRE DEL 2014"],
+    note: "The 1967 regulation is available in transcription. The 2014 Gazette gives the later rules for basic education, which incorporated primary schooling. The ministry index gives 2013 as the old regulation’s last year, but the actual repeal date was not confirmed in the gazette.",
+  },
+  {
+    name: "Teachers’ Career and Ranking Law",
+    nameLocal: "Ley de Escalafón del Magisterio",
+    instrument: { "type":"law","reference":"Decreto 127 de 1968" },
+    yearStart: 1968,
+    yearEnd: 1997,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a national teaching career framework with rules on appointments, professional ranks and employment conditions.",
+    yearUrl: "https://hn.vlex.com/vid/484577634",
+    yearExpect: ["Ley del Escalafón del Magisterio","Decreto numero 127 del Congreso Nacional","26 de diciembre de 1968"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11181.pdf",
+    statusExpect: ["Esta Ley deroga la Ley de Personal y Escalafón del Magisterio"],
+    note: "The 1971 gazette amendment and a later Supreme Court decision identify Decree 127 as a 1968 act, but give different days and months. Article 100 of the 1997 Teacher Statute repealed the law.",
+  },
+  {
+    name: "National School of Forest Sciences founding agreement",
+    nameLocal: "Escuela Nacional de Ciencias Forestales",
+    acronym: "ESNACIFOR",
+    instrument: { "type":"decree","reference":"Acuerdo 15-EP, 06/01/1969" },
+    yearStart: 1969,
+    yearEnd: 1993,
+    active: false,
+    types: ["tvet","governance"],
+    pops: ["tertiary"],
+    summary: "Created a national school to train forestry technicians.",
+    yearUrl: "https://www.tsc.gob.hn/wp-content/uploads/43-2014-DFEP-ESNACIFOR.pdf",
+    yearExpect: ["Escuela Nacional de Ciencias Forestales","6 de enero de 1969"],
+    statusUrl: "https://www.tsc.gob.hn/wp-content/uploads/43-2014-DFEP-ESNACIFOR.pdf",
+    statusExpect: ["en 1993 con el Decreto Legislativo Nº 136-93 se convierte en una entidad descentralizada"],
+    note: "The Tribunal Superior de Cuentas identifies the original executive agreement and the 1993 decree that refounded the school as a decentralized institution with its own legal personality.",
   },
 ];
 
