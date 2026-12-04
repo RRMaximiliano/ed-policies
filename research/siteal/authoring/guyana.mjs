@@ -30,6 +30,38 @@ function label(url) {
 }
 
 const G = [
+  // Round 16 recoveries from the historical audit.
+  {
+    name: "Primary Tops",
+    nameLocal: "Secondary departments in primary schools",
+    instrument: {"type": "program", "reference": "Establishment of secondary departments in primary schools"},
+    yearStart: 1962,
+    active: true,
+    types: ["access"],
+    pops: ["primary", "secondary"],
+    summary: "Offers lower-secondary classes in primary schools in areas with limited secondary-school access.",
+    yearUrl: "https://www.stabroeknews.com/2025/05/11/opinion/editorial/ngsa-3/",
+    yearExpect: ["in 1962 secondary departments in the primary schools were created", "Primary Tops"],
+    statusUrl: "https://en.education.gov.gy/news/guyana-moves-closer-to-universal-secondary-education-as-new-schools-near-completion",
+    statusExpect: ["replacing primary tops"],
+    note: "Stabroek’s education history dates the creation of the departments. The 1963 UNESCO survey documents the new secondary departments in all-age schools during 1962–63. The ministry’s 2026 update reports their gradual replacement with full secondary schools.",
+    urls: ["https://parliament.gov.gy/documents/documents-laid/12315-report_of_the_unesco_educational_survey_mission_to_british_guiana_for_the_year_1963.pdf"],
+  },
+  {
+    name: "Guyana Nursery Education Programme",
+    nameLocal: "Guyana Nursery Education Programme",
+    instrument: {"type": "program", "reference": "Ministry of Education launch of the Guyana Nursery Education Programme"},
+    yearStart: 1976,
+    active: true,
+    types: ["early-childhood", "access"],
+    pops: ["early-childhood"],
+    summary: "Provides public nursery education for young children before they enter primary school.",
+    yearUrl: "https://parliament.gov.gy/documents/hansards/5th_sitting_april_1982.pdf",
+    yearExpect: ["take over of nursery education in September, 1976"],
+    statusUrl: "https://en.education.gov.gy/news/guyana-launches-nursery-curriculum-training",
+    statusExpect: ["since nursery education was introduced in Guyana in 1976", "nationwide curriculum scale-up"],
+    note: "The ministry dates the named nationwide programme to 1976 and describes continuing nursery education under updated curricula in 2024. The programme provides services separately from the constitutional amendment authorizing the transfer of aided schools.",
+  },
   // Round 14 education instruments, 1970-1989.
   {
     name: "Council of Legal Education Act",
@@ -533,7 +565,7 @@ const G = [
     pops: ["all"],
     yearUrl: "https://parliament.gov.gy/documents/documents-laid/12317-sessional_paper_no._1_of_1968-educational_policy.pdf",
     yearExpect: ["EDUCATION POLICY", "1968"],
-    note: "The January 1975 National Assembly debate still cites the 1968 White Paper on the dual-control question. The 1976 reorganisation changed school ownership, and the ministry's subsequent strategic plan distinguishes policy periods and lists plans from 1990 onward. These sources do not name the successor to the complete 1968 framework or date its replacement.",
+    note: "Searched Guyana’s parliamentary Hansards and subsequent education plans. The 1975 speech still applies the 1968 paper to dual control, and the later policy census lists a 1990–95 State Paper without identifying it as successor to the entire 1968 policy.",
   },
   {
     name: "Guyana Industrial Training Centre",

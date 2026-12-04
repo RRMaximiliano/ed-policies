@@ -123,7 +123,7 @@ const gaps = [
     summary: "Required parents to provide elementary instruction and authorized courts to order attendance in specified circumstances.",
     yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
     yearExpect: ["THE ELEMENTARY INSTRUCTION ORDINANCE, 1888", "No. 11— of 1888"],
-    note: "The Board of Education survey reproduces No. 11 of 1888 under its official short title, Elementary Instruction Ordinance. It describes the duty to provide instruction and reports that enforcement failed. Smith identifies the 1920 law as repeating the attendance requirement, without identifying repeal of No. 11.",
+    note: "Compared the text of No. 11 of 1888 in the Board of Education survey with Smith’s account of the 1920 and 1947 attendance ordinances and the 2005 repeal of Cap. 85. The repetition of compulsory attendance leaves the 1888 ordinance’s legal end unclear.",
   },
   {
     name: "Primary Education Ordinance (1907)",
@@ -136,7 +136,7 @@ const gaps = [
     summary: "Reclassified primary schools eligible for public support and extended pension eligibility to teachers in combined and lower division schools.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1907 the colonial government reclassified schools", "1907 ordinance"],
-    note: "Smith and the UWI education bibliography identify No. 14 of 1907. The 1936 consolidating ordinance appears in NYU’s Grenada finding aid, whose description supplies no repeal clause or reference to No. 14.",
+    note: "The Grenada National Archives inventory points to the 1911 and 1935 revised statutes. NYU identifies the 1936 consolidating ordinance at pp. 217–228. The relevant enacted text or repeal table remains unavailable online.",
   },
   {
     name: "Compulsory Education Ordinance (1920)",
@@ -149,7 +149,7 @@ const gaps = [
     summary: "Required school attendance from ages 6 to 14.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1920 the Compulsory Education Ordinance made school attendance mandatory"],
-    note: "Smith identifies the 1947 measure as another compulsory ordinance and says its officers enforced the existing attendance rule. That account leaves open whether the 1920 statute was replaced or retained alongside the 1947 measure.",
+    note: "Smith says the 1947 ordinance appointed attendance officers to enforce the existing requirement. The 1997 state report cites Chap. 85 for compulsory schooling but does not identify No. of 1920 or say whether that ordinance was consolidated or repealed separately.",
   },
   {
     name: "Compulsory Education Ordinance (1947)",
@@ -162,7 +162,7 @@ const gaps = [
     summary: "Appointed attendance officers to enforce compulsory school attendance.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["In 1947 under another Compulsory Education Ordinance", "School Attendance Officers were appointed"],
-    note: "The UWI bibliography identifies Chapter 85 in the 1990 revision and section 185 repeals it in 2005. The UN survey records district enforcement in 1952, but does not identify the 1947 ordinance as the source of Chapter 85.",
+    note: "The Grenada Parliament’s s. 185 expressly repeals Chap. 85 and the 1997 state report gives its compulsory ages. Smith attributes creation of attendance officers to 1947, while the UWI bibliography lists the revised chapter. The 1958 or 1990 revised-law header is needed to confirm the original year.",
   },
   {
     name: "Grenada Teachers College",
@@ -219,7 +219,7 @@ const gaps = [
     summary: "Consolidated education law and exempted teachers in government schools from a requirement to provide religious instruction.",
     yearUrl: "https://d3u0uyr8awu1bx.cloudfront.net/wp-content/uploads/sites/93/2023/10/02002542/M-Education-and-Society-in-the-Creole-Caribbean-2008.pdf",
     yearExpect: ["the Education Ordinance of 1936 laid down that religious instruction"],
-    note: "NYU’s Grenada finding aid identifies a 1936 ordinance amending and consolidating education law. The revised Act and Grenada’s UN report identify the 1976 Act as Chapter 84 without dating the repeal of the 1936 ordinance.",
+    note: "The NYU finding aid identifies the 1936 text and page range, and the Grenada National Archives lists the 1958 revised laws. Could not retrieve the 1936 text or a 1976 repeal schedule tying it to Chap. 84.",
   },
   {
     name: "Head Teachers’ Pension Ordinance",

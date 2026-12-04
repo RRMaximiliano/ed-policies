@@ -34,6 +34,23 @@ function label(url) {
 }
 
 const G = [
+  // Round 16 recoveries from the historical audit.
+  {
+    name: "Emergency Training Course for Teachers",
+    nameLocal: "Emergency Training Course",
+    instrument: {"type": "program", "reference": "Government introduction of the Emergency Training Course"},
+    yearStart: 1958,
+    yearEnd: 1963,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers", "primary"],
+    summary: "Provided one year of non-residential training for teachers already in the classroom.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/05081d51-6c3b-4276-b89a-284da4a93453/content",
+    yearExpect: ["Emergency Training Course was inaugurated in January 1958", "The primary objective of this scheme"],
+    statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/05081d51-6c3b-4276-b89a-284da4a93453/content",
+    statusExpect: ["In 1963, this one-year course was replaced by a two-year course of study", "Emergency training which ended in 1962"],
+    note: "The UWI teacher-education history reports that the one-year course ran from 1958 through 1962 and identifies its replacement by a two-year course in 1963. The row covers the national training scheme offered at the Port of Spain Emergency College. The report’s separate account of the committee that recommended it gives an inconsistent year.",
+  },
   // Round 14 education instruments, 1970-1989.
   {
     name: "Metal Industries Company",

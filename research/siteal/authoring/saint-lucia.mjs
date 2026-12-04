@@ -105,7 +105,7 @@ const G = [
     summary: "Provided the statutory basis for rules governing primary schools.",
     yearUrl: colonialOrdinances,
     yearExpect: ["No. 22 of 1889", "The Education Ordinance, 1889."],
-    note: "The 1905 survey describes the 1901 school code as operating under the 1889 ordinance. The Attorney General’s revised laws and current Education Act revision papers establish the 1977-to-1999 succession, without identifying the ordinance that displaced No. 22 of 1889.",
+    note: "The IALS holdings guide identifies the 1916 and 1957 revised ordinances and a UWI consolidated statute index. The Attorney General’s online revisions do not identify when the 1889 framework was displaced. The earlier volumes or the repeal clause of the 1977 Act are needed.",
   },
   {
     name: "Elementary Instruction Ordinance (1889)",
@@ -118,7 +118,7 @@ const G = [
     summary: "Regulated elementary instruction.",
     yearUrl: colonialOrdinances,
     yearExpect: ["THE ELEMENTARY INSTRUCTION ORDINANCE, 1889"],
-    note: "The 1905 survey confirms a separate ordinance requiring elementary instruction and describes a failed enforcement effort in 1898. The revised education statute does not identify repeal of the earlier compulsory-instruction law.",
+    note: "The 1905 government survey reproduces the 1889 Elementary Instruction Ordinance. IALS identifies the later revised laws holdings, but no accessible repeal schedule links this particular compulsory-instruction ordinance to a later Act.",
   },
   {
     name: "Colonial Development and Welfare teacher training scheme",

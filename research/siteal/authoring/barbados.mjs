@@ -30,6 +30,7 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://mrd.gov.bb/About") return "Barbados Media Resource Department";
   if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12";
   if (url.includes('M-Barbados-Education-for-All-2015-National-Review.pdf')) {
     return 'Barbados Ministry of Education, Education for All 2015 National Review';
@@ -51,6 +52,74 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 16 recoveries from the historical audit.
+  {
+    name: "Elementary teacher appointment reform (1944)",
+    nameLocal: "Education (Amendment) Act, 1944",
+    instrument: {"type": "law", "reference": "Act 1944-18 (former Cap. 41)"},
+    yearStart: 1944,
+    yearEnd: 1983,
+    active: false,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers", "primary"],
+    summary: "Transferred the appointment of public elementary teachers to the Governor and brought them into the civil service.",
+    yearUrl: "https://library.barbadosparliament-laws.com/chronological_table_of_statutes.pdf",
+    yearExpect: ["1944-18", "Education (Amendment)"],
+    statusUrl: "https://library.barbadosparliament-laws.com/interactive/Cap_41.html",
+    statusExpect: ["the Education Acts", "Education (Loan Fund) Act are repealed", "31st May, 1983"],
+    urls: ["https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download", "https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/58033ff6-23da-4425-b494-59196dfb0fab/content"],
+    note: "The Education Ministry history dates the civil-service transition to 1944. The Manitoba history cites 1944-18 for the statute transferring appointments to the Governor. The statute table places the amendment in former Cap. 41 and lists Act 1981-25 as its repeal. Section 67 took effect in 1983.",
+  },
+  {
+    name: "Reconstitution of the Board of Education (1956)",
+    nameLocal: "Education (Amendment) Act, 1956",
+    instrument: {"type": "law", "reference": "Act 1956-11 (former Cap. 41)"},
+    yearStart: 1956,
+    yearEnd: 1983,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Reconstituted the Board of Education and provided for five committees.",
+    yearUrl: "https://library.barbadosparliament-laws.com/chronological_table_of_statutes.pdf",
+    yearExpect: ["1956-11", "Education (Amendment)"],
+    statusUrl: "https://library.barbadosparliament-laws.com/interactive/Cap_41.html",
+    statusExpect: ["the Education Acts", "Education (Loan Fund) Act are repealed", "31st May, 1983"],
+    urls: ["https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download"],
+    note: "The Education Ministry history describes the board and its constituent committees. The statute table assigns the amendment to former Cap. 41 and names Act 1981-25, whose repeal provision commenced in 1983.",
+  },
+  {
+    name: "Government Scholarships and Exhibitions Act",
+    nameLocal: "Government Scholarships and Exhibitions Act",
+    instrument: {"type": "law", "reference": "Act 1959-31"},
+    yearStart: 1959,
+    yearEnd: 1975,
+    active: false,
+    types: ["higher-ed-access", "financing"],
+    pops: ["tertiary"],
+    summary: "Consolidated the existing laws on government scholarships and exhibitions.",
+    yearUrl: "https://library.barbadosparliament-laws.com/chronological_table_of_statutes.pdf",
+    yearExpect: ["1959-31", "Government Scholarships & Exhibitions"],
+    statusUrl: "https://library.barbadosparliament-laws.com/chronological_table_of_statutes.pdf",
+    statusExpect: ["1959-31", "Government Scholarships & Exhibitions", "1968-51 1975-23 1961-26"],
+    urls: ["https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download"],
+    note: "The Education Ministry history describes the consolidation. The Law Revision Commissioner’s table names the Education Act 1975-23 (former Cap. 41A) as the repealer. No separate commencement date for that repeal surfaced.",
+  },
+  {
+    name: "Audio-Visual Aids Department",
+    nameLocal: "Audio-Visual Aids Department",
+    instrument: {"type": "law", "reference": "Parliamentary establishment of the Audio-Visual Aids Department, 1969"},
+    yearStart: 1969,
+    active: true,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Provides teachers and students with educational media and learning resources through the department now called the Media Resource Department.",
+    yearUrl: "https://mrd.gov.bb/About",
+    yearExpect: ["Audio Visual Aids Department", "fully established by an Act of Parliament in 1969"],
+    statusUrl: "https://mrd.gov.bb/About",
+    statusExpect: ["was renamed The Media Resource Department in 2008", "resource support to teachers and students"],
+    urls: ["https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download"],
+    note: "The department dates its establishment by Parliament to 1969 and its renaming to 2008. The ministry chronology gives 1970 for the first educational telecasts and links them to the department’s studios. The instrument number and the status of the original television service on its own were not located.",
+  },
   // Round 14 education instruments, 1970-1989.
   {
     name: "Council of Legal Education Act",

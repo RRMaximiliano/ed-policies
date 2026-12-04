@@ -23,10 +23,17 @@
   "https://cidh.oas.org/countryrep/suriname85eng/chap.8.htm": {
     "status": 200,
     "contentType": "text/html",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
-      "In 1984 the Government commenced a literacy program": true
+      "In 1984 the Government commenced a literacy program": true,
+      "In 1984 the Government commenced a literacy program for children and adults called Alfa 84": true
     }
+  },
+  "https://digitallibrary.un.org/record/162701/files/E_1990_5_Add.20-ES.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
   },
   "https://ecois.sr/portfolio/implementeren-van-een-digitale-leeromgeving-moodle/": {
     "status": 200,
@@ -362,6 +369,15 @@
       "SIVIS officieel opgericht": true
     }
   },
+  "https://static1.squarespace.com/static/5eac1fed211fff29b8d37ffa/t/5eb2faef951ceb235bc6bece/1729472295155/NDP%2BKRANT%2BDIGITAAL.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "eind 1985 ALFA84 abrupt beëindigd": true,
+      "regeringswisseling": true
+    }
+  },
   "https://suriname.nu/301ges/eeuw12.html": {
     "status": 200,
     "contentType": "text/html",
@@ -509,10 +525,15 @@
   "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-02",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "De thans nog geldende Universiteitswet": true,
-      "zoals gewijzigd bij (S.B. 1982 no. 139)": true
+      "zoals gewijzigd bij (S.B. 1982 no. 139)": true,
+      "S.B. 1983 no. 35": true,
+      "Decreet Voorlopige Voorzieningen": true,
+      "Vervalt bij de inwerkingtreding van de": true,
+      "nieuwe Universiteitswet": true,
+      "S.B. 1983 no. 35 Decreet Voorlopige Voorzieningen": false
     }
   },
   "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf#page=28": {
@@ -548,6 +569,15 @@
       "WET van 22 september 1960 tot regeling van het Lager Onderwijs in Suriname": true,
       "G.B. 1960 no. 108": true,
       "gelijk zij luidt na de daarin aangebrachte wijzigingen": true
+    }
+  },
+  "https://www.dna.sr/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ingediende wetten": true,
+      "AdeKUS - Wet 2026": true
     }
   },
   "https://www.dna.sr/wetgeving/surinaamse-wetten/wetten-na-2005/wet-nova/": {
