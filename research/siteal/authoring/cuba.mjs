@@ -32,6 +32,13 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 
 function label(url) {
   const h = new URL(url).hostname;
+if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
+if (h === 'www.medigraphic.com') return 'MEDISAN';
+if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
+if (h === 'portal.amelica.org') return 'Revista Espiga (AmeliCA copy)';
+if (h === 'www.latinamericanstudies.org') return 'Movimiento Estudiantil en la Universidad de Oriente (history and archival documents)';
+if (h === 'ufdcimages.uflib.ufl.edu' && url.endsWith('/bc1921193602.pdf')) return 'Bibliografía cubana 1921-1936 (University of Florida copy)';
+if (h === 'obtienearchivo.bcn.cl') return 'Biblioteca del Congreso Nacional de Chile (historical document)';
   if (h === 'www.directoriocubano.com') return "Gaceta Oficial de la República de Cuba (Directorio Cubano copy)";
   if (h === "publicaciones.filo.uba.ar") return "Universidad de Buenos Aires";
   if (h === "somehide.org") return "Revista Mexicana de Historia de la Educación";
@@ -128,6 +135,117 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Round 12 historical landmarks.
+  {
+    name: "Varona reform of the University of Havana",
+    nameLocal: "Orden Militar núm. 266",
+    instrument: {"type":"decree","reference":"Orden Militar 266 de 30 de junio de 1900, Gaceta de La Habana de 5 de julio de 1900"},
+    yearStart: 1900,
+    active: false,
+    types: ["governance","tvet"],
+    pops: ["tertiary"],
+    summary: "Reorganized the University of Havana into three faculties and established schools for engineering, agronomy and teacher training.",
+    yearUrl: "https://www.mpiwg-berlin.mpg.de/sites/default/files/migrated/p302_3.pdf",
+    yearExpect: ["militar nº 266 de fecha 30 de junio de 1900","Plan Varona"],
+    statusUrl: "https://www.medigraphic.com/pdfs/medisan/mds-2016/mds163t.pdf",
+    statusExpect: ["estructura organizativa","Ley de Reforma de la Enseñanza Superior en Cuba"],
+    note: "The 1900 order covered the university. Subsequent statutes changed the faculties before the 1962 nationwide reform. No single date for full replacement of the order was established.",
+  },
+  {
+    name: "Varona secondary education reform",
+    nameLocal: "Orden Militar núm. 267",
+    instrument: {"type":"decree","reference":"Orden Militar 267 de 30 de junio de 1900"},
+    yearStart: 1900,
+    yearEnd: 1939,
+    active: false,
+    types: ["governance","curriculum"],
+    pops: ["secondary"],
+    summary: "Reorganized secondary institutes, set a four-year baccalaureate and emphasized science in the course of study.",
+    yearUrl: "https://dialnet.unirioja.es/descarga/articulo/9060932.pdf",
+    yearExpect: ["Orden Militar No. 267","30 de junio de 1900"],
+    statusUrl: "https://portal.amelica.org/ameli/jatsRepo/286/2861120009/2861120009.pdf",
+    statusExpect: ["Plan Guzmán","Decreto Presidencial No. 1911","1900 hasta 1939"],
+    note: "Order 267 applied to secondary education separately from the university order. The historical study identifies Presidential Decree 1911 as replacing the secondary plan.",
+  },
+  {
+    name: "Commercial schools founding decree",
+    nameLocal: "Decreto 563 de 1927",
+    instrument: {"type":"decree","reference":"Decreto 563 de 2 de marzo de 1927, Gaceta Oficial de 19 de abril de 1927"},
+    yearStart: 1927,
+    active: false,
+    types: ["tvet","governance"],
+    pops: ["secondary","tertiary"],
+    summary: "Established elementary commercial schools and a higher commercial school at the University of Havana.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/35/88/00004/bc1921193602.pdf",
+    yearExpect: ["563 de 2 de marzo de 1927","Escuelas Elementales y Superior de Comercio"],
+    statusUrl: "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F27442%2F1%2F214396.pdf&origen=BDigital",
+    statusExpect: ["75 de 15 de Marzo de 1934","Escuela Profesional de Comercio de La Habana"],
+    note: "The 1943 U.S. education bulletin distinguishes the reorganization of the higher school in 1933 from the replacement of the elementary schools by professional schools in 1934. There is no single verified end year for the full 1927 decree.",
+  },
+  {
+    name: "University of Havana autonomy decree",
+    nameLocal: "Decreto 2059 de 1933",
+    instrument: {"type":"decree","reference":"Decreto 2059 de 6 de octubre de 1933, Gaceta Oficial de 9 de octubre de 1933"},
+    yearStart: 1933,
+    yearEnd: 1935,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Granted the University of Havana autonomy over its academic and administrative affairs.",
+    yearUrl: "https://www.latinamericanstudies.org/book/movimiento-estudiantil.pdf",
+    yearExpect: ["Decreto No. 2059","6 de octubre de 1933"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf",
+    statusExpect: ["Decreto-Ley de 2 de julio","se declaraba en suspenso","Decreto Presidencial de 6 de octubre de 1933"],
+    note: "The Biblioteca Nacional history documents the indefinite suspension of the 1933 instrument in 1935. The different autonomy framework adopted in 1936 is treated separately.",
+  },
+  {
+    name: "Suspension of University of Havana autonomy",
+    nameLocal: "Decreto-Ley de 2 de julio de 1935",
+    instrument: {"type":"decree","reference":"Decreto-Ley de 2 de julio de 1935"},
+    yearStart: 1935,
+    yearEnd: 1936,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Suspended University of Havana autonomy and placed the university directly under the education secretariat.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf",
+    yearExpect: ["Decreto-Ley de 2 de julio de 1935","dependencia de la referida Secretaría de Educación"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf",
+    statusExpect: ["20 de marzo de 1936","Autonomía Universitaria"],
+    note: "The national library history identifies the 1935 suspension and the 1936 decree-law under which autonomy was restored.",
+  },
+  {
+    name: "Guzmán secondary education reform",
+    nameLocal: "Decreto Presidencial 1911 de 1939",
+    instrument: {"type":"decree","reference":"Decreto Presidencial 1911 de 14 de agosto de 1939"},
+    yearStart: 1939,
+    yearEnd: 1941,
+    active: false,
+    types: ["governance","curriculum"],
+    pops: ["secondary"],
+    summary: "Regulated secondary institutes and expanded the baccalaureate to five years, with separate arts and science options in the final year.",
+    yearUrl: "https://www.eumed.net/rev/caribe/2020/01/institutos-ensenanza-cuba.html",
+    yearExpect: ["1939","Plan Guzmán","Decreto Presidencial No. 1911"],
+    statusUrl: "https://www.eumed.net/rev/caribe/2020/01/institutos-ensenanza-cuba.html",
+    statusExpect: ["Este último a su vez fue desplazado en 1941 por el Plan Remos"],
+    note: "The Cuban historical study identifies the 1939 decree and names the 1941 successor. The 1943 U.S. education bulletin independently describes the original framework and its replacement.",
+  },
+  {
+    name: "Remos secondary education reform",
+    nameLocal: "Decreto Presidencial 2323 de 1941",
+    instrument: {"type":"decree","reference":"Decreto Presidencial 2323 de 20 de agosto de 1941"},
+    yearStart: 1941,
+    active: false,
+    types: ["governance","curriculum"],
+    pops: ["secondary"],
+    summary: "Reorganized secondary institutes, changed entry requirements, and revised the baccalaureate’s course of study.",
+    yearUrl: "https://www.eumed.net/rev/caribe/2020/01/institutos-ensenanza-cuba.html",
+    yearExpect: ["2323 del 20 de agosto de 1941","Plan Remos"],
+    statusUrl: "https://www.eumed.net/rev/caribe/2020/01/institutos-ensenanza-cuba.html",
+    statusExpect: ["Plan Remos, que sería el tercero","se mantuvo en vigor hasta la llegada del triunfo revolucionario"],
+    note: "The historical study identifies the end of the pre-revolutionary framework. It does not establish the exact date on which the new system displaced all parts of the 1941 decree.",
+  },
+
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
   // cuba-education-system and cuba-ley-de-nacionalizacion-general-y-gratuita-de-la-1961

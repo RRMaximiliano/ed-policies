@@ -45,6 +45,15 @@
     },
     "error": "curl: (28) Failed to connect to dialnet.unirioja.es port 443 after 20006 ms: Timeout was reached"
   },
+  "https://dialnet.unirioja.es/descarga/articulo/9060932.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Orden Militar No. 267": true,
+      "30 de junio de 1900": true
+    }
+  },
   "https://files.core.ac.uk/download/pdf/39002113.pdf": {
     "status": 522,
     "contentType": "text/plain; charset=UTF-8",
@@ -81,6 +90,16 @@
       "la resolución citada ha sido derogada": false
     }
   },
+  "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F27442%2F1%2F214396.pdf&origen=BDigital": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "75 de 15 de Marzo de 1934": true,
+      "Escuelas Profesionales de Comercio": false,
+      "Escuela Profesional de Comercio de La Habana": true
+    }
+  },
   "https://papers.uab.cat/article/download/v52-alvarez/pdf-es/6173": {
     "status": 200,
     "contentType": "application/pdf",
@@ -88,6 +107,26 @@
     "checks": {
       "El sistema educativo cubano en los noventa": true,
       "Primera Ley Escolar": true
+    }
+  },
+  "https://pepsic.bvsalud.org/pdf/rcp/v9n2/07.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "14 de agosto de 1939": false,
+      "Decreto Presidencial No. 1911": false,
+      "es sustituido este plan": false
+    }
+  },
+  "https://portal.amelica.org/ameli/jatsRepo/286/2861120009/2861120009.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Plan Guzmán": true,
+      "Decreto Presidencial No. 1911": true,
+      "1900 hasta 1939": true
     }
   },
   "https://publicaciones.filo.uba.ar/sites/publicaciones.filo.uba.ar/files/Historia%20de%20la%20Educaci%C3%B3n%20Popular%20en%20Latinoam%C3%A9rica_interactivo.pdf": {
@@ -314,6 +353,20 @@
       "Ley sobre creación de Escuelas Normales en Cuba": true
     }
   },
+  "https://sos-de-fra-1.exo.io/patria-libros/books/15-Biblioteca-Nacional-Jose-Marti-291-tomos/3-Revista-de-la-BNJM_2da-ronda_120-tomos/REVISTA-BNJM-1909-1984_103-tomos/Revista-BNJM-1967_enero-marzo.pdf": {
+    "status": 403,
+    "contentType": "application/xml",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto-Ley de 2 de julio": false,
+      "se declaraba en suspenso, indefinidamente": false,
+      "Decreto Presidencial de 6 de octubre de 1933": false,
+      "Decreto-Ley de 2 de julio de 1935": false,
+      "inmediata dependencia": false,
+      "20 de marzo de 1936": false,
+      "Autonomía Universitaria": false
+    }
+  },
   "https://studylib.es/doc/3152663/resoluci%C3%B3n-no.-120": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -341,6 +394,31 @@
     "checks": {
       "Resolución 47/2022 en su artículo 241": true,
       "oferta de asignaturas electivas para el curso escolar 2025-2026": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/35/88/00004/bc1921193602.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "563 de 2 de marzo de 1927": true,
+      "Escuelas Elementales y Superior de Comercio": true
+    }
+  },
+  "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto-Ley de 2 de julio": true,
+      "se declaraba en suspenso, indefinidamente": false,
+      "Decreto Presidencial de 6 de octubre de 1933": true,
+      "Decreto-Ley de 2 de julio de 1935": true,
+      "inmediata dependencia": false,
+      "20 de marzo de 1936": true,
+      "Autonomía Universitaria": true,
+      "se declaraba en suspenso": true,
+      "dependencia de la referida Secretaría de Educación": true
     }
   },
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00069/Revista%20BNJM_1972_enero-abril.pdf": {
@@ -449,6 +527,21 @@
       "680 de 24 de diciembre de 1959": true
     }
   },
+  "https://www.eumed.net/rev/caribe/2020/01/institutos-ensenanza-cuba.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1939": true,
+      "Plan Guzmán": true,
+      "Decreto Presidencial No. 1911": true,
+      "Este último a su vez fue desplazado en 1941 por el Plan Remos": true,
+      "2323 del 20 de agosto de 1941": true,
+      "Plan Remos": true,
+      "Plan Remos, que sería el tercero": true,
+      "se mantuvo en vigor hasta la llegada del triunfo revolucionario": true
+    }
+  },
   "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -537,6 +630,16 @@
       "actualizada en el 2022, pero aún sin implementarse en la actualidad": true
     }
   },
+  "https://www.latinamericanstudies.org/book/movimiento-estudiantil.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2059 de": true,
+      "6 de octubre de 1933": true,
+      "Decreto No. 2059": true
+    }
+  },
   "https://www.medigraphic.com/cgi-bin/new/resumen.cgi?IDARTICULO=121868": {
     "status": 200,
     "contentType": "text/html",
@@ -544,6 +647,15 @@
     "checks": {
       "47/22": true,
       "Reglamento organizativo del proceso docente": true
+    }
+  },
+  "https://www.medigraphic.com/pdfs/medisan/mds-2016/mds163t.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "estructura organizativa": true,
+      "Ley de Reforma de la Enseñanza Superior en Cuba": true
     }
   },
   "https://www.mes.gob.cu/documentos/": {
@@ -671,6 +783,15 @@
       "Ley de Nacionalizacion de la Ensenanza, de 6 de junio de 1961": true,
       "Ley de Reforma de la Ensenanza Superior, de 10 de enero de 1962": true,
       "Ley 680 \"De reforma integral de la enseñanza\", de 23 de diciembre de 1959": true
+    }
+  },
+  "https://www.mpiwg-berlin.mpg.de/sites/default/files/migrated/p302_3.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "militar nº 266 de fecha 30 de junio de 1900": true,
+      "Plan Varona": true
     }
   }
 }
