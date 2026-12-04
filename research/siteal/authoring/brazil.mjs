@@ -510,7 +510,7 @@ const G = [
     active: false,
     types: ["higher-ed-access", "governance"],
     pops: ["tertiary"],
-    summary: "Established a school of surgery at the Royal Military Hospital in Bahia and entrusted the selection of its teachers to the surgeon-general.",
+    summary: "Established a school of surgery at the Royal Military Hospital in Salvador, Bahia, on the proposal of the surgeon-general of the realm.",
     yearUrl: "https://repositorio.enap.gov.br/server/api/core/bitstreams/e92dd90d-330f-45c5-a498-6c27263b0218/content",
     yearExpect: ["Escola de Cirurgia", "18 de fevereiro de 1808"],
     statusUrl: "https://www2.camara.leg.br/legin/fed/carreg_sn/anterioresa1824/cartaregia-39555-29-dezembro-1815-569931-publicacaooriginal-93096-pe.html",
