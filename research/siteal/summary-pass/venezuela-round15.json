@@ -1,0 +1,56 @@
+{
+  "commit": "a0ec2d81",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T12:00:00Z",
+  "results": [
+    {
+      "id": "venezuela-decreto-organico-de-los-colegios-nacionales-1839",
+      "verdict": "OK",
+      "current": "Established common rules for Venezuela's national colleges.",
+      "evidenceUrl": "https://revista.svhm.org.ve/ediciones/2008/1-2/art-6",
+      "evidenceQuote": "En 1839 Páez había aprobado el Decreto Orgánico de los Colegios Nacionales, perfeccionado por el Código de Instrucción Pública",
+      "note": "Fundación Polar dates Páez's organic decree on national colleges to 13 June 1839; the SVHM history says it was perfected by the 1843 Code. The Law of 12 May 1842 organizing the national colleges (CIDEP, tomo 2) re-established the colleges 'conforme a esta ley': the successor on the same subject, later compiled in the 1843 code. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "venezuela-decreto-de-28-de-noviembre-de-1844-1844",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Set common rules for instruction and examinations at the national colleges and universities under the Public Instruction Code.",
+      "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+      "evidenceQuote": "el Decreto reglamentario universitario del 28 de noviembre de 1844",
+      "note": "Removed from the authoring table. The only readable source (Boletín ANH 2008) calls it the 'Decreto reglamentario universitario del 28 de noviembre de 1844'; the author's own summary describes rules for instruction and examinations under the 1843 code, and the statutory collection scan could not be read (its strings failed). A regulation that sets academic procedures under a code already in the catalog is an operating rule. Audit item set to out-of-scope. Layer removed from r15-b.json."
+    },
+    {
+      "id": "venezuela-decreto-organico-de-los-colegios-nacionales-de-1881",
+      "verdict": "OK",
+      "current": "Divided national boys' colleges into federal and sectional colleges, with different powers to award degrees and secondary qualifications.",
+      "evidenceUrl": "https://www.redalyc.org/journal/281/28164959010/28164959010.pdf",
+      "evidenceQuote": "los colegios nacionales de varones se dividirían en dos clases: colegios federales o de primera categoría y colegios seccionales o de segunda categoría",
+      "note": "Aris (Redalyc): Decreto 2361 of 17 September 1881 divided the national boys' colleges into federal (first category) and sectional (second category) colleges with different studies and degrees. The Boletín ANH study records its express repeal by the 24 September 1883 decree. A reorganization of the national secondary network, in scope. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "venezuela-estatutos-reglamentarios-para-la-organizacion-1894",
+      "verdict": "OK",
+      "current": "Organized free compulsory primary instruction into grades and provided for kindergartens and special schools.",
+      "evidenceUrl": "https://ve.scielo.org/pdf/edu/v13n45/art02.pdf",
+      "evidenceQuote": "se divide la educación en grados, se establecen kindergarten o jardines de infantes, escuelas especiales para sordos, ciegos",
+      "note": "Educere (SciELO) says the minister promulgated by decree on 22 November 1894 statutes that divided primary education into grades and set up kindergartens and special schools for the deaf and blind: rules for the whole level that create services, in scope. Art. 328 of the 1897 code repealed earlier decrees and all resolutions on public instruction. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "venezuela-codigo-de-instruccion-publica-1904",
+      "verdict": "OVERSTATES",
+      "current": "Kept public instruction free, put private instruction under ministry inspection and set national rules for schools, colleges and universities.",
+      "proposedSummary": "Set a new national Public Instruction Code, which the 1905 code repealed together with the 1897 code the following year.",
+      "evidenceUrl": "https://cidep.online/files/recopilacion/tomo-28-1905.pdf",
+      "evidenceQuote": "Art. 285. Se derogan los Códigos de 3 de junio de 1897 y de 20 de enero de 1904, y todas las Leyes, Decretos y Resoluciones que contraríen el actual.",
+      "note": "The CIDEP index dates the code to 18 April 1904 and art. 285 of the 18 August 1905 code repeals 'los Códigos de 3 de junio de 1897 y de 20 de enero de 1904' (the date conflict is in the note; the year is 1904 either way). The code's scan has no readable text, so the claims about free public instruction and ministry inspection of private instruction are not shown by any cited source; the summary now says only what the sources show. Fills the gap between the existing 1897 and 1905 code rows. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "venezuela-ley-de-la-instruccion-normalista-publica-1915",
+      "verdict": "OK",
+      "current": "Organized public teacher training into primary and higher normal schools and required an attached model school for teaching practice.",
+      "evidenceUrl": "https://www.cidep.online/files/rldv/38/38-28.%20Instrucci%C3%B3n%20normalista%20p%C3%BAblica..pdf",
+      "evidenceQuote": "durante los mismos se practica el arte de enseñar en una Escuela Primaria Completa, anexa a la Normal",
+      "note": "Law text (CIDEP, tomo 38; sanctioned 11 June, executed 30 June 1915): primary normal schools teach over three years with practice in an annexed complete primary school; the UPEL and Uzcátegui histories date its replacement to the Ley de Instrucción Primaria, Secundaria y Normalista of 4 June 1924. Layer checked against CLAUDE.md: unchanged."
+    }
+  ]
+}

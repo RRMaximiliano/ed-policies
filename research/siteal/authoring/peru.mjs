@@ -39,6 +39,7 @@ const LEY27818 = 'https://cdn.www.gob.pe/uploads/document/file/4049767/Ley%20278
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === 'mesavirtual.untumbes.edu.pe') return 'Universidad Nacional de Tumbes';
   if (h === 'www.sunedu.gob.pe') return 'SUNEDU';
   if (h === 'centroderecursos.cultura.pe') return 'Ministerio de Cultura, Centro de Recursos Interculturales';
   if (h === 'cybertesis.unmsm.edu.pe') return 'Universidad Nacional Mayor de San Marcos';
@@ -230,6 +231,24 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Round 15.
+  {
+    name: "National University of Tumbes",
+    nameLocal: "Ley 23881",
+    instrument: {"type": "law", "reference": "Ley 23881"},
+    yearStart: 1984,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Creates the National University of Tumbes from the agronomy, fisheries engineering and accounting programs of the National University of Piura’s Tumbes branch.",
+    yearUrl: "https://www.leyes.congreso.gob.pe/DetLeyNume_1p.aspx?xNorma=6&xNumero=23881&xTipoNorma=0",
+    yearExpect: ["23881","1984","Universidad Nacional de Tumbes"],
+    statusUrl: "https://mesavirtual.untumbes.edu.pe/documentos/22830/2025-06-13/97abf5d131cc267dc970.pdf",
+    statusExpect: ["creada en el año 1984 por la ley N° 23881","UNIVERSIDAD NACIONAL DE TUMBES"],
+    urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/23881.pdf","https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20191203.pdf"],
+    note: "The 2019 SUNEDU licensing decision records the university’s formation from the Tumbes branch. The university cites its founding law in a 2025 interinstitutional agreement.",
+  },
+
   // Round 14: national policies from 1970 to 1989.
   {
     name: "Pedro Ruiz Gallo National University",

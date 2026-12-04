@@ -55,6 +55,7 @@ const norm = (id) => ({ yearUrl: BJ(id), yearExpect: lcYear(id), statusUrl: BJ(i
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'sence.gob.cl') return 'Servicio Nacional de Capacitación y Empleo (SENCE)';
   if (h === 'www.cooperativa.cl' && url.includes('mandatosgraldet.pdf')) return 'Cámara de Diputados (copy at Cooperativa)';
   if (h === 'www.tecnicoprofesional.mineduc.cl' && url.includes('/DR-DL-3166_')) return 'Ministerio de Educación, Educación Técnico Profesional';
   if (h === 'www.usach.cl' && url.includes('/node/19749')) return 'Universidad de Santiago de Chile';
@@ -235,6 +236,24 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Round 15.
+  {
+    name: "New Training and Employment Statute",
+    nameLocal: "Ley 19.518",
+    instrument: {"type": "law", "reference": "Ley 19.518"},
+    yearStart: 1997,
+    active: true,
+    types: ["tvet","financing","governance"],
+    pops: ["all"],
+    summary: "Governs Chile’s vocational training system, including the employer training tax credit, the National Training Fund and the mandate of the National Training and Employment Service.",
+    yearUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=76201.1997-12-01.0.0%23&nombrearchivo=Ley-19518_14-OCT-1997&radioExportar=Normas",
+    yearExpect: ["Ley 19518","1997","FIJA NUEVO ESTATUTO DE CAPACITACION Y EMPLEO"],
+    statusUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=76201.2026-11-01.0.0%23&nombrearchivo=Ley-19518_14-OCT-1997&radioExportar=Normas",
+    statusExpect: ["Ley 19518","2026","Fondo Nacional de Capacitación","Servicio Nacional de Capacitación y Empleo"],
+    urls: ["https://sence.gob.cl/empresas/franquicia-tributaria"],
+    note: "Articles 94 and 95 repealed Decree Law 1.446 and made SENCE under the new statute its legal successor. The November 2026 consolidated text incorporates the amendments made by Law 21.850. Evaluation search lead from the round 14 review: Mardones and Sepúlveda (2017, DOI 10.1016/j.estger.2017.03.001) and DIPRES (2025, https://www.dipres.gob.cl/597/articles-383685_informe_final.pdf) study the tax credit under Law 19.518. See research/evaluations/r14-1.json and research/documented/upgrades-r14-1.json.",
+  },
+
   // Round 14: national policies from 1970 to 1989.
   {
     name: "Delegated Rectors in Universities",

@@ -66,6 +66,8 @@ function label(url) {
   if (h === "ute.edu.ec") return "Universidad UTE";
   if (h === "dspace.espol.edu.ec") return "Escuela Superior Politécnica del Litoral";
   if (h === "oai.e-spacio.uned.es") return "Universidad Nacional de Educación a Distancia";
+  if (h === "constitutionnet.org") return "ConstitutionNet, historical constitutions of Ecuador";
+  if (h === "sedici.unlp.edu.ar") return "Universidad Nacional de La Plata, Boletín Oficial";
   if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación de Colombia";
   if (h === "portal.amelica.org") return "AmeliCA, historical research";
   if (h === "publicaciones.ucuenca.edu.ec") return "Universidad de Cuenca, Revista Pucara";
@@ -1373,6 +1375,42 @@ const G = [
     statusUrl: "https://rdigital.ueb.edu.ec/server/api/core/bitstreams/ba5e0e75-7a4c-4e8e-a008-889ee2e4a5dd/content",
     statusExpect: ["Ley de Creación de la Universidad Estatal de Bolívar", "Ley No. 32"],
     note: "The university’s statute lists the founding law among the instruments governing the university, and the 2024 operating plan identifies the creation and publication date.",
+  },
+  // Round 15 deferred landmarks.
+  {
+    name: "Freedom of Study Law of 1853",
+    nameLocal: "Ley de libertad de estudios",
+    instrument: {"type": "law", "reference": "Decreto legislativo de 28 de octubre de 1853"},
+    yearStart: 1853,
+    active: false,
+    types: ["access", "governance"],
+    pops: ["secondary", "tertiary"],
+    summary: "Allowed secondary and university students to sit the required examinations without enrolling in or attending the prescribed courses.",
+    yearUrl: "https://oai.e-spacio.uned.es/server/api/core/bitstreams/a45aa90d-991f-4565-9678-910a577b00a7/content",
+    yearExpect: ["28 de octubre de 1853", "decreto de libertad de estudios"],
+    statusUrl: "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
+    statusExpect: ["estuvo en vigencia ocho largos años", "de 1853 a 1861"],
+    note: "Terán Najas dates promulgation (28 October 1853) and describes the examination rules. Tobar Donoso says the decree was in force eight years (1853 to 1861) but names no instrument that repealed or replaced it. The Ley de Instrucción Pública of 25 May 1861 credited to Toscano Vizcaíno is not among the sources and was not found on the Tobar Donoso page, so yearEnd is left out under the successor rule (round 15 second read).",
+  },
+  // Round 15 second read: Article 36 of the 1897 Constitution was removed. It restated Article 34 of the 1884
+  // Constitution (freedom to found schools, free and compulsory primary schooling, public funding of primary and
+  // arts and trades instruction), itself carried from Article 17.12 of the 1878 Constitution, adding only the
+  // phrase "La enseñanza es libre": no material change under the constitution-article rule.
+  {
+    name: "Founding of Chimborazo Polytechnic",
+    nameLocal: "Ley 69-09",
+    instrument: {"type": "law", "reference": "Ley Constitutiva 69-09, Registro Oficial 173, 7 de mayo de 1969, reformada por Decreto 1223 de 1973"},
+    yearStart: 1969,
+    active: true,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Establishes the public technological institute in Riobamba that now operates as the Escuela Superior Politécnica de Chimborazo.",
+    yearUrl: "https://www.ces.gob.ec/documentos/resoluciones/Estatuto_ESPOCH.pdf",
+    yearExpect: ["Ley Constitutiva", "6909", "7 de mayo de 1969"],
+    statusUrl: "https://sedici.unlp.edu.ar/bitstream/handle/10915/182695/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1",
+    statusExpect: ["Ley Constitutiva", "6909", "mediante el cual obtuvo la actual denominación", "2025"],
+    urls: ["https://dspace.utpl.edu.ec/bitstream/123456789/4421/1/TesisVeronicaRemache.pdf"],
+    note: "Article 1 of the Polytechnic Statute cites the founding law, no. 6909 in the statute and 69-09 in the legislative archive. It was issued on 18 April and published on 7 May 1969. ESPOCH's cooperation agreement with UNLP in 2025 cites the law as its legal basis and identifies the 1973 decree as a change of name.",
   },
 ];
 

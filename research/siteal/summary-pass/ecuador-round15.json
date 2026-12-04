@@ -1,0 +1,40 @@
+{
+  "commit": "a0ec2d81",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T12:00:00Z",
+  "results": [
+    {
+      "id": "ecuador-ley-de-libertad-de-estudios-1853",
+      "verdict": "OK",
+      "current": "Allowed secondary and university students to sit the required examinations without enrolling in or attending the prescribed courses.",
+      "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
+      "evidenceQuote": "La Legislatura de 1853 expidió con fecha 28 de Octubre el célebre decreto de libertad de estudios que, a pesar de las protestas de toda la Nación, estuvo en vigencia ocho largos años.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1861,
+          "correct": null,
+          "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
+          "note": "No named, sourced successor."
+        }
+      ],
+      "note": "Terán Najas (UNED) dates the decree of the 1853 Legislature to 28 October 1853 and describes the examination rules; the summary matches. Record fix: Tobar Donoso (Boletín ANH) says it was in force eight years (1853 to 1861) but names no repealing or replacing instrument, and the 25 May 1861 law the author credited to Toscano Vizcaíno is not among the sources (its string failed on the Tobar Donoso page). Under the successor rule yearEnd is dropped; the row stays ended on Tobar Donoso's account. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "ecuador-articulo-36-de-la-constitucion-politica-de-1897-1897",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Guaranteed freedom to teach and establish schools, made primary education free and compulsory while preserving parental choice, and funded primary and vocational instruction.",
+      "evidenceUrl": "https://constitutionnet.org/sites/default/files/1884.pdf",
+      "evidenceQuote": "Cualquiera puede fundar establecimientos de enseñanza, sujetándose a las leyes de Instrucción Pública. La enseñanza primaria es gratuita y obligatoria, sin perjuicio del derecho de los padres para dar la que tuvieren a bien. Dicha enseñanza y la de artes y oficios serán costeadas de los fondos públicos.",
+      "note": "Removed from the authoring table. Article 36 (14 January 1897) restates Article 34 of the 1884 Constitution almost word for word (anyone may found schools under the law; primary schooling free and compulsory without prejudice to parents' choice; primary and arts and trades instruction paid from public funds), which in turn carried Article 17.12 of the 1878 Constitution. The only addition is 'La enseñanza es libre'; the freedom to found schools was already there. A restatement with no material change, removed under the constitution-article rule. Audit item set to out-of-scope. The 1878 article, which may be the first to make primary schooling free and compulsory, is not in the catalog and is noted for the lead. Layer removed from r15-b.json."
+    },
+    {
+      "id": "ecuador-ley-69-09-1969",
+      "verdict": "OK",
+      "current": "Establishes the public technological institute in Riobamba that now operates as the Escuela Superior Politécnica de Chimborazo.",
+      "evidenceUrl": "https://www.ces.gob.ec/documentos/resoluciones/Estatuto_ESPOCH.pdf",
+      "evidenceQuote": "7 de mayo de 1969",
+      "note": "The ESPOCH statute (CES) cites Ley Constitutiva 6909 published 7 May 1969; the 2025 UNLP agreement cites it as the legal basis and the 1973 decree as the name change. No other Chimborazo row. Layer checked against CLAUDE.md: unchanged."
+    }
+  ]
+}

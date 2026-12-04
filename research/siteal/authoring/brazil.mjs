@@ -188,6 +188,41 @@ const K = [
 
 // ---------- gaps: national policies SITEAL lacks ----------
 const G = [
+  // Round 15.
+  {
+    name: "Creation of the Coordinating Agency for Higher Education Personnel",
+    nameLocal: "Decreto nº 53.932",
+    acronym: "CAPES",
+    instrument: {"type": "decree", "reference": "Decreto nº 53.932/1964"},
+    yearStart: 1964,
+    yearEnd: 1990,
+    active: false,
+    types: ["governance","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Merged the higher education personnel campaign, the institute planning commission and the technological education expansion program into one agency in the education ministry.",
+    yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-53932-26-maio-1964-393973-publicacaooriginal-1-pe.html",
+    yearExpect: ["53.932, DE 26 DE MAIO DE 1964","ficam reunidos na Coordenação do Aperfeiçoamento de Pessoal de Nível Superior"],
+    statusUrl: "https://legis.senado.gov.br/norma/476528",
+    statusExpect: ["53.932 de 26/05/1964","99.678 de 08/11/1990","Revogação Permanente da Norma no Todo"],
+    note: "The 1951 catalog entry covers the predecessor campaign. The 1964 decree merged three bodies into a new agency with a wider mandate. The Senate records subsequent amendments and express full repeal by Decree 99.678 in 1990.",
+  },
+  {
+    name: "Student Representation Decree-Law",
+    nameLocal: "Decreto-Lei nº 228",
+    instrument: {"type": "decree", "reference": "Decreto-Lei nº 228/1967"},
+    yearStart: 1967,
+    yearEnd: 1979,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary", "tertiary"],
+    summary: "Set rules for higher education student directories and limited secondary school associations to civic, cultural, social and sports activities under teacher supervision.",
+    yearUrl: "https://www2.camara.leg.br/legin/fed/declei/1960-1969/decreto-lei-228-28-fevereiro-1967-376022-publicacaooriginal-1-pe.html",
+    yearExpect: ["228, DE 28 DE FEVEREIRO DE 1967","Reformula a organização da representação estudantil"],
+    statusUrl: "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6680-16-agosto-1979-357052-publicacaooriginal-1-pl.html",
+    statusExpect: ["6.680, DE 16 DE AGOSTO DE 1979","Decreto-lei nº 228, de 28 de fevereiro de 1967"],
+    note: "Article 22 repealed the 1964 student representation law. Law 6.680 repealed this decree-law upon publication in 1979.",
+  },
+
   { name: 'Law of Directives and Bases of National Education (1961)', nameLocal: 'Lei de Diretrizes e Bases da Educação Nacional', instrument: { type: 'law', reference: 'Lei 4.024/1961' }, yearStart: 1961, yearEnd: 1996, active: false, types: ['governance'], pops: ['all'], summary: 'Set the first national framework for Brazilian education, including the federal education council and the organization of primary, secondary and higher schooling.', yearUrl: law('leis/l4024.htm'), yearExpect: ['4.024, DE 20 DE DEZEMBRO DE 1961', 'Diretrizes e Bases da Educação Nacional'], statusUrl: law('leis/l4024.htm'), statusExpect: ['Revogado pela Lei nº 9.394, de 1996'], note: 'Revoked by Lei 9.394/1996 except articles 6 to 9, which Lei 9.131/1995 had rewritten to create the National Education Council.' },
   { name: 'First and Second Grade Education Law (1971)', nameLocal: 'Lei de Diretrizes e Bases para o ensino de 1º e 2º graus', instrument: { type: 'law', reference: 'Lei 5.692/1971' }, yearStart: 1971, yearEnd: 1996, active: false, types: ['governance', 'tvet'], pops: ['primary', 'secondary'], summary: 'Merged primary and lower secondary school into an eight-year cycle and mandated upper secondary vocational qualifications until a 1982 amendment made them optional.', yearUrl: law('leis/l5692.htm'), yearExpect: ['5.692, DE 11 DE AGOSTO DE 1971', 'Diretrizes e Bases para o ensino de 1'], statusUrl: law('leis/l5692.htm'), statusExpect: ['Revogada pela Lei', '9.394, de 20.12.1996'], note: 'Revoked by Lei 9.394/1996.' },
   { name: 'National Education Council Law', nameLocal: 'Lei que cria o Conselho Nacional de Educação', instrument: { type: 'law', reference: 'Lei 9.131/1995' }, yearStart: 1995, active: true, types: ['governance'], pops: ['all'], summary: 'Replaces the Federal Education Council with the National Education Council, which advises the ministry and deliberates on curriculum guidelines subject to ministerial approval.', yearUrl: law('leis/l9131.htm'), yearExpect: ['9.131, DE 24 DE NOVEMBRO DE 1995', 'Conselho Nacional de Educação'], statusUrl: law('leis/l4024.htm'), statusExpect: ['Redação dada pela Lei nº 9.131, de 1995', 'Redação dada pela Lei nº 13.868, de 2019'], note: 'An amending law: it rewrote articles 6 to 9 of Lei 4.024/1961, the only articles the LDB left in force. Status comes from the compiled text of Lei 4.024, last amended in 2019.' },

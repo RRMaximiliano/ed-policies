@@ -148,6 +148,10 @@ const K = [
 // Profesional Basado en Competencias (2020): a curriculum framework, so it is not added (contract excludes
 // curricula documents).
 const G = [
+  // Round 15.
+  // Round 15 second read: the July 1878 decree restoring the primary schools was removed. It lifted the
+  // March 1878 fiscal suspension of state-funded schools, salaries and works: a budget measure, not an
+  // instrument that creates a body or program or sets the rules of a level.
 
   // Round 14: national education instruments, 1970-1989.
   {

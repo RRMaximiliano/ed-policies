@@ -48,6 +48,7 @@ function label(url) {
   if (host === 'www.haiti-now.org') return 'MENFP (plan copy on Haiti Now)';
   if (host === 'mit-ayiti.net') return 'MIT-Ayiti (official document copy)';
   if (host === 'www.haitidocs.org') return 'HaitiDocs (official document copy)';
+  if (host === 'docs.haitidocs.org' && url.endsWith('/hti-1989-decret-structures-menjs.pdf')) return 'Le Moniteur (HaitiDocs scan)';
   if (host === 'haiti.un.org') return 'United Nations in Haiti';
   if (host === 'www.icihaiti.com') return 'iciHaïti (MENFP circular coverage)';
   if (host === 'haitilibre.org') return 'HaitiLibre (ministerial decision copy)';
@@ -664,7 +665,7 @@ export const G = [
   {
     name: "Organic decree for the Ministry of National Education, Youth and Sports",
     nameLocal: "Décret du 8 mai 1989",
-    instrument: {"type": "decree", "reference": "Le Moniteur, 144e année, no 42, 5 juin 1989"},
+    instrument: {"type": "decree", "reference": "Décret du 8 mai 1989 adaptant les structures organisationnelles du MENJS, Le Moniteur, 144e année, no 42, 5 juin 1989"},
     yearStart: 1989,
     active: true,
     types: ["governance"], pops: ["all"],
@@ -673,7 +674,8 @@ export const G = [
     yearExpect: ["Décret adaptant les structures organisationnelles", "5 juin 1989"],
     statusUrl: "https://haitilibre.org/article-47697-haiti-education-vers-la-transformation-numerique-du-systeme-educatif.html",
     statusExpect: ["Vu le Décret du 5 juin 1989", "Commission Nationale pour la Transformation Numérique"],
-    note: "The decree was dated 8 May and appeared in the 5 June 1989 gazette. The June 2026 ministerial decision establishing the digital transformation commission cites the decree by its gazette date.",
+    urls: ["https://docs.haitidocs.org/hti-1989-decret-structures-menjs.pdf"],
+    note: "The gazette's heading and final article call this a decree, and the signature block is dated 8 May 1989. The chronological index lists the same instrument as a law. The June 2026 ministerial decision establishing the digital transformation commission cites the decree by its 5 June 1989 gazette date.",
   },
   {
     name: "Fifth Education Project",

@@ -1,0 +1,24 @@
+{
+  "commit": "8c8d43c8",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "jamaica-jamaican-movement-for-the-advancement-of-1974",
+      "verdict": "FIXED",
+      "current": "Offered adult literacy instruction through the national program established by reorganizing the National Literacy Board.",
+      "evidenceUrl": "https://past.jamaica-gleaner.com/article/lead-stories/20250629/illiteracy-independence",
+      "evidenceQuote": "has replaced and taken over the operations of the National Literacy Board on November 11, 1974",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Jamaican Movement for the Advancement of Literacy Limited (JAMAL)",
+          "correct": "1974 reorganization of the National Literacy Board as Jamaican Movement for the Advancement of Literacy Limited",
+          "evidenceUrl": "https://past.jamaica-gleaner.com/article/lead-stories/20250629/illiteracy-independence"
+        }
+      ],
+      "note": "Read the Gleaner archive's announcement of the limited company's takeover, the 1983 ministry paper at the National Library and the 2008 Jamaican submission to UNESCO. Both government documents date the Board's reorganization to 1974. The ministry's current timeline gives 1973 for the Foundation. The original incorporation papers were not located. The entry retains the documented 1974 reorganization year and identifies that administrative action in its reference.",
+      "secondRead": "Round 15 second read (claude-opus-5-5): confirmed. The Gleaner archive caption says JAMAL replaced and took over the National Literacy Board on 11 November 1974, as a limited company pending a foundation. The ministry's 1973 date is for the Foundation and is not the instrument year; 1974 stands."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "commit": "8c8d43c8",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "haiti-decret-du-8-mai-1989-1989",
+      "verdict": "FIXED",
+      "current": "Defines the education ministry’s responsibilities and assigns duties to its central departments, departmental offices and advisory bodies.",
+      "evidenceUrl": "https://docs.haitidocs.org/hti-1989-decret-structures-menjs.pdf",
+      "evidenceQuote": "DÉCRET",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Le Moniteur, 144e année, no 42, 5 juin 1989",
+          "correct": "Décret du 8 mai 1989 adaptant les structures organisationnelles du MENJS, Le Moniteur, 144e année, no 42, 5 juin 1989",
+          "evidenceUrl": "https://docs.haitidocs.org/hti-1989-decret-structures-menjs.pdf"
+        }
+      ],
+      "note": "Read the first page and final article of Le Moniteur no. 42 and the signature block dated 8 May 1989. The gazette calls it a decree in both the heading and the final article. The chronological index calls the same 8 May instrument a law. The record retains the gazette's instrument type and now cites the original scan and the full instrument reference.",
+      "secondRead": "Round 15 second read (claude-opus-5-5): confirmed. The Le Moniteur scan is headed DECRET, cites the 1988 decree dissolving the legislature and is signed 8 May 1989; with no legislature sitting, a decree is the right instrument type. The chronological index's 'loi' is wrong."
+    }
+  ]
+}

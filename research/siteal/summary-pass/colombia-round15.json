@@ -1,0 +1,66 @@
+{
+  "commit": "a0ec2d81",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T12:00:00Z",
+  "results": [
+    {
+      "id": "colombia-ley-sobre-establecimiento-de-colegios-o-casas-de-1821",
+      "verdict": "OK",
+      "current": "Required a college or house of education in each province of Gran Colombia, with funding provisions and a uniform course of study.",
+      "evidenceUrl": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_10276827_002/ldpd_10276827_002.pdf#page=12",
+      "evidenceQuote": "En cada una de las provincias de Colombia se establecerá un colejio ó casa de educación.",
+      "note": "Law text (Congress of Cúcuta, executed 6 August 1821): art. 1 a college or house of education in each province, art. 4 funding sources, art. 8 a uniform plan of studies. Art. 75 of the March 1826 organic law revoked the laws and rules that had governed universities, colleges and public schools. Entered once under Colombia; no Venezuela, Ecuador or Panama row for it. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "colombia-decreto-de-24-de-agosto-de-1861-1861",
+      "verdict": "OVERSTATES",
+      "current": "Established a national military college and polytechnic school to train commissioned officers and civil engineers.",
+      "proposedSummary": "Created a national military college and a polytechnic school, which Law 66 of 1867 repealed when it moved their funds to the new National University.",
+      "evidenceUrl": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+      "evidenceQuote": "Queda derogado el decreto de 24 de agosto de 1861 creando un Colegio militar i una Escuela politécnica",
+      "note": "Ley 66 of 1867, art. 5, names and repeals the 'decreto de 24 de agosto de 1861 creando un Colegio militar i una Escuela politécnica', and art. 4 moves the funds voted for the military college to the new university schools. No cited source states the purpose 'to train commissioned officers and civil engineers'; the summary now says only what the sources show. Year from the repealing law, which names the decree with its date (no official text of the decree online). Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "colombia-ley-2-de-1867-1867",
+      "verdict": "OK",
+      "current": "Created a national institute for practical arts and trades that was absorbed into the National University before opening as a separate institution.",
+      "evidenceUrl": "https://sired.udenar.edu.co/5312/1/83291.pdf",
+      "evidenceQuote": "queda igualmente derogada la lei de 6 de marzo del corriente año creando el Instituto nacional de artes i oficios",
+      "note": "The archival study (Universidad de Nariño) quotes art. 5 of Ley 66 of 22 September 1867 repealing the 6 March law that created the Instituto nacional de artes i oficios, and says the institute never existed beyond the norm. A national institute created by a public instrument, kept. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "colombia-ley-26-de-1876-1876",
+      "verdict": "DUPLICATE",
+      "current": "Gave the National University a governing council and separated its School of Arts and Trades.",
+      "evidenceUrl": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20026%20de%201876.pdf",
+      "evidenceQuote": "La Universidad nacional, creada por la lei de 2 de setiembre de 1867, tiene las Escuelas en que esta lei la divide, excepto la de Artes i Oficios, que se organizará por separado",
+      "note": "Removed from the authoring table. The law (16 May 1876, executed 22 May) reorganizes the National University created in 1867: a council of the rector, school rectors and professors, terms of office, appointments, buildings, how the engineering school is organized, and a separate organization for the School of Arts and Trades (art. 20 reforms the 1867 law). The internal organization of an institution already covered by colombia-ley-66-de-1867-1867, not a refounding with a different mandate. Audit item set to present with that id. Layer removed from r15-b.json."
+    },
+    {
+      "id": "colombia-ley-89-de-1888-1888",
+      "verdict": "OVERSTATES",
+      "current": "Placed publicly funded primary and secondary instruction under national supervision and made publicly funded primary schooling free and voluntary.",
+      "proposedSummary": "Put publicly funded primary and secondary instruction under national regulation and inspection, set a uniform plan for secondary studies and provided for normal schools to train primary teachers.",
+      "evidenceUrl": "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201888/Ley%20089%20de%201888.pdf",
+      "evidenceQuote": "Corresponde al Gobierno, como suprema autoridad administrativa, reglamentar, dirigir é inspeccionar la Instrucción pública, así primaria como secundaria, que sea costeada con fondos de la Nación, de los Departamentos y de los Distritos",
+      "note": "Law text (7 November 1888, Diario Oficial 7591): art. 1 gives the government regulation, direction and inspection of publicly funded primary and secondary instruction, art. 3 a uniform secondary plan, art. 17 national regulation of primary schools, art. 18 normal schools. The law does not make primary schooling free and voluntary; that rule is Article 41 of the 1886 Constitution and Article 3 of Ley 39 of 1903 (quoted in the same source annex). yearEnd 1903 kept: the 1934 Anales del Consejo de Estado call Ley 89 of 1888 the organic law of the subject until Ley 39 of 1903, the new organic law; the same volume says Article 51 (spending priority) was still in force in 1934, now stated in the note. Not a duplicate of the separate Ley 89 of 1892 (Decreto 349 of 1892 cites it). Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "colombia-programa-nacional-de-alfabetizacion-y-pos-1987",
+      "verdict": "OK",
+      "current": "Set out literacy, post-literacy and continuing education for young people and adults with limited schooling, especially in underserved rural and urban areas.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1780/articles-137611_recurso_12.pdf",
+      "evidenceQuote": "PROGRAMA NACIONAL DE ALFABETIZACIÓN Y POS-ALFABETIZACIÓN 1987-1990",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1990,
+          "evidenceUrl": "https://www.mineducacion.gov.co/1780/articles-137611_recurso_12.pdf",
+          "note": "Titled term 1987-1990 has passed; no extension found."
+        }
+      ],
+      "note": "The ministry inventory lists the 1987 Programa Nacional de Alfabetización y Pos-Alfabetización 1987-1990 (objectives, strategies, projects, global targets) for young people and adults with severe educational deficits, mainly in rural and marginal urban areas. Distinct from CAMINA (colombia-campana-de-instruccion-nacional-1982). Record fix: a plan whose title states its term ends with that term, so yearEnd is now 1990, as for the catalog's other titled plans. Layer plan checked: unchanged."
+    }
+  ]
+}
