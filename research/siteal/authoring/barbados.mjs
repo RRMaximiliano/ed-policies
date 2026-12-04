@@ -30,6 +30,9 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
+  if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12";
   if (url.includes('M-Barbados-Education-for-All-2015-National-Review.pdf')) {
     return 'Barbados Ministry of Education, Education for All 2015 National Review';
   }
@@ -50,6 +53,38 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "Barbadoes - Speight’s Town"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
+  {
+    name: "Legislative Grant for Popular Education",
+    nameLocal: "Legislative Grant for Popular Education",
+    instrument: {"type": "program", "reference": "Barbados House of Assembly resolution of 1846"},
+    yearStart: 1846,
+    yearEnd: 1850,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Funded Anglican schools through an annual grant to the Bishop of Barbados.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    yearExpect: ["The first Grant by the Legislature for popular education was made in 1846"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    statusExpect: ["In 1850 the first Education Aot was passed", "the schools of all deiiomuiations"],
+    note: "Reece, Carrington and Nichols identify the House resolution and the subsequent statutory grants system for schools of all denominations under Act No. 218 of 1850.",
+  },
   // Round 12 historical instruments.
   {
     name: "Barbados Technical Institute",

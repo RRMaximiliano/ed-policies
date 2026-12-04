@@ -22,6 +22,10 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf") return "Koloniaal verslag van 1878, Suriname education return for 1877";
+  if (url === "https://repository.overheid.nl/frbr/sgd/19051906/0000357503/1/pdf/SGD_19051906_0001076.pdf") return "Dutch States General, Suriname colonial budget for 1907, explanatory memorandum";
+  if (url === "https://www.dbnl.org/tekst/_oso001199601_01/_oso001199601_01_0002.php") return "Mies van Niekerk, Differentieel maatschappelijk succes Creolen en Hindostanen in Suriname";
+  if (url === "https://repository.overheid.nl/frbr/sgd/19041905/0000359384/1/pdf/SGD_19041905_0001135.pdf") return "Dutch States General, Suriname colonial budget for 1906, explanatory memorandum";
   if (url === "https://suriname.nu/301ges/eeuw12.html") return "Suriname.nu historical overview";
   const hostname = new URL(url).hostname;
   return Object.entries(sourceLabels).find(([domain]) =>
@@ -33,6 +37,39 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Government Normal School",
+    nameLocal: "Normaalschool",
+    instrument: {"type": "program", "reference": "Gouvernementsresolutie van 7 september 1877, lit. A, no. 5"},
+    yearStart: 1877,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a normal school to train teachers for the third and fourth certification ranks.",
+    yearUrl: "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf",
+    yearExpect: ["Gouvernementsresolutie van 7 September 1877", "bekomen van normaallessen"],
+    statusUrl: "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+    statusExpect: ["werd in dat jaar gereorganiseerd", "kweekschool in Nederland"],
+    note: "The 1877 colonial return names the September resolution uniting existing teacher courses and dates the opening to November. The historical account and the colonial budget describe the 1907 reorganization. The instrument replacing the founding resolution was not identified.",
+    urls: ["https://repository.overheid.nl/frbr/sgd/19051906/0000357503/1/pdf/SGD_19051906_0001076.pdf"],
+  },
+  {
+    name: "Government schools for children of British Indian immigrants",
+    nameLocal: "Gouvernements-koeliescholen",
+    instrument: {"type": "program", "reference": "Colonial government school initiative under Governor De Savornin Lohman"},
+    yearStart: 1890,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Provided elementary instruction in Hindustani through government schools for children of British Indian immigrants.",
+    yearUrl: "https://www.dbnl.org/tekst/_oso001199601_01/_oso001199601_01_0002.php",
+    yearExpect: ["Van 1890 tot 1906 bestonden er", "koeliescholen"],
+    statusUrl: "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+    statusExpect: ["De laatste twee dier scholen werden op het einde van 1906 opgeheven"],
+    note: "Van Niekerk and the contemporary encyclopedia date the separate school scheme to 1890 and the last closures to 1906. The 1906 colonial budget records phased closure. No single closure or replacement order was identified.",
+    urls: ["https://repository.overheid.nl/frbr/sgd/19041905/0000359384/1/pdf/SGD_19041905_0001135.pdf"],
+  },
   // Round 12 historical instruments.
   {
     name: "Suriname Law School",

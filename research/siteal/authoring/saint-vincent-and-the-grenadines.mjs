@@ -23,6 +23,8 @@ const schoolImprovementProcurement = "https://www.caribank.org/work-with-us/proc
 const colonialSurvey = "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt";
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
   const host = new URL(url).hostname;
   if (host === "hakimwilliams.com") return "Tavis D. Jules and Hakim M. A. Williams, Education Reform Initiatives in the Caribbean Basin";
   if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
@@ -42,6 +44,22 @@ function label(url) {
 }
 
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "St. Vincent Grenada"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
   {
     name: "Education Ordinance (1937)",
     nameLocal: "Education Ordinance",

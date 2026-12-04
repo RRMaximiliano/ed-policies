@@ -1,6 +1,6 @@
 {
   "country": "trinidad-and-tobago",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "Education and reshaping colonial governance in Trinidad, History of Education",
@@ -51,6 +51,46 @@
       "title": "Eric Williams, review of the 1967 education plan",
       "url": "https://ericwilliams.gov.tt/wp-content/uploads/2023/09/EW47a.pdf",
       "covers": "1967-1975"
+    },
+    {
+      "title": "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "covers": "1820-1899"
+    },
+    {
+      "title": "Trinidad and Tobago Ministry of Education, Draft Education Policy Paper 2017-2022, historical overview",
+      "url": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/9a77a291-350e-4d65-ab17-14df1e73fed9/content",
+      "covers": "1834-1899"
+    },
+    {
+      "title": "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A",
+      "url": "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+      "covers": "1835-1837"
+    },
+    {
+      "title": "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant",
+      "url": "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+      "covers": "1835-1845"
+    },
+    {
+      "title": "Dianne Reilly Drury, The Creation of a Civil Servant: La Trobe in the West Indies",
+      "url": "https://latrobejournal.slv.vic.gov.au/latrobejournal/issue/latrobe-71/t1-g-t6.html",
+      "covers": "1835-1839"
+    },
+    {
+      "title": "British and Foreign School Society archive, Report on the Mico Charity in Trinidad",
+      "url": "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F11%2F4&src=CalmView.Catalog",
+      "covers": "1837-1842"
+    },
+    {
+      "title": "Trinidad Royal Gazette, proclamation confirming Ordinance No. 13 of 1875",
+      "url": "https://ufdcimages.uflib.ufl.edu/AA/00/09/72/47/00668/1875112401.pdf",
+      "covers": "1875"
+    },
+    {
+      "title": "Trinidad and Tobago Law Revision Commission, Repealed Acts and Ordinances",
+      "url": "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1350",
+      "covers": "1890-1891"
     }
   ],
   "items": [
@@ -58,15 +98,19 @@
       "name": "Education Ordinance (1870)",
       "year": 1870,
       "kind": "law",
-      "verdict": "added",
-      "id": "trinidad-and-tobago-ordinance-no-6-of-1870-1870"
+      "verdict": "present",
+      "id": "trinidad-and-tobago-ordinance-no-6-of-1870-1870",
+      "period": "1800-1899"
     },
     {
       "name": "Elementary Education Ordinance (1891)",
       "year": 1891,
       "kind": "law",
-      "verdict": "present",
-      "id": "trinidad-and-tobago-elementary-education-ordinance-1891"
+      "verdict": "present-wrong",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-elementary-education-ordinance-1891",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "problem": "No. 12 was the Elementary Education Amendment Ordinance, 1891. Section 1 identifies No. 17 of 1890 as the principal ordinance. The catalog title and summary describe No. 12 as the principal framework rather than the amendment."
     },
     {
       "name": "Education Ordinance (1901)",
@@ -487,6 +531,91 @@
       "verdict": "added",
       "id": "trinidad-and-tobago-industrial-training-ordinance-1911-1911",
       "period": "1900-1969"
+    },
+    {
+      "name": "Mandatory primary-school fees ordinance",
+      "year": 1875,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "reason": "The 1905 survey distinguishes the compulsory fees measure from the assisted-schools grant reform. Schedule A lists two 1875 repeals. The fees ordinance text or gazette title is needed to identify its exact number."
+    },
+    {
+      "name": "Keenan report on education in Trinidad",
+      "year": 1869,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "reason": "The inquiry made recommendations. Ordinance No. 6 of 1870 is the enacted reform."
+    },
+    {
+      "name": "Queen’s Collegiate School establishment",
+      "year": 1859,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "reason": "The measure opened a single secondary school. The later 1870 ordinance separately governed secondary education and affiliation."
+    },
+    {
+      "name": "Mico Charity school network in Trinidad",
+      "year": 1837,
+      "kind": "program",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F11%2F4&src=CalmView.Catalog",
+      "reason": "The British and Foreign School Society archive dates the network’s local start to 1837. The archival description and the Board of Education survey do not date its local withdrawal or name a successor."
+    },
+    {
+      "name": "Elementary Education Ordinance amendment on the Tobago Board",
+      "year": 1892,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+      "reason": "No. 13 of 1892 amended the Tobago Board provisions and was repealed in 1899. Review alongside the 1891 amendment to establish whether a separate governance entry would duplicate that regime."
+    },
+    {
+      "name": "Negro Education Grant",
+      "year": 1835,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-negro-education-grant-1835"
+    },
+    {
+      "name": "Lord Harris’s ward school system",
+      "year": 1851,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-lord-harris-s-ward-school-system-1851"
+    },
+    {
+      "name": "Assisted Primary Schools Ordinance (1875)",
+      "year": 1875,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-ordinance-no-13-of-1875-1875"
+    },
+    {
+      "name": "Elementary Education Ordinance (1890)",
+      "year": 1890,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-elementary-education-ordinance-1890-1890"
+    },
+    {
+      "name": "Elementary Education Ordinance, Tobago (1899)",
+      "year": 1899,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "trinidad-and-tobago-elementary-education-ordinance-tobago-1899"
     }
   ]
 }
