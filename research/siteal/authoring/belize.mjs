@@ -532,7 +532,7 @@ const G = [
     active: false,
     types: ["assessment"],
     pops: ["primary"],
-    summary: "Introduced a Belizean examination for primary school leavers in place of the Common Entrance Examination.",
+    summary: "Introduced a national examination for primary school leavers as the first attempt to replace the Common Entrance Examination for secondary school entry; a new examination replaced it in 1982.",
     yearUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
     yearExpect: ["The Belize National Examination (BNE), introduced in 1980"],
     statusUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",

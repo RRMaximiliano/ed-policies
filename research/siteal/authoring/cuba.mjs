@@ -43,7 +43,6 @@ function label(url) {
 if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
 if (h === 'www.medigraphic.com') return 'MEDISAN';
 if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
-if (h === 'portal.amelica.org' && url.includes('/332/3323533010/')) return 'Política Internacional (AmeliCA copy)';
 if (h === 'portal.amelica.org' && url.includes('/784/7843892001/')) return 'A3manos (AmeliCA copy)';
 if (h === 'portal.amelica.org') return 'Revista Espiga (AmeliCA copy)';
 if (h === 'www.latinamericanstudies.org') return 'Movimiento Estudiantil en la Universidad de Oriente (history and archival documents)';
@@ -148,22 +147,6 @@ const G = [
 
   // Round 14: national education instruments, 1970-1989.
   {
-    name: "Foreign Service Institute",
-    nameLocal: "Instituto de Servicio Exterior",
-    instrument: {"type": "decree", "reference": "Instituto de Servicio Exterior"},
-    yearStart: 1971,
-    yearEnd: 1976,
-    active: false,
-    types: ["governance"],
-    pops: ["tertiary"],
-    summary: "Established the Foreign Service Institute to train Cuban diplomatic personnel.",
-    yearUrl: "https://portal.amelica.org/ameli/journal/332/3323533010/",
-    yearExpect: ["1971", "Instituto de Servicio Exterior"],
-    statusUrl: "https://portal.amelica.org/ameli/journal/332/3323533010/",
-    statusExpect: ["dispuso el cese del ISE y la creación del Instituto Superior del Servicio Exterior", "1976"],
-    note: "The historical study dates the institute to 1971 and identifies Law 1307 of 1976 as the measure that ended it and created the replacement institute. The original 1971 measure was not located online.",
-  },
-  {
     name: "Childhood Institute Founding Law",
     nameLocal: "Ley 1233 de 1971",
     instrument: {"type": "law", "reference": "Ley 1233 de 31/05/1971"},
@@ -172,7 +155,7 @@ const G = [
     active: false,
     types: ["early-childhood", "governance"],
     pops: ["early-childhood"],
-    summary: "Created a national institute to coordinate preschool education and care, set standards and oversee training for early childhood educators.",
+    summary: "Created the Childhood Institute, a national body that unified, supervised and evaluated the work of every organization educating and caring for children under six.",
     yearUrl: "https://www.redalyc.org/pdf/7322/732280099010.pdf",
     yearExpect: ["31 de mayo de 1971", "Ley 1233", "Instituto de la Infancia"],
     statusUrl: "https://latizzadecuba.org/la-evolucion-del-poder-en-la-revolucion-cubana-1975-1991-ii/",
@@ -187,7 +170,7 @@ const G = [
     active: false,
     types: ["governance", "tvet"],
     pops: ["tertiary"],
-    summary: "Established a higher education institute for professional training in industrial and information design under the National Office of Industrial Design.",
+    summary: "Created the Higher Institute of Industrial Design as a higher education center under the National Office of Industrial Design; it later became a faculty of the University of Havana.",
     yearUrl: "https://www.cibercuba.com/s/gacetaoficial/resolucion-3-de-2006-de-oficina-nacional-de-estadistica-e-informacion",
     yearExpect: ["29 de mayo de 1984", "fue creado como Centro de Educación Superior", "Instituto Superior de Diseño Industrial"],
     statusUrl: "https://portal.amelica.org/ameli/journal/784/7843892001/html/",
