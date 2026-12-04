@@ -1,0 +1,44 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "haiti-academie-d-haiti-1823",
+      "verdict": "HELD",
+      "current": "Established a public academy in Port-au-Prince to teach subjects including medicine and law.",
+      "evidenceUrl": "https://fr.wikisource.org/wiki/%C3%89tudes_sur_l%E2%80%99histoire_d%E2%80%99Ha%C3%AFti/Tome_9/4.5",
+      "evidenceQuote": "parut le règlement intérieur de l’Académie d’Haïti, fondée à la capitale, sous la direction du docteur F. Pescay",
+      "note": "Moved back to held (yearUrl removed). Ardouin dates the opening and the internal rules but names no creating act, which is what kept it held; the reference to a presidential order announced in Le Télégraphe is not in Ardouin or any cited source (the Télégraphe mentions on the page concern 1824 church documents). Audit item set to held; layer line removed from r16-g6.json."
+    },
+    {
+      "id": "haiti-decret-loi-du-19-septembre-1947-1947",
+      "verdict": "OK",
+      "current": "Reorganized the School of Applied Sciences as the Polytechnic School and established sections for civil engineering, architecture, and mechanics and electricity.",
+      "evidenceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07979/02-03-1969.pdf",
+      "evidenceQuote": "Vu le Décret-Loi du 19 Septembre 1947 dénommant l’Ecole des Sciences Appliquées «Ecole Polytechnique» et organisant celle-ci en 3 Sections",
+      "note": "The 1969 Le Moniteur decree cites the 19 September 1947 decree-law; the UEH profile dates the school's absorption by the Faculty of Sciences to 1961. The earlier audit item cited a 13 September law from the chronological index; the gazette citation of the instrument's own date is the stronger source. A public instrument refounding a formerly private school as the national polytechnic: kept under the national institutes precedent. Layer institution confirmed."
+    },
+    {
+      "id": "haiti-decret-reorganisant-la-formation-professionnelle-1985",
+      "verdict": "HELD",
+      "current": "Set vocational training standards and put ministry-run training institutions under the national training institute, with supervision of private providers.",
+      "evidenceUrl": "https://infp.gouv.ht/historique-et-mission/",
+      "evidenceQuote": "La loi du 21 mai 2018, consacre l’INFP comme organe régulateur du système de la formation professionnelle",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 2018,
+          "correct": null,
+          "evidenceUrl": "https://infp.gouv.ht/historique-et-mission/",
+          "note": "The page dates the 2018 law but does not say it repealed or replaced the 1985 decree."
+        }
+      ],
+      "note": "Moved back to held (statusUrl removed). The held reason asked for the enacted 2018 text to show the repeal survived from the 2014 bill; it is still missing. The note's Gabaud account, Swiss evaluation and MENFP circular are not among the row's checked sources, and a web search found no text of the 2018 law. Summary is right against the GTEF pact. Audit item set to held; layer line removed from r16-g6.json."
+    }
+  ],
+  "spotChecks": [
+    "haiti-campagne-d-alphabetisation-des-adultes-1958 matches (Adult Literacy Campaign 1958)",
+    "haiti-deuxieme-projet-d-education-1978 matches (Second Education Project 1978)"
+  ]
+}
