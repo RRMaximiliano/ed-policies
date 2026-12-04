@@ -148,6 +148,22 @@ const K = [
 // Profesional Basado en Competencias (2020): a curriculum framework, so it is not added (contract excludes
 // curricula documents).
 const G = [
+  // Round 15.
+  {
+    name: "Decree Restoring Public Primary Schools",
+    nameLocal: "Decreto, restableciendo las escuelas primarias",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo s/n, 09/07/1878, La Gaceta 30"},
+    yearStart: 1878,
+    active: false,
+    types: ["access","governance"],
+    pops: ["primary"],
+    summary: "Ordered state-funded primary schools suspended by the March 1878 decree to reopen and primary education employees to return to their posts.",
+    yearUrl: "https://www.leybook.com/doc/16007",
+    yearExpect: ["RESTABLECIENDO LAS ESCUELAS PRIMARIAS","9 dias del mes de julio de 1878","se restablecerán todas las escuelas sostenidas por el Estado"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/texto_consolidado_carrera_docente_2022.pdf#page=196",
+    statusExpect: ["Declárense sin vigencia las normas jurídicas que integran el Anexo III","Decreto, reestableciendo escuelas primarias las 0910711878"],
+    note: "Law 1092, article 4 and Annex III, entry 165, lists the reopening decree as out of force. The digest gives no date for its original lapse.",
+  },
 
   // Round 14: national education instruments, 1970-1989.
   {
