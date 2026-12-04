@@ -38,6 +38,8 @@ function label(url) {
   if (h === 'abogadogeneral.unam.mx' || h === 'tesiunamdocumentos.dgb.unam.mx') return 'Universidad Nacional Autónoma de México';
   if (h === 'www.uv.mx') return 'Universidad Veracruzana (federal law copy)';
   if (h === 'diariooficial.segob.gob.mx') return 'Diario Oficial de la Federación';
+  if (h === 'www.scielo.org.mx' && url.includes('S0185-2698')) return 'Perfiles Educativos (SciELO)';
+  if (h === 'www.juarez.gob.mx') return 'Municipio de Juárez';
   if (h === 'www.scielo.org.mx') return 'Revista de El Colegio de San Luis (SciELO)';
   if (h.endsWith('ipn.mx')) return 'Instituto Politécnico Nacional';
   if (h.endsWith('dof.gob.mx') || h === 'sidof.segob.gob.mx') return 'Diario Oficial de la Federación';
@@ -1302,6 +1304,57 @@ const G = [
     urls: ["https://sidof.segob.gob.mx/notas/docFuente/5661847"],
     statusUrl: "https://sidof.segob.gob.mx/notas/docFuente/4666809",
     statusExpect: ["Se abrogan el Decreto","20 de marzo de 1984","mayo de 1992"],
+  },
+  // Round 16 held period items.
+  {
+    name: "Rudimentary Instruction Law",
+    nameLocal: "Ley de Instrucción Rudimentaria",
+    instrument: {"type":"law","reference":"Promulgated 30/05/1911"},
+    yearStart: 1911,
+    yearEnd: 1914,
+    active: false,
+    types: ["access","indigenous-ed"],
+    pops: ["indigenous","rural"],
+    summary: "Authorized federal schools to teach Spanish literacy and elementary arithmetic, primarily to Indigenous children and adults.",
+    yearUrl: "https://www.scjn.gob.mx/sites/default/files/publicaciones_scjn/publicacion/2019-02/La%20herencia%20del%20constitucionalismo%20social%20mexicano.pdf",
+    yearExpect: ["Ley de Escuelas de Instrucción Rudimentaria","1911"],
+    statusUrl: "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S0185-26982019000400162&script=sci_arttext_plus&tlng=es",
+    statusExpect: ["Ley de enseñanza rudimentaria (1 de mayo de 1914)"],
+    urls: ["https://www.scielo.org.mx/scielo.php?pid=S0185-26982010000300005&script=sci_arttext"],
+    note: "The Supreme Court's legal history dates promulgation to May 1911. Two historical studies identify the 1914 law and describe its replacement of the original two-year instructional scheme with three years of broader instruction.",
+  },
+  {
+    name: "Industrial Vocational Training Centers",
+    nameLocal: "Centros de Capacitación para el Trabajo Industrial",
+    acronym: "CECATI",
+    instrument: {"type":"program","reference":"Federal vocational training network launched in 1963"},
+    yearStart: 1963,
+    active: true,
+    types: ["tvet"],
+    pops: ["all"],
+    summary: "Provides vocational training for employment through a federal network of industrial training centers.",
+    yearUrl: "https://www.asf.gob.mx/Trans/Informes/IR2016ii/Documentos/Auditorias/2016_0144_a.pdf",
+    yearExpect: ["Centros de Capacitación para el Trabajo Industrial (CECATI)","En 1963 se pusieron en operación los 10 primeros CECATI"],
+    statusUrl: "https://www.juarez.gob.mx/noticia/29529/cecati-ofrece-certificaciA3n-oficial-para-reconocer-competencias-laborales",
+    statusExpect: ["15 de Diciembre del 2025","Centros de Capacitación para el Trabajo Industrial (Cecati)","impartir cursos y procesos de evaluación"],
+    note: "The federal audit dates the start of the centers to 1963 and distinguishes changes in their administration. In December 2025, the City of Juárez reports that CECATI centers continue offering courses and certifying occupational skills.",
+  },
+  {
+    name: "National Technical Education System Council Law",
+    nameLocal: "Ley del Consejo del Sistema Nacional de Educación Técnica",
+    instrument: {"type":"law","reference":"DOF 25/11/1975"},
+    yearStart: 1975,
+    yearEnd: 1979,
+    active: false,
+    types: ["governance","tvet"],
+    pops: ["secondary","tertiary"],
+    summary: "Established a national council to coordinate technical education.",
+    yearUrl: "https://www.diputados.gob.mx/sedia/biblio/archivo/SDL-05-2004.pdf",
+    yearExpect: ["EDUCACIÓN TÉCNICA, LEY DEL CONSEJO DEL SISTEMA NACIONAL DE","25/11/1975"],
+    statusUrl: "https://sidof.segob.gob.mx/notas/4772874",
+    statusExpect: ["REGLAMENTO del Consejo del Sistema Nacional de Educación Tecnológica","10-01-1979"],
+    urls: ["https://sidof.segob.gob.mx/notas/docFuente/4770363","https://sidof.segob.gob.mx/notas/docFuente/4772874"],
+    note: "The second transitory article of the 1978 higher education coordination law expressly made repeal conditional on the executive appointing and defining the functions of the successor council. Its implementing regulation took effect on publication on 10 January 1979.",
   },
 ];
 

@@ -44,6 +44,7 @@ function label(url) {
   if (h.endsWith('.worldbank.org')) return "World Bank project database";
   if (h === 'postgrados.cusam.edu.gt') return 'Proyección Científica (Centro Universitario de San Marcos)';
   if (h.endsWith('usac.edu.gt')) return 'Universidad de San Carlos de Guatemala';
+  if (h === 'archivos.juridicas.unam.mx') return 'International Labour Office (UNAM digital library)';
   if (h === 'cdn.cienciapolitica.usac.glifos.net') return 'Universidad de San Carlos de Guatemala (historical study)';
   if (h.endsWith('mineduc.gob.gt')) return 'Ministerio de Educación (MINEDUC)';
   if (h.endsWith('segeplan.gob.gt')) return 'Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN)';
@@ -876,6 +877,41 @@ const G = [
     statusUrl: "https://www.oacnudh.org/wp-content/uploads/2021/05/TOMO-1.pdf",
     statusExpect: ["entre el 1980 el 1984, el Proyecto de Educación","Programa Nacional de Educación Bilingüe"],
     note: "The OHCHR and ASIES report dates implementation to 1980-1984. PRONEBI was authorized under Acuerdo Gubernativo 1093-84 and began operating in 1985.",
+  },
+  // Round 16 held period items.
+  {
+    name: "Mobile Basic Education Missions",
+    nameLocal: "Misiones Ambulantes de Cultura Inicial",
+    instrument: {"type":"program","reference":"Executive decree-law of May 1946"},
+    yearStart: 1946,
+    yearEnd: 1954,
+    active: false,
+    types: ["adult-ed","access"],
+    pops: ["rural","indigenous"],
+    summary: "Sent mobile teams to remote communities to provide basic literacy, health education and agricultural instruction.",
+    yearUrl: "https://archivos.juridicas.unam.mx/www/bjv/libros/16/7616/6_7616.pdf",
+    yearExpect: ["en mayo de 1946","Misiones Ambulantes de Cultura Inicial"],
+    statusUrl: "https://cdn.cienciapolitica.usac.glifos.net/digital/cedec09499.pdf",
+    statusExpect: ["Con la Contrarrevolución de 1954","fueron suprimidas algunas políticas educativas como las Misiones Ambulantes de Cultura Inicial"],
+    urls: [],
+    note: "The contemporaneous ILO account identifies the May 1946 decree-law. The USAC historical study documents the missions’ suppression following the 1954 counterrevolution. Villagrán Kramer identifies the act as Decree 45.",
+  },
+  {
+    name: "Constitutional compulsory primary instruction (1879)",
+    nameLocal: "Ley Constitutiva de la República de Guatemala, artículo 18",
+    instrument: {"type":"law","reference":"Ley Constitutiva de 11/12/1879, art. 18"},
+    yearStart: 1879,
+    yearEnd: 1944,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Made primary instruction compulsory and required nationally funded primary schooling to be secular and free.",
+    yearUrl: "https://biblioteca.usac.edu.gt/tesis/04/04_13672.pdf",
+    yearExpect: ["Ley Constitutiva de la República de Guatemala","11 de diciembre de 1879","artículo 18"],
+    statusUrl: "https://revistasguatemala.usac.edu.gt/omc/article/download/3857/3557",
+    statusExpect: ["28 de noviembre de 1944","deroga la Constitución de 1879"],
+    note: "The entry covers only the education guarantee in Article 18. The Digesto Constitucional records repeal of the 1879 Constitution, with its amendments, by Decree 18 of the Revolutionary Government Junta.",
+    urls: [],
   },
 ];
 

@@ -118,6 +118,15 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://archives.gov.bz/british-honduras-newsletter/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1963-December 9th-No.49": true,
+      "School of Nursing opened": true
+    }
+  },
   "https://archives.gov.bz/new-belize-today/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -321,21 +330,24 @@
   "https://ub.edu.bz/wp-content/uploads/2025/08/Student-Handbook-Aug-5-2025.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "On August 1, 2000, the University of Belize (UB) was born from a merger of five": true,
-      "the Belize Teachers’ Training College (BTTC)": true
+      "the Belize Teachers’ Training College (BTTC)": true,
+      "On August 1, 2000, the University of Belize": true,
+      "the Bliss School of Nursing": true
     }
   },
   "https://ub.edu.bz/wp-content/uploads/2026/04/UB-ACADEMIC-CATALOG-2025-2026-0.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "University College of Belize (UCB) established in 1986": true,
       "amalgamate UCB with four": true,
       "On 1st August 2000 the University of Belize opened its doors": true,
-      "BELCAST gave way to the University College of Belize (UCB) established in 1986": true
+      "BELCAST gave way to the University College of Belize (UCB) established in 1986": true,
+      "a tertiary level institution until around 1963 with the opening of the Bliss School of Nursing": true
     }
   },
   "https://uwispace.sta.uwi.edu/bitstreams/3a58a3dc-aedf-4ff2-abbf-9c89e8a9e1c4/download": {
