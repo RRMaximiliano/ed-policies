@@ -65,6 +65,7 @@ function label(url) {
   if (h === 'do.vlex.com') return 'Dominican Official Gazette (vLex copy)';
   if (h === 'bibliotecaunapec.blob.core.windows.net') return 'Universidad APEC library';
   if (h === 'proetp2.edu.do') return 'PROETP II higher education report';
+  if (h === 'rmhe.somehide.org') return 'Revista Mexicana de Historia de la Educación';
   if (h === 'www.isa.edu.do') return 'Universidad ISA';
   if (h === "biblioteca.isfodosu.edu.do") return "ISFODOSU library (SEESCyT and IESALC legislative history)";
   if (h === "unicda.edu.do") return "Universidad Dominico Americana (Law 139-01 copy)";
@@ -872,6 +873,55 @@ const G = [
     statusUrl: "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/638632966451193526-Resolucion-SEMMA-2024.pdf",
     statusExpect: ["Decreto No. 2745", "Resolución Núm. 02-24"],
     note: "The official legal history records creation in 1985 and incorporation of the founding decree into the amended Education Law in 2008. The 2024 staffing resolution applies the institutional framework.",
+  },
+
+  // Round 16 period audit.
+  {
+    name: "Restoration of the University of Santo Domingo (1914)",
+    nameLocal: "Decreto núm. 5375",
+    instrument: {"type": "decree", "reference": "Decreto núm. 5375 de 16 de noviembre de 1914"},
+    yearStart: 1914,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Restored the University of Santo Domingo by converting the Instituto Profesional into the university.",
+    yearUrl: "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
+    yearExpect: ["16 de noviembre de 1914", "5375", "Instituto Profesional, en Universidad de Santo Domingo"],
+    statusUrl: "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
+    statusExpect: ["siendo clausurada el 1916", "Ley de Enseñanza Universitaria"],
+    note: "The official institutional history records the university’s 1916 closure and the 1918 university teaching law. It gives no date for the legal repeal of Decree 5375, so the end year is omitted.",
+  },
+  {
+    name: "Rural rudimentary schooling order",
+    nameLocal: "Orden Departamental núm. 86",
+    instrument: {"type": "decree", "reference": "Orden Departamental núm. 86, octubre de 1918"},
+    yearStart: 1918,
+    yearEnd: 1930,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "rural"],
+    summary: "Set the framework for rural rudimentary schools, which provided three years of primary schooling and sought to reduce illiteracy.",
+    yearUrl: "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+    yearExpect: ["86, emitida en el mes de octubre de 1918", "Escuela Rudimentaria"],
+    statusUrl: "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+    statusExpect: ["dejaba sin efecto", "Orden N° 86 emitida en 1918", "Ordenanza N° 186’30"],
+    note: "Alfonseca cites the 1918 departmental order and identifies Ordinance 186-30 as the measure that superseded it. The earlier audit used 1917 and called it an executive order.",
+  },
+  {
+    name: "Popular Education Societies order",
+    nameLocal: "Orden General núm. 1",
+    instrument: {"type": "decree", "reference": "Orden General núm. 1, publicada en Listín Diario el 4 de abril de 1919"},
+    yearStart: 1919,
+    yearEnd: 1931,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Authorized guardians to form school societies and assigned the societies responsibility for providing sites and maintaining school buildings.",
+    yearUrl: "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+    yearExpect: ["Orden General Nº 1", "4 de abril de 1919", "Sociedades Populares de Educación"],
+    statusUrl: "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+    statusExpect: ["Asociaciones de Amigos de las Escuelas establecidas en 1931", "sus antecesoras"],
+    note: "Alfonseca cites the 1919 published order and identifies the 1931 Associations of Friends of Schools as the successor arrangement. The national order created a system of local associations.",
   },
 ];
 
