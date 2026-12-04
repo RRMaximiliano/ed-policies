@@ -47,23 +47,6 @@ function label(url) {
 
 const G = [
   // Round 14 education instruments, 1970-1989.
-  {
-    name: "Introduction of the Caribbean Secondary Education Certificate",
-    nameLocal: "Caribbean Secondary Education Certificate",
-    instrument: {"type": "program", "reference": "National introduction of CXC secondary proficiency examinations"},
-    yearStart: 1979,
-    acronym: "CSEC",
-    active: true,
-    types: ["assessment"],
-    pops: ["secondary"],
-    summary: "Administers Caribbean Examinations Council subject examinations as an upper secondary school qualification.",
-    yearUrl: "https://nia.gov.kn/wp-content/uploads/2026/10/2026-Statistical-Digest.pdf",
-    yearExpect: ["1979", "Introduction to Caribbean Examination Council (CXC)"],
-    statusUrl: "https://education.gov.kn/secondary-education/",
-    statusExpect: ["traditional benchmark for graduation from secondary school", "Caribbean Secondary Education Certificate (CSEC)"],
-    note: "The Nevis statistical digest’s historical chronology dates the 1979 introduction. CXC’s October 2009 magazine independently describes the rollout across multiple federation high schools. No national authorizing instrument surfaced.",
-    urls: [],
-  },
   // Round 12 historical instruments.
   {
     name: "Teachers College",
