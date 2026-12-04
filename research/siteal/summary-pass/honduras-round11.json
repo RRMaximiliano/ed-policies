@@ -1,0 +1,47 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "honduras-programa-de-transformacion-de-la-educacion-2000",
+      "verdict": "OVERSTATES",
+      "current": "Supported the expansion of lower secondary schooling and reforms to the organization and delivery of basic and upper secondary education.",
+      "proposedSummary": "Funded school plans, service packages and new schools to expand grades 7 to 9 in rural basic education centers, and supported the education ministry's capacity to serve schools.",
+      "evidenceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35388453",
+      "evidenceQuote": "Objetivo general: Mejorar el modelo de gestión educativa y aumentar la cobertura del tercer ciclo de educación básica en el sector rural.",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "IDB institutional-factors paper only",
+          "correct": "add the loan proposal (416491) and the completion report (35388453)",
+          "evidenceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=416491",
+          "note": "They state what the program did."
+        },
+        {
+          "field": "affectedPopulations",
+          "current": [
+            "primary",
+            "secondary"
+          ],
+          "correct": [
+            "primary",
+            "secondary",
+            "rural"
+          ],
+          "evidenceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=416491",
+          "note": "The program targets rural third-cycle schools."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The cited IDB paper gives only approval and closing dates. The IDB project page blocks scripted access (403), but its documents load from idbdocs. The loan proposal (416491): general objective to improve the education management model and expand third-cycle (grades 7 to 9) basic education in rural areas, through school development plans and a flexible package of services per basic education center, plus support to the ministry and an assessment of secondary-level management models. The completion report (35388453): 80 schools built, 382 school plans and 455 centers equipped through the service package; rural third-cycle enrollment rose from 33,115 in 2002 to 71,456 in 2007 (not attributed). The old summary's 'reforms to ... upper secondary education' went beyond the documents. Both documents added to sources; rural added to populations."
+    },
+    {
+      "id": "honduras-programa-nacional-de-educacion-para-las-etnias-1994",
+      "verdict": "OK",
+      "current": "Established a ministry program to coordinate intercultural bilingual education for Indigenous and Afro-Caribbean communities and support their languages.",
+      "evidenceUrl": "https://ccarcresearch.org/wp-content/uploads/2020/07/Informe-final-CCARC-Diciembre-2011_Buen-Vivir-Educaci%C3%B3n-Empoderamiento.pdf",
+      "evidenceQuote": "el 3 de agosto de 1994 aprueba el Acuerdo Presidencial No.0719-EP-94, mediante el cual se crea el Programa Nacional de Educación Para las Etnias Autóctonas de Honduras",
+      "note": "Round 11 check of the evidence audit's scope note (1994 decree or 2005?). 1994 stands. The cited CCARC report quotes the ministry's own account: on 3 August 1994 the executive approved Acuerdo Presidencial 0719-EP-94, which created PRONEEAH and made bilingual intercultural education official; Decreto 93-97 later institutionalized intercultural bilingual education. The 2005 date matches PRONEEAAH's 2005 publication 'Experiencias Exitosas de EIB en Honduras' cited in the same report; a search found no 2005 instrument creating the program. Year, end (2013, the successor directorate) and summary unchanged."
+    }
+  ]
+}

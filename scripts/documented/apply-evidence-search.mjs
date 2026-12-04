@@ -20,7 +20,10 @@
 //
 // research/evaluations/hold.json lists ids never marked "none" even when a search found
 // no study it could read: entries where a cited evaluation exists but nobody could open
-// it. They stay not-reviewed until someone does.
+// it. They stay not-reviewed until someone does; a held entry an earlier run marked
+// "none" goes back to not-reviewed. A linked entry (relatedDocumented) is also
+// not-reviewed: a link set on an entry marked "none" clears that mark, and a later
+// NONE_FOUND result does not mark a linked entry.
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -28,8 +31,16 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
+// A listed entry back to not reviewed: no "none" mark and no search record.
+function unmark(p) {
+  const rest = { ...p, evidenceQuality: 'not-reviewed' };
+  delete rest.evidenceSearch;
+  return rest;
+}
+
 function mark(next, i, r, file, log, report) {
   if (next[i].entryType !== 'listed') report.skipped.push(`${r.id}: documented now`);
+  else if (next[i].relatedDocumented) report.skipped.push(`${r.id}: linked to ${next[i].relatedDocumented}`);
   else if (!Array.isArray(r.searched) || r.searched.length === 0) report.skipped.push(`${r.id}: no searches recorded`);
   else {
     next[i] = { ...next[i], evidenceQuality: 'none', evidenceSearch: { searchedAt: file.checkedAt.slice(0, 10), searches: r.searched.length, log } };
@@ -77,7 +88,7 @@ export function markDeclined(policies, review, files) {
       else if (target?.entryType !== 'documented') report.skipped.push(`${d.id}: ${d.relatedId} is not a documented entry`);
       else if (next[i].entryType !== 'listed') report.skipped.push(`${d.id}: documented by now`);
       else {
-        next[i] = { ...next[i], relatedDocumented: d.relatedId };
+        next[i] = { ...unmark(next[i]), relatedDocumented: d.relatedId };
         report.linked += 1;
       }
       continue;
@@ -93,6 +104,17 @@ export function markDeclined(policies, review, files) {
   return { policies: next, report };
 }
 
+/** Held ids an earlier run marked "none" go back to not-reviewed. */
+export function releaseHeld(policies, hold) {
+  const released = [];
+  const next = policies.map((p) => {
+    if (!hold.has(p.id) || p.entryType !== 'listed' || p.evidenceQuality !== 'none') return p;
+    released.push(p.id);
+    return unmark(p);
+  });
+  return { policies: next, released };
+}
+
 function print(label, report) {
   console.log(`${label}: marked ${report.marked}, linked ${report.linked}${report.skipped.length ? `, skipped ${report.skipped.length}` : ''}`);
   for (const s of report.skipped) console.log(`  ${s}`);
@@ -105,6 +127,9 @@ async function main(argv) {
   let policies = JSON.parse(await readFile(catalog, 'utf8'));
   const holdFile = JSON.parse(await readFile(path.join(ROOT, 'research/evaluations/hold.json'), 'utf8').catch(() => '[]'));
   const hold = new Set(holdFile.map((h) => h.id));
+  const held = releaseHeld(policies, hold);
+  policies = held.policies;
+  if (held.released.length) console.log(`research/evaluations/hold.json: back to not-reviewed ${held.released.join(', ')}`);
   for (const f of files) {
     const log = path.relative(ROOT, path.resolve(f));
     const out = markSearched(policies, JSON.parse(await readFile(f, 'utf8')), log, hold);

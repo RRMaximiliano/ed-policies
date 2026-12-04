@@ -1,0 +1,23 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "guatemala-ley-organica-de-educacion-publica-1927",
+      "verdict": "OK",
+      "current": "Organized the national education department and its oversight of primary, secondary, teacher-training and special education.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Decreto Legislativo 1500 de 1927",
+          "correct": "Ley Orgánica de Educación Pública, 14 de diciembre de 1927",
+          "evidenceUrl": "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
+          "note": "The only source gives two different decree numbers."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The UVG study dates the law to 14 December 1927 (President Lázaro Chacón) but gives two numbers for it: Decreto Legislativo 1500 in the appendix and Decreto Número 960 in the table. A search found no other source for the number. instrument.reference now gives the title and promulgation date and no number; the note records the conflict. Year, end (Decreto 1923 of 1933) and summary unchanged."
+    }
+  ]
+}

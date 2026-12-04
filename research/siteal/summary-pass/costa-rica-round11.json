@@ -1,0 +1,32 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "costa-rica-programa-de-alimentacion-y-nutricion-del-escolar-1974",
+      "verdict": "OK",
+      "current": "Gives subsidies to public schools to serve complementary meals to students in poverty or vulnerability, through school dining rooms.",
+      "evidenceUrl": "https://mep.go.cr/sites/default/files/2022-08/estudio-sobre-efecto-de-la-asignacion-recursos.pdf",
+      "evidenceQuote": "El 23 de diciembre de 1974 se consolida el Programa de Comedores Escolares con la promulgación de la Ley de Desarrollo Social y Asignaciones Familiares N° 5662",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": 1987,
+          "correct": 1974,
+          "evidenceUrl": "https://mep.go.cr/sites/default/files/2022-08/estudio-sobre-efecto-de-la-asignacion-recursos.pdf",
+          "note": "1987 is the renaming to PANEA; the creating instrument is Ley 5662 of 1974. The id changes with the year."
+        }
+      ],
+      "note": "Old id: costa-rica-programa-de-alimentacion-y-nutricion-del-escolar-1987. Round 11 fix of the record audit (MINOR, lead decision delegated). Rule applied: yearStart is the promulgation year of the instrument that created the policy, and a renamed program keeps its creation year (catalog precedent: ProInfo dated 1997, not its 2007 renaming; PDDE dated 1995, not its 1998 renaming). The MEP study gives the history: voluntary school canteens from 1905, a 1927 decree supporting school 'cantinas' (precursors), the 1961 cooperative nutrition program, Ley 5662 of 23 December 1974 consolidating the state-funded Programa de Comedores Escolares, and the 1987 change of name to PANEA with no instrument cited. 1987 is a renaming with no instrument, so the year moves to 1974, the first law the official history ties to the program and still its funding source through FODESAF. Status (Decreto Ejecutivo 44940-MEP, in force from 2025) and summary unchanged."
+    },
+    {
+      "id": "costa-rica-crea-subsistema-educacion-indigena-1993",
+      "verdict": "OK",
+      "current": "Creates an indigenous education subsystem to develop bilingual and bicultural education in the officially recognized indigenous reserves.",
+      "evidenceUrl": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=10147&version=10857&busqueda=",
+      "evidenceQuote": "(Nota de Sinalevi : El Poder Ejecutivo aprobó un nuevo Reforma del Subsistema de Educación Indígena , mediante decreto ejecutivo N° 37801 del 17 de mayo de 2013)",
+      "note": "Round 11 check of the evidence audit's scope note (did Decreto 37801-MEP of 2013 repeal Decreto 22072?). No. SINALEVI shows 22072 as version 1 of 1 and the latest version, with no repeal flag; its note says only that the executive approved a new reform by Decreto 37801 and cross-references articles 1, 6 and 9 to 12. The full text of 37801 has no repeal clause (article 32 says only that it takes effect on publication); its recital V cites 22072 as the decree that created the subsystem and says it falls short. The entry stays active with no end year; the 2013 reform is its own entry (costa-rica-reforma-del-subsistema-de-educacion-indigena-2013)."
+    }
+  ]
+}

@@ -382,7 +382,7 @@ const G = [
     active: true,
     types: ["tvet"],
     pops: ["secondary", "tertiary"],
-    summary: "Provides vocational training in home economics and hospitality at the government school formerly called the Carnegie Trade School.",
+    summary: "Provides post-secondary training in home economics and hospitality at a government school founded in 1933 on a Carnegie grant and taken over by the government in 1937.",
     yearUrl: "https://carnegieguyana.com/about-us/",
     yearExpect: ["Carnegie Trade School", "government did assume full responsibility for the school in1937"],
     statusUrl: "https://portal.gov.gy/agencies/carnegie-school-of-home-economics",

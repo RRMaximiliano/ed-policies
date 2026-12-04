@@ -176,7 +176,7 @@ const G = [
   {
     name: "Organic Law of Public Education (1927)",
     nameLocal: "Ley Orgánica de Educación Pública",
-    instrument: {"type": "law", "reference": "Decreto Legislativo 1500 de 1927"},
+    instrument: {"type": "law", "reference": "Ley Orgánica de Educación Pública, 14 de diciembre de 1927"},
     yearStart: 1927,
     yearEnd: 1933,
     active: false,
@@ -187,7 +187,7 @@ const G = [
     yearExpect: ["14 de diciembre de 1927", "Ley Orgánica de Educación Pública"],
     statusUrl: "https://repositorio.uvg.edu.gt/bitstreams/460bdead-836b-48d1-b389-f84f89863e50/download",
     statusExpect: ["Ley orgánica de educación pública", "Decreto numero 1923", "11 de mayo de 1933"],
-    note: "The UVG study dates promulgation and reproduces articles from both successive laws. Its table and appendix give different instrument numbers for the 1927 law.",
+    note: "The UVG study dates promulgation and reproduces articles from both successive laws. Its table and appendix give different instrument numbers for the 1927 law (Decreto Número 960 and Decreto Legislativo 1500), so the reference gives the title and promulgation date only.",
   },
   {
     name: "Organic Law of Public Education (1933)",

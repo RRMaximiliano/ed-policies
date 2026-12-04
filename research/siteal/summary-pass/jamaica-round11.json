@@ -1,0 +1,24 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966",
+      "verdict": "OK",
+      "current": "Set a national direction for expanding primary and junior secondary schooling and improving teacher, agricultural and technical training.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/311301468262491638/pdf/multi0page.pdf",
+      "evidenceQuote": "(d) 33,000 places in 50 junior secondary schools as part of a plan to provide effective education to children aged 12 through 14 years",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "JIS speech and World Education Encyclopedia",
+          "correct": "add the World Bank 1966 appraisal",
+          "evidenceUrl": "https://documents1.worldbank.org/curated/en/311301468262491638/pdf/multi0page.pdf",
+          "note": "The audit's ru path returns 404; the en path loads the same document."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The summary's junior secondary, agricultural and technical content was not in the cited sources. The World Bank appraisal of the government's 1966 education project (Report TO-553a, 8 September 1966) supports it: 33,000 places in 50 junior secondary schools, expansion of the Jamaica School of Agriculture and the College of Arts, Science and Technology, and 675 more places at teacher training colleges, as part of the government education program. Added to sources. Year, end and summary unchanged."
+    }
+  ]
+}
