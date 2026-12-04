@@ -1,0 +1,68 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "bolivia-universidad-mayor-de-san-andres-1831",
+   "verdict": "OK",
+   "current": "Elevated the University of San Andrés in La Paz to major university status with the privileges of the University of San Francisco Xavier.",
+   "evidenceUrl": "https://www.lexivox.org/norms/BO-L-18310813.xhtml",
+   "evidenceQuote": "La Universidad de San Andrés de la Paz de Ayacucho se erije en mayor, con los mismos privilejios y preeminencias que goza la de San Francisco Javier",
+   "note": "Law of 13 August 1831, art. 1: the University of San Andrés is erected as a major university with the privileges of San Francisco Javier. Not a duplicate of bolivia-universidad-menor-de-san-andres-1830: that row is the 1830 founding decree and ends in 1831 because of this law, which changed the university's legal standing (degree-granting rank). Ended without an end year: the 1930 statute reorganized the universities but no source names it as this law's repeal."
+  },
+  {
+   "id": "bolivia-universidad-mayor-de-san-simon-1832",
+   "verdict": "UNDERSTATES",
+   "current": "Established the University of San Simón in Cochabamba.",
+   "proposedSummary": "Established in Cochabamba the University of San Simón, empowered to confer degrees under the La Paz university statute, and an academy for law practitioners.",
+   "evidenceUrl": "https://www.lexivox.org/norms/BO-L-18321105-1.xhtml",
+   "evidenceQuote": "Se erije igualmente una Universidad, para que se facilite la enseñanza pública, y se confieran los grados que se soliciten",
+   "recordProblems": [
+    {
+     "field": "yearUrl",
+     "current": "https://www.umss.edu.bo/principios-fines-y-objetivos/",
+     "correct": "https://www.lexivox.org/norms/BO-L-18321105-1.xhtml",
+     "evidenceUrl": "https://www.lexivox.org/norms/BO-L-18321105-1.xhtml",
+     "note": "The official text of the Ley de 5 de noviembre de 1832 replaces the university's own account as the year source."
+    }
+   ],
+   "note": "Found the law's own text on LexiVox and made it the year source (recorded with check-urls); the university's page stays as a source. The law erected a degree-granting university under the La Paz statute and also a law practitioners' academy. The nameLocal keeps the institution's name, as the other university rows do."
+  },
+  {
+   "id": "bolivia-decreto-de-15-de-diciembre-de-1879-1879",
+   "verdict": "UNDERSTATES",
+   "current": "Created a fourth university district serving Santa Cruz and Beni.",
+   "proposedSummary": "Created a fourth university district for Santa Cruz and Beni, with a university in the city of Santa Cruz.",
+   "evidenceUrl": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=818288",
+   "evidenceQuote": "decretó el 15 de diciembre de 1879, la creación del Cuarto Distrito Universitario, que correspondía a los departamentos de Santa Cruz y Beni. En este decreto se establecía la creación de la Universidad Cruceña",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1938,
+     "correct": 1936,
+     "evidenceUrl": "https://censoarchivos.cultura.gob.es/CensoGuia/imprimirFondo.htm?id=818288",
+     "note": "\"en 1936 la cerró definitivamente ... logró que el presidente Germán Busch restableciera la Universidad un 24 de septiembre de 1938 con plena autonomía\". statusUrl moved to this page; the CEUB compilation stays as a source."
+    }
+   ],
+   "note": "The archival history says the decree also created the Santa Cruz university, which opened in 1880. End corrected: the government closed the university in 1936; the decree of 1938 restored it with autonomy, a refounding, not the end of the 1879 creation."
+  },
+  {
+   "id": "bolivia-ley-de-24-de-octubre-de-1884-1884",
+   "verdict": "OK",
+   "current": "Abolished the Supreme Council of Public Instruction established under the 1882 education law.",
+   "evidenceUrl": "https://www.lexivox.org/norms/BO-L-18841024-3.xhtml",
+   "evidenceQuote": "Queda suprimido el consejo supremo de instruccion pública de que habla el artículo 2° de la lei de 12 de diciembre de 1882",
+   "note": "Single-article law abolishing the supreme council of public instruction created by art. 2 of the law of 12 December 1882 (held). A national law changing the governing body of public instruction is in scope; layer institution kept. Ended with no end year: a one-time abolition."
+  },
+  {
+   "id": "bolivia-ley-de-15-de-octubre-de-1892-1892",
+   "verdict": "OVERSTATES",
+   "current": "Established university districts in Potosí and Oruro and gave secondary college rectors interim duties as district chancellors.",
+   "proposedSummary": "Created university districts in Potosí and Oruro and, until the budget could pay university staff, gave the corresponding rectors the powers of chancellor.",
+   "evidenceUrl": "https://www.lexivox.org/norms/BO-L-18921015.xhtml",
+   "evidenceQuote": "Miéntras el presupuesto pueda asignar los sueldos respectivos para el personal universitario, quedan investidos los rectores correspondientes, de las atribuciones de cancelario",
+   "note": "Art. 2 gives chancellor powers to 'los rectores correspondientes' until the budget can pay university staff; it does not say they were secondary college rectors. No end year: the 1930 statute reorganized districts but no source names it as this law's repeal."
+  }
+ ]
+}
