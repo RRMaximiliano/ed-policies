@@ -40,6 +40,24 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 15.
+  {
+    name: "Education Act (1804)",
+    nameLocal: "Education Act of 1804",
+    instrument: {"type": "law", "reference": "Colonial Education Act of 1804"},
+    yearStart: 1804,
+    yearEnd: 1821,
+    active: false,
+    types: ["governance"],
+    pops: ["primary","teachers"],
+    summary: "Replaced the central education commissioners with visitors for eight government-supported schools and required them to certify schoolmasters before the governor appointed them.",
+    yearUrl: "https://ijbs.ub.edu.bs/index.php/files/article/download/71/38",
+    yearExpect: ["The Act of 1804","with visitors for each of eight schools"],
+    statusUrl: "https://ijbs.ub.edu.bs/index.php/files/article/download/71/38",
+    statusExpect: ["control remained in effect until 1821","make rules for all government supported schools"],
+    note: "Trainor identifies the 1821 Education Act as the replacement for the commissioners-to-visitors arrangement created in 1804. His separate account of an act that expired in 1811 concerns the high school.",
+  },
+
   // Round 13 period audit.
   {
     name: "Education Act (1816)",
