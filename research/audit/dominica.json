@@ -21,6 +21,36 @@
       "title": "Dominica Government, Growth and Social Protection Strategy",
       "url": "https://www.elibrary.imf.org/view/journals/002/2006/289/article-A001-en.xml",
       "covers": "1990s-2006"
+    },
+    {
+      "title": "United Nations, Education in Non-Self-Governing Territories (A/4131)",
+      "url": "https://digitallibrary.un.org/record/840905/files/A_4131-EN.pdf",
+      "covers": "1946-1957"
+    },
+    {
+      "title": "United Nations, Windward Islands colonial education and legislation (A/1269/Add.3)",
+      "url": "https://digitallibrary.un.org/record/4072431/files/A_1269_Add.3-EN.pdf",
+      "covers": "1947-1949"
+    },
+    {
+      "title": "United Nations, Windward Islands social and education returns (A/1824/Add.2)",
+      "url": "https://digitallibrary.un.org/record/863507/files/A_1824_Add.2-EN.pdf",
+      "covers": "1948-1950"
+    },
+    {
+      "title": "United Nations, Windward Islands colonial education returns (A/4086/Add.6)",
+      "url": "https://digitallibrary.un.org/record/840628/files/A_4086_Add.6-EN.pdf",
+      "covers": "1947-1957"
+    },
+    {
+      "title": "United Nations Special Committee, education conditions in the Eastern Caribbean (A/7623/Rev.1, vol. IV)",
+      "url": "https://digitallibrary.un.org/record/725776/files/A_7623_Rev-1%5EVol-IV%5E-EN.pdf",
+      "covers": "1963-1969"
+    },
+    {
+      "title": "United Nations, Windward Islands and Leeward Islands education and social services (A/5080/Add.9)",
+      "url": "https://digitallibrary.un.org/record/844006/files/A_5080_Add.9-EN.pdf",
+      "covers": "1957-1961"
     }
   ],
   "items": [
@@ -30,7 +60,8 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The UK’s 1949 UN return lists the ordinance by name. The legal yearbook and Dominica’s digitized laws did not supply the scholarship provisions or an instrument that repealed or replaced it.",
-      "url": "https://digitallibrary.un.org/record/4072431/files/A_1269_Add.3-EN.pdf"
+      "url": "https://digitallibrary.un.org/record/4072431/files/A_1269_Add.3-EN.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Education Ordinance (1949)",
@@ -38,7 +69,8 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The 1964 Dominica Herald still identifies No. 3 of 1949. A UWI legal comparison cites Chapter 103 and the 1997 Act expressly repeals that chapter. No revised-law table or cross-citation securely identifies Chapter 103 as No. 3 of 1949.",
-      "url": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/ce556aa8-4cad-42aa-8dda-cc56f2fed413/content"
+      "url": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/ce556aa8-4cad-42aa-8dda-cc56f2fed413/content",
+      "period": "1900-1969"
     },
     {
       "name": "Dominica Technical College",
@@ -227,12 +259,12 @@
       "id": "dominica-windward-islands-sector-transformation-for-2025"
     },
     {
-      "name": "Dominica Teacher Training College",
-      "year": null,
+      "name": "Dominica Teachers’ Training College",
+      "year": 1963,
       "kind": "institution",
-      "verdict": "held",
-      "reason": "Dominica State College dates founding only to the 1960s and confirms the 2002 merger. The British parliamentary discussion and UNESCO IIEP tertiary-education account yielded no dated founding instrument or opening record.",
-      "url": "https://dsc.edu.dm/about/"
+      "verdict": "added",
+      "id": "dominica-dominica-teachers-training-college-1963",
+      "period": "1900-1969"
     },
     {
       "name": "Elementary Education Act",
@@ -240,7 +272,8 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The UK’s 1949 UN return confirms repeal and replacement by the Education Ordinance. Searches of colonial legal indexes and of Dominica’s revised laws did not identify the earlier Act’s year or number.",
-      "url": "https://digitallibrary.un.org/record/4072431/files/A_1269_Add.3-EN.pdf"
+      "url": "https://digitallibrary.un.org/record/4072431/files/A_1269_Add.3-EN.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Grade 6 National Assessment",
@@ -257,6 +290,51 @@
       "verdict": "out-of-scope",
       "reason": "Section 3 identifies the Council as already established under section 77(1) of the 1997 Act. The order sets its membership, meetings and internal procedures.",
       "url": "https://education.gov.dm/images/documents/education_laws/Education%20Council%20on%20Early%20Childhood%20Education%20Order%202005%20SRO%2014%20of%202005.pdf"
+    },
+    {
+      "name": "Mayhew-Marriott Commission report",
+      "year": 1933,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The commission reviewed primary and secondary education across the colonies and proposed reforms. Individual enacted changes qualify separately.",
+      "url": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/6793a133-93f3-4f1f-87b5-a9d955bbef78/content",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Royal Charter of the University College of the West Indies",
+      "year": 1949,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The Charter established a regional college in Jamaica. The same founding instrument is cataloged there under jamaica-royal-charter-of-the-university-college-of-the-1949.",
+      "url": "https://sta.uwi.edu/resources/documents/annualreports/appendices/1314-A5-The%20UCWI%201948%20Royal%20Charter.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "School for the Blind",
+      "year": 1964,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The 1969 UN report dates the school to 1964. A later workshop is documented, but neither the founding authority nor the legal relationship to the later workshop is established.",
+      "url": "https://digitallibrary.un.org/record/725776/files/A_7623_Rev-1%5EVol-IV%5E-EN.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Free primary school textbook provision",
+      "year": null,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The 1951 UN return records free textbooks in primary schools. Its launch and the relationship to the later textbook assistance and loan schemes remain unverified.",
+      "url": "https://digitallibrary.un.org/record/839450/files/A_2134_Add.10-EN.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Compulsory attendance area declarations",
+      "year": null,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1969 UN return confirms a series of declarations under compulsory school attendance rules. The specific instruments and dates were not located; individual implementing notices may be procedural.",
+      "url": "https://digitallibrary.un.org/record/725776/files/A_7623_Rev-1%5EVol-IV%5E-EN.pdf",
+      "period": "1900-1969"
     }
   ]
 }

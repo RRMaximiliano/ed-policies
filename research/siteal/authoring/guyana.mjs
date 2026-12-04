@@ -3,6 +3,7 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "stabroeknews.com") return "Stabroek News";
   if (host === "agriculture.gov.gy") return "Ministry of Agriculture";
   if (host === "carnegieguyana.com") return "Carnegie School of Home Economics";
   if (host === "gtigeorgetown.com") return "Government Technical Institute";
@@ -26,6 +27,39 @@ function label(url) {
 }
 
 const G = [
+  // Round 12 historical instruments.
+  {
+    name: "Teachers Training Centre (now Cyril Potter College of Education)",
+    nameLocal: "Teachers Training Centre",
+    instrument: {"type":"program","reference":"Establishment of the Teachers Training Centre under the Education Act"},
+    yearStart: 1928,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers","tertiary"],
+    summary: "Trains teachers through the institution now known as the Cyril Potter College of Education.",
+    yearUrl: "https://documents1.worldbank.org/curated/en/336411468255881142/pdf/539270PAD0P1101Official0Use0Only191.pdf",
+    yearExpect: ["established in 1928 under the Education Act","Teachers Training"],
+    statusUrl: "https://dpi.gov.gy/wp-content/uploads/2026/02/Budget_Speech_2026.pdf",
+    statusExpect: ["The Cyril Potter College of Education (CPCE) trained","graduated in 2025"],
+    note: "The World Bank appraisal names the Education Act as enabling authority and dates the centre to 1928. The college traces its continuity under later names.",
+  },
+  {
+    name: "Common Entrance Examination",
+    nameLocal: "Common Entrance Examination",
+    instrument: {"type":"program","reference":"Common entrance qualification based on the County Scholarship Examination"},
+    yearStart: 1960,
+    yearEnd: 1976,
+    active: false,
+    types: ["assessment","access"],
+    pops: ["primary","secondary"],
+    summary: "Selected primary pupils for places in government and government-aided secondary schools based on their performance on a common entrance test.",
+    yearUrl: "https://www.stabroeknews.com/2025/05/11/opinion/editorial/ngsa-3/",
+    yearExpect: ["Common Entrance examination","first introduced in Guyana in 1960"],
+    statusUrl: "https://www.stabroeknews.com/2025/05/11/opinion/editorial/ngsa-3/",
+    statusExpect: ["In 1976","the Common Entrance was replaced by the Secondary Schools Entrance Examination"],
+    note: "Sessional Paper No. 3 of 1961 documents the common qualification based on the County Scholarship Examination. The retrospective distinguishes the 1960 introduction and the 1976 replacement.",
+    urls: ["https://parliament.gov.gy/documents/documents-laid/20905-sessional_papers_3_of_1961.pdf"],
+  },
   {
     name: "Education Act",
     nameLocal: "Education Act",
