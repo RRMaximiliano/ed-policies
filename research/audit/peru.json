@@ -1,6 +1,6 @@
 {
   "country": "peru",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "PUCP, Museo Virtual Historia de la Escuela Peruana",
@@ -46,6 +46,21 @@
       "title": "PUCP, Escuelas públicas para más peruanos",
       "url": "https://museo-escuelaperuana.pucp.edu.pe/escuelas-publicas-para-mas-peruanos/",
       "covers": "National school expansion, rural education, planning and teacher training in 1946-1967."
+    },
+    {
+      "title": "Estado, comunidades locales y escuelas primarias en el departamento de Lima (Antonio Espinoza)",
+      "url": "https://scielo.conicyt.cl/pdf/cuadhist/n34/art04.pdf",
+      "covers": "1821-1905"
+    },
+    {
+      "title": "Archivo Digital de la Legislación del Perú: normas no numeradas (Congreso)",
+      "url": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xFechaF=&xFechaI=&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica",
+      "covers": "1820-1904"
+    },
+    {
+      "title": "Vida y muerte de las Escuelas Normales en el Perú (1820-1920)",
+      "url": "https://portal.amelica.org/ameli/journal/590/5903125004/html/",
+      "covers": "1820-1920"
     }
   ],
   "secondRead": {
@@ -71,33 +86,39 @@
       "sourceUrl": "https://minasfigmmg.unmsm.edu.pe/?p=6148"
     },
     {
+      "sourceUrl": "https://ojs.umsa.bo/index.php/revistahistoria/article/view/779",
       "name": "Primera Escuela Normal del Perú (Decreto de Gobierno 277)",
       "year": 1822,
-      "kind": "institution",
-      "verdict": "held",
-      "reason": "The university history dates the founding and the archival study documents interruptions. A dated closure for the first version still needs confirmation. Round 9: The Bicentennial Library study of Thomson’s work and the PUCP school history treat relocations, war interruptions and the 1826 restoration of the Lancasterian school separately. Neither establishes the date on which the 1822 founding instrument ceased to apply.",
-      "sourceUrl": "https://ojs.umsa.bo/index.php/revistahistoria/article/view/779"
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-escuela-normal-central-de-lima-1822"
     },
     {
-      "name": "Reglamento General de Instrucción Pública",
+      "name": "Reglamento General de Instrucción Pública de 1850",
       "year": 1850,
       "kind": "decree",
       "verdict": "present",
+      "period": "1800-1899",
       "id": "peru-reglamento-general-de-instruccion-publica-1850"
     },
     {
-      "name": "Reglamento General de Instrucción Pública",
+      "name": "Reglamento General de Instrucción Pública de 1855",
       "year": 1855,
       "kind": "decree",
       "verdict": "present",
+      "period": "1800-1899",
       "id": "peru-reglamento-general-de-instruccion-publica-1855"
     },
     {
-      "name": "Reglamento General de Instrucción Pública",
+      "name": "Reglamento General de Instrucción Pública de 1876",
       "year": 1876,
       "kind": "decree",
-      "verdict": "present",
-      "id": "peru-reglamento-general-de-instruccion-publica-1876"
+      "verdict": "present-wrong",
+      "period": "1800-1899",
+      "id": "peru-reglamento-general-de-instruccion-publica-1876",
+      "reason": "The catalog shows a continuous span from 1876 to 1901. The 1884 regulation interrupted that span, and the earlier regulation was restored in April 1885. The 1901 law still marks the final replacement after restoration.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=sustituyendo+reglamento"
     },
     {
       "name": "Ley Orgánica de Instrucción Pública",
@@ -800,6 +821,189 @@
       "reason": "The historical source identifies the instrument, but its date or title could not be verified through the source gate.",
       "sourceUrl": "https://fernandobelaundeterry.com.pe/libros/1-primer-gobierno/3-peru-construye/ELPERUCONSTRUYE1964TOMOII.pdf",
       "period": "1900-1969"
+    },
+    {
+      "name": "Decreto de 23 de febrero de 1822: primeras letras gratuitas en conventos",
+      "year": 1822,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The ministerial and archival history locates the network created by this first decree in the capital. The later national instruction measures are separate.",
+      "sourceUrl": "https://bicentenario.gob.pe/biblioteca/storage/app/uploads/public/66f/6e7/224/66f6e72245234818599878.pdf"
+    },
+    {
+      "name": "Decreto de erección de la Universidad de Trujillo",
+      "year": 1824,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-universidad-de-trujillo-1824"
+    },
+    {
+      "name": "Dirección General de Estudios",
+      "year": 1825,
+      "kind": "institution",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The PUCP history identifies this as the first national education directorate. The 1837 ministry is documented but the sources do not specify the directorate’s legal dissolution.",
+      "sourceUrl": "https://museo-escuelaperuana.pucp.edu.pe/la-formacion-de-escuelas-en-la-nueva-nacion/"
+    },
+    {
+      "name": "Decreto de 10 de octubre de 1826: escuelas normales y enseñanza mutua",
+      "year": 1826,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The decree expanded the national plan for mutual instruction and restored the school in Lima. The sources do not name a replacement of the full expansion decree.",
+      "sourceUrl": "https://ec.aciprensa.com/wiki/La_Instrucci%C3%B3n_de_las_primeras_letras_en_Lima%2C_1821_%E2%80%93_1850"
+    },
+    {
+      "name": "Reglamento de escuelas de 28 de noviembre de 1836",
+      "year": 1836,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The research identifies this as a primary-education code for the capital. The equivalent national framework was issued in 1850.",
+      "sourceUrl": "https://scielo.conicyt.cl/pdf/cuadhist/n34/art04.pdf"
+    },
+    {
+      "name": "Ministerio de Instrucción Pública, Beneficencia y Negocios Eclesiásticos",
+      "year": 1837,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-ministerio-de-instruccion-publica-beneficencia-y-1837"
+    },
+    {
+      "name": "Restablecimiento del Ministerio de Instrucción Pública",
+      "year": 1839,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-restablecimiento-del-ministerio-de-instruccion-1839"
+    },
+    {
+      "name": "Ley 406",
+      "year": 1856,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-ley-406-1856"
+    },
+    {
+      "name": "Escuela Normal Central (segunda fundación)",
+      "year": 1859,
+      "kind": "institution",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The historical study distinguishes this school from the one founded in 1822 and dates opening to 1859 and closure to 1869. The date of the creation instrument has not been verified.",
+      "sourceUrl": "https://portal.amelica.org/ameli/journal/590/5903125004/html/"
+    },
+    {
+      "name": "Decreto de escuelas gratuitas en capitales de distrito",
+      "year": 1870,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The ministry chronology identifies the October 1870 measure. No source names the end of this specific mandate as distinct from later broad primary-education reforms.",
+      "sourceUrl": "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion"
+    },
+    {
+      "name": "Reglamento de Instrucción Primaria",
+      "year": 1874,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "A university study dates the national primary framework. Accounts disagree on whether the 1876 general regulation replaced it or carried its municipal provisions forward, so no status is assigned.",
+      "sourceUrl": "https://repositorio.ucsp.edu.pe/backend/api/core/bitstreams/1c00ed86-2d57-4018-8e06-976e6ee5cff7/content"
+    },
+    {
+      "name": "Escuela Especial de Ingenieros de Construcciones Civiles y de Minas",
+      "year": 1876,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "Article 343 of the cataloged 1876 general regulation created the school. Its same-day organic regulation organized that institution.",
+      "sourceUrl": "https://faua.uni.edu.pe/wp-content/uploads/2021/01/Estatuto-de-la-UNIVERSIDAD-NACIONAL-DE-INGENIERIA-Ano-2014.pdf"
+    },
+    {
+      "name": "Escuela Normal de Mujeres",
+      "year": 1876,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-escuela-normal-de-mujeres-1876"
+    },
+    {
+      "name": "Ley de fondos propios para la instrucción primaria municipal",
+      "year": 1876,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The research confirms dedicated municipal primary-school funding from 1 February 1876. The 1905 centralization changed control but the disposition of the dedicated funds requires verification.",
+      "sourceUrl": "https://scielo.conicyt.cl/pdf/cuadhist/n34/art04.pdf"
+    },
+    {
+      "name": "Reglamento General de Instrucción Pública",
+      "year": 1884,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "peru-reglamento-general-de-instruccion-publica-1884"
+    },
+    {
+      "name": "Resolución de 22 de abril de 1885 que restablece el reglamento de 1876",
+      "year": 1885,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "This restored the same 1876 framework pending its reform. It is recorded as the successor evidence for the superseded 1884 regulation.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/Documentos/LeyesXIX/1885004.pdf"
+    },
+    {
+      "name": "Resolución legislativa que restablece el Reglamento de 1876",
+      "year": 1885,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The resolution restored the earlier framework. The audit records the interruption on the original 1876 entry and includes the intervening 1884 framework separately.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=sustituyendo+reglamento"
+    },
+    {
+      "name": "Ley que modifica y declara vigente el Reglamento General de Instrucción Pública de 1876",
+      "year": 1888,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The law retained that regulation and modified specific provisions. The audit records it with the underlying 1876 framework.",
+      "sourceUrl": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xFechaF=&xFechaI=&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica"
+    },
+    {
+      "name": "Ley de 27 de octubre de 1891: reapertura de la Universidad de Trujillo",
+      "year": 1891,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The university history dates the reorganization law and distinguishes it from the 1894 opening. The legal succession of this instrument requires confirmation.",
+      "sourceUrl": "https://www.redalyc.org/pdf/869/86900803.pdf"
+    },
+    {
+      "name": "Ley de reforma del artículo 268 del Reglamento General de Instrucción Pública",
+      "year": 1893,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The law changed admissions requirements for the medical faculty, an operating rule within the existing framework.",
+      "sourceUrl": "https://leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xFechaF=&xFechaI=&xOrden=F_DACION&xTexto=reglamento+general+de+instrucci%C3%B3n+p%C3%BAblica"
+    },
+    {
+      "name": "Ley de escuelas técnicas de artes y oficios en las capitales departamentales",
+      "year": 1896,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "Congress indexes a nationwide municipal mandate dated 1 February 1896. The status of the mandate under later technical education legislation remains unclear.",
+      "sourceUrl": "https://www.leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xF="
     }
   ]
 }
