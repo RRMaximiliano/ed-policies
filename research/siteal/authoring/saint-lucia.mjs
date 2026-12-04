@@ -20,6 +20,7 @@ const colonialOrdinances = "https://archive.org/download/educationalsyst04educgo
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "attorneygeneralchambers.com") return "Attorney General’s Chambers, Revised Laws of Saint Lucia";
   if (host === 'archive.stlucia.gov.lc') return "Government of Saint Lucia archive";
   if (host === 'archive.org') return "British Board of Education, 1905 colonial education survey";
   if (host === "web.archive.org") return "Saint Lucia Ministry of Education (Internet Archive copy)";
@@ -45,6 +46,53 @@ function label(url) {
 }
 
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Caribbean Examinations Council Act",
+    nameLocal: "Caribbean Examinations Council Act",
+    instrument: {"type": "law", "reference": "Act No. 16 of 1978, Cap. 18.05"},
+    yearStart: 1978,
+    active: true,
+    types: ["assessment", "governance"],
+    pops: ["secondary"],
+    summary: "Protects Caribbean Examinations Council exam documents and establishes offences for unauthorized use or disclosure.",
+    yearUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/caribbean-examinations-council-act/act",
+    yearExpect: ["Act 16 of 1978", "Caribbean Examinations Council"],
+    statusUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/caribbean-examinations-council-act/act",
+    statusExpect: ["Revised Laws of Saint Lucia (2023)", "Prohibited use of papers relating to examinations"],
+    note: "The revised chapter numbers the Act in 1978 and gives commencement on 17 January 1979.",
+  },
+  {
+    name: "Adult Literacy Programme",
+    nameLocal: "Adult Literacy Programme",
+    instrument: {"type": "program", "reference": "Ministry of Education Adult Literacy Programme"},
+    yearStart: 1984,
+    yearEnd: 2001,
+    active: false,
+    types: ["adult-ed"],
+    pops: ["all"],
+    summary: "Offered adults courses in English, numeracy, skills training, agricultural science and civics, reaching 30 mostly rural communities by 1994.",
+    yearUrl: "https://digitallibrary.un.org/record/565380/files/CEDAW_C_LCA_1-6-EN.pdf",
+    yearExpect: ["From its inception in 1984, the Adult Literacy Programme"],
+    statusUrl: "https://archive.stlucia.gov.lc/pr2001/adult_education_assumes_new_focus.htm",
+    statusExpect: ["October 19, 2001", "takes over the former Adult Literacy Programme"],
+    note: "The government’s report dates inception to 1984. The October 2001 launch confirms the successor took over then, after restructuring in 2000.",
+  },
+  {
+    name: "Caribbean Examinations Council (Agreement) Act",
+    nameLocal: "Caribbean Examinations Council (Agreement) Act",
+    instrument: {"type": "law", "reference": "Act No. 14 of 1985, Cap. 18.06"},
+    yearStart: 1985,
+    active: true,
+    types: ["assessment", "governance"],
+    pops: ["secondary"],
+    summary: "Incorporates the Caribbean Examinations Council and gives legal effect to provisions of the regional agreement on the Council’s operation.",
+    yearUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/caribbean-examinations-council-agreement-act/act",
+    yearExpect: ["Act 14 of 1985", "CARIBBEAN EXAMINATIONS COUNCIL (AGREEMENT) ACT"],
+    statusUrl: "https://attorneygeneralchambers.com/laws-of-saint-lucia/caribbean-examinations-council-agreement-act/act",
+    statusExpect: ["Revised Laws of Saint Lucia (2023)", "Provisions of Agreement having force of law"],
+    note: "The revised law identifies the 1985 agreement implementation Act separately from the 1978 examination integrity Act.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "Education Ordinance (1889)",

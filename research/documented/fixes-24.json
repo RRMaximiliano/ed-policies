@@ -1,0 +1,102 @@
+{
+  "base": "fb04ef45",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T18:00:00Z",
+  "results": [
+    {
+      "id": "guatemala-alimentacion-escolar",
+      "entry": {
+        "id": "guatemala-alimentacion-escolar",
+        "entryType": "documented",
+        "name": "Programa de Alimentación Escolar",
+        "nameLocal": "Programa de Alimentación Escolar",
+        "country": "guatemala",
+        "yearStart": 2017,
+        "yearEnd": null,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income",
+          "rural",
+          "indigenous"
+        ],
+        "summaryShort": "Guatemala's national school feeding program providing meals based on the human right to food, with cultural and ethnic relevance.",
+        "summaryLong": "Guatemala's school feeding program provides nutritious meals to students in public schools, with emphasis on cultural, social, and ethnic relevance. A daily school snack had been required for rural primary pupils since the Rural School Snack Law (Decree 13-71 of 1971). The School Feeding Law (Decree 16-2017, amended by Decree 12-2021) replaced that law, created the statutory program and requires that 70 percent of food purchases come from local family farming. The country has among the highest malnutrition rates in Latin America. By 2026 the program covered early childhood, pre-primary, primary and secondary education, and it is part of the School Meals Coalition, sharing best practices internationally.",
+        "objectives": [
+          "Improve nutrition and health of schoolchildren",
+          "Increase school enrollment and attendance",
+          "Reduce dropout rates, especially among girls",
+          "Support local agricultural economies"
+        ],
+        "mechanisms": "Daily meals provided at public schools with emphasis on locally-sourced, culturally appropriate foods. Program linked to human right to food framework.",
+        "coverage": "2.6 million students in 26,469 schools in 2021; more than 3 million children and adolescents across all levels of public education in 2026",
+        "evidenceQuality": "low",
+        "impactSummary": "No study has measured the effect of the meals on students' learning, attendance or nutrition. A WFP and World Bank randomized pilot tested a smartphone app to help schools buy from local suppliers within the program. Few schools or suppliers used it, and it did not change procurement. International evidence suggests school meals can improve attendance and short-term cognitive outcomes, but Guatemala-specific impact studies are scarce.",
+        "keyOutcomes": [
+          {
+            "metric": "Local procurement app",
+            "effect": "Only 12 percent of schools posted a purchase order and 7 percent completed a purchase; no change in suppliers, transactions or the share bought from family farmers",
+            "source": "De Gouvea Scot et al. 2024"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "De Gouvea Scot, T.; Heirman, J.; Horner-Ibler, D.; Jeong, D.; Khincha, R.; Kondylis, F.; La, M. P.; Lombardini, S. & Subirana Bofill, A.",
+            "year": 2024,
+            "title": "Pilot Impact Evaluation of the Home-grown School Feeding Programme in Guatemala",
+            "methodology": "rct",
+            "journal": "World Food Programme, Office of Evaluation (OEV/2022/028)",
+            "url": "https://www.wfp.org/publications/guatemala-home-grown-school-feeding-programme-pilot-impact-evaluation",
+            "keyFinding": "A randomized pilot of a smartphone app linking schools to local suppliers found low use: 12 percent of schools posted a purchase order and 7 percent completed a purchase. The app did not change the number of suppliers, transactions, procurement value or the share bought from family farmers. The study did not test the effect of the meals themselves."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "UNICEF",
+            "year": 2023,
+            "title": "All Children Learn in Guatemala",
+            "source": "UNICEF LAC",
+            "url": "https://www.unicef.org/lac/en/all-children-learn-guatemala"
+          },
+          {
+            "authors": "School Meals Coalition",
+            "year": 2026,
+            "title": "Guatemala",
+            "source": "School Meals Coalition member profile (accessed 2026-12-01)",
+            "url": "https://www.schoolmealscoalition.org/member/guatemala"
+          },
+          {
+            "authors": "Congreso de la República de Guatemala",
+            "year": 2017,
+            "title": "Decreto Número 16-2017, Ley de Alimentación Escolar",
+            "source": "FAOLEX",
+            "url": "https://faolex.fao.org/fr/documents/LEX-FAOC172363/decreto-numero-16-2017-ley-de-alimentacion-escolar-gtm-2017"
+          },
+          {
+            "authors": "Congreso de la República de Guatemala",
+            "year": 1971,
+            "title": "Decreto Legislativo 13-71, Ley de Refacción Escolar Rural",
+            "source": "FAOLEX",
+            "url": "https://faolex.fao.org/docs/pdf/gua156602.pdf"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            3416
+          ]
+        }
+      },
+      "applied": [
+        "summaryLong: replaced \"School snacks existed earlier without a legal basis\". Article 1 of Decreto Legislativo 13-71 (11 February 1971, Ley de Refacción Escolar Rural) created the obligation to give every pupil of rural primary schools a daily snack of at least a glass of milk, Incaparina or a similar product; the Diario de Centro América says Decree 16-2017 replaced Decree 13-71 (\"que sustituye al Decreto 13-71\"). The 1971 law is now its own listed entry, guatemala-ley-de-refaccion-escolar-rural-1971 (1971 to 2017).",
+        "keyReferences: added the FAOLEX text of Decree 13-71."
+      ],
+      "skipped": [
+        "summaryShort, coverage and the evaluation fields: not part of the flag; left as they were."
+      ]
+    }
+  ]
+}

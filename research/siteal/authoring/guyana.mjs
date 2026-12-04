@@ -5,6 +5,7 @@ function label(url) {
   if (url === "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf") return "British Guiana Ministry of Education and Social Development, Triennial Report";
   if (url === "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt") return "A. J. Pound, Supplement to the Magisterial Law of British Guiana";
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "tvet.gov.gy") return "Guyana national technical and vocational education directory";
   if (host === "stabroeknews.com") return "Stabroek News";
   if (host === "agriculture.gov.gy") return "Ministry of Agriculture";
   if (host === "carnegieguyana.com") return "Carnegie School of Home Economics";
@@ -29,6 +30,22 @@ function label(url) {
 }
 
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 3 of 1973, Cap. 4:04"},
+    yearStart: 1973,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gives force of law in Guyana to the regional agreement's rules on the Council of Legal Education's legal status and the Legal Education Certificate required for admission to practise law.",
+    yearUrl: "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785165875.pdf",
+    yearExpect: ["COUNCIL OF LEGAL EDUCATION ACT", "3 of 1973"],
+    statusUrl: "https://mola.gov.gy/laws/Volume%202%20Cap.%203.05%20-%206.021785165875.pdf",
+    statusExpect: ["Certain provisions of the Agreement to have the force of law in Guyana", "LAWS OF GUYANA"],
+    note: "The Ministry of Legal Affairs publishes the consolidated chapter. The parliamentary bill title used 1972, while the enacted chapter identifies Act No. 3 of 1973.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "First Board of Education",

@@ -66,6 +66,26 @@
       "title": "INEP, A universidade no Brasil: concepções e modelos",
       "url": "https://download.inep.gov.br/publicacoes/diversas/temas_da_educacao_superior/a_universidade_no_brasil_concepcoes_e_modelos.pdf",
       "covers": "1808-1899 (historical legislation table)"
+    },
+    {
+      "title": "CAPES, Plano Nacional de Pós-Graduação: arquivo dos planos nacionais",
+      "url": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/plano-nacional-de-pos-graduacao-pnpg",
+      "covers": "1975-2029 (full texts of the three plans in 1975-1989)"
+    },
+    {
+      "title": "FNDE, Relatório de atividades de 2003: histórico do Programa Nacional do Livro Didático",
+      "url": "https://www.fnde.gov.br/phocadownload/fnde/gestao_administrativa/relatorios/relatorio_atividades_fnde_2003.pdf",
+      "covers": "1938-2003 (the textbook programs and the federal agencies administering them)"
+    },
+    {
+      "title": "José Marcelino de Rezende Pinto, A gestão educacional no Brasil: os legados da ditadura",
+      "url": "https://seer.ufrgs.br/rbpae/article/download/53674/33089/0",
+      "covers": "1964-1985 (education law, financing and national education sector plans)"
+    },
+    {
+      "title": "Inter-American Development Bank, IDB Projects Dataset",
+      "url": "https://data.iadb.org/dataset/idb-projects-dataset",
+      "covers": "1960 onward (screened 1970-1989 education-sector loan approvals against project pages and completion documents)"
     }
   ],
   "items": [
@@ -476,49 +496,59 @@
       "year": 1971,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-de-diretrizes-e-bases-para-o-ensino-de-1-e-2-1971"
+      "id": "brazil-lei-de-diretrizes-e-bases-para-o-ensino-de-1-e-2-1971",
+      "period": "1970-1989"
     },
     {
       "name": "Lei nº 6.545 (Criação de três CEFETs)",
       "year": 1978,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-n-6-545-1978"
+      "id": "brazil-lei-n-6-545-1978",
+      "period": "1970-1989",
+      "secondRead": "Spot-checked in the round 14 second read: same law, the three CEFETs of 1978."
     },
     {
       "name": "EDURURAL (P006305)",
       "year": 1980,
       "kind": "loan",
       "verdict": "present",
-      "id": "brazil-projeto-de-educacao-basica-para-o-nordeste-rural-1980"
+      "id": "brazil-projeto-de-educacao-basica-para-o-nordeste-rural-1980",
+      "period": "1970-1989",
+      "secondRead": "Spot-checked in the round 14 second read: same project, loan 1867-BR (P006305), 1980 to 1987."
     },
     {
       "name": "Lei nº 7.044 (Revisão da profissionalização do segundo grau)",
       "year": 1982,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-n-7-044-1982"
+      "id": "brazil-lei-n-7-044-1982",
+      "period": "1970-1989"
     },
     {
       "name": "Decreto nº 91.542 (PNLD)",
       "year": 1985,
       "kind": "program",
       "verdict": "present",
-      "id": "brazil-programa-nacional-do-livro-e-do-material-1985"
+      "id": "brazil-programa-nacional-do-livro-e-do-material-1985",
+      "period": "1970-1989"
     },
     {
       "name": "Decreto nº 91.980 (Fundação Educar)",
       "year": 1985,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-fundacao-nacional-para-educacao-de-jovens-e-1985"
+      "id": "brazil-fundacao-nacional-para-educacao-de-jovens-e-1985",
+      "period": "1970-1989",
+      "secondRead": "Spot-checked in the round 14 second read: same instrument, Decreto 91.980/1985 (Fundação Educar)."
     },
     {
       "name": "Projeto de Formação Profissional",
       "year": 1987,
       "kind": "loan",
-      "verdict": "added",
-      "id": "brazil-projeto-de-formacao-profissional-1987"
+      "verdict": "present",
+      "id": "brazil-projeto-de-formacao-profissional-1987",
+      "period": "1970-1989"
     },
     {
       "name": "SAEB",
@@ -952,8 +982,8 @@
       "year": 1837,
       "period": "1800-1899",
       "kind": "decree",
-      "verdict": "deferred",
-      "reason": "Lead ruling (round 13): a national secondary college founded by a public instrument as the state model school is in scope, as for Paraguay's Colegio Nacional (1877); to be added in a later round."
+      "verdict": "added",
+      "id": "brazil-collegio-de-pedro-ii-1837"
     },
     {
       "name": "Decreto nº 1.331-A de 1854 (Reforma Couto Ferraz)",
@@ -1045,6 +1075,317 @@
       "kind": "law",
       "verdict": "added",
       "id": "brazil-constituicao-de-1891-art-72-6-1891"
+    },
+    {
+      "name": "Academia Real Militar",
+      "year": 1810,
+      "kind": "decree",
+      "period": "1800-1899",
+      "verdict": "added",
+      "id": "brazil-academia-real-militar-1810"
+    },
+    {
+      "name": "Decreto nº 5.600 de 1874",
+      "year": 1874,
+      "kind": "decree",
+      "period": "1800-1899",
+      "verdict": "added",
+      "id": "brazil-decreto-n-5-600-de-1874-1874"
+    },
+    {
+      "name": "Decreto nº 6.026 de 1875",
+      "year": 1875,
+      "kind": "decree",
+      "period": "1800-1899",
+      "verdict": "added",
+      "id": "brazil-decreto-n-6-026-de-1875-1875"
+    },
+    {
+      "name": "Decreto nº 69.450 de 1971 (Educação Física)",
+      "year": 1971,
+      "period": "1970-1989",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Regulated a single compulsory subject and its practice requirements, rather than how an entire level of education was organized."
+    },
+    {
+      "name": "Primeiro Projeto de Educação",
+      "year": 1971,
+      "kind": "loan",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-primeiro-projeto-de-educacao-1971"
+    },
+    {
+      "name": "Programa do Livro Didático para o Ensino Fundamental",
+      "year": 1971,
+      "kind": "program",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-programa-do-livro-didatico-para-o-ensino-1971"
+    },
+    {
+      "name": "I Plano Setorial de Educação e Cultura 1972-1974",
+      "year": 1972,
+      "period": "1970-1989",
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The published plan and contemporary references establish the term. The year of formal adoption remains uncertain between the preparatory 1971 period and 1972."
+    },
+    {
+      "name": "Programa Nacional de Teleducação",
+      "year": 1972,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-programa-nacional-de-teleducacao-1972",
+      "secondRead": "Spot-checked in the round 14 second read: same program, Decreto 70.185/1972."
+    },
+    {
+      "name": "Centro Nacional de Educação Especial",
+      "year": 1973,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-centro-nacional-de-educacao-especial-1973",
+      "secondRead": "Spot-checked in the round 14 second read: same decree, 72.425/1973; it ends in 1986, when Decreto 93.613 turned CENESP into SESPE (consistent with the new 1986 row)."
+    },
+    {
+      "name": "Coordenação Nacional do Ensino Agrícola",
+      "year": 1973,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-coordenacao-nacional-do-ensino-agricola-1973"
+    },
+    {
+      "name": "Conselho Nacional de Pós-Graduação",
+      "year": 1974,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-conselho-nacional-de-pos-graduacao-1974"
+    },
+    {
+      "name": "Segundo Projeto de Educação",
+      "year": 1974,
+      "kind": "loan",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-segundo-projeto-de-educacao-1974"
+    },
+    {
+      "name": "Fundação Projeto Rondon",
+      "year": 1975,
+      "kind": "law",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-fundacao-projeto-rondon-1975"
+    },
+    {
+      "name": "I Plano Nacional de Pós-Graduação 1975-1979",
+      "year": 1975,
+      "kind": "plan",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-i-plano-nacional-de-pos-graduacao-1975-1979-1975"
+    },
+    {
+      "name": "II Plano Setorial de Educação e Cultura 1975-1979",
+      "year": 1975,
+      "kind": "plan",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-ii-plano-setorial-de-educacao-e-cultura-1975-1975"
+    },
+    {
+      "name": "Programa de Crédito Educativo",
+      "year": 1975,
+      "kind": "program",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-programa-de-credito-educativo-1975"
+    },
+    {
+      "name": "Projeto de Formação Profissional",
+      "year": 1977,
+      "kind": "loan",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-projeto-de-formacao-profissional-1977"
+    },
+    {
+      "name": "III Plano Setorial de Educação, Cultura e Desporto 1980-1985",
+      "year": 1979,
+      "period": "1970-1989",
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The ministry’s 1982 reprint identifies the term, and Tarapanoff and Suaiden date the first version to 1979. The original issue or approval instrument was not located."
+    },
+    {
+      "name": "Programa Nacional de Ações Socioeducativas e Culturais para o Meio Rural (PRONASEC Rural)",
+      "year": 1980,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The federal planning literature describes launch in 1980 and activities through the mid-1980s. A closing instrument or a named successor to this rural program was not located."
+    },
+    {
+      "name": "Programa de Ações Socioeducativas e Culturais para as Populações Carentes Urbanas (PRODASEC Urbano)",
+      "year": 1980,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The 1981 congressional report confirms creation in 1980. The evidence does not establish formal closure or a successor."
+    },
+    {
+      "name": "II Plano Nacional de Pós-Graduação 1982-1985",
+      "year": 1982,
+      "kind": "plan",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-ii-plano-nacional-de-pos-graduacao-1982-1985-1982"
+    },
+    {
+      "name": "Emenda Constitucional nº 24 de 1983",
+      "year": 1983,
+      "kind": "law",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-emenda-constitucional-n-24-de-1983-1983"
+    },
+    {
+      "name": "Fundação de Assistência ao Estudante",
+      "year": 1983,
+      "kind": "law",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-fundacao-de-assistencia-ao-estudante-1983"
+    },
+    {
+      "name": "Programa de Avaliação da Reforma Universitária (PARU)",
+      "year": 1983,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The program operated in the mid-1980s, but accounts date its termination to different years. The CFE or MEC cancellation instrument was not located."
+    },
+    {
+      "name": "Projeto de Formação de Técnicos",
+      "year": 1983,
+      "kind": "loan",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-projeto-de-formacao-de-tecnicos-1983"
+    },
+    {
+      "name": "Projeto Monhangara",
+      "year": 1984,
+      "kind": "loan",
+      "period": "1970-1989",
+      "verdict": "present",
+      "id": "brazil-projeto-monhangara-1984",
+      "secondRead": "Spot-checked in the round 14 second read: same project, loan 2412-BR (P006338)."
+    },
+    {
+      "name": "Decreto nº 91.177 de 1985 (Comissão Nacional para Reformulação da Educação Superior)",
+      "year": 1985,
+      "period": "1970-1989",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Temporary commission to evaluate and recommend changes. It did not implement a national assessment or change higher education rules."
+    },
+    {
+      "name": "Decreto nº 93.613 de 1986",
+      "year": 1986,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-decreto-n-93-613-de-1986-1986"
+    },
+    {
+      "name": "III Plano Nacional de Pós-Graduação 1986-1989",
+      "year": 1986,
+      "kind": "plan",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-iii-plano-nacional-de-pos-graduacao-1986-1989-1986"
+    },
+    {
+      "name": "Programa de Expansão e Melhoria do Ensino Técnico (PROTEC)",
+      "year": 1986,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "Exposições de Motivos 56 and 135 of 1986 document the program. Later ministry material still refers to it, and a closure or replacement instrument was not located."
+    },
+    {
+      "name": "Constituição Federal de 1988",
+      "year": 1988,
+      "period": "1970-1989",
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The whole constitution covers many subjects. Its education provisions were used to verify succession of the Calmon amendment."
+    },
+    {
+      "name": "Lei nº 7.853 de 1989",
+      "year": 1989,
+      "kind": "law",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-lei-n-7-853-de-1989-1989"
+    },
+    {
+      "name": "Universidade Federal de Roraima",
+      "year": 1989,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "brazil-universidade-federal-de-roraima-1989"
+    },
+    {
+      "name": "Desenvolvimento do Ensino Médio Técnico-Profissional (BID BR0001)",
+      "year": 1973,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB confirms approval of loan 379/SF-BR and closed status, but an actual closing year was not located.",
+      "url": "https://www.iadb.org/en/project/BR0001"
+    },
+    {
+      "name": "Expansão e Melhoramento do Ensino Superior (MEC/BID II) (BID BR0045)",
+      "year": 1975,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB lists the paired loans 305/OC-BR and 459/SF-BR, but the project page does not give the actual closing year and a completion report was not located.",
+      "url": "https://www.iadb.org/en/project/BR0045"
+    },
+    {
+      "name": "Desenvolvimento das Universidades Federais (MEC/BID III) (BID BR0184)",
+      "year": 1982,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The files described as completion reports are project reports from 1982. Secondary work dates closure to 1988, but a 1989 UFMT resolution still documents transfers under the agreement.",
+      "url": "https://www.iadb.org/en/project/BR0184"
+    },
+    {
+      "name": "Desenvolvimento da Universidade de São Paulo (BID BR0136)",
+      "year": 1987,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB lists approval of loan 532/OC-BR and closed status, but gives no closing year.",
+      "url": "https://www.iadb.org/en/project/BR0136"
+    },
+    {
+      "name": "Programa Nacional de Informática Educativa",
+      "year": 1989,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "added",
+      "id": "brazil-programa-nacional-de-informatica-educativa-1989"
     }
   ]
 }

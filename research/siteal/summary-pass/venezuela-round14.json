@@ -1,0 +1,131 @@
+{
+ "commit": "fb04ef45",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "venezuela-consejo-nacional-de-educacion-1974",
+   "verdict": "HELD",
+   "current": "Created a national council to advise the government on education policy and reform plans.",
+   "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102008000300017&script=sci_arttext",
+   "evidenceQuote": "El Consejo Nacional de Educación, organismo asesor del Ministerio de Educación creado en 1974, inactivo hasta 1986",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Decreto 52 de 23/04/1974",
+     "correct": null,
+     "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102008000300017&script=sci_arttext",
+     "note": "No source names the creating instrument. The one page citing Decree 52 (diarioavance.com) failed the URL check, and searches found no gazette or legal digest for it."
+    }
+   ],
+   "note": "Moved to held: yearUrl removed so author.mjs holds it. The row must be the creating instrument with its year; the only source is a footnote giving the year. Layer line removed from r14-g4.json; audit item set to held."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-simon-1974",
+   "verdict": "OVERSTATES",
+   "current": "Establishes a public experimental university with flexible higher education provision.",
+   "proposedSummary": "Creates the Simón Rodríguez National Experimental University as a new public center of higher studies.",
+   "evidenceUrl": "https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s20-10/1974-2.html",
+   "evidenceQuote": "el decreto número 1582, del presidente de la República, Rafael Caldera, por el cual crea un nuevo centro de estudios superiores, la Universidad Nacional Experimental Simón Rodríguez",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Decreto 1582, Gaceta Oficial 30.313, 24/01/1974",
+     "correct": "Decreto 1582, Gaceta Oficial 30.313, 25/01/1974",
+     "evidenceUrl": "https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s20-10/1974-2.html",
+     "note": "Fundación Polar chronology: Gaceta Oficial 30.313 of 25 January 1974."
+    }
+   ],
+   "note": "\"Flexible higher education provision\" is not in any source. Status: the UNESR Maracay campus learning platform is live but undated; weak, kept because the university evidently operates (2026 enrollment records in search results), no better page reachable (unesr.edu.ve returned 503)."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-del-tachira-1974",
+   "verdict": "OK",
+   "current": "Creates a public experimental university in San Cristóbal.",
+   "note": "Decree 1630 of 27 February 1974, Gaceta Oficial 30.341 of 1 March 1974 (court record); July 2026 postgraduate offer. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-fundacion-de-edificaciones-y-dotaciones-1976",
+   "verdict": "OK",
+   "current": "Establishes a public foundation to construct and equip educational facilities.",
+   "note": "Memoria 2015: Decree 1.555 of 11 May 1976, Gaceta Oficial 30.978, originally under the Urban Development Ministry; 2025 gazette shows FEDE operating. A public body for school buildings and equipment: in scope. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-escuela-nacional-de-administracion-y-hacienda-1977",
+   "verdict": "OVERSTATES",
+   "current": "Combines the public administration and finance schools into a national institution for higher education in public administration and finance.",
+   "proposedSummary": "Merges the public administration and finance schools into the National School of Administration and Public Finance, which a 1978 decree raised to university level.",
+   "evidenceUrl": "https://enahp.edu.ve/nosotros/",
+   "evidenceQuote": "1977 Fusión ENAHP Mediante el Decreto N° 2.001, se fusionan las Escuelas de Administración Pública y de Hacienda ... 1978 Rango Universitario Se publica el Decreto N° 2.546",
+   "note": "The 1977 decree was a merger; university rank came by Decree 2.546 of 1978, so the old summary credited the 1977 decree with a higher education institution. The school traces itself to 1937; the merger created the present body, so kept as its founding instrument. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-de-los-llanos-1977",
+   "verdict": "OK",
+   "current": "Creates a public experimental university in the central plains of Venezuela.",
+   "note": "Decree 2.257 of 25 July 1977, Gaceta Oficial 31.285 of 28 July 1977 (university page and gazetted regulation). Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-rafael-maria-1982",
+   "verdict": "OK",
+   "current": "Creates a public experimental university with its own legal personality and assets in Cabimas.",
+   "evidenceUrl": "https://revistadederechopublico.com/wp-content/uploads/2022/12/9-Leyes_decretos_normativos_y_resoluciones_primer_trimestre_1982_Ana_Maria_Ruggeri.pdf",
+   "evidenceQuote": "Decreto Nº 1.435 de 15-3-1982, mediante el cual se crea la Universidad Nacional Experimental \"Rafael María Baralt\", ubicada en la Costa Oriental del Lago",
+   "note": "Name checked by OCR of the scanned 1982 digest (no text layer): the decree used the Rafael María Baralt name, so nameLocal is right; the university page calls it Costa Oriental del Lago at creation. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-de-guayana-1982",
+   "verdict": "OK",
+   "current": "Establishes a public experimental university serving the Guayana region through teaching, research and outreach.",
+   "note": "Decree 1.432 of 9 March 1982, Gaceta Oficial 32.429 (1982 digest by OCR, university regulation, 2026 tender). Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-reglamento-de-los-institutos-y-colegios-1988",
+   "verdict": "OK",
+   "current": "Set national rules for the organization and operation of university institutes and colleges.",
+   "note": "Decree 2.173 of 25 May 1988, Gaceta Oficial 33.981 of 6 June 1988, expressly repealed by article 75 of Decree 865 of 1995. Kept as the regulation of a whole sector of higher education (university institutes and colleges), not an operating rule; the 1988 text itself is not online, so the summary stays at the level of its title. Layer framework confirmed."
+  },
+  {
+   "id": "venezuela-programa-de-beca-alimentaria-1989",
+   "verdict": "HELD",
+   "current": "Paid a food subsidy to families of eligible children in preschool, primary school and special education.",
+   "evidenceUrl": "https://revistadederechopublico.com/wp-content/uploads/2023/01/67-68-Leyes_decretos_normativos_y_resoluciones_segundo_semestre_1996_Caterina_Balasso_Tejera.pdf",
+   "evidenceQuote": "Decreto No. 1.366 ... mediante el cual se dispone el programa de beca alimentaria se denominará de ahora en adelante programa subsidio familiar",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1996,
+     "correct": null,
+     "evidenceUrl": "https://www.analesdenutricion.org.ve/ediciones/2021/2/art-5",
+     "note": "The 1996 decree renamed the program; the 1998 study describes the Subsidio Familiar still paying families under Decree 146 of 1989. A rename is not an end, and no source names the end of the renamed program."
+    }
+   ],
+   "note": "Moved to held for status (statusUrl removed). Layer line removed from r14-g4.json; audit item set to held."
+  },
+  {
+   "id": "venezuela-centro-nacional-para-el-mejoramiento-de-la-1973",
+   "verdict": "FIXED",
+   "current": "Supports improved science and mathematics teaching through research, materials and teacher development.",
+   "proposedSummary": "Created a national center to improve science and mathematics teaching through research, materials and teacher development, which Decree 847 of 1995 reconstituted as a state foundation.",
+   "evidenceUrl": "https://transparenciave.org/wp-content/uploads/2016/07/MEMORIA-2015.pdf",
+   "evidenceQuote": "fue creado mediante Decreto Nº 1.365 de fecha 02/08/1973 ... Posteriormente, se conforma como Fundación mediante Decreto Nº 847 de fecha 20/10/1995, publicado en la Gaceta Oficial Nº 35.823",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": null,
+     "correct": 1995,
+     "evidenceUrl": "https://transparenciave.org/wp-content/uploads/2016/07/MEMORIA-2015.pdf",
+     "note": "Decree 847 of 1995 constituted the center as a state foundation, replacing the founding instrument (round 6 rule: a founding row ends at the instrument that replaced it)."
+    },
+    {
+     "field": "isActive",
+     "current": true,
+     "correct": false,
+     "evidenceUrl": "https://transparenciave.org/wp-content/uploads/2016/07/MEMORIA-2015.pdf",
+     "note": "Ended at the 1995 replacement; implementationStatus ended."
+    }
+   ],
+   "note": "Flagged present-wrong by the round 14 author; fixed. Judgment call for the lead: the mandate stayed the same, so under the round 8 rule the 1995 decree is not a separate refounding row, and the catalog now shows no active CENAMEC row. A 1995 row would also be outside this round's period."
+  }
+ ]
+}

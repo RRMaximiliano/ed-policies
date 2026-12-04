@@ -76,6 +76,9 @@ const L = {
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (url === "https://sertv.gob.pa/organizacion/") return "Sistema Estatal de Radio y Televisión";
+  if (h === "pax.unesco.org") return "UNESCO, depositary records";
+  if (h === "cancilleria.gov.co") return "Ministerio de Relaciones Exteriores de Colombia, tratado depositario";
   if (h === "www.educapanama.edu.pa") return "Educa Panamá (Ministerio de Educación)";
   if (h === "bdigital.binal.ac.pa") return "Biblioteca Nacional de Panamá";
   if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación de Colombia";
@@ -221,6 +224,70 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Ratification of the Regional Convention on Recognition of Higher Education Qualifications",
+    nameLocal: "Ley 1 de 1975",
+    instrument: {"type": "law", "reference": "Ley 1 de 23/10/1975, G.O. 18079"},
+    yearStart: 1975,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Approves the regional agreement on recognition of higher education studies, diplomas and degrees.",
+    yearUrl: "https://docs.panama.justia.com/federales/leyes/1-de-1975-may-4-1976.pdf",
+    yearExpect: ["23-10-1975", "CONVENIO REGIONAL DE CONVALIDACION DE", "18079"],
+    statusUrl: "https://pax.unesco.org/la/country-pa-es.html",
+    statusExpect: ["1975-03-10", "Convenio Regional de Convalidación de Estudios, Títulos y Diplomas de Educación Superior"],
+    note: "The foreign ministry identifies Law 1, signed in October 1975 and published in May 1976. UNESCO lists Panama’s March 1975 deposit and shows no denunciation for Panama.",
+  },
+  {
+    name: "Panama’s Accession to the Andrés Bello Agreement",
+    nameLocal: "Ley 3 de 1980",
+    instrument: {"type": "law", "reference": "Ley 3 de 30/10/1980, G.O. 19306"},
+    yearStart: 1980,
+    yearEnd: 1996,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Approved Panama’s accession to the Andrés Bello Agreement on educational, scientific and cultural integration.",
+    yearUrl: "https://docs.panama.justia.com/federales/leyes/3-de-1980-apr-28-1981.pdf",
+    yearExpect: ["30-10-1980", "ANDRES BELLO"],
+    statusUrl: "https://cancilleria.gov.co/node/2456",
+    statusExpect: ["February 22, 1996", "Andrés Bello Agreement"],
+    note: "The law is dated October 1980 and was published in April 1981. Panama ratified the successor founding agreement in February 1996, when the Colombian depositary records its entry into force for Panama.",
+  },
+  {
+    name: "Organic Law of the Technological University of Panama",
+    nameLocal: "Ley 17 de 1984",
+    instrument: {"type": "law", "reference": "Ley 17 de 9/10/1984, G.O. 20166"},
+    yearStart: 1984,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Defines the Technological University of Panama as a state university and sets its teaching, scientific research and governance responsibilities.",
+    yearUrl: "https://panama.justia.com/federales/leyes/17-de-1984-oct-19-1984/gdoc/",
+    yearExpect: ["9 de Octubre de 1984", "Por la cual se organiza la Universidad Tecnológica de Panamá"],
+    statusUrl: "https://utp.ac.pa/sites/default/files/documentos/2026/pdf/compendio_de_la_ley_organica.pdf#page=3",
+    statusExpect: ["9 de octubre de 1984", "La Universidad Tecnológica de Panamá impartirá la educación superior"],
+    note: "Law 18 of 1981 created the university under a provisional arrangement. Law 17 established its permanent organization. The university’s current compendium includes the amendments made by Law 57 of 1996.",
+  },
+  {
+    name: "Abolition of Enrollment Fees in Public Schools",
+    nameLocal: "Ley 13 de 1987",
+    instrument: {"type": "law", "reference": "Ley 13 de 28/07/1987, G.O. 20858"},
+    yearStart: 1987,
+    active: true,
+    types: ["financing", "governance"],
+    pops: ["all"],
+    summary: "Bans enrollment, laboratory and other fees in public schools, resets Education Insurance contribution rates and gives a third of the fund to the ministry to replace fee income.",
+    yearUrl: "https://panama.justia.com/federales/leyes/13-de-1987-aug-5-1987/gdoc/",
+    yearExpect: ["De 28 de julio de 1987", "SE ELIMINA EL COBRO DE MATRICULA EN LAS ESCUELAS OFICIALES"],
+    statusUrl: "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad/article/download/6966/5345",
+    statusExpect: ["Ley 13 de 1987", "Fondo de Seguro Educativo"],
+    note: "Law 16 of 1987 revised specified Education Insurance allocations. A 2025 University of Panama study identifies the Education Insurance contribution collected under Law 13. The January 2026 Gazette cites Law 13 in an appointment decree for the commission that manages the worker education share of the fund. The catalog’s 1971 entry covers creation of the insurance fund.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "University of the Isthmus founding decree",
@@ -723,7 +790,7 @@ const G = [
   },
   {
     name: "Education Reform of 1975", nameLocal: "Reforma Educativa de 1975",
-    instrument: {"type": "program","reference": "Reforma Educativa; derogada por la Ley 46 de 20/11/1979"},
+    instrument: {"type": "program","reference": "Reforma Educativa; derogada, junto con el Decreto Ejecutivo 2 de 14/02/1975, por el Decreto Ejecutivo 199 de 22/10/1979 (G.O. 18933) y la Ley 46 de 20/11/1979"},
     yearStart: 1975, yearEnd: 1979, active: false,
     types: ["governance"], pops: ["all"],
     summary: "Introduced a reorganization of the national education system and pilot programs in schools.",
@@ -732,7 +799,7 @@ const G = [
     statusUrl: "https://repositorio.ciedupanama.org/bitstream/handle/123456789/167/Breve_Evolucion_Historica_del_Sistema_Educativo_Panama.pdf?isAllowed=y&sequence=1",
     statusExpect: ["fue derogada en 1979","Comisión Coordinadora de Educación Nacional"],
     urls: ["https://s3-legispan.asamblea.gob.pa/legispan/NORMAS/1970/1979/LEY/Administrador%20Legispan_18968_1979_12_13_CONSEJO%20NACIONAL%20DE%20LEGISLACION_46.pdf"],
-    note: "The OEI history dates implementation to 1975 and distinguishes it from the National Education Reform Commission established in 1970. Round 8 second read: the repealing instrument is Law 46 of 20 November 1979 (Gaceta 18968), \"por la cual se deroga la Reforma Educativa\", not a 1979 decree 199; Decree 199 is the 1970 decree creating the reform commission, which Law 46 also repealed.",
+    note: "The OEI history dates implementation to 1975 and distinguishes it from the National Education Reform Commission established in 1970. Round 14 second read: Executive Decree 199 of 22 October 1979 (Gaceta 18933, 24 October 1979) repealed the reform first, art. 1 \"Derógase la Reforma Educativa en sus diversas modalidades\", and art. 5 repealed Decree 2 of 14 February 1975; Law 46 of 20 November 1979 (Gaceta 18968) confirmed the repeal and created the coordinating commission. The round 8 note confused this decree with Decree 199 of 30 September 1970, the reform commission decree. The gazette serves a bot check to the URL checker, so it is not a row source.",
   },
   {
     name: "Technological University of Panama founding law", nameLocal: "Ley 18 de 1981",

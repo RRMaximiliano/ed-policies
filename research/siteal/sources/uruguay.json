@@ -46,12 +46,30 @@
       "Plan Nacional de Alfabetización Digital": true
     }
   },
+  "https://archivosdocumentales.udelar.edu.uy/index.php/pedeciba-2": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Programa de Desarrollo de las Ciencias Básicas": true,
+      "octubre de 1986": true
+    }
+  },
   "https://cfe.edu.uy/index.php/centros-e-institutos/centros-regionales-de-profesores": {
     "status": 404,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {
       "Centros Regionales de Profesores": false
+    }
+  },
+  "https://data.iadb.org/api/3/action/datastore_search?resource_id=814b7b54-477a-4c25-b3bf-6be05412069d&filters=%7B%22oper_num%22%3A%22UR0058%22%7D": {
+    "status": 200,
+    "contentType": "application/json;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "UR0058": true,
+      "1980-09-11": true
     }
   },
   "https://dges.edu.uy/sites/default/files/news/Rendicin_Quinquenal_CES_2015_2020.pdf": {
@@ -151,6 +169,15 @@
       "Fecha actual desembolso final: 21 de diciembre de 2010": true
     }
   },
+  "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1028574637-32804": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "19 de enero de 1984": true,
+      "canceló la operación": true
+    }
+  },
   "https://iinn.cfe.edu.uy/images/Archivo_Historico/Articulos/breve_historia_de_los_IINN.pdf": {
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
@@ -160,6 +187,15 @@
       "26 de enero de 1882": false,
       "A partir de 1935": false,
       "ambos Institutos comienzan un proceso de fusión": false
+    }
+  },
+  "https://impo.com.uy/bases/decretos-originales/172-1980": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ordenanza 28 del Consejo Nacional de Educación": true,
+      "172/980": true
     }
   },
   "https://inaeet.uy/uruguay-avanza-hacia-un-marco-nacional-de-evaluacion-y-acreditacion-de-la-educacion-terciaria/": {
@@ -259,6 +295,12 @@
       "30 de diciembre de 1960": true,
       "se suprimió la Sección Educación Rural": true
     }
+  },
+  "https://ojs.fhce.edu.uy/index.php/cont/article/download/1995/2553/7530": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
   },
   "https://pcentrales.anep.edu.uy/node/274": {
     "status": 200,
@@ -519,6 +561,15 @@
       "desmantelamiento de la estructura unitaria de la Universidad": true
     }
   },
+  "https://udelar.edu.uy/noticias/40-anos-del-pedeciba": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "PEDECIBA": true,
+      "programa permanente": true
+    }
+  },
   "https://visualizador.gobiernoabierto.gub.uy/visualizador/api/repos/%3Apublic%3Aorganismos%3Amides%3AObservatorio_Afrodescendiente.wcdf/generatedContent": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -596,10 +647,15 @@
   "https://www.anep.edu.uy/sites/default/files/images/Archivos/normativa/estatutos/Estatuto%20del%20Funcionario%20DOCENTE%202025.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-01",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "ORDENANZA N°45": true,
-      "Actualizado a febrero de 2025": true
+      "Actualizado a febrero de 2025": true,
+      "Estatuto del Funcionario Docente": true,
+      "7 de marzo de 1986": true,
+      "Acta Ext. Nº19": true,
+      "Derógase el Estatuto del Funcionario Docente": true,
+      "Este Estatuto entrará en vigencia el 1º de marzo de 1994": true
     }
   },
   "https://www.anep.edu.uy/sites/default/files/images/Archivos/presupuestos-rendicion-balances/Rendici%C3%B3n%20de%20Cuentas%20-%202014%20Tomo%20I.pdf": {
@@ -619,6 +675,15 @@
       "Sistema de Protección de Trayectorias Educativas": true,
       "fecha 2 de diciembre de 2015 el Consejo Directivo Central": true,
       "aprueba la propuesta de un SPTE (Resolución N°80 Acta N°95)": true
+    }
+  },
+  "https://www.anep.edu.uy/sites/default/files/images/Archivos/presupuestos-rendicion-balances/Rendici%C3%B3n%20de%20Cuentas%20Per%C3%ADodo%202005%20-%202008.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Plan Reformulación 2006": true,
+      "aceptada por todos": true
     }
   },
   "https://www.anep.edu.uy/sites/default/files/images/Archivos/presupuestos-rendicion-balances/Rendici%C3%B3n%20de%20Cuentas%20y%20Balance%20de%20Ejecuci%C3%B3n%20Presupuestal%20-%202007.pdf": {
@@ -714,6 +779,16 @@
       "Publicado: 15 Agosto 2023": true,
       "El Plan de acción para mejorar la asistencia en Educación Inicial y Primaria": true,
       "El Plan \"Avanza\", Estrategias de acompañamiento para estudiantes de Educación Básica Integrada": true
+    }
+  },
+  "https://www.dges.edu.uy/sites/default/files/images/atd/libros/Libro%20XXXIV%20ATD%20Nacional%2C%20mayo%202014.%20Tomo%202..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "nuevo texto en 1976": true,
+      "Estatuto del Funcionario Docente": true,
+      "Un tercer Estatuto fue aprobado en marzo de 1986": true
     }
   },
   "https://www.fao.org/platforms/school-food/around-the-world/latin-america-and-the-caribbean/uruguay/es": {
@@ -953,6 +1028,15 @@
       "Ley 10.225 del 9 de setiembre en 1942": true
     }
   },
+  "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2024-04/Autorizaci%C3%B3n%20Instituciones%20Terciarias%20MEC-%20abril%202024.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Universidad Católica del Uruguay": true,
+      "22/08/1984": true
+    }
+  },
   "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2025-04/Web_Compromiso.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1163,6 +1247,25 @@
       "Decreto N° 308/995": true
     }
   },
+  "https://www.impo.com.uy/bases/decretos/342-1984/1": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "22/08/1984": true,
+      "Cese la intervención": true
+    }
+  },
+  "https://www.impo.com.uy/bases/decretos/343-1984": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "343/984": true,
+      "22/08/1984": true,
+      "Autorízase el funcionamiento": true
+    }
+  },
   "https://www.impo.com.uy/bases/decretos/350-2022": {
     "status": 200,
     "contentType": "text/html; charset=ISO-8859-1",
@@ -1180,6 +1283,16 @@
       "Decreto N° 72/017": true,
       "20/03/2017": true,
       "PROTOCOLO DE ACTUACION PARA LA INCLUSION": true
+    }
+  },
+  "https://www.impo.com.uy/bases/decretos/921-1973": {
+    "status": 200,
+    "contentType": "text/html; charset=ISO-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "921/973": true,
+      "28/10/1973": true,
+      "intervención provisoria": true
     }
   },
   "https://www.impo.com.uy/bases/fe-erratas/SN19730219001-1973": {
@@ -1641,6 +1754,16 @@
     "fetchedAt": "2026-12-04",
     "checks": {}
   },
+  "https://www.ineed.edu.uy/images/pdf/informe-educacion-2014.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1986": true,
+      "ciclo básico único": true,
+      "CBU Plan 86": true
+    }
+  },
   "https://www.ineed.edu.uy/images/pdf/panorama-programas-ed.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1666,6 +1789,14 @@
     "checks": {
       "Programa Aulas Comunitarias": true,
       "Fue creado en 2007 por el CES y el MIDES": true
+    }
+  },
+  "https://www.ineed.edu.uy/wp-content/uploads/2016/10/TRef-Llamado-Curriculum.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Plan 1986 fue reemplazado primero por el de 1996": true
     }
   },
   "https://www.inefop.uy/_files/ugd/d2c909_62fa57031773420c9fb4d965a006123c.pdf": {
@@ -1710,6 +1841,12 @@
       "3773/OC-UR": false,
       "5337/OC-UR": true
     }
+  },
+  "https://www.pedeciba.edu.uy/es/institucional/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
   },
   "https://www.unicef.org/uruguay/historias/crear-un-movimiento-inclusivo": {
     "status": 200,

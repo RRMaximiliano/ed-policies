@@ -32,6 +32,8 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "latizzadecuba.org") return "Juan Valdés Paz, La evolución del poder en la Revolución cubana";
+  if (h === "www.redalyc.org") return "Revista Varela (Redalyc copy)";
   if (h === "www.rmhe.somehide.org") return "Revista Mexicana de Historia de la Educación";
   if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
   if (h === "static.cambridge.org") return "American Political Science Review, historical appendix";
@@ -41,6 +43,7 @@ function label(url) {
 if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
 if (h === 'www.medigraphic.com') return 'MEDISAN';
 if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
+if (h === 'portal.amelica.org' && url.includes('/784/7843892001/')) return 'A3manos (AmeliCA copy)';
 if (h === 'portal.amelica.org') return 'Revista Espiga (AmeliCA copy)';
 if (h === 'www.latinamericanstudies.org') return 'Movimiento Estudiantil en la Universidad de Oriente (history and archival documents)';
 if (h === 'ufdcimages.uflib.ufl.edu' && url.endsWith('/bc1921193602.pdf')) return 'Bibliografía cubana 1921-1936 (University of Florida copy)';
@@ -141,6 +144,40 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Childhood Institute Founding Law",
+    nameLocal: "Ley 1233 de 1971",
+    instrument: {"type": "law", "reference": "Ley 1233 de 31/05/1971"},
+    yearStart: 1971,
+    yearEnd: 1980,
+    active: false,
+    types: ["early-childhood", "governance"],
+    pops: ["early-childhood"],
+    summary: "Created the Childhood Institute, a national body that unified, supervised and evaluated the work of every organization educating and caring for children under six.",
+    yearUrl: "https://www.redalyc.org/pdf/7322/732280099010.pdf",
+    yearExpect: ["31 de mayo de 1971", "Ley 1233", "Instituto de la Infancia"],
+    statusUrl: "https://latizzadecuba.org/la-evolucion-del-poder-en-la-revolucion-cubana-1975-1991-ii/",
+    statusExpect: ["Se disolvieron los Comités Estatales de Ciencia y Técnica, y de la Construcción, el Instituto de la Infancia", "Decreto-Ley núm. 31, del 10 de enero de 1980"],
+    note: "A historical study in Revista Varela identifies the founding law and the institute’s national preschool role. Juan Valdés Paz identifies Decree-Law 31 of 1980 as the instrument that dissolved the institute and transferred its functions. The original law and dissolution decree were not located online.",
+  },
+  {
+    name: "Higher Institute of Industrial Design",
+    nameLocal: "Instituto Superior de Diseño Industrial",
+    instrument: {"type": "decree", "reference": "Acuerdo del Comité Ejecutivo del Consejo de Ministros de mayo de 1984"},
+    yearStart: 1984,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Created the Higher Institute of Industrial Design as a higher education center under the National Office of Industrial Design; it later became a faculty of the University of Havana.",
+    yearUrl: "https://www.cibercuba.com/s/gacetaoficial/resolucion-3-de-2006-de-oficina-nacional-de-estadistica-e-informacion",
+    yearExpect: ["29 de mayo de 1984", "fue creado como Centro de Educación Superior", "Instituto Superior de Diseño Industrial"],
+    statusUrl: "https://portal.amelica.org/ameli/journal/784/7843892001/html/",
+    statusExpect: ["El Instituto Superior de Diseño (ISDi), como Facultad de la Universidad de la Habana"],
+    note: "The gazette identifies the founding agreement. The higher education ministry authors describe the institute’s integration into the University of Havana in the 2016 stage of the reform. University and IAU histories give 2017, and no operative order resolving the effective date was located.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "Secular reorganization of the University of Havana",

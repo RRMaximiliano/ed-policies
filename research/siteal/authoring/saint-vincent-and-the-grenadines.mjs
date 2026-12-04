@@ -24,6 +24,7 @@ const colonialSurvey = "https://archive.org/download/educationalsyst04educgoog/e
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "uil.unesco.org") return "UNESCO Institute for Lifelong Learning, Saint Vincent and the Grenadines national report";
   if (host === "hakimwilliams.com") return "Tavis D. Jules and Hakim M. A. Williams, Education Reform Initiatives in the Caribbean Basin";
   if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
   if (host === "summaedu.org") return "SUMMA, Desafíos de la formación docente";
@@ -42,6 +43,24 @@ function label(url) {
 }
 
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Adult Education Unit",
+    nameLocal: "Adult Education Unit",
+    instrument: {"type": "program", "reference": "Ministry of Education creation of the Adult Education Unit"},
+    yearStart: 1986,
+    yearEnd: 2005,
+    active: false,
+    types: ["adult-ed", "governance"],
+    pops: ["all"],
+    summary: "Coordinated adult literacy services and developed community education with government and nongovernment partners.",
+    yearUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/StVincentand_Grenadine.pdf",
+    yearExpect: ["was created in 1986 in the Ministry of Education under the name Adult Education Unit"],
+    statusUrl: "https://www.gov.vc/index.php/media-center/3408-adult-and-continuing-education-continues-to-boost-skills-training-in-svg",
+    statusExpect: ["The Adult and Continuing Education Department was established in 2005"],
+    note: "The ministry history documents the 1986 unit. The government dates its successor department to 2005, when adult and continuing education expanded beyond the original unit.",
+    urls: ["https://education.gov.vc/education/index.php/history"],
+  },
   {
     name: "Education Ordinance (1937)",
     nameLocal: "Education Ordinance",

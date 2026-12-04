@@ -3,8 +3,10 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/d2dcaee8-66a5-428d-805f-cd6903acb176/content") return "UNESCO national report, Higher Education in Grenada";
   if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12 (PDF)";
   const host = new URL(url).hostname;
+  if (host === "laws.gov.gd") return "Grenada Revised Laws";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies, Edward L. Cox’s historical study";
   if (host === "climateresilience.gov.gd") return "Grenada Ministry of Climate Resilience";
   if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
@@ -30,6 +32,53 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 19 of 1972, Cap. 71"},
+    yearStart: 1972,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Incorporates the regional Council of Legal Education in Grenada and makes its Legal Education Certificate a requirement for admission to practise law, with transitional savings.",
+    yearUrl: "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap71-COUNCIL-OF-LEGAL-EDUCATION-ACT.pdf",
+    yearExpect: ["COUNCIL OF LEGAL EDUCATION ACT", "Act No. 19 of 1972"],
+    statusUrl: "https://laws.gov.gd/index.php/chapters/c-39a-75d",
+    statusExpect: ["CHAPTER 71 COUNCIL OF LEGAL EDUCATION ACT"],
+    note: "The revised Act gives the instrument year as 1972 and lists an earlier effective date of 20 September 1971. The government retains the amended Act in its revised laws.",
+  },
+  {
+    name: "Caribbean Examinations Council Act",
+    nameLocal: "Caribbean Examinations Council Act",
+    instrument: {"type": "law", "reference": "Act No. 15 of 1988, as amended by Act No. 16 of 1988, Cap. 40"},
+    yearStart: 1988,
+    active: true,
+    types: ["assessment", "governance"],
+    pops: ["secondary"],
+    summary: "Incorporates the Caribbean Examinations Council in Grenada and establishes offences that protect the integrity of its examinations.",
+    yearUrl: "https://grenadaparliament.gd/wp-content/uploads/2021/08/Cap40-CARIBBEAN-EXAMINATIONS-COUNCIL-ACT.pdf",
+    yearExpect: ["CARIBBEAN EXAMINATIONS COUNCIL ACT", "Act No. 15 of 1988"],
+    statusUrl: "https://laws.gov.gd/index.php/chapters/c-39a-75d",
+    statusExpect: ["CHAPTER 40 CARIBBEAN EXAMINATIONS COUNCIL ACT"],
+    note: "The revised parliamentary text identifies the May 1988 Act and its 1988 amendment. The government’s revised laws index retains the chapter.",
+  },
+  {
+    name: "Grenada National College",
+    nameLocal: "Grenada National College",
+    instrument: {"type": "program", "reference": "Government amalgamation of public postsecondary institutions"},
+    yearStart: 1988,
+    yearEnd: 2001,
+    active: false,
+    types: ["governance", "higher-ed-access", "tvet"],
+    pops: ["tertiary"],
+    summary: "Merged teacher training, technical, further education and other public postsecondary institutions into a single national college.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/d2dcaee8-66a5-428d-805f-cd6903acb176/content",
+    yearExpect: ["In 1988, new Government policies amalgamated", "The Grenada National College"],
+    statusUrl: "https://www.tamcc.edu.gd/about",
+    statusExpect: ["1996 Act was proclaimed on March 1, 2001", "The College was established by the Government of Grenada on July 1, 1988"],
+    note: "The UNESCO national higher education report distinguishes the administrative merger from the 1996 statutory successor. The college dates proclamation of the successor to 2001. The 1988 administrative instrument was not located.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "Primary-school aid act (1875)",

@@ -37,6 +37,8 @@ const CONST = TC(871, 147492);
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "repositoriotec.tec.ac.cr") return "Instituto Tecnológico de Costa Rica repository";
+  if (h === "vlex.co.cr") return "Sala Constitucional de Costa Rica (vLex copy)";
   if (h === "www.ucr.ac.cr") return "Universidad de Costa Rica";
   if (h === "revistas.um.es") return "Naveg@mérica";
   if (h === "www.ouvroir.fr") return "Revue La Pensée d’Ailleurs";
@@ -155,7 +157,7 @@ const K = [
   { nid: 3598, name: 'Safe Route to School', nameLocal: 'Camino Seguro a la Escuela', instrument: { type: 'program' }, yearStart: 2016, active: true, types: ['access'], pops: ['primary', 'secondary'], summary: 'Works with students, school staff, families and local authorities to identify and reduce the risks students face on their daily routes between home and school.', statusUrl: PP('camino-seguro'), statusExpect: ['Cronograma Camino Seguro 2025'], note: 'The ministry’s management report dates development of Camino Seguro a la Escuela to 2016. The ministry program page documents continued operation.', yearUrl: 'https://www.mep.go.cr/sites/default/files/2022-07/memoria-2014-2018_1.pdf', yearExpect: ['En el 2016', 'Camino seguro a la escuela'] },
   { nid: 3599, name: 'Student Community Service', nameLocal: 'Reglamento del Servicio Comunal Estudiantil', instrument: { type: 'decree', reference: 'Decreto Ejecutivo 30226 de 19/02/2002' }, yearStart: 2002, active: true, types: ['curriculum'], pops: ['secondary'], summary: 'Requires students in daytime academic and technical secondary schools to complete 30 hours of community service, in tenth and eleventh grade respectively, as a requirement for graduation.', urls: [SL(48155, 127878)], yearUrl: SL(48155, 127878), yearExpect: ['Decreto Ejecutivo: 30226 del 19/02/2002'], statusUrl: PP('programa-servicio-comunal-estudiantil'), statusExpect: ['30226', 'requisito de graduacion', 'DVM-AC-DVE-0143-2026'], note: 'The 30 hours and the graduation requirement are from the current MEP program page; the decree was reformed in 2020 and 2021.' },
   { nid: 3600, name: 'School cafeteria (soda) regulation', nameLocal: 'Reglamento para el funcionamiento y administración del servicio de soda en los centros educativos públicos', instrument: { type: 'decree', reference: 'Decreto Ejecutivo 36910 de 22/11/2011' }, yearStart: 2011, active: true, types: ['school-feeding'], pops: ['primary', 'secondary'], summary: 'Regulates the food sold in cafeterias of public preschools, primary and secondary schools to promote healthy eating habits.', yearUrl: SL(71782, 93563), yearExpect: ['Decreto Ejecutivo: 36910 del 22/11/2011'], statusUrl: SL(71782, 93563), statusExpect: ['Decreto Ejecutivo: 36910 del 22/11/2011', '02/07/2013'], note: 'Signed 22/11/2011 and in force from 08/02/2012; reformed in 2012 and 2013.' },
-  { nid: 3601, name: 'Agreement for the Coordination of State University Higher Education', nameLocal: 'Convenio de Coordinación de la Educación Superior Universitaria Estatal en Costa Rica', instrument: { type: 'decree', reference: 'Convenio de 20/04/1982' }, yearStart: 1982, active: true, types: ['governance'], pops: ['tertiary'], summary: 'Coordinates public universities through CONARE, which approves their joint plan, distributes common funding and decides on proposals to create degree programs.', yearUrl: SL(53316, 58116), yearExpect: ['Acuerdo: 0 del 20/04/1982'], statusUrl: SL(53316, 58116), statusExpect: ['Acuerdo: 0 del 20/04/1982', '20/04/1982'], note: 'The SINALEVI record is the 1982 agreement in force; a first agreement in 1974 created CONARE.' },
+  { nid: 3601, name: 'Agreement for the Coordination of State University Higher Education', nameLocal: 'Convenio de Coordinación de la Educación Superior Universitaria Estatal en Costa Rica', instrument: { type: 'decree', reference: 'Convenio de 20/04/1982, que reformó el convenio firmado el 04/12/1974' }, yearStart: 1982, active: true, types: ['governance'], pops: ['tertiary'], urls: ['https://www.conare.ac.cr/conare/autoridades-institucionales/'], summary: 'Coordinates public universities through CONARE, which approves their joint plan, distributes common funding and decides on proposals to create degree programs.', yearUrl: SL(53316, 58116), yearExpect: ['Acuerdo: 0 del 20/04/1982'], statusUrl: SL(53316, 58116), statusExpect: ['Acuerdo: 0 del 20/04/1982', '20/04/1982'], note: 'The SINALEVI record is the 1982 agreement in force; a first agreement in 1974 created CONARE. Round 14 second read: SINALEVI holds the 1982 text as its own norm (41 articles, version 1 of 1, in force from 20/04/1982), so the row keeps 1982; CONARE dates the founding signature to 4 December 1974 and calls 1982 a reform. The 1974 agreement is held in the audit.' },
   { nid: 3604, name: 'National Plan for In-Service Training "Actualizándonos" 2016-2018', nameLocal: 'Plan Nacional de Formación Permanente "Actualizándonos" 2016-2018', instrument: { type: 'plan', reference: "Consejo Superior de Educación, sesión 16-2016" }, yearStart: 2016, yearEnd: 2018, active: false, types: ['teacher-reform'], pops: ['teachers'], summary: 'Organized in-service teacher training for 2016-2018 around five strategic areas, led by the Uladislao Gámez Solano Professional Development Institute.', statusUrl: SF('costa_rica_-_actualizandonos-_desarrollo_de_areas_estrategicas.pdf'), statusExpect: ['2016-2018'], note: "The institute’s final management report dates the Higher Council of Education’s approval to 14 March 2016, session 16-2016. The plan’s titled term ended in 2018.", yearUrl: "https://www.mep.go.cr/sites/default/files/2022-07/ifg-2-acm-idp-2014-2018_0.pdf", yearExpect: ["Actualizándonos 2016-2018", "sesión N° 16-2016 del 14 de marzo de 2016"] },
   { nid: 4388, name: 'Comprehensive Academic Catch-up Plan 2022-2025', nameLocal: 'Plan Integral de Nivelación Académica 2022-2025', acronym: 'PINA', instrument: { type: 'plan' }, yearStart: 2022, yearEnd: 2025, active: false, types: ['tutoring'], pops: ['primary', 'secondary'], summary: 'Set short and medium term actions for 2022-2025 to help students recover learning lost during the COVID-19 school closures.', yearUrl: SF('plan_integral_de_nivelacion_academica_2022-2025.pdf'), yearExpect: ['Plan Integral de Nivelacion Academica', 'desde el ano 2022 hasta el ano 2025'], statusUrl: SF('plan_integral_de_nivelacion_academica_2022-2025.pdf'), statusExpect: ['Plan Integral de Nivelacion Academica', '2022-2025'], note: 'The plan runs from 2022 to 2025; that term has passed. The MEP 2026 report INF-215 describes it as the response for 2022-2024.' },
   { nid: 4549, name: 'Organic Law of the National Learning Institute (INA)', nameLocal: 'Ley Orgánica del Instituto Nacional de Aprendizaje', acronym: 'INA', instrument: { type: 'law', reference: 'Ley 6868 de 06/05/1983' }, yearStart: 1983, active: true, types: ['tvet'], pops: ['all'], summary: 'Sets the National Learning Institute’s governance and funding and charges it with coordinating vocational training, certifying skills and supporting employment and enterprise.', yearUrl: SL(11208, 142854), yearExpect: ['Ley: 6868 del 06/05/1983'], statusUrl: SL(11208, 142854), statusExpect: ['Ley: 6868 del 06/05/1983', '06/12/2023'], note: 'Replaced Ley 3506 (1965). SINALEVI lists version 13 of 13, dated 06/12/2023.' },
@@ -185,6 +187,104 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Technical Education Research and Teacher Development Center",
+    nameLocal: "Decreto Ejecutivo 6002-E",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 6002-E de 06/05/1976"},
+    yearStart: 1976,
+    yearEnd: 1988,
+    active: false,
+    types: ["teacher-reform", "tvet"],
+    pops: ["teachers"],
+    summary: "Created the technical education teacher center (CIPET), which trained serving technical education teachers and updated their knowledge and skills.",
+    yearUrl: "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2000-2009/2005-2009/2007/AED6F.HTML",
+    yearExpect: ["6002-E del 06 de mayo de 1976", "Perfeccionamiento para la Educación Técnica"],
+    statusUrl: "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2000-2009/2005-2009/2007/AED6F.HTML",
+    statusExpect: ["18014-MEP del 15 de enero de 1988 derogó el decreto", "6002-E"],
+    note: "The Procuraduría distinguishes Law 5875, which established CIPET as a budget program, from Decree 6002-E, which defined its organization. The 1988 decree expressly repealed the 1976 decree and its amendments.",
+  },
+  {
+    name: "Indigenous bilingual and bicultural curriculum model",
+    nameLocal: "Decreto Ejecutivo 16619-MEP",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 16619-MEP de 09/10/1985"},
+    yearStart: 1985,
+    active: false,
+    types: ["indigenous-ed", "governance"],
+    pops: ["indigenous"],
+    summary: "Created a bilingual and bicultural curriculum model for Indigenous communities, developed by a national Indigenous education advisory office in the education ministry.",
+    yearUrl: "https://www.mep.go.cr/sites/default/files/2024-05/EstadisticaEducaIndigena.pdf",
+    yearExpect: ["se crea la Asesoría Nacional de Educación Indígena", "16619-MEP de Octubre 9 de 1985"],
+    statusUrl: "https://www.mep.go.cr/sites/default/files/2024-05/EstadisticaEducaIndigena.pdf",
+    statusExpect: ["a inicios del año 1992, de cerrar la Asesoría Nacional de Educación Indígena", "fueron trasladados al Departamento de Educación de Adultos"],
+    note: "MEP identifies the 1985 decree as establishing the office alongside the curriculum model. MEP records the administrative closure in 1992 and transfer of responsibilities to Adult Education. No separately numbered closure decision was located. Round 14 second read: MEP gives the decree the title Creación de Modelo Curricular para población Indígena, so the row is the curriculum model the office developed (renamed; layer program). Decree 22072-MEP of 1993 created the Indigenous education subsystem, but no source says it ended this decree.",
+  },
+  {
+    name: "National Teaching and Learning Center",
+    nameLocal: "Creación del Centro Nacional de Didáctica",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 18752-MEP de 21/12/1988"},
+    yearStart: 1988,
+    yearEnd: 2007,
+    active: false,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers"],
+    summary: "Created an education ministry center to develop teaching materials, support classroom practice and provide continuing professional training.",
+    yearUrl: "https://www.mep.go.cr/sites/default/files/media/capacitacion_mep.pdf",
+    yearExpect: ["18752-MEP, dado el 21 de diciembre de 1988", "Centro Nacional de Didáctica"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2007/10/31/COMP_31_10_2007.html",
+    statusExpect: ["18752-MEP del 21 de diciembre de 1988", "Uladislao Gámez Solano"],
+    note: "The decree was signed in 1988 and published in January 1989. Article 21 of Decree 34069-MEP repealed it when the professional development institute took over in 2007.",
+  },
+  {
+    name: "Restored National Secondary Graduation Exams",
+    nameLocal: "Pruebas Nacionales de Bachillerato",
+    instrument: {"type": "program", "reference": "Consejo Superior de Educación, sesión 11-88 del 09/02/1988"},
+    yearStart: 1988,
+    yearEnd: 2019,
+    active: false,
+    types: ["assessment"],
+    pops: ["secondary"],
+    summary: "Restored national exams at the end of upper secondary school as a requirement for the secondary diploma, under the 1988 exam regulation of the Higher Council of Education.",
+    yearUrl: "https://vlex.co.cr/vid/679929441",
+    yearExpect: ["9 de febrero de 1988", "Reglamento de los exámenes de Bachillerato de Educación Media"],
+    statusUrl: "https://www.mep.go.cr/noticias/ministerio-educacion-publica-deja-atras-pruebas-bachillerato?page=0",
+    statusExpect: ["En 2019 los estudiantes de undécimo año harán Bachillerato tradicional", "FARO"],
+    note: "The official account of the transition to FARO confirms a final traditional sitting for academic secondary students in 2019. The row is for the exam program restored by the 1988 agreement, distinct from older versions and from diagnostic tests.",
+  },
+  {
+    name: "National School Infrastructure Center",
+    nameLocal: "Crea el Centro Nacional de Infraestructura Física Educativa",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 18933-MEP de 27/03/1989"},
+    yearStart: 1989,
+    yearEnd: 2007,
+    active: false,
+    types: ["infrastructure", "governance"],
+    pops: ["all"],
+    summary: "Created an education ministry center to plan school facilities, develop design standards and oversee educational equipment and maintenance.",
+    yearUrl: "https://portal.amelica.org/ameli/journal/428/4281959017/html/",
+    yearExpect: ["18933-MEP del 27 de marzo de 1989", "Centro Nacional de Infraestructura Física Educativa"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2007/11/05/COMP_05_11_2007.html",
+    statusExpect: ["18933-MEP, Crea el Centro Nacional de Infraestructura Educativa", "Dirección de Infraestructura y Equipamiento Educativo"],
+    note: "The 1989 founding decree was briefly displaced by the creation of IDIECO in 2002, then restored by Decree 30753-MEP that year. Decree 34075-MEP expressly repealed it in 2007 and established the infrastructure directorate.",
+  },
+  {
+    name: "Founding Rules for Costa Rica’s Science High Schools",
+    nameLocal: "Reglamento General de los Colegios Científicos de Costa Rica",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 19059-MEP de 08/05/1989"},
+    yearStart: 1989,
+    yearEnd: 1992,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary"],
+    summary: "Established the science stream in upper secondary education and authorized agreements with public universities to set up science high schools.",
+    yearUrl: "https://repositoriotec.tec.ac.cr/server/api/core/bitstreams/59549270-da81-4f2c-bae9-f66793188944/content",
+    yearExpect: ["19059-MEP del 8 de mayo de 1989", "Reglamento General de los Colegios Científicos de Costa Rica"],
+    statusUrl: "https://mep.go.cr/sites/default/files/2024-05/EstadisticasOfertaEducativaSecundariaAcademica2015-2019.pdf",
+    statusExpect: ["Este decreto fue derogado por el artículo 20 del Decreto Ejecutivo", "del 17 de noviembre de 1992"],
+    note: "The education ministry identifies Article 20 of Decree 21731-MICIT-MEP as the express repeal. The replacement set the rules under Law 7169.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "Municipal oversight of primary instruction",

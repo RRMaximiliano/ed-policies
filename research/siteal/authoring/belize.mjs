@@ -532,7 +532,7 @@ const G = [
     active: false,
     types: ["assessment"],
     pops: ["primary"],
-    summary: "Introduced a Belizean examination for primary school leavers in place of the Common Entrance Examination.",
+    summary: "Introduced a national examination for primary school leavers as the first attempt to replace the Common Entrance Examination for secondary school entry; a new examination replaced it in 1982.",
     yearUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
     yearExpect: ["The Belize National Examination (BNE), introduced in 1980"],
     statusUrl: "https://edc.gov.bz/wp-content/uploads/2023/04/The-Belize-Education-Sector-Plan-2021-2025_MoECST.pdf",
@@ -686,6 +686,23 @@ const G = [
     yearExpect: ["Regulations of 1877", "guidance of schools receiving Government aid"],
     statusUrl: "https://archive.org/stream/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
     statusExpect: ["THE EDUCATION ORDINANCE, 1892", "code of rules, 1894"],
+  },
+  // Round 14 landmark audit (1970-1989).
+  {
+    name: "Caribbean Examinations Council Act",
+    nameLocal: "Caribbean Examinations Council Act",
+    acronym: "CXC",
+    instrument: {"type":"law","reference":"Act 6 of 1972, Chapter 35"},
+    yearStart: 1972,
+    active: true,
+    types: ["governance","assessment"],
+    pops: ["secondary"],
+    summary: "Ratifies Belize’s participation in the regional examinations council, provides for its public financing and regulates the handling of examination materials.",
+    yearUrl: "https://agm.gov.bz/uploads/laws/63976e069e9df_Cap_35_Caribbean_Examination_Council_Act.pdf",
+    yearExpect: ["6 of 1972","CARIBBEAN EXAMINATIONS COUNCIL ACT"],
+    statusUrl: "https://agm.gov.bz/uploads/laws/63976e069e9df_Cap_35_Caribbean_Examination_Council_Act.pdf",
+    statusExpect: ["REVISED EDITION 2020","Acceptance by Government of the Agreement is hereby ratified and approved"],
+    note: "This is the national Act, which appears in the Attorney General’s current revised laws collection. It gives domestic effect to the regional agreement.",
   },
 ];
 

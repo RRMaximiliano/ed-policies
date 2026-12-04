@@ -23,6 +23,11 @@ function label(url) {
   if (host === 'archivesearch.brunel.ac.uk') return 'Brunel University Library (British and Foreign School Society archive)';
   if (host === 'www.cloudshare.regeneratedidentities.org') return 'British Parliamentary Papers (Negro Education schedules)';
   if (host === "digitallibrary.un.org") return "United Nations Digital Library";
+  if (host === 'uwi.edu' || host === 'sta.uwi.edu') return 'University of the West Indies';
+  if (host === 'npl.gov.jm') return 'Nutrition Products Limited';
+  if (host === 'pep.moey.gov.jm') return 'Ministry of Education, Skills, Youth and Information';
+  if (host === 'emc.edu.jm') return 'Edna Manley College of the Visual and Performing Arts';
+  if (host === 'gcfc.edu.jm') return 'G.C. Foster College of Physical Education and Sport';
   if (host === "www.mona.uwi.edu" && url.endsWith("/entry/5517")) return "University of the West Indies, Mona";
   if (host === "uwimuseum.wordpress.com") return "University of the West Indies Museum";
   if (host === 'laws.moj.gov.jm') return 'Laws of Jamaica';
@@ -890,6 +895,98 @@ export const G = [
       "https://jis.gov.jm/public-schools-to-get-additional-757-million-for-2026-27-academic-year/",
     ],
     note: "The finance ministry review dates the return of cost sharing to 2011 after the 2007 removal of tuition fees. It describes coverage of infant, primary and secondary schools under the 2016 policy. This row tracks the September 2016 change in secondary school funding. The Gleaner quotes the ministry's June 2026 bulletin reiterating that schools may not deny access based on inability to pay. Round 10 second read: the ministry's statement of 26 July 2016, posted by the Office of the Prime Minister, is the policy text (removal of auxiliary fees at all secondary institutions, high school funding raised from 2.6 to 5.3 billion dollars). Status rests on the minister's September 2024 statement (JIS), the ministry's June 2026 bulletin and the July 2026 JIS report that secondary schools are still funded at 17,000 dollars per student, the grant the finance ministry review calls the allocation in lieu of fees since 2017.",
+  },
+  // National education instruments, 1970 to 1989.
+  {
+    name: "Revised Royal Charter of the University of the West Indies",
+    nameLocal: "Revised Royal Charter of the University of the West Indies",
+    instrument: {"type": "law", "reference": "Third Royal Charter of the University of the West Indies, effective 25 August 1972"},
+    yearStart: 1972,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Reconstitutes the University of the West Indies under a charter that adapts its academic and administrative governance to a multicampus university.",
+    yearUrl: "https://www.mona.uwi.edu/marcom/newsroom/entry/5517",
+    yearExpect: ["Royal Charters have been issued to The UWI", "more accommodating of its multi-campus nature (1972)"],
+    statusUrl: "https://uwi.edu/chancellorscommission/docs/GovCommission-2020.pdf",
+    statusExpect: ["current governing instrument of The UWI is the 1972 Charter"],
+    note: "The university archives date the charter that reorganized governance for multiple campuses. The Chancellor’s Commission identifies it as the current charter, as amended, and the university cites its statutes when installing the chancellor in 2025.",
+    urls: ["https://sta.uwi.edu/uwitoday/archive/april_2025/article7.asp"],
+  },
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "The Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act 7 of 1974, as amended"},
+    yearStart: 1974,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gives legal effect in Jamaica to the regional Legal Education Certificate requirements and recognizes the Council of Legal Education’s legal status.",
+    yearUrl: "https://laws.moj.gov.jm/library/statute/the-council-of-legal-education-act/download",
+    yearExpect: ["THE COUNCIL OF LEGAL EDUCATION ACT", "7 of 1974"],
+    statusUrl: "https://laws.moj.gov.jm/library/statute/the-council-of-legal-education-act/download",
+    statusExpect: ["THE COUNCIL OF LEGAL EDUCATION ACT", "shall have the force of law"],
+    note: "The Ministry of Justice publishes the consolidated Act with amendment notes. The 1974 national instrument is distinct from the regional agreement and the opening of the Jamaican law school.",
+  },
+  {
+    name: "Cultural Training Centre",
+    nameLocal: "Cultural Training Centre",
+    instrument: {"type": "program", "reference": "Government consolidation of the four arts schools under the Institute of Jamaica, 1976"},
+    yearStart: 1976,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Combined the public schools of art, dance, drama and music into a single tertiary training institution under the Institute of Jamaica.",
+    statusUrl: "https://emc.edu.jm/wp-content/uploads/2024/10/The-Collegiate-Vol-6-Issue-1-compressed.pdf",
+    statusExpect: ["In 1995, the institution was renamed the Edna Manley College", "consolidation of the College under one administrative structure"],
+    note: "The college’s history dates the government’s 1976 consolidation and identifies the 1995 transition to a college with a single administration. The original consolidation instrument was not located. Round 14 second read: held. A public college is kept only with the public instrument that founded it (round 12 and 13 precedent), and none was found; the college history (yearUrl was https://emc.edu.jm/wp-content/uploads/2024/10/The-Collegiate-Vol-6-Issue-1-compressed.pdf) dates the 1976 consolidation. The former yearEnd 1995 was a renaming, not a closure: the institution continues as the Edna Manley College.",
+  },
+  {
+    name: "Caribbean Secondary Education Certificate examinations in Jamaica",
+    nameLocal: "Caribbean Secondary Education Certificate",
+    instrument: {"type": "program", "reference": "Jamaica’s first sitting of the CXC Caribbean Secondary Education Certificate examinations in 1979"},
+    yearStart: 1979,
+    acronym: "CSEC",
+    active: true,
+    types: ["assessment"],
+    pops: ["secondary"],
+    summary: "Introduced Caribbean Examinations Council subject exams for secondary students, first sat in 1979 in Jamaica and other English-speaking Caribbean countries, which later replaced British O levels.",
+    yearUrl: "https://moey.gov.jm/about/",
+    yearExpect: ["1979", "Students in Jamaica and the English-speaking Caribbean countries sat subjects offered by the Caribbean Examinations Council (CXC) for the first time."],
+    statusUrl: "https://pep.moey.gov.jm/wp-content/uploads/2026/01/PRIORITY-BULLETIN-04-2026-UPDATES-TO-ADMINSTRATION-OF-NATIONAL-EXAMINATIONS-FOR-2025-2026-2.pdf",
+    statusExpect: ["2025-2026 CALENDAR OF NATIONAL EXAMINATIONS", "CXC (CSEC and CAPE)"],
+    note: "The CXC dates the inaugural examinations to 1979. The Jamaican ministry confirms local participation that year. The subsequent Jamaican CXC Act dates to 1993.",
+  },
+  {
+    name: "G.C. Foster College of Physical Education and Sport",
+    nameLocal: "G.C. Foster College of Physical Education and Sport",
+    instrument: {"type": "program", "reference": "Founding of the G.C. Foster College of Physical Education and Sport, 1980"},
+    yearStart: 1980,
+    active: true,
+    types: ["governance", "teacher-reform"],
+    pops: ["tertiary", "teachers"],
+    summary: "Trains teachers and other professionals in physical education and sport through a public tertiary college.",
+    statusUrl: "https://jis.gov.jm/g-c-foster-college-to-host-physical-education-symposium/",
+    statusExpect: ["G.C. Foster College", "2026"],
+    note: "The college’s quality assurance manual and the education ministry’s timeline date the founding to 1980. Jamaica Information Service reports the college’s teacher development work in 2026. The original creating instrument was not located. Round 14 second read: held. A single public college is kept only with the public instrument that founded it (round 12 and 13 precedent); the quality assurance manual (yearUrl was https://gcfc.edu.jm/wp-content/uploads/2020/02/quality-assurance-manual-2015.pdf) gives only the September 1980 opening.",
+  },
+  {
+    name: "College of Arts, Science and Technology degree-granting reorganization",
+    nameLocal: "College of Arts, Science and Technology Scheme (Approval) Order, 1986",
+    instrument: {"type": "decree", "reference": "College of Arts, Science and Technology Scheme (Approval) Order, 1986"},
+    yearStart: 1986,
+    acronym: "CAST",
+    yearEnd: 1995,
+    active: false,
+    types: ["tvet", "governance"],
+    pops: ["tertiary"],
+    summary: "Empowered the College of Arts, Science and Technology to grant degrees and operate through a governing council and academic board.",
+    yearUrl: "https://laws.moj.gov.jm/legislation/statutes/U/University%20of%20Technology%2C%20Jamaica%20Act.pdf",
+    yearExpect: ["Arts, Science and Technology Scheme (Approval) Order, 1986"],
+    statusUrl: "https://laws.moj.gov.jm/legislation/statutes/U/University%20of%20Technology%2C%20Jamaica%20Act.pdf",
+    statusExpect: ["Charter Day” means the 1st day of September, 1995", "shall, from and after that date, hold under the University"],
+    note: "The successor University Act identifies the former institution by the 1986 order and dates the legal transition to Charter Day on 1 September 1995.",
+    urls: ["https://www.utech.edu.jm/wp-content/uploads/2024/11/Undergraduate-Courses-of-Study.pdf"],
   },
 ];
 

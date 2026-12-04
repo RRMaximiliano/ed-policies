@@ -1,0 +1,504 @@
+{
+  "base": "f4f2b6fb",
+  "model": "claude-opus-5-5 (group r14-1)",
+  "checkedAt": "2026-12-04T12:00:00-05:00",
+  "note": "Round 14 upgrades: the nine FOUND results in research/evaluations/r14-1.json, reviewed under upgrade-brief.md, the round 5 and round 8 addenda and the round 14 addendum (be strict: instruments from 1970 to 1989). Four upgraded, all rated low; five declined (four no effect estimate, one could not open).",
+  "results": [
+    {
+      "id": "chile-decreto-ley-3166-1980",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-decreto-ley-3166-1980",
+        "entryType": "documented",
+        "name": "Delegated Administration of Technical and Vocational Schools",
+        "nameLocal": "Decreto Ley 3166",
+        "country": "chile",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto Ley 3166"
+        },
+        "yearStart": 1980,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "tvet",
+          "governance"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Allows the education ministry to delegate management of designated state technical and vocational schools to public institutions or nonprofit entities.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://www.tecnicoprofesional.mineduc.cl/wp-content/uploads/2026/02/DR-DL-3166_06-FEB-1980-2-1.pdf",
+            "label": "Ministerio de Educación, Educación Técnico Profesional",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/chile-round14.json"
+        },
+        "summaryLong": "Decreto Ley 3166 of January 1980 allows the Ministry of Education to hand the administration of designated state technical and vocational schools to public institutions or to nonprofit legal entities whose main purpose relates directly to the school's field, through contracts that give the entity the use of the school's buildings and equipment. Each transfer requires a decree that names the school and the entity, sets the term and conditions of the transfer, and lists the staff who leave state service and the state property involved. Under the decree the ministry delegated 70 technical secondary schools to 18 corporations between 1981 and 1987, most of them linked to business associations, while other state schools were being transferred to municipalities; a study commissioned by the ministry describes the purpose as improving youth employment.\n\nThe delegated schools, less than 1% of the country's schools, form the delegated administration system (Sistema de Administración Delegada). Instead of the per-pupil subsidy that funds municipal and private subsidized schools, each receives an annual allocation under its agreement with the ministry; since a 1997 amendment the allocation is capped at what was paid in 1997 for the 1996 enrollment and adjusted with the education subsidy unit, and an administering entity may claim the regular subsidy for pupils above a set enrollment threshold once all its pupils attend a full school day. The ministry supervises the schools' teaching, assessment and use of public funds, and the agreements, most of them updated between 2012 and 2014, set their purposes, reports and pedagogical obligations. In 2017 the bill that became the New Public Education law proposed placing the schools under the Directorate of Public Education, which could renew each agreement or transfer the school to a local public education service when it expired, and a 2023 bill to amend that law would allow the ministry to end an agreement early and transfer the school.",
+        "objectives": [
+          "Transfer the administration of designated state technical and vocational schools to public institutions or nonprofit entities whose main purpose relates to the school's field",
+          "Improve youth employment by placing technical schools under organizations tied to the productive sectors their specialties serve",
+          "Keep the delegated schools under Ministry of Education control of their teaching, assessment and public resources"
+        ],
+        "mechanisms": "For each school the ministry issues a decree that names the school and the administering entity, sets the term, conditions and modalities of the transfer, and lists the staff who leave state service and the state property involved; the decree is executed as a public deed that states the entity's obligations, and the 1980 regulation (Decreto 5077) sets agreements of five years. Staff who left state service could retire with 20 or more years of contributions. The entity runs the school with an annual ministry allocation in place of the per-pupil subsidy, may pool and redistribute the allocations of several schools with the minister's approval, and since 1997 may claim the per-pupil subsidy for added pupils once enrollment has grown at least 5% over its reference level and all pupils attend a full school day. The agreements require an institutional education project, a plan for learning in companies, administrative and pedagogical reports and public accounts.",
+        "impactSummary": "One study estimates an effect of delegated administration. A 2017 study commissioned by the Ministry of Education from the Catholic University's CEPPE and DESUC used propensity score matching to pair 68 delegated urban technical secondary schools with similar municipal and private subsidized technical schools, on enrollment, the eighth grade SIMCE scores of their entering students, pupils per teacher, the share of priority pupils, attendance and per-pupil funding. Delegated schools scored 10.95 points higher on the 2015 tenth grade SIMCE mathematics test and had a technical certification rate 14.72 percentage points higher, with no significant difference in language scores or in entry to higher education. The comparison is a single cross-section of schools chosen for delegation in the 1980s, and the report notes that delegated schools admitted students on their academic records before the 2015 inclusion law and enroll families with higher expectations, which matching on school averages may not capture.",
+        "keyOutcomes": [
+          {
+            "metric": "SIMCE mathematics score, tenth grade, 2015 (matched delegated against subsidized technical schools)",
+            "effect": "+10.95 points (standard error 4.76, p = 0.021)",
+            "source": "CEPPE and DESUC 2017"
+          },
+          {
+            "metric": "SIMCE language score, tenth grade, 2015",
+            "effect": "+3.13 points (standard error 3.63), not significant",
+            "source": "CEPPE and DESUC 2017"
+          },
+          {
+            "metric": "Technical certification rate of the 2015 enrollment",
+            "effect": "+14.72 percentage points (standard error 2.66, p < 0.001)",
+            "source": "CEPPE and DESUC 2017"
+          },
+          {
+            "metric": "Rate of entry to higher education",
+            "effect": "-0.12 (standard error 1.03), not significant",
+            "source": "CEPPE and DESUC 2017"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Centro de Estudios de Políticas y Prácticas en Educación (CEPPE) and Dirección de Estudios Sociales (DESUC), Pontificia Universidad Católica de Chile",
+            "year": 2017,
+            "title": "Servicio de análisis del sistema de administración delegada creado por el D.L. Nº3.166 de 1980: informe final",
+            "methodology": "propensity-score",
+            "journal": "Ministerio de Educación de Chile, tender 592-47-LQ15",
+            "url": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18808/E17-0035.pdf",
+            "keyFinding": "Nearest-neighbor propensity score matching of 68 delegated urban technical secondary schools with 48 municipal and private subsidized technical schools, on enrollment, prior eighth grade SIMCE scores, pupils per teacher, priority pupils, attendance and per-pupil funding, found that delegated schools scored 10.95 points higher in 2015 tenth grade SIMCE mathematics (95% interval 1.63 to 20.29) and had a technical certification rate 14.72 percentage points higher (9.52 to 19.93), with no significant difference in language (3.13 points) or in entry to higher education. A matched comparison of per-pupil funding found no significant difference."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Junta de Gobierno de la República de Chile",
+            "year": 1980,
+            "title": "Decreto Ley 3166: autoriza entrega de la administración de determinados establecimientos de educación técnico profesional a las instituciones o a las personas jurídicas que indica (version of 19 November 1997)",
+            "source": "Biblioteca del Congreso Nacional (Ley Chile), via Ministerio de Educación, Educación Técnico Profesional",
+            "url": "https://www.tecnicoprofesional.mineduc.cl/wp-content/uploads/2026/02/DR-DL-3166_06-FEB-1980-2-1.pdf"
+          },
+          {
+            "authors": "Mauricio Bravo and Isaac Fierro",
+            "year": 2023,
+            "title": "Liceos EMTP de administración delegada: efectividad y buenas prácticas en la formación técnico-profesional",
+            "source": "Centro de Liderazgo Educativo, Universidad del Desarrollo, policy brief 7",
+            "url": "https://educacion.udd.cl/files/2023/09/liceos-emtp-de-administracion-delegada-efectividad-y-buenas-practicas-1.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "The Ministry of Education library (bibliotecadigital.mineduc.cl) timed out from here; read the full 231-page report from the Wayback Machine copy of the same URL (snapshot of 5 July 2024): executive summary, legal and financing sections and section 3.1.1 with Table 19. Every number comes from it.",
+        "Kept it: it compares the schools this decree created with matched subsidized technical schools (nearest-neighbor propensity score matching, Stata teffects psmatch, 68 treated and 48 controls). Mapped matching to propensity-score.",
+        "Rated low, not the emerging the search proposed: one cross-sectional matched comparison of schools selected for delegation in the 1980s, matched on school averages, and the report itself notes selective admissions and a distinct student intake; when unsure, the lower level.",
+        "Dropped Bravo and Fierro (2023): a policy brief that ranks unadjusted certification and higher education entry rates by school type with no control for intake, a sector comparison the round 5 addendum declines. Kept it as a key reference for the 2023 bill and the history.",
+        "Wrote summaryLong, objectives and mechanisms from the decree text (version of 19 November 1997, already the source), the CEPPE report and the 2023 brief. Present tense: the decree is in force.",
+        "Duplicate check: no documented entry covers delegated administration; the documented Chile entries on SIMCE, vouchers and technical education are separate policies."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations[0].url",
+          "why": "Gave the canonical Mineduc URL; it timed out from here and the text was read from http://web.archive.org/web/20240705151001/https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/18808/E17-0035.pdf."
+        },
+        {
+          "field": "affectedPopulations",
+          "why": "Kept secondary; the schools are technical upper secondary schools."
+        }
+      ]
+    },
+    {
+      "id": "chile-programa-especial-de-becas-del-articulo-56-de-la-1987",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-programa-especial-de-becas-del-articulo-56-de-la-1987",
+        "entryType": "documented",
+        "name": "Territorial Integration Scholarship",
+        "nameLocal": "Programa Especial de Becas del artículo 56 de la Ley 18.681",
+        "country": "chile",
+        "instrument": {
+          "type": "law",
+          "reference": "Ley 18.681, artículo 56"
+        },
+        "yearStart": 1987,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "financing",
+          "access"
+        ],
+        "affectedPopulations": [
+          "secondary",
+          "tertiary",
+          "low-income"
+        ],
+        "summaryShort": "Provides scholarships for low-income students from designated isolated territories to continue secondary or higher education when their locality does not offer it.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30067.1987-12-31.0.0%23&nombrearchivo=Ley-18681_31-DIC-1987&radioExportar=Normas",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2026/505%20-%20Beca%20Integraci%C3%B3n%20Territorial%20%28Programa%20Especial%20Beca%20Art.%2056%20Ley%20N%C2%BA%2018.681%29.html",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/chile-round14.json"
+        },
+        "summaryLong": "Article 56 of Ley 18.681 of December 1987 created, from 1988, a special scholarship program for low-income students living in designated isolated territories, to help them continue studying in state-recognized higher education institutions, technical and vocational secondary schools, special education schools or the training institutes of the armed forces and police, where those levels or specialties do not exist in their locality. The law set a freely usable monthly allowance of up to 5 education subsidy units (USE) for at most ten months a year and an annual allowance by place of residence of up to 10 USE in the Aysén region and 50 USE on Easter Island, awarded in each region by a commission of a representative of the President, a representative of the regional governor and the regional director of the national school aid and scholarships board (JUNAEB).\n\nNow called the Territorial Integration Scholarship (Beca de Integración Territorial), the program is run by JUNAEB for secondary, special and higher education students whose families live in the Aysén or Magallanes regions, the province of Palena or the communes of Easter Island or Juan Fernández. A 2023 government program evaluation reported a maintenance allowance of 1.87 monthly tax units (UTM) for up to ten months and a travel allowance paid in semester installments of up to 3.73 to 18.65 UTM depending on the territory, and found that coverage of the target population fell from 22.2% in 2019 to 12.6% in 2022, after a real budget cut of 19%.",
+        "objectives": [
+          "Help low-income students from designated isolated territories continue secondary, special or higher education when their locality does not offer it",
+          "Contribute to the completion of secondary and higher education by vulnerable students whose home locality lacks suitable provision, making equality of educational opportunity more effective"
+        ],
+        "mechanisms": "Students apply each year to JUNAEB, which runs the scholarship through its regional directorates in Valparaíso, Los Lagos, Aysén and Magallanes, with higher education institutions and municipalities as partners. Applicants must have their family residence in a covered territory, be regular students at a state-recognized institution, belong to the poorest 80% of households in the Social Household Registry and meet academic requirements: a grade average of at least 5.0 for first-time secondary applicants and for those entering higher education, promotion for secondary renewals, half of the previous year's courses passed for other higher education applicants, and all of the previous semester's courses passed for higher education renewals. Recipients receive a monthly maintenance allowance they may spend freely and a travel allowance paid each semester.",
+        "impactSummary": "One descriptive comparison bears on the scholarship's effect. The 2023 government program evaluation for the budget office linked JUNAEB application records to national enrollment data and compared recipients with eligible applicants who received neither this nor the other residence benefits it evaluated. Among higher education applicants, 2.95% to 4.09% of recipients were not studying at the end of their award year in 2020 to 2022, against 26.85% to 42.3% of eligible nonrecipients (in 2022, 97% of recipients and 64.5% of nonrecipients kept studying), while the report found no relevant difference among secondary students. The comparison does not adjust for how awards were ranked among eligible applicants or for other differences between the groups, measures only enrollment in the award year and gives no group sizes in its text, so it describes rather than isolates the effect of the award.",
+        "keyOutcomes": [
+          {
+            "metric": "Higher education applicants not studying at the end of the award year, 2022",
+            "effect": "2.95% of recipients against 35.53% of eligible nonrecipients",
+            "source": "Ramaciotti Morales, De la Vega Rodríguez and Blanco Jaksic 2023"
+          },
+          {
+            "metric": "Higher education applicants not studying at the end of the award year, 2021",
+            "effect": "3.5% of recipients against 42.3% of eligible nonrecipients",
+            "source": "Ramaciotti Morales, De la Vega Rodríguez and Blanco Jaksic 2023"
+          },
+          {
+            "metric": "Higher education applicants not studying at the end of the award year, 2020",
+            "effect": "4.09% of recipients against 26.85% of eligible nonrecipients",
+            "source": "Ramaciotti Morales, De la Vega Rodríguez and Blanco Jaksic 2023"
+          },
+          {
+            "metric": "Higher education applicants studying outside their home commune, 2022",
+            "effect": "96.39% of recipients against 61.84% of eligible nonrecipients",
+            "source": "Ramaciotti Morales, De la Vega Rodríguez and Blanco Jaksic 2023"
+          },
+          {
+            "metric": "Secondary applicants still studying at the end of the award year, 2022",
+            "effect": "No relevant difference between recipients and eligible nonrecipients",
+            "source": "Ramaciotti Morales, De la Vega Rodríguez and Blanco Jaksic 2023"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Laura Ramaciotti Morales, Luis Felipe De la Vega Rodríguez and Christian Blanco Jaksic",
+            "year": 2023,
+            "title": "Evaluación de Programas Gubernamentales: informe final, Programa Hogares y Residencias Estudiantiles, Hogares Insulares V Región y Beca Integración Territorial",
+            "methodology": "descriptive",
+            "journal": "Dirección de Presupuestos, Ministerio de Hacienda (with a complementary study by Raimundo Eyzaguirre Ducci)",
+            "url": "https://www.dipres.gob.cl/597/articles-316282_informe_final.pdf",
+            "keyFinding": "Linking 2020 to 2022 JUNAEB applications to national school and higher education enrollment, the evaluation found that 2.95% to 4.09% of higher education recipients of the Territorial Integration Scholarship were not studying at the end of their award year, against 26.85% to 42.3% of eligible applicants who received no residence benefit, and that recipients studied outside their home commune far more often (96.39% against 61.84% in 2022). Among secondary applicants it found no relevant difference. The comparison is unadjusted."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Junta de Gobierno de la República de Chile",
+            "year": 1987,
+            "title": "Ley 18.681, artículo 56",
+            "source": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "url": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30067.1987-12-31.0.0%23&nombrearchivo=Ley-18681_31-DIC-1987&radioExportar=Normas"
+          }
+        ]
+      },
+      "applied": [
+        "Read the 2023 EPG final report (221 pages): program description, section 4.3.1 with Table 44 (recipients against eligible nonrecipients, 2020 to 2022), conclusions 43 to 45 and the methodology of the complementary study in Annex 6. The annex tables are images; every number comes from the main text and Table 44.",
+        "Kept it as descriptive: it compares recipients with eligible applicants who got no residence benefit, using linked administrative enrollment records, which the round 5 addendum accepts as a comparison group at low. Rewrote the search's key finding with all three years and the secondary result.",
+        "Rated low: one unadjusted comparison, same-year enrollment only.",
+        "Wrote summaryLong, objectives and mechanisms from article 56 of Ley 18.681 (already a source) and the EPG report. Present tense: the program is active.",
+        "Duplicate check: no documented entry covers this scholarship; the listed and documented JUNAEB entries (school feeding, Hogares) are separate programs."
+      ],
+      "skipped": [
+        {
+          "field": "summaryShort",
+          "why": "Kept; it matches the law and the current program."
+        },
+        {
+          "field": "sources",
+          "why": "Did not open the BIPS program sheet already listed as a source; left it as it was."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-proyecto-de-educacion-bilingue-1980",
+      "upgrade": true,
+      "entry": {
+        "id": "guatemala-proyecto-de-educacion-bilingue-1980",
+        "entryType": "documented",
+        "name": "Bilingual Education Pilot Project",
+        "nameLocal": "Proyecto de Educación Bilingüe",
+        "acronym": "PEBI",
+        "country": "guatemala",
+        "instrument": {
+          "type": "program",
+          "reference": "Ministerio de Educación and USAID pilot, 1980"
+        },
+        "yearStart": 1980,
+        "yearEnd": 1984,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "indigenous-ed",
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "rural",
+          "indigenous"
+        ],
+        "summaryShort": "Piloted Mayan-language and Spanish schooling in 40 schools, 10 in each of the four largest Mayan language communities, with USAID support, before the 1984 national bilingual program.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://www.oacnudh.org/wp-content/uploads/2021/05/TOMO-1.pdf",
+            "label": "OHCHR and ASIES (education sector study)",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/guatemala-round14.json"
+        },
+        "summaryLong": "The Bilingual Education Project was a pilot of Guatemala's Ministry of Education, financed by a USAID grant (agreement 520-0258) from 1 July 1980, that developed bilingual curricula, materials and teaching methods for monolingual Mayan-speaking children in rural schools of the ministry's Castilianization program (Castellanización). After a baseline study, it worked in the four largest Mayan language communities, K'iche', Mam, Kaqchikel and Q'eqchi', with ten pilot schools in each and ten comparison schools per community for its evaluation, covering pre-primary, first and second grade. It was due to end on 30 June 1984 and was extended by a year to develop third grade materials.\n\nIn pilot schools, pre-primary was taught mostly in the children's mother tongue by bilingual education promoters from the region, and in first and second grade certified bilingual teachers, selected and trained in the project's materials, taught reading, writing, mathematics and natural and social studies in the mother tongue while teaching Spanish as a second language. A special unit attached to the ministry's Directorate of Rural Socio-Educational Development ran the project under an executive council of education and planning authorities, and the Institute of Nutrition of Central America and Panama (INCAP) analyzed its longitudinal evaluation. The pilot preceded the National Bilingual Education Program (PRONEBI), created in 1984.",
+        "objectives": [
+          "Train project staff in bilingual and bicultural education so that they could plan, run and supervise bilingual education",
+          "Design bilingual curricula and teaching materials for pre-primary, first and second grade",
+          "Define a bilingual teaching method for those grades in the four language areas",
+          "Train 40 bilingual education promoters and 80 certified bilingual teachers in the new curricula, materials and methods"
+        ],
+        "mechanisms": "The ministry's project unit developed bilingual materials and methods for each of the four languages and trained promoters and teachers through courses and seminars. In each language community ten Castilianization schools received the bilingual curriculum: a pre-primary year taught mostly in the Mayan language by a bilingual promoter from the area, then first and second grades taught by certified bilingual teachers who used the mother tongue for literacy and the core subjects and taught Spanish as a second language. Ten other schools per community kept the regular program and served as the comparison group, and the project tracked enrollment, attendance, dropout, promotion and test scores in both groups each year.",
+        "impactSummary": "One study reports the project's comparison of pilot and comparison schools. Cifuentes Navarro's 1984 master's thesis on Q'eqchi' parents reproduces the project's 1983 records: dropout was lower in pilot schools in pre-primary (14.3% against 28.6%), first grade (7.0% against 25.7%) and second grade (8.0% against 18.8%), promotion was higher in first grade (71.5% against 62.3%) and second grade (79.2% against 69.8%), and first graders in pilot schools, level with comparison pupils on a Spanish reading test at the start of the year, ended it ahead. His own survey of 146 parents in Q'eqchi' pilot and comparison communities found a higher reported promotion rate in 1983 for children in pilot communities (72.7% against 61.3%) and no significant difference in attendance. The comparisons are unadjusted, pilot schools were selected rather than randomly assigned, and the tables carry no significance tests, so they describe rather than establish the pilot's effect.",
+        "keyOutcomes": [
+          {
+            "metric": "Dropout rate, pre-primary, 1983 (pilot against comparison schools)",
+            "effect": "14.3% against 28.6%",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Dropout rate, first grade, 1983",
+            "effect": "7.0% against 25.7%",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Dropout rate, second grade, 1983",
+            "effect": "8.0% against 18.8%",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Promotion rate, first grade, 1983",
+            "effect": "71.5% against 62.3%",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Promotion rate, second grade, 1983",
+            "effect": "79.2% against 69.8%",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Spanish reading test, first grade, 1983 (80 items)",
+            "effect": "Start of year 17.9 against 17.7; end of year 40.4 against 32.9",
+            "source": "Cifuentes Navarro 1984"
+          },
+          {
+            "metric": "Promotion in 1983 of children aged 6 to 15, reported by Q'eqchi' parents",
+            "effect": "72.7% in pilot communities against 61.3% in comparison communities",
+            "source": "Cifuentes Navarro 1984"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Héctor Eliú Cifuentes Navarro",
+            "year": 1984,
+            "title": "Actitud de los padres de familia del área k'ekchí' hacia la enseñanza escolar en lengua materna",
+            "methodology": "descriptive",
+            "journal": "Master's thesis, Universidad del Valle de Guatemala",
+            "url": "https://repositorio.uvg.edu.gt/server/api/core/bitstreams/b13bfc08-27dc-4fdc-8ace-6dab8a37103a/content",
+            "keyFinding": "The thesis reproduces the project's 1983 records for pilot and comparison schools: dropout of 14.3% against 28.6% in pre-primary, 7.0% against 25.7% in first grade and 8.0% against 18.8% in second grade, promotion of 71.5% against 62.3% in first grade and 79.2% against 69.8% in second grade, and first grade Spanish reading scores of 40.4 against 32.9 at the end of the year after 17.9 against 17.7 at the start. Its survey of 146 Q'eqchi' parents found reported 1983 promotion of 72.7% in pilot and 61.3% in comparison communities, with no significant difference in attendance (82.1% against 76.6%). All comparisons are unadjusted."
+          }
+        ]
+      },
+      "applied": [
+        "Read the thesis (181 pages): the project description in chapter 1, the parent survey results (table 5.5) and appendix tables 7 to 13, whose bar charts were read from the page images (tables 10 and 11). The search proposed only the parent survey's promotion figure; the appendix reproduces the project's own 1983 pilot and comparison records, which are the stronger evidence, so the entry reports both.",
+        "Kept it as descriptive: pilot against comparison schools with no adjustment, plus a correlational parent survey; rated low.",
+        "Wrote summaryLong, objectives and mechanisms from the thesis (agreement 520-0258, dates, organization, objectives). Past tense: the pilot ended.",
+        "Duplicate check: the documented guatemala-bilingual-intercultural entry (PRONEBI, 1984) is the national program that followed the pilot and cites 1986 to 1991 data; this entry covers the 1980 to 1984 pilot only."
+      ],
+      "skipped": [
+        {
+          "field": "yearEnd",
+          "why": "Kept 1984 from the listed entry; the thesis (written in 1984) says the agreement was extended by one year to develop third grade materials, which summaryLong states. The lead can change it to 1985 if a source confirms the extension ran."
+        },
+        {
+          "field": "keyReferences",
+          "why": "None added: the only other source, the OHCHR and ASIES study already listed, was not opened."
+        }
+      ]
+    },
+    {
+      "id": "honduras-proyecto-de-eficiencia-de-la-educacion-primaria-1986",
+      "upgrade": true,
+      "entry": {
+        "id": "honduras-proyecto-de-eficiencia-de-la-educacion-primaria-1986",
+        "entryType": "documented",
+        "name": "Primary Education Efficiency Project",
+        "nameLocal": "Proyecto de Eficiencia de la Educación Primaria",
+        "acronym": "PEEP",
+        "country": "honduras",
+        "instrument": {
+          "type": "program",
+          "reference": "Secretaría de Educación and USAID project (PEEP)"
+        },
+        "yearStart": 1986,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "access",
+          "teacher-reform",
+          "assessment"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "teachers"
+        ],
+        "summaryShort": "Supplied primary textbooks, trained teachers and school administrators, and supported achievement testing, school facilities and education research.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/2145.pdf",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://ciases.org/wp-content/uploads/2022/05/Politicas-Educacion-Centroamerica-2014.pdf",
+            "label": "Quinto Informe Estado de la Región",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/honduras-round14.json"
+        },
+        "summaryLong": "The Primary Education Efficiency Project was a USAID-financed project with Honduras's Ministry of Education that ran from August 1986 to December 1995 to improve the efficiency and quality of primary education. It supplied basic textbooks to pupils, trained serving teachers and school administrators, supported education research, provided computer equipment and an information system for the ministry, and built, maintained and renovated schools; textbook development, printing and distribution and school construction took 55% of its budget. Through the project USAID also contracted its Radio Learning Project to produce an interactive radio mathematics series for first to third grade, La Familia de los Números (The Numbers Family), designed to support the new textbooks; the business association AVANCE administered it, and in 1989 it reached about 180,000 children.\n\nThe project also built the country's first national achievement tests, applied from 1990 to 1994, and the basic learning standards (Rendimientos Básicos) that later testing followed. Its final evaluation found that it met 8 of the 9 national impact indicators in its 1992 logical framework, notably fewer primary dropouts and more fourth and sixth grade graduates, while its testing, evaluation and information system components fell short, largely because of delays in obtaining computers and staff turnover. The radio series closed after USAID ended its support for AVANCE in the early 1990s.",
+        "objectives": [
+          "Improve the efficiency and quality of primary education",
+          "Reduce primary school dropout and raise the number of pupils completing fourth and sixth grade",
+          "Supply primary pupils with basic textbooks and train serving teachers and school administrators",
+          "Build the ministry's capacity to test achievement and manage education information"
+        ],
+        "mechanisms": "USAID financed the project and the Ministry of Education carried it out, adding its own funds for school construction. The project wrote, printed and distributed primary textbooks and teacher guides, trained serving teachers and administrators, developed national achievement tests and basic learning standards, equipped the ministry for a management information system, and built, maintained and renovated schools. Its radio mathematics series broadcast 465 daily lessons for first to third grade that teachers used alongside the new textbooks; AVANCE administered the series, commercial firms financed pupils' copybooks, and teachers bought a package of a radio, a teacher's guide and posters.",
+        "impactSummary": "One quasi-experimental comparison covers two of the project's components, the new textbooks and the radio mathematics lessons, in first and second grade. Tilson and colleagues report an evaluation that tested classes in 1987 under traditional instruction and the same classes a year later with a new cohort using the textbooks and the radio lessons (a lapped-year design), plus matched classes in another region that received the textbooks but were outside radio range. In first grade, pupils answered 34.3% of mathematics items correctly under traditional instruction, 43.7% with the textbooks (effect size 0.43) and 51.9% with textbooks and radio (0.80); in second grade, where the textbooks arrived halfway through the year without guides or teacher training, the textbooks showed no gain and textbooks with radio raised scores from 52.0% to 63.5% (0.61). The paper gives no sample sizes or standard errors, the lapped-year comparison attributes any difference between cohorts to the program, and the evidence covers neither the project's teacher training, testing, information system and construction components nor its national dropout and graduation trends.",
+        "keyOutcomes": [
+          {
+            "metric": "First grade mathematics, share of items correct, textbooks only against traditional instruction",
+            "effect": "43.7% against 34.3% (effect size 0.43)",
+            "source": "Tilson et al. 1991"
+          },
+          {
+            "metric": "First grade mathematics, share of items correct, textbooks and radio lessons against traditional instruction",
+            "effect": "51.9% against 34.3% (effect size 0.80; 0.37 for the radio lessons added to the textbooks)",
+            "source": "Tilson et al. 1991"
+          },
+          {
+            "metric": "Second grade mathematics, textbooks only against traditional instruction",
+            "effect": "Slight decline, no gain (textbooks arrived mid-year without guides or training)",
+            "source": "Tilson et al. 1991"
+          },
+          {
+            "metric": "Second grade mathematics, share of items correct, textbooks and radio lessons against traditional instruction",
+            "effect": "63.5% against 52.0% (effect size 0.61)",
+            "source": "Tilson et al. 1991"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Thomas D. Tilson, Dean T. Jamison, Michelle Fryer, Patricia Godoy-Kain and Maurice Imhoof",
+            "year": 1991,
+            "title": "The cost-effectiveness of interactive radio instruction for improving primary school instruction in Honduras, Bolivia and Lesotho",
+            "methodology": "quasi-experimental",
+            "journal": "Paper presented at the annual meeting of the Comparative and International Education Society, Pittsburgh, 15 March 1991 (ERIC ED358833)",
+            "url": "https://files.eric.ed.gov/fulltext/ED358833.pdf",
+            "keyFinding": "Summarizing the Honduran summative evaluation of La Familia de los Números (lapped-year comparison of the same classes in 1987 and 1988, plus matched textbook-only classes outside radio range), the paper reports that first graders answered 34.3% of mathematics items correctly under traditional instruction, 43.7% with the new textbooks (effect size 0.43) and 51.9% with textbooks and radio lessons (0.80). In second grade the textbooks, which arrived mid-year, showed no gain, and textbooks with radio raised scores from 52.0% to 63.5% (0.61). The recurrent cost of the radio lessons was US$1.01 per pupil a year for 200,000 pupils."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Alan Dock and John Helwig (editors)",
+            "year": 1999,
+            "title": "Interactive radio instruction: impact, sustainability, and future directions",
+            "source": "Education and Technology Technical Notes Series 4(1), World Bank and USAID",
+            "url": "https://edc.org/wp-content/uploads/2024/10/iri_e_and_t_notes_wb.pdf"
+          },
+          {
+            "authors": "USAID Development Experience Clearinghouse",
+            "year": 1995,
+            "title": "Evaluation of the USAID primary education efficiency project (record PDABM539, abstract)",
+            "source": "USAID DEC archive",
+            "url": "https://usaid-archive.aiddata.org/evaluations/PDABM539"
+          },
+          {
+            "authors": "Luis Diego Chacón Víquez",
+            "year": 2013,
+            "title": "El sistema y las reformas educativas en Honduras: el balance de dos décadas",
+            "source": "Revista CAES 4(2), via SITEAL (IIEP-UNESCO)",
+            "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/2145.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read the ERIC paper in full (Honduras case study, cost study and comparison with textbooks). It does not name PEEP; confirmed the link in the World Bank and USAID technical note edited by Dock and Helwig (1999), which says USAID/Honduras contracted the Radio Learning Project through PEEP in 1986 to develop the mathematics series and that PEEP, through another intervention, was developing the textbooks the series was designed to support. Added the note as a key reference.",
+        "Kept it: it estimates the effect of two PEEP components (textbooks, and radio lessons added to them) with a lapped-year design and a matched comparison group. Mapped to quasi-experimental.",
+        "Rated low rather than the emerging the search proposed: a conference paper summarizing one evaluation (Galda et al. 1990, not opened) with no sample sizes or standard errors, a cohort comparison in the same classes and a single matched group; when unsure, the lower level.",
+        "Wrote summaryLong, objectives and mechanisms from the USAID DEC record of the final evaluation (abstract), the SITEAL and Estado de la Región sources already listed, the Project BEST evaluation (Rendimientos Básicos) and the technical note. Past tense: the project ended.",
+        "Did not count the national trends the USAID literature attributes to PEEP (primary graduates from about 50% to 70% of 13-year-olds, a 55% fall in repetition): national before-and-after figures with no comparison.",
+        "Duplicate check: no documented Honduras entry covers PEEP; the listed Basic Education Project (1995) and Educatodos-related entries are later projects."
+      ],
+      "skipped": [
+        {
+          "field": "yearEnd",
+          "why": "Left unset as in the listed entry. The USAID DEC record and the Estado de la Región report give 1986 to 1995; the SITEAL article gives 1986 to 1997. The lead may set 1995."
+        },
+        {
+          "field": "summaryShort",
+          "why": "Kept; it could mention the radio series, but it is accurate as written."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "argentina-ley-21-139-1975",
+      "why": "No effect estimate (category no-effect-estimate): Mendonça (2018) notes that the National University of Mar del Plata tripled its enrollment between 1982 and 1992 while national university enrollment doubled; an enrollment series for one university with no counterfactual does not estimate an effect of the law that founded it by merging the provincial and Catholic universities."
+    },
+    {
+      "id": "chile-decreto-ley-1446-1976",
+      "why": "No effect estimate of this instrument (category no-effect-estimate): both studies evaluate the SENCE training tax credit as Ley 19.518 of 1997 governs it, years after this decree was replaced; Mardones and Sepúlveda (2017) use firm surveys of 2007 to 2013 and the 2025 DIPRES regression discontinuity uses the 25 UTM threshold of the post-1997 deduction schedule in 2018 and 2019. The catalog has no entry for Ley 19.518; the lead may want a listed entry for it, where these studies would belong."
+    },
+    {
+      "id": "chile-programa-de-evaluacion-del-rendimiento-escolar-1978",
+      "why": "No effect estimate (category no-effect-estimate): Schiefelbein (1992) compares fourth grade scores from PER (1982 to 1984) and SIMCE (1988) by socioeconomic group and finds no clear gain after results were disseminated; a national trend across two testing programs with no unexposed group does not estimate an effect of the program."
+    },
+    {
+      "id": "guatemala-programa-nacional-de-los-nucleos-familiares-1978",
+      "why": "No effect estimate (category no-effect-estimate): the ministry's research summary (del Valle and Mó Isém 2020) reports that a little under half of Telesecundaria and NUFED graduates, pooled, enroll in upper secondary, and Rodriguez Max (2021) reports teachers' estimates for five NUFED centers in Petén; both describe continuation with no comparison group or adjustment for who enrolls in NUFED."
+    },
+    {
+      "id": "peru-politica-nacional-de-educacion-bilingue-1972",
+      "why": "Could not open the study (category could-not-open): Pellicer and Rockwell (1996), described in the search log as a comparison of 64 fourth graders in four bilingual and four other Puno schools, is behind academia.edu's bot check and a paywalled 2003 book chapter, so its numbers could not be read. Hornberger (1987), read as an abstract, is an ethnographic comparison of one bilingual and one nonbilingual school and community, which reports observed classroom language use and participation rather than an effect estimate. Both concern the Puno experimental bilingual project (PEEB) begun in 1977 under the 1972 reform; a reviewer who can open the chapter should also decide whether a study of that project evaluates the national policy."
+    }
+  ]
+}

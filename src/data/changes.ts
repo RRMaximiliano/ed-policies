@@ -20,6 +20,32 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 42,
+    items: [
+      {
+        en: '183 policies from 1970 to 1989 were added in 32 countries, for 2,678 policies in all; the catalog now has 459 policies that started in those years, up from 277. Each country got a landmark list for the period from sources of the time (national reports to the UNESCO education conferences, the Major Project in Education, national legislation and World Bank and IDB project records). The new entries include Colombia\'s 1977 teacher statute and 1986 community childcare homes, Brazil\'s 1983 Calmon amendment on minimum education spending, Peru\'s 1972 national bilingual education policy, Chile\'s 1980 transfer of technical schools to business corporations and new public universities across the region.',
+        es: 'Se agregaron 183 políticas de 1970 a 1989 en 32 países, para un total de 2,678 políticas; el catálogo tiene ahora 459 políticas iniciadas en esos años, frente a 277. Cada país recibió una lista de referencia para el periodo, tomada de fuentes de la época (los informes nacionales a las conferencias de educación de la UNESCO, el Proyecto Principal de Educación, la legislación nacional y los registros de proyectos del Banco Mundial y el BID). Entre las nuevas entradas están el estatuto docente de Colombia de 1977 y sus hogares comunitarios de 1986, la enmienda Calmon de Brasil de 1983 sobre el gasto mínimo en educación, la política nacional de educación bilingüe del Perú de 1972, el traspaso de escuelas técnicas a corporaciones empresariales en Chile en 1980 y nuevas universidades públicas en toda la región.',
+      },
+      {
+        en: 'Brazil gained four nineteenth-century founding instruments: the 1810 Royal Military Academy, the 1837 Colégio Pedro II, the 1874 Polytechnic School statutes and the 1875 Ouro Preto School of Mines.',
+        es: 'Brasil sumó cuatro instrumentos fundacionales del siglo XIX: la Academia Real Militar de 1810, el Colégio Pedro II de 1837, los estatutos de la Escuela Politécnica de 1874 y la Escuela de Minas de Ouro Preto de 1875.',
+      },
+      {
+        en: 'A second model checked every new entry against its sources and removed or held back 18, among them single schools, duplicates of entries already in the catalog, a seat agreement with an international body and a state company. An existing World Bank project in Uruguay was removed because less than half of it went to education.',
+        es: 'Un segundo modelo revisó cada entrada nueva contra sus fuentes y eliminó o dejó en espera 18, entre ellas escuelas individuales, duplicados de entradas ya presentes, un acuerdo de sede con un organismo internacional y una empresa estatal. Se eliminó un proyecto existente del Banco Mundial en Uruguay porque menos de la mitad de sus recursos se destinó a educación.',
+      },
+      {
+        en: 'Five of the new policies now have evidence ratings. Colombia\'s community childcare homes are rated emerging, from six quasi-experimental studies of nutrition, schooling and child development. Chile\'s 1980 transfer of technical schools, Chile\'s 1987 territorial integration scholarships, Guatemala\'s 1980 bilingual education pilot and Honduras\'s 1986 primary education efficiency project are rated low. For 180 others no study estimating an effect was found.',
+        es: 'Cinco de las nuevas políticas tienen ahora calificación de evidencia. Los hogares comunitarios de Colombia tienen calificación emergente, a partir de seis estudios cuasiexperimentales sobre nutrición, escolaridad y desarrollo infantil. El traspaso de escuelas técnicas de Chile de 1980, las becas de integración territorial de Chile de 1987, el proyecto piloto de educación bilingüe de Guatemala de 1980 y el proyecto de eficiencia de la educación primaria de Honduras de 1986 tienen calificación baja. Para otras 180 no se encontró un estudio que estime un efecto.',
+      },
+      {
+        en: 'Corrections to existing entries: Guatemala\'s documented school feeding entry no longer says earlier school snacks lacked a legal basis (a 1971 decree required them); Panama\'s 1975 reform now ends with the 1979 decree that repealed it; Haiti\'s 1973 teacher training institute rests on its founding decree; Belize\'s 1980 national examination is described as the first attempt to replace the Common Entrance Examination.',
+        es: 'Correcciones a entradas existentes: la entrada documentada de alimentación escolar de Guatemala ya no dice que las refacciones escolares anteriores carecían de base legal (un decreto de 1971 las exigía); la reforma de Panamá de 1975 termina ahora con el decreto de 1979 que la derogó; el instituto de formación docente de Haití de 1973 se apoya en su decreto de creación; el examen nacional de Belice de 1980 se describe como el primer intento de reemplazar el examen de admisión común.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 39,
     items: [
       {

@@ -22,6 +22,22 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 30 of 1986, Cap. 114"},
+    yearStart: 1986,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gives force of law in Antigua and Barbuda to the regional agreement's rules on the Council of Legal Education's legal status and the Legal Education Certificate required to practise law.",
+    yearUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/cap-114.pdf",
+    yearExpect: ["Council of Legal Education Act", "3011986"],
+    statusUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/cap-114.pdf",
+    statusExpect: ["of the Agreement have the force of law in Antigua and Barbuda", "Council of Legal Education"],
+    note: "The official revised chapter identifies Act No. 30 of 1986 and a commencement date of 1 January 1987.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "Leeward Islands compulsory education legislation (1890)",

@@ -56,6 +56,12 @@ const PGN27 = 'https://www.mef.gov.py/sites/default/files/2026-09/Proyecto_PGN_2
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'realidad-de-la-ayuda.s3.amazonaws.com') return 'Evaluación final del Programa PRODEPA';
+  if (h === 'bibliotecanacional.gov.py') return 'Biblioteca Nacional del Paraguay';
+  if (h === 'www.snpp.edu.py') return 'Servicio Nacional de Promoción Profesional';
+  if (h === 'upe.edu.py') return 'Universidad Privada del Este (copy of law)';
+  if (h === 'digestolegislativo.gov.py') return 'Digesto Legislativo';
+  if (h === 'www.pj.gov.py') return 'Corte Suprema de Justicia';
   if (h === 'portalguarani.com' || h === 'www.portalguarani.com') return 'Portal Guaraní (historical texts)';
   if (h === 'scielo.iics.una.py') return 'Academo (SciELO)';
   if (h === 'www.serpajpy.org.py') return 'Servicio Paz y Justicia Paraguay (SERPAJ-PY)';
@@ -262,7 +268,7 @@ const G = [
   {
     name: "Educational Innovations Reform",
     nameLocal: "Innovaciones Educacionales",
-    instrument: { type: "program", reference: "Decreto del Poder Ejecutivo de 1973 que crea el Sistema de Formación Docente (número no identificado)" },
+    instrument: { type: "program", reference: "Reforma Innovaciones Educacionales, Ministerio de Educación y Culto (1973); Decreto del Poder Ejecutivo de 1974 que crea el Sistema de Formación Docente (número no identificado)" },
     yearStart: 1973,
     active: false,
     types: ["governance","teacher-reform"],
@@ -272,7 +278,7 @@ const G = [
     yearExpect: ["En el año 1973 se aplica una nueva Reforma Educacional","Innovaciones Educacionales","Sistema de Formación Docente"],
     statusUrl: "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf",
     statusExpect: ["La Reforma Educativa de 1993","un nuevo Sistema Educativo Nacional","innovaciones educacionales del año 1973"],
-    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994. The study says an executive decree created the teacher-training system in 1973; its number was not found.",
+    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994. 1973 is the year the reform was put into effect (the study's text and its chronology agree); the same study's chronology dates the executive decree that suspended the normal schools and created the teacher-training system to 1974, and its number was not found. Round 14 second read: instrument corrected from a 1973 to a 1974 decree.",
     yearEnd: 1994,
     urls: ["https://paraguay.justia.com/nacionales/leyes/ley-258-nov-18-1993/gdoc/"],
   },
@@ -774,6 +780,30 @@ const G = [
     statusExpect: ["Decreto No. 3422 del 6 de agosto de 1936", "las funciones del Consejo Nacional de Educación, estructura que finalmente desaparecería", "se suprimió definitivamente el Consejo Nacional de Educación"],
     note: "Decree 3.422 suppressed the council in 1936 and Decree 2.707 restored its functions in 1937. The study ties final suppression to measures in 1942 and separately to the creation of the ministry in 1943. It does not give one final date for both offices.",
   },
+
+  // Round 14: education landmarks and founding instruments.
+  { name: "Teaching Career Scale Law", nameLocal: "Ley Nº 416 de 1973", instrument: { type: "law", reference: "Ley Nº 416, de 2 de noviembre de 1973"}, yearStart: 1973, yearEnd: 2001, active: false, types: ["teacher-reform", "governance"], pops: ["teachers"], summary: "Set a new salary scale for teachers that tied pay increases to in-service training, rural or frontier service and community activities, until the 2001 Educator Statute repealed it.", urls: ["https://documents1.worldbank.org/curated/en/943421468057264535/pdf/multi-page.pdf"],
+    yearUrl: "https://documents1.worldbank.org/curated/en/671961468914135452/pdf/multi-page.pdf", yearExpect: ["Law 416", "1973", "Docente"],
+    statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/769/ley-n-1725-establece-el-estatuto-del-educador", statusExpect: ["Deróganse el Decreto Ley", "Ley N° 416", "dos mil uno"],
+    note: "Article 66 of the 2001 Educator Statute expressly repealed Law 416/1973." },
+  { name: "National Institute for Persons with Disabilities Founding Law", nameLocal: "Instituto Nacional de Protección a Personas Excepcionales", instrument: { type: "law", reference: "Ley Nº 780/1979"}, yearStart: 1979, acronym: "INPRO", yearEnd: 2012, active: false, types: ["governance", "inclusive-ed"], pops: ["all"], summary: "Created an institute under the education ministry to coordinate education, rehabilitation and employment services for people with disabilities.", urls: ["https://www.bacn.gov.py/leyes-paraguayas/3133/ley-n-780-crea-el-instituto-nacional-de-proteccion-a-personas"],
+    yearUrl: "https://www.pj.gov.py/ebook/libros_files/Digesto%20normativo%20de%20Derecho%20de%20Familia%20-%20Tomo%20II%20volumen%20I.pdf", yearExpect: ["LEY N° 780/79", "Instituto Nacional de Protección a Personas Excepcionales", "1979"],
+    statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/3132/crea-la-secretaria-nacional-por-los-derechos-humanos-de-las-personas-con-discapacidad-senadis", statusExpect: ["expresamente la Ley N° 780/79", "pasará a depender"],
+    note: "Law 4.720/2012 created SENADIS, transferred INPRO’s personnel and property, and expressly repealed Law 780/1979." },
+  { name: "Universities Law of 1980", nameLocal: "Ley Nº 828 de 1980", instrument: { type: "law", reference: "Ley Nº 828, de 18 de noviembre de 1980"}, yearStart: 1980, yearEnd: 1993, active: false, types: ["governance", "higher-ed-access"], pops: ["tertiary"], summary: "Set the national rules for establishing universities and defined their autonomy, purposes and oversight.", urls: ["https://upe.edu.py/docs/marco_legal/ley-828-de-universidades.pdf"],
+    yearUrl: "https://digestolegislativo.gov.py/detalles&id=4656", yearExpect: ["Ley Nº 828", "18 de noviembre de 1980"],
+    statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/717/de-universidades", statusExpect: ["Derógase la Ley Nº 828/80", "mil novecientos noventa y tres"],
+    note: "Article 22 of Law 136/1993 expressly repealed Law 828/1980." },
+  { name: "National Literacy Plan 1983-1994", nameLocal: "Plan Nacional de Alfabetización Por un Paraguay sin analfabetos", instrument: { type: "plan", reference: "Plan Nacional de Alfabetización 1983-1994, Ministerio de Educación y Culto"}, yearStart: 1983, yearEnd: 1994, active: false, types: ["adult-ed", "tvet"], pops: ["all"], summary: "Framed adult literacy as the initial stage of a broader adult education process, under a national plan for 1983 to 1994.", urls: [],
+    yearUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/800.pdf", yearExpect: ["1983-1994", "Por un Paraguay sin analfabetos"],
+    statusUrl: "https://realidad-de-la-ayuda.s3.amazonaws.com/uploads/document/file/296/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf", statusExpect: ["Plan Nacional de Alfabetización 1983/1994", "Por un Paraguay sin analfabetos"],
+    note: "The ministry’s adult-education chronology places the plan in 1983–1994, and the bilateral PRODEPA evaluation identifies those years as the plan’s term." },
+  { name: "Education Development Plan 1983-1994", nameLocal: "Plan de Desarrollo Educacional 1983-1994", instrument: { type: "plan", reference: "Plan de Desarrollo Educacional 1983-1994, Ministerio de Educación y Culto, edición de 1984"}, yearStart: 1984, yearEnd: 1994, active: false, types: ["governance", "access"], pops: ["all"], summary: "Stated the aims and general objectives of Paraguayan education for each level and proposed regionalizing its administration, a reform that was not carried out.", urls: ["https://portalguarani.com/590_dionisio_gonzalez_torres__/20072_la_reforma_del_sistema_educacional__por_dionisio_m_gonzalez_torres__ano_1990.html"],
+    yearUrl: "https://bibliotecanacional.gov.py/wp-content/uploads/2016/06/Libro-washington-ashwell.pdf", yearExpect: ["Plan de Desarrollo Educacional 1983-1994", "MEC, 1984"],
+    statusUrl: "https://portalguarani.com/590_dionisio_gonzalez_torres__/20072_la_reforma_del_sistema_educacional__por_dionisio_m_gonzalez_torres__ano_1990.html", statusExpect: ["Plan de Desarrollo Educacional", "1983-1994"],
+    note: "The national library bibliography lists the ministry’s plan as a 1984 preliminary edition; González Torres (1990) also calls it the plan of 1983, and no approval instrument was found, so the year is the earliest dated edition. The preceding decree of 1983 approved system objectives. The titled term ended in 1994." },
+  // Round 14 second read: Ley 1265/1987 (SNPP) removed as a duplicate. It amends Ley 253/1971, which
+  // created the same service with the same mandate; the 1971 entry already covers SNPP under its amended rules.
 ];
 
 await author({ country: 'paraguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });

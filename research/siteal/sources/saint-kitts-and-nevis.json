@@ -67,6 +67,15 @@
       "SCHOOL MEALS PROGRAMME": true
     }
   },
+  "https://education.gov.kn/secondary-education/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Caribbean Secondary Education Certificate (CSEC)": true,
+      "traditional benchmark for graduation from secondary school": true
+    }
+  },
   "https://education.gov.kn/wp-content/uploads/2022/11/2017-2021-GOSKN-Education-Sector-Plan-.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -268,6 +277,15 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-03",
     "checks": {}
+  },
+  "https://nia.gov.kn/wp-content/uploads/2026/10/2026-Statistical-Digest.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1979": true,
+      "Introduction to Caribbean Examination Council (CXC)": true
+    }
   },
   "https://old.ecseonline.com/issuer_profiles/documents/StKittsandNevis2008BudgetAddress.pdf": {
     "status": 503,
