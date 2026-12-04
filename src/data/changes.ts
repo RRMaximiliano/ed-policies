@@ -19,6 +19,32 @@ export interface ChangeGroup {
 
 export const CHANGES: ChangeGroup[] = [
   {
+    date: '2026-12-04',
+    pr: 36,
+    items: [
+      {
+        en: '193 policies from 1900 to 1969 were added in 29 countries, for 2,294 policies in all; the catalog now has 466 policies that started in those years, up from 273. Each country got a second landmark list for the period, drawn from sources written at the time (UNESCO and IBE yearbooks, period legislation, histories of its education). The new entries include Mexico\'s 1923 cultural missions, Brazil\'s 1931 Francisco Campos reforms, Uruguay\'s 1908 university law, Guatemala\'s 1945 national literacy law and Venezuela\'s 1946 school meals board.',
+        es: 'Se agregaron 193 políticas de 1900 a 1969 en 29 países, para un total de 2,294 políticas; el catálogo tiene ahora 466 políticas iniciadas en esos años, frente a 273. Cada país recibió una segunda lista de referencia para el periodo, tomada de fuentes de la época (anuarios de la UNESCO y la OIE, legislación del periodo, historias de su educación). Entre las nuevas entradas están las misiones culturales de México de 1923, las reformas Francisco Campos de Brasil de 1931, la ley universitaria de Uruguay de 1908, la ley nacional de alfabetización de Guatemala de 1945 y el patronato de comedores escolares de Venezuela de 1946.',
+      },
+      {
+        en: 'A second model checked every new entry against its sources. It removed 18 (single schools with no founding instrument of a national body, duplicates, curriculum laws and operating rules) and held back one whose end date could not be sourced.',
+        es: 'Un segundo modelo revisó cada entrada nueva contra sus fuentes. Eliminó 18 (escuelas individuales sin un instrumento que fundara un organismo nacional, duplicados, leyes de planes de estudio y normas de funcionamiento) y dejó en espera una cuya fecha de término no se pudo documentar.',
+      },
+      {
+        en: 'Chile\'s 1964 extraordinary primary education plan now has an evidence rating (emerging): an event study by Lucas and McEwan finds that adults born in 1959 in the most-treated department completed 1.1 more years of schooling than those in the least-treated one. Brazil\'s 1963 intensive workforce training program is rated low, from trainees\' earnings before and after the course with no comparison group. For 190 of the other new policies no study estimating an effect was found.',
+        es: 'El plan extraordinario de educación primaria de Chile de 1964 tiene ahora una calificación de evidencia (emergente): un estudio de eventos de Lucas y McEwan encuentra que los adultos nacidos en 1959 en el departamento más expuesto completaron 1.1 años más de escolaridad que los del menos expuesto. El programa intensivo de preparación de mano de obra de Brasil de 1963 tiene calificación baja, a partir de los ingresos de los capacitados antes y después del curso, sin grupo de comparación. Para 190 de las demás políticas nuevas no se encontró un estudio que estime un efecto.',
+      },
+      {
+        en: 'Corrections to existing entries: Brazil\'s 1951 CAPES campaign now ends in 1964, when it was merged into the new CAPES, not 1990; Costa Rica\'s 1914 Normal School ends in 1940, when it became part of the University of Costa Rica; Mexico\'s 1959 free textbook commission covers primary pupils only, as its decree says; Haiti\'s 1969 literacy decree cites the right issue of Le Moniteur.',
+        es: 'Correcciones a entradas existentes: la campaña CAPES de Brasil de 1951 termina ahora en 1964, cuando se integró en la nueva CAPES, y no en 1990; la Escuela Normal de Costa Rica de 1914 termina en 1940, cuando pasó a formar parte de la Universidad de Costa Rica; la comisión de libros de texto gratuitos de México de 1959 cubre solo a alumnos de primaria, como dice su decreto; el decreto de alfabetización de Haití de 1969 cita el número correcto de Le Moniteur.',
+      },
+      {
+        en: 'The colonial-era page now lists 123 catalog policies that started before their country\'s independence, up from 97.',
+        es: 'La página de la época colonial reúne ahora 123 políticas del catálogo iniciadas antes de la independencia de su país, frente a 97.',
+      },
+    ],
+  },
+  {
     date: '2026-12-03',
     pr: 34,
     items: [
