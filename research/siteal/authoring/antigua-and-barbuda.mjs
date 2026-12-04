@@ -22,22 +22,6 @@ function label(url) {
 }
 
 const gaps = [
-  // Round 16 recoveries from the historical audit.
-  {
-    name: "Leeward Islands teacher-training grants at Mico",
-    nameLocal: "Leeward Islands teacher-training grants at Mico",
-    instrument: {"type": "program", "reference": "Government agreement to subsidize Leeward Islands trainees at the Mico Training School in Antigua"},
-    yearStart: 1878,
-    active: false,
-    types: ["teacher-reform", "financing"],
-    pops: ["teachers"],
-    summary: "Paid quarterly grants for trainees from the Leeward Islands at the Mico Training School in Antigua.",
-    yearUrl: "https://antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
-    yearExpect: ["government support was established in 1878", "government agreed to pay a quarterly grant"],
-    statusUrl: "https://antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
-    statusExpect: ["the trustees of the Lady Mico Charity agreed to train", "pupils at their college in Jamaica"],
-    note: "Lowes cites Flax for the government agreement and colonial dispatches for the successor arrangement with Mico in Jamaica. The first documented Jamaican cohort is from 1900. The exact close of the Antigua grant arrangement is undated.",
-  },
   // Round 14 education instruments, 1970-1989.
   {
     name: "Council of Legal Education Act",
