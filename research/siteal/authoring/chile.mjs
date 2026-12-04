@@ -1161,12 +1161,12 @@ const G = [
     active: true,
     types: ["teacher-reform","governance"],
     pops: ["teachers"],
-    summary: "Reassigned teacher training to universities, dissolved the normal schools and set conditions for recognizing teaching qualifications.",
+    summary: "Places teacher training and teaching degrees in state and recognized private universities, creates a council to coordinate it, and disposes of the normal schools’ property, archives and students.",
     yearUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1974-03-15.0.0%23&nombrearchivo=DL-353_15-MAR-1974&radioExportar=Normas",
     yearExpect: ["Decreto Ley 353","11 de Marzo de 1974","SISTEMA DE FORMACION DOCENTE"],
-    statusUrl: "https://transparencia.mineduc.cl/normativa_a7c.html",
-    statusExpect: ["353","Fija normas sobre el sistema de formación docente y dispone medidas relativas a las Escuelas Normales del país","Ver texto vigente","19-10-76"],
-    note: "The ministry’s transparency register explicitly marks the amended decree current. Its completed normal-school closures are distinct from the decree’s continuing legal status.",
+    statusUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1976-10-19.0.0%23&nombrearchivo=DL-353&radioExportar=Normas",
+    statusExpect: ["Decreto Ley 353","Tipo Versión: Última Versión De : 19-OCT-1976","Universidades del Estado"],
+    note: "Ley Chile’s current consolidated text is the 19 October 1976 version (amended by Decree-Law 1564), and its record marks the decree not repealed; article 1 still places teacher training in the universities. The ministry’s transparency register, cited before, only records gazette publication (its SI column), so it is not status evidence. The completed normal-school measures are distinct from the decree’s continuing legal status.",
   },
 ];
 
