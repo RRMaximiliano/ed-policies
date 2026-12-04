@@ -117,3 +117,15 @@ test('a held entry an earlier run marked none goes back to not-reviewed', () => 
   assert.equal(policies[1], marked[1]);
   assert.deepEqual(releaseHeld(policies, new Set(['a'])).policies, policies);
 });
+
+test('replaying an older log keeps a newer search record', () => {
+  const newer = { checkedAt: '2026-12-03', results: [{ id: 'a', verdict: 'NONE_FOUND', searched: ['q1', 'q2'] }] };
+  const first = markSearched(catalog, newer, 'research/evaluations/new.json').policies;
+  const { policies, report } = markSearched(first, file, 'research/evaluations/old.json');
+  assert.equal(report.marked, 0);
+  assert.deepEqual(policies[0].evidenceSearch, { searchedAt: '2026-12-03', searches: 2, log: 'research/evaluations/new.json' });
+  assert.match(report.skipped.join('\n'), /a: newer search on record/);
+  // A log of the same or a later date still replaces the record.
+  const later = { checkedAt: '2026-12-05', results: [{ id: 'a', verdict: 'NONE_FOUND', searched: ['q1'] }] };
+  assert.equal(markSearched(policies, later, 'research/evaluations/later.json').policies[0].evidenceSearch.log, 'research/evaluations/later.json');
+});
