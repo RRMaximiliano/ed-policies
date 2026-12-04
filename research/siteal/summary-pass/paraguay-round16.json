@@ -1,0 +1,41 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "paraguay-decreto-n-11-089-1942",
+      "verdict": "OK",
+      "current": "Regulated secondary and commercial schooling, including school administration, teachers’ duties, and student discipline.",
+      "evidenceUrl": "https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/45760/pdf/",
+      "evidenceQuote": "Decreto 11089, el Reglamento de Enseñanza Secundaria, surgido bajo el gobierno de Higinio Morínigo, en 1942 ... El decreto que lo derogó, en 2003, pasó desapercibido",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 2003,
+          "correct": null,
+          "evidenceUrl": "https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/45760/pdf/",
+          "note": "The history says a decree repealed it in 2003 but does not name that decree, and a search did not find it. Under the successor rule a yearEnd needs a named, sourced repeal, so it is left out; ended status stands on the sourced repeal."
+        }
+      ],
+      "note": "Held for a repeal. A regulation of the whole secondary and commercial level, so in scope under the round 8 rule. Summary matches the history (administration, teacher duties, discipline, strike ban). Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "paraguay-escuela-nacional-de-educacion-fisica-1947",
+      "verdict": "UNDERSTATES",
+      "current": "Established the National School of Physical Education as a higher education institution that trains physical education teachers and sports technicians.",
+      "proposedSummary": "Creates the National School of Physical Education as a higher education institution for physical education teachers and sports technicians, within a reorganization of the ministry’s physical education offices.",
+      "evidenceUrl": "https://enef.edu.py/v2/index.php/la-institucion/",
+      "evidenceQuote": "Decreto Ley Nº 22.458 del 9 de octubre de 1947, por la cual se reorganizan las dependencias del Ministerio de Educación y Culto encargadas de la Educación Física, deportes y scoultismo y se crea la Escuela Nacional de Educación Física (ENEF) como establecimiento de Enseñanza Superior",
+      "note": "Held for the creating instrument. The 1943 founding was an act of the armed forces; the 1947 decree-law is the public instrument that created the school, and the congressional report (silpy 101804) calls the school 'creada por Decreto Ley Nº 22.458/47'. National institute founded by a public instrument, so in scope. Active kept: the school operates under the Education Ministry today and no repeal was found; the note now says what the status rests on. Present tense for an active row. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "paraguay-sociedad-patriotica-literaria-1812",
+      "verdict": "OK",
+      "current": "Entrusted the Literary Patriotic Society with directing public instruction under Paraguay’s first governing junta.",
+      "evidenceUrl": "https://cultura.gov.py/2011/05/el-bando-del-6-de-enero-de-1812/",
+      "evidenceQuote": "se fundó la Sociedad Patriótica Literaria, corporación a la que se encomendó la dirección de la instrucción pública ... La Sociedad Patriótica Literaria tuvo vida efímera",
+      "note": "Held for an end. Ended status rests on the Secretariat of Culture's statement that the society was short-lived; no dissolution date, so yearEnd stays out. The summary covers only the society, whose end is sourced, not the bando's wider study plan and compulsory schooling clause, whose end is not. Not a duplicate of paraguay-bando-de-1828-1828. Layer checked against CLAUDE.md: unchanged (institution)."
+    }
+  ]
+}
