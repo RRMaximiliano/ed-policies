@@ -4,6 +4,8 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "uwispace.sta.uwi.edu") return "University of the West Indies, Edward L. Cox’s historical study";
+  if (host === "climateresilience.gov.gd") return "Grenada Ministry of Climate Resilience";
   if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
   if (host === "conven.org") return "Grenada Ministry of Education, official CPEA results (reproduced by Conven)";
   if (host === "api.parliament.uk") return "UK Parliament, Historic Hansard";
@@ -27,6 +29,22 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 12 historical instruments.
+  {
+    name: "Government reorganization of Grenada Boys’ Secondary School",
+    nameLocal: "Grenada Boys’ Secondary School",
+    instrument: {"type":"program","reference":"Government takeover and reorganization of St. George’s Grammar School"},
+    yearStart: 1911,
+    active: true,
+    types: ["governance","access"],
+    pops: ["secondary"],
+    summary: "Provides secondary schooling through the public institution created when Grenada reorganized St. George’s Grammar School.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/27ca2586-ef2f-475e-9d25-db0489ba5deb/content",
+    yearExpect: ["Reorganization and government takeover of the Grammar School in 1911"],
+    statusUrl: "https://climateresilience.gov.gd/wp-content/uploads/2026/01/ESMP-Grenada-Boys-Secondary-School-Grenada-September-2025.pdf",
+    statusExpect: ["one of the country’s most prestigious public secondary schools","February 2025"],
+    note: "The historical study distinguishes the 1911 government takeover from the private founding in 1885. No takeover instrument surfaced. The 2025 government project document confirms the public institution continues.",
+  },
   {
     name: "Elementary Education Ordinance (1888)",
     nameLocal: "Elementary Instruction Ordinance",

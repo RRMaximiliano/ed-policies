@@ -21,6 +21,23 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 12 historical instruments.
+  {
+    name: "Dominica Teachers’ Training College",
+    nameLocal: "Dominica Teachers’ Training College",
+    instrument: {"type":"program","reference":"Establishment of the Teacher Training Institute"},
+    yearStart: 1963,
+    yearEnd: 2002,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers","tertiary"],
+    summary: "Opened a national institute to train teachers for Dominican schools.",
+    yearUrl: "https://digitallibrary.un.org/record/725776/files/A_7623_Rev-1%5EVol-IV%5E-EN.pdf",
+    yearExpect: ["Teacher Training Institute was opened in 1963"],
+    statusUrl: "https://dsc.edu.dm/about/#:~:text=Teacher%20Training%20College",
+    statusExpect: ["2002","Teacher Training College","Dominica State College"],
+    note: "Paragraph 105 of the 1969 UN report dates the institute to 1963. No founding instrument surfaced. The successor college records the 2002 merger.",
+  },
   {
     name: "Education Ordinance (1949)",
     nameLocal: "Education Ordinance",

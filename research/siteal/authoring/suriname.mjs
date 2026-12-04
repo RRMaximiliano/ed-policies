@@ -10,6 +10,8 @@ const sourceLabels = {
   "gem-report-education-profiles.unesco.org": "UNESCO Global Education Monitoring Report",
   "www.uvs.edu": "Anton de Kom Universiteit van Suriname",
   "suriname.nu": "Geneeskundige School retrospective (Suriname Anda archive)",
+  "vlaanderen.be": "NARIC-Vlaanderen",
+  "imeao.com": "IMEAO schools",
   "dna.sr": "De Nationale Assemblee van Suriname",
   "gov.sr": "Government of Suriname",
   "iadb.org": "Inter-American Development Bank",
@@ -20,6 +22,7 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://suriname.nu/301ges/eeuw12.html") return "Suriname.nu historical overview";
   const hostname = new URL(url).hostname;
   return Object.entries(sourceLabels).find(([domain]) =>
     hostname === domain || hostname.endsWith(`.${domain}`))?.[1] ?? hostname;
@@ -30,6 +33,69 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 12 historical instruments.
+  {
+    name: "Suriname Law School",
+    nameLocal: "Surinaamse Rechtsschool",
+    instrument: {"type":"program","reference":"Establishment of the Surinaamse Rechtsschool"},
+    yearStart: 1948,
+    yearEnd: 1968,
+    active: false,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Opened a law school to provide a local route to legal training before its incorporation into the University of Suriname.",
+    yearUrl: "https://www.dbnl.org/tekst/kemp009gesc04_01/kemp009gesc04_01_0002.php#:~:text=In%201948%20opende%20de%20Surinaamse%20Rechtsschool",
+    yearExpect: ["In 1948 opende de Surinaamse Rechtsschool haar deuren"],
+    statusUrl: "https://www.uvs.edu/wp-content/uploads/2025/12/STUDIEGIDS-ECONOMIE-2025-2026-met-aangepast-algemeen-deel-20sept25.pdf",
+    statusExpect: ["opgericht op 1 november 1968 als voortzetting","Surinaamse Rechtsschool"],
+    note: "The historical study dates the opening. No founding instrument surfaced. The university identifies the law school as a predecessor of its initial faculty.",
+  },
+  {
+    name: "Teacher Training Institute (Didactisch Instituut)",
+    nameLocal: "Didactisch Instituut",
+    instrument: {"type":"program","reference":"Creation of the Didactisch Instituut, renamed Instituut voor de Opleiding van Leraren in 1969"},
+    yearStart: 1966,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers","tertiary"],
+    summary: "Prepares teachers for secondary schools through the institute now known as the Instituut voor de Opleiding van Leraren.",
+    yearUrl: "https://suriname.nu/301ges/eeuw12.html",
+    yearExpect: ["opgericht in 1966 als Didactisch Instituut"],
+    statusUrl: "https://gov.sr/vwa-onderminister-jadnanansing-benadrukt-belang-van-mentale-gezondheid-in-het-onderwijs/",
+    statusExpect: ["Instituut voor de Opleiding van Leraren","2026-2027"],
+    note: "The historical overview gives the 1966 founding and original title. The 2006 OSO article identifies the 1969 renaming. No founding instrument surfaced.",
+  },
+  {
+    name: "General Secondary School",
+    nameLocal: "Algemene Middelbare School",
+    instrument: {"type":"program","reference":"Establishment of the Algemene Middelbare School under the postwar education plan"},
+    yearStart: 1950,
+    active: true,
+    types: ["access","higher-ed-access"],
+    pops: ["secondary"],
+    summary: "Provides university-preparatory upper secondary schooling, originally through a three-year course after lower secondary school.",
+    yearUrl: "https://www.dbnl.org/tekst/_nee003196701_01/_nee003196701_01_0027.php",
+    yearExpect: ["in 1950 gerealiseerd als de algemene middelbare school"],
+    statusUrl: "https://www.vlaanderen.be/ahovoks/dienstverlening/naric-vlaanderen/informatie-van-naric-vlaanderen-voor-professionals/buitenlandse-onderwijssystemen-en-studiebewijzen-ter-vergelijking-met-vlaamse-studiebewijzen/onderwijssysteem-en-studiebewijzen-uit-suriname-ter-vergelijking-met-vlaamse-studiebewijzen",
+    statusExpect: ["Middelbare School (AMS)","6/10/2025"],
+    note: "The contemporary account describes the government plan and dates the school’s opening. No founding instrument surfaced. NARIC-Vlaanderen lists the qualification in its current system profile.",
+  },
+  {
+    name: "Secondary Commercial School",
+    nameLocal: "Middelbare Handelsschool",
+    instrument: {"type":"program","reference":"Merger of the commercial streams of the Algemene Middelbare School"},
+    yearStart: 1962,
+    yearEnd: 1982,
+    active: false,
+    types: ["tvet"],
+    pops: ["secondary"],
+    summary: "Created a separate secondary school for commercial studies from two divisions of the Algemene Middelbare School.",
+    yearUrl: "https://www.dbnl.org/tekst/_nee003196701_01/_nee003196701_01_0027.php",
+    yearExpect: ["in 1962 samengevoegd en tot een zelfstandige school verheven","middelbare handelsschool"],
+    statusUrl: "https://www.imeao.com/",
+    statusExpect: ["1982","De Handelsschool maakt plaats voor het IMEAO-systeem"],
+    note: "The contemporary account dates the formation of the independent school to 1962. No establishing decision surfaced. The IMEAO schools date replacement to 1982.",
+  },
   {
     name: "Provisional Primary Education Act of 1876",
     nameLocal: "Wet van 8 december 1876 (G.B. 1877 No. 10)",
