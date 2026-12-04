@@ -22,6 +22,14 @@ const FNDE_RES_8_2026 = 'https://www.gov.br/fnde/pt-br/acesso-a-informacao/legis
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.scielo.br' && url.includes('/j/ea/')) return 'Estudos Avançados (SciELO)';
+  if (h === 'www.scielo.br' && url.includes('/j/ep/')) return 'Educação e Pesquisa (SciELO)';
+  if (h === 'educa.fcc.org.br' && url.includes('S2176-6681')) return 'Revista Brasileira de Estudos Pedagógicos (SciELO)';
+  if (h === 'repositorio.unb.br') return 'Universidade de Brasília';
+  if (h === 'www2.uesb.br') return 'Educação nas Mensagens Presidenciais (Universidade Estadual do Sudoeste da Bahia)';
+  if (h === 'cev.org.br') return 'Centro Esportivo Virtual (MEC edition)';
+  if (h === 'rubi.casaruibarbosa.gov.br') return 'Fundação Casa de Rui Barbosa (MEC collection)';
+  if (h === 'riep.inep.gov.br') return 'Instituto Nacional de Estudos e Pesquisas Educacionais (INEP)';
   if (h === 'www.scielo.br' && url.includes('/j/edur/')) return 'Educação em Revista (SciELO)';
   if (h === 'www.cgi.br') return 'Comitê Gestor da Internet no Brasil';
   if (h === 'mapa.an.gov.br' || h === 'mapa.arquivonacional.gov.br') return 'Arquivo Nacional';
@@ -858,6 +866,89 @@ const G = [
     yearUrl: "https://www.scielo.br/j/edur/a/RgBgYWDyVztp7JGZBBXzLnn/?format=html&ilang=pt_BR&lang=pt", yearExpect: ["PRONINFE foi criado em 1989 pela Portaria nº 549"],
     statusUrl: "https://www.cgi.br/media/docs/publicacoes/2/TIC_EDU_2016_LivroEletronico.pdf", statusExpect: ["Substituído pelo ProInfo em 1997"],
     note: "MEC Portaria 549/1989 instituted PRONINFE. The CGI.br historical timeline dates its replacement by ProInfo to 1997 and describes limited implementation." },
+
+  // Round 16 recoveries.
+  {
+    name: "Reorganization of the National Council of Education",
+    nameLocal: "Lei nº 174",
+    instrument: {"type": "law", "reference": "Lei nº 174, de 6 de janeiro de 1936"},
+    yearStart: 1936,
+    yearEnd: 1962,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Reconstituted the National Council of Education and assigned it responsibility for drafting a national education plan.",
+    yearUrl: "https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-174-6-janeiro-1936-556088-publicacaooriginal-75752-pl.html",
+    yearExpect: ["LEI Nº 174, DE 6 DE JANEIRO DE 1936", "Plano nacional de educação"],
+    statusUrl: "https://www.scielo.br/j/ea/a/K7qGYkTrDXZB5VHJfprtdKF/?format=pdf&ilang=pt_BR&lang=pt",
+    statusExpect: ["a partir de 1962, substituiu o Conselho Nacional de Educação"],
+    note: "The 1961 education framework created the Federal Council of Education. Durham’s account dates effective replacement of the earlier council to 1962.",
+  },
+  {
+    name: "National Education Plan of 1962",
+    nameLocal: "Plano Nacional de Educação de 1962",
+    instrument: {"type": "plan", "reference": "Plano Nacional de Educação, Conselho Federal de Educação, 1962"},
+    yearStart: 1962,
+    active: false,
+    types: ["governance", "financing"],
+    pops: ["all"],
+    summary: "Set national targets for school coverage and teacher qualifications and rules for allocating federal education funds.",
+    yearUrl: "https://legis.senado.leg.br/norma/552048/publicacao/15716520",
+    yearExpect: ["O primeiro Plano Nacional de Educação surgiu em 1962", "conjunto de metas quantitativas e qualitativas"],
+    statusUrl: "https://educa.fcc.org.br/scielo.php?lng=en&pid=S2176-66812021000300723&script=sci_arttext",
+    statusExpect: ["Sua efemeridade se deve mais à sua interrupção, em 1964"],
+    note: "Amâncio and Castioni document interruption under the military government in 1964. The 2001 plan’s legislative history documents revisions in 1965 and 1966, so a definitive end year is unresolved.",
+  },
+  {
+    name: "First Education and Culture Sector Plan 1972-1974",
+    nameLocal: "I Plano Setorial de Educação e Cultura 1972-1974",
+    instrument: {"type": "plan", "reference": "I Plano Setorial de Educação e Cultura, MEC"},
+    yearStart: 1972,
+    yearEnd: 1974,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Set education ministry priorities for 1972 to 1974, including wider access to schooling under the first national development plan.",
+    yearUrl: "https://repositorio.unb.br/bitstream/10482/19344/1/2015_Jos%C3%A9RicardoAlbern%C3%A1sLima.pdf",
+    yearExpect: ["Em 1972 houve o Plano Setorial de Educação e Cultura", "PARECER CEB"],
+    statusUrl: "https://www2.uesb.br/projeto/rehme/wp-content/uploads/2024/03/Educacao-nas-mensagens-presidenciais-vol.-II.pdf",
+    statusExpect: ["Plano Setorial de Educação e Cultura que define a politica educacional para o triénio 1972/74"],
+    note: "The MEC education study Ensino de 2º grau: natureza e processo de inovação dates approval to 1972, and the UnB study reproduces the CNE’s account. The 1971 publication preceded approval. The 1972 to 1974 term is in the presidential message.",
+  },
+  {
+    name: "Third Education, Culture and Sport Sector Plan 1980-1985",
+    nameLocal: "III Plano Setorial de Educação, Cultura e Desporto 1980-1985",
+    instrument: {"type": "plan", "reference": "III Plano Setorial de Educação, Cultura e Desporto, MEC"},
+    yearStart: 1980,
+    yearEnd: 1985,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Set education, culture and sport priorities for 1980 to 1985, with basic education measures focused on low-income urban and rural populations.",
+    yearUrl: "https://cev.org.br/biblioteca/iii-plano-setorial-educacao-cultura-desportoo-1980-1985/",
+    yearExpect: ["III Plano Setorial de Educação, Cultura e Desporto", "Editora MEC. Brasil 1980"],
+    statusUrl: "https://www2.uesb.br/projeto/rehme/wp-content/uploads/2024/03/Educacao-nas-mensagens-presidenciais-vol.-II.pdf",
+    statusExpect: ["do III Plano Setorial", "para o período 1980-1985"],
+    note: "The archived MEC edition is dated 1980. The presidential messages distinguish formulation in 1979 from implementation through the third plan in 1980 to 1985.",
+    urls: ["https://rubi.casaruibarbosa.gov.br/handle/20.500.11997/6312?locale-attribute=en"],
+  },
+  {
+    name: "University Reform Evaluation Program",
+    nameLocal: "Programa de Avaliação da Reforma Universitária",
+    instrument: {"type": "program", "reference": "Programa de Avaliação da Reforma Universitária, MEC, 1983"},
+    yearStart: 1983,
+    yearEnd: 1984,
+    active: false,
+    types: ["assessment", "governance"],
+    pops: ["tertiary"],
+    summary: "Surveyed students, faculty and administrators to assess how universities had implemented the higher education reform.",
+    yearUrl: "https://riep.inep.gov.br/server/api/core/bitstreams/5f5e8bbc-669e-4ee1-8fa7-8af5e7c4c935/content",
+    yearExpect: ["junho de 1983", "Programa de Avaliação da Reforma Universitária"],
+    statusUrl: "https://riep.inep.gov.br/server/api/core/bitstreams/5f5e8bbc-669e-4ee1-8fa7-8af5e7c4c935/content",
+    statusExpect: ["Em 1984, o Paru foi desativado"],
+    note: "INEP dates the launch to June 1983 and the deactivation to 1984. A separate research history also describes deactivation a year after launch.",
+    urls: ["https://www.scielo.br/j/ep/a/yPdqfZ5rJ7G6TCVnmLsnrMC/?format=html&lang=pt&ilang=en"],
+  },
 ];
 
 await author({ country: 'brazil', label, dup: DUP, drop: DROP, kept: K, gaps: G });
