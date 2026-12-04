@@ -37,6 +37,8 @@ const CONST = TC(871, 147492);
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "repositoriotec.tec.ac.cr") return "Instituto Tecnológico de Costa Rica repository";
+  if (h === "vlex.co.cr") return "Sala Constitucional de Costa Rica (vLex copy)";
   if (h === "www.ucr.ac.cr") return "Universidad de Costa Rica";
   if (h === "revistas.um.es") return "Naveg@mérica";
   if (h === "www.ouvroir.fr") return "Revue La Pensée d’Ailleurs";
@@ -185,6 +187,104 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Technical Education Research and Teacher Development Center",
+    nameLocal: "Decreto Ejecutivo 6002-E",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 6002-E de 06/05/1976"},
+    yearStart: 1976,
+    yearEnd: 1988,
+    active: false,
+    types: ["teacher-reform", "tvet"],
+    pops: ["teachers"],
+    summary: "Organized the national center that trained and supported practicing technical education teachers and produced teaching materials.",
+    yearUrl: "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2000-2009/2005-2009/2007/AED6F.HTML",
+    yearExpect: ["6002-E del 06 de mayo de 1976", "Perfeccionamiento para la Educación Técnica"],
+    statusUrl: "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/D/2000-2009/2005-2009/2007/AED6F.HTML",
+    statusExpect: ["18014-MEP del 15 de enero de 1988 derogó el decreto", "6002-E"],
+    note: "The Procuraduría distinguishes Law 5875, which established CIPET as a budget program, from Decree 6002-E, which defined its organization. The 1988 decree expressly repealed the 1976 decree and its amendments.",
+  },
+  {
+    name: "National Indigenous Education Advisory Office",
+    nameLocal: "Decreto Ejecutivo 16619-MEP",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 16619-MEP de 09/10/1985"},
+    yearStart: 1985,
+    active: false,
+    types: ["indigenous-ed", "governance"],
+    pops: ["indigenous"],
+    summary: "Established a national advisory office within the education ministry to develop schooling in Indigenous communities.",
+    yearUrl: "https://www.mep.go.cr/sites/default/files/2024-05/EstadisticaEducaIndigena.pdf",
+    yearExpect: ["se crea la Asesoría Nacional de Educación Indígena", "16619-MEP de Octubre 9 de 1985"],
+    statusUrl: "https://www.mep.go.cr/sites/default/files/2024-05/EstadisticaEducaIndigena.pdf",
+    statusExpect: ["a inicios del año 1992, de cerrar la Asesoría Nacional de Educación Indígena", "fueron trasladados al Departamento de Educación de Adultos"],
+    note: "MEP identifies the 1985 decree as establishing the office alongside the curriculum model. MEP records the administrative closure in 1992 and transfer of responsibilities to Adult Education. No separately numbered closure decision was located.",
+  },
+  {
+    name: "National Teaching and Learning Center",
+    nameLocal: "Creación del Centro Nacional de Didáctica",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 18752-MEP de 21/12/1988"},
+    yearStart: 1988,
+    yearEnd: 2007,
+    active: false,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers"],
+    summary: "Created an education ministry center to develop teaching materials, support classroom practice and provide continuing professional training.",
+    yearUrl: "https://www.mep.go.cr/sites/default/files/media/capacitacion_mep.pdf",
+    yearExpect: ["18752-MEP, dado el 21 de diciembre de 1988", "Centro Nacional de Didáctica"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2007/10/31/COMP_31_10_2007.html",
+    statusExpect: ["18752-MEP del 21 de diciembre de 1988", "Uladislao Gámez Solano"],
+    note: "The decree was signed in 1988 and published in January 1989. Article 21 of Decree 34069-MEP repealed it when the professional development institute took over in 2007.",
+  },
+  {
+    name: "Restored National Secondary Graduation Exams",
+    nameLocal: "Pruebas Nacionales de Bachillerato",
+    instrument: {"type": "program", "reference": "Consejo Superior de Educación, sesión 11-88 del 09/02/1988"},
+    yearStart: 1988,
+    yearEnd: 2019,
+    active: false,
+    types: ["assessment"],
+    pops: ["secondary"],
+    summary: "Restored national subject examinations for students completing upper secondary school.",
+    yearUrl: "https://vlex.co.cr/vid/679929441",
+    yearExpect: ["9 de febrero de 1988", "Reglamento de los exámenes de Bachillerato de Educación Media"],
+    statusUrl: "https://www.mep.go.cr/noticias/ministerio-educacion-publica-deja-atras-pruebas-bachillerato?page=0",
+    statusExpect: ["En 2019 los estudiantes de undécimo año harán Bachillerato tradicional", "FARO"],
+    note: "The official account of the transition to FARO confirms a final traditional sitting for academic secondary students in 2019. The row is for the exam program restored by the 1988 agreement, distinct from older versions and from diagnostic tests.",
+  },
+  {
+    name: "National School Infrastructure Center",
+    nameLocal: "Crea el Centro Nacional de Infraestructura Física Educativa",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 18933-MEP de 27/03/1989"},
+    yearStart: 1989,
+    yearEnd: 2007,
+    active: false,
+    types: ["infrastructure", "governance"],
+    pops: ["all"],
+    summary: "Created an education ministry center to plan school facilities, develop design standards and oversee educational equipment and maintenance.",
+    yearUrl: "https://portal.amelica.org/ameli/journal/428/4281959017/html/",
+    yearExpect: ["18933-MEP del 27 de marzo de 1989", "Centro Nacional de Infraestructura Física Educativa"],
+    statusUrl: "https://www.imprentanacional.go.cr/pub/2007/11/05/COMP_05_11_2007.html",
+    statusExpect: ["18933-MEP, Crea el Centro Nacional de Infraestructura Educativa", "Dirección de Infraestructura y Equipamiento Educativo"],
+    note: "The 1989 founding decree was briefly displaced by the creation of IDIECO in 2002, then restored by Decree 30753-MEP that year. Decree 34075-MEP expressly repealed it in 2007 and established the infrastructure directorate.",
+  },
+  {
+    name: "Founding Rules for Costa Rica’s Science High Schools",
+    nameLocal: "Reglamento General de los Colegios Científicos de Costa Rica",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 19059-MEP de 08/05/1989"},
+    yearStart: 1989,
+    yearEnd: 1992,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary"],
+    summary: "Established the science stream in upper secondary education and authorized agreements with public universities to set up science high schools.",
+    yearUrl: "https://repositoriotec.tec.ac.cr/server/api/core/bitstreams/59549270-da81-4f2c-bae9-f66793188944/content",
+    yearExpect: ["19059-MEP del 8 de mayo de 1989", "Reglamento General de los Colegios Científicos de Costa Rica"],
+    statusUrl: "https://mep.go.cr/sites/default/files/2024-05/EstadisticasOfertaEducativaSecundariaAcademica2015-2019.pdf",
+    statusExpect: ["Este decreto fue derogado por el artículo 20 del Decreto Ejecutivo", "del 17 de noviembre de 1992"],
+    note: "The education ministry identifies Article 20 of Decree 21731-MICIT-MEP as the express repeal. The replacement set the rules under Law 7169.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "Municipal oversight of primary instruction",

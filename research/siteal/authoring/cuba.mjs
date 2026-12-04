@@ -32,6 +32,8 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "latizzadecuba.org") return "Juan Valdés Paz, La evolución del poder en la Revolución cubana";
+  if (h === "www.redalyc.org") return "Revista Varela (Redalyc copy)";
   if (h === "www.rmhe.somehide.org") return "Revista Mexicana de Historia de la Educación";
   if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
   if (h === "static.cambridge.org") return "American Political Science Review, historical appendix";
@@ -41,6 +43,8 @@ function label(url) {
 if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
 if (h === 'www.medigraphic.com') return 'MEDISAN';
 if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
+if (h === 'portal.amelica.org' && url.includes('/332/3323533010/')) return 'Política Internacional (AmeliCA copy)';
+if (h === 'portal.amelica.org' && url.includes('/784/7843892001/')) return 'A3manos (AmeliCA copy)';
 if (h === 'portal.amelica.org') return 'Revista Espiga (AmeliCA copy)';
 if (h === 'www.latinamericanstudies.org') return 'Movimiento Estudiantil en la Universidad de Oriente (history and archival documents)';
 if (h === 'ufdcimages.uflib.ufl.edu' && url.endsWith('/bc1921193602.pdf')) return 'Bibliografía cubana 1921-1936 (University of Florida copy)';
@@ -141,6 +145,56 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Foreign Service Institute",
+    nameLocal: "Instituto de Servicio Exterior",
+    instrument: {"type": "decree", "reference": "Instituto de Servicio Exterior"},
+    yearStart: 1971,
+    yearEnd: 1976,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established the Foreign Service Institute to train Cuban diplomatic personnel.",
+    yearUrl: "https://portal.amelica.org/ameli/journal/332/3323533010/",
+    yearExpect: ["1971", "Instituto de Servicio Exterior"],
+    statusUrl: "https://portal.amelica.org/ameli/journal/332/3323533010/",
+    statusExpect: ["dispuso el cese del ISE y la creación del Instituto Superior del Servicio Exterior", "1976"],
+    note: "The historical study dates the institute to 1971 and identifies Law 1307 of 1976 as the measure that ended it and created the replacement institute. The original 1971 measure was not located online.",
+  },
+  {
+    name: "Childhood Institute Founding Law",
+    nameLocal: "Ley 1233 de 1971",
+    instrument: {"type": "law", "reference": "Ley 1233 de 31/05/1971"},
+    yearStart: 1971,
+    yearEnd: 1980,
+    active: false,
+    types: ["early-childhood", "governance"],
+    pops: ["early-childhood"],
+    summary: "Created a national institute to coordinate preschool education and care, set standards and oversee training for early childhood educators.",
+    yearUrl: "https://www.redalyc.org/pdf/7322/732280099010.pdf",
+    yearExpect: ["31 de mayo de 1971", "Ley 1233", "Instituto de la Infancia"],
+    statusUrl: "https://latizzadecuba.org/la-evolucion-del-poder-en-la-revolucion-cubana-1975-1991-ii/",
+    statusExpect: ["Se disolvieron los Comités Estatales de Ciencia y Técnica, y de la Construcción, el Instituto de la Infancia", "Decreto-Ley núm. 31, del 10 de enero de 1980"],
+    note: "A historical study in Revista Varela identifies the founding law and the institute’s national preschool role. Juan Valdés Paz identifies Decree-Law 31 of 1980 as the instrument that dissolved the institute and transferred its functions. The original law and dissolution decree were not located online.",
+  },
+  {
+    name: "Higher Institute of Industrial Design",
+    nameLocal: "Instituto Superior de Diseño Industrial",
+    instrument: {"type": "decree", "reference": "Acuerdo del Comité Ejecutivo del Consejo de Ministros de mayo de 1984"},
+    yearStart: 1984,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Established a higher education institute for professional training in industrial and information design under the National Office of Industrial Design.",
+    yearUrl: "https://www.cibercuba.com/s/gacetaoficial/resolucion-3-de-2006-de-oficina-nacional-de-estadistica-e-informacion",
+    yearExpect: ["29 de mayo de 1984", "fue creado como Centro de Educación Superior", "Instituto Superior de Diseño Industrial"],
+    statusUrl: "https://portal.amelica.org/ameli/journal/784/7843892001/html/",
+    statusExpect: ["El Instituto Superior de Diseño (ISDi), como Facultad de la Universidad de la Habana"],
+    note: "The gazette identifies the founding agreement. The higher education ministry authors describe the institute’s integration into the University of Havana in the 2016 stage of the reform. University and IAU histories give 2017, and no operative order resolving the effective date was located.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "Secular reorganization of the University of Havana",
