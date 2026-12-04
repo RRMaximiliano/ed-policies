@@ -3,6 +3,10 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
+  if (url === "https://www.dbnl.org/tekst/kol_002naar01_01/kol_002naar01_01_0007.php") return "Henri van Kol, Naar de Antillen en Venezuela, Dominica chapter";
+  if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/6c93a089-8157-4be1-a1fc-c2c267fd409d/content") return "Howard A. Fergus, Foundations of Elementary Education in Antigua-Barbuda 1838-1914";
   const host = new URL(url).hostname;
   if (host === "www.antiguahistory.net") return "Susan Lowes, A Testimony of Triumph";
   if (host === "cpoise.gov.ag") return "Central Project Office, Government of Antigua and Barbuda";
@@ -20,18 +24,37 @@ function label(url) {
 }
 
 const gaps = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "Antigua:"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
   {
     name: "Leeward Islands compulsory education legislation (1890)",
-    nameLocal: "Education Act",
-    instrument: { type: "law" },
+    nameLocal: "Leeward Islands Education Act",
+    instrument: {"type": "law", "reference": "Leeward Islands Act No. 14 of 1890"},
     yearStart: 1890,
+    yearEnd: 1925,
     active: false,
-    types: ["access", "governance"],
+    types: ["governance", "access"],
     pops: ["primary"],
-    summary: "Required school attendance for children aged 5 to 12 and empowered the governor to create education districts and provide schoolhouses.",
-    yearUrl: "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
-    yearExpect: ["Two acts in 1890 went a step further", "made education compulsory"],
-    note: "Fergus and Lowes identify the compulsory-attendance legislation. The 1955 gazetted bill proposes repeal of the Elementary Education Act and amendments from 1930 and 1939, without linking that framework to the 1890 legislation or giving any repeal date for it.",
+    summary: "Required elementary instruction for children aged 5 to 12 and provided for school buildings and limits on child labor.",
+    yearUrl: "https://www.dbnl.org/tekst/kol_002naar01_01/kol_002naar01_01_0007.php",
+    yearExpect: ["Wet van 1890", "is het onderwijs verplichtend", "overal op Nevis"],
+    statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/6c93a089-8157-4be1-a1fc-c2c267fd409d/content",
+    statusExpect: ["Elementary Education Consolidation Act of 1925", "obligation to ensure that their children received efficient elementary education"],
+    note: "Van Kol identifies Act No. 14 of 1890 and describes its application across the Leeward Islands, including Antigua. Fergus identifies the later consolidating attendance framework, Act No. 8 of 1925. A repeal clause and separate commencement proclamation were not located.",
   },
   {
     name: "Leeward Islands Elementary Education Act (1925)",

@@ -19,6 +19,10 @@ const colonialSurvey = "https://archive.org/stream/educationalsyst04educgoog/edu
 const colonialOrdinances = "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt";
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
+  if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/249cec60-a0c2-4d45-9482-25abf493270b/content") return "University of the West Indies research on Saint Lucia, with Mico Charity return, CO 318/131 fol. 40";
+  if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12 (PDF)";
   const host = new URL(url).hostname;
   if (host === 'archive.stlucia.gov.lc') return "Government of Saint Lucia archive";
   if (host === 'archive.org') return "British Board of Education, 1905 colonial education survey";
@@ -45,6 +49,37 @@ function label(url) {
 }
 
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "St. Lucia:"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
+  {
+    name: "Mico Charity school network in Saint Lucia",
+    nameLocal: "Mico Charity Schools",
+    instrument: {"type": "program", "reference": "High Court of Chancery redirection of Lady Mico’s trust and Saint Lucia rollout"},
+    yearStart: 1838,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Provided infant and elementary schooling through a network of Mico Charity schools in Saint Lucia.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/249cec60-a0c2-4d45-9482-25abf493270b/content",
+    yearExpect: ["In June 1838, the first Mico School officially opened"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    statusExpect: ["on the withdrawal of the Mioo Charity from Schools", "charge of five of these devolved upon the Government"],
+    note: "Bundy dates the first local school to 1838 and records government and denominational takeover after the Charity withdrew. His 1891 endpoint differs from a later study’s account of closures by 1890. The original governing trust order was not located.",
+  },
   {
     name: "Education Ordinance (1889)",
     nameLocal: "Education Ordinance",

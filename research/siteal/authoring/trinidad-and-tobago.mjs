@@ -2,6 +2,12 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
+  if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/9a77a291-350e-4d65-ab17-14df1e73fed9/content") return "Trinidad and Tobago Ministry of Education, Draft Education Policy Paper 2017-2022, historical overview";
+  if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12 (PDF)";
+  if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12";
+  if (url === "https://ufdcimages.uflib.ufl.edu/AA/00/09/72/47/00668/1875112401.pdf") return "Trinidad Royal Gazette, proclamation confirming Ordinance No. 13 of 1875";
   const host = new URL(url).hostname.replace(/^www\./, '');
   if (host === "ufdcimages.uflib.ufl.edu") return "Port-of-Spain Gazette, Board of Industrial Training notice";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
@@ -28,6 +34,88 @@ function label(url) {
 }
 
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "The Governor of Trinidad"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
+  {
+    name: "Lord Harris’s ward school system",
+    nameLocal: "Lord Harris’s ward school system",
+    instrument: {"type": "program", "reference": "Colonial government primary education scheme introduced by Governor Lord Harris"},
+    yearStart: 1851,
+    yearEnd: 1870,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary"],
+    summary: "Set up ward-funded, fee-free secular primary schools, a Board of Education and a publicly funded teacher training school.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/9a77a291-350e-4d65-ab17-14df1e73fed9/content",
+    yearExpect: ["As early as in 1851, Governor Lord Harris formulated the first educational policy for Trinidad"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    statusExpect: ["Lord Harris’s scheme", "In 1870 an Education Ordinance was passed"],
+    note: "The colonial survey dates implementation to 1851 and identifies Ordinance No. 6 of 1870 as the reform that introduced a different public and assisted school framework. The original school scheme was not located as a separately numbered instrument.",
+  },
+  {
+    name: "Assisted Primary Schools Ordinance (1875)",
+    nameLocal: "Ordinance No. 13 of 1875",
+    instrument: {"type": "law", "reference": "Ordinance No. 13 of 1875, To facilitate the establishment of Assisted Schools of Primary Education"},
+    yearStart: 1875,
+    yearEnd: 1890,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Authorized alternative public grants to assisted primary schools based on pupils’ results in the inspector’s annual examinations.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    yearExpect: ["in 1875 another Education Ordinance was passed", "alternative grants in aid to assisted schools"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    statusExpect: ["No. 17, 1890", "No. 13 of 1875", "The whole. The whole."],
+    note: "The Royal Gazette of 24 November 1875 identifies the 1 July enactment. Schedule A of Ordinance No. 17 of 1890 lists No. 13 among the ordinances repealed in whole.",
+    urls: ["https://ufdcimages.uflib.ufl.edu/AA/00/09/72/47/00668/1875112401.pdf"],
+  },
+  {
+    name: "Elementary Education Ordinance (1890)",
+    nameLocal: "Elementary Education Ordinance, 1890",
+    instrument: {"type": "law", "reference": "Ordinance No. 17 of 1890 (subsequently consolidated with No. 12 of 1891)"},
+    yearStart: 1890,
+    yearEnd: 1920,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Reconstituted the Board of Education and replaced results-based aid with grants toward assisted schools’ buildings, equipment and teacher pay.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    yearExpect: ["No. 17, 1890", "the laws relating to Primary Education"],
+    statusUrl: "https://laws.gov.tt/ttdll-web2/revision/download/44096?type=act",
+    statusExpect: ["The Elementary Education Ordinance", "No. 147", "The whole"],
+    note: "The 1905 survey reproduces No. 17 and identifies it as the principal ordinance to which No. 12 of 1891 attached. The 1918 Education Ordinance repealed the consolidated No. 147 and commenced in 1920.",
+    urls: ["https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1350", "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act"],
+  },
+  {
+    name: "Elementary Education Ordinance, Tobago (1899)",
+    nameLocal: "Elementary Education Ordinance, Tobago, 1899",
+    instrument: {"type": "law", "reference": "Ordinance No. 2 of 1899"},
+    yearStart: 1899,
+    yearEnd: 1901,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Placed Tobago’s elementary schools under the Trinidad and Tobago Board of Education and kept Tobago’s existing rules until the Board exercised its powers.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
+    yearExpect: ["Tobago, 1899, and shall come into operation", "Passed in Council this Sixth day of February"],
+    statusUrl: "https://laws.gov.tt/ttdll-web/revision/list?currentid=986&offset=0&q=A",
+    statusExpect: ["No.2 of 1899-Repealed by No. 6 of 1901"],
+    note: "The Board of Education survey reproduces the ordinance and records repeal under the 1901 Education Ordinance. The February council passage and April commencement both fall in 1899.",
+  },
   // Round 12 historical instruments.
   {
     name: "Industrial Training Act (1922)",

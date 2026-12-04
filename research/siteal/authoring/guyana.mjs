@@ -2,6 +2,10 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
+  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
+  if (url === "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf") return "British Guiana Ministry of Education and Social Development, Triennial Report";
+  if (url === "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt") return "A. J. Pound, Supplement to the Magisterial Law of British Guiana";
   const host = new URL(url).hostname.replace(/^www\./, '');
   if (host === "stabroeknews.com") return "Stabroek News";
   if (host === "agriculture.gov.gy") return "Ministry of Agriculture";
@@ -27,6 +31,53 @@ function label(url) {
 }
 
 const G = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
+    yearStart: 1835,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "British Guiana:"],
+    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
+    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
+  },
+  {
+    name: "First Board of Education",
+    nameLocal: "Board of Education",
+    instrument: {"type": "program", "reference": "British Guiana colonial government establishment of the Board of Education"},
+    yearStart: 1850,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Established a colonial board to oversee education.",
+    yearUrl: "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+    yearExpect: ["In 1850 the first Board of Education was created"],
+    statusUrl: "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+    statusExpect: ["The Board was dissolved aftei;- four years", "second"],
+    note: "The colonial ministry states that the first board was dissolved after four years and that a second board was appointed. No separate founding or dissolution instrument was located.",
+  },
+  {
+    name: "Board of Education Ordinance (1876)",
+    nameLocal: "Board of Education Ordinance, 1876",
+    instrument: {"type": "law", "reference": "British Guiana Ordinance No. 15 of 1876"},
+    yearStart: 1876,
+    yearEnd: 1882,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Established a Board of Education with responsibility for oversight of elementary schools.",
+    yearUrl: "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+    yearExpect: ["1876 1 Returning Officers", "Board of Education- repd."],
+    statusUrl: "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+    statusExpect: ["The Education Ord. '82.", "Board of Education thereby established"],
+    note: "Pound’s chronological table identifies No. 15 of 1876. His digest reproduces sections 1 and 2 of Education Ordinance No. 6 of 1882, which repealed the board ordinance and transferred its functions to the Inspector of Schools.",
+  },
   // Round 12 historical instruments.
   {
     name: "Teachers Training Centre (now Cyril Potter College of Education)",
