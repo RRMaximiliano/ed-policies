@@ -1,0 +1,1799 @@
+{
+  "base": "4258e382",
+  "reviewer": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "seed": 20261207,
+  "files": [
+    "research/layers/classification-3.json",
+    "research/layers/classification-4.json"
+  ],
+  "sampleMethod": "Non-borderline ids of both files sorted, Fisher-Yates shuffle with mulberry32(seed), first round(0.15*n) taken.",
+  "sampleSize": 120,
+  "summary": {
+    "borderline": 122,
+    "borderlineSwitched": 11,
+    "switches": [
+      "colombia-plan-nacional-de-lectura-y-escritura-2011: plan -> program",
+      "colombia-ley-91-de-1989-1989: program -> framework",
+      "venezuela-mision-alma-mater-2009: program -> institution",
+      "ecuador-plan-nacional-masivo-de-alfabetizacion-y-1963: plan -> program",
+      "bolivia-plan-nacional-de-alfabetizacion-y-educacion-1983: plan -> program",
+      "paraguay-ley-que-crea-el-fondo-nacional-de-inversion-2012: institution -> framework",
+      "argentina-educar-en-igualdad-prevencion-y-erradicacion-de-2015: program -> framework",
+      "argentina-programa-nacional-de-educacion-sexual-integral-2006: framework -> program",
+      "argentina-sistema-de-evaluacion-nacional-de-la-calidad-y-2016: framework -> program",
+      "chile-ley-de-instruccion-secundaria-y-superior-1879: institution -> framework",
+      "paraguay-plan-de-educacion-en-tiempos-de-pandemia-tu-2020: plan -> program"
+    ],
+    "nonBorderline": 800,
+    "sampleSize": 120,
+    "sampleErrors": 0,
+    "sampleErrorRate": 0,
+    "known": 9,
+    "knownChanged": [
+      "haiti-programme-national-de-cantines-scolaires-1997: institution -> program"
+    ],
+    "duplicates": [
+      "peru-educacion-intercultural and peru-politica-sectorial-de-educacion-intercultural-y-2016: same instrument (Decreto Supremo 006-2016-MINEDU), year (2016) and subject; the listed one already names the documented one in relatedDocumented. Reported, not deleted."
+    ]
+  },
+  "results": [
+    {
+      "id": "colombia-de-cero-a-siempre",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A national intersectoral strategy that coordinates existing early childhood services; the entry is the 2011 strategy, not Ley 1804 of 2016."
+    },
+    {
+      "id": "colombia-jornada-unica",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The entry describes a school-by-school rollout with funded hours, staff and classrooms, so a reader looks it up as a program."
+    },
+    {
+      "id": "colombia-decreto-2383-de-2015-2015",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Sets rules and duties for schooling a whole population (juvenile justice) rather than delivering a service."
+    },
+    {
+      "id": "colombia-ley-1324-de-2009-2009",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Main act is the rules of the assessment system (compulsory exams, evaluation culture); transforming ICFES is the means."
+    },
+    {
+      "id": "colombia-ley-2025-de-2020-2020",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A mandate on every school to run parents' schools: a system rule, not a delivered service."
+    },
+    {
+      "id": "colombia-ley-2307-de-2023-2023",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A free public undergraduate tuition law, which the rules list as framework (free schooling law)."
+    },
+    {
+      "id": "colombia-ley-2511-de-2025-2025",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A law with mandates on all schools; no plan document or term is the instrument."
+    },
+    {
+      "id": "colombia-plan-nacional-de-lectura-y-escritura-2011",
+      "from": "plan",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The entry describes delivery (book collections, libraries, educator training) to schools, not a coordinating document; reading plans that deliver goods are programs."
+    },
+    {
+      "id": "colombia-tecnologias-para-aprender-politica-nacional-para-2020",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A CONPES policy document with a term; Computadores para Educar is the delivering program."
+    },
+    {
+      "id": "colombia-politica-de-educacion-superior-inclusiva-e-2013",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A guidelines document for institutions with no binding rules: plan."
+    },
+    {
+      "id": "colombia-sistema-colombiano-de-formacion-de-educadores-y-2013",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A ministry policy-guidelines document organizing teacher education: plan."
+    },
+    {
+      "id": "colombia-plan-nacional-de-infraestructura-educativa-para-2015",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A CONPES plan declaring strategic importance and financing; a reader looks it up as a plan."
+    },
+    {
+      "id": "colombia-ley-91-de-1989-1989",
+      "from": "program",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "FOMAG is a special account without legal personality, and the law sets the statutory benefits regime of national and nationalized teachers: a teacher-statute-type rule, not a delivered program."
+    },
+    {
+      "id": "colombia-decreto-1781-de-2003-2003",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Regulates a national examination (ECAES); national examinations are program."
+    },
+    {
+      "id": "colombia-institutos-nacionales-de-educacion-media-1969",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Main act creates the diversified secondary model for the level, taught in INEMs and other schools; the INEM loans are separate program entries."
+    },
+    {
+      "id": "venezuela-fundacion-del-estado-para-la-orquesta-nacional-1979",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The foundation exists to run the orchestra program (El Sistema), the program is its main subject, and a reader looks it up as El Sistema."
+    },
+    {
+      "id": "venezuela-mision-alma-mater-2009",
+      "from": "program",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Main act is creating universities, converting institutes and colleges into universities and networking them: reorganizing public bodies, not delivering a service to students."
+    },
+    {
+      "id": "venezuela-plan-cada-familia-una-escuela-2020",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivered lessons by TV, radio and social media: program, like the other pandemic distance-learning entries."
+    },
+    {
+      "id": "venezuela-nuevo-plan-nacional-de-lectura-y-escritura-2025",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Sources describe a broad presidential plan with several lines; teacher training is one line. Plan by name and content."
+    },
+    {
+      "id": "venezuela-plan-nacional-de-formacion-docente-2024",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivers accredited training courses through UNEM: program."
+    },
+    {
+      "id": "ecuador-bilingual-education",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Sets up a separate subsystem with its own governance and language-of-instruction rules; language-of-instruction rules are framework."
+    },
+    {
+      "id": "ecuador-estrategia-tiempo-para-ser-docente-2025",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Named and adopted as a strategy; its measures cut paperwork, but a reader looks it up as a strategy (tie-break)."
+    },
+    {
+      "id": "ecuador-plan-nacional-aprender-a-tiempo-2021",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivers catch-up teaching and co-teaching in selected schools: program."
+    },
+    {
+      "id": "ecuador-plan-nacional-cuidamos-de-ti-2024",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Coordinates agencies and existing programs: plan."
+    },
+    {
+      "id": "ecuador-plan-nacional-de-formacion-permanente-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A national plan that organizes continuing training offer; close to program, but the entry describes organization of a training system, so plan holds."
+    },
+    {
+      "id": "ecuador-politica-educativa-para-el-fomento-de-la-lectura-2021",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A ministerial agreement that binds all schools (daily reading time): framework."
+    },
+    {
+      "id": "ecuador-ley-organica-de-alimentacion-escolar-2020",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A law guaranteeing and governing school feeding; school feeding is program and a reader looks it up there. Consistent with Bolivia Ley 622 and Paraguay Ley 5210."
+    },
+    {
+      "id": "ecuador-modelo-educativo-nacional-2023",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A guiding model document (eight pillars), not binding rules: plan."
+    },
+    {
+      "id": "ecuador-normativa-para-la-implementacion-de-los-2016",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Rules for how every school organizes counseling departments: framework."
+    },
+    {
+      "id": "ecuador-plan-nacional-masivo-de-alfabetizacion-y-1963",
+      "from": "plan",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A literacy campaign that delivered instruction through teachers and students; the rules list campaigns as program, consistent with Argentina's 1984 literacy plan (program)."
+    },
+    {
+      "id": "ecuador-servicio-ecuatoriano-de-capacitacion-profesional-1966",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "A training service like SENA: institution."
+    },
+    {
+      "id": "ecuador-plan-educativo-aprendamos-juntos-en-casa-2020",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivered home-learning materials and lessons: program."
+    },
+    {
+      "id": "peru-educacion-intercultural",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "The entry's instrument is DS 006-2016-MINEDU, the sectoral policy; plan, same as its duplicate peru-politica-sectorial-de-educacion-intercultural-y-2016. If the entry were reframed as the EIB school service, program would fit."
+    },
+    {
+      "id": "peru-coar",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A network of schools delivering selective secondary schooling, created by the ministry as a program, not a law creating a body."
+    },
+    {
+      "id": "peru-jornada-escolar-completa-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A model applied in selected schools with added staff and hours: program."
+    },
+    {
+      "id": "peru-ley-del-fondo-nacional-de-desarrollo-de-la-2004",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A fund that finances school projects; delivers money to schools."
+    },
+    {
+      "id": "peru-ley-del-sistema-nacional-de-evaluacion-2006",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Main act is the quality evaluation and accreditation system rules; SINEACE is its operator. Consistent with Chile Leyes 20.129, 20.529 and Brazil SINAES."
+    },
+    {
+      "id": "peru-ley-universitaria-2014",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Regulates all universities; SUNEDU is one part: framework."
+    },
+    {
+      "id": "peru-politica-sectorial-de-educacion-intercultural-y-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A sectoral policy document: plan. Duplicates peru-educacion-intercultural (same decree, same year)."
+    },
+    {
+      "id": "peru-estrategia-de-gestion-territorial-primero-la-2019",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A coordination strategy across levels of government: plan."
+    },
+    {
+      "id": "peru-minedulab-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A ministry lab run as an initiative under a directive, not created as a body; a reader looks it up as a program."
+    },
+    {
+      "id": "peru-plan-de-cierre-de-brecha-digital-2022",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A plan with targets for devices; plan by name and content."
+    },
+    {
+      "id": "peru-plan-de-salud-escolar-2013-2016-2013",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A time-bound plan: plan."
+    },
+    {
+      "id": "peru-plan-de-salud-mental-en-instituciones-educativas-2025",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A time-bound plan: plan."
+    },
+    {
+      "id": "bolivia-ley-de-alimentacion-escolar-en-el-marco-de-la-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Governs the school meal service; school feeding is program and a reader looks it up there."
+    },
+    {
+      "id": "bolivia-reglamento-de-las-direcciones-departamentales-de-2011",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Organizes a set of public bodies (structure, membership, duties): institution."
+    },
+    {
+      "id": "bolivia-sistema-plurinacional-de-formacion-de-maestros-2009",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Converts teacher colleges into higher schools and reassigns training to the Pedagogical University: reorganizing bodies."
+    },
+    {
+      "id": "bolivia-sistema-nacional-de-certificacion-de-2008",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Created a certifying service under the ministry; the rules list examination and certification bodies as institution."
+    },
+    {
+      "id": "bolivia-escuela-ayllu-de-warisata-1931",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Founding a single school: institution."
+    },
+    {
+      "id": "bolivia-plan-nacional-de-alfabetizacion-y-educacion-1983",
+      "from": "plan",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The entry describes running literacy instruction through SENALEP: a literacy campaign, which the rules list as program, consistent with Argentina 1984 and Ecuador 1963."
+    },
+    {
+      "id": "bolivia-decreto-supremo-n-24240-1996",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Creates the INFOCAL training foundation: institution, like SENA and SENAI."
+    },
+    {
+      "id": "bolivia-estatuto-general-de-ensenanza-1874",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "General rules for teaching across the system: framework."
+    },
+    {
+      "id": "chile-jornada-escolar-completa",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Ley 19.532 imposed the full-day regime on all subsidized schools: a system rule. Differs from Colombia's and Peru's entries, which describe rollouts in selected schools."
+    },
+    {
+      "id": "chile-voucher-system",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "The funding regime of the whole subsidized system: framework."
+    },
+    {
+      "id": "chile-gratuidad",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Means-tested tuition coverage for the lowest 60 percent at participating institutions works like a scholarship; a reader looks it up as a program."
+    },
+    {
+      "id": "chile-teacher-evaluation",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Assesses teachers with portfolios; assessments are program."
+    },
+    {
+      "id": "chile-nueva-educacion-publica",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Reorganizes governance of all public schools; a decentralization-type governance law. The SLEPs are the means."
+    },
+    {
+      "id": "brazil-fundef-fundeb",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Constitutional financing rules for the whole basic education system: framework."
+    },
+    {
+      "id": "brazil-ideb",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "An indicator built from national assessments: program, with the assessments."
+    },
+    {
+      "id": "argentina-ley-financiamiento-educativo",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Binding financing obligations by law; the yearly targets do not make it a plan document."
+    },
+    {
+      "id": "chile-sep",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Extra per-student subsidy to schools serving priority students: program."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-que-fija-normas-sobre-1981",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "University funding rules for the sector: framework."
+    },
+    {
+      "id": "chile-ley-19-410-1995",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The entry's subject is SNED, a performance bonus: program."
+    },
+    {
+      "id": "chile-ley-del-sistema-nacional-de-aseguramiento-de-la-2011",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Quality assurance system rules; the agencies are the means."
+    },
+    {
+      "id": "chile-ley-que-establece-sistema-unico-de-evaluacion-2023",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Changes teacher career evaluation rules: framework."
+    },
+    {
+      "id": "chile-ley-que-establece-un-sistema-nacional-de-2006",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Accreditation system rules for the level; CNA is the means."
+    },
+    {
+      "id": "chile-plan-de-evaluaciones-nacionales-e-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A plan document with a term that schedules tests; the tests themselves are separate entries."
+    },
+    {
+      "id": "chile-plan-de-evaluaciones-nacionales-e-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A plan document with a term that schedules tests."
+    },
+    {
+      "id": "paraguay-ley-de-alimentacion-escolar-y-control-sanitario-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "School feeding: program."
+    },
+    {
+      "id": "paraguay-ley-que-crea-el-fondo-nacional-de-inversion-2012",
+      "from": "institution",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "FONACIDE and the excellence fund are funds, not public bodies; the law sets how Itaipú revenue is allocated to education and other uses, a financing rule like FUNDEB."
+    },
+    {
+      "id": "paraguay-ley-que-crea-el-sistema-nacional-de-formacion-y-2000",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Rules for the vocational training system: framework."
+    },
+    {
+      "id": "paraguay-ley-que-establece-la-gratuidad-de-los-cursos-de-2020",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A free public higher education law: framework (free schooling law)."
+    },
+    {
+      "id": "paraguay-ley-que-regula-las-becas-otorgadas-y-o-2013",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Regulates all state scholarships; the council reorganization is secondary."
+    },
+    {
+      "id": "argentina-educacion-primaria-escuelas-rurales-1905",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Directs the national council to open schools in provinces: provision of schools, program."
+    },
+    {
+      "id": "argentina-educar-en-igualdad-prevencion-y-erradicacion-de-2015",
+      "from": "program",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Requires every school to hold the session each year: a mandate on all schools, like Colombia Ley 2025 and Ecuador Juntos Leemos (framework)."
+    },
+    {
+      "id": "argentina-estrategia-integral-para-fortalecer-las-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A national strategy: plan."
+    },
+    {
+      "id": "argentina-ley-para-la-implementacion-de-la-educacion-2021",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A law establishing a right in all schools: framework; the strategies it requires are its means."
+    },
+    {
+      "id": "argentina-pacto-federal-educativo-1997",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A multiyear federal commitment agreement: plan."
+    },
+    {
+      "id": "argentina-plan-aprender-conectados-2018",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivers equipment and training: program."
+    },
+    {
+      "id": "argentina-plan-nacional-de-alfabetizacion-2024",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Sets federal priorities and coordinates jurisdictions: plan."
+    },
+    {
+      "id": "argentina-plan-nacional-de-evaluacion-educativa-2020-2021-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Assessment plan document with a term: plan."
+    },
+    {
+      "id": "argentina-plan-nacional-de-evaluacion-educativa-2023-2024-2022",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Assessment plan document with a term: plan."
+    },
+    {
+      "id": "argentina-plan-plurianual-de-evaluacion-educativa-2026-2026",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Assessment plan document with a term: plan."
+    },
+    {
+      "id": "argentina-programa-cedula-escolar-nacional-2019",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Creates a national program and register to find out-of-school children; a reader looks it up as a program."
+    },
+    {
+      "id": "argentina-programa-nacional-de-educacion-sexual-integral-2006",
+      "from": "framework",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Ley 26.150 is titled and built around creating the national ESI program (art. 2 on); the tie-break makes a law whose main act is creating a program a program."
+    },
+    {
+      "id": "argentina-sistema-de-evaluacion-nacional-de-la-calidad-y-2016",
+      "from": "framework",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Main act provides the annual Aprender tests; national assessments are program and a reader looks it up as Aprender."
+    },
+    {
+      "id": "argentina-sistema-de-pasantias-educativas-2008",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Rules for internships across sectors: framework."
+    },
+    {
+      "id": "brazil-compromisso-nacional-crianca-alfabetizada-2023",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Coordinates federal support with voluntary adhesion: plan."
+    },
+    {
+      "id": "brazil-pacto-nacional-pela-superacao-do-analfabetismo-e-2024",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "A pact coordinating funding and goals with adhering governments: plan."
+    },
+    {
+      "id": "brazil-plano-de-metas-compromisso-todos-pela-educacao-2007",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Guidelines and targets with federal support: plan."
+    },
+    {
+      "id": "brazil-politica-de-educacao-do-campo-e-programa-2010",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "The rural education policy comes first and binds federal action; PRONERA is a part."
+    },
+    {
+      "id": "brazil-politica-nacional-de-alfabetizacao-2019",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Federal instructional guidelines: plan."
+    },
+    {
+      "id": "brazil-politica-nacional-de-educacao-especial-2020",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Sets placement rules for students with disabilities: inclusion rules, framework."
+    },
+    {
+      "id": "brazil-politica-nacional-de-formacao-de-profissionais-2009",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Organizes federal cooperation on training: plan."
+    },
+    {
+      "id": "brazil-politica-nacional-de-formacao-dos-profissionais-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Principles, goals and programs: plan."
+    },
+    {
+      "id": "brazil-programa-nacional-de-integracao-da-educacao-2005",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Creates courses delivered by federal schools: program."
+    },
+    {
+      "id": "brazil-rede-federal-de-educacao-profissional-cientifica-2008",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Creates the federal institutes: institution."
+    },
+    {
+      "id": "brazil-sistema-nacional-de-avaliacao-da-educacao-2004",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Evaluation rules that feed accreditation of institutions and courses: regulatory framework."
+    },
+    {
+      "id": "uruguay-ley-de-emergencia-para-la-ensenanza-1985",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Main act creates ANEP: institution."
+    },
+    {
+      "id": "uruguay-ley-de-ensenanza-publica-normal-secundaria-e-1973",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "The general education law of 1973 for all public levels; the council is part of it."
+    },
+    {
+      "id": "uruguay-ley-de-urgente-consideracion-2020",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Omnibus law revising education governance: framework."
+    },
+    {
+      "id": "uruguay-ley-del-fondo-de-solidaridad-1994",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Main subject is the scholarships the fund pays: program."
+    },
+    {
+      "id": "uruguay-ley-organica-sobre-ensenanza-secundaria-1935",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Organic law of one autonomous body: institution."
+    },
+    {
+      "id": "paraguay-ley-que-crea-la-direccion-general-de-educacion-2007",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Titled and built around creating the directorate: institution."
+    },
+    {
+      "id": "argentina-congreso-pedagogico-nacional-1984",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Convenes a temporary deliberative body with its commissions; closest to institution."
+    },
+    {
+      "id": "chile-plan-nacional-leo-primero-y-sumo-primero-2019",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivered textbooks, libraries and training: program."
+    },
+    {
+      "id": "paraguay-decreto-6162-2011-que-reglamenta-la-2011",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Regulates the free and compulsory schooling law: framework."
+    },
+    {
+      "id": "uruguay-plan-educativo-cultural-de-la-administracion-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "An agenda document: plan."
+    },
+    {
+      "id": "brazil-campanha-nacional-de-aperfeicoamento-de-pessoal-1951",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Creates the commission that became CAPES: institution."
+    },
+    {
+      "id": "brazil-movimento-brasileiro-de-alfabetizacao-1967",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "A literacy foundation whose main subject is the literacy program: program."
+    },
+    {
+      "id": "chile-ley-de-instruccion-secundaria-y-superior-1879",
+      "from": "institution",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "The 1879 law organized both whole levels (liceos, university faculties, examinations, freedom of teaching) under the council; per the tie-break, a law setting level rules and creating a body is framework unless the body is the main subject."
+    },
+    {
+      "id": "uruguay-primer-nucleo-escolar-experimental-de-la-mina-1954",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "An experimental program linking existing schools: program."
+    },
+    {
+      "id": "argentina-plan-nacional-de-alfabetizacion-1984",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivered literacy instruction: program."
+    },
+    {
+      "id": "chile-decreto-ley-3541-1980",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A delegation to change the legal regime of all universities: sector-wide rule."
+    },
+    {
+      "id": "paraguay-ley-n-258-1993-1993",
+      "from": "plan",
+      "to": "plan",
+      "kind": "borderline",
+      "reason": "Declares reform priorities for a year: plan."
+    },
+    {
+      "id": "uruguay-centros-regionales-de-profesores-1997",
+      "from": "institution",
+      "to": "institution",
+      "kind": "borderline",
+      "reason": "Creates teacher training centers: institution."
+    },
+    {
+      "id": "argentina-ley-23-351-1986",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Recognition and support rules for all popular libraries: framework."
+    },
+    {
+      "id": "argentina-ley-419-1870",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "The commission exists to pay library grants, the program is the main subject."
+    },
+    {
+      "id": "brazil-politica-nacional-de-educacao-digital-2023",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "A statutory framework law: framework."
+    },
+    {
+      "id": "argentina-ley-27-795-2025",
+      "from": "framework",
+      "to": "framework",
+      "kind": "borderline",
+      "reason": "Binding financing obligations for universities: framework."
+    },
+    {
+      "id": "argentina-programa-nacional-de-fortalecimiento-de-la-2025",
+      "from": "program",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivers training and materials: program."
+    },
+    {
+      "id": "paraguay-plan-de-educacion-en-tiempos-de-pandemia-tu-2020",
+      "from": "plan",
+      "to": "program",
+      "kind": "borderline",
+      "reason": "Delivered distance lessons by platform, radio, TV and print; consistent with Venezuela's Cada Familia una Escuela and Ecuador's Aprendamos Juntos en Casa (program)."
+    },
+    {
+      "id": "brazil-programa-nacional-de-apoio-ao-transporte-do-2004",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-de-apoio-a-formacao-superior-e-2005",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-de-inovacao-educacao-conectada-2017",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-programa-de-capacitacion-de-los-educadores-para-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-ley-contra-el-acoso-escolar-en-instituciones-2012",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-programa-de-modernizacion-de-la-educacion-media-2001",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "venezuela-decreto-de-instruccion-publica-gratuita-y-1870",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-projeto-de-apoio-a-implementacao-do-novo-ensino-2017",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-plan-nacional-decenal-de-educacion-2016-2026-2017",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-plano-nacional-de-educacao-2014-2024-2014",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-nacional-de-educacion-en-derechos-y-deberes-2014",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-transferencia-a-provincias-de-servicios-de-1980",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-programa-de-lectura-y-escritura-en-espanol-2011",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-programa-becas-gobierno-del-paraguay-2024",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-bpc-na-escola-2007",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-decreto-97-que-reglamenta-el-programa-de-becas-2013",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-ley-de-educacion-superior-1995",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-prevencion-deteccion-e-intervencion-2013",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-aprendo-en-casa",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-de-apoio-a-implementacao-da-base-2018",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-institucional-de-bolsa-de-iniciacao-a-2026",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-decreto-1330-de-2019-2019",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-decreto-ley-n-17437-1969",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-ley-n-9359-1941",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-exame-nacional-para-certificacao-de-competencias-2002",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-establece-la-carta-organica-del-2017",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-decreto-supremo-n-006-69-ep-1969",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-libros-para-aprender-2021",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-estrategico-sectorial-multianual-pesem-2016-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "venezuela-instituto-pedagogico-nacional-1936",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-programa-nacional-de-alfabetizacion-jaime-roldos-1980",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-nacional-de-infraestructura-educativa-pnie-2017",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-agricola-1946",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-de-ferias-de-ciencias-y-2009",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-plan-de-aseguramiento-de-la-calidad-de-la-2020",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-comercial-1943",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-normativa-que-regula-la-educacion-en-casa-y-las-2023",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-de-apoyo-a-la-politica-federal-de-2024",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-consejo-de-rectores-de-las-universidades-1954",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "venezuela-capacitacion-laboral-para-jovenes-1993",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-de-alfabetizacion-financiera-2025",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-proyecto-de-mejoramiento-de-la-educacion-rural-2005",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-2002",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-prestamo-birf-679-co-1970",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-crea-el-servicio-nacional-de-promocion-1971",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-lei-organica-do-ensino-normal-1946",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-ley-n-30797-2018",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-politica-nacional-de-convivencia-escolar-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-ley-de-institutos-y-escuelas-de-educacion-2016",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-plan-nacional-de-formacion-docente-2016-2021-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-yo-si-puedo",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-nacional-de-emergencia-del-sistema-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-decreto-82-de-1980-1980",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-ley-14-855-1959",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-multianual-de-reparaciones-en-educacion-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-ley-general-de-educacion-2003",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-ley-21-152-2019",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-erradicacion-de-la-violencia-maltrato-y-abuso-en-2012",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-decreto-125-026-de-reglamentacion-del-sistema-de-2026",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-reglamento-general-a-la-ley-organica-de-2023",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-ley-que-establece-la-gratuidad-de-la-educacion-2010",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-ley-2503-de-2025-2025",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-ley-aula-segura-2018",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-estatuto-del-educador-2001",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-conectar-igualdad",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-lei-complementar-n-220-2025",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-universidad-menor-de-san-andres-1830",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-hambre-cero-en-nuestras-escuelas-2024",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-do-transporte-1993",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-acuerdo-ministerial-0295-13-2013",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-ceara-classroom-observation-coaching",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-programa-aprender-siempre-2008",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-emenda-constitucional-n-59-2009",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-capacitacion-laboral-de-alcance-2014",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-ley-que-crea-corporacion-denominada-junta-1970",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-programa-nacional-de-medios-escolares-2022",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-reglamento-general-de-universidades-privadas-2012",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-programa-hilando-el-desarrollo-2007",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-decreto-3011-de-1997-1997",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-decreto-ley-1210-de-1993-1993",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-olimpiada-cientifica-estudiantil-plurinacional-2011",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-plan-estrategico-nacional-2016-2021-argentina-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-plan-nacional-de-desarrollo-integral-de-la-2011",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-decreto-24-063-1956",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-consejo-federal-de-cultura-y-educacion-1979",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-plan-nacional-escuelas-seguras-2023",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-plan-estrategico-2021-2025-del-instituto-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "colombia-computadores-para-educar-1999",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-debate-joven-la-escuela-debate-2025",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-programa-de-cuidado-e-inclusion-socioeducativa-2013",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-plan-estrategico-institucional-de-la-agencia-2021",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "bolivia-juegos-deportivos-estudiantiles-plurinacionales-2010",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-plan-estrategico-sectorial-multianual-pesem-al-2023",
+      "from": "plan",
+      "to": "plan",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-lei-de-diretrizes-e-bases-da-educacao-nacional-1961",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-proyecto-ciencia-para-la-economia-del-2003",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-ley-general-de-educacion-2008",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-fundo-de-fortalecimento-da-escola-i-1998",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-primer-proyecto-de-formacion-profesional-1976",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-decreto-ejecutivo-no-1664-1958",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-beca-18",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-ley-que-regula-el-acoso-sexual-la-violencia-y-la-2021",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-projeto-educacao-basica-no-nordeste-iii-1993",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-apoyo-a-la-universalizacion-de-la-educacion-2007",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-evaluacion-nacional-de-logros-de-aprendizaje-2023",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-bono-desarrollo-humano",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-1994",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "paraguay-decreto-ley-n-31-003-1968",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "venezuela-universidad-nacional-experimental-politecnica-de-1999",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "chile-programa-de-alimentacion-escolar-1964",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "peru-teacher-reform",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-mejoramiento-de-la-calidad-de-la-educacion-1998",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-decreto-lei-n-869-1969",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-projeto-de-formacao-de-tecnicos-1983",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-prouni",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-universidad-obrera-nacional-1948",
+      "from": "institution",
+      "to": "institution",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-obligatoriedad-de-la-educacion-inicial-2007",
+      "from": "framework",
+      "to": "framework",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "ecuador-programa-de-educacion-basica-i-1989",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "brazil-programa-dinheiro-direto-na-escola-equidade-2024",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "argentina-proyecto-de-descentralizacion-y-mejoramiento-de-1998",
+      "from": "program",
+      "to": "program",
+      "kind": "sample",
+      "reason": "OK"
+    },
+    {
+      "id": "haiti-programme-national-de-cantines-scolaires-1997",
+      "from": "institution",
+      "to": "program",
+      "kind": "known",
+      "reason": "Launched in 1997 as a programme placed under MENFP (pncs.gouv.ht), a support structure that regulates and supplies school canteens; no instrument creates a unit as its main act, and a reader looks it up as school feeding. (In classification-2, group a's file; checked as a known case.)"
+    },
+    {
+      "id": "peru-educacion-intercultural",
+      "from": "plan",
+      "to": "plan",
+      "kind": "known",
+      "reason": "Same instrument (DS 006-2016-MINEDU) and year as peru-politica-sectorial-de-educacion-intercultural-y-2016, which points to it through relatedDocumented: a duplicate pair. Both plan. Not deleted."
+    },
+    {
+      "id": "peru-politica-sectorial-de-educacion-intercultural-y-2016",
+      "from": "plan",
+      "to": "plan",
+      "kind": "known",
+      "reason": "Duplicate of peru-educacion-intercultural (same decree, year and subject). Plan, same as its pair. Not deleted."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-industrial-1942",
+      "from": "institution",
+      "to": "institution",
+      "kind": "known",
+      "reason": "Decreto-Lei 4.048/1942 creates SENAI, a training service: institution."
+    },
+    {
+      "id": "brazil-servico-nacional-de-aprendizagem-comercial-1946",
+      "from": "institution",
+      "to": "institution",
+      "kind": "known",
+      "reason": "Decreto-Lei 8.621/1946 creates SENAC, a training service: institution."
+    },
+    {
+      "id": "colombia-servicio-nacional-de-aprendizaje-1957",
+      "from": "institution",
+      "to": "institution",
+      "kind": "known",
+      "reason": "Decreto Legislativo 118/1957 creates SENA: institution."
+    },
+    {
+      "id": "colombia-ley-119-de-1994-1994",
+      "from": "institution",
+      "to": "institution",
+      "kind": "known",
+      "reason": "Ley 119/1994 restructures SENA and sets its governance and funding: institution."
+    },
+    {
+      "id": "brazil-programa-crianca-feliz-2016",
+      "from": "program",
+      "to": "program",
+      "kind": "known",
+      "reason": "Delivers home visits to families: program."
+    },
+    {
+      "id": "brazil-programa-ciencia-sem-fronteiras-2011",
+      "from": "program",
+      "to": "program",
+      "kind": "known",
+      "reason": "Funds scholarships abroad: program."
+    }
+  ]
+}
