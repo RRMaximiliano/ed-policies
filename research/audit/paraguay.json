@@ -1,6 +1,6 @@
 {
   "country": "paraguay",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "CEPAL, La reforma educativa en el Paraguay",
@@ -61,6 +61,31 @@
       "title": "USAID: Paraguay Rural Education Development Project impact evaluation",
       "url": "https://files.eric.ed.gov/fulltext/ED250138.pdf",
       "covers": "1945-1982 (cooperative education and the subsequent rural project)"
+    },
+    {
+      "title": "Archivo Nacional de Asunción, Sección Educación",
+      "url": "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es",
+      "covers": "1870-1948"
+    },
+    {
+      "title": "David Velázquez Seiferheld, Mbo’e: Introducción a la historia de la educación paraguaya",
+      "url": "https://portalguarani.com/3549_david_velazquez_seiferheld/41455_mbo_e__introduccion_a_la_historia_de_la_educacion_paraguaya__autor_david_velazquez_seiferheld__ano_2019.html",
+      "covers": "1811-1899 (chapters II-V)"
+    },
+    {
+      "title": "Flavio Florentín, Historia de la educación en el Paraguay de postguerra",
+      "url": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+      "covers": "1870-1920"
+    },
+    {
+      "title": "María Viviana Paglialunga de Watzlawik, Soberanía educativa en contexto regional",
+      "url": "https://scielo.iics.una.py/scielo.php?lang=es&pid=S2414-89382023000100075&script=sci_arttext",
+      "covers": "1811-1840"
+    },
+    {
+      "title": "David Velázquez Seiferheld, Relaciones entre autoritarismo y educación en el Paraguay, vol. I",
+      "url": "https://www.serpajpy.org.py/upload/pdf/pdf-3b1-Autoritarismo-y-Educacio%CC%81n.-Volumen-I.pdf",
+      "covers": "1869-1936 (postwar school legislation)"
     }
   ],
   "secondRead": {
@@ -84,36 +109,6 @@
       "verdict": "out-of-scope",
       "reason": "before 1800: colonial file (src/data/colonial.json)",
       "sourceUrl": "https://www.portalguarani.com/2016_olinda_massare_de_kostianovsky_/15039_la_instruccion_publica_en_la_epoca_colonial_olinda_massare_de_kostianovsky_.html"
-    },
-    {
-      "name": "Academia Literaria",
-      "year": 1841,
-      "kind": "institution",
-      "verdict": "held",
-      "reason": "The historical literature covers creation and operation under Carlos Antonio López. A specific closure or effective institutional succession still needs confirmation. Round 9: Early cultural histories distinguish the 1841 consular foundation from the later 1853 school. The sources located do not tie the opening of the latter to a dated closure or replacement of the Academia Literaria.",
-      "sourceUrl": "https://www.institutodehistoria.org.ar/uploadsarchivos/res_gesta_56_-_n__mero_completo.pdf"
-    },
-    {
-      "name": "Colegio Nacional de la Capital",
-      "year": 1877,
-      "kind": "institution",
-      "verdict": "present",
-      "id": "paraguay-colegio-nacional-de-la-capital-1877"
-    },
-    {
-      "name": "Universidad Nacional de Asunción",
-      "year": 1889,
-      "kind": "institution",
-      "verdict": "present",
-      "id": "paraguay-universidad-nacional-de-asuncion-1889"
-    },
-    {
-      "name": "Ley de 15 de julio de 1899 (Consejo Nacional de Educación y Dirección General de Escuelas)",
-      "year": 1899,
-      "kind": "law",
-      "verdict": "held",
-      "reason": "The archive identifies both founding provisions. The sources consulted provide no named successor or date of repeal. Round 9: The National Archive inventory and later General Education Law describe different bodies over time. Neither ties a dated dissolution or replacement to the two offices created in 1899.",
-      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
     },
     {
       "name": "Plan Franco (reforma de los estudios del bachillerato)",
@@ -802,6 +797,219 @@
       "verdict": "held",
       "reason": "The Comptroller documents distribution in 2005 and the Education for All report confirms later operation. Neither identifies the initial authorization. Round 9: The national audit gives the 2005 cycle and the finance ministry evaluation records the later geographic expansion. The early distributions and the 2008 contents resolution do not identify the national creating instrument.",
       "sourceUrl": "https://desarrollo.org.py/admin/app/webroot/pdf/publications/08-10-2015-14-58-25-265246542.pdf"
+    },
+    {
+      "name": "Bando de 6 de enero de 1812 (Sociedad Patriótica Literaria e instrucción pública)",
+      "year": 1812,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The Secretaría Nacional de Cultura documents the Junta’s adoption and the short life of the society, but neither identifies a closing instrument nor dates the end of the wider education provisions.",
+      "sourceUrl": "https://cultura.gov.py/2011/05/el-bando-del-6-de-enero-de-1812/"
+    },
+    {
+      "name": "Instrucciones para Maestros de Escuelas de la Junta Gubernativa",
+      "year": 1812,
+      "period": "1800-1899",
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The instructions guide teaching practice and conduct. The Junta’s separate Bando established the public initiative.",
+      "sourceUrl": "https://cultura.gov.py/2011/05/el-bando-del-6-de-enero-de-1812/"
+    },
+    {
+      "name": "Decreto de 1816 sobre el pago municipal de los maestros rurales",
+      "year": 1816,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The period research describes the transfer of funding from families to municipalities, but no copy or citation identifying the individual act and its successor was located.",
+      "sourceUrl": "https://scielo.iics.una.py/scielo.php?lang=es&pid=S2414-89382023000100075&script=sci_arttext"
+    },
+    {
+      "name": "Decreto de 1819 sobre locales escolares rurales",
+      "year": 1819,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The period research reports an order to local commissioners to build school premises. The exact instrument and evidence of program closure were not located.",
+      "sourceUrl": "https://scielo.iics.una.py/scielo.php?lang=es&pid=S2414-89382023000100075&script=sci_arttext"
+    },
+    {
+      "name": "Bando de 1828 sobre obligatoriedad de la educación primaria",
+      "year": 1828,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "paraguay-bando-de-1828-1828"
+    },
+    {
+      "name": "Academia Literaria",
+      "year": 1841,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The National Archive dates the founding decree to 30 November 1841. Histories identify the Academia as a predecessor to later higher education but give no closing instrument or evidence of its effective absorption.",
+      "sourceUrl": "https://historia.archivonacional.gov.py/index.php/derecho-de-fundacion-de-la-academia-literaria"
+    },
+    {
+      "name": "Decreto de 15 de marzo de 1850 (Escuela de Derecho Civil y Político)",
+      "year": 1850,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical study identifies the opening decree, but further research is needed to establish whether the school actually opened and how the authorization ended.",
+      "sourceUrl": "https://portalguarani.com/3549_david_velazquez_seiferheld/41455_mbo_e__introduccion_a_la_historia_de_la_educacion_paraguaya__autor_david_velazquez_seiferheld__ano_2019.html"
+    },
+    {
+      "name": "Escuela Normal del gobierno de Carlos Antonio López",
+      "year": 1855,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "Historical research and contemporary payroll evidence place the school in operation by 1855, while teacher-education histories give 1856. No establishing instrument resolves the year of authorization.",
+      "sourceUrl": "https://revistascientificas.una.py/index.php/rcff/article/download/3588/2996/7834"
+    },
+    {
+      "name": "Decreto de 7 de marzo de 1870 (Reorganización de las Escuelas de Instrucción Primaria)",
+      "year": 1870,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "paraguay-decreto-de-7-de-marzo-de-1870-1870"
+    },
+    {
+      "name": "Constitución de 1870, art. 8 (instrucción primaria obligatoria)",
+      "year": 1870,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-constitucion-de-1870-art-8-1870"
+    },
+    {
+      "name": "Creación del Departamento de Justicia, Culto e Instrucción Pública",
+      "year": 1870,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-departamento-de-justicia-culto-e-instruccion-1870"
+    },
+    {
+      "name": "Decreto de 23 de abril de 1872 (Consejo de Instrucción Pública)",
+      "year": 1872,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "paraguay-decreto-de-23-de-abril-de-1872-1872"
+    },
+    {
+      "name": "Decreto de 1874 (Escuela Normal anexa al Colegio Nacional)",
+      "year": 1874,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "Teacher-education histories mention a decree in 1874. The year predates the 1877 Colegio Nacional de la Capital foundation, and no operative decree clarifies which college housed it or the date it was superseded.",
+      "sourceUrl": "https://www.investigacioninaes.edu.py/KuaapyAyvu/index.php/ayvu/article/download/zayasli/KuaapyAyvu2011formaciondocentepy/103"
+    },
+    {
+      "name": "Colegio Nacional de la Capital",
+      "year": 1877,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "present-wrong",
+      "id": "paraguay-colegio-nacional-de-la-capital-1877",
+      "reason": "The entry classifies the instrument as a program. The law created and funded one secondary school in Asunción. Its own national expansion network was established by the separate 1889 secondary and higher education law.",
+      "sourceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html"
+    },
+    {
+      "name": "Decreto de 7 de marzo de 1881 (formación del magisterio en el Colegio Nacional)",
+      "year": 1881,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The decree assigned the college a national teacher-training role. The 1896 schools took up teacher training, but a source expressly linking the decree to the change in mandate is still needed.",
+      "sourceUrl": "https://portalguarani.com/3549_david_velazquez_seiferheld/41455_mbo_e__introduccion_a_la_historia_de_la_educacion_paraguaya__autor_david_velazquez_seiferheld__ano_2019.html"
+    },
+    {
+      "name": "Reglamento General para las Escuelas Públicas de 23 de diciembre de 1881",
+      "year": 1881,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "paraguay-reglamento-general-para-las-escuelas-publicas-1881"
+    },
+    {
+      "name": "Ley de 12 de julio de 1882 (Escuela de Derecho anexa al Colegio Nacional)",
+      "year": 1882,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-ley-de-12-de-julio-de-1882-1882"
+    },
+    {
+      "name": "Ley de 24 de mayo de 1884 (municipalización de las escuelas)",
+      "year": 1884,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "held",
+      "reason": "Velázquez Seiferheld dates the transfer of primary schools to municipalities to 1884 and reports repeal in 1887. An accessible copy suitable for the catalog’s source check was not located.",
+      "sourceUrl": "https://portalguarani.com/3549_david_velazquez_seiferheld/41455_mbo_e__introduccion_a_la_historia_de_la_educacion_paraguaya__autor_david_velazquez_seiferheld__ano_2019.html"
+    },
+    {
+      "name": "Ley de 10 de junio de 1887 (obligatoriedad de la instrucción primaria)",
+      "year": 1887,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-ley-de-10-de-junio-de-1887-1887"
+    },
+    {
+      "name": "Ley de 24 de octubre de 1887 (Departamento General de Educación y financiamiento escolar)",
+      "year": 1887,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-ley-de-24-de-octubre-de-1887-1887"
+    },
+    {
+      "name": "Ley de Enseñanza Secundaria y Superior de 24 de septiembre de 1889 (Universidad Nacional y Consejo de Enseñanza Secundaria y Superior)",
+      "year": 1889,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "present",
+      "id": "paraguay-universidad-nacional-de-asuncion-1889"
+    },
+    {
+      "name": "Ley de Enseñanza Secundaria y Superior de 18 de octubre de 1892",
+      "year": 1892,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The archival study identifies the law as regulating secondary and higher education. The relationship of the 1892 provisions to the 1889 founding law and later replacements could not be fully established.",
+      "sourceUrl": "https://www.serpajpy.org.py/upload/pdf/pdf-0a4-Autoritarismo-y-Educacio%CC%81n-Vol.II_.pdf"
+    },
+    {
+      "name": "Escuela Normal de Maestros (aprobación del Consejo Superior de Educación)",
+      "year": 1896,
+      "period": "1800-1899",
+      "kind": "other",
+      "verdict": "added",
+      "id": "paraguay-escuela-normal-de-maestros-1896"
+    },
+    {
+      "name": "Escuela Normal de Maestras (aprobación ejecutiva de 7 de marzo de 1896)",
+      "year": 1896,
+      "period": "1800-1899",
+      "kind": "other",
+      "verdict": "added",
+      "id": "paraguay-escuela-normal-de-maestras-1896"
+    },
+    {
+      "name": "Ley de 15 de julio de 1899 (Consejo Nacional de Educación y Dirección General de Escuelas)",
+      "year": 1899,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "paraguay-ley-de-15-de-julio-de-1899-1899"
     }
   ]
 }

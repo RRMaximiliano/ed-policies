@@ -163,12 +163,16 @@
   "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "15 de julio de 1899": true,
       "4 de enero de 1877": true,
       "Colegio Nacional": true,
-      "Consejo Nacional de Educación": true
+      "Consejo Nacional de Educación": true,
+      "Departamento de Justicia, Culto e Instrucción Pública, creado el 28 de noviembre de 1870": true,
+      "Consejo de Educación y el Departamento General de Educación": true,
+      "24 de octubre de 1887": true,
+      "Consejo Nacional de Educación y la Dirección General de Escuelas": true
     }
   },
   "https://elgranerocomun.net/IMG/pdf/EGC_OEA_INFORME_abril_1966.pdf": {
@@ -361,6 +365,16 @@
       "Protocolo de retorno seguro a clases presenciales": true
     }
   },
+  "https://informacionpublica.paraguay.gov.py/public/20091717-Constitucin1870pdf-Constitucin1870.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1870": false,
+      "La educación primaria será obligatoria": false,
+      "Noviembre de 1870": false
+    }
+  },
   "https://informacionpublica.paraguay.gov.py/public/2025/1740418989_1_89.7691963-2024-RAMIREZ.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -499,6 +513,28 @@
       "Agenda Educativa 2013-2018": true
     }
   },
+  "https://portalguarani.com/1059_celsa_speratti__.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1909": true,
+      "1887 (junio, 10)": true,
+      "Se dicta la ley de obligatoriedad de la instrucción primaria": true,
+      "precepto modificado y ampliado por la de": true,
+      "Educación Obligatoria": true
+    }
+  },
+  "https://portalguarani.com/detalles_museos_exposiciones.php?id=27&id_exposicion=335": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1870": true,
+      "La educación primaria será obligatoria": true,
+      "25 de Noviembre de 1870": true
+    }
+  },
   "https://publications.iadb.org/publications/english/document/Inter-American-Development-Bank-Sixth-Annual-Report-1965.pdf": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -546,6 +582,15 @@
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-04",
     "checks": {}
+  },
+  "https://scielo.iics.una.py/scielo.php?lang=es&pid=S2414-89382023000100075&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "En 1828 emite un Bando": true,
+      "educación primaria en obligatoria": true
+    }
   },
   "https://search.worldbank.org/api/v2/projects?id=P007857&format=json&fl=id%2Cproject_name%2Cboardapprovaldate%2Cclosingdate%2Cstatus%2Cproject_abstract%2Cloan_numbers%2Cimpagency": {
     "status": 200,
@@ -961,6 +1006,26 @@
       "Plan Nacional de Desarrollo Educativo 2040": true
     }
   },
+  "https://www.academia.edu/180724761/Mboe_Introducci%C3%B3n_a_la_historia_de_la_educaci%C3%B3n_paraguaya": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "El 24 de mayo de 1884": false,
+      "municipalización de las escuelas": false,
+      "derogación de la ley de 1884": false,
+      "separa el área de Educación de los ministerios de Justicia y Culto": false,
+      "13 de agosto de 1943": false,
+      "Este Consejo fue luego remplazado por el Consejo Nacional de Educación": false,
+      "12 de julio de 1882": false,
+      "Escuela de Derecho anexa al Colegio Nacional": false,
+      "El 24 de mayo de 1884, se introdujo la municipalización de las escuelas": false,
+      "también implicó la derogación de la ley de 1884": false,
+      "La ley de 1887 estableció la educación primaria obligatoria": false,
+      "Por Ley del 15 de julio de 1899 se creó la estructura institucional": false,
+      "en 1909, con la sanción de la Ley de Educación Obligatoria": false
+    }
+  },
   "https://www.aneaes.gov.py/nomina-de-universidades-del-sector-oficial-y-privado-con-marco-legal-de-aprobacion-para-su-funcionamiento/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1072,6 +1137,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "Reforma Educativa con Énfasis en la Educación Media": true
+    }
+  },
+  "https://www.bacn.gov.py/leyes-paraguayas/2302/ley-n-2242-promulgacion-de-la-nueva-constitucion-nacional": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2242/1940": true,
+      "caducidad de la Constitución de 1870": true
     }
   },
   "https://www.bacn.gov.py/leyes-paraguayas/2379/ley-n-253-crea-el-servicio-nacional-de-promocion-profesional": {
@@ -1276,6 +1350,18 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "el seminario de San Carlos fue suprimido en el año 1823": false
+    }
+  },
+  "https://www.bcp.gov.py/documents/72307/735912/Parecer%2BHist%C3%B3rico%2Bsobre%2Bfamilia%2Bde%2Bbilletes.pdf/9cd8a3b9-98e3-c497-918b-18191bf94a69?t=1790879622736.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "21 de febrero de 1896": false,
+      "Escuela Normal de Maestros": false,
+      "40 becas": false,
+      "7 de marzo de 1896": false,
+      "fundación de la Escuela Normal de Maestras": false
     }
   },
   "https://www.cepb.una.py/web/index.php/home": {
@@ -1527,6 +1613,94 @@
       "Real Colegio Seminario de San Carlos": true
     }
   },
+  "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto del 7 de marzo de 1870": true,
+      "las casas de propiedad fiscal": true,
+      "23 de Abril de 1872": true,
+      "El Consejo de Instrucción Pública, creado por Decreto del Gobierno": true,
+      "REGLAMENTO GENERAL PARA LAS ESCUELAS PÚBLICAS": true,
+      "23 de Diciembre de 1881": true,
+      "La Instrucción Primaria y Pública constará de tres grados": true
+    }
+  },
+  "https://www.portalguarani.com/590_dionisio_gonzalez_torres__/18953_investigando_en_la_historia_1974__por_dionisio_m_gonzalez_torres.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "clausurada a partir del 1° de noviembre de 1884": true,
+      "reabierta el 15 de julio de 1888": true
+    }
+  },
+  "https://www.portalguarani.com/672_mary_monte_de_lopez_moreira/14369_adela_y_celsa_speratti__pioneras_del_magisterio_nacional_2011__autora_mary_monte_de_lopez_moreira.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "21 de febrero de 1896": true,
+      "Escuela Normal de Maestros": true,
+      "40 becas": true,
+      "7 de marzo de ese mismo año": true,
+      "fundación de la Escuela Normal de Maestras": true
+    }
+  },
+  "https://www.portalguarani.com/efemerides/1406_el_12_de_julio_se_funda_la_escuela_de_derecho_bajo_la_direccion_de_benjamin_aceval.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "12 de julio de 1882": true,
+      "Escuela de Derecho": true
+    }
+  },
+  "https://www.portalguarani.com/verpdf.php?f=L1dPUFJNU0tMT1JQRS9QU0FSVEdWR1ZCQjk4OS9EQVZJRCBWRUxBWlFVRVogU0VJRkVSSEVMRC9SRUxBQ0lPTkVTIEVOVFJFIEFVVE9SSVRBUklTTU8gLSBTRUdVTkRPIFZPTFVNRU4gLSBEQVZJRCBWRUxBWlFVRVogU0VJRkVSSEVMRCAtIEFOTyAyMDE4IC0gUE9SVEFMR1VBUkFOSS5wZGY%3D": {
+    "status": 403,
+    "contentType": "text/plain; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Escuela de Derecho": false,
+      "base a la Facultad de Derecho y a la Universidad Nacional de Asunción": false,
+      "24 de setiembre de 1889": false,
+      "Decreto No. 3422 del 6 de agosto de 1936": false,
+      "se restablecieron las funciones del Consejo Nacional de Educación": false,
+      "estructura que finalmente desaparecería": false
+    }
+  },
+  "https://www.redalyc.org/pdf/184/18426920002.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ambas escuelas fueron unificadas en un único instituto en 1909": true
+    }
+  },
+  "https://www.serpajpy.org.py/upload/pdf/pdf-0a4-Autoritarismo-y-Educacio%CC%81n-Vol.II_.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto-Ley del 13 de agosto de 1943, que crea el Ministerio de Educación": true,
+      "Ministerio de Instrucción Pública, Justicia y Culto, primero": true,
+      "base a la Facultad de Derecho y a la Universidad Nacional de Asunción": true,
+      "Ley del 24 de setiembre de 1889": true,
+      "Decreto No. 3422 del 6 de agosto de 1936": true,
+      "las funciones del Consejo Nacional de Educación, estructura que finalmente desaparecería": true,
+      "se suprimió definitivamente el Consejo Nacional de Educación": true
+    }
+  },
+  "https://www.serpajpy.org.py/upload/pdf/pdf-3b1-Autoritarismo-y-Educacio%CC%81n.-Volumen-I.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "A fines de 1887, entonces, se re-organiza el sistema educativo": true,
+      "Departamento General de Educación": true
+    }
+  },
   "https://www.una.py/aula-pyahu-proyecto-de-formacion-de-capacidades-docentes-cerro-con-un-99-de-objetivos-logrados": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1558,6 +1732,24 @@
       "Se reforma el régimen universitario": true,
       "Se reforma el régimen universitario, otorgándose autonomía a la Universidad": true,
       "Se funda la Universidad Nacional de Asunción por Ley de “Enseñanza Secundaria y Superior” el 24 de septiembre de 1889": true
+    }
+  },
+  "https://www.unae.edu.py/biblio/images/libros/David%20Vel%C3%A1zquez%20Seiferheld%20-%20Mbo%27e.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "El 24 de mayo de 1884": false,
+      "municipalización de las escuelas": false,
+      "derogación de la ley de 1884": false,
+      "separa el área de Educación de los ministerios de Justicia y Culto": false,
+      "13 de agosto de 1943": false,
+      "Este Consejo fue luego remplazado por el Consejo Nacional de Educación": false,
+      "El 24 de mayo de 1884, se introdujo la municipalización de las escuelas": false,
+      "también implicó la derogación de la ley de 1884": false,
+      "La ley de 1887 estableció la educación primaria obligatoria": false,
+      "Por Ley del 15 de julio de 1899 se creó la estructura institucional": false,
+      "en 1909, con la sanción de la Ley de Educación Obligatoria": false
     }
   },
   "https://www.unevaluation.org/member_publications/evaluacion-conjunta-final-estrategica-del-plan-nacional-de-desarrollo-integral": {
