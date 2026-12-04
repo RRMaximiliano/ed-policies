@@ -1,0 +1,138 @@
+{
+  "base": "d2fc6f8b",
+  "model": "claude-opus-5-5 (group r10-1)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 10: two listed entries whose studies could not be opened before, now read from copies the operator opened through the Harvard library. One upgraded (Dominica school feeding, low), one declined again (Radio Sutatenza, could not open the comparison study).",
+  "results": [
+    {
+      "id": "dominica-school-feeding-programme-1991",
+      "upgrade": true,
+      "entry": {
+        "id": "dominica-school-feeding-programme-1991",
+        "entryType": "documented",
+        "name": "School Feeding Programme",
+        "nameLocal": "School Feeding Programme",
+        "country": "dominica",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1991,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "low-income"
+        ],
+        "summaryShort": "Serves a daily lunch to pupils in a growing set of primary schools, which the Ministry of Education adds by community poverty and how far pupils walk to school.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://news.gov.dm/news/news-items/governments-school-feeding-programme-a-costly-necessity",
+            "label": "Dominica Government Information Service",
+            "accessed": "2026-12-02"
+          },
+          {
+            "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2FWG.6%2F47%2FDMA%2F1&t=pdf",
+            "label": "United Nations, national report",
+            "accessed": "2026-12-02"
+          },
+          {
+            "url": "https://doi.org/10.1097/TIN.0b013e3182542139",
+            "label": "Topics in Clinical Nutrition",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/dominica-round4.json"
+        },
+        "summaryLong": "Dominica's School Feeding Programme serves a cooked lunch in public primary schools. The Ministry of Education runs it; the government information service dates it to 1991, when it was set up under the World Food Programme, while a 2012 study by researchers working with the ministry says school feeding in Dominica began in the 1980s. The programme has never covered every school. It operated in 7 primary schools in the mid-2000s and in 30 in 2014, with more schools added each year as funds allowed, because each new school needs a kitchen, water, refrigerators and stoves that meet the standards of the Environmental Health Department.\n\nSchools join the programme on the basis of the poverty of their community, as measured in the national poverty assessment, and the distance pupils walk to school. Within a school the meal is open to every pupil regardless of family income. In 2014 parents paid one dollar a day per child, and the government spent over 200,000 dollars a year on food, plus the cost of kitchen equipment and repairs. The government lists school feeding among the safety net programmes it uses to widen access to education.",
+        "objectives": [
+          "Provide one third of pupils' daily protein and energy needs through an affordable lunch",
+          "Improve food security and the availability of food for primary school children",
+          "Keep pupils who live far from school at school under supervision over lunch, so they return for the afternoon lessons"
+        ],
+        "mechanisms": "The Ministry of Education's programme coordinator trains the cooks and reviews the menus with them. Each participating school has a head cook supervised by the principal, and parents are recruited as helpers and certified as food handlers. Menus are built on local, healthy and balanced food. Parents pay a small daily fee per child and the government pays the rest of the food bill and the kitchen equipment. The ministry adds schools each year in order of priority, set by community poverty and the distance pupils walk, and once a school joins, all its pupils can eat.",
+        "impactSummary": "One study compares children in schools with and without the programme. Wall-Bassett and coauthors measured height, weight and triceps skinfold and took 24-hour diet recalls of pupils in grades 2 to 5 at 10 primary schools in three parishes, chosen by the Ministry of Education: 4 schools with the programme and 6 without it of similar enrollment, with 199 children in October 2005 and 197 in November 2006 (172 in both years). They found no significant difference between the two groups in any body measure (the paper gives no estimates for this comparison) or in intake of energy or any of 14 nutrients in either year. The design cannot show whether the meals work: the programme schools were chosen because their communities were poorer and their pupils walked farther, there is no measure from before the programme, the sample is small and was not drawn at random, and the authors note that the meals were not standardized across schools.",
+        "keyOutcomes": [
+          {
+            "metric": "Height, weight, body mass index and triceps skinfold, programme schools against schools without the programme",
+            "effect": "No significant difference in 2005 or 2006; no estimates reported",
+            "source": "Wall-Bassett et al. 2012"
+          },
+          {
+            "metric": "Daily energy intake from a 24-hour recall, 2005, programme schools against schools without",
+            "effect": "1,898 against 2,265 kcal (76 and 110 children), not significant",
+            "source": "Wall-Bassett et al. 2012"
+          },
+          {
+            "metric": "Daily energy intake from a 24-hour recall, 2006, programme schools against schools without",
+            "effect": "1,810 against 1,872 kcal (78 and 108 children), not significant",
+            "source": "Wall-Bassett et al. 2012"
+          },
+          {
+            "metric": "Intake of 14 nutrients, including protein, calcium, iron, folate and vitamin A",
+            "effect": "No significant difference in either year",
+            "source": "Wall-Bassett et al. 2012"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Elizabeth D. Wall-Bassett, M. Elizabeth Kunkel, Pamela K. Guiste, Patrick D. Gerard, Xiangming Fang and Jacqueline Lancaster Prevost",
+            "year": 2012,
+            "title": "Anthropometric Status and Nutrient Intake of Dominican Children in Schools With and Without School Feeding Programs",
+            "methodology": "descriptive",
+            "journal": "Topics in Clinical Nutrition 27(2): 85-94",
+            "doi": "10.1097/TIN.0b013e3182542139",
+            "url": "https://doi.org/10.1097/TIN.0b013e3182542139",
+            "keyFinding": "In 10 primary schools in three parishes, 4 with the programme and 6 without it, matched on enrollment, children in grades 2 to 5 measured in 2005 (199) and 2006 (197) showed no significant difference by programme in height, weight, body mass index or skinfold, or in intake of energy and 14 nutrients from 24-hour recalls. Programme schools were selected for poverty and walking distance and there is no baseline."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Government Information Service, Dominica",
+            "year": 2014,
+            "title": "Government's school feeding programme: a costly necessity",
+            "source": "Dominica News Online, Government Information Service, 19 February 2014",
+            "url": "https://news.gov.dm/news/news-items/governments-school-feeding-programme-a-costly-necessity"
+          },
+          {
+            "authors": "Government of Dominica",
+            "year": 2024,
+            "title": "National report submitted to the Universal Periodic Review, fourth cycle (A/HRC/WG.6/47/DMA/1)",
+            "source": "United Nations Human Rights Council",
+            "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2FHRC%2FWG.6%2F47%2FDMA%2F1&t=pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read Wall-Bassett et al. 2012 in full (operator copy through the Harvard library): procedures, statistical analysis, findings and the Table of nutrient intakes by programme status.",
+        "Kept it as descriptive: a cross-sectional comparison of 4 programme schools with 6 schools without the programme, matched on enrollment, in a convenience sample chosen by the Ministry of Education, measured in 2005 and 2006. It compares means by t test or analysis of variance; the regressions control for programme status but report no programme coefficient.",
+        "Read the programme columns of the Table: every value carries the same letter, so no programme difference is significant. The Table lists 186 children in 2005 (76 with the programme, 110 without) against 199 in the text, and its year 2 total (85) does not match its own columns (78 and 108); keyOutcomes use the column counts.",
+        "The paper reports the anthropometric comparison by programme only as not significant, with no estimates; keyOutcomes say so.",
+        "Rated low: one descriptive study with a null finding, from a design in which programme schools were targeted at poorer communities and farther walks, with no baseline. The impactSummary says the design cannot show whether the meals work.",
+        "Noted that coauthor Pamela Guiste coordinates the programme at the Ministry of Education (Government Information Service, 2014); the study was done to help the ministry prioritize schools.",
+        "Did not add Wall-Bassett, Vander Mey and Guiste 2012 (food security, Journal of Hunger and Environmental Nutrition): not opened.",
+        "Wrote summaryLong, objectives and mechanisms from the 2014 Government Information Service article, the 2024 UN national report and the study's description of the programme; rewrote summaryShort to say how schools are chosen.",
+        "Added the study DOI to sources, since it describes the programme's goals and coverage.",
+        "Duplicate check: no documented Dominica entry exists."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Wall-Bassett, Vander Mey and Guiste 2012, the food security paper on the same schools, was not opened (paywalled, academia.edu copy needs a login)."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "colombia-escuelas-radiofonicas-de-radio-sutatenza-1947",
+      "why": "Could not open the study: Cortés 2019, now read in full, is a history built on oral testimony and archives with no effect estimate; the World Bank's Radio for Education and Development (Spain, Jamison and McAnany 1977, Staff Working Paper 266) has no ACPO case study, only passing mentions; the comparison study that exists, Musto et al. 1971 (Los medios de comunicación social al servicio del desarrollo rural, a field survey comparing radio school pupils, regular listeners and non-listeners on adopting innovations), has no copy online, and UNESCO's 1972 IIEP seminar report gives only its direction (pupils more innovative) with no numbers, as it does for ACPO's own studies by Bernal and Ferrer."
+    }
+  ]
+}
