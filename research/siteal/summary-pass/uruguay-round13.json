@@ -1,0 +1,125 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "uruguay-bases-constitutivas-de-los-internatos-normales-1882",
+   "verdict": "OVERSTATES",
+   "current": "Established the basis for national boarding schools for prospective primary teachers, putting the women’s school into operation first.",
+   "proposedSummary": "Provided for national boarding normal schools for women and men in Montevideo, each admitting three students from every department, and set their admission and service rules.",
+   "evidenceUrl": "https://repositorio.cfe.edu.uy/bitstream/handle/123456789/506/Basilio%2CJ.1882.pdf?isAllowed=y&sequence=2",
+   "evidenceQuote": "los Internatos de Señoritas y Varones se instalarán en Montevideo con la finalidad de “preparar los alumnos para la carrera del magisterio”",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Bases Constitutivas de los Internatos Normales de 26 de enero de 1882",
+     "correct": "Bases Constitutivas de los Internatos Normales, Dirección General de Instrucción Pública, sesión de 26 de enero de 1882",
+     "evidenceUrl": "https://repositorio.cfe.edu.uy/bitstream/handle/123456789/506/Basilio%2CJ.1882.pdf?isAllowed=y&sequence=2",
+     "note": "Adopted by the Dirección General de Instrucción Pública (Libro de Actas, sesión ordinaria N° 4, 26 de enero de 1882), not by an executive decree; the type stays decree, the closest allowed value."
+    }
+   ],
+   "note": "The bases did not put the women’s school into operation; Jacobo Varela’s initiative opened it on 15 May 1882 and the men’s school opened in 1891. Not an operating rule: article 1 creates the two national schools."
+  },
+  {
+   "id": "uruguay-decreto-de-13-de-setiembre-de-1847-1847",
+   "verdict": "OK",
+   "current": "Created an institute to promote and standardize public instruction, particularly primary schooling.",
+   "evidenceUrl": "https://www.gub.uy/ministerio-educacion-cultura/institucional/creacion-evolucion-historica",
+   "evidenceQuote": "el Instituto de Instrucción Pública creado por el Decreto de 13 de setiembre de 1847",
+   "note": "Delio gives 9 September and Demarco 13 May; the ministry’s official history (13 September) is kept. Ended by the decree of 14 April 1875 that suppressed it."
+  },
+  {
+   "id": "uruguay-decreto-de-14-de-abril-de-1875-1875",
+   "verdict": "UNDERSTATES",
+   "current": "Transferred the duties of the dissolved Institute of Public Instruction to the education commission of Montevideo’s administrative board.",
+   "proposedSummary": "Abolished the Institute of Public Instruction and assigned its functions to the public instruction commission of the Montevideo administrative board.",
+   "evidenceUrl": "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",
+   "evidenceQuote": "quedará \"encargada de su cometido la Comisión de Instrucción Pública. perteneciente a la Junta Económico-Administrativa de la Capital\"",
+   "note": "The decree itself suppressed the institute; the summary treated the dissolution as a prior fact."
+  },
+  {
+   "id": "uruguay-decreto-de-16-de-mayo-de-1827-sobre-instruccion-1827",
+   "verdict": "UNDERSTATES",
+   "current": "Guaranteed free public primary instruction in the Provincia Oriental.",
+   "proposedSummary": "Ordered publicly funded Lancaster-method primary schools in the departmental head towns of the Provincia Oriental and admitted every child aged seven or older free of charge.",
+   "evidenceUrl": "https://repositorio.cfe.edu.uy/bitstream/handle/123456789/2609/Historia%20Educaci%C3%B3n%2C%20Espiga%2C%202.pdf?isAllowed=y&sequence=2",
+   "evidenceQuote": "disponía en su artículo 1.o el establecimiento de escuelas en cada uno de los pueblos de la campaña cabezas de departamento ... por el artículo 3.o se establecía la gratuidad y la edad de ingreso",
+   "note": "Delio quotes the same decree: schools \"a costa de los fondos públicos ... bajo el método lancasteriano\". The companion normal-school decree of the same day stays held."
+  },
+  {
+   "id": "uruguay-decreto-de-6-de-febrero-de-1891-1891",
+   "verdict": "OK",
+   "current": "Created the Ministry of Development and assigned it public instruction alongside public works, communications, agriculture and industry.",
+   "evidenceUrl": "https://www.gub.uy/ministerio-educacion-cultura/institucional/creacion-evolucion-historica",
+   "evidenceQuote": "El Decreto de 6 de febrero de 1891 sustituye al anterior y crea el Ministerio de Fomento, al que correspondían todos los asuntos relativos a la Instrucción y Obras Públicas",
+   "note": "Law 3.147 of 12 March 1907 replaced it (same page); consistent with the existing Ley 1.603 row ending in 1891."
+  },
+  {
+   "id": "uruguay-decreto-de-22-de-octubre-de-1850-1850",
+   "verdict": "OK",
+   "current": "Reserved university teaching to the official university.",
+   "evidenceUrl": "https://www.memoria.fahce.unlp.edu.ar/tesis/te.196/te.196.pdf",
+   "evidenceQuote": "1850 (octubre - 22): Decreto de monopolio oficial de la enseñanza universitaria",
+   "recordProblems": [
+    {
+     "field": "nameLocal",
+     "current": "Decreto de octubre de 1850",
+     "correct": "Decreto de 22 de octubre de 1850",
+     "evidenceUrl": "https://www.memoria.fahce.unlp.edu.ar/tesis/te.196/te.196.pdf",
+     "note": "The yearUrl chronology gives the day; the id changes accordingly."
+    }
+   ],
+   "note": "Renamed: the old id was uruguay-decreto-de-octubre-de-1850-1850. End at Law 1.825 of 1885, which declared teaching free at every level (IMPO summary), accepted."
+  },
+  {
+   "id": "uruguay-ley-de-11-de-junio-de-1833-1833",
+   "verdict": "OK",
+   "current": "Established nine academic chairs and authorized their formal installation once a majority were operating.",
+   "evidenceUrl": "https://udelar.edu.uy/historia",
+   "evidenceQuote": "Esta ley dispuso la creación de nueve cátedras y establecía que el Presidente de la República decretaría formalmente su instalación una vez que la mayoría estuviera funcionando",
+   "note": "Founding law of the Casa de Estudios Generales, a body distinct from the university installed in 1849 (existing row); the 1838 Oribe decree converted it. Not a duplicate."
+  },
+  {
+   "id": "uruguay-ley-de-9-de-febrero-de-1826-1826",
+   "verdict": "OK",
+   "current": "Ordered first-letters schools using mutual instruction in the towns of the Provincia Oriental under a common director.",
+   "evidenceUrl": "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",
+   "evidenceQuote": "Se establecerán escuelas de primeras letras en todos los pueblos de la Provincia, por el nuevo y acreditado sistema de enseñanza mutua",
+   "note": "An act of the Provincia Oriental’s own legislature: in scope."
+  },
+  {
+   "id": "uruguay-ley-de-educacion-comun-1877",
+   "verdict": "OK",
+   "current": "Made primary education free and compulsory and established the government structure for providing and supervising it.",
+   "evidenceUrl": "https://www.impo.com.uy/bases/leyes/1350-1877",
+   "evidenceQuote": "Dispónese que la enseñanza primaria será obligatoria y gratuita y reglaméntase la organización de este servicio",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1885,
+     "correct": null,
+     "evidenceUrl": "https://www.impo.com.uy/bases/leyes/1770-1885",
+     "note": "IMPO: \"Modifícanse determinados artículos de la Ley Nº 1.350\" and it annotates articles 1 to 3, 6, 7, 25, 28, 34, 35, 47 and 51 to 53 to Law 1.770. An amendment of some articles is not a replacement. No named repeal found; yearEnd dropped, statusUrl moved to the IMPO page of Law 1.770."
+    }
+   ],
+   "note": "Round 6 landmark, now listed. Oroño (a thesis footnote) calls Law 1.770 a substitution; the official register says amendment, and it wins."
+  },
+  {
+   "id": "uruguay-ley-n-1-770-1885",
+   "verdict": "OK",
+   "current": "Revised the common education framework and placed teacher appointments and approval of school texts and programs under closer executive oversight.",
+   "evidenceUrl": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/42667/1/Las_representaciones_sociolinguisticas_en_textos_escolares_de_la_educacion%20primaria%20uruguaya_Mariela_Orono.pdf",
+   "evidenceQuote": "contenía la obligación por parte de la Dirección General de Instrucción Pública de solicitar al nuevo ministerio las designaciones definitivas de maestros",
+   "note": "IMPO: it amended articles of Law 1.350 and set up a Dirección General with superintendence over all school authorities. End at the law of 16 July 1897, which Oroño names (citing Legislación escolar, 1904) as its replacement."
+  },
+  {
+   "id": "uruguay-ley-n-1-825-1885",
+   "verdict": "OK",
+   "current": "Reorganized the university under a smaller governing council, established faculty deanships and authorized private teaching at all levels.",
+   "evidenceUrl": "https://udelar.edu.uy/historia",
+   "evidenceQuote": "el Consejo Universitario se redujo de 40 a siete miembros (rector, tres decanos y tres vocales designados por la Sala de Doctores) ... se crearon los decanatos",
+   "note": "IMPO summary confirms free teaching at all levels with public inspection. Udelar dates the period to the organic law of 31 December 1908."
+  }
+ ]
+}

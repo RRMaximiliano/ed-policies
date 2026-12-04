@@ -1,6 +1,6 @@
 {
   "country": "uruguay",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "IIEP-UNESCO SITEAL, Perfil de Uruguay",
@@ -35,12 +35,12 @@
     {
       "title": "Ministerio de Educación y Cultura: A 140 años de la educación del pueblo",
       "url": "https://www.mna.gub.uy/innovaportal/file/11078/1/mec-140-anios-educacion-pueblo.pdf",
-      "covers": "1877-2017 (public school system and vocational education)"
+      "covers": "1826-1899 (historical chapters) and 1877-2017 (public school system and vocational education)"
     },
     {
       "title": "Universidad de la República: Historia de la Udelar",
       "url": "https://udelar.edu.uy/historia",
-      "covers": "1849-1973 (university governance and educational expansion)"
+      "covers": "1833-1899 (founding and first organic regimes) and 1849-1973 (university governance and educational expansion)"
     },
     {
       "title": "ANEP: Escuelas y ruralidad en Uruguay",
@@ -51,31 +51,24 @@
       "title": "INEEd: Evolución de la estructura institucional y de la gestión de la educación pública",
       "url": "https://www.ineed.edu.uy/images/pdf/evolucion-estructura-inst.pdf",
       "covers": "1963-2013 (education governance and planning)"
+    },
+    {
+      "title": "IMPO, Registro de Leyes y Decretos (Ley 1.350 and annotations)",
+      "url": "https://www.impo.com.uy/bases/leyes/1350-1877",
+      "covers": "1877-1885"
+    },
+    {
+      "title": "Silvana Espiga Dorado (ed.), Estudios sobre historia social de la educación en Uruguay, vol. 2",
+      "url": "https://repositorio.cfe.edu.uy/bitstream/handle/123456789/2609/Historia%20Educaci%C3%B3n%2C%20Espiga%2C%202.pdf?isAllowed=y&sequence=2",
+      "covers": "1826-1899 (historical chapters)"
+    },
+    {
+      "title": "José Pedro Varela, Memoria de la Dirección de la Instrucción Pública",
+      "url": "https://anaforas.fic.edu.uy/jspui/handle/123456789/113419",
+      "covers": "1876-1877"
     }
   ],
   "items": [
-    {
-      "name": "Instalación de la Universidad Mayor de la República",
-      "year": 1849,
-      "kind": "institution",
-      "verdict": "present",
-      "id": "uruguay-universidad-mayor-de-la-republica-1849"
-    },
-    {
-      "name": "Ley Nº 1.350 (Educación Común)",
-      "year": 1877,
-      "kind": "law",
-      "verdict": "held",
-      "reason": "IMPO and Alberti’s governance history show Ley 6.627 changed the governing body in 1918 while retaining the management structure. The 1973 law reorganized primary education again. The sources do not date replacement of the full 1877 instrument.",
-      "url": "https://www.impo.com.uy/bases/leyes/1350-1877"
-    },
-    {
-      "name": "Ley Nº 1.603 (Ministerio de Justicia, Culto e Instrucción Pública)",
-      "year": 1883,
-      "kind": "law",
-      "verdict": "present",
-      "id": "uruguay-ley-1-603-1883"
-    },
     {
       "name": "Cursos de Adultos de Enseñanza Primaria",
       "year": 1903,
@@ -673,6 +666,218 @@
       "kind": "plan",
       "verdict": "present",
       "id": "uruguay-segundo-plan-nacional-de-educacion-en-derechos-2026"
+    },
+    {
+      "name": "Sociedad Lancasteriana de Montevideo (apertura de su escuela)",
+      "year": 1821,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "reason": "The society opened one school. The public adoption of mutual instruction across the Provincia Oriental is covered by the 1826 instrument.",
+      "sourceUrl": "https://www.mna.gub.uy/innovaportal/file/11078/1/mec-140-anios-educacion-pueblo.pdf"
+    },
+    {
+      "name": "Ley de 9 de febrero de 1826 (escuelas de primeras letras de enseñanza mutua)",
+      "year": 1826,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "uruguay-ley-de-9-de-febrero-de-1826-1826"
+    },
+    {
+      "name": "Decreto de 16 de mayo de 1827 (Escuela Normal del Estado)",
+      "year": 1827,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The legal history dates the first public normal-school decree. A closure or successor instrument for that initial school remains unverified.",
+      "sourceUrl": "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/"
+    },
+    {
+      "name": "Decreto de 16 de mayo de 1827 (gratuidad de la instrucción primaria)",
+      "year": 1827,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "uruguay-decreto-de-16-de-mayo-de-1827-sobre-instruccion-1827"
+    },
+    {
+      "name": "Ley de 11 de junio de 1833 (Casa de Estudios Generales)",
+      "year": 1833,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "uruguay-ley-de-11-de-junio-de-1833-1833"
+    },
+    {
+      "name": "Decreto de 27 de mayo de 1838 (Universidad Mayor de la República)",
+      "year": 1838,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "The decree transformed the Casa into the same university installed by the existing 1849 record, which explicitly implemented the 1838 measure.",
+      "sourceUrl": "https://udelar.edu.uy/historia"
+    },
+    {
+      "name": "Decreto de 13 de setiembre de 1847 (Instituto de Instrucción Pública)",
+      "year": 1847,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "uruguay-decreto-de-13-de-setiembre-de-1847-1847"
+    },
+    {
+      "name": "Reglamento provisorio de la Enseñanza Primaria de 13 de marzo de 1848",
+      "year": 1848,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "Delio identifies this as a decree regulating primary instruction. Sources describe the 1877 nationwide reorganization but do not clarify when this provisional framework stopped governing primary schools.",
+      "sourceUrl": "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/"
+    },
+    {
+      "name": "Instalación de la Universidad Mayor de la República",
+      "year": 1849,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "present",
+      "id": "uruguay-universidad-mayor-de-la-republica-1849"
+    },
+    {
+      "name": "Reglamento orgánico de la Universidad Mayor de la República de 2 de octubre de 1849",
+      "year": 1849,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "The initial organization accompanies the same 1849 university foundation already represented by the installation record, with common primary, secondary and higher oversight documented in the audit.",
+      "sourceUrl": "https://udelar.edu.uy/historia"
+    },
+    {
+      "name": "Decreto de 22 de octubre de 1850 (monopolio de la enseñanza universitaria)",
+      "year": 1850,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "uruguay-decreto-de-22-de-octubre-de-1850-1850"
+    },
+    {
+      "name": "Decreto de 14 de abril de 1875 (transferencia a la Comisión de Instrucción Pública)",
+      "year": 1875,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "uruguay-decreto-de-14-de-abril-de-1875-1875"
+    },
+    {
+      "name": "Ley Nº 1.350 (Educación Común)",
+      "year": 1877,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "uruguay-ley-de-educacion-comun-1877"
+    },
+    {
+      "name": "Decreto de 31 de diciembre de 1878 (Escuela de Artes y Oficios)",
+      "year": 1878,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "The act allocated building materials for a single school. The later national industrial education system has its own catalog entry.",
+      "sourceUrl": "https://icau.mec.gub.uy/innovaportal/file/54731/1/libro-140-anos-varela.pdf"
+    },
+    {
+      "name": "Ley Nº 1.438 (Escuela de Artes y Oficios)",
+      "year": 1879,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The statute authorized a plan and internal regulations for the School of Arts and Trades.",
+      "sourceUrl": "https://icau.mec.gub.uy/innovaportal/file/54731/1/libro-140-anos-varela.pdf"
+    },
+    {
+      "name": "Bases Constitutivas de los Internatos Normales de 26 de enero de 1882",
+      "year": 1882,
+      "period": "1800-1899",
+      "kind": "other",
+      "verdict": "added",
+      "id": "uruguay-bases-constitutivas-de-los-internatos-normales-1882"
+    },
+    {
+      "name": "Ley Nº 1.603 (Ministerio de Justicia, Culto e Instrucción Pública)",
+      "year": 1883,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "present",
+      "id": "uruguay-ley-1-603-1883"
+    },
+    {
+      "name": "Ley Nº 1.770 (Dirección General de Instrucción Pública)",
+      "year": 1885,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "uruguay-ley-n-1-770-1885"
+    },
+    {
+      "name": "Ley Nº 1.825 (Ley Orgánica de la Universidad de la República)",
+      "year": 1885,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "added",
+      "id": "uruguay-ley-n-1-825-1885"
+    },
+    {
+      "name": "Ley Nº 1.963 (estudios libres de enseñanza secundaria y superior)",
+      "year": 1888,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The university legal history documents the law’s authorization of free-study arrangements. The 1889 legislation addressed the same subject, but the degree of supersession and which provisions carried forward are uncertain.",
+      "sourceUrl": "https://revista.fder.edu.uy/index.php/rfd/article/download/10/10/32"
+    },
+    {
+      "name": "Ley Nº 2.078 (Enseñanza Secundaria y Superior)",
+      "year": 1889,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The statute regulated free study as well as curricula. University legal annotations identify partial repeal. A source establishing the current force or end of its distinct free-study provisions was not located.",
+      "sourceUrl": "https://www.psico.edu.uy/sites/default/files/11.%20leyorganicaudelar.pdf"
+    },
+    {
+      "name": "Decreto de 6 de febrero de 1891 (Ministerio de Fomento)",
+      "year": 1891,
+      "period": "1800-1899",
+      "kind": "decree",
+      "verdict": "added",
+      "id": "uruguay-decreto-de-6-de-febrero-de-1891-1891"
+    },
+    {
+      "name": "Internato Normal de Varones (instalación)",
+      "year": 1891,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "reason": "Implementation of the boarding-school model already established by the 1882 constituting rules. The 1889 decree assigned premises for the boys’ school.",
+      "sourceUrl": "https://iinn.cfe.edu.uy/images/Archivo_Historico/Articulos/breve_historia_de_los_IINN.pdf"
+    },
+    {
+      "name": "Primer Jardín de Infantes (Montevideo)",
+      "year": 1892,
+      "period": "1800-1899",
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "reason": "The establishment of a single kindergarten did not create a national preschool program or governing body.",
+      "sourceUrl": "https://www.mna.gub.uy/innovaportal/file/11078/1/mec-140-anios-educacion-pueblo.pdf"
+    },
+    {
+      "name": "Ley de 16 de julio de 1897 (gobierno de la instrucción primaria)",
+      "year": 1897,
+      "period": "1800-1899",
+      "kind": "law",
+      "verdict": "held",
+      "reason": "Oroño dates this law and identifies it as the replacement for Law 1.770. The full operative text and the endpoint of its provisions remain unverified.",
+      "sourceUrl": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/42667/1/Las_representaciones_sociolinguisticas_en_textos_escolares_de_la_educacion%20primaria%20uruguaya_Mariela_Orono.pdf"
     }
   ]
 }

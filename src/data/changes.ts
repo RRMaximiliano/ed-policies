@@ -20,6 +20,32 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 39,
+    items: [
+      {
+        en: '198 policies from 1800 to 1899 were added in 29 countries, for 2,492 policies in all; the catalog now has 265 policies from the nineteenth century, up from 67. Mexico and Brazil had none and now have 14 and 15. Each country got a landmark list for the century from sources of the time (the official law collections, ministers\' reports, colonial education reports). The new entries include Spain\'s 1812 Cádiz constitution and its schools of first letters, Brazil\'s 1827 law on schools of first letters, Mexico\'s 1867 organic law of public instruction, Haiti\'s 1848 public instruction law, Costa Rica\'s 1869 guarantee of free and compulsory primary schooling, Uruguay\'s 1877 Common Education Law and Trinidad\'s 1851 ward schools.',
+        es: 'Se agregaron 198 políticas de 1800 a 1899 en 29 países, para un total de 2,492 políticas; el catálogo tiene ahora 265 políticas del siglo XIX, frente a 67. México y Brasil no tenían ninguna y ahora tienen 14 y 15. Cada país recibió una lista de referencia para el siglo, tomada de fuentes de la época (las colecciones oficiales de leyes, las memorias de los ministros, los informes coloniales de educación). Entre las nuevas entradas están la Constitución de Cádiz de 1812 y sus escuelas de primeras letras, la ley de Brasil de 1827 sobre escuelas de primeras letras, la ley orgánica de instrucción pública de México de 1867, la ley de instrucción pública de Haití de 1848, la garantía de primaria gratuita y obligatoria de Costa Rica de 1869, la Ley de Educación Común de Uruguay de 1877 y las escuelas de distrito de Trinidad de 1851.',
+      },
+      {
+        en: 'A second model checked every new entry against its sources and removed 27. An instrument that covered several territories is now entered once: the British Parliament\'s 1835 Negro Education Grant appears under Jamaica, with a summary saying it was shared across the British West Indies, rather than eleven times, and the laws of Gran Colombia appear under Colombia. Constitution articles stay only where they set a concrete rule, such as free or compulsory schooling; single schools and duplicate decrees were also removed.',
+        es: 'Un segundo modelo revisó cada entrada nueva contra sus fuentes y eliminó 27. Un instrumento que abarcó varios territorios aparece ahora una sola vez: el Negro Education Grant de 1835 del Parlamento británico figura bajo Jamaica, con un resumen que indica que se repartió entre las Indias Occidentales británicas, en lugar de once veces, y las leyes de la Gran Colombia figuran bajo Colombia. Los artículos constitucionales se conservan solo cuando fijan una regla concreta, como la escuela gratuita u obligatoria; también se eliminaron escuelas individuales y decretos duplicados.',
+      },
+      {
+        en: 'Every new policy was searched for evaluation studies. The 22 candidates found were enrollment counts or graduate tallies with no comparison, so none estimates an effect and all 198 read No evaluation found or Not an impact-evaluation target.',
+        es: 'Se buscaron estudios de evaluación para cada política nueva. Los 22 candidatos encontrados eran conteos de matrícula o de egresados sin comparación, así que ninguno estima un efecto y las 198 dicen No se encontró evaluación o No es objeto de evaluación de impacto.',
+      },
+      {
+        en: 'Corrections to existing entries: Trinidad and Tobago\'s 1891 ordinance is now the amendment it was, with the principal 1890 ordinance as its own entry; Peru\'s 1876 regulation records its interruption in 1884 and restoration in 1885; the Dominican Republic\'s 1866 regulation is now described as the national public education regulation; Colombia\'s education ministry entry records its 1923 reorganization.',
+        es: 'Correcciones a entradas existentes: la ordenanza de 1891 de Trinidad y Tobago figura ahora como la reforma que fue, y la ordenanza principal de 1890 tiene su propia entrada; el reglamento de 1876 del Perú registra su interrupción en 1884 y su restablecimiento en 1885; el reglamento de 1866 de la República Dominicana se describe ahora como el reglamento nacional de educación pública; la entrada del ministerio de educación de Colombia registra su reorganización de 1923.',
+      },
+      {
+        en: 'The colonial-era page now lists 162 catalog policies that started before their country\'s independence, up from 123.',
+        es: 'La página de la época colonial reúne ahora 162 políticas del catálogo iniciadas antes de la independencia de su país, frente a 123.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 36,
     items: [
       {

@@ -24,6 +24,12 @@ const PAPDEF2_STATUS = 'https://www.ibe.unesco.org/sites/default/files/medias/fi
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === 'periodicos.ufsm.br') return 'Educação (Universidade Federal de Santa Maria)';
+  if (host === 'paris8-omekas.s3.nl-ams.scw.cloud') return 'Sylvie Croisy (Université Paris 8)';
+  if (host === 'www.haiti-reference.info') return 'Haiti-Référence (constitutional text)';
+  if (host === 'mjp.univ-perp.fr') return 'Digithèque de matériaux juridiques et politiques, University of Perpignan';
+  if (host === 'tile.loc.gov') return 'Library of Congress (Haitian legislative text)';
+  if (url.includes('/UF/00/07/40/18/')) return 'Vincent and Lhérisson, La législation de l’instruction publique (University of Florida)';
   if (host === "ufdcimages.uflib.ufl.edu") return "Le Moniteur (University of Florida copy)";
   if (host === "www.ueh.edu.ht" || host === "admission.ueh.edu.ht") return "Université d’État d’Haïti";
   if (host === 'www.haiti.org') return 'Embassy of Haiti (MENFP strategy copy)';
@@ -63,6 +69,120 @@ export const documentedDuplicate = {
 };
 
 export const G = [
+  // Round 13 period audit.
+  {
+    name: "Free public instruction in the Constitution of 1816",
+    nameLocal: "Constitution de 1816, article 36",
+    instrument: {"type":"law","reference":"Constitution du 2 juin 1816, art. 36"},
+    yearStart: 1816,
+    yearEnd: 1846,
+    active: false,
+    types: ["access","governance"],
+    pops: ["primary"],
+    summary: "Provided for public instruction open to all citizens, with basic instruction free and schools to be established progressively across the republic.",
+    yearUrl: "https://www.haiti-reference.info/pages/plan/histoire-et-societe/documents-historiques/constitutions/1816-text/",
+    yearExpect: ["Constitution Républicaine revisée en 1816","gratuite à l’égard des parties d’enseignement"],
+    statusUrl: "https://mjp.univ-perp.fr/constit/ht1860.htm",
+    statusExpect: ["Constitution de 1816","1846"],
+    urls: ["https://mjp.univ-perp.fr/constit/ht1843.htm"],
+    note: "The 1816 constitution lapsed in 1843, was restored briefly in 1846 and was then revised by the 1846 text. The end year is the final displacement of the original article.",
+  },
+  {
+    name: "Royal Chamber of Public Instruction",
+    nameLocal: "Ordonnance du 20 novembre 1818",
+    instrument: {"type":"decree","reference":"Ordonnance du 20 novembre 1818 créant la Chambre royale d’Instruction publique"},
+    yearStart: 1818,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","secondary"],
+    summary: "Created a royal chamber to oversee schools and colleges, extend schooling across the northern kingdom, and supervise free instruction in national establishments.",
+    yearUrl: "https://paris8-omekas.s3.nl-ams.scw.cloud/original/73a5eecfdaaa495712e9784493b16f85fa9e35ea.pdf",
+    yearExpect: ["Une ordonnance du 20 novembre 1818 créa la Chambre royale","Nous avons créé et créons une Chambre royale"],
+    statusUrl: "https://paris8-omekas.s3.nl-ams.scw.cloud/original/73a5eecfdaaa495712e9784493b16f85fa9e35ea.pdf",
+    statusExpect: ["Sous Christophe au Nord","1807-1820"],
+    urls: ["https://periodicos.ufsm.br/reveducacao/article/download/96567/70469"],
+    note: "The original ordinance is transcribed in Croisy’s history from the Gazette royale. The chamber belonged to Christophe’s northern monarchy, which ended in 1820. No instrument formally dissolving or replacing the chamber was identified.",
+  },
+  {
+    name: "Public Instruction Law (1820)",
+    nameLocal: "Loi du 4 juillet 1820 sur l’instruction publique",
+    instrument: {"type":"law","reference":"Loi du 4 juillet 1820"},
+    yearStart: 1820,
+    yearEnd: 1848,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","secondary"],
+    summary: "Set up public instruction commissions and provided state-funded primary schools for children of citizens recognized for service to Haiti.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    yearExpect: ["Loi du 4 juillet 1820","sur l’instruction publique"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    statusExpect: ["La présente loi abroge la loi du 4 juillet 1820","le 29 décembre 1848"],
+    urls: ["https://tile.loc.gov/storage-services/service/ll/llscd/20102009666430/20102009666430.pdf"],
+    note: "The contemporaneous Vincent and Lhérisson compilation reprints the 1820 law and Article 146 of the 1848 law, which expressly repealed it.",
+  },
+  {
+    name: "Public Instruction Law (1848)",
+    nameLocal: "Loi du 29 décembre 1848 sur l’instruction publique",
+    instrument: {"type":"law","reference":"Loi du 29 décembre 1848 sur l’instruction publique"},
+    yearStart: 1848,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","secondary","rural"],
+    summary: "Reorganized school oversight, provided for public primary schools in each commune, and called for rural schools and publicly funded places for children of farming families.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    yearExpect: ["Loi du 29 décembre 1848","le 29 décembre 1848"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/00928/1901-11-11.pdf",
+    statusExpect: ["notamment celle du 7 Dt’icembre"],
+    note: "The 1860 law repealed contrary provisions, and the 1878 inspection law reassigned the 1848 law’s oversight powers. Some degree rules survived until 1890. The 1901 law enacted a later general framework, but the date all provisions of the 1848 law ceased to apply remains unverified.",
+  },
+  {
+    name: "Free and compulsory primary instruction in the Constitution of 1874",
+    nameLocal: "Constitution de 1874, article 33",
+    instrument: {"type":"law","reference":"Constitution du 6 août 1874, art. 33"},
+    yearStart: 1874,
+    yearEnd: 1879,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary"],
+    summary: "Declared primary instruction free and compulsory and directed that primary schools be founded progressively in proportion to population.",
+    yearUrl: "https://mjp.univ-perp.fr/constit/ht1874.htm",
+    yearExpect: ["Constitution du 6 août 1874","L’instruction primaire est gratuite et obligatoire"],
+    statusUrl: "https://mjp.univ-perp.fr/constit/ht1879.htm",
+    statusExpect: ["Constitution du 18 décembre 1879","L’instruction publique est gratuite à tous les degrés"],
+    note: "Article 33 is cited as a landmark in the history of compulsory instruction. The 1879 Constitution superseded the 1874 text and provided for free public instruction at all levels.",
+  },
+  {
+    name: "School Supervision and Inspection Law (1878)",
+    nameLocal: "Loi du 29 octobre 1878 sur la surveillance et l’inspection des écoles",
+    instrument: {"type":"law","reference":"Loi du 29 octobre 1878 sur la surveillance et l’inspection des écoles"},
+    yearStart: 1878,
+    yearEnd: 1884,
+    active: false,
+    types: ["governance"],
+    pops: ["primary","secondary"],
+    summary: "Replaced the central school commission with a higher council and assigned oversight of public and private schools to inspectors and local commissions.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    yearExpect: ["le 29 octobre 1878","Le Conseil supérieur remplace la Commission"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    statusExpect: ["loi du 13 septembre","1878 sur la surveillance et l’inspection des écoles","le 2 octobre 1884"],
+    note: "The president promulgated the law on 29 October, after the Senate vote of 13 September. Article 21 of the 1884 inspection law expressly repeals the 1878 law under the September date.",
+  },
+  {
+    name: "School Supervision and Inspection Law (1884)",
+    nameLocal: "Loi du 2 octobre 1884 sur la surveillance et l’inspection des écoles",
+    instrument: {"type":"law","reference":"Loi du 2 octobre 1884 sur la surveillance et l’inspection des écoles"},
+    yearStart: 1884,
+    active: false,
+    types: ["governance"],
+    pops: ["primary","secondary"],
+    summary: "Entrusted the supervision of all public and private schools to a corps of inspectors under the secretary of state and to local commissions in every commune, repealing the 1878 law.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
+    yearExpect: ["le 2 octobre 1884","Loi du 24 septembre 1884","le Conseil supérieur de l’Instruction publique"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
+    statusExpect: ["Vu la Loi du 24 Septembre 1884","Le Service d’Inspection de toutes les"],
+    note: "The 24 September date often used in citations is final passage. The promulgation clause is dated 2 October. The 1946 law cites this act and creates a new national inspection structure, after intervening rural and urban reorganizations. The first full replacement remains unverified.",
+  },
+
   // Round 12 period audit.
   {
     name: "First Higher Normal School order", nameLocal: "Arrêté du 4 mai 1939 instituant une École Normale Supérieure",
@@ -116,16 +236,6 @@ export const G = [
   },
 
   // Historical additions through 1969.
-  {
-    name: "Public Instruction Law (1820)", nameLocal: "Loi du 4 juillet 1820 sur l’instruction publique",
-    instrument: {"type":"law","reference":"Loi du 4 juillet 1820"},
-    yearStart: 1820, active: false,
-    types: ["governance"], pops: ["primary"],
-    summary: "Regulated public instruction.",
-    yearUrl: "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
-    yearExpect: ["loi du 4 juillet 1820 sur l’instruction publique"],
-    note: "The Library of Congress holds the contemporary text. Hannibal Price traces the 1820 school commissions into the public instruction law of 29 December 1848, a candidate successor. The accessible account compares institutional features without identifying a full replacement or repeal.",
-  },
   {
     name: "Public Instruction Law (1860)", nameLocal: "Loi du 7 décembre 1860 sur l’instruction publique",
     instrument: {"type":"law","reference":"Loi du 7 décembre 1860"},

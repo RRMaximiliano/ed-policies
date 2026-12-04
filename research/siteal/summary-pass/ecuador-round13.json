@@ -1,0 +1,117 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "ecuador-ley-sobre-establecimiento-de-escuelas-de-1821",
+   "verdict": "DUPLICATE",
+   "current": "Required elementary schools in settlements with at least one hundred households, set local funding rules and authorized teacher training in the monitorial method.",
+   "evidenceUrl": "https://dspace.espol.edu.ec/bitstream/123456789/3458/1/5985.pdf",
+   "evidenceQuote": "Por esta época la instrucción primaria estaba reglamentada por la ley del 6 de Agosto de 1821",
+   "note": "Removed under the lead ruling (one entry per Gran Colombia instrument); kept as colombia-ley-sobre-establecimiento-de-escuelas-de-1821, whose note records that it still governed Ecuador's primary schools in 1836. Audit item set to present with that id; layer line removed from r13-g4.json. Not in the earlier reader's plan, which named only the Venezuela rows; the ruling covers Ecuador too."
+  },
+  {
+   "id": "ecuador-ley-sobre-organizacion-y-arreglo-de-la-1826",
+   "verdict": "DUPLICATE",
+   "current": "Organized elementary schools, colleges and universities in Gran Colombia, including in the southern departments that became Ecuador.",
+   "evidenceUrl": "https://portal.amelica.org/ameli/journal/619/6194023002/html/",
+   "evidenceQuote": "aprobó, el 18 de marzo de 1826, tanto la primera ley orgánica de la instrucción pública como el decreto que autorizó al Ejecutivo para formar y mandar ejecutar el plan de estudios",
+   "note": "Removed under the lead ruling; kept as colombia-ley-sobre-organizacion-y-arreglo-de-la-1826. Audit item set to present with that id; layer line removed. Ecuador's 1822 deferred item also now points to colombia-decreto-sobre-establecimiento-de-escuelas-1822."
+  },
+  {
+   "id": "ecuador-decreto-organico-de-ensenanza-publica-1836",
+   "verdict": "OK",
+   "current": "Created the General Directorate of Studies and designated the University of Quito as the Central University of the republic.",
+   "evidenceUrl": "https://dspace.espol.edu.ec/bitstream/123456789/3458/1/5985.pdf",
+   "evidenceQuote": "Vicente Rocafuerte dictó ... el Decreto Orgánico de Enseñanza Pública el 20 de Febrero de 1836 ... este decreto creó la Dirección General de Estudios",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1838,
+     "correct": null,
+     "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
+     "note": "\"El reglamento completa la organización que imprimió a la enseñanza el Decreto de 1836\": the 1838 regulation completed the 1836 decree, it did not replace it. No named repeal."
+    }
+   ],
+   "note": "Central University designation confirmed (UEES: \"La Universidad de Quito es la Central de la República del Ecuador\" (Art. 7)). Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-decreto-reglamentario-de-instruccion-publica-1838",
+   "verdict": "OK",
+   "current": "Set up national and provincial oversight of public education and regulated the administration of school funding and institutions.",
+   "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_%28IA_boletndelaacadem78acad%29.pdf",
+   "evidenceQuote": "«Decreto Reglamentario de Instrucción Pública», que expidió Rocafuerte el 9 de Agosto de 1838 y que rigió durante cinco lustros ... Las autoridades del ramo eran las siguientes: el Director y Subdirector Generales de Estudios; los Subdirectores de Instrucción Pública, que debía haber en Cuenca y Guayaquil y los Inspectores",
+   "note": "End 1863 kept under the successor rule (25 years reaches the 1863 organic law; the same article quotes Cevallos on the plans in force before 1863). The note's claim about Quevedo naming the successor is not in any cited source and was replaced. Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-ley-organica-de-instruccion-publica-1863",
+   "verdict": "OK",
+   "current": "Organized public instruction under a central council and provincial academic bodies and assigned municipalities responsibilities for elementary schools.",
+   "evidenceUrl": "https://dspace.espol.edu.ec/bitstream/123456789/3458/1/5985.pdf",
+   "evidenceQuote": "el decreto de 1863 descentralizó el servicio casi completamente y constituyó como organismo deliberativo autónomo, el Consejo General, presidido por el Ministro del ramo",
+   "note": "No end year: Terán Najas says the 1869 measure left the organic law intact where compatible. Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-decreto-de-creacion-de-las-corporaciones-1867",
+   "verdict": "OK",
+   "current": "Established university corporations in Guayaquil and Cuenca and empowered them to grant academic degrees.",
+   "evidenceUrl": "https://publicaciones.ucuenca.edu.ec/ojs/index.php/pucara/article/download/3267/4309?inline=1",
+   "evidenceQuote": "se quebrantó la institucionalidad universitaria nacional con la extinción de las noveles Corporaciones de Cuenca y Guayaquil y la clausura de la Universidad Central del Ecuador por ser \"innecesaria\", condición que se mantuvo de 1869 a 1875",
+   "note": "End 1869 confirmed (the 1869 law extinguished the corporations). Layer institution confirmed."
+  },
+  {
+   "id": "ecuador-ley-organica-de-instruccion-publica-1869",
+   "verdict": "UNDERSTATES",
+   "current": "Centralized public instruction, gave Catholic authorities a formal role and reorganized higher education.",
+   "proposedSummary": "Centralized public instruction under a General Council that included the archbishop, abolished the university corporations and attached the university faculties to the national colleges.",
+   "evidenceUrl": "https://publicaciones.ucuenca.edu.ec/ojs/index.php/pucara/article/download/3267/4309?inline=1",
+   "evidenceQuote": "Consejo General de la Instrucción Pública conformado por el Ministro del Interior, Arzobispo, Rector del Colegio Nacional y de la naciente Escuela Politécnica ... con la mencionada ley las Corporaciones Universitarias con sus instancias respectivas fueron extinguidas y, en su lugar, las facultades existentes ... fueron adscritas a los Colegios Nacionales",
+   "note": "End 1878 kept (successor general law of 1878, which Terán Najas says restored the model García Moreno had eliminated). Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-ley-reformatoria-de-la-instruccion-publica-1871",
+   "verdict": "OVERSTATES",
+   "current": "Made primary education free and compulsory, abolished provincial academic councils and shifted teacher salaries to the national treasury.",
+   "proposedSummary": "Abolished the academic councils, put the government in charge of appointing primary teachers and paid their salaries from the national treasury from 1872.",
+   "evidenceUrl": "https://www.academiahistoria.ec/index.php/boletinesANHE/article/download/84/168",
+   "evidenceQuote": "Ley Reforma de la Educación, 3 de Noviembre de 1871 Art. 16: Quedan suprimidos los Consejos Académicos. El nombramiento de institutores a institutoras se hará por el gobierno ... Art. 15: Los sueldos de los institutores e institutoras serán pagados del tesoro nacional desde 1872 en adelante.",
+   "note": "\"free and compulsory\" comes from García Moreno's message proposing the law, not from the articles quoted; dropped. Kept as its own entry: it changed who ran and paid for primary schools. End 1878 kept. Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-ley-de-instruccion-publica-dada-por-la-asamblea-1878",
+   "verdict": "OVERSTATES",
+   "current": "Reorganized public instruction after García Moreno, reaffirmed free and compulsory primary education and regulated university teaching appointments.",
+   "proposedSummary": "Reorganized public instruction after García Moreno, restoring university boards with their own rectors and requiring competitive examinations for higher education chairs.",
+   "evidenceUrl": "https://publicaciones.ucuenca.edu.ec/ojs/index.php/pucara/article/download/3267/4309?inline=1",
+   "evidenceQuote": "en 1878 cuando el gobierno de Ignacio de Veintimilla ... promulgó la Ley de Instrucción Pública (Asamblea Nacional, 1879) que disponía reconstituir la institucionalidad de las Juntas Universitarias con sus respectivos rectores",
+   "note": "Free and compulsory primary education is in article 17 of the 1878 Constitution (Terán Najas), not shown for this law; replaced with what the law did (Cuenca history; art. 61 on competitive examinations for chairs in the UCE bulletin). End 1892 kept (new organic law of 1892). Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-ley-organica-de-instruccion-publica-1892",
+   "verdict": "OK",
+   "current": "Set the governing rules for primary, secondary and higher instruction under the late nineteenth-century education administration.",
+   "evidenceUrl": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/a45aa90d-991f-4565-9678-910a577b00a7/content",
+   "evidenceQuote": "Esto contradecía la Ley Orgánica de 1897 que reemplazó la de 1892",
+   "note": "Year confirmed by the Central University's receipt of the new organic law in November 1892. Layer framework confirmed."
+  },
+  {
+   "id": "ecuador-decreto-de-creacion-del-instituto-nacional-mejia-1897",
+   "verdict": "UNDERSTATES",
+   "current": "Created the National Mejía Institute in Quito with primary, secondary and proposed normal sections for training future teachers.",
+   "proposedSummary": "Created the National Mejía Institute in Quito, a secular public institute planned with primary, secondary and normal sections; the normal section was later dropped.",
+   "evidenceUrl": "https://www.flacso.edu.ec/portal/files/docs/antgengoetschel.pdf",
+   "evidenceQuote": "En junio de 1897 se fundó el Instituto Nacional Mejía, como un avance en la enseñanza laica. Debía comprender los ciclos de primaria, secundaria y normal para la preparación del nuevo magisterio del Estado, pero después se descartó la sección normal",
+   "note": "Scope: kept as a national institute founded by an act of the Constituent Assembly with a planned national normal section (round 12 rule on national institutes), though it operated mainly as a secondary school; flag for the lead if single-school precedent should win. Layer institution confirmed."
+  },
+  {
+   "id": "ecuador-ley-de-instruccion-publica-1897",
+   "verdict": "OVERSTATES",
+   "current": "Reorganized oversight of public education under civil authorities, retaining religious instruction and providing for the universities of Guayaquil and Cuenca.",
+   "proposedSummary": "Restored decentralized management of primary schooling and made the General Council of Public Instruction the highest education authority in place of the ministry.",
+   "evidenceUrl": "https://oai.e-spacio.uned.es/server/api/core/bitstreams/a45aa90d-991f-4565-9678-910a577b00a7/content",
+   "evidenceQuote": "la nueva ley orgánica de 1897 había restablecido un tipo de gestión descentralizada para la enseñanza primaria, similar a la existente antes de la reforma garciana, lo que restaba rectoría al ministro de Instrucción pública, cuyas funciones se absorbían en el Consejo General de Instrucción Pública",
+   "note": "\"retaining religious instruction\" and \"providing for the universities of Guayaquil and Cuenca\" are not in the cited sources; replaced. The ESPOL thesis adds that the General Council again became the highest authority in place of the Secretariat of Public Instruction. No end year: the UASB article calls the 1901 law the first liberal education law, so whether it replaced the 1897 law stays unsettled. Layer framework confirmed."
+  }
+ ]
+}

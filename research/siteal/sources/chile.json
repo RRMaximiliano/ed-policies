@@ -471,6 +471,15 @@
     },
     "error": "curl: (28) Failed to connect to estudiantesextranjeros.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://historiadelaeducacion.cl/index.php/home/article/download/183/253?inline=1": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1981, independizado mediante Decreto con Fuerza de Ley": true,
+      "Academia Superior de Ciencias Pedagógicas de Santiago": true
+    }
+  },
   "https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-entrega-resultados-de-levantamiento-de-datos-a-becas-chile-y-anuncian-ajustes-del-instrumento": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1400,6 +1409,20 @@
       "Ley Orgánica Constitucional de Enseñanza": true
     }
   },
+  "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F28496%2F1%2FN_01_20_La_educacion_en_la_historia_constitucional_chilena.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "154": true,
+      "Constitución de 1833": true,
+      "artículo 153": true,
+      "reforma constitucional de 1874 incorporó": true,
+      "artículo 12, N° 6": true,
+      "La Constitución de 1925 dotó de nuevo contenido a la libertad de enseñanza": true,
+      "N° 7": true
+    }
+  },
   "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1407,7 +1430,9 @@
     "checks": {
       "Plan Extraordinario de Enseñanza Primaria": true,
       "3 de noviembre de 1964": true,
-      "se aplicó durante el año 1965": true
+      "se aplicó durante el año 1965": true,
+      "febrero de 1837 de la primera Ley de Ministerios": true,
+      "Justicia, Culto e Instrucción": true
     }
   },
   "https://oei.int/wp-content/uploads/2023/06/infancia-en-iberoamerica-experiencias-de-colaboracion-entre-familia-y-escuela.pdf": {
@@ -1468,6 +1493,15 @@
       "la última en el año 2002": true
     }
   },
+  "https://ri.conicet.gov.ar/server/api/core/bitstreams/beff6486-3d54-4794-922d-81e75e9ecfd9/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "abandonándose este nuevo sistema de enseñanza": true,
+      "en noviembre de ese mismo año se decretó la asistencia": true
+    }
+  },
   "https://rural.mineduc.cl/2026/01/26/politica-nacional-de-educacion-en-territorios-rurales-avances-en-mesas-estrategicas/": {
     "status": 0,
     "contentType": null,
@@ -1485,6 +1519,17 @@
     "checks": {
       "Equipamiento para establecimientos de Educación Media Técnico Profesional": false,
       "Cuenta Pública 2025": false
+    }
+  },
+  "https://scielo.conicyt.cl/scielo.php?pid=S0717-71942006000200005&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de enero de 1872": true,
+      "libertad de exámenes": true,
+      "Había sido reemplazado en enero de 1874 por un nuevo decreto": true,
+      "decreto del 10 de enero de 1874": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P077282&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,sector1,sector2,sector3,sector4,sector5": {
@@ -1864,6 +1909,16 @@
     "checks": {
       "Características del proceso de aplicación Simce 2026": true,
       "Resultados SIMCE e IDPS 2025": true
+    }
+  },
+  "https://www.archivonacional.gob.cl/decreto-ndeg-1113": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto N° 1113": true,
+      "29 de abril de 1889": true,
+      "Instituto Pedagógico": true
     }
   },
   "https://www.ayp.fapyd.unr.edu.ar/index.php/ayp/article/download/219/259/1158": {
@@ -2820,10 +2875,21 @@
   "https://www.memoriachilena.gob.cl/602/w3-article-100627.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "1842": true,
-      "Escuela Normal de Preceptores": true
+      "Escuela Normal de Preceptores": true,
+      "decreto ley el 11 de marzo de 1974": true,
+      "eliminó el sistema de las escuelas normales": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/602/w3-article-3506.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "La Constitución de 1833": true,
+      "llegó a su fin en 1925": true
     }
   },
   "https://www.memoriachilena.gob.cl/602/w3-article-636812.html": {
@@ -2899,6 +2965,24 @@
       "Universidad de San Felipe": true,
       "17 de abril de 1839": true,
       "Queda extinguido desde hoy": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0066604.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "5 de enero de 1854": true,
+      "Escuela Normal de Preceptoras": true
+    }
+  },
+  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0075547.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "22 de noviembre de 1821": true,
+      "Escuela Normal de Enseñanza Mutua": true
     }
   },
   "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=MxUtJqW2ED70JPZnk%2FMN0Q%3D%3D": {
@@ -2985,6 +3069,23 @@
       "1951": true,
       "4.129": true,
       "una nueva versión del mismo Estatuto": true
+    }
+  },
+  "https://www.revistadeeducacion.cl/hitos-de-la-historia-del-mineduc/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Diciembre de 1899": true,
+      "Ley Nº 1.296": true,
+      "Ministerio de Instrucción Pública": true,
+      "30 de noviembre de 1927": true,
+      "creó definitivamente el": true,
+      "Ministerio de Educación Pública": true,
+      "21 de junio de 1887": true,
+      "Se dictó la segunda Ley de Ministerios": true,
+      "Justicia e Instrucción Pública": true,
+      "Ley Nº 1.296 separó al Ministerio de Instrucción Pública del de Justicia": true
     }
   },
   "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/": {

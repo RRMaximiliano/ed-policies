@@ -1,6 +1,6 @@
 {
   "country": "guyana",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "Shifts in Education Policy, Administration and Governance in Guyana 1831-2017, Mark and Barry",
@@ -51,6 +51,36 @@
       "title": "British Guiana Colonial Office, Annual Report for 1959",
       "url": "https://parliament.gov.gy/documents/documents-laid/20085-annual_report_of_british_guiana_1959.pdf",
       "covers": "1958-1959"
+    },
+    {
+      "title": "British Guiana Ministry of Education and Social Development, Triennial Report",
+      "url": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+      "covers": "1825-1899"
+    },
+    {
+      "title": "UNESCO, Report of the Educational Survey Mission to British Guiana",
+      "url": "https://parliament.gov.gy/documents/documents-laid/12315-report_of_the_unesco_educational_survey_mission_to_british_guiana_for_the_year_1963.pdf",
+      "covers": "1876-1899"
+    },
+    {
+      "title": "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A",
+      "url": "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+      "covers": "1835-1837"
+    },
+    {
+      "title": "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant",
+      "url": "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
+      "covers": "1835-1845"
+    },
+    {
+      "title": "A. J. Pound, Supplement to the Magisterial Law of British Guiana",
+      "url": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+      "covers": "1850-1895"
+    },
+    {
+      "title": "J. E. G. de Montmorency, State Intervention in English Education, British Guiana section",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/State_intervention_in_English_education%3B_a_short_history_from_the_earliest_times_down_to_1833_%28IA_stateinterventio00demo%29.pdf",
+      "covers": "1808-1846"
     }
   ],
   "items": [
@@ -59,15 +89,18 @@
       "year": 1876,
       "kind": "law",
       "verdict": "present",
+      "period": "1800-1899",
       "id": "guyana-education-act-1876",
-      "secondRead": "Spot-checked in the round 8 second read: Same Act; no replacement law has passed (the 2014 Education Bill stopped at first reading)."
+      "note": "Flagged present-wrong by the author. Confirmed and fixed in the round 13 second read: Pound’s 1888 chronological list numbers the Elementary Education Ordinance 14 of 1876 and gives No. 3 to the Lunatic Asylum; the reference now gives the contemporary number and the Laws of Guyana citation (Act 3 of 1876, Cap. 39:01). See research/siteal/summary-pass/guyana-round13.json."
     },
     {
       "name": "Government Training College Act",
       "year": 1877,
       "kind": "law",
       "verdict": "present",
-      "id": "guyana-government-training-college-act-1877"
+      "period": "1800-1899",
+      "id": "guyana-government-training-college-act-1877",
+      "note": "Flagged present-wrong by the author. Confirmed and fixed in the round 13 second read: Pound’s 1888 digest cites ord. 6 of 1877, to establish and regulate an institution for the training of teachers for primary schools; the reference now gives that number and the Laws of Guyana citation (Act 2 of 1877, Cap. 39:03). See research/siteal/summary-pass/guyana-round13.json."
     },
     {
       "name": "Industrial Training Act",
@@ -472,6 +505,85 @@
       "verdict": "added",
       "id": "guyana-common-entrance-examination-1960",
       "period": "1900-1969"
+    },
+    {
+      "name": "Office of Inspector of Schools",
+      "year": 1852,
+      "kind": "institution",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+      "reason": "The colonial ministry dates the first appointment to 1852. The instrument creating the office and its separate legal relationship to the Board of Education and the 1876 ordinance remain unverified."
+    },
+    {
+      "name": "Pupil-teacher training system",
+      "year": 1857,
+      "kind": "program",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://guyaneseonline.wordpress.com/2010/11/21/education-system-in-19th-century-british-guiana/",
+      "reason": "The history dates the pupil-teacher system to 1857. The adopting instrument and a source naming or dating its replacement were not found."
+    },
+    {
+      "name": "Mico Charity schools in British Guiana",
+      "year": 1836,
+      "kind": "program",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/State_intervention_in_English_education%3B_a_short_history_from_the_earliest_times_down_to_1833_%28IA_stateinterventio00demo%29.pdf",
+      "reason": "The contemporary educational history dates the schools approximately. The original local authorization or start date and the end of the local network were not identified."
+    },
+    {
+      "name": "Queen’s College Grammar School establishment",
+      "year": 1844,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+      "reason": "The ministry history describes a single secondary school founded by the church. No colony-wide body or program was created."
+    },
+    {
+      "name": "Bishops’ High School establishment",
+      "year": 1870,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+      "reason": "The ministry history identifies a church-founded secondary school. No public instrument created a colony-wide body or program."
+    },
+    {
+      "name": "Education Ordinance No. 6 of 1882",
+      "year": 1882,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+      "reason": "The contemporary digest shows the transfer of Board powers to the Inspector of Schools and expanded authority over grants and regulation. It gives no later repeal, and the current consolidated Education Act does not identify No. 6 as part of the law in force."
+    },
+    {
+      "name": "Negro Education Grant",
+      "year": 1835,
+      "kind": "program",
+      "verdict": "present",
+      "period": "1800-1899",
+      "id": "jamaica-negro-education-grant-1835",
+      "note": "Round 13 second read: one entry for the whole British West Indies (lead ruling on imperial instruments). The 1835 grant was one annual vote of the British Parliament shared among missionary societies, the Mico Charity trustees and several colonial governors; the territorial row guyana-negro-education-grant-1835 was removed in favor of jamaica-negro-education-grant-1835."
+    },
+    {
+      "name": "First Board of Education",
+      "year": 1850,
+      "kind": "institution",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "guyana-board-of-education-1850"
+    },
+    {
+      "name": "Board of Education Ordinance (1876)",
+      "year": 1876,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "guyana-board-of-education-ordinance-1876-1876"
     }
   ]
 }

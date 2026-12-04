@@ -1,0 +1,77 @@
+{
+  "commit": "ec79a304",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "guyana-negro-education-grant-1835",
+      "verdict": "DUPLICATE",
+      "current": "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+      "evidenceUrl": "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+      "evidenceQuote": "Schedule (A.) Showing the Appropriation in Detail of the respective Sums of £.25,000 each, voted by Parliament in the Sessions of 1835 and 1836, for the Promotion of Negro Education.",
+      "note": "Removed from the authoring table under the round 13 lead ruling (one entry per imperial instrument): the grant was one annual vote of the British Parliament, shared among missionary societies, the Mico Charity trustees and colonial governors, not an instrument of this territory's government. Covered by jamaica-negro-education-grant-1835. Audit item set to present with that id; layer line removed from the r13 layer file."
+    },
+    {
+      "id": "guyana-board-of-education-1850",
+      "verdict": "OK",
+      "current": "Established a colonial board to oversee education.",
+      "evidenceUrl": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+      "evidenceQuote": "In 1850 the first Board of Education was created and in 1852 the first Inspector of Schools was appointed. The Board was dissolved after four years and a second Board was appointed which lasted twelve years.",
+      "note": "No founding instrument is online; the ministry history is the year source, as the note says. Layer institution confirmed.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1854,
+          "evidenceUrl": "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
+          "note": "Dissolved four years after its 1850 creation. Applied in the authoring table."
+        }
+      ]
+    },
+    {
+      "id": "guyana-board-of-education-ordinance-1876-1876",
+      "verdict": "OK",
+      "current": "Established a Board of Education with responsibility for oversight of elementary schools.",
+      "evidenceUrl": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+      "evidenceQuote": "Whereas it is expedient to repeal \"The Board of Education Ord. '76\"- ord. 15, '76: and to provide for the performance of the duties hitherto performed by the Board of Education thereby established",
+      "note": "Pound's chronological list gives 1876 No. 15 \"Board of Education- repd. 6,'82\", separate from No. 14 (Elementary Education). Ended 1882 by \"The Education Ord. '82\". Layer institution confirmed."
+    },
+    {
+      "id": "guyana-education-act-1876",
+      "verdict": "FIXED",
+      "current": "Governs elementary schooling, including educational districts, attendance officers and parents' duty to educate their children, and sets up a National Council for Education.",
+      "evidenceUrl": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+      "evidenceQuote": "1876 1 Returning Officers ... 3 Lunatic Asylum ... 14 Elementary Education (6, '82) ... 15 Board of Education- repd. 6,'82",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ordinance No. 3 of 1876, Cap. 39:01",
+          "correct": "Ordinance No. 14 of 1876 (cited as Act 3 of 1876 in the Laws of Guyana), Cap. 39:01",
+          "evidenceUrl": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+          "note": "Flagged present-wrong; confirmed. The contemporary list numbers the Elementary Education Ordinance 14 of 1876 and gives No. 3 to the Lunatic Asylum; the current consolidation prints \"3 of 1876\". Both kept. Applied in the authoring table."
+        }
+      ],
+      "note": "Summary, year and status unchanged."
+    },
+    {
+      "id": "guyana-government-training-college-act-1877",
+      "verdict": "FIXED",
+      "current": "Provides for a government training college to prepare teachers for elementary schools.",
+      "evidenceUrl": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+      "evidenceQuote": "There is also ord. 6, '77 - an ord. to establish and regulate an institution for the training of teachers for primary schools.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ordinance No. 2 of 1877, Cap. 39:03",
+          "correct": "Ordinance No. 6 of 1877 (cited as Act 2 of 1877 in the Laws of Guyana), Cap. 39:03",
+          "evidenceUrl": "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt",
+          "note": "Flagged present-wrong; confirmed. Same long title in Pound's digest; the consolidation prints \"2 of 1877\". Both kept. Applied in the authoring table."
+        }
+      ],
+      "note": "Summary, year and status unchanged."
+    }
+  ],
+  "spotChecks": [
+    "guyana-education-act-1876 and guyana-government-training-college-act-1877: the two flagged items, checked against Pound (see results)"
+  ]
+}

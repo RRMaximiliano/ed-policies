@@ -1,6 +1,6 @@
 {
   "country": "venezuela",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "Universidad de Carabobo, Evolución histórica de las políticas educativas en Venezuela",
@@ -61,6 +61,26 @@
       "title": "Jadhiel Alejandro Rodríguez Suárez, Desarrollo y reforma educativa en Venezuela",
       "url": "https://dialnet.unirioja.es/descarga/articulo/6797248.pdf",
       "covers": "1960s-1986"
+    },
+    {
+      "title": "Academia de Ciencias Políticas y Sociales, Recopilación de Leyes y Decretos de Venezuela",
+      "url": "https://www.cidep.online/normativa1821-1922/",
+      "covers": "1830-1899"
+    },
+    {
+      "title": "Elisabel Rubiano Albornoz, Breve historia de la escuela en Venezuela",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200002&script=sci_arttext",
+      "covers": "1810-1899"
+    },
+    {
+      "title": "López Bohórquez, Establecimiento de las primeras universidades en Venezuela",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+      "covers": "1800-1899"
+    },
+    {
+      "title": "Rubén Darío Rodríguez De Mayo, La evaluación escolar en la Venezuela autónoma del siglo XIX: El régimen de examen",
+      "url": "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/39/27/79",
+      "covers": "1842-1899"
     }
   ],
   "items": [
@@ -71,28 +91,6 @@
       "verdict": "out-of-scope",
       "reason": "before 1800: colonial file (src/data/colonial.json)",
       "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext"
-    },
-    {
-      "name": "Universidad Central de Venezuela",
-      "year": 1827,
-      "kind": "institution",
-      "verdict": "added",
-      "id": "venezuela-universidad-central-de-venezuela-1827"
-    },
-    {
-      "name": "Código de Instrucción Pública",
-      "year": 1843,
-      "kind": "law",
-      "verdict": "held",
-      "reason": "CIDEP dates the 1843 code. A medical-history article groups it with reforms it says Guzmán Blanco overturned in 1870, while the 1883 decree still names the code in repealing its university laws. The 1897 code followed those changes. The sources differ on the boundary for the complete 1843 instrument.",
-      "url": "https://www.servicio.bc.uc.edu.ve/faces/revista/a16n28/28-4.pdf"
-    },
-    {
-      "name": "Decreto de Instrucción Pública Gratuita y Obligatoria",
-      "year": 1870,
-      "kind": "decree",
-      "verdict": "present",
-      "id": "venezuela-decreto-de-instruccion-publica-gratuita-y-1870"
     },
     {
       "name": "Código de Instrucción Pública de 1900",
@@ -843,6 +841,237 @@
       "kind": "institution",
       "verdict": "added",
       "id": "venezuela-universidad-nacional-de-las-comunas-2025"
+    },
+    {
+      "name": "Acta de la Junta Superior Gubernativa de Mérida de 21 de septiembre de 1810",
+      "year": 1810,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-acta-de-la-junta-superior-gubernativa-de-merida-1810",
+      "period": "1800-1899",
+      "secondRead": "Round 13 second read: renamed from venezuela-decreto-de-ereccion-de-la-universidad-de-merida-1810; the instrument is the junta act of 21 September 1810."
+    },
+    {
+      "name": "Constitución Federal de 1811 en su conjunto",
+      "year": 1811,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The constitutional charter as a whole extends beyond education.",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Título IX de la Constitución de Cádiz, De la instrucción pública",
+      "year": 1812,
+      "kind": "other",
+      "verdict": "present",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/3408836.pdf#page=7",
+      "period": "1800-1899",
+      "id": "mexico-constitucion-de-cadiz-titulo-ix-de-la-1812",
+      "secondRead": "Round 13 second read: by the lead ruling, Title IX of the Cádiz constitution is one entry under Mexico, applying across Spanish America; check this id if the Mexico second read renames it."
+    },
+    {
+      "name": "Proyecto de Poder Moral presentado en Angostura",
+      "year": 1819,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Bolívar proposed an education chamber, but Congress did not make the proposed Moral Power an operative institution.",
+      "url": "https://servicio.bc.uc.edu.ve/educacion/revista/a2n19/2-19-3.pdf",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Ley sobre establecimiento de escuelas de primeras letras para los niños de ambos sexos",
+      "year": 1821,
+      "kind": "law",
+      "verdict": "present",
+      "id": "colombia-ley-sobre-establecimiento-de-escuelas-de-1821",
+      "period": "1800-1899",
+      "secondRead": "Round 13 second read: Gran Colombia instrument entered once, under Colombia (colombia-ley-sobre-establecimiento-de-escuelas-de-1821), by the lead ruling on multi-territory instruments. The Venezuela row was removed."
+    },
+    {
+      "name": "Decreto sobre establecimiento de escuelas normales en las ciudades principales de la República",
+      "year": 1822,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "colombia-decreto-sobre-establecimiento-de-escuelas-1822",
+      "period": "1800-1899",
+      "secondRead": "Round 13 second read: Gran Colombia instrument entered once, under Colombia (colombia-decreto-sobre-establecimiento-de-escuelas-1822), by the lead ruling on multi-territory instruments. The Venezuela row was removed."
+    },
+    {
+      "name": "Ley sobre organización y arreglo de la instrucción pública",
+      "year": 1826,
+      "kind": "law",
+      "verdict": "present",
+      "id": "colombia-ley-sobre-organizacion-y-arreglo-de-la-1826",
+      "period": "1800-1899",
+      "secondRead": "Round 13 second read: Gran Colombia instrument entered once, under Colombia (colombia-ley-sobre-organizacion-y-arreglo-de-la-1826), by the lead ruling on multi-territory instruments. The Venezuela row was removed."
+    },
+    {
+      "name": "Estatutos Republicanos de la Universidad Central de Venezuela",
+      "year": 1827,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "venezuela-universidad-central-de-venezuela-1827",
+      "period": "1800-1899",
+      "secondRead": "Spot-checked in the round 13 second read: same instrument."
+    },
+    {
+      "name": "Disposiciones sobre competencias educativas de la Constitución de 1830",
+      "year": 1830,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Assigned general legislative responsibilities to Congress and provincial deputations. The later national directorate and code are the dedicated education instruments.",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1317-58152015000100002&script=sci_arttext",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de 2 de marzo de 1837 que crea el Colegio Nacional de Maracaibo",
+      "year": 1837,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Created a single secondary college. The later instrument elevating it to a public university is covered separately.",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de creación de la Dirección General de Instrucción Pública",
+      "year": 1838,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-decreto-de-creacion-de-la-direccion-general-de-1838",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Ordenanza de escuelas de primeras letras de la Diputación de Caracas",
+      "year": 1838,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Provincial school ordinance.",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1317-58152015000100002&script=sci_arttext",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto Orgánico de los Colegios Nacionales de 1839",
+      "year": 1839,
+      "kind": "decree",
+      "verdict": "deferred",
+      "url": "https://portal.amelica.org/ameli/journal/466/4663179003/html/",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Código de Instrucción Pública",
+      "year": 1843,
+      "kind": "law",
+      "verdict": "added",
+      "id": "venezuela-codigo-de-instruccion-publica-1843",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de 28 de noviembre de 1844 sobre colegios nacionales y universidades",
+      "year": 1844,
+      "kind": "decree",
+      "verdict": "deferred",
+      "url": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Ley sobre Organización de la Instrucción Pública de 1854",
+      "year": 1854,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The law centralized oversight and replaced the directorate. Later transfers and the 1881 ministry are documented, but the replacement of the 1854 statute as a whole is unverified.",
+      "url": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de Instrucción Pública Gratuita y Obligatoria de 1870",
+      "year": 1870,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "venezuela-decreto-de-instruccion-publica-gratuita-y-1870",
+      "period": "1800-1899",
+      "secondRead": "Spot-checked in the round 13 second read: same instrument; ended by article 328 of the 1897 code, which repeals the decree of 27 June 1870."
+    },
+    {
+      "name": "Decreto que crea dos Escuelas Normales de Institutores",
+      "year": 1876,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-decreto-que-crea-dos-escuelas-normales-de-1876",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto orgánico de los colegios nacionales de varones de 1881",
+      "year": 1881,
+      "kind": "decree",
+      "verdict": "deferred",
+      "url": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Ministerio de Instrucción Pública",
+      "year": 1881,
+      "kind": "law",
+      "verdict": "added",
+      "id": "venezuela-ministerio-de-instruccion-publica-1881",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto Orgánico de la Instrucción Superior y Científica",
+      "year": 1883,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-decreto-organico-de-la-instruccion-superior-y-1883",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de creación de la Universidad del Zulia",
+      "year": 1891,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-decreto-de-creacion-de-la-universidad-del-zulia-1891",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Decreto de creación de la Universidad de Carabobo",
+      "year": 1892,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "venezuela-decreto-de-creacion-de-la-universidad-de-1892",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Estatutos reglamentarios para la organización general de la instrucción primaria, gratuita y obligatoria",
+      "year": 1894,
+      "kind": "decree",
+      "verdict": "deferred",
+      "url": "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/5862/6772",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Código de Instrucción Pública",
+      "year": 1897,
+      "kind": "law",
+      "verdict": "added",
+      "id": "venezuela-codigo-de-instruccion-publica-1897",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Resolución de creación de la Escuela Normal de Mujeres en Caracas",
+      "year": 1898,
+      "kind": "other",
+      "verdict": "held",
+      "reason": "The historical study identifies the 1898 resolution and later rules. The replacement or closure of that specific founding instrument is unverified.",
+      "url": "https://ve.scielo.org/scielo.php?pid=S1316-37012008000200009&script=sci_arttext",
+      "period": "1800-1899"
+    },
+    {
+      "name": "Resolución de 9 de enero de 1899 sobre el primer censo escolar",
+      "year": 1899,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Operating rules for the census already required by the 1897 code.",
+      "url": "https://www.cidep.online/normativa1821-1922/tomo-22/",
+      "period": "1800-1899"
     }
   ]
 }

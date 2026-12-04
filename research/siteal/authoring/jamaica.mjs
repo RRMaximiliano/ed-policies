@@ -18,6 +18,10 @@ const WB_TRANSFORM = 'https://documents1.worldbank.org/curated/en/36702146799819
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === 'upload.wikimedia.org') return 'The Statutes and Laws of the Island of Jamaica (digitized copy)';
+  if (host === 'www.cambridge.org') return 'Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant';
+  if (host === 'archivesearch.brunel.ac.uk') return 'Brunel University Library (British and Foreign School Society archive)';
+  if (host === 'www.cloudshare.regeneratedidentities.org') return 'British Parliamentary Papers (Negro Education schedules)';
   if (host === "digitallibrary.un.org") return "United Nations Digital Library";
   if (host === "www.mona.uwi.edu" && url.endsWith("/entry/5517")) return "University of the West Indies, Mona";
   if (host === "uwimuseum.wordpress.com") return "University of the West Indies Museum";
@@ -61,6 +65,73 @@ export const documentedDuplicate = {
 };
 
 export const G = [
+  // Round 13 period audit.
+  {
+    name: "Negro Education Grant",
+    nameLocal: "Negro Education Grant",
+    instrument: {"type":"program","reference":"British parliamentary vote for Negro Education, 1835, renewed yearly to 1845"},
+    yearStart: 1835,
+    yearEnd: 1845,
+    active: false,
+    types: ["access","financing"],
+    pops: ["primary","teachers"],
+    summary: "Funded schooling for formerly enslaved people and their children across the British West Indies through yearly votes shared among missionary societies, the Mico Charity trustees and colonial governors.",
+    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+    yearExpect: ["in the Years 1835 and 1836","for the Promotion of Negro Education","The Governor of Jamaica"],
+    statusUrl: "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F4&src=CalmView.Catalog",
+    statusExpect: ["The 10 year grant towards","ceased in 1845"],
+    urls: ["https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB"],
+    note: "One entry for the whole British West Indies (round 13 lead ruling): Parliament voted 25,000 pounds in 1835 and again in 1836 and split each vote among missionary societies, the Mico Charity trustees and the governors of the Bahamas, Jamaica, Barbados and Trinidad. The British and Foreign School Society archive and Rooke date the end of the grant to 1845, when the British government left the schools to local support.",
+  },
+  {
+    name: "Schools Commission Law (1879)",
+    nameLocal: "The Schools Commission Law, 1879",
+    instrument: {"type":"law","reference":"Law 34 of 1879"},
+    yearStart: 1879,
+    yearEnd: 1950,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary"],
+    summary: "Created the Jamaica Schools Commission to oversee endowed schools and to make schemes for their management.",
+    yearUrl: "https://upload.wikimedia.org/wikipedia/commons/4/49/The_statutes_and_laws_of_the_island_of_Jamaica_%28IA_cu31924016939088%29.pdf",
+    yearExpect: ["THE SCHOOLS COMMISSION LAW, 1879","The Jamaica Schools Commission"],
+    statusUrl: "https://moey.gov.jm/about/",
+    statusExpect: ["1950","Central Education Authority established to execute the functions of the School Commission and the Board of Education"],
+    note: "The 1914 Secondary Education Law expressly retained the Schools Commission constituted under Law 34. The ministry dates transfer of the commission’s functions to the Central Education Authority to 1950.",
+  },
+  {
+    name: "Secondary Education Law (1892)",
+    nameLocal: "Secondary Education Law, 1892",
+    instrument: {"type":"law","reference":"Law 32 of 1892"},
+    yearStart: 1892,
+    yearEnd: 1914,
+    active: false,
+    types: ["governance","access"],
+    pops: ["secondary"],
+    summary: "Authorized publicly funded secondary schools in population centres with inadequate provision and put them under oversight of the Board of Education.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf",
+    yearExpect: ["LAW 32 OF 1892","central governing body for the Schools created under"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+    statusExpect: ["The Secondary Education Law, 1914","32 of 1892","So much as is unrepealed"],
+    note: "Law 34 of 1914 expressly repealed the remaining provisions of Law 32, which was enacted separately from the 1892 elementary law.",
+  },
+  {
+    name: "Elementary Education Amending Law (1899)",
+    nameLocal: "Elementary Education Amending Law, 1899",
+    instrument: {"type":"law","reference":"Law 23 of 1899"},
+    yearStart: 1899,
+    yearEnd: 1914,
+    active: false,
+    types: ["access","financing","early-childhood"],
+    pops: ["primary","early-childhood"],
+    summary: "Revised elementary school admission ages, authorized grants for approved kindergarten classes, and tied public grants to tuition-free schooling for children aged six to thirteen.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00061/Laws%20of%20Jamaica%201899%20pdf%20Opt.pdf",
+    yearExpect: ["LAW 23 OF 1899","Amending Law, 1899","Special age limit"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+    statusExpect: ["The Elementary Education Law, 1914","23 of 1899"],
+    note: "Sections 5 to 8 made substantive changes to admissions and grant eligibility. The schedule to Law 35 of 1914 repealed the surviving provisions.",
+  },
+
   // Round 12 period audit.
   {
     name: "Government Farm School", nameLocal: "Government Farm School",

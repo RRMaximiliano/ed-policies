@@ -1,0 +1,62 @@
+{
+  "commit": "ec79a304",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "suriname-normaalschool-1877",
+      "verdict": "OK",
+      "current": "Established a normal school to train teachers for the third and fourth certification ranks.",
+      "evidenceUrl": "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf",
+      "evidenceQuote": "Bij de Gouvernementsresolutie van 7 September 1877, lit. A, no. 5, werd ... een derde onderwijzer tot het geven van die lessen aangewezen ... om tegen 1 November eerstkomende de beide thans bestaande gelegenheden om normaallessen te erlangen ... te vereenigen, dat ééne goede inrigting tot opleiding van onderwijzers in het leven worde geroepen. Die inrigting is den 1sten November 1877 geopend",
+      "note": "The Encyclopaedie confirms the 1877 normal school for teachers of the 4th and 3rd ranks and its 1907 reorganization; no replacing instrument is named, so no yearEnd. Layer institution confirmed.",
+      "recordProblems": [
+        {
+          "field": "instrument.type",
+          "current": "program",
+          "correct": "decree",
+          "evidenceUrl": "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf",
+          "note": "The instrument is a government resolution. Applied in the authoring table."
+        }
+      ]
+    },
+    {
+      "id": "suriname-gouvernements-koeliescholen-1890",
+      "verdict": "OVERSTATES",
+      "current": "Provided elementary instruction in Hindustani through government schools for children of British Indian immigrants.",
+      "proposedSummary": "Ran government schools in some population centers where children of British Indian immigrants were taught in their own languages, until the last two closed at the end of 1906.",
+      "evidenceUrl": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "evidenceQuote": "Tusschen 1890 en 1906 had men op enkele groote centra van bevolking speciale scholen, door het gouvernement gesticht ten behoeve van de kinderen der Britsch-Indische immigranten, die daar onderwijs kregen in hunne landstalen. De laatste twee dier scholen werden op het einde van 1906 opgeheven.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1906,
+          "evidenceUrl": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+          "note": "The last two schools closed at the end of 1906. Applied in the authoring table."
+        },
+        {
+          "field": "instrument.reference",
+          "current": "Colonial government school initiative under Governor De Savornin Lohman",
+          "correct": "Colonial government schools for children of British Indian immigrants, taught in their own languages",
+          "evidenceUrl": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+          "note": "No source names the governor. Applied in the authoring table."
+        }
+      ],
+      "note": "The sources say the children were taught in their own languages (\"in hunne landstalen\"; Van Niekerk: \"in de eigen taal\"), not specifically Hindustani. Layer program confirmed."
+    },
+    {
+      "id": "suriname-wet-van-8-december-1876-g-b-1877-no-10-1876",
+      "verdict": "FIXED",
+      "current": "Set interim rules for primary education in Suriname pending a permanent framework.",
+      "proposedSummary": "Made schooling compulsory for children aged 7 to 12 and put primary schools under an inspector, assisted by an education commission in Paramaribo and by district officials.",
+      "evidenceUrl": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "evidenceQuote": "Deze verordening was een belangrijke stap op den goeden weg, in de eerste plaats omdat zij leerplicht voorschreef voor kinderen van 7-12 jaren. Met het toezicht op het onderwijs werd belast een inspecteur ... bijgestaan, te Paramaribo door een commissie van onderwijs, in Nickerie door een sub-commissie en in de overige districten door de districts-commissarissen.",
+      "note": "Existing listed entry (present item), found in the spot check: the summary missed the compulsory schooling rule that the period sources name first. Fixed in the authoring table (summary applied directly). Year, end (expressly repealed by the 1960 Act) and id unchanged."
+    }
+  ],
+  "spotChecks": [
+    "suriname-reglement-op-het-lager-schoolwezen-en-onderwijs-1834 matches (Encyclopaedie: the 1834 regulation and its four teacher ranks, kept by the 1876 ordinance)",
+    "suriname-wet-van-8-december-1876-g-b-1877-no-10-1876: same instrument; summary fixed (see results)"
+  ]
+}

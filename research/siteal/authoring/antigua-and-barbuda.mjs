@@ -3,6 +3,8 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://www.dbnl.org/tekst/kol_002naar01_01/kol_002naar01_01_0007.php") return "Henri van Kol, Naar de Antillen en Venezuela, Dominica chapter";
+  if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/6c93a089-8157-4be1-a1fc-c2c267fd409d/content") return "Howard A. Fergus, Foundations of Elementary Education in Antigua-Barbuda 1838-1914";
   const host = new URL(url).hostname;
   if (host === "www.antiguahistory.net") return "Susan Lowes, A Testimony of Triumph";
   if (host === "cpoise.gov.ag") return "Central Project Office, Government of Antigua and Barbuda";
@@ -20,18 +22,22 @@ function label(url) {
 }
 
 const gaps = [
+  // Nineteenth-century education instruments.
   {
     name: "Leeward Islands compulsory education legislation (1890)",
-    nameLocal: "Education Act",
-    instrument: { type: "law" },
+    nameLocal: "Leeward Islands Education Act",
+    instrument: {"type": "law", "reference": "Leeward Islands Act No. 14 of 1890"},
     yearStart: 1890,
+    yearEnd: 1925,
     active: false,
-    types: ["access", "governance"],
+    types: ["governance", "access"],
     pops: ["primary"],
-    summary: "Required school attendance for children aged 5 to 12 and empowered the governor to create education districts and provide schoolhouses.",
-    yearUrl: "https://www.antiguahistory.net/uploads/3/4/3/5/34350800/lowes_part03.pdf",
-    yearExpect: ["Two acts in 1890 went a step further", "made education compulsory"],
-    note: "Fergus and Lowes identify the compulsory-attendance legislation. The 1955 gazetted bill proposes repeal of the Elementary Education Act and amendments from 1930 and 1939, without linking that framework to the 1890 legislation or giving any repeal date for it.",
+    summary: "Made schooling compulsory for children aged 5 to 12 across the Leeward Islands, limited child labor at those ages, ordered enough school buildings and set up district school inspectors and local education boards.",
+    yearUrl: "https://www.dbnl.org/tekst/kol_002naar01_01/kol_002naar01_01_0007.php",
+    yearExpect: ["Wet van 1890", "is het onderwijs verplichtend", "overal op Nevis"],
+    statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/6c93a089-8157-4be1-a1fc-c2c267fd409d/content",
+    statusExpect: ["Elementary Education Consolidation Act of 1925", "obligation to ensure that their children received efficient elementary education"],
+    note: "One entry for the whole Leeward Islands federation (round 13 lead ruling on multi-territory instruments): the federal act covered Antigua, St. Kitts and Nevis, Dominica, Montserrat and the Virgin Islands, and the St. Kitts and Nevis and Dominica rows were removed in its favor. Van Kol identifies Act No. 14 of 1890, its compulsory schooling, child labor, school building, inspector and local board provisions, and its first application in mid-1891. Fergus identifies the later consolidating attendance framework, Act No. 8 of 1925. A repeal clause and separate commencement proclamation were not located.",
   },
   {
     name: "Leeward Islands Elementary Education Act (1925)",

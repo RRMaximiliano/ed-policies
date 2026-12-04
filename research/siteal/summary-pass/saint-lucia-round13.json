@@ -1,0 +1,27 @@
+{
+  "commit": "ec79a304",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "saint-lucia-negro-education-grant-1835",
+      "verdict": "DUPLICATE",
+      "current": "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
+      "evidenceUrl": "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
+      "evidenceQuote": "Schedule (A.) Showing the Appropriation in Detail of the respective Sums of £.25,000 each, voted by Parliament in the Sessions of 1835 and 1836, for the Promotion of Negro Education.",
+      "note": "Removed from the authoring table under the round 13 lead ruling (one entry per imperial instrument): the grant was one annual vote of the British Parliament, shared among missionary societies, the Mico Charity trustees and colonial governors, not an instrument of this territory's government. Covered by jamaica-negro-education-grant-1835. Audit item set to present with that id; layer line removed from the r13 layer file."
+    },
+    {
+      "id": "saint-lucia-mico-charity-schools-1838",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Provided infant and elementary schooling through a network of Mico Charity schools in Saint Lucia.",
+      "evidenceUrl": "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+      "evidenceQuote": "on the withdrawal of the Mico Charity from Schools ... charge of five of these devolved upon the Government",
+      "note": "Removed from the authoring table. The schools of a private English charitable trust, with no ordinance of the colonial government creating or ending the network (the cited reference, \"High Court of Chancery redirection of Lady Mico's trust and Saint Lucia rollout\", is not an instrument of the territory). The trust's public funding is covered by jamaica-negro-education-grant-1835; the 1838 opening of one school is not an instrument. Audit item set to out-of-scope; layer line removed."
+    }
+  ],
+  "spotChecks": [
+    "saint-lucia-education-ordinance-1851 matches (1905 survey: an ordinance passed with the 1851 Education Fund ordinance constituted a Board of Education)",
+    "saint-lucia-education-ordinance-1859 matches (1905 survey: the 1851 Ordinance was repealed in 1859 and replaced by an ordinance in force to 1889)"
+  ]
+}

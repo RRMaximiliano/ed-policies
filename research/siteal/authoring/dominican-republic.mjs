@@ -57,6 +57,9 @@ const COEDOM = 'https://map.gob.do/COEDOM/Home/Details/98?Ruta=2';
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === 'memoriahistorica.senadord.gob.do') return 'Gaceta Oficial (Memoria Histórica del Senado)';
+  if (h === 'drive.usercontent.google.com') return 'Archivo General de la Nación (Vida y obra de Ercilia Pepín)';
+  if (h.endsWith('consultoria.gov.do')) return 'Consultoría Jurídica del Poder Ejecutivo (legislative collection)';
   if (h === 'oei.int') return 'Organization of Ibero-American States';
   if (h === 'do.vlex.com') return 'Dominican Official Gazette (vLex copy)';
   if (h === 'bibliotecaunapec.blob.core.windows.net') return 'Universidad APEC library';
@@ -190,6 +193,104 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Round 13 period audit.
+  {
+    name: "Free primary instruction in the Constitution of 1844",
+    nameLocal: "Constitución de 1844, artículo 29",
+    instrument: {"type":"law","reference":"Constitución de San Cristóbal, art. 29, 6 de noviembre de 1844"},
+    yearStart: 1844,
+    yearEnd: 1854,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary"],
+    summary: "Provided for free public primary instruction and directed that schools be established progressively across the republic.",
+    yearUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1844-1847.pdf",
+    yearExpect: ["Art. 29. Será creada la instruccion pública","San Cristobal 6 de Noviembre de 1844"],
+    statusUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1848-1854.pdf",
+    statusExpect: ["Art. 142. Será creada la instrucion pública","1854"],
+    note: "The congressional collection prints the original article and its replacement in the February 1854 constitutional revision as Article 142, which retained free primary instruction. Law 33 of 1845 cites Article 29 as its mandate.",
+  },
+  {
+    name: "Public Instruction Decree (1852)",
+    nameLocal: "Decreto núm. 271",
+    instrument: {"type":"decree","reference":"Decreto núm. 271 sobre instrucción pública, 6 de mayo de 1852"},
+    yearStart: 1852,
+    active: false,
+    types: ["governance","access","financing"],
+    pops: ["primary","teachers"],
+    summary: "Required a primary school in each town or commune, provided for treasury-paid teachers, and created a central public instruction commission.",
+    yearUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1848-1854.pdf",
+    yearExpect: ["271. -DECRETO del C. N. sobre instruccion pública","seis dias del mes de Mayo de 1852"],
+    statusUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1893-1895.pdf",
+    statusExpect: ["La presente ley deroga todas las disposiciones de fecha anterior sobre instrucción pública"],
+    note: "The congressional collection dates promulgation to 6 May 1852. Article 125 of the 1895 law repealed earlier education provisions it did not expressly preserve. The first replacement of Decree 271, including whether Law 396 already displaced it in 1855, remains unverified.",
+  },
+  {
+    name: "Restoration of the University of Santo Domingo",
+    nameLocal: "Ley núm. 602",
+    instrument: {"type":"law","reference":"Ley núm. 602, 16 de junio de 1859"},
+    yearStart: 1859,
+    yearEnd: 1866,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Provided for a four-faculty University of Santo Domingo, which never reopened under this law.",
+    yearUrl: "https://www.consultoria.gov.do/api/document/3265695",
+    yearExpect: ["restableciendo la antigua Universidad de Santo Domingo","1859"],
+    statusUrl: "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
+    statusExpect: ["la citada disposición no se ejecutó y la Universidad no se reabrió","el 31 de diciembre de 1866","en lugar y en sustitución de la antigua Universidad de Santo Domingo"],
+    note: "The government’s institutional history says Law 602 was never implemented and identifies the 1866 decree creating the Professional Institute in place of the university.",
+  },
+  {
+    name: "General Studies Law (1884)",
+    nameLocal: "Ley núm. 2281",
+    instrument: {"type":"law","reference":"Ley núm. 2281 general de estudios, 29 de agosto de 1884"},
+    yearStart: 1884,
+    active: false,
+    types: ["governance","access"],
+    pops: ["all"],
+    summary: "Consolidated rules for primary, secondary and professional instruction, distinguished public from private institutions, and organized education oversight.",
+    yearUrl: "https://consultoria.gov.do/api/document/3266997",
+    yearExpect: ["ley general de estudios","29 dias del mes de Agosto de 1884"],
+    statusUrl: "https://consultoria.gov.do/api/document/3272518",
+    statusExpect: ["Se pone en vigor la Ley General de Estudios","1884","este Decreto"],
+    urls: ["https://www.bibliotecadelcongreso.gob.do/leyes/1893-1895.pdf"],
+    note: "The original was promulgated on 29 August. Decree 4275 revived a modified text in 1902. The date on which the revived framework was fully displaced is unverified, so no final end year is assigned.",
+  },
+  {
+    name: "General Studies Law (1889)",
+    nameLocal: "Ley núm. 2712",
+    instrument: {"type":"law","reference":"Ley núm. 2712 general de estudios, 26 de febrero de 1889"},
+    yearStart: 1889,
+    yearEnd: 1895,
+    active: false,
+    types: ["governance","access"],
+    pops: ["all"],
+    summary: "Reorganized public and private instruction, set rules for primary and professional schools, and regulated examinations and academic degrees.",
+    yearUrl: "https://drive.usercontent.google.com/download?id=1Q7ZMhYj5BSlHqQjMHEOh1812FMTTkW-I&export=download",
+    yearExpect: ["Ley General de Estudios No. 2712","22 de febrero de 1889"],
+    statusUrl: "https://www.bibliotecadelcongreso.gob.do/leyes/1893-1895.pdf",
+    statusExpect: ["La presente ley deroga todas las disposiciones de fecha anterior sobre instrucción pública"],
+    urls: ["https://www.bibliotecadelcongreso.gob.do/leyes/1889-1890.pdf#page=50","https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/b76ffc98-4db4-4ba6-a19d-4e089fe27c58/content#page=67"],
+    note: "The Archivo General de la Nación history identifies the law by number and the 22 February date of passage. The congressional and May 1889 gazette scans date promulgation to 26 February. Article 125 of Law 3548 repealed earlier education provisions in 1895.",
+  },
+  {
+    name: "General Studies Law (1899)",
+    nameLocal: "Ley núm. 3877",
+    instrument: {"type":"law","reference":"Ley núm. 3877 general de estudios, 26 de junio de 1899"},
+    yearStart: 1899,
+    yearEnd: 1902,
+    active: false,
+    types: ["governance","access"],
+    pops: ["all"],
+    summary: "Reorganized public instruction under a board of studies, retained free instruction in public schools, and replaced the 1895 law.",
+    yearUrl: "https://consultoria.gov.do/api/document/3263914",
+    yearExpect: ["3877.-LEY","26 dias del mes de Junio de 1899"],
+    statusUrl: "https://consultoria.gov.do/api/document/3272518",
+    statusExpect: ["Ley General de Estudios, que 6sta deroga","Ley General cle Estudios del 26 de JUnio del 1899","1902"],
+    note: "Article 114 makes the teaching provisions effective in September 1899. Decree 4275 of 1902 restores a revised 1884 framework, identifies the 1899 law and sets transitional rules for students under the repealed general studies law.",
+  },
+
   // Round 12 period audit.
   {
     name: "Organic Law on Public Instruction (1918)", nameLocal: "Ley Orgánica de Enseñanza Pública",
@@ -220,16 +321,17 @@ const G = [
   // Existing catalog entries skipped as duplicates:
   // dominican-republic-ley-organica-de-educacion-1951 and dominican-republic-ley-5778-1961
   {
-    name: "Professional Institute (creation decree)", nameLocal: "Decreto de 31 de diciembre de 1866",
-    instrument: {"type":"decree","reference":"Decreto de 31 de diciembre de 1866"},
+    name: "Public Education Regulation (1866)", nameLocal: "Decreto de 31 de diciembre de 1866",
+    instrument: {"type":"decree","reference":"Reglamento núm. 983 sobre educación pública, decreto del Consejo de Secretarios de Estado de 31 de diciembre de 1866"},
     yearStart: 1866, yearEnd: 1895, active: false,
-    types: ["governance"], pops: ["tertiary"],
-    summary: "Created the Professional Institute to provide higher education in place of the former University of Santo Domingo.",
+    types: ["governance","access"], pops: ["all"],
+    summary: "Organized public and private teaching under a national board of studies with provincial boards and local commissions, made public schooling free and provided for a professional institute and upper and primary schools.",
     yearUrl: "https://apps.uasd.edu.do/sites/default/files/el20universitario20_octubre_2016_-_aniversario_0.pdf",
     yearExpect: ["en 1866se establece en Santo Domingo el Instituto Profesional"],
     statusUrl: "https://do.municipiosaldia.com/opinion/item/10035-la-uasd-hacia-su-consolidacin-como-la-universidad-nacional",
     statusExpect: ["El 21 de junio de 1895 se aprobó la Ley General de Instrucción Pública, que creó en Santo Domingo el Seminario Conciliar y el Instituto Profesional","Instituto Profesional creado el 31 de diciembre de 1866"],
-    note: "The university’s official history dates the institute to 1866; the cited history of UASD gives the 31 December 1866 decree. Second read: the 1895 General Public Instruction Law re-created the Professional Institute by statute, so the 1866 decree stopped being its governing instrument then; the 1914 decree that converted the institute into the University of Santo Domingo came later. Dated to the 1895 approval because the promulgation date was not found.",
+    urls: ["https://www.bibliotecadelcongreso.gob.do/leyes/1860-1866.pdf"],
+    note: "Round 13 second read (flagged present-wrong, fixed): the instrument is Núm. 983, Reglamento sobre educación pública, dated 31 December 1866 (Colección de leyes 1860-1866, pp. 655 to 664, a scan read by OCR). It organized public and private teaching under a Junta Directiva de Estudios, provincial boards and local commissions, made public schooling free (art. 2) and provided for the Professional Institute, upper schools and primary schools (art. 21). nameLocal kept as the citation form because the scan has no text layer to check a new title against. The university’s official history dates the institute to 1866; the cited history of UASD gives the 31 December 1866 decree. Second read: the 1895 General Public Instruction Law re-created the Professional Institute by statute, so the 1866 decree stopped being its governing instrument then; the 1914 decree that converted the institute into the University of Santo Domingo came later. Dated to the 1895 approval because the promulgation date was not found.",
   },
   {
     name: "Organic and Regulatory Code of Common Education", nameLocal: "Código Orgánico y Reglamentario de Educación Común",

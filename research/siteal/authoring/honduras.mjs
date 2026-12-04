@@ -38,6 +38,7 @@ const BECAS = `${TSC}Acuerdo-0573-SE-2022.pdf`;
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'mhsc.unah.edu.hn') return 'Universidad Nacional Autónoma de Honduras (historical study)';
   if (h === 'cienciassociales.unah.edu.hn') return "Universidad Nacional Autónoma de Honduras (historical study)";
   if (h === 'digitallibrary.un.org' && url.includes('CRC_C_65_Add.2-ES')) return "Government of Honduras (report to the United Nations)";
   if (h === 'hn.vlex.com' && url.endsWith('/484577634')) return "Supreme Court of Honduras (vLex copy)";
@@ -664,6 +665,38 @@ const G = [
     statusUrl: "https://www.tsc.gob.hn/wp-content/uploads/43-2014-DFEP-ESNACIFOR.pdf",
     statusExpect: ["en 1993 con el Decreto Legislativo Nº 136-93 se convierte en una entidad descentralizada"],
     note: "The Tribunal Superior de Cuentas identifies the original executive agreement and the 1993 decree that refounded the school as a decentralized institution with its own legal personality.",
+  },
+  // Round 13: nineteenth-century instruments.
+  {
+    name: "Primary Instruction Regulations (1875)",
+    nameLocal: "Reglamento de Instrucción Primaria",
+    instrument: {"type": "decree", "reference": "Reglamento de Instrucción Primaria de 1875 (drafted by Adolfo Zúñiga)"},
+    yearStart: 1875,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Set national rules for primary instruction, which stayed in force until the 1881 Public Instruction Code took effect in 1882.",
+    note: "The UNAH study says the regulation, drafted by Adolfo Zúñiga, stayed in force until 1882, when the Public Instruction Code promulgated on 31 December 1881 took effect. Its exact date (given elsewhere as 15 September 1875) and its contents were not found in a checkable source, so the summary stays general.",
+    yearEnd: 1882,
+    yearUrl: "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf",
+    yearExpect: ["Reglamento de Instrucción Primaria de 1875"],
+    statusUrl: "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf",
+    statusExpect: ["Reglamento de Instrucción Primaria de 1875", "estuvo vigente durante la administración de la Reforma Liberal hasta 1882"],
+  },
+  {
+    name: "Regulatory Law on Primary and Normal Instruction",
+    nameLocal: "Ley Reglamentaria de la Instrucción Primaria y Normal",
+    instrument: {"type": "law", "reference": "Ley Reglamentaria de la Instrucción Primaria y Normal, La Gaceta, 12/03/1895"},
+    yearStart: 1895,
+    active: false,
+    types: ["governance", "teacher-reform"],
+    pops: ["primary", "teachers"],
+    summary: "Set new rules for primary schooling and for the normal schools that train teachers, while the Public Instruction Code kept governing the university.",
+    note: "The contemporary Directorio distinguishes congressional adoption in 1893 from promulgation in 1895. The separate general primary and higher primary regulations of 1898 changed the framework substantially. The exact repeal date was not established.",
+    yearUrl: "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf",
+    yearExpect: ["Ley Reglamentaria de Instrucción Primaria y Normal", "1895"],
+    statusUrl: "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf",
+    statusExpect: ["Reglamento General de Instrucción Primaria", "Reglamento de las Escuelas Superiores de 1898"],
   },
 ];
 

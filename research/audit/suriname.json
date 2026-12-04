@@ -1,6 +1,6 @@
 {
   "country": "suriname",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "Onderwijs, Encyclopaedie van Nederlandsch West-Indië",
@@ -41,6 +41,56 @@
       "title": "Krishna Autar, The Educational System of Suriname: From Colony to Independent State",
       "url": "https://www.researchgate.net/publication/355019195_The_Educational_System_of_Suriname_From_Colony_to_Independent_State",
       "covers": "1667-2000s"
+    },
+    {
+      "title": "H. D. Benjamins and J. F. Snelleman, Encyclopaedie van Nederlandsch West-Indië, Onderwijs",
+      "url": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "covers": "1800-1899"
+    },
+    {
+      "title": "Grondwet.sr, Nederlandsch-Indië en Suriname historical volume, Suriname education section",
+      "url": "https://www.grondwet.sr/images/document/19752903/staa010nede01_01-KTVC--P3yzqKUj9WXU1xfw.pdf",
+      "covers": "1815-1899"
+    },
+    {
+      "title": "De Gids, Jubileumjaren uit de geschiedenis van Suriname",
+      "url": "https://www.dbnl.org/tekst/_gid003193701_01/_gid003193701_01_0003.php",
+      "covers": "1815-1899"
+    },
+    {
+      "title": "De Vraagbaak, official text of the Regeeringsreglement of 1865, Articles 157–160",
+      "url": "https://www.dbnl.org/tekst/_sur001191501_01/_sur001191501_01_0056.php",
+      "covers": "1865"
+    },
+    {
+      "title": "Okke ten Hove, 19e eeuws bevolkingsonderzoek naar lepra in Suriname",
+      "url": "https://www.dbnl.org/tekst/_oso001200301_01/_oso001200301_01_0005.php",
+      "covers": "1831-1853"
+    },
+    {
+      "title": "Michiel van Kempen, Een geschiedenis van de Surinaamse literatuur, Deel 3",
+      "url": "https://www.dbnl.org/tekst/kemp009gesc03_01/kemp009gesc03_01_0024.php",
+      "covers": "1811-1899"
+    },
+    {
+      "title": "Koloniaal verslag van 1878, Suriname education return for 1877",
+      "url": "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf",
+      "covers": "1877"
+    },
+    {
+      "title": "Dutch States General, Suriname colonial budget for 1907, explanatory memorandum",
+      "url": "https://repository.overheid.nl/frbr/sgd/19051906/0000357503/1/pdf/SGD_19051906_0001076.pdf",
+      "covers": "1877-1907"
+    },
+    {
+      "title": "Mies van Niekerk, Differentieel maatschappelijk succes Creolen en Hindostanen in Suriname",
+      "url": "https://www.dbnl.org/tekst/_oso001199601_01/_oso001199601_01_0002.php",
+      "covers": "1890-1906"
+    },
+    {
+      "title": "Dutch States General, Suriname colonial budget for 1906, explanatory memorandum",
+      "url": "https://repository.overheid.nl/frbr/sgd/19041905/0000359384/1/pdf/SGD_19041905_0001135.pdf",
+      "covers": "1890-1906"
     }
   ],
   "items": [
@@ -48,15 +98,18 @@
       "name": "General School Laws of 1817",
       "year": 1817,
       "kind": "decree",
-      "verdict": "added",
-      "id": "suriname-algemeene-schoolwetten-1817"
+      "verdict": "present",
+      "id": "suriname-algemeene-schoolwetten-1817",
+      "period": "1800-1899"
     },
     {
       "name": "Primary School Regulation of 1834",
       "year": 1834,
       "kind": "decree",
-      "verdict": "added",
-      "id": "suriname-reglement-op-het-lager-schoolwezen-en-onderwijs-1834"
+      "verdict": "present",
+      "id": "suriname-reglement-op-het-lager-schoolwezen-en-onderwijs-1834",
+      "period": "1800-1899",
+      "secondRead": "Round 13 second read: spot-checked. The Encyclopaedie van Nederlandsch West-Indie records the 1834 primary school regulation and its four teacher ranks, kept by the 1876 ordinance."
     },
     {
       "name": "Provisional Primary Education Act of 1876",
@@ -64,21 +117,24 @@
       "kind": "law",
       "verdict": "present",
       "id": "suriname-wet-van-8-december-1876-g-b-1877-no-10-1876",
-      "secondRead": "Spot-checked in the round 8 second read: Same law; it is the successor that ends the new 1834 row."
+      "secondRead": "Round 13 second read: spot-checked. Same ordinance (8 December 1876, G.B. 1877 No. 10); summary corrected to name the compulsory schooling rule for ages 7 to 12 and the inspector.",
+      "period": "1800-1899"
     },
     {
       "name": "Paramaribo Medical School",
       "year": 1882,
       "kind": "institution",
       "verdict": "present",
-      "id": "suriname-inrichting-met-5-jarige-cursus-tot-opleiding-van-1882"
+      "id": "suriname-inrichting-met-5-jarige-cursus-tot-opleiding-van-1882",
+      "period": "1800-1899"
     },
     {
       "name": "Reopening of the Paramaribo Medical School",
       "year": 1899,
       "kind": "decree",
       "verdict": "present",
-      "id": "suriname-resolutie-no-2616-van-1899-1899"
+      "id": "suriname-resolutie-no-2616-van-1899-1899",
+      "period": "1800-1899"
     },
     {
       "name": "Ministry of Education",
@@ -416,6 +472,103 @@
       "verdict": "out-of-scope",
       "period": "1900-1969",
       "reason": "Removed in the round 12 second read. Two AMS divisions made into one independent school in 1962: a single school, outside the scope."
+    },
+    {
+      "name": "Governor’s authorization of education for enslaved children",
+      "year": 1844,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://ub1.uvs.edu/site/local/Wi%20Rutu/11.2-Wi-Rutu-dec-2011.pdf",
+      "reason": "The official history and the university journal date the permission to 1844. The underlying government decision, its precise scope, and the instrument ending or replacing it were not located."
+    },
+    {
+      "name": "Authorization for Moravian schools to teach writing",
+      "year": 1856,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/kemp009gesc03_01/kemp009gesc03_01_0024.php",
+      "reason": "The scholarly history dates the permission to 1856. The authorizing instrument and its relationship to the earlier permission and later emancipation regime remain unverified."
+    },
+    {
+      "name": "Health certification amendment for public schools",
+      "year": 1853,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/_oso001200301_01/_oso001200301_01_0005.php",
+      "reason": "This provision concerned medical certificates and reporting requirements for individual pupils. It was an operating and public-health rule."
+    },
+    {
+      "name": "Public extended-primary school later named Hendrikschool",
+      "year": 1887,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "reason": "The historical account describes the opening of a single school."
+    },
+    {
+      "name": "Draft education law submitted to the Colonial States",
+      "year": 1873,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/_gid003193701_01/_gid003193701_01_0003.php",
+      "reason": "The submitted text was withdrawn. The replacement proposal became the 1876 ordinance, which is already in the catalog."
+    },
+    {
+      "name": "Teachers’ Association",
+      "year": 1852,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/kemp009gesc03_01/kemp009gesc03_01_0024.php",
+      "reason": "The association was privately founded by teachers."
+    },
+    {
+      "name": "Regeeringsreglement of 1828",
+      "year": 1828,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "reason": "The colonial governance regulation as a whole reorganized colonial administration. Its education provisions are useful context for the separate school regulations."
+    },
+    {
+      "name": "Regeeringsreglement of 1865",
+      "year": 1865,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/_sur001191501_01/_sur001191501_01_0056.php",
+      "reason": "The general colonial government statute contains education provisions. The period’s separate 1876 education ordinance is the cataloged education framework."
+    },
+    {
+      "name": "Pension rules for teachers at public schools",
+      "year": 1888,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "url": "https://www.dbnl.org/tekst/benj004ency01_01/benj004ency01_01_0018.php",
+      "reason": "The pension ordinance changed civil-service pension treatment. The source does not identify a separate teacher training or education program."
+    },
+    {
+      "name": "Government Normal School",
+      "year": 1877,
+      "kind": "institution",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "suriname-normaalschool-1877"
+    },
+    {
+      "name": "Government schools for children of British Indian immigrants",
+      "year": 1890,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "suriname-gouvernements-koeliescholen-1890"
     }
   ]
 }

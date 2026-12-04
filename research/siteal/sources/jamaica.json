@@ -8,6 +8,25 @@
       "the Pensions (Teachers) Act and the Provident Fund Act": true
     }
   },
+  "https://app.midpage.ai/document/jackson-v-phillips-6414967": {
+    "status": 429,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Lady Mico's Charity": false,
+      "his general report in 1835": false,
+      "promoting education in the British Colonies": false
+    }
+  },
+  "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F4&src=CalmView.Catalog": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "The 10 year grant towards": true,
+      "ceased in 1845": true
+    }
+  },
   "https://case.edu.jm/history/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -190,6 +209,16 @@
       "the 70-30 allocation": false,
       "Education Law": false,
       "A Plan for Post-Primary Education": false
+    }
+  },
+  "https://hallapproved.com/ma/cases/supreme/1867/6541243/": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Lady Mico's Charity": true,
+      "his general report in 1835": true,
+      "promoting education in the British Colonies": true
     }
   },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-585753267-7": {
@@ -781,8 +810,9 @@
   "https://moey.gov.jm/about/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
+      "1950": true,
       "1956": true,
       "1973": true,
       "1982": true,
@@ -791,7 +821,8 @@
       "The Common Entrance Examination was abolished": true,
       "The College of Agriculture was established following the closure of the Jamaica School of Agriculture": true,
       "In-Service Teacher Education Thrust commenced": true,
-      "The Education Advisory Council": true
+      "The Education Advisory Council": true,
+      "Central Education Authority established to execute the functions of the School Commission and the Board of Education": true
     }
   },
   "https://moey.gov.jm/govt-has-honoured-financial-commitments-to-secondary-schools/": {
@@ -941,6 +972,14 @@
       "National Education Strategic Plan 2011-2020": false
     }
   },
+  "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16097440&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=314180&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "governed in accordance with a Scheme dated 17 October 1988": true
+    }
+  },
   "https://search.worldbank.org/api/v2/projects?format=json&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract&id=P007410": {
     "status": 200,
     "contentType": "text/plain; charset=utf-8",
@@ -1004,20 +1043,25 @@
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00054/Laws%20of%20Jamaica%201892%20pdf%20Opt.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "The Elementary Education Law, 1892": true,
       "18th May, 1892": true,
-      "Board of Education": true
+      "Board of Education": true,
+      "LAW 32 OF 1892": true,
+      "central governing body for the Schools created under": true
     }
   },
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00061/Laws%20of%20Jamaica%201899%20pdf%20Opt.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "Law 31 of 1892": true,
-      "The Elementary Education Law, 1892": true
+      "The Elementary Education Law, 1892": true,
+      "LAW 23 OF 1899": true,
+      "Amending Law, 1899": true,
+      "Special age limit": true
     }
   },
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf": {
@@ -1031,7 +1075,9 @@
       "The Secondary Education Law, 1914": true,
       "LAW 34": true,
       "W 35": true,
-      "JAMAICA—LAW 35 OF 1914": true
+      "JAMAICA—LAW 35 OF 1914": true,
+      "32 of 1892": true,
+      "23 of 1899": true
     }
   },
   "https://ufdcimages.uflib.ufl.edu/AA/00/06/41/07/00004/Laws%20of%20Jamaica%201965%20Acts%20of%20Jamaica%20v2%20pdf%20Opt.pdf": {
@@ -1056,6 +1102,15 @@
       "In 1972, The National Literacy Board": true,
       "In 1974, the Board was restructured": true,
       "Jamaican Movement for the Advancement of Literacy Limited": true
+    }
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/49/The_statutes_and_laws_of_the_island_of_Jamaica_%28IA_cu31924016939088%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "THE SCHOOLS COMMISSION LAW, 1879": true,
+      "The Jamaica Schools Commission": true
     }
   },
   "https://utech-web-srv.utech.edu.jm/publications/studentHandbook/37/": {
@@ -1092,6 +1147,15 @@
       "On January 5, 1949, the Royal Charter of the University College of the West Indies": true
     }
   },
+  "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Negro Education Grant, which spanned a decade from 1835": true,
+      "British West Indies": true
+    }
+  },
   "https://www.caribank.org/sites/default/files/publication-resources/cdb-2002-annual_report.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1099,6 +1163,20 @@
     "checks": {
       "Enhancement of Basic Schools": true,
       "Dec, 01": true
+    }
+  },
+  "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "in the Years 1835 and 1836": true,
+      "for the Promotion of Negro Education": true,
+      "The Governor of Jamaica": true,
+      "Trustees of the Mico Charity": true,
+      "The Governor of the Bahamas": true,
+      "The Governor of Barbadoes": true,
+      "The Governor of Trinidad": true
     }
   },
   "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/OTU/TC-OTU-33970.pdf": {
@@ -1116,6 +1194,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "The New Deal gave way to the Education Thrust in 1973": true
+    }
+  },
+  "https://www.gutenberg.org/files/70109/70109-h/70109-h.htm": {
+    "status": 503,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1835": false,
+      "Master of the Rolls made an order confirming the scheme": false,
+      "Lady Mico Charity": false
     }
   },
   "https://www.heart-nsta.org/wp-content/uploads/2023/09/HEART-AR-2017-2018-compressed.pdf": {

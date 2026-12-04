@@ -1,0 +1,146 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "venezuela-acta-de-la-junta-superior-gubernativa-de-merida-1810",
+   "verdict": "UNDERSTATES",
+   "current": "Elevated the San Buenaventura seminary in Mérida to a university empowered to confer academic degrees.",
+   "proposedSummary": "Converted the San Buenaventura seminary college into the Royal University of San Buenaventura of Mérida, today's University of the Andes, by act of Mérida's governing junta.",
+   "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+   "evidenceQuote": "Uno de los primeros actos de la Junta Gubernativa Superior Gubernativa de Mérida, constituida el 16 de septiembre de 1810, fue la creación de una Universidad, mediante la conversión del Colegio Seminario de San Buenaventura (1787) en Real Universidad de San Buenaventura de Mérida de los Caballeros. Ello quedó registrado en el Acta del 21 de septiembre de 1810.",
+   "recordProblems": [
+    {
+     "field": "nameLocal",
+     "current": "Decreto de erección de la Universidad de Mérida",
+     "correct": "Acta de la Junta Superior Gubernativa de Mérida de 21 de septiembre de 1810",
+     "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+     "note": "No decree with the old title exists in the sources; the instrument is the junta act. Id renamed; layer and audit item follow."
+    }
+   ],
+   "note": "Old id: venezuela-decreto-de-ereccion-de-la-universidad-de-merida-1810. Kept: founding instrument of what became the national University of the Andes, made by the governing junta of the province during independence (in scope from 1800). Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-ley-sobre-establecimiento-de-escuelas-de-1821",
+   "verdict": "DUPLICATE",
+   "current": "Required elementary schools in settlements with at least one hundred households, set local funding rules and authorized teacher training in the monitorial method.",
+   "evidenceUrl": "https://revistas.udenar.edu.co/index.php/rhec/article/download/4130/5673?inline=1",
+   "evidenceQuote": "en la Ley del 2 de agosto de 1821, sobre establecimiento de escuelas de primeras letras para los niños de ambos sexos, el Congreso General de la República de Colombia incluyera artículos",
+   "note": "Removed from the authoring table under the lead ruling (one entry per Gran Colombia instrument); kept as colombia-ley-sobre-establecimiento-de-escuelas-de-1821. Audit item set to present with that id; layer line removed from r13-g4.json."
+  },
+  {
+   "id": "venezuela-decreto-sobre-establecimiento-de-escuelas-1822",
+   "verdict": "DUPLICATE",
+   "current": "Ordered monitorial normal schools in Bogotá and Caracas and in Quito once liberated, with trainees to return to teach the method in their provinces.",
+   "evidenceUrl": "https://revistas.udenar.edu.co/index.php/rhec/article/download/4130/5673?inline=1",
+   "evidenceQuote": "expidió, el 26 de enero de 1822, un decreto, en el que ordenó establecer Normales en las ciudades de Bogotá, Caracas y Quito",
+   "note": "Removed under the lead ruling; kept as colombia-decreto-sobre-establecimiento-de-escuelas-1822. Audit item set to present with that id; layer line removed."
+  },
+  {
+   "id": "venezuela-ley-sobre-organizacion-y-arreglo-de-la-1826",
+   "verdict": "DUPLICATE",
+   "current": "Organized public education in Gran Colombia from elementary schools through universities and provided the administrative model later used in Venezuela.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf",
+   "evidenceQuote": "La Ley de la Gran Colombia de 18 de marzo de 1826 creó la Dirección General de Instrucción Pública",
+   "note": "Removed under the lead ruling; kept as colombia-ley-sobre-organizacion-y-arreglo-de-la-1826. Audit item set to present with that id; layer line removed. Venezuela's own successors (1838 directorate, 1843 code) stay."
+  },
+  {
+   "id": "venezuela-decreto-de-creacion-de-la-direccion-general-de-1838",
+   "verdict": "OK",
+   "current": "Created a national directorate to oversee public instruction and prepare education laws under the authority of the executive.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf",
+   "evidenceQuote": "Por un Decreto del Gral. Carlos Soublette, entonces Vice-Presidente de la República, Encargado del Poder Ejecutivo, de 17 de julio de 1838 se creó la Dirección General de Instrucción Pública ... Con la promulgación de la ley sobre organización de la instrucción pública, en 18 de abril de 1854, se cierra un capítulo ... al extinguirse la Dirección General de Instrucción Pública",
+   "note": "End 1854 confirmed. The note's claim that duties passed to the Ministry of the Interior and Justice is not in the source and was removed. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-codigo-de-instruccion-publica-1843",
+   "verdict": "OVERSTATES",
+   "current": "Codified public instruction, assigned elementary schools to provincial authorities and set national rules for colleges and universities.",
+   "proposedSummary": "Codified the rules of public instruction, gave the General Directorate of Public Instruction oversight of schools and governed the universities of Caracas and Mérida.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+   "evidenceQuote": "derogándose en consecuencia las leyes del Código de Instrucción Pública que, a partir de 1843 con las reformas que tuvieron, regía en las Universidades de Caracas y de Mérida",
+   "note": "\"assigned elementary schools to provincial authorities\" was not in the sources; the summary now gives the directorate's oversight (law I of the code, per Rondón de Medina) and the universities. Year from the code's citation (20 June 1843). No single end year. Layer framework confirmed."
+  },
+  {
+   "id": "venezuela-decreto-que-crea-dos-escuelas-normales-de-1876",
+   "verdict": "OK",
+   "current": "Created normal schools in Caracas and Valencia to train primary-school teachers.",
+   "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-00872001000200006&script=sci_arttext",
+   "evidenceQuote": "la creación de dos Escuelas Normales de Institutores (Caracas y Valencia) mediante el Decreto Ejecutivo de 9 de noviembre de 1876",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Decreto Ejecutivo 2008 de 9 de noviembre de 1876",
+     "correct": "Decreto Ejecutivo de 9 de noviembre de 1876",
+     "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-00872001000200006&script=sci_arttext",
+     "note": "The number 2008 is not in any cited source."
+    }
+   ],
+   "note": "End 1897 confirmed: article 328 of the 1897 code repeals all earlier instruction decrees. Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-ministerio-de-instruccion-publica-1881",
+   "verdict": "UNDERSTATES",
+   "current": "Created a separate ministry to administer public education and brought the branches of instruction under it.",
+   "proposedSummary": "Created a separate Ministry of Public Instruction, moving public education out of the Ministry of Development, where the 1874 law of ministries had placed it.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf",
+   "evidenceQuote": "Con la promulgación de la Ley de Ministerios del 24 de mayo de 1881, que deroga la del 6 de junio de 1874 se sincera una situación. En efecto, de acuerdo a esta Ley de 1874, todo lo relacionado con la orientación y administración de la instrucción pública estaba bajo la responsabilidad del Ministerio de Fomento.",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1936,
+     "correct": null,
+     "evidenceUrl": "https://transparenciave.org/wp-content/uploads/2016/07/MEMORIA-2015.pdf",
+     "note": "The Memoria 2015 says the ministry was only renamed in 1936 (\"En 1936, es cambiado su nombre por Ministerio de Educación Nacional\") and continues today; Rondón de Medina does not mention a 1936 law of ministries. No named successor to the 1881 law, so no end year; the row stays ended."
+    }
+   ],
+   "note": "Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-decreto-organico-de-la-instruccion-superior-y-1883",
+   "verdict": "OVERSTATES",
+   "current": "Reorganized universities and federal colleges, set degree rules and placed appointments of university authorities under the national executive.",
+   "proposedSummary": "Reorganized higher instruction in the universities and first-category federal colleges, set their degree and examination rules and repealed the 1843 code's university provisions.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+   "evidenceQuote": "Por este Decreto ley se organiza la instrucción superior y científica en Venezuela, derogándose en consecuencia las leyes del Código de Instrucción Pública que, a partir de 1843 ... regía en las Universidades de Caracas y de Mérida ... se introduce ... la modalidad de exámenes para la habilitación de estudios",
+   "note": "\"placed appointments of university authorities under the national executive\" was not in the sources (they show the executive naming examiners for second-category colleges only). End 1897 confirmed (art. 328 of the 1897 code names the decree of 24 September 1883). Layer framework confirmed."
+  },
+  {
+   "id": "venezuela-decreto-de-creacion-de-la-universidad-del-zulia-1891",
+   "verdict": "UNDERSTATES",
+   "current": "Raised the federal college in Maracaibo to university status.",
+   "proposedSummary": "Raised the first-category federal college in Maracaibo to the University of Zulia, which the 1904 Public Instruction Code closed.",
+   "evidenceUrl": "https://www.redalyc.org/pdf/869/86900705.pdf",
+   "evidenceQuote": "La clausura de la Universidad del Zulia se hace efectiva en junio de 1904, quedando establecida en el Código de Instrucción Pública del 20 de enero de 1904, Art. 100",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Decreto Legislativo de 29 de mayo de 1891",
+     "correct": "Decreto de 29 de mayo de 1891",
+     "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+     "note": "López Bohórquez: \"El 29 de mayo de 1891 se dictaría el decreto que convertiría al Colegio Federal, por disposición del Presidente, en la Universidad del Zulia\"; nothing says legislative."
+    }
+   ],
+   "note": "End 1904 confirmed. Not a duplicate of venezuela-decreto-n-334-1946 (the 1946 reopening). Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-decreto-de-creacion-de-la-universidad-de-1892",
+   "verdict": "UNDERSTATES",
+   "current": "Granted university status to the first-category federal college in Valencia.",
+   "proposedSummary": "Raised the first-category federal college in Valencia to the University of Carabobo, closed in 1904 when the code limited universities to Caracas and Mérida.",
+   "evidenceUrl": "https://ve.scielo.org/scielo.php?pid=S1316-49102009000200014&script=sci_arttext",
+   "evidenceQuote": "durante el gobierno de Joaquín Crespo, el 15 de noviembre de 1892, a dicho Colegio se le denominó Universidad de Carabobo",
+   "note": "End 1904 confirmed (Redalyc: \"Al igual que la de Carabobo, su cierre se hace efectivo en 1904\"); López gives 1892-1903, the closure order. Not a duplicate of venezuela-decreto-n-100-1958 (reopening). Layer institution confirmed."
+  },
+  {
+   "id": "venezuela-codigo-de-instruccion-publica-1897",
+   "verdict": "UNDERSTATES",
+   "current": "Set rules for public and private instruction, organized education across levels and regulated the funding and inspection of public schools.",
+   "proposedSummary": "Divided instruction into public and private, organized primary schools, federal colleges, normal schools and universities under the Ministry of Public Instruction and repealed earlier instruction decrees.",
+   "evidenceUrl": "https://www.cidep.online/files/rldv/20/20-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf",
+   "evidenceQuote": "Art. 1 La Instrucción en Venezuela será pública y privada ... Art. 3 La dirección general de la Instrucción Pública corre á cargo del Ministro del ramo ... Art. 328. Se derogan los Decretos de 27 de junio de 1870, de 24 de setiembre de 1883 y todos los demás Decretos y Resoluciones que existan sobre Instrucción Pública.",
+   "note": "Funding and inspection claims replaced with what the text shows. End 1904 confirmed by reading the 1904 code (CIDEP scan, OCR): art. 307 \"Los actuales cursantes del tercer año del trienio filosófico y los del sexto de ciencias mayores terminarán sus estudios de acuerdo con el Código de 3 de junio de 1897 ... Los otros cursantes se someterán á este Código\". The scan has no text layer, so the statusUrl stays the CIDEP index listing. Layer framework confirmed."
+  }
+ ]
+}

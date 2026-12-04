@@ -45,6 +45,7 @@ function label(url) {
 }
 
 const G = [
+  // Nineteenth-century education instruments.
   {
     name: "Education Ordinance (1889)",
     nameLocal: "Education Ordinance",

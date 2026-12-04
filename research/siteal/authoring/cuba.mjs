@@ -32,6 +32,12 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.rmhe.somehide.org") return "Revista Mexicana de Historia de la Educación";
+  if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
+  if (h === "static.cambridge.org") return "American Political Science Review, historical appendix";
+  if (h === "censoarchivos.cultura.gob.es") return "Archivo Histórico Nacional de España";
+  if (h === "www.boe.es") return "Gaceta de Madrid (BOE historical archive)";
+  if (h === "www.ecured.cu") return "EcuRed";
 if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
 if (h === 'www.medigraphic.com') return 'MEDISAN';
 if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
@@ -135,6 +141,131 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Round 13 landmark audit, 1800 to 1899.
+  {
+    name: "Secular reorganization of the University of Havana",
+    nameLocal: "Real Orden de 24 de agosto de 1842",
+    instrument: {"type":"decree","reference":"Real Orden de 24 de agosto de 1842 sobre la Universidad de La Habana"},
+    yearStart: 1842,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Reorganized the University of Havana under colonial civil oversight, ending its administration by the Dominican order.",
+    yearUrl: "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=1743453",
+    yearExpect: ["En 1842","Real Orden el 24 de agosto","Real Universidad de La Habana"],
+    statusUrl: "https://www.boe.es/gazeta/dias/1863/07/29/pdfs/GMD-1863-210.pdf",
+    statusExpect: ["la organización de la Universidad","plan de estudios vigente"],
+    note: "The Archivo Histórico Nacional dates the August change of statutes separately from the earlier school plan. The 1863 decree account describes the change and later reform, but no source names the full replacement of the August order.",
+  },
+  {
+    name: "General public instruction framework for Cuba and Puerto Rico",
+    nameLocal: "Real Orden de 27 de octubre de 1844",
+    instrument: {"type":"decree","reference":"Real Orden de 27 de octubre de 1844, aprobando el Plan de Instrucción Pública para las Islas de Cuba y Puerto Rico"},
+    yearStart: 1844,
+    yearEnd: 1863,
+    active: false,
+    types: ["access","governance"],
+    pops: ["primary","secondary","tertiary"],
+    summary: "Set a common plan of public instruction for Cuba and Puerto Rico, dividing teaching into primary, secondary and higher stages under central colonial control.",
+    yearUrl: "https://www.ecured.cu/Sistema_educacional_cubano_hasta_1868",
+    yearExpect: ["promulgación del nuevo plan de Instrucción Pública el 27 de octubre de 1844 para las islas de Cuba y Puerto Rico"],
+    statusUrl: "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055420000647/resource/name/S0003055420000647sup001.pdf",
+    statusExpect: ["Royal Order in 1844","A new education law was introduced in 1863"],
+    note: "Second read: the historical study (Paglayan, citing Cruz 1952) gives only the year 1844, not the day; EcuRed now carries the 27 October 1844 date and the plan's scope (Cuba and Puerto Rico, three stages of teaching). The 1863 gazette's preamble mentions a special plan for both islands published on 24 April 1842, an earlier text this row does not cover. A new island-wide framework followed in 1863.",
+  },
+  {
+    name: "Guanabacoa normal school founding decree",
+    nameLocal: "Decreto de fundación de la Escuela Normal de Guanabacoa",
+    instrument: {"type":"decree","reference":"Decreto de fundación de la Escuela Normal de Guanabacoa, publicado el 21 de septiembre de 1857"},
+    yearStart: 1857,
+    yearEnd: 1868,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a normal school managed by the Piarist order in Guanabacoa to train primary school teachers.",
+    yearUrl: "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html",
+    yearExpect: ["21 de septiembre de 1857","decreto de fundación de la primera Escuela Normal"],
+    statusUrl: "https://revistas.udenar.edu.co/index.php/rhec/article/download/6014/7606",
+    statusExpect: ["Su labor tuvo lugar hasta 1868","sobrevino su clausura"],
+    note: "Second read: yearEnd 1868 added. Two histories date the closure: the school did not open the 1868-1869 year for lack of municipal fees and closed with the outbreak of the independence war. No closure instrument was found; the end is the closure itself.",
+  },
+  {
+    name: "Colonial public instruction reform of 1863",
+    nameLocal: "Real Decreto de 15 de julio de 1863",
+    instrument: {"type":"decree","reference":"Real Decreto de 15 de julio de 1863, Plan de Instrucción Pública para la isla de Cuba, Gaceta de Madrid 210"},
+    yearStart: 1863,
+    active: false,
+    types: ["governance","access","tvet"],
+    pops: ["primary","secondary","tertiary"],
+    summary: "Set a plan of public instruction for Cuba covering primary, secondary, higher and professional education, and made elementary schooling compulsory.",
+    yearUrl: "https://www.boe.es/gazeta/dias/1863/07/29/pdfs/GMD-1863-210.pdf",
+    yearExpect: ["1863","plan de estudios","isla de Cuba"],
+    statusUrl: "https://www.boe.es/gazeta/dias/1880/06/24/pdfs/GMD-1880-176.pdf",
+    statusExpect: ["Quedan derogadas","plan de estudios de 15 de Julio de 1863"],
+    note: "The 1880 royal decree explicitly repealed conflicting parts of the 1863 framework. The repeal clause is partial and a full replacement date was not located.",
+  },
+  {
+    name: "Colonial regulation of primary instruction",
+    nameLocal: "Reglamento de Instrucción Primaria de la Isla de Cuba",
+    instrument: {"type":"decree","reference":"Reglamento Orgánico de la Instrucción Primaria en Cuba, de 10 de noviembre de 1871"},
+    yearStart: 1871,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary"],
+    summary: "Regulated primary school provision and required rural or seasonal schools for small settlements.",
+    yearUrl: "https://www.boe.es/gazeta/dias/1894/04/21/pdfs/GMD-1894-111.pdf",
+    yearExpect: ["Noviembre de 1871","reglamento orgánico","Escuelas de campo"],
+    statusUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    statusExpect: ["December 6, 1899, with the view of reorganizing completely primary","superintendent of schools of Cuba"],
+    note: "The 1894 Gaceta de Madrid cites and applies the 10 November regulation. The military report documents the end of the colonial framework. A later gazette also cites a royal approval in 1881, so the exact succession and repeal date are unresolved.",
+  },
+  {
+    name: "Colonial secondary and higher education reorganization",
+    nameLocal: "Real Decreto de 18 de junio de 1880",
+    instrument: {"type":"decree","reference":"Real Decreto de 18 de junio de 1880, Gaceta de Madrid 176 de 24 de junio de 1880"},
+    yearStart: 1880,
+    yearEnd: 1900,
+    active: false,
+    types: ["governance","teacher-reform"],
+    pops: ["secondary","tertiary","teachers"],
+    summary: "Extended Spanish secondary and university rules to Cuba, reorganized faculty appointments and changed the organization of secondary institutes.",
+    yearUrl: "https://www.boe.es/gazeta/dias/1880/06/24/pdfs/GMD-1880-176.pdf",
+    yearExpect: ["Madrid 18 de Junio de 1880","estudios de segunda enseñanza y los de Facultad"],
+    statusUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    statusExpect: ["period of reorganization for all of the branches","orders No. 266, No. 267"],
+    note: "The December plan implemented the June regime. Varona’s report identifies orders 266 and 267 of 1900 as the new framework for the university and secondary institutes.",
+  },
+  {
+    name: "Municipal primary school funding from direct-tax surcharges",
+    nameLocal: "Real Decreto de 9 de abril de 1886",
+    instrument: {"type":"decree","reference":"Real Decreto de 9 de abril de 1886, Gaceta de Madrid 104 de 14 de abril de 1886"},
+    yearStart: 1886,
+    active: false,
+    types: ["financing","governance"],
+    pops: ["primary","teachers"],
+    summary: "Required Cuban municipalities to pay primary school staff, materials and school debts from direct-tax surcharges, held in provincial primary education funds.",
+    yearUrl: "https://www.boe.es/gazeta/dias/1886/04/14/pdfs/GMD-1886-104.pdf",
+    yearExpect: ["Madrid 9 de Abril de 1886","recargos sobre las contribuciones directas"],
+    statusUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",
+    statusExpect: ["the central government has to meet all the expenses of public instruction","with the general funds of the island"],
+    note: "The royal decree prescribed a municipal financing mechanism. Varona reported that the central government was paying education expenses from general funds by 1900. I did not find a named instrument that ended the surcharge regime.",
+  },
+  {
+    name: "Founding decree for the higher normal schools in Havana",
+    nameLocal: "Real Decreto de 19 de junio de 1890",
+    instrument: {"type":"decree","reference":"Real Decreto de 19 de junio de 1890, Gaceta de Madrid 174 de 23 de junio de 1890"},
+    yearStart: 1890,
+    active: false,
+    types: ["teacher-reform","access"],
+    pops: ["teachers","women-girls"],
+    summary: "Created separate higher normal schools in Havana for men and women training as primary school teachers.",
+    yearUrl: "https://www.boe.es/gazeta/dias/1890/06/23/pdfs/GMD-1890-174.pdf",
+    yearExpect: ["Madrid 19 de Junio de 1890","se crean dos Escuelas Normales Superiores"],
+    statusUrl: "https://www.rmhe.somehide.org/index.php/revista/article/download/43/53/2219",
+    statusExpect: ["desaparecido con la instauración oficial","en 1899"],
+    note: "The royal decree established two schools in Cuba and two in Puerto Rico. The historical article dates the disappearance of colonial normal schooling to the U.S. occupation in 1899. No closure instrument was found.",
+  },
+
   // Round 12 historical landmarks.
   {
     name: "Varona reform of the University of Havana",

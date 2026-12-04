@@ -2,10 +2,23 @@
   "https://archivo.revistas.ucr.ac.cr/index.php/dialogos/article/download/18349/21299?inline=1": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
-      "Molina Jiménez": true
+      "Molina Jiménez": true,
+      "Constitución de 1847": true,
+      "Director General de Instrucción Pública": false
     }
+  },
+  "https://asamblea.go.cr/sd/coleccion_constituyentes/1847%20Constituci%C3%B3n%20Pol%C3%ADtica.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1847": false,
+      "La instruccion es un derecho de todos los costarricenses": false,
+      "Director general de instruccion pública": false
+    },
+    "error": "curl: (28) Failed to connect to asamblea.go.cr port 443 after 20007 ms: Timeout was reached"
   },
   "https://cgrfiles.cgr.go.cr/publico/docs_cgr/2023/SIGYD_D/SIGYD_D_2023014179.pdf": {
     "status": 200,
@@ -196,6 +209,16 @@
       "mantendrán el derecho de pensionarse o jubilarse al amparo de la Ley Nº 2248": false
     }
   },
+  "https://pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?nValor1=1&nValor2=96843": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "10176": false,
+      "47 de 4 de octubre de 1849": false,
+      "Reglamento orgánico de instrucción pública": false
+    }
+  },
   "https://projects.worldbank.org/en/projects-operations/project-detail/P006909": {
     "status": 200,
     "blocked": true,
@@ -223,6 +246,15 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "Política Educativa La persona: centro del proceso educativo y sujeto transformador de la sociedad": true
+    }
+  },
+  "https://repositorio.ciicla.ucr.ac.cr/server/api/core/bitstreams/d489521e-a95e-4796-9457-7ed442d2e643/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Constitución de 1847": true,
+      "Director General de Instrucción Pública": true
     }
   },
   "https://repositorio.conare.ac.cr/handle/20.500.12337/11633": {
@@ -253,6 +285,23 @@
     "checks": {
       "Plan nacional de la educacion superior 2026-2030": true,
       "07-2026": true
+    }
+  },
+  "https://revistas.um.es/navegamerica/article/download/608421/359901/2292491": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "siendo sustituido en 1886 por el de la escuela graduada": true
+    }
+  },
+  "https://sajurin.enriquebolanos.org/docs/RC_1977_07a09_N156.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "4 de julio de 1874": true,
+      "Instituto Nacional": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P006909&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,loancreditnumber": {
@@ -294,6 +343,15 @@
     "fetchedAt": "2026-12-01",
     "checks": {
       "PLANES 2026-2030": true
+    }
+  },
+  "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=19140&param2=20404&param3=3+&param4=104550": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "10/11/1869": false,
+      "Reglamento de la Instrucción Primaria": false
     }
   },
   "https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=53586&param2=58487&param3=3&param4=10": {
@@ -949,6 +1007,15 @@
       "se creó la Dirección General de Educación Física": true
     }
   },
+  "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=22469&param2=": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "64 de 4 de mayo de 1832": true,
+      "Municipalidades velan por instrucción primaria": true
+    }
+  },
   "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=23244&param2=": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1124,6 +1191,17 @@
       "Su cierre se efectuó el 20 de agosto de 1888": true
     }
   },
+  "https://www.asamblea.go.cr/sd/coleccion_constituyentes/1869%20Constituci%C3%B3n%20Pol%C3%ADtica.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1869": false,
+      "DE LA ENSEÑANZA": false,
+      "obligatoria, gratuita y costeada por la Nacion": false
+    },
+    "error": "curl: (28) Failed to connect to www.asamblea.go.cr port 443 after 20008 ms: Timeout was reached"
+  },
   "https://www.bibliotecassrch.una.ac.cr/index.php/es/antecedentes": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1152,6 +1230,15 @@
       "4770": false,
       "9420": false,
       "solicitud de incorporación": false
+    }
+  },
+  "https://www.dgan.go.cr/ran%20/index.php/RAN/article/download/1314/1183/3356": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "3 de julio de 1874": false,
+      "Instituto Nacional": false
     }
   },
   "https://www.dgan.go.cr/ran/index.php/RAN/article/download/487/401?inline=1": {
@@ -1183,10 +1270,20 @@
   "https://www.imprentanacional.go.cr/editorialdigital/libros/historiaygeografia/cronologia_de_la_educacion_costarricense_edincr.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
+      "1844": true,
+      "1869": true,
+      "1874": true,
       "Ley General de Educación Común": true,
-      "Plan Nacional de Desarrollo Educativo": true
+      "Plan Nacional de Desarrollo Educativo": true,
+      "10 de noviembre de 1869": true,
+      "Reglamento de Instrucción Primaria": true,
+      "se crea el Instituto Nacional con sede en la Universidad de Santo Tomás": true,
+      "artículo 180 de la Constitución Política": true,
+      "La ilustración es un derecho de los costarricenses": true,
+      "15 de abril de aquel año": true,
+      "La enseñanza primaria de ambos sexos es obligatoria, gratuita y costeada por el Estado": true
     }
   },
   "https://www.imprentanacional.go.cr/pub/2010/10/14/COMP_14_10_2010.html": {
@@ -1207,16 +1304,32 @@
       "creado por Ley 2248, de 5 de setiembre de 1958": true
     }
   },
+  "https://www.imprentanacional.go.cr/pub/2022/05/04/ALCA86_04_05_2022.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "10176": true,
+      "64 de 4 de mayo de 1832": true,
+      "Municipalidades velan por instrucción primaria": true,
+      "47 de 4 de octubre de 1849": true,
+      "Reglamento orgánico de instrucción pública": true
+    }
+  },
   "https://www.imprentanacional.go.cr/pub/2022/11/09/ALCA240_09_11_2022.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "10285": true,
       "26 de febrero de 1886": true,
       "53 de 12 de agosto de 1885": true,
       "Ley Fundamental de Instrucción Pública": true,
-      "Ley General de Educación Común": true
+      "Ley General de Educación Común": true,
+      "31 de enero de 1878": true,
+      "Crea Academias para Maestros de Primaria": true,
+      "33 de 04 de agosto de 1881": true,
+      "Crea el Consejo de Enseñanza para Instrucción Pública": true
     }
   },
   "https://www.imprentanacional.go.cr/pub/2025/10/22/ALCA136_22_10_2025.pdf": {
@@ -1570,6 +1683,52 @@
       "San José, junio 2025": false
     }
   },
+  "https://www.ouvroir.fr/lpa/index.php?id=135": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/2020-2029/2020-2024/2020/13DE30.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "47 de 4 de octubre de 1849": true,
+      "Reglamento orgánico de instrucción pública": true
+    }
+  },
+  "https://www.pgrweb.go.cr/DOCS/DICTAMENES/1/P/J/2020-2029/2020-2024/2022/14D68C.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley N° 7 de 31 de enero de 1878": true,
+      "Crea Academias para Maestros de Primaria": true,
+      "33 de 04 de agosto de 1881": true,
+      "Crea el Consejo de Enseñanza para Instrucción Pública": true
+    }
+  },
+  "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/C/1840-1849/1845-1849/1848/5B62/A8385.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "30 de noviembre de 1848": true,
+      "reformar la ley fundamental": true
+    }
+  },
+  "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/C/1860-1869/1865-1869/1869/E990/A9680.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de abril de 1869": true,
+      "DE LA ENSEÑANZA": false,
+      "obligatoria, gratuita y costeada por la Nacion": false,
+      "Derogada mediante el artículo 136 (141 actual) de la Constitución Política de 1871": true
+    }
+  },
   "https://www.pgrweb.go.cr/DOCS/NORMAS/1/NOVIGEN/L/1880-1889/1885-1889/1886/89EB/DC17E.HTML": {
     "status": 200,
     "contentType": "text/html",
@@ -1577,6 +1736,15 @@
     "checks": {
       "Ley general de Educación Común": true,
       "11 de junio de 1886": true
+    }
+  },
+  "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/C/1840-1849/1840-1844/1844/E90D/A82EF.HTML": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "derogada por el artículo 192": true,
+      "10 de febrero de 1847": true
     }
   },
   "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2020-2029/2020-2024/2022/17A54/14E647.HTML": {
@@ -1612,6 +1780,15 @@
       "Ley N° 5182 de 15 de febrero de 1973": true
     }
   },
+  "https://www.rree.go.cr/files/includes/files.php?id=375&tipo=documentos": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "en julio de 1890 derogó el decreto": false,
+      "77 de 20 de agosto de 1888": false
+    }
+  },
   "https://www.rree.go.cr/files/includes/files.php?id=394&tipo=documentos": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -1645,6 +1822,20 @@
     "checks": {
       "15 de agosto de 1920": false,
       "LEY ORGÁNICA DEL PERSONAL DOCENTE": false
+    }
+  },
+  "https://www.ucr.ac.cr/acerca-u/historia-simbolos/historial-80-aniversario/imprimir.html?empotrar=true&ruta=https%3A%2F%2Fwww.ucr.ac.cr%2Facerca-u%2Fhistoria-simbolos%2Fhistorial-80-aniversario%2F.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "en 1883": true,
+      "se eliminó al referido instituto": true,
+      "decreto No. 77": true,
+      "Para agosto de 1888": true,
+      "Escuelas superiores profesionales": true,
+      "Derogase el decreto número 77 de 20 de agosto de 1888": true,
+      "en agosto de ese mismo año": true
     }
   },
   "https://www.unacomunica.una.ac.cr/index.php/noviembre-2014/1481-Escuela_Normal_cumple_100_a%C3%B1os": {

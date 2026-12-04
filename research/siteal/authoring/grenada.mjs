@@ -3,6 +3,7 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
+  if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12 (PDF)";
   const host = new URL(url).hostname;
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies, Edward L. Cox’s historical study";
   if (host === "climateresilience.gov.gd") return "Grenada Ministry of Climate Resilience";
@@ -29,6 +30,38 @@ function label(url) {
 }
 
 const gaps = [
+  // Nineteenth-century education instruments.
+  {
+    name: "Primary-school aid act (1875)",
+    nameLocal: "Primary-school aid act of January 1875",
+    instrument: {"type": "law", "reference": "Grenada school aid act passed in January 1875, as identified in Horace Deighton’s report"},
+    yearStart: 1875,
+    yearEnd: 1882,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Provided public aid to denominational primary schools under the oversight of the Board of Education.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    yearExpect: ["the Act imder which aid was given to the schools", "passed in January, 1875"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    statusExpect: ["the end of the old system", "From and after the year 1882 the administration of primary"],
+    note: "Harbin connects the 1875 grant system to its replacement under No. 5 of 1882. The original title and act number were not located.",
+  },
+  {
+    name: "Education Ordinance (1882)",
+    nameLocal: "Education Ordinance",
+    instrument: {"type": "law", "reference": "Ordinance No. 5 of 1882"},
+    yearStart: 1882,
+    active: false,
+    types: ["governance"],
+    pops: ["primary"],
+    summary: "Centralized primary education under a Board of Education and reorganized public aid to schools.",
+    yearUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    yearExpect: ["No. 5 of 1882", "The Education Ordinance, 1882"],
+    statusUrl: "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf",
+    statusExpect: ["The Education Ordinance, 1896", "An Obdinancb to Consolidatb"],
+    note: "Harbin identifies the 1893 Board reconstitution and the later consolidation in No. 12 of 1895. Section 3 of the latter expressly repeals the two 1893 ordinances. A direct repeal of No. 5 and an effective year for its final replacement were not identified.",
+  },
   // Round 12 historical instruments.
   {
     name: "Elementary Education Ordinance (1888)",
