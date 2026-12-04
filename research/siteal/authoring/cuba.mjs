@@ -479,7 +479,7 @@ const G = [
     active: false,
     types: ["teacher-reform"],
     pops: ["teachers"],
-    summary: "Created an institute to organize continuing training for teachers.",
+    summary: "Created the Higher Institute of Education as the ministry's body for training and upgrading serving teachers, with experimental centers for teaching research.",
     yearUrl: "https://www.eumed.net/libros-gratis/2013a/1295/trabajo-metodologico.html",
     yearExpect: ["Resolución Ministerial No.10349 del 20 de abril del año 1960","Instituto Superior de Educación"],
     statusUrl: "https://www.eumed.net/libros-gratis/2011b/975/975.pdf",
