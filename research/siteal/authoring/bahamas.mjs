@@ -1,8 +1,6 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const sourceLabels = {
-  "archivesearch.brunel.ac.uk": "Brunel University Library (British and Foreign School Society archive)",
-  "www.cloudshare.regeneratedidentities.org": "British Parliamentary Papers (Negro Education schedules)",
   "ijbs.ub.edu.bs": "International Journal of Bahamian Studies",
   "btvi.edu.bs": "Bahamas Technical and Vocational Institute",
   "bs.vlex.com": "Statute Law of The Bahamas (vLex copy)",
@@ -40,7 +38,7 @@ const K = [];
 const G = [
   // Round 13 period audit.
   {
-    name: "Public School Act (1816)",
+    name: "Education Act (1816)",
     nameLocal: "Education Act of 1816",
     instrument: {"type":"law","reference":"Colonial Education Act of 1816"},
     yearStart: 1816,
@@ -56,7 +54,7 @@ const G = [
     note: "Trainor identifies the education act and names the 1823 act suspending it along with the 1821 and 1822 measures. The descriptive citation is from the historical study because the original text was not located online.",
   },
   {
-    name: "Public School Act (1821)",
+    name: "Education Act (1821)",
     nameLocal: "Education Act of 1821",
     instrument: {"type":"law","reference":"Colonial Education Act of 1821"},
     yearStart: 1821,
@@ -72,7 +70,7 @@ const G = [
     note: "Trainor describes the 1822 revision and names the 1823 act that suspended both measures. The original 1821 text was not located online.",
   },
   {
-    name: "Public School and Monitorial Instruction Act (1822)",
+    name: "Education Act (1822)",
     nameLocal: "Education Act of 1822",
     instrument: {"type":"law","reference":"Colonial Education Act of 1822"},
     yearStart: 1822,
@@ -88,21 +86,6 @@ const G = [
     note: "Trainor describes the 1822 act’s adoption of Andrew Bell’s Madras system and its suspension by the 1823 act. The original 1822 text was not located online.",
   },
   {
-    name: "Negro Education Grant",
-    nameLocal: "Negro Education Grant",
-    instrument: {"type":"program","reference":"British parliamentary vote for Negro Education, 1835"},
-    yearStart: 1835,
-    active: false,
-    types: ["access","financing"],
-    pops: ["primary","teachers"],
-    summary: "Funded teacher training in the Bahamas by allocating a grant through the governor for the normal school at Nassau.",
-    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
-    yearExpect: ["in the Years 1835 and 1836","for the Promotion of Negro Education","The Normal School at Nassau"],
-    statusUrl: "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F4&src=CalmView.Catalog",
-    statusExpect: ["The 10 year grant towards","ceased in 1845"],
-    note: "Parliamentary papers record the 1835 grant to the colony. The British and Foreign School Society archive dates the end of the grant to 1845. No replacement instrument was identified.",
-  },
-  {
     name: "Reconstitution of the Board of Public Instruction (1839)",
     nameLocal: "Education Act of 1839",
     instrument: {"type":"law","reference":"Colonial Education Act of 1839"},
@@ -112,11 +95,9 @@ const G = [
     types: ["governance"],
     pops: ["primary","teachers"],
     summary: "Dissolved and reconstituted the Board of Public Instruction with a smaller membership that retained Anglican and other denominational representatives.",
-    yearUrl: "https://etheses.durham.ac.uk/id/eprint/9633/1/9633_6422.PDF",
-    yearExpect: ["in 1839, it was dissolved and reconstituted","The Board was obviously too big"],
     statusUrl: "https://etheses.durham.ac.uk/id/eprint/9633/1/9633_6422.PDF",
     statusExpect: ["were exclud~d from the Board set up under the 1841 Act"],
-    note: "Deans describes the 1839 legislation and the 1841 replacement board. The original 1839 text was not located online, so the instrument uses a descriptive citation.",
+    note: "Held in the round 13 second read: Deans dates the dissolution and reconstitution of the Board of Public Instruction to 1839 but names no act or other instrument, and the catalog ends the 1836 Act, which created the Board, in 1841. The 1839 instrument (an act of the legislature or an appointment by the Governor under the 1836 Act) must be identified before the row can stand.",
   },
   {
     name: "School Act (1864)",

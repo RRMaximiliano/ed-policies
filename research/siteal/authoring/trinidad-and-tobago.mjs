@@ -2,8 +2,6 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
-  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
-  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
   if (url === "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/9a77a291-350e-4d65-ab17-14df1e73fed9/content") return "Trinidad and Tobago Ministry of Education, Draft Education Policy Paper 2017-2022, historical overview";
   if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_text.pdf") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12 (PDF)";
   if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12";
@@ -35,21 +33,6 @@ function label(url) {
 
 const G = [
   // Nineteenth-century education instruments.
-  {
-    name: "Negro Education Grant",
-    nameLocal: "Negro Education Grant",
-    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
-    yearStart: 1835,
-    active: false,
-    types: ["access"],
-    pops: ["primary"],
-    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
-    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
-    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "The Governor of Trinidad"],
-    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
-    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
-    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
-  },
   {
     name: "Lord Harris’s ward school system",
     nameLocal: "Lord Harris’s ward school system",
@@ -326,21 +309,21 @@ const G = [
     note: "The 1890 ordinance repealed the primary-school provisions and sections 19 and 26. The revised laws, volume V, print the remaining Royal College provisions as Secondary Education Ordinance No. 231. The 1909 ordinance names the college founded under No. 6 of 1870 in section 2 and repeals No. 231 in section 13.",
   },
   {
-    name: "Elementary Education Ordinance (1891)",
-    nameLocal: "Elementary Education Ordinance",
-    instrument: { type: "law", reference: "Ordinance No. 12 of 1891 (former Cap. 147)" },
+    name: "Elementary Education Amendment Ordinance (1891)",
+    nameLocal: "Elementary Education Amendment Ordinance, 1891",
+    instrument: { type: "law", reference: "Ordinance No. 12 of 1891, amending Ordinance No. 17 of 1890 (together former Cap. 147)" },
     yearStart: 1891,
     yearEnd: 1920,
     active: false,
     types: ["governance"],
     pops: ["primary"],
-    summary: "Governed elementary education in the colony.",
+    summary: "Created a separate Board of Education for Tobago, required every elementary teacher to hold a certificate of competency and paid teachers by certificate class, with attendance grants and bonuses for head teachers.",
     yearUrl: "https://laws.gov.tt/ttdll-web/revision/byrepealed?format=&max=30&offset=1350",
     yearExpect: ["No. 12 of 1891 Elementary Education Ordinance"],
     statusUrl: "https://laws.gov.tt/ttdll-web2/revision/list?currentid=986&offset=0&q=educ",
     statusExpect: ["No 12 of 1891-Repealed by No.13 of 1918"],
-    urls: ["https://laws.gov.tt/ttdll-web2/revision/download/44096?type=act", "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act"],
-    note: "The Law Revision Commission gives the original year and identifies the 1918 replacement. The latter repeals former Cap. 147 in its Schedule. The 1925 revision dates commencement to 1 January 1920.",
+    urls: ["https://laws.gov.tt/ttdll-web2/revision/download/44096?type=act", "https://laws.gov.tt/ttdll-web2/revision/download/8676?type=act", "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt"],
+    note: "Corrected in the round 13 second read (flagged present-wrong): No. 12 of 1891 is the Elementary Education Amendment Ordinance, 1891, which section 1 makes one with the principal Elementary Education Ordinance, 1890 (No. 17, its own entry). The 1905 survey prints its text: section 2 creates the Tobago Board (repealed in 1899), section 6 the certificate rule and section 7 the pay rule. The Law Revision Commission files the consolidated Cap. 147 under No. 12 of 1891; the 1918 Ordinance repealed Cap. 147 and the 1925 revision dates its commencement to 1 January 1920.",
   },
   {
     name: "Secondary Education Ordinance (1909)",
