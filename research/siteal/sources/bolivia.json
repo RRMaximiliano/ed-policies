@@ -37,6 +37,24 @@
       "restableciera la Universidad un 24 de septiembre de 1938": true
     }
   },
+  "https://cidh.oas.org/annualrep/72sp/sec.1.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto Ley 10.298 de 2 de junio de 1972": true,
+      "Ley Fundamental de la Universidad Boliviana": true
+    }
+  },
+  "https://cpe.minedu.gob.bo/doc/documentoCPE2024.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "De este Congreso participaron la Confederación de Trabajadores": true,
+      "Segundo Congreso Pedagógico Nacional": true
+    }
+  },
   "https://ddc.dpa.umss.edu.bo/wp-content/uploads/2022/02/mODELO-umss-2014_compressed.pdf": {
     "status": 0,
     "contentType": null,
@@ -46,6 +64,19 @@
       "Aprobación del Plan Nacional de Desarrollo Universitario 2009 - 2013": false
     },
     "error": "curl: (6) Could not resolve host: ddc.dpa.umss.edu.bo"
+  },
+  "https://documents1.worldbank.org/curated/en/824801468013739443/pdf/Loan-1404-Bolivia-Educational-And-Vocational-Training-Project-Loan-Agreement.pdf": {
+    "status": 200,
+    "contentType": "application/pdf;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "161410": true,
+      "February 18, 1972": true,
+      "Servicio Nacional de Formación de Mano de Obra": false,
+      "Servicio Nacional de Formacion de Mano": false,
+      "161410 dated February 18, 1972": true,
+      "National Manpower Development Service": true
+    }
   },
   "https://documents1.worldbank.org/curated/en/953541468045832636/pdf/386120SPANISH0101OFFICIAL0USE0ONLY1.pdf": {
     "status": 200,
@@ -98,6 +129,16 @@
     "fetchedAt": "2026-12-03",
     "checks": {}
   },
+  "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/12857": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1985": false,
+      "20979": false,
+      "Universidad Nacional": false
+    }
+  },
   "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/168425": {
     "status": 200,
     "contentType": "text/html",
@@ -107,11 +148,53 @@
       "Se abroga el Decreto Supremo N° 4260": true
     }
   },
+  "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/17109": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "22105": true,
+      "FOMO que se declara extinguido": true
+    }
+  },
+  "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/4543": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1971": true,
+      "09873": true,
+      "Comisión Nacional de Reforma Universitaria": true
+    }
+  },
+  "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/4868": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1972": false,
+      "09873": true,
+      "Ley Fundamental de la Universidad Boliviana": true,
+      "setenta y dos": true
+    }
+  },
   "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/5863": {
     "status": 200,
     "contentType": "text/html",
     "fetchedAt": "2026-12-03",
     "checks": {}
+  },
+  "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/6331": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1981": false,
+      "18020": true,
+      "15367 de 23 de marzo de 1978": true,
+      "Servicio Nacional de Educación y Capacitación Técnica": true,
+      "Subsistema de Educación Técnica": true
+    }
   },
   "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-762277017-3": {
     "status": 200,
@@ -401,6 +484,14 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://tubibliotecavirtual.com/storage/doc/340.pdf": {
+    "status": 521,
+    "contentType": "text/plain; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "el congreso se desarrolló del 3 al 13 de diciembre de 1979": false
+    }
+  },
   "https://uil.unesco.org/fileadmin/download/en/national-reports/latin-america-and-caribbean09/Bolivia.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -447,6 +538,14 @@
       "Consejos Universitarios, nuevamente restituidos": true
     }
   },
+  "https://www.ceub.edu.bo/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Comité Ejecutivo de la Universidad Boliviana": true
+    }
+  },
   "https://www.defensoria.gob.bo/uploads/files/informe-de-investigacion-defensorial-aprender-con-miedovulneracion-de-derechos-de-internos-y-medicos-residentes-en-el-sistema-nacional-de-salud-en-bolivia%E2%80%9D.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -465,6 +564,37 @@
       "Estrategia de Lucha Contra la Violencia en el Ámbito Educativo": true,
       "Resolución Multiministerial": true,
       "implementación efectiva, sostenida y evaluable": true
+    }
+  },
+  "https://www.derechoteca.com/gaceta-oficial-de-bolivia-edicion-numero/1060-del-1979-06-07": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "16522 del 06 de Junio de 1979": true,
+      "Segundo Congreso Pedagógico Nacional": true
+    }
+  },
+  "https://www.derechoteca.com/gacetabolivia/decreto-ley-12972-del-17-octubre-1975": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "12972": true,
+      "17 de Octubre de 1975": true,
+      "Ley Fundamental de 2 de junio de 1972": true,
+      "Ley Fundamental de la Universidad Boliviana": true
+    }
+  },
+  "https://www.derechoteca.com/legal-tech-bolivia-bo-d-lex-norma/decreto-supremo-20979-del-01-agosto-1985": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "20979": true,
+      "01 de Agosto de 1985": true,
+      "creación y funcionamiento de la Universidad Nacional": true
     }
   },
   "https://www.derechoteca.com/legal-tech-bolivia-bo-d-lex-norma/decreto-supremo-3441-del-30-junio-1953": {
@@ -731,6 +861,16 @@
       "Créase la Comisión Nacional de Reformulación del CODIGO DE LA EDUCACION BOLIVIANA": true
     }
   },
+  "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/10833": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "20979": true,
+      "01 de agosto de 1985": true,
+      "Universidad Nacional": true
+    }
+  },
   "https://www.gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/138872": {
     "status": 200,
     "contentType": "text/html",
@@ -929,6 +1069,19 @@
       "INFOCAL": true
     }
   },
+  "https://www.lexivox.org/norms/BO-DS-23950.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1 de febrero de 1995": true,
+      "quedan derogados los Decretos Supremos Nº 15367 y Nº 18020": true,
+      "pasando los programas, acciones y presupuesto a su cargo": true,
+      "Nº 15367 y Nº 18020": true,
+      "20 de febrero de 1981": true,
+      "Servicio Nacional de Educación Técnica": true
+    }
+  },
   "https://www.lexivox.org/norms/BO-DS-24240.html": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1068,6 +1221,16 @@
     "checks": {
       "Ley de 15 de octubre de 1892": true,
       "Se erijen los distritos universitarios de Potosí y Oruro": true
+    }
+  },
+  "https://www.lexivox.org/norms/BO-L-2937.html": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "20979": true,
+      "Elévase a rango de Ley": true,
+      "Siglo XX": true
     }
   },
   "https://www.lexivox.org/norms/BO-L-352.xhtml": {
@@ -1518,6 +1681,34 @@
       "23/11/2026": true
     }
   },
+  "https://www.pixilegal.com/normativa/decreto-19481-1983-03-24": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "19481": true,
+      "24 de marzo de 1983": true,
+      "Servicio Nacional de Alfabetización y Educación Popular": true
+    }
+  },
+  "https://www.scielo.org.bo/scielo.php?lng=es&nrm=isoHolmann&pid=S0040-29151991000100011&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "diciembre de 1978": true,
+      "creandose el CEUB": true
+    }
+  },
+  "https://www.scielo.org.bo/scielo.php?pid=S0040-29152004000100015&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1978": true,
+      "declarando sin vigencia los Decretos Leyes Nos. 10298 y 12972": true
+    }
+  },
   "https://www.scielo.org.bo/scielo.php?pid=S2518-82832025000200093&script=sci_arttext": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1596,6 +1787,15 @@
       "Plan Nacional de Desarrollo Universitario 2014-2018": true,
       "Cobija los días 8 y 9 de agosto del 2019": true,
       "marco estratégico 2020-2025": true
+    }
+  },
+  "https://www.unsxx.bo/index.php?vista=historia": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto Supremo N° 20979": true,
+      "signado con el número 2937": true
     }
   }
 }
