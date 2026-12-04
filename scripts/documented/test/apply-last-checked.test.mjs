@@ -52,5 +52,6 @@ test('documentedLogKind recognizes every upgrade file name, including the round-
   assert.equal(documentedLogKind('fixes-7.json'), 'fixes');
   assert.equal(documentedLogKind('check-3.json'), 'check');
   assert.equal(documentedLogKind('declined-review-r7-1.json'), null);
-  assert.equal(documentedLogKind('upgrades-r7.json'), null);
+  assert.equal(documentedLogKind('upgrades-r16.json'), 'upgrades');
+  assert.equal(documentedLogKind('upgrades-r7-.json'), null);
 });

@@ -75,11 +75,11 @@ async function readDir(dir, kindOf) {
 }
 
 /** The kind of a file in research/documented, or null for files that are not check logs.
- *  Upgrade files are named by group: upgrades-<letter>.json, and upgrades-r<round>-<n>.json
- *  from round 6 on. */
+ *  Upgrade files are named by group: upgrades-<letter>.json, then upgrades-r<round>-<n>.json
+ *  from round 6 on, or upgrades-r<round>.json when a round had one reviewer. */
 export function documentedLogKind(name) {
   if (/^fixes-\d+\.json$/.test(name)) return 'fixes';
-  if (/^upgrades-(?:[a-z]|r\d+-\d+)\.json$/.test(name)) return 'upgrades';
+  if (/^upgrades-(?:[a-z]|r\d+(?:-\d+)?)\.json$/.test(name)) return 'upgrades';
   if (/^check-\d+\.json$/.test(name)) return 'check';
   return null;
 }

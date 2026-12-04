@@ -20,6 +20,20 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 53,
+    items: [
+      {
+        en: 'Jamaica\'s National School Feeding Programme is rated low. A 1983 study, known through a 1998 review, gave the programme\'s standard meal to one grade 7 class for a semester and found higher arithmetic scores and attendance than in two control classes, with no difference in spelling or weight.',
+        es: 'El Programa Nacional de Alimentación Escolar de Jamaica tiene calificación baja. Un estudio de 1983, conocido por una revisión de 1998, dio la comida estándar del programa a una clase de grado 7 durante un semestre y encontró puntajes de aritmética y asistencia más altos que en dos clases de control, sin diferencias en ortografía ni en peso.',
+      },
+      {
+        en: 'Peru\'s Experimental Bilingual Education Project of Puno (1977 to 1990), the Quechua and Aymara pilot of the 1972 bilingual education policy, was added and rated low, for 2,770 policies in all. Its 1987 evaluation found that fourth graders in project schools spoke and wrote Spanish as well as pupils in other schools, and better among those who heard little Spanish outside school. The 1972 policy now points to it.',
+        es: 'Se agregó el Proyecto Experimental de Educación Bilingüe de Puno (1977 a 1990), el piloto en quechua y aimara de la política de educación bilingüe de 1972 del Perú, con calificación baja, para un total de 2,770 políticas. Su evaluación de 1987 encontró que los alumnos de cuarto grado de las escuelas del proyecto hablaban y escribían castellano tan bien como los de otras escuelas, y mejor entre quienes oían poco castellano fuera de la escuela. La política de 1972 ahora remite a él.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 49,
     items: [
       {
