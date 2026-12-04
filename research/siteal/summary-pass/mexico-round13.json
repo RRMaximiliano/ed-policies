@@ -1,0 +1,188 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "mexico-constitucion-de-cadiz-titulo-ix-de-la-1812",
+   "verdict": "UNDERSTATES",
+   "current": "Ordered first-letters schools in the towns of the Spanish monarchy, including New Spain, and provided for a general directorate of studies.",
+   "proposedSummary": "Ordered first-letters schools in every town of the Spanish monarchy and a general directorate of studies, and applied across Spanish America in 1812 to 1814 and 1820 to 1823.",
+   "evidenceUrl": "https://www.historiaconstitucional.com/index.php/historiaconstitucional/article/view/337",
+   "evidenceQuote": "El documento gaditano volvería a regir en suelo novohispano, pero esta vez por menos tiempo aún (mayo 1820-septiembre 1821)",
+   "note": "Kept as the one entry for Title IX under the round 13 lead ruling; the summary now says it applied across Spanish America in both periods. The SciELO study (yearUrl) confirms Title IX of 1812 and article 366. No yearEnd: no single instrument replaced the title."
+  },
+  {
+   "id": "mexico-decreto-que-suprime-la-universidad-de-mexico-y-1833",
+   "verdict": "OK",
+   "current": "Abolished the University of Mexico and created a directorate to supervise public instruction in the Federal District and territories.",
+   "evidenceUrl": "https://www.memoriapoliticademexico.org/Textos/2ImpDictadura/1833BSE.html",
+   "evidenceQuote": "Art. 1. Se suprime la Universidad de México, y se establece una direccion general de instruccion pública, para el distrito y Territorios de la Federacion.",
+   "note": "End year sourced: the circular of 31 July 1834 ordered \"la supresión de las leyes educativas de 1833\" (SciELO, Revista Iberoamericana de Educación Superior)."
+  },
+  {
+   "id": "mexico-decreto-que-establece-una-direccion-general-de-1842",
+   "verdict": "UNDERSTATES",
+   "current": "Placed the new national primary instruction directorate under the Lancasterian Company and required it to organize a teacher-training school.",
+   "proposedSummary": "Placed a national primary instruction directorate under the Lancasterian Company, required a boys and a girls school per 10,000 inhabitants and made schooling compulsory from ages 7 to 15.",
+   "evidenceUrl": "https://mail.memoriapoliticademexico.org/Textos/2ImpDictadura/1842SED.html",
+   "evidenceQuote": "Art. 11. Todo padre de familia, los tutores de los niños y los protectores de huérfanos, están obligados a mandar a las escuelas a todos los individuos de uno y otro sexo, desde la edad de siete años hasta la de quince",
+   "recordProblems": [
+    {
+     "field": "statusUrl",
+     "current": "https://www.uv.mx/cpue/num4/inves/completos/martinez_educacion_patriotica.html (no 1845 date on the page)",
+     "correct": "https://legislacionmexicana.colmex.mx/volumenes/5",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/volumenes/5",
+     "note": "Dublán y Lozano no. 2856, law of 2 December 1845: \"No se ratifica el decreto de 26 de octubre de 1842, que erigió a la Compañía Lancasteriana de México en dirección general de la instrucción primaria\". The old status page gave no year (it dated the circular to 1842), and the note's \"6 December\" was wrong."
+    }
+   ],
+   "note": "The decree also set a monthly school tax (art. 9) and the teacher-training school; the summary keeps the compulsory schooling and school quota, its most cited provisions."
+  },
+  {
+   "id": "mexico-plan-general-de-estudios-1854",
+   "verdict": "OVERSTATES",
+   "current": "Divided public instruction into levels and assigned oversight of education to the executive and the University of Mexico.",
+   "proposedSummary": "Divided public instruction into primary, secondary, higher and special studies, placed it under the President and gave the University of Mexico direct management of secondary and higher studies.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/3967",
+   "evidenceQuote": "La dirección económica e inmediata de la instrucción secundaria y de facultades, queda a cargo de la Universidad de la capital de México",
+   "note": "Art. 163 gives supreme direction to the President through the ministries; art. 164 gives the University only secondary and higher studies, not all education. In scope: a general law organizing every level and the governance of the system, not a curriculum alone. The 22 September 1855 decree repealed it (yearEnd 1855 confirmed)."
+  },
+  {
+   "id": "mexico-articulo-3-de-la-constitucion-federal-de-1857-1857",
+   "verdict": "OK",
+   "current": "Guaranteed freedom of teaching and left professional licensing requirements to legislation.",
+   "evidenceUrl": "https://www.diputados.gob.mx/LeyesBiblio/ref/dof/CPEUM_orig_05feb1917.pdf",
+   "note": "Kept under the constitution-article ruling (freedom of teaching; Mexico 1857 art. 3 is the ruling's own example). Ended by the 1917 constitution's new Article 3."
+  },
+  {
+   "id": "mexico-decreto-de-arreglo-de-la-instruccion-publica-en-1861",
+   "verdict": "UNDERSTATES",
+   "current": "Put primary schools in the Federal District and territories under federal inspection and reorganized secondary and professional instruction.",
+   "proposedSummary": "Put primary schools in the Federal District and territories under federal inspection, set a primary curriculum without religious instruction and reorganized secondary and professional schools.",
+   "evidenceUrl": "https://revistas.uned.es/index.php/HMe/article/download/20678/18790/49800",
+   "evidenceQuote": "El 15 de abril de 1861 se expidió el «Decreto de gobierno sobre arreglo de la instrucción Pública». Esta ley reglamentó el currículum escolar omitiendo los contenidos religiosos",
+   "note": "Article 1 of the text in Dublán y Lozano (legislacion/5165) places primary instruction in the District and territories \"bajo la inspección del gobierno federal\". The omission of religious content is what the historiography cites it for."
+  },
+  {
+   "id": "mexico-ley-de-instruccion-publica-1865",
+   "verdict": "OK",
+   "current": "Organized imperial public instruction under the ministry and provided for compulsory primary instruction, secondary lycées and higher studies.",
+   "evidenceUrl": "https://www.memoriapoliticademexico.org/Textos/4IntFrancesa/1865-BLM-M-LyRIP.html",
+   "evidenceQuote": "Art. 3° La instruccion primaria será obligatoria",
+   "note": "No yearEnd: the law perished with the Empire in 1867 but no repealing instrument is named."
+  },
+  {
+   "id": "mexico-ley-organica-de-instruccion-publica-en-el-1867",
+   "verdict": "OK",
+   "current": "Reorganized public instruction in the Federal District, made primary instruction compulsory and free for poor pupils, and established the National Preparatory School.",
+   "evidenceUrl": "https://www.memoriapoliticademexico.org/Textos/5RepDictadura/1868-BJ-LOR-IP.html",
+   "evidenceQuote": "5.- La instrucción primaria es gratuita para los pobres y obligatoria en los términos que dispondrá el reglamento de esta ley.",
+   "note": "Federal District law, kept as the federal landmark the brief names. The 15 May 1869 law replaced it (Gaceta UNAM)."
+  },
+  {
+   "id": "mexico-ley-organica-de-instruccion-publica-en-el-1869",
+   "verdict": "OK",
+   "current": "Revised the Federal District’s public instruction framework and retained compulsory primary schooling and free instruction for poor pupils.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/7892",
+   "evidenceQuote": "6º.- La instrucción primaria es gratuita para los pobres y obligatoria en los términos que dispondrá el reglamento de esta ley."
+  },
+  {
+   "id": "mexico-decreto-que-establece-la-escuela-normal-para-1885",
+   "verdict": "OK",
+   "current": "Created a federal normal school in Mexico City to train primary teachers.",
+   "evidenceUrl": "https://somehide.org/wp-content/uploads/2022/11/HEM-Vol4-completo.pdf",
+   "evidenceQuote": "En 17 de diciembre de 1885 se daba paso a la creación de la Escuela Normal para Profesores de Instrucción Primaria",
+   "note": "Dublán y Lozano lists it as a Congress decree of 17 December 1885 (\"Manda establecer una Escuela Normal de Profesores de instrucción primaria\"). End 1925: merged into the Escuela Nacional de Maestros."
+  },
+  {
+   "id": "mexico-decreto-que-transforma-la-escuela-nacional-1888",
+   "verdict": "OVERSTATES",
+   "current": "Converted the National Secondary School for Girls into a normal school to train women as primary teachers.",
+   "proposedSummary": "Authorized the executive to turn the National Secondary School for Girls into a normal school for women primary teachers, which opened in 1890.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/volumenes/27",
+   "evidenceQuote": "Decreto del Congreso. - Autoriza al Ejecutivo para trasformar la Escuela N. Secundaria de niñas en Escuela Normal",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Decreto de 04/06/1888",
+     "correct": "Decreto del Congreso de 04/06/1888 que autoriza al Ejecutivo para transformar la Escuela Nacional Secundaria de Niñas en Escuela Normal",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/volumenes/27",
+     "note": "The 4 June 1888 instrument is an authorization to the executive, per Dublán y Lozano."
+    }
+   ]
+  },
+  {
+   "id": "mexico-ley-sobre-instruccion-primaria-en-el-distrito-y-1888",
+   "verdict": "OK",
+   "current": "Prescribed free public primary schooling and compulsory elementary instruction for children ages six to twelve in the Federal District and territories.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/13268",
+   "evidenceQuote": "2. La instrucción primaria elemental es obligatoria en el Distrito y Territorios, para hombres y mujeres de seis años cumplidos, a doce años también cumplidos.",
+   "recordProblems": [
+    {
+     "field": "nameLocal",
+     "current": "Ley de Instrucción Obligatoria",
+     "correct": "Ley sobre Instrucción Primaria en el Distrito y Territorios Federales",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/13268",
+     "note": "The enacted title is \"LEY SOBRE INSTRUCCION PRIMARIA EN EL DISTRITO Y TERRITORIOS FEDERALES\"; \"Ley de Instrucción Obligatoria\" is the name historians use (kept in the reference). The id changes."
+    },
+    {
+     "field": "instrument.reference",
+     "current": "Ley de 23/05/1888",
+     "correct": "Ley de 25/05/1888, Dublán y Lozano, no. 10148 (known as the Ley de Instrucción Obligatoria)",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/13268",
+     "note": "Promulgated \"a 25 de Mayo de 1888\" (Arnaut gives 23 May, probably the congressional date)."
+    },
+    {
+     "field": "yearUrl",
+     "current": "https://www.ses.unam.mx/curso2016/pdf/19-ago-Arnaut-capIX.pdf",
+     "correct": "https://legislacionmexicana.colmex.mx/legislacion/13268",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/13268",
+     "note": "The law's own text now proves the year; Arnaut stays as a source."
+    }
+   ],
+   "note": "Old id mexico-ley-de-instruccion-obligatoria-1888. Article F makes official primary schools free (gratuitas) and article 2 makes elementary instruction compulsory from 6 to 12, so the summary holds."
+  },
+  {
+   "id": "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1891",
+   "verdict": "UNDERSTATES",
+   "current": "Set the rules for compulsory and free elementary instruction, including registration and inspection, in the Federal District and the territories of Tepic and Baja California.",
+   "proposedSummary": "Made elementary instruction compulsory for children aged 6 to 12 in the Federal District, Tepic and Baja California, free and secular in official schools, and set up local councils to enforce attendance.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/7408",
+   "evidenceQuote": "1. La instrucción primaria elemen-tal será obligatoria en el Distrito y en los Territorios de Tepic y Baja California para los niños y niñas de 6 a 12 años. 2. La enseñanza obligatoria que se imparta en las escuelas oficiales será, ade-más, gratuita y laica.",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": "1896",
+     "correct": "none",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/11502",
+     "note": "The 3 June 1896 decree says \"he tenido a bien reformar en los términos siguiente la ley reglamentaria de la instrucción obligatoria\": it reformed and reissued this same law, so it did not end it. The 1908 primary education law repealed earlier laws only where they conflicted (\"en cuanto se opongan\"). yearEnd dropped; statusUrl now the 1908 law."
+    }
+   ],
+   "note": "Its 1896 reissue (mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1896) was removed as a duplicate of this entry."
+  },
+  {
+   "id": "mexico-decreto-que-reorganiza-la-instruccion-publica-y-1896",
+   "verdict": "OK",
+   "current": "Transferred public elementary schools in the Federal District and territories to federal management and established a federal primary instruction directorate.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/11416",
+   "evidenceQuote": "Art. 1º. La Instrucción Oficial primaria elemental en el Distrito y Territorios federales, dependerá exclusivamente del Ejecutivo de la Unión.",
+   "recordProblems": [
+    {
+     "field": "layer",
+     "current": "institution",
+     "correct": "framework",
+     "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/11416",
+     "note": "Of its seven articles, one creates the directorate; the others set general rules for primary, upper primary, preparatory and professional instruction (federal control of primary schools, the levels). Its main act is the federalization, a framework. research/layers/r13-g1.json changed."
+    }
+   ]
+  },
+  {
+   "id": "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1896",
+   "verdict": "DUPLICATE",
+   "current": "Recast compulsory elementary instruction in the Federal District, Tepic and Baja California under federal school administration.",
+   "evidenceUrl": "https://legislacionmexicana.colmex.mx/legislacion/11502",
+   "evidenceQuote": "he tenido a bien reformar en los términos siguiente la ley reglamentaria de la instrucción obligatoria. Ley reglamentaria de instrucción obligatoria en el Distrito Federal y Territorios de Tepic y la Baja California.",
+   "note": "Removed from the authoring table. The 1896 text is the 1891 law reformed and reissued under the same title (its articles 1 and 2 repeat the 1891 text word for word), not a new law, so it is covered by mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1891, whose note now records the 1896 reissue. Same rule as the round 12 precedent for Ecuador's 1912 codified law. Audit item set to present with the 1891 id."
+  }
+ ]
+}

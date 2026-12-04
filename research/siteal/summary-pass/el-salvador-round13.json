@@ -1,0 +1,123 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "el-salvador-decreto-legislativo-de-5-de-septiembre-de-1832-1832",
+   "verdict": "OK",
+   "current": "Required the government to establish first-letters schools in towns with municipalities and set rules for financing teachers and educating poor children.",
+   "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Recopilaci%C3%B3n_de_las_leyes_del_Salvador_1856_Tomo_II.pdf",
+   "evidenceQuote": "Art. 1º Es obligacion del Gobierno plantear escuelas de primeras letras en todos los pueblos del Estado que tengan ó deban tener Municipalidades.",
+   "note": "Also obliged every father to have his children taught (art. 6) and had the municipalities educate poor children (art. 7). Article 9 made it provisional."
+  },
+  {
+   "id": "el-salvador-decreto-del-gobierno-de-8-de-octubre-de-1832-1832",
+   "verdict": "OK",
+   "current": "Created departmental boards to supervise schools and required Lancasterian teaching in the leading towns of each department.",
+   "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Recopilaci%C3%B3n_de_las_leyes_del_Salvador_1856_Tomo_II.pdf",
+   "evidenceQuote": "Cuidarán las Juntas de Educación Pública de que, por lo menos en las principales poblaciones de sus respectivos departamentos, se enseñe en las escuelas segun el método lancasteriano",
+   "recordProblems": [
+    {
+     "field": "layer",
+     "current": "institution",
+     "correct": "framework",
+     "evidenceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Recopilaci%C3%B3n_de_las_leyes_del_Salvador_1856_Tomo_II.pdf",
+     "note": "The decree regulates the 5 September 1832 law for the whole first-letters school system: the departmental boards (art. 5), teacher examination (art. 6), school hours and public examinations (art. 7), teacher pay scales (art. 14), school funds and the Lancasterian method (art. 26). Creating the boards is one part of a set of rules for the level. research/layers/r13-g1.json changed."
+    }
+   ],
+   "note": "Kept: an implementing regulation that sets the rules of the whole level (round 8 rule)."
+  },
+  {
+   "id": "el-salvador-reglamento-de-escuelas-de-primeras-letras-1861",
+   "verdict": "UNDERSTATES",
+   "current": "Required publicly funded first-letters schools in towns of at least 500 inhabitants and set their supervision and organization.",
+   "proposedSummary": "Required publicly funded first-letters schools in towns of at least 500 inhabitants, made daily attendance compulsory for children aged 8 to 12 and set rules for teachers and supervision.",
+   "evidenceUrl": "https://es.wikisource.org/wiki/Gaceta_del_Salvador/Tomo_10/N%C3%BAmero_7",
+   "evidenceQuote": "Art. 13º—Todos los niños de ocho á doce años inclusive, tienen obligacion de concurrir cada dia á la escuela pública del lugar de su residencia",
+   "note": "Dated 5 November 1861 (signed by Gerardo Barrios), gazetted 6 November. End 1873: the UCA study treats the 1873 regulation as the next primary regulation."
+  },
+  {
+   "id": "el-salvador-reglamento-de-instruccion-publica-primaria-1873",
+   "verdict": "OK",
+   "current": "Established national rules for primary schools, including teacher oversight, school finance and instruction.",
+   "evidenceUrl": "https://revistas.uca.edu.sv/index.php/realidad/article/download/4401/4396/15170",
+   "evidenceQuote": "De acuerdo al reglamento de instrucción primaria decretado en 1873, dicho ramo tendría tres fuentes de financiamiento",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Reglamento de 09/06/1873",
+     "correct": "Reglamento de instrucción primaria decretado en 1873",
+     "evidenceUrl": "https://revistas.uca.edu.sv/index.php/realidad/article/download/4401/4396/15170",
+     "note": "No checked source gives 9 June."
+    }
+   ]
+  },
+  {
+   "id": "el-salvador-decreto-ejecutivo-de-22-de-septiembre-de-1874-1874",
+   "verdict": "OK",
+   "current": "Established a public university in Santa Ana.",
+   "evidenceUrl": "https://sistemas.pedagogica.edu.sv/sistema/app-documentos/repositorio/documentos/237_La-planificacion-didactica-y-la-integracion-delas-nuevas-tecnologias-en-educacion-superior.pdf",
+   "evidenceQuote": "estas instituciones educativas fueron suprimidas por el gobierno del presidente Rafael Zaldívar a través de la Ley Orgánica y Reglamentaria de Instrucción Pública, aprobada mediante Decreto Ejecutivo publicado en el Diario Oficial No. 26, Tomo No. 18, del 30 de enero de 1885",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": "none",
+     "correct": "1885",
+     "evidenceUrl": "https://sistemas.pedagogica.edu.sv/sistema/app-documentos/repositorio/documentos/237_La-planificacion-didactica-y-la-integracion-delas-nuevas-tecnologias-en-educacion-superior.pdf",
+     "note": "The row's own status page names the successor and its date; the author had held back only because Flores Macal cites a February 1883 regulation, which no checked source shows. Recorded in the note."
+    }
+   ]
+  },
+  {
+   "id": "el-salvador-decreto-ejecutivo-de-15-de-octubre-de-1874-1874",
+   "verdict": "OK",
+   "current": "Established a public university in San Miguel.",
+   "evidenceUrl": "https://sistemas.pedagogica.edu.sv/sistema/app-documentos/repositorio/documentos/237_La-planificacion-didactica-y-la-integracion-delas-nuevas-tecnologias-en-educacion-superior.pdf",
+   "evidenceQuote": "la Universidad de Oriente fue creada mediante Decreto Ejecutivo del 15 de octubre de 1874 ... estas instituciones educativas fueron suprimidas ... a través de la Ley Orgánica y Reglamentaria de Instrucción Pública",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": "none",
+     "correct": "1885",
+     "evidenceUrl": "https://sistemas.pedagogica.edu.sv/sistema/app-documentos/repositorio/documentos/237_La-planificacion-didactica-y-la-integracion-delas-nuevas-tecnologias-en-educacion-superior.pdf",
+     "note": "Same as the University of the West: the 1885 organic law suppressed both."
+    }
+   ]
+  },
+  {
+   "id": "el-salvador-ley-organica-y-reglamentaria-de-instruccion-1885",
+   "verdict": "UNDERSTATES",
+   "current": "Separated university studies from secondary instruction and regulated the award of credentials at both levels.",
+   "proposedSummary": "Separated university studies from secondary instruction, regulated secondary and university degrees and abolished the public universities of Santa Ana and San Miguel.",
+   "evidenceUrl": "https://sistemas.pedagogica.edu.sv/sistema/app-documentos/repositorio/documentos/237_La-planificacion-didactica-y-la-integracion-delas-nuevas-tecnologias-en-educacion-superior.pdf",
+   "evidenceQuote": "estas instituciones educativas fueron suprimidas por el gobierno del presidente Rafael Zaldívar a través de la Ley Orgánica y Reglamentaria de Instrucción Pública",
+   "note": "The UES history says the law disappeared after Zaldívar fell in 1885 and the old statutes returned; no repealing instrument is named, so no yearEnd."
+  },
+  {
+   "id": "el-salvador-reglamento-de-educacion-publica-primaria-1889",
+   "verdict": "UNDERSTATES",
+   "current": "Organized primary education into progressive grades across rural, elementary, middle and higher primary schools and assigned duties to municipalities.",
+   "proposedSummary": "Organized primary schooling into six graded years across rural, elementary, middle and higher schools and removed Christian doctrine from the curriculum, making public schools secular.",
+   "evidenceUrl": "https://portal.amelica.org/ameli/journal/769/7695126006/",
+   "evidenceQuote": "al suprimir la enseñanza de la doctrina cristiana, el sistema escolar se tornó laico",
+   "note": "The duties of municipalities are not in the source. End 1908: the new primary regulation of 3 September 1908."
+  },
+  {
+   "id": "el-salvador-decreto-sobre-autonomia-de-la-universidad-de-el-1898",
+   "verdict": "OK",
+   "current": "Granted autonomy to the University of El Salvador in a decree that never entered into force.",
+   "evidenceUrl": "https://www.ues.edu.sv/wp-content/uploads/sites/20/2024/09/Bosquejo-Historico-UES.pdf",
+   "evidenceQuote": "el Presidente Rafael Antonio Gutiérrez emitió el 28 de septiembre de 1898 un Decreto mediante el cual concedía la Autonomía a la Universidad ... Sin embargo dicho Decreto nunca entró en vigencia",
+   "recordProblems": [
+    {
+     "field": "layer",
+     "current": "framework",
+     "correct": "institution",
+     "evidenceUrl": "https://www.ues.edu.sv/wp-content/uploads/sites/20/2024/09/Bosquejo-Historico-UES.pdf",
+     "note": "Its only act is to reorganize one public body (autonomy for the University of El Salvador); CLAUDE.md puts reorganizing a public body under institution. research/layers/r13-g1.json changed."
+    }
+   ]
+  }
+ ]
+}
