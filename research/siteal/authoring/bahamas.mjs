@@ -1,6 +1,8 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 const sourceLabels = {
+  "btvi.edu.bs": "Bahamas Technical and Vocational Institute",
+  "bs.vlex.com": "Statute Law of The Bahamas (vLex copy)",
   "znsbahamas.com": "ZNS Bahamas (Broadcasting Corporation of The Bahamas)",
   "ufdcimages.uflib.ufl.edu": "Bahamas national higher education report (University of Florida copy)",
   "digitallibrary.un.org": "United Nations Digital Library",
@@ -33,6 +35,47 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 12 period audit.
+  {
+    name: "National Technical School", nameLocal: "National Technical School",
+    instrument: {"type":"program"},
+    yearStart: 1949, yearEnd: 2011, active: false,
+    types: ["tvet","governance"], pops: ["tertiary"],
+    summary: "Opened the first public technical school and provided occupational training in The Bahamas.",
+    yearUrl: "https://btvi.edu.bs/wp-content/uploads/2025/05/BTVI-Annual-Report-FINAL-8.27.24.pdf",
+    yearExpect: ["Technical School, the nation’s first technical institution, opened on 4th October 1949"],
+    statusUrl: "https://btvi.edu.bs/wp-content/uploads/2025/05/BTVI-Annual-Report-FINAL-8.27.24.pdf",
+    statusExpect: ["2010 to come into operation on 1st July 2011"],
+    urls: ["https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0007/2010-0007.pdf"],
+    note: "The institute’s annual report dates the public school’s opening and traces its continuity through name changes to statutory incorporation in 2011. No founding instrument was located. The 2010 Act has its own catalog entry.",
+  },
+  {
+    name: "Transfer of the Board of Education’s functions to the Minister", nameLocal: "Education Amendment (No. 2) Act 1963",
+    instrument: {"type":"law","reference":"No. 57 of 1963"},
+    yearStart: 1963, yearEnd: 2026, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Transferred the Board of Education’s responsibilities, property and contracts to the government under the Minister of Education.",
+    yearUrl: "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+    yearExpect: ["57 of 1963 Education Amendment (No. 2) Act 1963"],
+    statusUrl: "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2026/2026-0010/2026-0010.pdf",
+    statusExpect: ["Education Act (Ch. 46)","are hereby revoked"],
+    urls: ["https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1962/1962-0015/1962-0015.pdf"],
+    note: "Act 57 of 1963 amended the 1962 framework. The consolidated statute attributes the ministerial transfer and January 1964 transition to that amendment. The 2026 Act revoked the consolidated chapter.",
+  },
+  {
+    name: "Education Officers’ Salaries and Allowances Act", nameLocal: "Education (Officers’ Salaries and Allowances) Act",
+    instrument: {"type":"law","reference":"No. 30 of 1964"},
+    yearStart: 1964, active: false,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Set salaries and allowances for education officers in designated public posts.",
+    yearUrl: "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+    yearExpect: ["30 of 1964 Education (Officers Salaries and Allowances) Act 1964"],
+    statusUrl: "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+    statusExpect: ["Education (Officers Salaries and Allowances) Act 1964 R. 9 of 1969"],
+    urls: ["https://bs.vlex.com/vid/education-officers-salaries-allowances-42457176","https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/1969/1969-0009/1969-0009.pdf"],
+    note: "The official table records repeal by Public Service Act 9 of 1969. The statutory reprint supplies the salary scales. The revised Public Service Act gives a retrospective commencement date of 1 July 1967, but it omits the repeal clause. The effective repeal date could not be verified.",
+  },
+
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
   // bahamas-education-act-1962 and bahamas-apprenticeship-act-1968
