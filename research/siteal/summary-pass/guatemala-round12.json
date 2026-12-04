@@ -1,0 +1,62 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "guatemala-decreto-numero-20-de-1944-1944",
+      "verdict": "OK",
+      "current": "Created a national committee to organize literacy work.",
+      "evidenceUrl": "https://repositorio.uvg.edu.gt/server/api/core/bitstreams/34b15a3f-46ed-400a-89d5-4ec3dac72176/content",
+      "evidenceQuote": "el 29 de noviembre de 1944, la propia Junta Revolucionaria de Gobierno ... sancionó el Decreto no. 20, el cual creaba el Comité Nacional de Alfabetización",
+      "note": "Left ended without yearEnd. The 1986 Literacy Law says the 1945 law stayed in force until 1978, which weakens the thesis’s 1954 cancellation claim; the committee’s end stays open."
+    },
+    {
+      "id": "guatemala-ley-de-alfabetizacion-nacional-1945",
+      "verdict": "OK",
+      "current": "Set a national legal framework to organize literacy instruction and mobilize literate residents to teach.",
+      "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/reformas_ley_de_alfabetizacion.pdf",
+      "evidenceQuote": "Decreto No. 72 de fecha 8 de marzo de 1945 ... Esta Ley estuvo vigente hasta el año de 1978. El 9 de junio de ese mismo año mediante el Decreto 9-78",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1954,
+          "correct": 1978,
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/reformas_ley_de_alfabetizacion.pdf",
+          "note": "The 1954 end rested on an unnamed repeal in a thesis. The statement of reasons of Decreto 43-86 names the successor, Decreto 9-78 of 9 June 1978. statusUrl changed to this source."
+        },
+        {
+          "field": "layer",
+          "current": "framework",
+          "correct": "program",
+          "evidenceUrl": "https://repositorio.uvg.edu.gt/server/api/core/bitstreams/34b15a3f-46ed-400a-89d5-4ec3dac72176/content",
+          "note": "Its main act is a national literacy campaign (Art. 1 declares literacy a national emergency, Art. 3 and 4 set the campaign target and plan), as with Mexico’s 1944 campaign law (program). research/layers/r12-g1.json changed."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-sistema-de-nucleos-escolares-campesinos-1948",
+      "verdict": "OK",
+      "current": "Organized rural schools into clusters with a central school responsible for guiding satellite schools.",
+      "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+      "evidenceQuote": "mediante Decreto Gubernativo No. 300, de fecha 16 de mayo de 1955, sobre la base del sistema de Núcleos Escolares, que venían a sustituir los Núcleos Escolares Campesinos"
+    },
+    {
+      "id": "guatemala-decreto-numero-57-69-1969",
+      "verdict": "OK",
+      "current": "Created a center to provide vocational training and promote productivity in the workplace.",
+      "evidenceUrl": "https://intecap.edu.gt/informacionpublica/pdf/Ley%20Organica%20INTECAP.pdf",
+      "evidenceQuote": "Artículo 37º.- Se deroga el decreto del Congreso de la República número 57-69.",
+      "note": "The INTECAP history page (yearUrl) carries injected spam text; its content on CENDAP is otherwise consistent with the 1972 law."
+    },
+    {
+      "id": "guatemala-plan-nacional-de-educacion-para-la-republica-de-1969",
+      "verdict": "OVERSTATES",
+      "current": "Set a four-year program for education from preschool through higher education, including technical training and school construction.",
+      "proposedSummary": "Set a four-year plan for primary, secondary, higher and technical education and vocational training, with its financing and school construction.",
+      "evidenceUrl": "https://books.google.com.gt/books?hl=es&id=wY4QAAAAYAAJ&lr=&num=20",
+      "evidenceQuote": "covers primary education, secondary education, higher education, technical education, vocational training, curriculum planning, school buildings",
+      "note": "The record does not show preschool coverage."
+    }
+  ]
+}
