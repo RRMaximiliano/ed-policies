@@ -1,0 +1,76 @@
+{
+  "commit": "fb04ef45",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T18:00:00Z",
+  "results": [
+    {
+      "id": "mexico-decreto-de-31-de-diciembre-de-1981-sobre-el-1981",
+      "verdict": "DUPLICATE",
+      "current": "Expanded CONAFE’s mandate to raise additional resources for education in Mexico and the promotion of Mexican culture abroad.",
+      "evidenceUrl": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5430456",
+      "evidenceQuote": "Que con el objeto de actualizar y ampliar las funciones de dicho organismo, el 11 de febrero de 1982 se publicó en el Diario Oficial de la Federación el Decreto mediante el cual se fija que el Consejo Nacional de Fomento Educativo, tendrá por objeto allegarse de recursos complementarios para aplicarlos al mejor desarrollo de la educación en el país, así como de la cultura mexicana, en el exterior",
+      "note": "Removed from the authoring table. The decree kept CONAFE’s 1971 mandate (complementary resources for education) and added Mexican culture abroad; it did not refound the council with a different mandate, so the 1971 founding decree (mexico-decreto-por-el-que-se-crea-el-consejo-nacional-1971, which already ends in 1982 with this decree) covers it under the round 8 rule. The summary was also garbled (it made culture abroad part of the resource-raising). Audit item set to present with the 1971 id."
+    },
+    {
+      "id": "mexico-decreto-por-el-que-se-crea-el-centro-de-1983",
+      "verdict": "OVERSTATES",
+      "current": "Creates a decentralized federal center to offer upper secondary and higher technical education and train skilled personnel for industry.",
+      "proposedSummary": "Makes the Guadalajara industrial technical education center a decentralized federal body that trains technical teachers, technicians and engineers and does applied research.",
+      "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1983&archivo=08041983-MAT.pdf&repo=repositorio%2F",
+      "evidenceQuote": "ARTICULO 2o.-El Centro de Enseñanza Técnica Industrial tendrá por objeto: I.-La formación de profesores de enseñanza técnica industrial, con el propósito de capacitar mejores técnicos para la industria, II.-La formación de técnicos e ingenieros; III.-La investigación básica y aplicada",
+      "note": "The decree names no upper secondary level; its objects are technical teachers, technicians and engineers, and research. It turned the Guadalajara center, until then a unit of the National Industrial Technical Education Center that a same-day decree abolished, into a decentralized body with its seat in Guadalajara. Status: the 2025-2030 institutional program (sidof 5776197) cites the 1983 decree as the one in force."
+    },
+    {
+      "id": "mexico-decreto-por-el-que-se-crea-un-organismo-publico-1979",
+      "verdict": "UNDERSTATES",
+      "current": "Establishes the College of Postgraduates as a decentralized federal institution for graduate education and research in agricultural sciences.",
+      "proposedSummary": "Makes the College of Postgraduates, an agricultural graduate school since 1959, a decentralized federal body for graduate teaching, research and technical assistance in farming and forestry.",
+      "evidenceUrl": "https://www.colpos.mx/wb_pdf/norma_interna/decreto_creacionDOF.pdf",
+      "evidenceQuote": "Que el Colegio de Postgraduados fue creado por la Ley de Educación Agrícola Superior del 28 de marzo de 1946, como órgano del Instituto de Educación Agrícola ... e inició sus operaciones el 22 de febrero de 1959.",
+      "note": "Kept: the 1946 law is not in the catalog, and this decree is the one that made the College a stand-alone decentralized body; the 2025 federal public accounts still cite it (amended 2012). The summary now says the College already existed."
+    },
+    {
+      "id": "mexico-decreto-publicado-el-8-de-agosto-de-1983-sobre-1983",
+      "verdict": "UNDERSTATES",
+      "current": "Directed the education secretariat to propose state agreements creating consultative committees to prepare the decentralization of federal education services.",
+      "proposedSummary": "Had the education ministry propose state committees to study transferring federal preschool, primary, secondary and teacher education to the states, and set up a ministry office to coordinate it.",
+      "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1983&archivo=08081983-MAT.pdf&repo=repositorio%2F",
+      "evidenceQuote": "El establecimiento de un Comité Consultivo para la Descentralización Educativa, en cada entidad federativa, para el estudio de la transferencia a los Gobiernos de los Estados de los servicios de educación preescolar, primaria, secundaria y normal ... para crear una Coordinación General para la Descentralización Educativa",
+      "note": "Dated 3 August, published 8 August 1983. The 1992 decree (sidof 4666809) repeals it by its full title, with the 1984 decree; yearEnd 1992 confirmed. nameLocal kept as a citation by date: the full title (Decreto por el que el Ejecutivo Federal, por conducto de la SEP, propondrá a los Gobiernos Estatales la celebración de acuerdos de coordinación ... para establecer un comité consultivo para la descentralización educativa) is over 150 characters."
+    },
+    {
+      "id": "mexico-decreto-que-establece-los-lineamientos-a-que-se-1984",
+      "verdict": "UNDERSTATES",
+      "current": "Set rules for agreements with state governments on the transfer and joint administration of federal basic and teacher education services.",
+      "proposedSummary": "Set the rules for state agreements creating a state education council and a joint directorate to run federal and state basic and teacher education, with the ministry keeping curricula and evaluation.",
+      "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1984&archivo=20031984-MAT.pdf&repo=repositorio%2F",
+      "evidenceQuote": "se crearían en cada entidad federativa: a).-El Consejo Estatal de Educación Pública y b).-La Dirección General de Servicios Coordinados de Educación Pública ... La Secretaría de Educación Pública continuará ejerciendo sus facultades en lo referente a la formulación de planes y programas para toda la República, así como en lo relativo al control, supervisión y evaluación",
+      "recordProblems": [
+        {
+          "field": "yearUrl",
+          "current": "https://sidof.segob.gob.mx/notas/docFuente/5661847 (the SEP organization manual, which only mentions the decree)",
+          "correct": "https://dof.gob.mx/abrirPDF.php?anio=1984&archivo=20031984-MAT.pdf&repo=repositorio%2F",
+          "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1984&archivo=20031984-MAT.pdf&repo=repositorio%2F",
+          "note": "The Diario Oficial of 20 March 1984 prints the decree itself; checked with check-urls. The manual stays in sources (urls)."
+        }
+      ]
+    },
+    {
+      "id": "mexico-ley-que-crea-la-universidad-autonoma-chapingo-1974",
+      "verdict": "OK",
+      "current": "Establishes the Autonomous University of Chapingo to provide higher education, research and technical assistance focused on agriculture and rural development.",
+      "evidenceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_que_crea_la_Universidad_Autonoma_Chapingo.pdf",
+      "evidenceQuote": "ARTICULO 1o.- Se crea la Universidad Autónoma Chapingo como organismo descentralizado del Estado ... VII.- Prestar asistencia técnica y servicio social",
+      "note": "Current text (last amended DOF 30-12-1977). It turned the National School of Agriculture into an autonomous university, a new mandate, so it is its own entry."
+    },
+    {
+      "id": "mexico-ley-que-crea-la-universidad-del-ejercito-y-1975",
+      "verdict": "UNDERSTATES",
+      "current": "Establishes a university under the National Defense Secretariat for higher education and professional training.",
+      "proposedSummary": "Groups the army and air force upper secondary and higher education schools into a university under the Defense Secretariat that trains military personnel, teachers and researchers.",
+      "evidenceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf_mov/Ley_que_Crea_la_Universidad_del_Ejercito_y_Fuerza_Aerea.pdf",
+      "evidenceQuote": "Se crea la Universidad del Ejército y Fuerza Aérea, con los establecimientos de Educación Militar, de nivel medio superior y de tipo superior existentes ... Impartir a los militares conocimientos ... Formar profesores ... Realizar investigación científica",
+      "note": "The law grouped the existing military schools; the Chamber of Deputies lists it as current text."
+    }
+  ]
+}
