@@ -1,0 +1,460 @@
+{
+ "base": "28278c26",
+ "auditor": "claude-opus-5-5 (Claude Code, independent audit, group b)",
+ "checkedAt": "2026-12-03",
+ "group": "b",
+ "sample": "research/quality/sample-evidence-none.json, last 50 ids in file order",
+ "summary": {
+  "n": 50,
+  "CONFIRMED_NONE": 48,
+  "MISS": 0,
+  "RELATED_MISS": 1,
+  "UNCLEAR": 1,
+  "recordNotes": [
+   "research/evaluations/g.json: from index 28 (brazil-programa-incluir-acessibilidade-na-educacao-2005) to the end, 50 of 78 results carry the template search queries of the following entry; 38 of these ids are now marked none citing g.json. Verdicts and notes appear to belong to the right entry, but the query log for, e.g., peru-decreto-legislativo-1375-2018 contains no query about that decree. No other evaluations file showed the pattern in a token-overlap scan.",
+   "guatemala-segundo-proyecto-de-educacion-basica-1988 was marked none although its own log notes a cited, unlocated double-shift evaluation (the hold.json situation).",
+   "Search method: standard web search, single queries per entry with domain mixing, plus opened PDFs where a candidate surfaced; I did not run domain-restricted queries per repository for every entry, so CONFIRMED_NONE on short-search entries rests on fewer searches than the original logs."
+  ],
+  "missRate": "0 MISS, 1 RELATED_MISS, 1 UNCLEAR of 50"
+ },
+ "results": [
+  {
+   "id": "guatemala-estrategia-de-mejoramiento-de-los-aprendizajes-2023",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Guatemala Estrategia de Mejoramiento de los Aprendizajes 2023 evaluación resultados Mineduc",
+    "Opened USAC DIGI-PUI-004 (2025) https://digi.usac.edu.gt/bvirtual/informes/puie/INF-2025-30.pdf and read its design section"
+   ],
+   "note": "The USAC 2025 report studies the older Proceso de Mejoramiento de los Aprendizajes (PMA), not EMA, with a cross-sectional non-experimental design. Mineduc labor reports give tutor certification counts only. The original search recorded the RTI/Funcafé pre-post report, which was declined (no comparison group); I agree it estimates no effect."
+  },
+  {
+   "id": "guatemala-ley-organica-de-educacion-nacional-1956",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Mexico 1973 Ley Federal de Educación effect schooling OR \"Ley Orgánica de Educación\" Guatemala 1956 efecto OR Honduras \"Código de Instrucción Pública\" 1923 estudio"
+   ],
+   "note": "Framework law; short search. Nothing on outcomes of Decree 558."
+  },
+  {
+   "id": "guatemala-programa-de-educacion-primaria-para-ninas-y-2009",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | \"Primaria Acelerada\" OR \"sobreedad\" Guatemala programa evaluación DIGEDUCA resultados estudiantes",
+    "Opened DIGEDUCA 2012 PEPS report https://edu.mineduc.gob.gt/digeduca/documents/investigaciones/PEPS.pdf (methods, sections 4.1 and 4.2)"
+   ],
+   "note": "Only candidate is Burgos and Paiz 2012 (DIGEDUCA): 2009 test scores of over-age PEPS pupils vs on-age regular 3rd and 6th graders, unadjusted, plus participant promotion rates with no comparison. The original search recorded it as FOUND and the upgrade review declined it as no effect estimate; I agree. The DIGEDUCA 2015 San Marcos/Totonicapán follow-up is qualitative."
+  },
+  {
+   "id": "guatemala-programa-de-proteccion-especial-de-estudiantes-2025",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Guatemala Programa de Protección Especial de Estudiantes Víctimas de Violencia 2025 Mineduc"
+   ],
+   "note": "Created April 2025 (PROESVI, Acuerdo Ministerial 1341-2025); too recent for effect estimates. Short search."
+  },
+  {
+   "id": "guatemala-segundo-proyecto-de-educacion-basica-1988",
+   "verdict": "UNCLEAR",
+   "searched": [
+    "Web search (standard) | Guatemala \"Second Basic Education Project\" World Bank 1988 performance audit report evaluation enrollment",
+    "Opened the 1999 Implementation Completion Report https://documents1.worldbank.org/curated/en/405131468254936381/pdf/multi-page.pdf (paras 9, 39; Table 7)"
+   ],
+   "note": "ICR Table 7 lists \"1. Evaluation of Double Shift - Completed - This study supported program continuation\". The afternoon (double) shift was a main component of this project. Neither the original search nor I could locate the study, so whether it compares outcomes is unknown. Same situation the hold.json rule covers (cited evaluation nobody could open). The original log records the same lead in its note but still returned NONE_FOUND.",
+   "study": {
+    "candidate": "Evaluation of Double Shift (Ministry of Education/SPEB, 1990s), cited in World Bank ICR for P007199, Table 7",
+    "url": "https://documents1.worldbank.org/curated/en/405131468254936381/pdf/multi-page.pdf",
+    "status": "cited, not located"
+   }
+  },
+  {
+   "id": "guatemala-sistema-nacional-de-formacion-laboral-2018",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Guatemala Sistema Nacional de Formación Laboral SINAFOL evaluación certificación competencias laborales resultados"
+   ],
+   "note": "Results are press releases on Mineduc competency certification counts and an ILO project evaluation of a different (migration) project. No effect study."
+  },
+  {
+   "id": "guyana-carnegie-school-of-home-economics-1937",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Jamaica College of Arts Science and Technology CAST 1959 study graduates outcomes OR Guyana \"Carnegie School of Home Economics\" evaluation tracer study",
+    "Read https://carnegieguyana.com/about-us/ and the Wikipedia article history section"
+   ],
+   "note": "No tracer or outcome study. Only newspaper graduate counts.",
+   "scope": "Year note: the school was founded in 1933 as the Carnegie Trade School on a Carnegie Trust grant; 1937 is when the government took it over (school own site). 1937 is defensible as the start of the public policy, but the summary could say so."
+  },
+  {
+   "id": "guyana-university-of-guyana-science-and-technology-2011",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | \"University of Guyana Science and Technology Support Project\" implementation completion results report outcomes"
+   ],
+   "note": "Only ISRs and AF documents surfaced; the original search read the completion report and found an explicit attribution gap. No comparison."
+  },
+  {
+   "id": "honduras-codigo-de-instruccion-publica-1923",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Mexico 1973 Ley Federal de Educación effect schooling OR \"Ley Orgánica de Educación\" Guatemala 1956 efecto OR Honduras \"Código de Instrucción Pública\" 1923 estudio"
+   ],
+   "note": "Historical framework code; short search, nothing found."
+  },
+  {
+   "id": "honduras-ley-de-alimentacion-escolar-2016",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Honduras Programa Nacional de Alimentación Escolar merienda escolar evaluación de impacto asistencia matrícula",
+    "Web search (standard) | Honduras school feeding program impact evaluation enrollment learning quasi-experimental"
+   ],
+   "note": "Found the WFP decentralization evaluation (Lovón, Cuartas and Pastrana 2021), which the original search recorded and the review declined (no quantitative effect evidence); a 2025 historical review; press claims. USDA McGovern-Dole evaluations of the CRS project in Intibucá/Lempira report retention and enrollment results, but they evaluate a separate donor project, not the national program created by the law; I did not open them to check designs."
+  },
+  {
+   "id": "honduras-programa-nacional-de-educacion-para-las-etnias-1994",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Honduras PRONEEAAH educación intercultural bilingüe evaluación impacto rendimiento estudiantes garífuna misquito"
+   ],
+   "note": "Only language-revitalization and policy-review articles (Amador López 2022; Morales Ulloa and Magalhães) and an evaluation of a separate intercultural curriculum proposal (Fajardo Salinas 2016). No pupil-outcome comparison for PRONEEAAH.",
+   "scope": "Possible date conflict: one source returned by my search says PRONEEAAH was created in 2005 with CONPAH; the record uses Acuerdo Ejecutivo 0719-EP-94 (1994). Likely the 1994 program and a later restructuring; worth a check."
+  },
+  {
+   "id": "jamaica-college-of-arts-science-and-technology-scheme-1959",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Jamaica College of Arts Science and Technology CAST 1959 study graduates outcomes OR Guyana \"Carnegie School of Home Economics\" evaluation tracer study"
+   ],
+   "note": "Nothing on CAST outcomes."
+  },
+  {
+   "id": "jamaica-education-transformation-capacity-building-2009",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Jamaica \"Education Transformation Capacity Building Project\" implementation completion report IEG review outcomes"
+   ],
+   "note": "Only ratings and results-story pages; the original search read the ICR, which evaluates capacity outputs. No comparison."
+  },
+  {
+   "id": "jamaica-national-strategic-plan-for-early-childhood-2008",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Jamaica National Strategic Plan Early Childhood Development 2008-2013 evaluation outcomes Early Childhood Commission"
+   ],
+   "note": "The 2022 IEG PPAR of the ECD project (P095673) is the only assessment; the original search read it and notes its readiness data postdate this plan. The project itself is a separate listed entry (jamaica-early-childhood-development-project-2008)."
+  },
+  {
+   "id": "jamaica-primary-exit-profile-2019",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Jamaica \"Primary Exit Profile\" PEP study effect students achievement placement analysis"
+   ],
+   "note": "Ministry result releases, JETC brief and opinion columns; no study of the effect of PEP replacing GSAT."
+  },
+  {
+   "id": "mexico-decreto-por-el-que-se-crea-el-colegio-de-1973",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Colegio de Bachilleres México efecto asistir evaluación impacto estudiantes COMIPEMS regresión discontinuidad"
+   ],
+   "note": "COMIPEMS RD studies (e.g. a Colmex thesis on double-shift assignment, elite-school papers) are not COLBACH-specific; a 2013 Trimestre Económico value-added paper compares tracks, not COLBACH. Agrees with the original note."
+  },
+  {
+   "id": "mexico-ley-federal-de-educacion-1973",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Mexico 1973 Ley Federal de Educación effect schooling OR \"Ley Orgánica de Educación\" Guatemala 1956 efecto OR Honduras \"Código de Instrucción Pública\" 1923 estudio"
+   ],
+   "note": "Framework law. Only a critical-historical reading (Mendoza 2018). The IZA DP 18864 RD concerns the 1993 compulsory secondary reform, a different instrument."
+  },
+  {
+   "id": "mexico-ley-general-de-prestacion-de-servicios-para-la-2011",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | \"Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil\" efecto evaluación guarderías estudio"
+   ],
+   "note": "Only the law text and bills. Childcare evaluations exist for specific programs (e.g. Estancias Infantiles, documented separately), not for this regulatory law."
+  },
+  {
+   "id": "mexico-prepa-en-linea-sep-2014",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Prepa en Línea SEP evaluación impacto eficiencia terminal estudio estudiantes egreso"
+   ],
+   "note": "NUMEN annual reports, Tuirán et al. descriptive article, COMIE papers; no comparison of outcomes."
+  },
+  {
+   "id": "mexico-programa-de-inclusion-digital-2016",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | \"@prende 2.0\" evaluación impacto programa inclusión digital México resultados estudiantes"
+   ],
+   "note": "CONEVAL FMyE 2017-2018 states the program has no impact evaluations; the 2021 Aulas @prende 2.0 review covers implementation only; an ITAM case study covers teacher training. Matches the original log."
+  },
+  {
+   "id": "mexico-programa-nacional-de-convivencia-escolar-2016",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | \"Programa Nacional de Convivencia Escolar\" evaluación de impacto efecto acoso clima escolar México PNCE",
+    "Opened Flores Partida, Vera Noriega and Tánori Quintana 2023, REXE 22(48):12-29 https://revistas.ucsc.cl/index.php/rexe/article/download/1671/1403"
+   ],
+   "note": "New candidate the original search did not record: Flores Partida et al. 2023 (doi 10.21703/0718-5162.v22.n48.2023.001) evaluates PNCE in 89 Sonora primary schools with a pre-post survey of 489 teachers and paired t-tests, no comparison group (\"diseño preexperimental\"); victim-focused practice rose from M=4.24 to 4.36. Under the bar the upgrade reviews apply (pre-post with no comparison = no effect estimate, as for EMA), it does not qualify, so the verdict stands. Flag for the operator: if the round 5 rule (before-after = descriptive, low at most) were applied instead, this would be a descriptive study. The original FOUND (IPLANEG Guanajuato teacher perceptions) was declined; I agree."
+  },
+  {
+   "id": "mexico-proyecto-de-educacion-inicial-1992",
+   "verdict": "RELATED_MISS",
+   "searched": [
+    "Web search (standard) | Proyecto de Educación Inicial CONAFE 1992 Banco Mundial evaluación impacto educación inicial no escolarizada",
+    "Web search (standard) | Mexico Initial Education Project World Bank implementation completion report P007716 impact child development",
+    "Web search (standard) | \"educación inicial no escolarizada\" CONAFE evaluación impacto 1990s Myers grupo de comparación niños desarrollo",
+    "Catalog: read documented entry mexico-programa-educacion-inicial-y-basica-comunitaria-2014 and its two evaluations; listed relatedDocumented precedents for World Bank loans"
+   ],
+   "note": "P007716 (PRODEI) financed the start of CONAFE's non-school initial education program (Educación Inicial / PEI, operating since 1993). The documented entry mexico-programa-educacion-inicial-y-basica-comunitaria-2014 covers that same Educación Inicial component and already carries two RCTs of it. The original search knew of these trials but set NONE_FOUND because the cohorts were reached after the loan closed in 1998. The catalog links other World Bank loans to the documented program they financed (guatemala-proyecto-de-reforma-de-la-educacion-basica-1997 -> guatemala-pronade, honduras-proyecto-de-educacion-comunitaria-2001 -> honduras-proheco, uruguay-proyecto-de-mejoramiento-de-la-calidad-de-la-1998 -> uruguay-escuelas-tiempo-completo), so by that precedent this entry should be not-reviewed with relatedDocumented. Judgment call for the operator: the loan funded the 1990s phase, the trials measure the 2009-2014 program. A CONEVAL review also mentions a 2004 comparison-group study of CONAFE initial education that I did not locate.",
+   "study": {
+    "relatedId": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014",
+    "studies": [
+     {
+      "citation": "Fernald, Kagawa, Knauer, Schnaas, García Guerra and Neufeld 2017, Developmental Psychology, \"Promoting Child Development Through Group-Based Parent Support Within a Cash Transfer Program: Experimental Effects on Children's Outcomes\"",
+      "design": "rct (cluster-randomized, 204 communities, 1,113 children)",
+      "comparison": "Oportunidades communities with Educación Inicial promoted vs available but not promoted vs control",
+      "estimate": "General Cognitive Index, verbal and memory scores up 0.26 to 0.29 SD at ages 3 to 5 where the program was promoted (as recorded on the documented entry)"
+     },
+     {
+      "citation": "Cárdenas, Evans and Holland 2024, Journal of Research in Childhood Education, doi 10.1080/02568543.2023.2281563 (earlier as 3ie Impact Evaluation Report 57), \"Parent Training and Child Development at Low Cost? Evidence From a Randomized Field Experiment in Mexico\"",
+      "url": "https://www.3ieimpact.org/sites/default/files/2019-01/ie57-mexico-childcare.pdf",
+      "design": "rct",
+      "comparison": "randomly assigned rural communities with and without PEI sessions",
+      "estimate": "parenting-behavior index +0.20 SD in year one, no significant child development effect (as recorded on the documented entry)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nicaragua-consejerias-de-las-comunidades-educativas-2015",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Nicaragua \"Consejerías de las Comunidades Educativas\" evaluación resultados estudio"
+   ],
+   "note": "MINED systematization deck and a 2022 Revista de Educación de Nicaragua systematization article: qualitative. The original FOUND (one-school qualitative study) was declined; I agree."
+  },
+  {
+   "id": "nicaragua-escuelas-normales-de-formacion-superior-2023",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Nicaragua \"Aprender para Prosperar\" OR \"Escuelas Normales de Formación Superior\" evaluación resultados estudio 2024 2025"
+   ],
+   "note": "Started 2023; only plan documents. Short search."
+  },
+  {
+   "id": "nicaragua-ley-de-reformas-a-la-ley-n-89-ley-de-autonomia-2025",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Nicaragua Ley 1252 2025 Secretaría Técnica universidades reforma autonomía estudio OR Paraguay Decreto 9350 1960 Universidad Católica reconocimiento estudio efectos"
+   ],
+   "note": "Enacted June 2025; only law texts. Short search."
+  },
+  {
+   "id": "nicaragua-programa-luz-y-verdad-aprender-para-prosperar-2025",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Nicaragua \"Aprender para Prosperar\" OR \"Escuelas Normales de Formación Superior\" evaluación resultados estudio 2024 2025"
+   ],
+   "note": "Started 2025. My search surfaced a 2020 MINED plan naming \"Aprender, Emprender, Prosperar\", a different, older classroom entrepreneurship program; no evaluation of either. The original log has a single query, thin but adequate for a 2025 program."
+  },
+  {
+   "id": "panama-ley-29-de-2002-que-garantiza-la-salud-y-la-2002",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Panamá Ley 29 de 2002 adolescente embarazada educación efecto permanencia escolar estudio evaluación"
+   ],
+   "note": "Law texts, a legislator's claim of non-compliance, and a 2025 UNFPA cost study of adolescent pregnancy that does not estimate the law's effect."
+  },
+  {
+   "id": "paraguay-decreto-9-350-1960",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Nicaragua Ley 1252 2025 Secretaría Técnica universidades reforma autonomía estudio OR Paraguay Decreto 9350 1960 Universidad Católica reconocimiento estudio efectos"
+   ],
+   "note": "Recognition decree for a private university; nothing found. Note the original log's second query is about the 1973/1994 reforms, not this decree (only 2 of its 3 logged searches concern the decree)."
+  },
+  {
+   "id": "paraguay-innovaciones-educacionales-1973",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Paraguay \"Innovaciones Educacionales\" 1973 reforma evaluación efectos formación docente estudio"
+   ],
+   "note": "Teacher-education histories (IFD phases, Zayas Rossi, Caballero Alarcón 2020) are descriptive."
+  },
+  {
+   "id": "paraguay-ley-n-258-1993-1993",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Paraguay Ley 258 1993 \"Año de la Reforma Educativa\" evaluación efectos reforma educativa 1994 escuela básica estudio impacto"
+   ],
+   "note": "Declaratory law. The original FOUND (Palacios de Asta 2020 national series) was declined as no comparison; I agree."
+  },
+  {
+   "id": "paraguay-plan-nacional-de-lectura-2010-2015-2010",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Paraguay \"Plan Nacional de Lectura\" 2010-2015 evaluación resultados comprensión lectora"
+   ],
+   "note": "Plan documents and the 2014-2018 update; the LAMP 2011 survey is monitoring. No effect study."
+  },
+  {
+   "id": "paraguay-primer-proyecto-de-educacion-1972",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Paraguay First Education Project 1972 World Bank project performance audit technical secondary schools outcomes"
+   ],
+   "note": "The original FOUND (1983 OED audit: completion in project schools vs national average) was declined as an output comparison with a different population; I agree."
+  },
+  {
+   "id": "paraguay-tejiendo-apoyos-para-la-excelencia-educativa-en-2023",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Paraguay TAPE \"Tejiendo Apoyos para la Excelencia Educativa\" evaluación impacto Banco Mundial P180015"
+   ],
+   "note": "Approved 2023; safeguards documents only. Short search appropriate."
+  },
+  {
+   "id": "peru-decreto-legislativo-1375-2018",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Perú Decreto Legislativo 1375 educación técnico-productiva CETPRO evaluación impacto empleo ingresos"
+   ],
+   "note": "No evaluation of DL 1375. Verdict stands, but the original log is defective (see record note).",
+   "scope": "Record problem: the searches logged for this id in research/evaluations/g.json are all about \"Arte para Crecer en Comunidad\" (the next entry); the DL 1375 queries are logged under peru-compromisos-de-desempeno-2014. g.json results from index 28 (brazil-programa-incluir-acessibilidade-na-educacao-2005) to the end (50 of 78 results) carry the template queries of the following entry; 38 of them are now `none` citing g.json. The last result (venezuela-plan-victoria-bicentenaria-2021) has the query \"undefined venezuela ...\". Hand-written extra queries and notes appear aligned. No other evaluations file shows this shift (heuristic scan)."
+  },
+  {
+   "id": "peru-decreto-supremo-n-006-69-ep-1969",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Perú Decreto Supremo 006-69-EP gratuidad enseñanza Huanta 1969 estudio efectos matrícula secundaria"
+   ],
+   "note": "Historical work on the Huanta and Ayacucho protests (Degregori; Sánchez-Villagómez, Revista Horizontes); no enrollment effect estimate."
+  },
+  {
+   "id": "peru-estrategia-arte-para-crecer-en-comunidad-2022",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Perú \"Arte para Crecer\" Minedu evaluación resultados estudiantes bienestar socioemocional",
+    "Web search (standard) | \"Arte para Crecer\" Perú evaluación de impacto OR \"estudio\" estudiantes resultados 2023 2024 Minedu UMC"
+   ],
+   "note": "Only RVM 115-2022, a Minedu leaflet and UGEL circulars. Same-name hits (\"Aprender para Crecer\", a Buenaventura-funded program) are different programs.",
+   "scope": "Record problem: 4 of the 5 searches logged for this id in g.json are about \"Primero la Infancia\" (the next entry); only the last query targets this strategy. Same g.json shift as noted on peru-decreto-legislativo-1375-2018."
+  },
+  {
+   "id": "peru-evaluacion-nacional-de-logros-de-aprendizaje-2023",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Peru Evaluación Nacional de Logros de Aprendizaje ENLA efecto evaluación estandarizada difusión resultados escuelas estudio impacto"
+   ],
+   "note": "Studies use ENLA as an outcome (e.g. Elorreaga and Soberón 2025 on PRONOEI); none estimates the effect of the assessment itself."
+  },
+  {
+   "id": "peru-ley-de-los-centros-educativos-privados-1995",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Perú Ley 26549 centros educativos privados 1995 efecto expansión escuelas privadas aprendizaje estudio Decreto Legislativo 882"
+   ],
+   "note": "No study isolates Law 26549; private-sector growth is tied to DL 882 (documented as peru-ley-de-promocion-de-la-inversion-en-la-educacion-1996).",
+   "scope": "Record problem: 4 of the 5 searches logged for this id in g.json are about the 1982 Ley General de Educación 23384 (the next entry); only the last query targets Law 26549. Same g.json shift."
+  },
+  {
+   "id": "peru-plan-nacional-de-infraestructura-educativa-pnie-2017",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Perú Plan Nacional de Infraestructura Educativa PNIE evaluación efecto infraestructura escolar aprendizaje estudio"
+   ],
+   "note": "The 2025 MINEDU final evaluation is mixed-methods monitoring against targets. MEF/CIES and Colegios Emblemáticos studies evaluate infrastructure investment programs that predate the plan or are separate. The original FOUND was declined; I agree. g.json shift affects this id too (its first logged query concerns the Programa de Mantenimiento), though later queries are on PNIE."
+  },
+  {
+   "id": "saint-lucia-windward-islands-sector-transformation-for-2025",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Windward Islands Sector Transformation for Learning Enhancement WISTLE P508559 World Bank Saint Lucia"
+   ],
+   "note": "2025 project; safeguards and procurement documents only. Short search."
+  },
+  {
+   "id": "suriname-implementatieplan-onderwijs-binnenland-2008-2015-2008",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Suriname \"Implementatieplan Onderwijs Binnenland\" OR \"Polytechnic College Suriname\" evaluatie OR evaluation study outcomes"
+   ],
+   "note": "Nothing beyond policy documents; the original found a UNICEF evaluation of a separate teacher-training initiative."
+  },
+  {
+   "id": "suriname-stichting-polytechnic-college-suriname-1997",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Suriname \"Implementatieplan Onderwijs Binnenland\" OR \"Polytechnic College Suriname\" evaluatie OR evaluation study outcomes"
+   ],
+   "note": "Nuffic credential descriptions only."
+  },
+  {
+   "id": "trinidad-and-tobago-education-ordinance-1901-1901",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Trinidad 1901 Education Ordinance abolition of school fees enrollment attendance effect history study"
+   ],
+   "note": "Historical theses (History of education in Trinidad 1900-1938, UWI) and Hansard; the theses were not opened (catalog records only). No quantitative effect study surfaced. A fee abolition is in principle evaluable from colonial blue books, but no such analysis was found."
+  },
+  {
+   "id": "trinidad-and-tobago-third-education-project-1979",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Trinidad and Tobago Third Education Project 1979 World Bank project performance audit report composite schools"
+   ],
+   "note": "Completion report (Dec 1985) only, not audited by OED. The Second Education Project audit compares project and non-project school facilities, a different project and not an outcome."
+  },
+  {
+   "id": "uruguay-instituto-de-profesores-artigas-1949",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Instituto de Profesores Artigas formación docente efecto profesores titulados desempeño estudiantes Uruguay estudio"
+   ],
+   "note": "No study of IPA-trained teachers' effect. The original FOUND (1965 CIDE report graduation rates) was declined; I agree."
+  },
+  {
+   "id": "uruguay-ley-de-creacion-de-la-universidad-tecnologica-2012",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Uruguay UTEC Universidad Tecnológica efecto descentralización matrícula terciaria interior evaluación impacto estudio"
+   ],
+   "note": "The closest causal work (Ezquerra and Wilkins 2021, PISA longitudinal cohorts) studies Udelar's regional expansion, not UTEC; an ITR Norte thesis is descriptive."
+  },
+  {
+   "id": "venezuela-decreto-ley-de-universidades-1958",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Venezuela 1958 Ley de Universidades autonomía efecto matrícula estudio OR \"Ley Orgánica de Educación\" 1948 Venezuela evaluación efectos"
+   ],
+   "note": "Histories (Fuenmayor, Rama, Toledo Lara and Nava) describe post-1958 growth without isolating the decree."
+  },
+  {
+   "id": "venezuela-ley-organica-de-educacion-1948",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Venezuela 1958 Ley de Universidades autonomía efecto matrícula estudio OR \"Ley Orgánica de Educación\" 1948 Venezuela evaluación efectos"
+   ],
+   "note": "Framework law in force about a year; nothing found."
+  },
+  {
+   "id": "venezuela-programa-de-alimentacion-escolar-1996",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | Venezuela Programa de Alimentación Escolar PAE evaluación impacto estado nutricional asistencia escolares estudio"
+   ],
+   "note": "Implementation essays (Pedro María Ureña 2015-2020), Anales Venezolanos de Nutrición reviews of nutrition programs, and FAO/WFP coverage notes. No comparison of beneficiaries."
+  },
+  {
+   "id": "venezuela-universidad-nacional-experimental-politecnica-de-1999",
+   "verdict": "CONFIRMED_NONE",
+   "searched": [
+    "Web search (standard) | UNEFA Universidad Nacional Experimental Politécnica Fuerza Armada evaluación impacto egresados estudio efecto acceso educación superior Venezuela"
+   ],
+   "note": "Nothing UNEFA-specific."
+  }
+ ]
+}
