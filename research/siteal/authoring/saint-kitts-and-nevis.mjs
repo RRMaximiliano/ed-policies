@@ -326,7 +326,7 @@ const G = [
       "https://www.mof.gov.kn/wp-content/uploads/2016/02/2010_Budget_Address_20100323-1.pdf",
       "https://digitallibrary.un.org/record/4038039/files/CRC_C_KNA_2-EN.pdf",
     ],
-    note: "Sections 3 and 7 of the 2008 Act re-established the existing college as a statutory body and vested its general direction in a Board of Governors on 19 August 2009. The 2010 budget address confirms that the board was operational. The government's UN report dates the administrative handover, including staff secondment and the start of subvention, to 2012-2013.",
+    note: "Sections 3 and 7 of the 2008 Act, in force 19 August 2009, establish the Clarence Fitzroy Bryant College as a body corporate and vest its general direction in a College Board of Governors. The Act does not name the College of Further Education, and its transitional sections on transferring the government's property and undertakings (33 and 34) were not yet in force at the 2017 revision; the succession rests on the college's name and on the 2010 budget address, which reports the CFBC board established and operational. The government's UN report says the ministry ran the college until 2012 and dates staff secondment and the start of subvention to 2012-2013, so 2012 is the alternative end year if the administrative handover is preferred to the statutory one.",
   },
   {
     name: "OECS Education Development Project (Saint Kitts and Nevis)",

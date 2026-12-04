@@ -1,31 +1,31 @@
 {
-  "commit": "d2fc6f8b",
-  "model": "gpt-6.2-sol",
-  "checkedAt": "2026-12-04",
+  "commit": "1c68f163",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
   "results": [
     {
       "id": "saint-kitts-and-nevis-college-of-further-education-1988",
-      "verdict": "FIXED",
-      "current": "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
-      "proposedSummary": "Established a public tertiary college by combining four existing institutions.",
-      "evidenceUrl": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
+      "verdict": "OK",
+      "current": "Established a public tertiary college by combining four existing institutions.",
+      "evidenceUrl": "https://www.gov.kn/in-skn-clarence-fitzroy-bryant-college/",
+      "evidenceQuote": "Established in 1988, under the name College of Further Education, the College was mandated to consolidate and augment the opportunities for tertiary level education. The college came into existence with the amalgamation of four previously existing institutions",
       "recordProblems": [
         {
           "field": "yearEnd",
           "current": null,
           "correct": 2009,
           "evidenceUrl": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
-          "note": "Sections 3 and 7 re-established the existing college as a body corporate under a Board of Governors on 19 August 2009."
+          "note": "Applied by the author in 60d8a24c and confirmed. Act 9 of 2008, sections 1 to 9 in force 19 August 2009: section 3 establishes the Clarence Fitzroy Bryant College as a body corporate and section 7 vests its general direction in the College Board of Governors. The Act says 'established', not 're-established', and does not name the College of Further Education; its transitional sections 33 and 34 were not yet in force at the 2017 revision."
         },
         {
           "field": "implementationStatus",
           "current": "national",
           "correct": "ended",
           "evidenceUrl": "https://www.mof.gov.kn/wp-content/uploads/2016/02/2010_Budget_Address_20100323-1.pdf",
-          "note": "Paragraph 112 of the 2010 Budget Address confirms that the statutory Board of Governors was operating."
+          "note": "Applied by the author and confirmed. Paragraph 112 of the March 2010 budget address: the CFBC Board of Governors 'has been established and is now operational' and has 'the responsibility for charting the next phase of development of the CFBC', which ties the statutory body to the existing college."
         }
       ],
-      "note": "The 1988 entry records the original government establishment. The 2008 Act changed the college's legal footing in 2009. The later government report to the UN dates staff secondment and the start of subvention to 2012-2013."
+      "note": "Second read of the author's round 10 fix. The end year holds under the successor rule: the 1988 row is the government's administrative establishment of the college, and the 2008 Act put the same college (by name, and per the 2010 budget address) on a statutory footing from 19 August 2009. The government's UN report (CRC/C/KNA/2, received 2020) says the ministry ran the college until 2012 and dates staff secondment and the start of subvention to 2012-2013; 2012 is the alternative end year if the administrative handover is preferred, and the note records it. Summary: past tense is right for an ended row, it describes what the 1988 establishment did, and it no longer describes the college's later life. Corrected the authoring note and audit secondRead, which said the Act 're-established the existing college'. The 2008 Act row (yearStart 2008, active) does not duplicate this one."
     }
   ]
 }
