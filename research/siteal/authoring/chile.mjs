@@ -1161,7 +1161,7 @@ const G = [
     active: true,
     types: ["teacher-reform","governance"],
     pops: ["teachers"],
-    summary: "Places teacher training and teaching degrees in state and recognized private universities, creates a council to coordinate it, and disposes of the normal schools’ property, archives and students.",
+    summary: "Places teacher training and teaching degrees in state and recognized private universities, creates a coordinating council, and sets how universities take in eligible normal-school students.",
     yearUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1974-03-15.0.0%23&nombrearchivo=DL-353_15-MAR-1974&radioExportar=Normas",
     yearExpect: ["Decreto Ley 353","11 de Marzo de 1974","SISTEMA DE FORMACION DOCENTE"],
     statusUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1976-10-19.0.0%23&nombrearchivo=DL-353&radioExportar=Normas",

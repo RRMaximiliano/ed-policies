@@ -1469,7 +1469,7 @@ const G = [
     active: false,
     types: ["governance","tvet"],
     pops: ["secondary"],
-    summary: "Created a national network of Ministry of Education centers that provided shared teaching services for vocational upper secondary schools.",
+    summary: "Created a national network of Ministry of Education centers that provided shared teaching services at the vocational upper secondary level for schools with the diversified curriculum.",
     yearUrl: "https://www.mineducacion.gov.co/1780/articles-103016_archivo_pdf.pdf",
     yearExpect: ["DECRETO 327 DE 1979","Centros Auxiliares de Servicios Docentes"],
     statusUrl: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=70184",

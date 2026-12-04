@@ -791,7 +791,7 @@ const G = [
     active: false,
     types: ["governance","higher-ed-access"],
     pops: ["tertiary"],
-    summary: "Founded the National University of the West in Santa Rosa de Copán, with faculties of sciences and letters and of law, which Congress closed in 1885.",
+    summary: "Founded the National University of the West in Santa Rosa de Copán, with faculties of sciences and letters and of law; Congress closed the university in 1885.",
     yearUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2195%3Alos-estudiantes-de-la-universidad-de-occidente-repudian-al-br-adan-cuevas-1879&option=com_content&view=article",
     yearExpect: ["fundación de la Universidad Nacional de Occidente mediante decreto 47 del 3 de abril de 1879"],
     statusUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2130%3Ala-universidad-nacional-de-occidente&option=com_content&view=article",
