@@ -981,7 +981,7 @@ const G = [
     active: false,
     types: ["teacher-reform", "governance"],
     pops: ["teachers", "primary"],
-    summary: "Ordered monitorial normal schools in Bogotá, Caracas and Quito, to which the provinces of Gran Colombia sent young men to learn the method and return to teach it.",
+    summary: "Ordered monitorial normal schools in Bogotá, Caracas and Quito, and ordered the provinces of Gran Colombia to send young men to learn the method and return to teach it.",
     yearUrl: "https://revistas.udenar.edu.co/index.php/rhec/article/download/4130/5673?inline=1",
     yearExpect: ["26 de enero de 1822", "normales en las ciudades de Bogotá, Caracas y Quito"],
     statusUrl: "https://revistas.udenar.edu.co/index.php/rhec/article/download/4130/5673?inline=1",

@@ -203,7 +203,7 @@ const G = [
     note: "The Procuraduría identifies the law as historical. Item 236 of Law 10176 expressly repealed it in 2022.",
   },
   {
-    name: "Constitutional right to public instruction and school oversight",
+    name: "Constitutional provisions on the administration of public instruction",
     nameLocal: "Constitución Política de 1847, Título VIII",
     instrument: {"type":"law","reference":"Constitución Política de 10 de febrero de 1847, título VIII (artículos 168 a 171)"},
     yearStart: 1847,
