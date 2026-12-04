@@ -1,0 +1,171 @@
+{
+  "checkedAt": "2026-12-03",
+  "reader": "Second reader (Claude Opus 5.5), a different model from the research authors",
+  "scope": "Every entry of research/colonial/entries-d.json (18) read against its source pages, plus the live 1731 Notre-Dame entry the lead asked about. Final entries in research/colonial/entries-d-reviewed.json; URL checks in research/siteal/sources/colonial-second-read-d.json.",
+  "counts": {
+    "OK": 0,
+    "FIXED": 17,
+    "REMOVED": 1
+  },
+  "countsNote": "17 FIXED includes the live 1731 entry (correction to merge over the live one, same id) and the 1785 entry replaced by the 1784 ruling (new id). Reviewed file: 18 entries (16 from entries-d, the 1784 replacement, the corrected live 1731).",
+  "finalEntries": 18,
+  "validation": "node scripts/validate-colonial.mjs on a scratch copy of src/data/colonial.json with the 1731 entry replaced and the 17 new entries added: OK, 85 entries.",
+  "records": [
+    {
+      "id": "brazil-carta-de-doacao-ao-colegio-da-bahia-1564",
+      "from": "entries-d:brazil-carta-de-doacao-ao-colegio-da-bahia-1564",
+      "verdict": "FIXED",
+      "what": "Territory 'State of Brazil' was anachronistic for 1564 (the Estado do Brasil name dates from the 1621 split); now Governorate General of Brazil. Issuer named as in the live file (King Sebastião). Summary now says the endowment is a tenth (redízima) of royal tithes and dues and that sixty is the college's size, as the text says, not a pay cap.",
+      "read": "USP, Documentos de legislação indigenista colonial, vol. 1, doc. 13 (pp. 53-54): carta de doação dated Lisbon, 7 November 1564; orders the college 'na cidade do Saluador... onde já esta começado' finished, for 'até sessenta pesoas', and applies 'hûa redizima de todos os dizimos e direitos' in Brazil to its upkeep. Assunção (Teseo Press): college closed 26 December 1759 when troops surrounded it."
+    },
+    {
+      "id": "brazil-alvara-de-11-de-fevereiro-de-1568-1568",
+      "from": "entries-d:brazil-alvara-de-11-de-fevereiro-de-1568-1568",
+      "verdict": "FIXED",
+      "what": "Territory now Governorate General of Brazil; issuer King Sebastião. Summary now says the college was a second one after Bahia's and that the fifty were paid from the royal treasury, as the text says.",
+      "read": "USP, vol. 1, doc. 18 (pp. 58-59): alvará dated Lisbon, 11 February 1568: 'na dita capitania de sam vicente se funde e faça outro collegio, em que posam residir e estar cincoenta religiosos... pera delle se poder entender na conversaõ e ensino da doutrina cristaã nas capitanias e povoações mais propinquas', provided 'ha custa de minha fazenda'. The instrument names only the captaincy; the town is not given, so none is named."
+    },
+    {
+      "id": "brazil-regimento-das-missoes-1686",
+      "from": "entries-d:brazil-regimento-das-missoes-1686",
+      "verdict": "REMOVED",
+      "what": "Out of scope. The only provision the entry rests on (§ 23) exempts newly settled Indigenous people from labor service for two years 'para se doctrinarem na fé', make gardens and settle. That is a labor and settlement rule with a catechesis purpose; it sets no school, teacher or instruction in letters. The brief admits settlement or religious instruments only for their education provisions, and this one has none.",
+      "read": "USP, vol. 1, doc. 207 (pp. 222-228), §§ 1-23, read in full for any school, teacher, language or reading provision; none found."
+    },
+    {
+      "id": "brazil-direcao-das-vilas-de-indios-de-pernambuco-1759",
+      "from": "entries-d:brazil-direcao-das-vilas-de-indios-de-pernambuco-1759",
+      "verdict": "FIXED",
+      "what": "Summary said Portuguese was 'the language of instruction'; the Direção (§§ 6-7) requires the children in the schools to use only Portuguese. Now says two schools per town (one for boys, one for girls) and names the annexed captaincies. Reference now names the 6 March 1759 letter it was annexed to. Distinct from the live 1757 Diretório: the governor's local adaptation (117 §§).",
+      "read": "FURG repository, RBHCS vol. 13 no. 25 (2021), pp. 12-13: quotes §§ 6-9 of the Direção (RIHGB 1883 edition): 'duas escolas públicas: uma para os rapazes e outra para as raparigas', teaching doctrine, reading, writing and counting; children to use 'unicamente da portuguesa'; teachers paid half a tostão a month plus flour. Footnote 4: adaptation of the Diretório for Pernambuco and its annexes. Archive list: governor's letter of 06/03/1759, AHU-PE cx. 89, doc. 7202, annex 4."
+    },
+    {
+      "id": "brazil-bando-da-aula-de-geometria-de-sao-paulo-1771",
+      "from": "entries-d:brazil-bando-da-aula-de-geometria-de-sao-paulo-1771",
+      "verdict": "FIXED",
+      "what": "Summary said the class was 'for selected military men, students, and interested residents'; the bando made enrollment compulsory for apt soldiers, students and known curious persons, exempting them from forced enlistment and enlisting those who failed to attend. Rewritten.",
+      "read": "UNESP scan of Documentos Interessantes vol. 33, pp. 55-56 (PDF pp. 61-62); read the page image: 'Dado nesta Cid.e de S. Paulo a 17 de setbr.o de 1771' (OCR reads 1774). The edital of 2 October 1771 on p. 56 refers to the bando 'no dia 20 do mez proximo passado' (the day it was cried) and says nobody had enrolled."
+    },
+    {
+      "id": "brazil-alvara-de-ampliacao-das-escolas-menores-1773",
+      "from": "entries-d:brazil-alvara-de-ampliacao-das-escolas-menores-1773",
+      "verdict": "FIXED",
+      "what": "Summary now gives what the source counts: 88 new posts across the empire, two in Portuguese America. Source label now names the author and the thesis. Issuer King José I as in the live file. The author's identification of 'Rio das Mortes' with the comarca in Minas Gerais is her inference ('Suponho'); the summary keeps the map's place name only.",
+      "read": "Christianni Cardoso Morais, UFMG doctoral thesis (2009), pp. 75-76: 'com o Alvará de Ampliação de 11 de novembro de 1773, foram criadas 88 novas cadeiras, das quais 47 (53,4%) eram de Primeiras Letras. Para a América Portuguesa... uma de Gramática Latina e outra de Primeiras Letras, no lugar indicado como Rio das Mortes.' The original alvará was not read."
+    },
+    {
+      "id": "brazil-bando-das-escolas-publicas-de-sao-paulo-1774",
+      "from": "entries-d:brazil-bando-das-escolas-publicas-de-sao-paulo-1774",
+      "verdict": "FIXED",
+      "what": "Summary said it 'announced royal orders... with levies on meat and spirits'; now names the subjects and says the bando proclaimed the royal order and the levy (the levy was the Crown's, by the 10 November 1772 law). Name changed to match. Kept as a separate instrument: the governor's promulgation that brought the 1772 laws and the collection into force in the captaincy (the live 1772 entries are the laws themselves).",
+      "read": "UNESP scan of Documentos Interessantes vol. 33, pp. 163-164 (PDF pp. 189-190), page images read: 'Dado nesta Cidade de S. Paulo a 29 de Julho de 1774'; creates 'Escollas publicas de ler, escrever e contar, e Estudos de Grammatica, Grego, Rethorica e Filosofia, p.a cuja subsistencia ordena q.' se estabeleça nesta Capitania a collecta das carnes e agoas ardentes p.a satisfação dos Mestres'. The print cites an alvará of 15 February and instructions of 4 September as '1775', which cannot precede a July 1774 bando; the Minas Gerais history (UFMG, bibliography) lists 'Instruções de 04 de setembro de 1773', so the print's 1775 is a misprint for 1773 and the bando's 1774 date stands (it also sits between items of 7 July and 18 August 1774)."
+    },
+    {
+      "id": "brazil-alvara-de-7-de-julho-de-1787-1787",
+      "from": "entries-d:brazil-alvara-de-7-de-julho-de-1787-1787",
+      "verdict": "FIXED",
+      "what": "Summary now names the literary subsidy (as the live 1772 entry does), separates the alvará from its same-day instructions and adds the yearly report. Issuer Queen Maria I. Source pages corrected to printed pp. 84-85.",
+      "read": "História da educação em Minas Gerais, vol. 1 (UFMG FaE), pp. 84-85: 'Em 7 de julho de 1787, a Rainha ordenou o Alvará com força de lei porque Sua Majestade há por bem modificar a coleta literária'; same-day Instruções de Regimento for 'Comarcas desses Reinos, Ilhas Adjacentes e Capitanias Ultramarinas'; Title IV § 7 lets the Juntas da Real Fazenda set the method and remittance period; § 8 yearly balance to the Real Mesa; § 9 surpluses to the Real Mesa. Decree of 5 April 1800 moved collection to contracts (not taken as an end of the 1787 instruments)."
+    },
+    {
+      "id": "brazil-carta-de-lei-de-21-de-junho-de-1787-1787",
+      "from": "entries-d:brazil-carta-de-lei-de-21-de-junho-de-1787-1787",
+      "verdict": "FIXED",
+      "what": "Summary said it 'transferred oversight' to a board; the law replaced the Real Mesa Censória with the Real Mesa da Comissão Geral, which kept the schools (§ 17) and absorbed the literary subsidy board (§ 18). Name and reference (§§ 17-18) changed to match. endNote now says what replaced the board. Date 21 June confirmed by three sources (Ribeiro, SciELO article, Morais thesis p. 77); the Minas Gerais collection's bibliography gives 23 June.",
+      "read": "BNP, Ribeiro, História dos estabelecimentos scientificos vol. 4, pp. 8-9 (PDF p. 29): 'Pela carta de lei de 21 de junho de 1787...', quotes § 17 (direction of the Escholas Menores 'destes Reinos, e seus Domínios') and § 18 (suppressing the Junta of the subsídio literário). SciELO, História da Educação: 'A 21 de junho de 1787, D. Maria I extingue o último organismo e funda a Real Mesa da Comissão Geral'; 'Carta Régia de 17 de Dezembro de 1794... extingue a Real Mesa, substituindo-a pela Junta da Diretoria-Geral dos Estudos e Escolas destes Reinos, estabelecida na Universidade de Coimbra'."
+    },
+    {
+      "id": "brazil-carta-regia-de-21-de-novembro-de-1798-1798",
+      "from": "entries-d:brazil-carta-regia-de-21-de-novembro-de-1798-1798",
+      "verdict": "FIXED",
+      "what": "Reference cited 'APEB, Ordens Régias, vol. 86, doc. 100' from a chapter the authors could not load and that does not load here either (edupe.upe.br redirects to a captive portal); replaced with what the cited source supports (the AHU dispatch). Issuer now as the live April 1798 entry (Prince Regent João, in the name of Queen Maria I); the archive's bracketed 'D. João V' is anachronistic. Teacher's name spelled as the source spells it. Kept: the instrument created a chair (a teaching post), not only an appointment. Weakly sourced: an archive catalog summary of the governor's covering letter, not the letter itself.",
+      "read": "APESP, Projeto Resgate item AHU_CU_005-01, cx. 98, doc. 19168-19169: governor D. Fernando José de Portugal to D. Rodrigo de Souza Coutinho, 11 February 1799, 'sobre a criação de uma cadeira de Aritmética e Geometria na Cidade da Bahia, através da CARTA RÉGIA... de 21 de Novembro de 1798, e a nomeação do professor António Ferreira de França'. A web search found no second source for this chair."
+    },
+    {
+      "id": "guyana-essequibo-liberties-for-jewish-settlers-1657",
+      "from": "entries-d:guyana-essequibo-liberties-for-jewish-settlers-1657",
+      "verdict": "FIXED",
+      "what": "Summary also listed synagogues; the brief keeps only the education provision. Name changed to say what the entry is about. Issuer and reference now as the source gives them (a committee of the three Zeeland cities, articles read and confirmed in its minutes). Source label pages corrected to 62-63.",
+      "read": "Oppenheim (AJHS 1907), pp. 62-63: 'Thursday, November 15, 1657. The aforesaid minutes were submitted and confirmed. At the same time the articles of exemptions for the Hebrew nation are read... and their Deputies are promised also that the same shall be carried out.' Article 1 (Dutch): 'gront ende erve tot het bouwen van hare sinagoge ofte sinagogen, van hare scholen... alles op de voet ende maniere als sij tot Amsterdam genieten'. p. 102: colonization in the hands of 'the three Walcheren cities, Middelburg, Flushing and Vere, acting through a Committee'."
+    },
+    {
+      "id": "haiti-arret-du-cap-sur-les-instituteurs-publics-1717",
+      "from": "entries-d:haiti-arret-du-cap-sur-les-instituteurs-publics-1717",
+      "verdict": "FIXED",
+      "what": "Summary now adds the good-conduct condition and the fines on teachers and parents, both in the text. Otherwise correct.",
+      "read": "Moreau, Loix et constitutions vol. 2, pp. 596-597 (archive.org text): Arrêt du Conseil du Cap touchant les Instituteurs Publics, du 4 octobre 1717: no one may keep public schools or teach children in private houses unless 'Catholiques, Apostoliques et Romains, de bonne vie et mœurs', with 'l'approbation et permission par écrit' of the curé or mission superior, 'à peine de 100 liv. d'amende' on schoolmasters and the same on heads of family who use them."
+    },
+    {
+      "id": "haiti-lettres-patentes-augmentant-les-religieuses-du-cap-1740",
+      "from": "entries-d:haiti-lettres-patentes-augmentant-les-religieuses-du-cap-1740",
+      "verdict": "FIXED",
+      "what": "Source label cited p. 829 (the 1745 ordinance); now pp. 609-610, with the page scan first. nameLocal is now the printed title. Issuer King Louis XV as in the live file. Date and summary correct.",
+      "read": "Page images of Moreau vol. 3, pp. 609-610 (archive.org n613-n614): 'Lettres-patentes qui augmentent de six Religieuses et d'une Converse, la Communauté des Religieuses du Cap. Du 22 Juin 1740'; raises the number fixed by article IV of the 26 November 1731 letters from six nuns and two lay sisters to twelve and three; 'R. au Conseil du Cap, le 7 Novembre 1740'."
+    },
+    {
+      "id": "haiti-ordonnance-des-administrateurs-sur-les-ecoles-1745",
+      "from": "entries-d:haiti-ordonnance-des-administrateurs-sur-les-ecoles-1745",
+      "verdict": "FIXED",
+      "what": "Summary said 'teachers who ran elementary schools'; the ordinance covers anyone who keeps a petty school or goes to teach reading and writing on plantations, with fine and prison. Reference adds place and registration; issuer simplified to the offices. Source label now p. 829 only.",
+      "read": "Moreau vol. 3, p. 829: Ordonnance des Administrateurs concernant les Écoles, du 7 mai 1745 (Larnage and Maillart, given at Léogane): forbids anyone 'de tenir de petites écoles pour enseigner aux enfans à lire et à écrire, ni d'aller enseigner sur les habitations, s'ils n'ont auparavant une approbation par écrit du Curé... enregistrée au Greffe de la Jurisdiction, sous peine de 50 liv. d'amende... et d'un mois de prison'; 'R. au Conseil du Cap le 6 Juillet 1745'."
+    },
+    {
+      "id": "haiti-arret-du-cap-sur-les-reglements-des-ecoles-1784",
+      "from": "entries-d:haiti-arret-du-cap-sur-les-ecoles-publiques-1785",
+      "verdict": "FIXED",
+      "what": "Wrong instrument. The entry rested on Étienne's account, which does not tie the certificate of Catholicity to the 1785 ruling. Moreau vol. 6 (now read) shows the 28 February 1785 arrêt is a judgment in one case (Brother Irénée, curé of Fort-Dauphin, against the schoolmaster Chevillard): it set aside sentences that had let Chevillard keep a public school on a certificate of Catholicity and forbade him to keep one without the curé's written approval. It made no general rule; it applied the 1745 ordinance. The general measure on the same subject is the arrêt of 28 April 1784 on the execution of the school regulations, which the entry now describes (new id, year 1784). The 1785 judgment and its sequels (21 April and 24 November 1785) are not entered.",
+      "read": "Moreau, Loix et constitutions vol. 6 (archive.org loixetconstituti06fran), page images and text: pp. 494-496, 'Arrêt du Conseil du Cap pour l'exécution des Règlemens concernant les Écoles. Du 28 Avril 1784': on the prosecutor's remonstrance about an unlicensed school at Ouanaminthe, fines the teacher, orders the 4 October 1717 ruling and 7 May 1745 ordinance 'imprimés et affichés dans toutes les Paroisses du ressort de la Cour', forbids 'aucuns droits ni frais pour les enregistremens exigés par ladite Ordonnance... à peine de concussion', and orders the prosecutor's substitutes in towns and notary-commissioners in the countryside to check 'tous les mois' how it is carried out and report at least every six months. pp. 718-719, 'Arrêt du Conseil du Cap touchant les Écoles publiques. Du 28 Février 1785' (the single-case judgment). Étienne, Le protestantisme en Amérique française: cites the 1785 arrêt (MSM vol. 6, p. 718) but describes no general rule from it."
+    },
+    {
+      "id": "haiti-proclamation-de-polverel-sur-les-sections-rurales-1793",
+      "from": "entries-d:haiti-proclamation-de-polverel-sur-les-sections-rurales-1793",
+      "verdict": "FIXED",
+      "what": "Reference cited 'Archives nationales, D/XXV/10, pièce 94', which the cited edition does not give (it says Polverel's proclamations were taken from his register of orders, D XXV 39); reference now gives only the proclamation and article. Summary 'Called for' changed to 'Provided for' as article 65 does, and now says 'man and citizen'. endNote added: Ardouin says it was never carried out.",
+      "read": "Persée, Revue d'histoire des colonies 1949, 'Proclamations de Polverel et de Sonthonax', p. 386, art. 65: 'Il y aura pour chaque section un nombre suffisant d'instituteurs, qui seront chargés d'enseigner aux enfans la lecture, l'écriture et le calcul arithmétique, et de leur expliquer les droits et les devoirs de l'homme et du citoyen'; p. 387: 'Fait aux Cayes le 31 octobre 1793... signé Polverel'. Ardouin, Études vol. 2, ch. 11: the proclamation divided the West and South into rural sections; teachers in each 'vœu moral et politique qui n'a jamais eu son exécution'."
+    },
+    {
+      "id": "jamaica-wolmers-free-school-amendment-act-1774",
+      "from": "entries-d:jamaica-wolmers-free-school-amendment-act-1774",
+      "verdict": "FIXED",
+      "what": "Summary wording ('Kingston assembly representatives') tightened and the treasurer election dated to January as the act says. endNote now gives the day the scheme took effect and that it also repealed the 1736 act.",
+      "read": "Laws of Jamaica (1792) vol. 2, 15 Geo. III c. 14, 3 December 1774: repeals the quorum proviso of the 1736 act; § II makes 'the representatives for the town and parish of Kingston... in the honourable house of assembly, and the churchwardens and vestrymen' trustees; § III trustees elect a treasurer each third Thursday of January. Handbook of Jamaica 1896: new scheme 'came into operation on the 16th August, 1894'; '9 Geo. II. cap. 6, 15 Geo. III. cap. 14, and Law 2 of 1882 are repealed'."
+    },
+    {
+      "id": "suriname-grant-of-privileges-for-jewish-schools-1665",
+      "from": "entries-d:suriname-grant-of-privileges-for-jewish-schools-1665",
+      "verdict": "FIXED",
+      "what": "Issuer 'Governor, Council and Assembly of Suriname' came from a UNESCO page not among the sources; the cited inventory says the English colonial government. Reference now gives the day the inventory gives. Summary keeps only the school provision.",
+      "read": "Nationaal Archief, inventory 1.05.11.18, pp. 7-8: privileges from 'het Engelse koloniale gouvernement onder dagtekening van 17 augustus 1665', including leave to build 'places of worship and schools' on 'ten acres of land at Thorarica'; Koninklijk Besluit of 2 April 1825 no. 149 abolished all privileges granted to Israelites in the West Indian colonies, published in Suriname 20 June 1825. NOVA roadmap item 54550: same 1665 grant."
+    },
+    {
+      "id": "haiti-lettres-patentes-religieuses-notre-dame-du-cap-1731",
+      "from": "src/data/colonial.json (live entry)",
+      "verdict": "FIXED",
+      "what": "The live reference gave 'Lettres-patentes du 16 novembre 1731'. The 1731 letters are printed 'Du mois de Novembre 1731' (no day), and the 1740 letters patent cite them twice as '26 Novembre 1731' (pp. 609 and 610 page images; the archive OCR reads the first '16' and the second 'z6'). Round 1 took the day from the OCR. Reference now: November 1731, the 26th per the 1740 patent, registered at Le Cap on 2 June 1733 (page image; OCR reads '1 Juin'). The 1740 page scan added as a source. name, summaryShort, territory, issuer and endNote unchanged, so the Spanish translation's source hash still matches (checked: e043128fc0f48e01).",
+      "read": "Page images of Moreau vol. 3: p. 313 (archive.org n319) heading 'Du mois de Novembre 1731'; p. 314 (n320) 'R. au Conseil du Cap, le 2 Juin 1733'; p. 609 (n613) 'Par nos Lettres-Patentes du 26 Novembre 1731'; p. 610 (n614) 'de nos Lettres-Patentes du 26 Novembre 1731'."
+    }
+  ],
+  "existingEntryFindings": [
+    {
+      "id": "brazil-alvara-de-4-de-junho-de-1771-1771",
+      "note": "Live endNote says 'A law of 23 June 1787 abolished the board'. Ribeiro (BNP), the SciELO História da Educação article and Morais's UFMG thesis (p. 77) all date the carta de lei to 21 June 1787; only the bibliography of the Minas Gerais collection gives 23 June. Suggest '21 June 1787'. Not changed here: endNote is part of the Spanish translation hash, so the lead should change it with the translation.",
+      "source": "https://purl.pt/173/4/hg-7137-v/hg-7137-v_item4/hg-7137-v_PDF/hg-7137-v_PDF_24-C-R0150/hg-7137-v_0000_capa-capa_t24-C-R0150.pdf#page=29"
+    },
+    {
+      "id": "jamaica-wolmers-free-school-act-1736",
+      "note": "The Handbook of Jamaica for 1896 says the Schools Commission scheme in force from 16 August 1894 repealed 9 Geo. II c. 6 (this act). The live entry has no yearEnd; yearEnd 1894 could be added with an endNote that the act was repealed and the schools still operate. Not changed here (endNote is hashed).",
+      "source": "https://archive.org/download/hndbk-jamaica-1896/HndbkJamaica1896_hocr.html"
+    },
+    {
+      "id": "haiti-arret-du-cap-sur-les-ecoles-publiques-1785",
+      "note": "Not live; recorded so nobody re-adds it: the 28 February 1785 Cap ruling is a single-case judgment (Moreau vol. 6, pp. 718-719).",
+      "source": "https://archive.org/download/loixetconstituti06fran/loixetconstituti06fran_djvu.txt"
+    }
+  ],
+  "leastSure": [
+    "brazil-carta-regia-de-21-de-novembro-de-1798-1798: only an archive catalog summary of the covering letter.",
+    "brazil-alvara-de-ampliacao-das-escolas-menores-1773: one thesis, reading Fernandes and Cardoso; the alvará itself not read.",
+    "brazil-bando-das-escolas-publicas-de-sao-paulo-1774: a governor promulgating royal laws already in the live file; kept as the captaincy-level instrument.",
+    "guyana-essequibo-liberties-for-jewish-settlers-1657 and suriname-grant-of-privileges-for-jewish-schools-1665: religious-liberty grants kept only for their school clause."
+  ]
+}
