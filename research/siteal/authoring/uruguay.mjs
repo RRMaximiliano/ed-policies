@@ -609,7 +609,7 @@ const G = [
     active: false,
     types: ["governance", "access"],
     pops: ["primary", "teachers"],
-    summary: "Set a common framework for primary instruction, school oversight and teacher appointments under the Institute of Public Instruction.",
+    summary: "Regulated primary education under the Institute of Public Instruction.",
     yearUrl: "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",
     yearExpect: ["13 de marzo de 1848", "Reglamento Provisorio"],
     statusUrl: "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",

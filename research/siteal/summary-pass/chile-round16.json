@@ -1,0 +1,33 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "chile-decreto-22-454-1963",
+      "verdict": "OK",
+      "current": "Established a national regulatory framework for consolidated schools that brought different levels of schooling together in one institution.",
+      "evidenceUrl": "https://www.scielo.cl/pdf/historia/v57n2/0717-7194-historia-57-02-0155.pdf",
+      "evidenceQuote": "Solo en 1963, a través del Decreto N.º 22454, se aprobó un reglamento que las reguló de forma jurídica. Pero dicho reglamento apenas alcanzó a durar una década, pues a partir de 1973 estas fueron desapareciendo ... Para 1974, año en que las escuelas consolidadas fueron intervenidas por la Junta militar",
+      "note": "Held for a repeal. Ended status rests on two sources: the Historia article and the heritage service's rural education history date the suppression of the consolidated schools to 1974. No repealing instrument, so yearEnd stays out, as the author left it. The legal basis of a national school model (31 schools in 1974), not one school's rules. Layer checked against CLAUDE.md: unchanged (framework)."
+    },
+    {
+      "id": "chile-decreto-ley-353-1974",
+      "verdict": "OVERSTATES",
+      "current": "Reassigned teacher training to universities, dissolved the normal schools and set conditions for recognizing teaching qualifications.",
+      "proposedSummary": "Places teacher training and teaching degrees in state and recognized private universities, creates a council to coordinate it, and disposes of the normal schools’ property, archives and students.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1976-10-19.0.0%23&nombrearchivo=DL-353&radioExportar=Normas",
+      "evidenceQuote": "Tipo Versión: Última Versión De : 19-OCT-1976 ... Artículo 1°- La formación de profesores y el otorgamiento de los títulos profesionales correspondientes ... se realizará por las Universidades del Estado y por las Universidades particulares reconocidas por éste",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://transparencia.mineduc.cl/normativa_a7c.html",
+          "correct": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1976-10-19.0.0%23&nombrearchivo=DL-353&radioExportar=Normas",
+          "evidenceUrl": "https://transparencia.mineduc.cl/normativa_a7c.html",
+          "note": "The register's 'SI' column is 'Publicado en el Diario Oficial', not 'vigente' (it also marks the 2015 subsidy values decree SI); it is a copied legal list, not status evidence, and the author's note misread it. Active stands on Ley Chile's current consolidated text (latest version 19 October 1976; the Ley Chile XML marks it 'no derogado'), recorded with check-urls."
+        }
+      ],
+      "note": "Held for its status. The decree does not itself dissolve the normal schools (Decree-Law 179 of 1973 had intervened them); it transfers their property, archives, students and staff. The only qualification rule is transitional (titles for third-year normal students). Present tense for an active row. Layer checked against CLAUDE.md: unchanged (framework)."
+    }
+  ]
+}
