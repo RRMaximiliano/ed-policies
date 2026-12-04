@@ -215,6 +215,24 @@
       "Por medio del cual se establecen lineamientos para la creación e implementación de la política pública de Educación para la Salud y la Vida (EPSV)": true
     }
   },
+  "https://archive.org/download/colecciondelasle01colo/colecciondelasle01colo.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Se revocan por el presente decreto cualesquiera": true,
+      "colejios ó escuelas de enseñanza pública": true
+    }
+  },
+  "https://archive.org/download/colecciondelasle01colo/colecciondelasle01colo_djvu.txt": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Se revocan por el presente decreto cualesquiera": false,
+      "colejios ó escuelas de enseñanza pública": false
+    }
+  },
   "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -377,6 +395,16 @@
     },
     "error": "curl: (35) Recv failure: Connection reset by peer"
   },
+  "https://dialnet.unirioja.es/descarga/articulo/4462708.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 2, del seis de marzo de 1867": false,
+      "Instituto Nacional de artes y oficios": false
+    },
+    "error": "curl: (35) Recv failure: Connection reset by peer"
+  },
   "https://digitallibrary.un.org/record/117140/files/E_1982_3_Add.36-EN.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -474,6 +502,12 @@
       "2022": true,
       "Estrategia nacional para el fomento de la formación dual en las empresas de Colombia": true
     }
+  },
+  "https://fecode.edu.co/images/Revista_Educacion-1-100/Revista_Educacion_y_Cultura_No.12.pdf#page=37": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
   },
   "https://forseti.defensoria.gov.co/gestor/compilacion/docs/resolucion_mineducacion_21598_2021.htm": {
     "status": 200,
@@ -677,6 +711,14 @@
       "iniciativa que formará a 896.000 estudiantes y 11.200 docentes en pensamiento computacional": true
     }
   },
+  "https://normativa.colpensiones.gov.co/compilacion/docs/41001-23-33-000-2015-00256-01%280473-18%29_20240529.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 89 de 1888": true
+    }
+  },
   "https://normograma.icfes.gov.co/Compilacion/docs/decreto_1860_1994.htm": {
     "status": 200,
     "contentType": "text/html",
@@ -838,7 +880,9 @@
     "fetchedAt": "2026-12-04",
     "checks": {
       "escuelas normales del método lancasteriano o de enseñanza mutua": true,
-      "ley del 6 de agosto de 1821": true
+      "ley del 6 de agosto de 1821": true,
+      "El Decreto del 3 de octubre de 1826": true,
+      "los colegios de provincia": true
     }
   },
   "https://oei.int/wp-content/uploads/2026/05/estudio-regional-pnl-cerlalc-oei-final1.pdf": {
@@ -909,6 +953,26 @@
       "Decreto Orgánico de la Instrucción pública primaria, Bogotá, 1.º de noviembre de 1870": true,
       "estuvo en vigencia hasta 1886": true,
       "Decreto número 595 por el cual se organiza la instrucción primaria": true
+    }
+  },
+  "https://repository.udistrital.edu.co/items/60a645db-e2f0-4c3b-83cc-8bb843d59c75": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "24 de agosto de 1861": false,
+      "un colegio militar y una escuela politécnica": false
+    }
+  },
+  "https://repository.urosario.edu.co/bitstreams/24ee80de-7787-44a8-8f4c-df15a7e4f751/download": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "DECRETO DE 24 DE AGOSTO DE 1861": false,
+      "Escuela Politécnica": false
     }
   },
   "https://revista.unal.edu.co/detalle/la-educacion-durante-la-republica-liberal-1930-1946": {
@@ -1088,6 +1152,18 @@
       "A partir de la vigencia de la presente Ley": true
     }
   },
+  "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20026%20de%201876.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 26 de 1876": false,
+      "organizará por separado": false,
+      "27 de mayo de 1876": true,
+      "reorganita la Universidad nacional": true,
+      "26 de 1876 (22 de mayo)": true
+    }
+  },
   "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20033%20de%201876.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1103,11 +1179,29 @@
       "De Instruccion pública": false
     }
   },
+  "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201880/Ley%20106%20de%201880.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 106 de 1880": false,
+      "Quedan derogadas la lei 26 de 1876": false,
+      "26 de 1876": false,
+      "instruccion pública nacional": false,
+      "28 de agosto de 1880": false,
+      "Quedan derogadas": false,
+      "Art. 22. Quedan derogada- la leí 2C> de": true,
+      "organita¿la Uuiversidsd nacio-": true
+    }
+  },
   "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201888/Ley%20089%20de%201888.pdf": {
     "status": 200,
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-04",
-    "checks": {}
+    "checks": {
+      "Ley 89 de 1888": false,
+      "Sobre Instrucción pública nacional": false
+    }
   },
   "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201935/Ley%2068%20de%201935.pdf": {
     "status": 200,
@@ -1136,6 +1230,42 @@
       "Universidad Popular del Cesar": true
     }
   },
+  "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO%20PP/ANALES%20DEL%20CONSEJO%20DE%20ESTADO/Tomo%2027%20N%C3%BAmero%20219-226%20de%201934.pdf#page=119": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1888": true,
+      "artículo 51": true
+    }
+  },
+  "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO%20PP/ANALES%20DEL%20CONSEJO%20DE%20ESTADO/Tomo%2027%20N%C3%BAmero%20219-226%20de%201934.pdf#page=125": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "26 de octubre de 1903": true,
+      "reglamenta íntegramente la materia": true
+    }
+  },
+  "https://sired.udenar.edu.co/4325/1/91991.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 89 DE 1888": true,
+      "Sobre instrucción Pública Nacional": true
+    }
+  },
+  "https://sired.udenar.edu.co/5312/1/83291.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "nunca pudieron existir más allá de la teoría": true,
+      "Ley 2ª de Marzo 6 de 1867": true
+    }
+  },
   "https://sisjur.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=193471": {
     "status": 200,
     "contentType": "text/html;charset=Windows-1252",
@@ -1150,6 +1280,16 @@
     "contentType": "text/html;charset=Windows-1252",
     "fetchedAt": "2026-12-04",
     "checks": {}
+  },
+  "https://suin-juriscol.gov.co/archivo/depuracion.pdf#page=961": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "SOBRE INSTRUCCIÓN PÚBLICA NACIONAL": false,
+      "LUEGO FUE EXPEDIDA LA LEY 39 DE 1903": false
+    }
   },
   "https://web.archive.org/web/20260123140207/https://www.iadb.org/es/proyecto/CO-L1288": {
     "status": 200,
@@ -1210,6 +1350,15 @@
       "la política en materia de alimentación escolar": true
     }
   },
+  "https://www.banrep.gov.co/sites/default/files/memorias_hacienda/1864-MEMORIAS_DE_HACIENDA.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "decreto de 24 de agosto de 1861": false,
+      "Escuela politécnica": false
+    }
+  },
   "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=147717": {
     "status": 200,
     "contentType": "text/html;charset=Windows-1252",
@@ -1224,7 +1373,20 @@
     "fetchedAt": "2026-12-04",
     "checks": {
       "Ley 66 de 1867": true,
-      "Universidad Nacional": true
+      "Universidad Nacional": true,
+      "Decreto de 24 de agosto de 1861": true,
+      "creando un colegio militar y una escuela politécnica": true,
+      "queda igualmente derogada la ley de 6 de marzo": true,
+      "instituto nacional de artes y oficios": true
+    }
+  },
+  "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_10276827_002/ldpd_10276827_002.pdf#page=12": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley sobre establecimiento de colejios ó casas de educación en las provincias": true,
+      "6 de agosto de 1821": true
     }
   },
   "https://www.corteconstitucional.gov.co/Relatoria/2024/T-271-24.htm": {
@@ -1476,6 +1638,19 @@
       "DECRETO 82 DE 1980": true,
       "22 de enero de 1980": true,
       "Derogado por el Artículo 37 del Decreto 1210 de 1993": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=84577": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Queda derogado el decreto de 24 de agosto de 1861": true,
+      "creando el instituto nacional de artes i oficios": false,
+      "Ley 66 de 1867": true,
+      "queda igualmente derogada": true,
+      "instituto nacional": true,
+      "artes i oficios": false
     }
   },
   "https://www.icbf.gov.co/hogares-comunitarios-de-bienestar-multiples": {
@@ -1851,6 +2026,15 @@
       "agosto de 2013": true
     }
   },
+  "https://www.mineducacion.gov.co/1780/articles-137611_recurso_12.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "PROGRAMA NACIONAL DE ALFABETIZACIÓN Y POS‐ALFABETIZACIÓN 1987‐1990": true,
+      "EDUCACIÓN DE ADULTOS QUE COMPRENDE ACCIONES DE ALFABETIZACIÓN": true
+    }
+  },
   "https://www.mineducacion.gov.co/1780/articles-190313_archivo_pdf.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2110,6 +2294,26 @@
     "checks": {
       "LEY 111 DE 1960": false,
       "NO VIGENTE PORQUE AGOTÓ SU OBJETO": false
+    }
+  },
+  "https://www.suin-juriscol.gov.co/archivo/depuracion.pdf#page=961": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "SOBRE INSTRUCCIÓN PÚBLICA NACIONAL": false,
+      "LUEGO FUE EXPEDIDA LA LEY 39 DE 1903": false
+    }
+  },
+  "https://www.suin-juriscol.gov.co/viewDocument.asp?ruta=Leyes/1630933": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 89 DE 1888": false,
+      "Sobre instrucción pública nacional": false
     }
   },
   "https://www.ugpp.gov.co/wp-content/uploads/2025/05/Sentencia_SU014_de_2020.pdf": {

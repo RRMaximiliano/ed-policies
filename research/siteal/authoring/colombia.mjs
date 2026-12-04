@@ -36,6 +36,12 @@ function label(url) {
   if (h === "revistas.upb.edu.co") return "Universidad Pontificia Bolivariana, law review";
   if (h === "centrovirtual.idep.edu.co") return "Instituto para la Investigación Educativa y el Desarrollo Pedagógico";
   if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación";
+  if (h === "www.columbia.edu") return "Columbia University Libraries, digitized Colombian legislation";
+  if (h === "archive.org") return "John Carter Brown Library, digitized Colombian legislation";
+  if (h === "sidn.ramajudicial.gov.co") return "Rama Judicial, historical legal archive";
+  if (h.endsWith("suin-juriscol.gov.co")) return "SUIN-Juriscol";
+  if (h === "sired.udenar.edu.co") return "Universidad de Nariño, institutional repository";
+  if (h === "fecode.edu.co") return "Educación y Cultura (FECODE)";
   if (h === "portal.amelica.org") return "AmeliCA, historical research";
   if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
   if (h === "rieoei.org") return "Revista Iberoamericana de Educación";
@@ -1349,6 +1355,105 @@ const G = [
     statusUrl: "https://www.mineducacion.gov.co/normatividad/1753/w3-article-104535.html",
     statusExpect: ["se encuentra derogada", "Ley 715 de 2001", "Ley 60 de 1993"],
     note: "The ministry identifies tacit repeal by several instruments, including Laws 60 of 1993 and 715 of 2001 and Decree 2230 of 2003. It does not assign one end year to the full law.",
+  },
+  // Round 15 deferred landmarks.
+  {
+    name: "Gran Colombia Provincial Colleges Law",
+    nameLocal: "Ley sobre establecimiento de colegios o casas de educación en las provincias",
+    instrument: {"type": "law", "reference": "Ley de 6 de agosto de 1821"},
+    yearStart: 1821,
+    yearEnd: 1826,
+    active: false,
+    types: ["governance", "access", "financing"],
+    pops: ["secondary"],
+    summary: "Required a college or house of education in each province of Gran Colombia, with funding provisions and a uniform course of study.",
+    yearUrl: "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_10276827_002/ldpd_10276827_002.pdf#page=12",
+    yearExpect: ["Ley sobre establecimiento de colejios ó casas de educación en las provincias", "6 de agosto de 1821"],
+    statusUrl: "https://archive.org/download/colecciondelasle01colo/colecciondelasle01colo.pdf",
+    statusExpect: ["Se revocan por el presente decreto cualesquiera", "colejios ó escuelas de enseñanza pública"],
+    urls: ["https://observatorioagn.archivogeneral.gov.co/wp-content/uploads/2026/09/la_guerra_de_los_manuales.pdf"],
+    note: "Congress passed the law on 28 July and the executive promulgated it on 6 August 1821. Article 75 of the 18 March 1826 Organic Law revoked the laws and regulations that had governed public colleges. Its October implementing decree reorganized the provincial colleges. Entered once under Colombia for all of Gran Colombia.",
+  },
+  {
+    name: "Creation of the Military College and Polytechnic School",
+    nameLocal: "Decreto de 24 de agosto de 1861",
+    instrument: {"type": "decree", "reference": "Decreto de 24 de agosto de 1861, creando un Colegio Militar y una Escuela Politécnica"},
+    yearStart: 1861,
+    yearEnd: 1867,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Established a national military college and polytechnic school to train commissioned officers and civil engineers.",
+    yearUrl: "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+    yearExpect: ["Decreto de 24 de agosto de 1861", "creando un colegio militar y una escuela politécnica"],
+    statusUrl: "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+    statusExpect: ["Decreto de 24 de agosto de 1861", "creando un colegio militar y una escuela politécnica"],
+    note: "The 1864 finance ministry report identifies both establishments and their creating decree. Article 5 of Ley 66 of 1867 expressly repealed it and transferred funding to the new National University schools.",
+  },
+  {
+    name: "Creation of the National Institute of Arts and Trades",
+    nameLocal: "Ley 2 de 1867",
+    instrument: {"type": "law", "reference": "Ley 2 de 6 de marzo de 1867"},
+    yearStart: 1867,
+    yearEnd: 1867,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Created a national institute for practical arts and trades that was absorbed into the National University before opening as a separate institution.",
+    yearUrl: "https://sired.udenar.edu.co/5312/1/83291.pdf",
+    yearExpect: ["Ley 2ª de Marzo 6 de 1867"],
+    statusUrl: "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+    statusExpect: ["queda igualmente derogada la ley de 6 de marzo", "instituto nacional de artes y oficios"],
+    note: "Article 5 of Ley 66 expressly repealed the March founding law and articles 2 and 4 provided for a university school of arts and trades. The archival study reports that the standalone institute did not open before the transfer.",
+  },
+  {
+    name: "Reorganization of the National University",
+    nameLocal: "Ley 26 de 1876",
+    instrument: {"type": "law", "reference": "Ley 26 de 22 de mayo de 1876, Diario Oficial 3750"},
+    yearStart: 1876,
+    yearEnd: 1880,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gave the National University a governing council and separated its School of Arts and Trades.",
+    yearUrl: "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20026%20de%201876.pdf",
+    yearExpect: ["26 de 1876 (22 de mayo)", "reorganita la Universidad nacional"],
+    statusUrl: "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201880/Ley%20106%20de%201880.pdf",
+    statusExpect: ["Art. 22. Quedan derogada- la leí 2C> de", "organita¿la Uuiversidsd nacio-"],
+    note: "Article 1 established a council and removed the School of Arts and Trades from the university's remit. Article 22 of Ley 106 of 1880 expressly repealed Ley 26. The checked strings match the archive's OCR, including its transcription errors.",
+  },
+  {
+    name: "National Public Instruction Law of 1888",
+    nameLocal: "Ley 89 de 1888",
+    instrument: {"type": "law", "reference": "Ley 89 de 7 de noviembre de 1888, Diario Oficial 7591"},
+    yearStart: 1888,
+    yearEnd: 1903,
+    active: false,
+    types: ["governance", "access", "financing"],
+    pops: ["primary", "secondary"],
+    summary: "Placed publicly funded primary and secondary instruction under national supervision and made publicly funded primary schooling free and voluntary.",
+    yearUrl: "https://sired.udenar.edu.co/4325/1/91991.pdf",
+    yearExpect: ["LEY 89 DE 1888", "Sobre instrucción Pública Nacional"],
+    statusUrl: "https://sidn.ramajudicial.gov.co/SIDN/PUBLICACIONES%20PERIODICAS/TEXTO%20COMPLETO%20Y%20TABLAS%20DE%20CONTENIDO%20PP/ANALES%20DEL%20CONSEJO%20DE%20ESTADO/Tomo%2027%20N%C3%BAmero%20219-226%20de%201934.pdf#page=125",
+    statusExpect: ["26 de octubre de 1903", "reglamenta íntegramente la materia"],
+    urls: ["https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201888/Ley%20089%20de%201888.pdf"],
+    note: "The Justice Ministry's legislative inventory identifies Ley 39 of 1903 as the organic successor. This dates the replacement of the national framework. The school-spending priority in Article 51 was carried into the 1904 implementing decree and cited in later cases.",
+  },
+  {
+    name: "National Literacy and Post-Literacy Plan 1987-1990",
+    nameLocal: "Programa Nacional de Alfabetización y Pos-Alfabetización 1987-1990",
+    instrument: {"type": "plan", "reference": "Ministerio de Educación Nacional, Programa Nacional de Alfabetización y Pos-Alfabetización 1987-1990"},
+    yearStart: 1987,
+    active: false,
+    types: ["adult-ed", "access"],
+    pops: ["low-income", "rural"],
+    summary: "Set out literacy, post-literacy and continuing education for young people and adults with limited schooling, especially in underserved rural and urban areas.",
+    yearUrl: "https://www.mineducacion.gov.co/1780/articles-137611_recurso_12.pdf",
+    yearExpect: ["PROGRAMA NACIONAL DE ALFABETIZACIÓN Y POS‐ALFABETIZACIÓN 1987‐1990", "EDUCACIÓN DE ADULTOS QUE COMPRENDE ACCIONES DE ALFABETIZACIÓN"],
+    statusUrl: "https://www.mineducacion.gov.co/1780/articles-137611_recurso_12.pdf",
+    statusExpect: ["PROGRAMA NACIONAL DE ALFABETIZACIÓN Y POS‐ALFABETIZACIÓN 1987‐1990"],
+    urls: ["https://fecode.edu.co/images/Revista_Educacion-1-100/Revista_Educacion_y_Cultura_No.12.pdf#page=37"],
+    note: "The education ministry's inventory lists its 1987 publication and describes a dated action plan with objectives, strategies and projects. The contemporary Educación y Cultura account distinguishes the 1987-1990 plan from the 1985-1986 CAMINA phase. The titled term establishes ended status. No distinct successor to this plan was identified for yearEnd.",
   },
 ];
 

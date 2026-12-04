@@ -40,6 +40,7 @@ function label(url) {
   if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación de Colombia";
   if (h === "portal.amelica.org") return "AmeliCA, historical research";
   if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
+  if (h === "www.redalyc.org" && url.includes("/281/28164959010/")) return "Contribuciones desde Coatepec";
   if (h === "www.redalyc.org") return "Revista Historia de la Educación Latinoamericana (Redalyc)";
   if (h === "www.zaibertlegal.com") return "Zaibert Legal (gazette digest)";
   if (h === "revistasonline.inap.es") return "Revista de Estudios de la Administración Local y Autonómica";
@@ -80,6 +81,10 @@ function label(url) {
   if (h === "www.oas.org") return "Gaceta Oficial (copy at the OAS)";
   if (h === "www.cidep.online" || h === "cidep.online") return "Recopilación de Leyes y Decretos de Venezuela (CIDEP)";
   if (h === "bibliofep.fundacionempresaspolar.org") return "Diccionario de Historia de Venezuela, Fundación Empresas Polar";
+  if (h === "acienpol.abcdonline.info") return "Academia de Ciencias Políticas y Sociales, historical laws and decrees";
+  if (h === "revista.svhm.org.ve") return "Revista de la Sociedad Venezolana de Historia de la Medicina";
+  if (h === "revistas.uncu.edu.ar") return "Revista de Historia Americana y Argentina";
+  if (h === "revistasonline.inap.es") return "Revista de Estudios de la Administración Local y Autonómica";
   if (h.endsWith('gacetaoficial.gob.ve')) return 'Gaceta Oficial (Imprenta Nacional)';
   if (h.endsWith('traviesoevans.com')) return 'Gaceta Oficial (copy at Travieso Evans)';
   if (h.endsWith('mppe.gob.ve')) return 'Ministerio del Poder Popular para la Educación';
@@ -1200,6 +1205,108 @@ const G = [
     yearExpect: ["Decreto Nro. 146 de fecha 26/04/1989", "se creó el Programa Beca Alimentaria"],
     urls: ["https://revistadederechopublico.com/wp-content/uploads/2023/01/67-68-Leyes_decretos_normativos_y_resoluciones_segundo_semestre_1996_Caterina_Balasso_Tejera.pdf"],
     note: "Held in the round 14 second read for status. Decree 1.366 of June 1996 only renamed the program (\"el programa de beca alimentaria se denominará de ahora en adelante programa subsidio familiar\"), and the 1998 study in Anales Venezolanos de Nutrición describes the Subsidio Familiar running under the 1989 decree. No source names when the renamed program ended.",
+  },
+  // Round 15 deferred landmarks.
+  {
+    name: "Organic Decree on National Colleges",
+    nameLocal: "Decreto Orgánico de los Colegios Nacionales",
+    instrument: {"type": "decree", "reference": "Decreto de 13 de junio de 1839"},
+    yearStart: 1839,
+    yearEnd: 1842,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary"],
+    summary: "Established common rules for Venezuela's national colleges.",
+    yearUrl: "https://revista.svhm.org.ve/ediciones/2008/1-2/art-6",
+    yearExpect: ["En 1839 Páez había aprobado el Decreto Orgánico de los Colegios Nacionales"],
+    statusUrl: "https://www.cidep.online/normativa1821-1922/tomo-02/",
+    statusExpect: ["Ley organizando los colegios nacionales (12-05-1842)"],
+    urls: ["https://bibliofep.fundacionempresaspolar.org/dhv/entradas/p/paez-jose-antonio-gobiernos-de/", "https://www.cidep.online/files/rldv/02/02-41.%20Colegio%20nacionales..pdf"],
+    note: "Fundación Empresas Polar dates the national decree to 13 June, the same day as Calabozo's founding. Article 1 of the May 1842 law continued the named colleges under a new national framework, later compiled in the 1843 code.",
+  },
+  {
+    name: "National Colleges and Universities Decree of 1844",
+    nameLocal: "Decreto de 28 de noviembre de 1844",
+    instrument: {"type": "decree", "reference": "Decreto de 28 de noviembre de 1844, reglamento de los colegios nacionales y las universidades"},
+    yearStart: 1844,
+    yearEnd: 1883,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary", "tertiary"],
+    summary: "Set common rules for instruction and examinations at the national colleges and universities under the Public Instruction Code.",
+    yearUrl: "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+    yearExpect: ["Decreto reglamentario universitario del 28 de noviembre de 1844"],
+    statusUrl: "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+    statusExpect: ["Decreto reglamentario universitario del 28 de noviembre de 1844", "septiembre de 1883"],
+    urls: ["https://acienpol.abcdonline.info/bases/biblo/texto/LEYESYDECRETOS/2/1841_1850_173-207.pdf"],
+    note: "The statutory collection identifies this as a national regulation implementing Law XIV of the 1843 code for both colleges and universities. The 1883 decree on higher and scientific instruction repealed it.",
+  },
+  {
+    name: "Organic Decree on National Boys' Colleges",
+    nameLocal: "Decreto orgánico de los colegios nacionales de varones",
+    instrument: {"type": "decree", "reference": "Decreto Ejecutivo 2361 de 17 de septiembre de 1881"},
+    yearStart: 1881,
+    yearEnd: 1883,
+    active: false,
+    types: ["governance", "assessment"],
+    pops: ["secondary", "tertiary"],
+    summary: "Divided national boys' colleges into federal and sectional colleges, with different powers to award degrees and secondary qualifications.",
+    yearUrl: "https://www.redalyc.org/journal/281/28164959010/28164959010.pdf",
+    yearExpect: ["el 17 de septiembre de 1881", "colegios nacionales de varones"],
+    statusUrl: "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/2008/vol91/no364/2.pdf",
+    statusExpect: ["Decreto Ejecutivo del 17 de septiembre de 1881", "orgánico de los colegios nacionales de varones", "septiembre de 1883"],
+    note: "The measure reorganized the national network. The National Academy of History study records its express repeal by the 24 September 1883 higher instruction decree.",
+  },
+  {
+    name: "National Primary Instruction Regulations of 1894",
+    nameLocal: "Estatutos reglamentarios para la organización general de la instrucción primaria, gratuita y obligatoria",
+    instrument: {"type": "decree", "reference": "Estatutos reglamentarios de 22 de noviembre de 1894"},
+    yearStart: 1894,
+    yearEnd: 1897,
+    active: false,
+    types: ["governance", "early-childhood", "inclusive-ed"],
+    pops: ["early-childhood", "primary"],
+    summary: "Organized free compulsory primary instruction into grades and provided for kindergartens and special schools.",
+    yearUrl: "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/5862/6772",
+    yearExpect: ["22 de noviembre de 1894", "Estatutos reglamentarios para la organización general de la instrucción primaria, gratuita y obligatoria"],
+    statusUrl: "https://www.cidep.online/files/rldv/20/20-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf",
+    statusExpect: ["Art. 328. Se derogan los Decretos de", "Resoluciones que existan sobre Instrucción Pública"],
+    urls: ["https://ve.scielo.org/pdf/edu/v13n45/art02.pdf"],
+    note: "This nationwide decree changed the organization of primary education. Article 328 of the 1897 code repealed earlier decrees and resolutions on public instruction, naming the 1870 and 1883 decrees and covering the 1894 regulations by its general clause.",
+  },
+  {
+    name: "Public Instruction Code of 1904",
+    nameLocal: "Código de Instrucción Pública",
+    instrument: {"type": "decree", "reference": "Código de Instrucción Pública de 18 de abril de 1904"},
+    yearStart: 1904,
+    yearEnd: 1905,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["all"],
+    summary: "Kept public instruction free, put private instruction under ministry inspection and set national rules for schools, colleges and universities.",
+    yearUrl: "https://www.cidep.online/normativa1821-1922/tomo-27a/",
+    yearExpect: ["Código de instrucción pública (18-04-1904)"],
+    statusUrl: "https://cidep.online/files/recopilacion/tomo-28-1905.pdf",
+    statusExpect: ["Código de Instrucción Pública, de 18 de agosto de 1905", "de 3 de junio de 1897 y de 20 de enero", "Resoluciones que contraríen el actual"],
+    urls: ["https://www.cidep.online/files/rldv/27a/27a-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf", "https://revistasonline.inap.es/index.php/REALA/article/download/8442/8491"],
+    note: "The original collection identifies the executive code as sanctioned on 18 April 1904. The replacement code of 18 August 1905 names the 1904 code by a different date (20 January) in Article 285. Brewer-Carías independently identifies the 1904 and 1905 codes in the same sequence.",
+  },
+  {
+    name: "Public Teacher Training Law of 1915",
+    nameLocal: "Ley de la Instrucción Normalista Pública",
+    instrument: {"type": "law", "reference": "Ley de la Instrucción Normalista Pública de 30 de junio de 1915"},
+    yearStart: 1915,
+    yearEnd: 1924,
+    active: false,
+    types: ["governance", "teacher-reform"],
+    pops: ["teachers"],
+    summary: "Organized public teacher training into primary and higher normal schools and required an attached model school for teaching practice.",
+    yearUrl: "https://www.cidep.online/normativa1821-1922/tomo-38/",
+    yearExpect: ["Ley de la instrucción normalista pública (30-06-1915)"],
+    statusUrl: "https://revistas.uncu.edu.ar/ojs3/index.php/revihistoriargenyame/article/download/3474/2480",
+    statusExpect: ["de la Instrucción Normalista Pública, vigente hasta 1924"],
+    urls: ["https://www.cidep.online/files/rldv/38/38-28.%20Instrucci%C3%B3n%20normalista%20p%C3%BAblica..pdf", "https://revistas.upel.edu.ve/index.php/tiempo_y_espacio/article/download/5862/6772"],
+    note: "Articles 1 and 2 distinguish primary and higher teacher training and provide for practice schools. Uzcátegui traces the law's replacement in 1924. The UPEL history identifies the successor as the Ley de Instrucción Primaria, Secundaria y Normalista of 4 June 1924.",
   },
 ];
 
