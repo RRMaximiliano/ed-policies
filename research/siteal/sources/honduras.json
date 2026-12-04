@@ -306,6 +306,19 @@
       "mil novecientos noventa y ocho": false
     }
   },
+  "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1895": true,
+      "Reglamento de Instrucción Primaria de 1875": true,
+      "estuvo vigente durante la administración de la Reforma Liberal hasta 1882": true,
+      "Ley Reglamentaria de Instrucción Primaria y Normal": true,
+      "Reglamento General de Instrucción Primaria": true,
+      "Reglamento de las Escuelas Superiores de 1898": true
+    }
+  },
   "https://portalunico.iaip.gob.hn/432/63/": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -718,6 +731,16 @@
       "quedará derogado el Código de Educación Pública, emitido el 13 de marzo de 1947": true
     }
   },
+  "https://tzibalnaah.unah.edu.hn/bitstream/handle/123456789/18679/A%C3%B1oII.No.16.oct1953.pdf?isAllowed=y&sequence=1": {
+    "status": 504,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1895": false,
+      "Ley Reglamentaria de Instrucción Primaria": false,
+      "promulgada a mediados del año 95": false
+    }
+  },
   "https://tzibalnaah.unah.edu.hn/bitstream/handle/123456789/18708/A%C3%B1oII.No.20.feb1954.pdf?isAllowed=y&sequence=1": {
     "status": 200,
     "contentType": "application/pdf;charset=ISO-8859-1",
@@ -773,6 +796,15 @@
     "checks": {
       "Código de Instrucción Pública": true,
       "1881-12-31": true
+    }
+  },
+  "https://www.cervantesvirtual.com/descargaPdf/percepcion-sobre-las-dificultades-ortograficas-de-los-estudiantes-de-primer-ano-de-educacion-magisterial-de-la-escuela-normal-espana-de-la-ciudad-de-danli-departamento-de-el-paraiso/": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de septiembre de 1875": false,
+      "reglamento de instrucción primaria": false
     }
   },
   "https://www.coneanfo.hn/": {
@@ -852,6 +884,22 @@
       "EFA-FTI 2003-2015": false
     },
     "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20002 ms: Timeout was reached"
+  },
+  "https://www.se.gob.hn/media/files/coleccion_civica/documentos/DICCIONARIO_DE_PROFESORAS_DE_HONDURAS.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley de Enseñanza de 1866": false,
+      "21 de febrero de 1866": false,
+      "La Ley de Enseñanza de 1866 fue abolida en 1875": false,
+      "Reglamento de Instrucción Primaria": false,
+      "15 de septiembre de 1875": false,
+      "El Reglamento de Instrucción Primario se abolió el 31 de diciembre de 1881": false,
+      "el reglamento tomó como base varias leyes anteriores": false,
+      "1875, 1881, 1893 y 1898": false
+    },
+    "error": "curl: (28) Failed to connect to www.se.gob.hn port 443 after 20006 ms: Timeout was reached"
   },
   "https://www.se.gob.hn/media/files/leyes/RE_10.pdf": {
     "status": 0,
