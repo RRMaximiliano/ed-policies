@@ -1478,9 +1478,7 @@ const G = [
     summary: "Piloted Kichwa-medium primary schooling in rural Ecuador, produced bilingual teaching materials and advised the national bilingual education directorate.",
     yearUrl: "https://repositoriointerculturalidad.ec/jspui/bitstream/123456789/9562/1/Educaci%C3%B3n%20intercultural%20biling%C3%BCe%2022%3Amayo%3A2018.pdf#page=72",
     yearExpect: ["12 de diciembre de 1984","Asesoramiento para la implementación de la Escuela Rural Bilingüe Intercultural"],
-    statusUrl: "https://repositoriointerculturalidad.ec/jspui/bitstream/123456789/9645/1/PIE%2047-48.pdf#page=7",
-    statusExpect: ["este número se edita en la culminación de la Tercera Fase","del Proyecto EBI (1995-1999)"],
-    note: "The 1984 agreement preceded the 1985 pilot and the start of first-grade instruction in 1986. The project’s journal records completion of its third phase in 1999 and the later country report identifies a distinct GTZ, UNICEF and DINEIB agreement signed in 2000. The sources do not date administrative closure under the original bilateral agreement.",
+    note: "Round 16 second read: held for status. Rodríguez Cruz (2018) dates the 12 December 1984 cooperation agreement, but no source gives the project closing year: PIE 47-48 marks only the end of the third main phase (1995-1999), and the 2000 GTZ, UNICEF and DINEIB agreement is not called its successor. A bilateral project needs its signing and closing years, as a loan does.",
     urls: ["https://oralidadmodernidad.org/storage/OM_Estado_Situacion_Educacion_Intercultural_Biling%C3%BCe_Ecuador.pdf#page=22"],
   },
 ];
