@@ -1,0 +1,147 @@
+{
+  "commit": "fb04ef45",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "chile-decreto-ley-50-1973",
+      "verdict": "UNDERSTATES",
+      "current": "Authorized the governing junta to appoint delegated rectors to represent it in each university.",
+      "proposedSummary": "Provided that the governing junta would appoint a delegated rector in every university in the country, with all the powers of a rector.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=5702.1990-03-10.0.0%23&nombrearchivo=DL-50_02-OCT-1973&radioExportar=Normas",
+      "evidenceQuote": "La Junta de Gobierno designará en su representación Rectores-Delegados en cada una de las Universidades del país",
+      "recordProblems": [
+        {
+          "field": "_note",
+          "current": "The BCN repeal note identifies Law 18.962.",
+          "correct": "Repealed by the sole article of Law 18.944 (Diario Oficial 10 March 1990)",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=5702.1990-03-10.0.0%23&nombrearchivo=DL-50_02-OCT-1973&radioExportar=Normas",
+          "note": "BCN note: \"El art. único de la LEY 18944, publicada el 10.03.1990, derogó el presente decreto ley.\" yearEnd 1990 unchanged."
+        }
+      ],
+      "note": "Framework layer kept: it set the governance of every university, public and private."
+    },
+    {
+      "id": "chile-decreto-ley-1446-1976",
+      "verdict": "OK",
+      "current": "Created the National Training and Employment Service and set rules for employer training, a training tax credit and vocational scholarships.",
+      "note": "Promulgated 1 May 1976; art. 40 creates SENCE. Law 19.518 (Diario Oficial 14 October 1997, in force the first day of the second month after publication) repeals it and makes the new SENCE its legal continuator, so the end 1997 has a named successor. No SENCE duplicate in the catalog. Framework layer correct (rules for the national training system)."
+    },
+    {
+      "id": "chile-decreto-ley-2327-1978",
+      "verdict": "UNDERSTATES",
+      "current": "Established a career structure for teachers and senior teaching staff employed by the education ministry, with rules for appointment, classification and promotion.",
+      "proposedSummary": "Establishes a career for teachers employed by the education ministry, with rules on grades, appointment and promotion; since 1987 no new staff may be appointed to its two teaching categories.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=29982.2018-05-29.0.0%23&nombrearchivo=Ley-18591_03-ENE-1987&radioExportar=Normas",
+      "evidenceQuote": "Suprímese el artículo 28 del decreto ley N° 2.327, de 1978, y toda otra disposición legal que permita el nombramiento",
+      "recordProblems": [
+        {
+          "field": "isActive",
+          "current": "false (no yearEnd)",
+          "correct": "true",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=6883.1993-03-09.0.0%23&nombrearchivo=Decreto-Ley+2327_22-SEP-1978&radioExportar=Normas",
+          "note": "Ley Chile carries the decree as not repealed (latest version of 9 March 1993; only article 28 is marked \"DEROGADO.- LEY 18591\"). The ended status had no repeal, replacement or closure source. statusUrl moved to the current Ley Chile version; the Law 18.591 text stays as a source."
+        }
+      ],
+      "note": "Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "chile-decreto-ley-3166-1980",
+      "verdict": "OK",
+      "current": "Allows the education ministry to delegate management of designated state technical and vocational schools to public institutions or nonprofit entities.",
+      "note": "Promulgated 29 January 1980; the education ministry hosts the current Ley Chile version (last version 19 November 1997, no end of validity) in a 2026 upload. Framework layer kept: it sets how a class of state schools may be run."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-2-de-1980-1980",
+      "verdict": "WRONG",
+      "current": "Required the rectors of the University of Chile and the State Technical University to submit plans for reorganizing their universities.",
+      "proposedSummary": "Required the rectors of all existing universities to propose within 90 days a restructuring plan, including a division where needed, with the statutes of any new institutions.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=3500.1981-01-07.0.0%23&nombrearchivo=DFL-2_07-ENE-1981&radioExportar=Normas",
+      "evidenceQuote": "los Rectores de las actuales universidades propondrán al Presidente de la República un programa de reestructuración",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1981,
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=3500.1981-01-07.0.0%23&nombrearchivo=DFL-2_07-ENE-1981&radioExportar=Normas",
+          "note": "Its own text sets a 90-day term from publication (7 January 1981); the congressional report shows the plans were delivered. Ley Chile shows no repeal."
+        },
+        {
+          "field": "name",
+          "current": "Restructuring of State Universities",
+          "correct": "University Restructuring Decree",
+          "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=3500.1981-01-07.0.0%23&nombrearchivo=DFL-2_07-ENE-1981&radioExportar=Normas",
+          "note": "The article covers every existing university, not only the state ones."
+        }
+      ],
+      "note": "The summary limited the mandate to the University of Chile and the State Technical University, following the congressional report; the decree addresses the rectors of all existing universities. Framework layer kept (rules for the whole university level)."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-13-de-1981-1981",
+      "verdict": "OK",
+      "current": "Created an autonomous public professional institute for teacher education based on the University of Valparaíso’s education faculty.",
+      "note": "Promulgated 10 March 1981; art. 2 makes the academy successor of the University of Valparaíso Faculty of Education and Letters. Law 18.434 (1985) art. 3 abolished it. Parallels DFL 7 of 1981 and Law 18.433 for Santiago, both already in the catalog. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-15-de-1981-1981",
+      "verdict": "OK",
+      "current": "Created a public professional institute from the Chillán campus of the University of Chile.",
+      "note": "Promulgated 10 March 1981; Law 18.744 art. 3 (Diario Oficial 29 September 1988) repealed DFL 15. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "chile-decreto-con-fuerza-de-ley-149-de-1981-1981",
+      "verdict": "OK",
+      "current": "Set the University of Santiago’s mandate, powers and governance under a new organic statute.",
+      "note": "Promulgated 11 December 1981, published 7 May 1982. The university notice (dated 8 November 2024) says DFL 29 entered into force on 30 October, \"derogando al DFL 149\". Kept as a refounding: the State Technical University entry (chile-universidad-tecnica-del-estado-1947) ends in 1981 and DFL 149 gave the renamed university a new general mandate. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "chile-programa-de-evaluacion-del-rendimiento-escolar-1978",
+      "verdict": "UNDERSTATES",
+      "current": "Tested attainment in the fourth and eighth grades of basic education under an agreement between the education ministry and the Catholic University of Chile.",
+      "proposedSummary": "Commissioned a Catholic University team to build a national standardized test, applied to fourth and eighth graders from 1982 until the ministry ended the agreement in 1984.",
+      "evidenceUrl": "https://historiadelaeducacion.cl/index.php/home/article/download/133/128/320",
+      "evidenceQuote": "el PER fue encargado el año 1978 por el Ministro de Educación, Gonzalo Vial",
+      "recordProblems": [
+        {
+          "field": "yearStart",
+          "current": 1982,
+          "correct": 1978,
+          "evidenceUrl": "https://historiadelaeducacion.cl/index.php/home/article/download/133/128/320",
+          "note": "1978 is the ministry commission that created the program; 1980 was the pilot and 1982 the first national application."
+        },
+        {
+          "field": "yearEnd",
+          "current": 1985,
+          "correct": 1984,
+          "evidenceUrl": "https://historiadelaeducacion.cl/index.php/home/article/download/133/128/320",
+          "note": "Timeline: \"1984. Finaliza convenio con Universidad Católica\"; the test was applied \"por última vez\" in 1984. The 1985-1986 SECE was a separate attempt."
+        }
+      ],
+      "note": "Renamed from chile-programa-de-evaluacion-del-rendimiento-escolar-1982 (id follows yearStart). Program layer correct."
+    },
+    {
+      "id": "chile-ley-18-434-1985",
+      "verdict": "OK",
+      "current": "Establishes the Playa Ancha University of Educational Sciences as an autonomous public university and transfers the Valparaíso academy’s rights and obligations to it.",
+      "note": "Promulgated 23 August 1985; art. 3 abolishes the academy and makes the university its successor. UPLA lists Law 18.434 among its current organic rules. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "chile-programa-especial-de-becas-del-articulo-56-de-la-1987",
+      "verdict": "UNDERSTATES",
+      "current": "Provides scholarships for students from designated remote territories to continue secondary or higher education away from home.",
+      "proposedSummary": "Provides scholarships for low-income students from designated isolated territories to continue secondary or higher education when their locality does not offer it.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30067.1987-12-31.0.0%23&nombrearchivo=Ley-18681_31-DIC-1987&radioExportar=Normas",
+      "evidenceQuote": "programa especial de becas destinado a estudiantes de escasos recursos, residentes en los territorios determinados",
+      "note": "Adds the low-income condition and the local-availability rule of art. 56. Status: the 2026 social programs bank report on the Beca Integración Territorial. Program layer correct; no duplicate."
+    },
+    {
+      "id": "chile-ley-18-744-1988",
+      "verdict": "UNDERSTATES",
+      "current": "Creates the University of Bío-Bío through a merger and authorizes the incorporation of the Professional Institute of Valdivia into the Austral University of Chile.",
+      "proposedSummary": "Creates the University of Bío-Bío by merging the Chillán institute and the 1981 University of Bío-Bío, and authorizes the Valdivia institute to join the Austral University and a foundation to create a university.",
+      "evidenceUrl": "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30124.2024-04-26.0.0%23&nombrearchivo=Ley-18744_29-SEP-1988&radioExportar=Normas",
+      "evidenceQuote": "Deróganse los decretos con fuerza de ley N°s. 15 y 16, de 1981 ... que crearon el Instituto Profesional de Chillán y la Universidad de Bío-Bío",
+      "note": "Adds the merger partners and title III (authorization to the Fundación Adolfo Ibáñez). Status from the current Ley Chile version (amended by Law 21.661, 2024). Layer checked against CLAUDE.md: unchanged."
+    }
+  ]
+}
