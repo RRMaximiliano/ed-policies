@@ -20,6 +20,16 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 35,
+    items: [
+      {
+        en: 'The colonial-era page now has a link in the main menu at the top of every page, next to Browse.',
+        es: 'La página de la época colonial tiene ahora un enlace en el menú principal, arriba en cada página, junto a Explorar.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 34,
     items: [
       {

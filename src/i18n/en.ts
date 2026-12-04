@@ -65,6 +65,7 @@ export const en = {
   nav: {
     label: 'Main',
     browse: 'Browse',
+    colonial: 'Colonial era',
     about: 'About',
     contribute: 'Contribute',
     github: 'GitHub',
