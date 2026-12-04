@@ -31,7 +31,7 @@ const gaps = [
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Gives domestic legal effect to provisions of the regional agreement on the Council of Legal Education, including recognition of its certificate for admission to practice.",
+    summary: "Gives force of law in Antigua and Barbuda to the regional agreement's rules on the Council of Legal Education's legal status and the Legal Education Certificate required to practise law.",
     yearUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/cap-114.pdf",
     yearExpect: ["Council of Legal Education Act", "3011986"],
     statusUrl: "https://laws.gov.ag/wp-content/uploads/2018/08/cap-114.pdf",
