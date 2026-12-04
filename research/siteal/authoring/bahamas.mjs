@@ -822,11 +822,9 @@ const G = [
     types: ["assessment"],
     pops: ["primary"],
     summary: "Measures primary school achievement against national standards through assessments in grades three and six.",
-    yearUrl: "https://www.bahamasb2b.com/download/educational-reform-bahamas-keva-bethel.pdf",
-    yearExpect: ["the introduction, in 1985, of a nationwide standardized system of assessment", "GLAT (Grade Level Assessment Test)"],
     statusUrl: "https://76e8ca5c-b0d6-41c1-a80e-fa1785909945.filesusr.com/ugd/e822df_f464053edf804d579355c94c95eda12b.pdf",
     statusExpect: ["GRADE LEVEL ASSESSMENT TEST", "MONDAY MAY 11TH"],
-    note: "Bethel dates the launch of national assessment in grades three, six and eight to 1985. The examinations division independently dates GLAT’s introduction to 1985. The 1986 date in the 2001 conference report refers to grade six. The ministry’s 2026 timetable confirms current testing.",
+    note: "Round 16 second read: held for year. Bethel dates a nationwide assessment at grades 3, 6 and 8 to 1985, the 2001 conference report dates GLAT at grade 6 to 1986, and no instrument names the test. The 2026 timetable shows only that the test is current; it gives no year of introduction.",
   },
 ];
 

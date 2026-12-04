@@ -881,6 +881,7 @@ const G = [
     nameLocal: "Decreto núm. 5375",
     instrument: {"type": "decree", "reference": "Decreto núm. 5375 de 16 de noviembre de 1914"},
     yearStart: 1914,
+    yearEnd: 1916,
     active: false,
     types: ["governance"],
     pops: ["tertiary"],
@@ -889,7 +890,7 @@ const G = [
     yearExpect: ["16 de noviembre de 1914", "5375", "Instituto Profesional, en Universidad de Santo Domingo"],
     statusUrl: "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
     statusExpect: ["siendo clausurada el 1916", "Ley de Enseñanza Universitaria"],
-    note: "The official institutional history records the university’s 1916 closure and the 1918 university teaching law. It gives no date for the legal repeal of Decree 5375, so the end year is omitted.",
+    note: "The official institutional history records the university’s closure in 1916, during the US occupation, and the 1918 university teaching law. Round 16 second read: yearEnd set to 1916, the closure year (an institution closed ends its founding instrument under the settled yearEnd rule); no legal repeal of Decree 5375 is dated.",
   },
   {
     name: "Rural rudimentary schooling order",

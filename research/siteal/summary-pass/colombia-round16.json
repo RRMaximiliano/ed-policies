@@ -1,0 +1,36 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "colombia-decreto-327-de-1979-1979",
+      "verdict": "OK",
+      "current": "Created a national network of Ministry of Education centers that provided shared teaching services for vocational upper secondary schools.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1780/articles-103016_archivo_pdf.pdf",
+      "evidenceQuote": "Establécense en el país como unidades administrativas especiales dependientes del Ministerio de Educación Nacional los Centros Auxiliares de Servicios Docentes (CASD)",
+      "note": "Decree read in full (Diario Oficial 35208): eight centres as special administrative units of the ministry serving schools with the diversified secondary curriculum. Ended status sourced: the Council of State says the centres, classified as national, passed to territorial administration (Decrees 2886 of 1994 and 1060 of 1995); no single end year, so yearEnd stays out. Held reason (no end or status) resolved. Layer institution confirmed."
+    },
+    {
+      "id": "colombia-decreto-378-de-1970-1970",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established a five-year primary education program for adults throughout Colombia.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1780/articles-104420_archivo_pdf.pdf",
+      "evidenceQuote": "Establécese el siguiente plan de estudios para la educación primaria de adultos en todo el territorio nacional",
+      "note": "Removed from the authoring table. The decree's own text (Diario Oficial 33036; dated 13 March 1970, not 18 March as the UN report has it) only sets the adult primary study plan: subjects, five courses of 372 class periods and their weekly distribution. Its successor, Decree 428 of 1986, is also a plan de estudios. A curriculum decree, out of scope under the round 12 precedent. Audit item set to out-of-scope; layer line removed from r16-g4.json."
+    },
+    {
+      "id": "colombia-ley-56-de-1927-1927",
+      "verdict": "OVERSTATES",
+      "current": "Set a minimum compulsory education requirement, regulated secondary credentials and university entry, and established the Ministry of National Education under that name.",
+      "proposedSummary": "Renamed the Ministry of Public Instruction and Health the Ministry of National Education, required parents to give children a minimum education at school or home, and set bachillerato and university entry rules.",
+      "evidenceUrl": "https://www.mineducacion.gov.co/1621/articles-102998_archivo_pdf.pdf",
+      "evidenceQuote": "Desde el 1º de enero de 1928 el Ministerio de Instrucción y Salubridad Públicas se llamará Ministerio de Educación Nacional",
+      "note": "Law read in full (Diario Oficial 20645, 10 November 1927). Article 1 renamed the existing ministry; it did not establish one, and the compulsory rule lets parents meet it at home (art. 4). Ended status sourced: Gaceta del Congreso 376 of 2019 (Ministry of Justice inventory) lists Ley 56 de 1927 under 'Por derogatoria orgánica', undated, so yearEnd stays out. Not a duplicate of colombia-ministerio-de-instruccion-publica-1886 (founding of the ministry). Layer framework confirmed."
+    }
+  ],
+  "spotChecks": [
+    "colombia-decreto-2586-de-1950-1950 matches (Decreto 2586 de 1950, ICETEX creation decree)",
+    "colombia-decreto-82-de-1980-1980 matches (Decreto 82 de 1980, National University organic statute)"
+  ]
+}

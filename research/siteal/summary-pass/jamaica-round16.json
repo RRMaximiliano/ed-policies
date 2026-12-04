@@ -1,0 +1,27 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "jamaica-free-education-at-all-levels-1973",
+      "verdict": "OK",
+      "current": "Extended free education across the education system, including secondary and tertiary education.",
+      "evidenceUrl": "https://documents1.worldbank.org/curated/en/830691468771888579/pdf/multi-page.pdf",
+      "evidenceQuote": "This led the MOE&C to institutionalize a cost-sharing scheme at the secondarylevel beginning in the 1994/95 school year",
+      "note": "Kept with yearEnd out, as round 16 allows: the 1973 launch is sourced (ministry timeline) and the ended status has a sourced reason (UWI charges in the 1980s, secondary cost-sharing from 1994/95), in stages with no single year. No instrument beyond the government policy; the round 14 reason asked only for an end date. Layer program confirmed."
+    },
+    {
+      "id": "jamaica-ministry-of-education-decentralisation-programme-1975",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Began decentralizing the Ministry of Education’s services to regional offices.",
+      "evidenceUrl": "https://moey.gov.jm/about/",
+      "evidenceQuote": "Ministry of Education decentralised its services again with the establishment of six Regional Offices. The Ministry had started this decentralisation programme in 1975, however, it was suspended in the 1980s",
+      "note": "Removed from the authoring table. The row cites only the ministry timeline the round 14 held reason already used, so nothing new was supplied. On a closer look it is the ministry moving its own services to regional offices, with no law or decree transferring powers to another level of government: internal organization of a ministry, an operating rule under the round 8 rule. Audit item set to out-of-scope; layer line removed from r16-g6.json."
+    }
+  ],
+  "spotChecks": [
+    "jamaica-education-amendment-law-1956-1956 matches (Education Advisory Council, 1956)",
+    "jamaica-education-regulations-1980-1980 matches (Education Regulations, 1980)"
+  ]
+}

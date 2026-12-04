@@ -1418,7 +1418,7 @@ const G = [
     name: "Founding of Francisco de Miranda National Experimental University",
     nameLocal: "Universidad Nacional Experimental Francisco de Miranda",
     acronym: "UNEFM",
-    instrument: {"type":"decree","reference":"Decreto Nº 2.256, Gaceta Oficial 31.285 de 28/07/1977"},
+    instrument: {"type":"decree","reference":"Decreto Presidencial Nº 2.256 de 15 de julio de 1977, Gaceta Oficial de 28 de julio de 1977"},
     yearStart: 1977,
     active: true,
     types: ["governance","higher-ed-access"],

@@ -387,9 +387,7 @@ export const G = [
     summary: "Set vocational training standards and put ministry-run training institutions under the national training institute, with supervision of private providers.",
     yearUrl: "https://mit-ayiti.net/wp-content/uploads/2023/06/Haiti-Pacte-National-Education-GTEF-2010-1.pdf",
     yearExpect: ["décret du 14 mars 1985", "réorganisant la formation professionnelle en Haïti", "tous les établissements publics de formation professionnelle", "établissements privés de formation professionnelle et d’enseignement technique"],
-    statusUrl: "https://infp.gouv.ht/historique-et-mission/",
-    statusExpect: ["La loi du 21 mai 2018", "organe régulateur du système de la formation professionnelle"],
-    note: "The 2018 law superseded the 1985 national framework. Marcel Gabaud’s account specifically identifies the repeal, and the Swiss cooperation evaluation and MENFP circular identify the enacted successor. The final gazette text was unavailable.",
+    note: "Round 16 second read: held for status. The INFP history dates the 2018 law that makes INFP the regulator but does not say it repealed or replaced the 1985 decree; the Gabaud account, Swiss evaluation and MENFP circular cited in the earlier note are not among the checked sources. The enacted 2018 text and its repeal clause are still needed.",
   },
   { name: 'National School Meals Programme', nameLocal: 'Programme national de cantines scolaires', acronym: 'PNCS', yearStart: 1997, active: true,
     instrument: { type: 'program', reference: 'Programme national de cantines scolaires, established 25 July 1997' },
@@ -941,11 +939,9 @@ export const G = [
     types: ["governance"],
     pops: ["tertiary"],
     summary: "Established a public academy in Port-au-Prince to teach subjects including medicine and law.",
-    yearUrl: "https://fr.wikisource.org/wiki/%C3%89tudes_sur_l%E2%80%99histoire_d%E2%80%99Ha%C3%AFti/Tome_9/4.5",
-    yearExpect: ["dans le cours de l’année 1823", "Académie d’Haïti", "L’ouverture de cette académie eut lieu le 15 janvier"],
     statusUrl: "https://fr.wikisource.org/wiki/%C3%89tudes_sur_l%E2%80%99histoire_d%E2%80%99Ha%C3%AFti/Tome_9/4.5",
     statusExpect: ["cette Académie fut bientôt réduite", "École de médecine attachée à l’hôpital militaire"],
-    note: "Le Télégraphe reports the presidential order. Ardouin dates the opening to 15 January and the internal rules approval to 15 March. He identifies the successor medical school but does not date the transition.",
+    note: "Round 16 second read: held for the creating instrument. Ardouin dates the opening (15 January 1823), the internal rules (approved 15 March) and the later reduction to a medical school, but names no creating act; the presidential order in Le Télégraphe given in the reference is not in any cited source.",
   },
 ];
 

@@ -981,21 +981,6 @@ export const G = [
     statusExpect: ["charging UWI students the equivalent of a fee", "secondarylevel beginning in the 1994/95 school year"],
     note: "The World Bank documents the restoration of charges at tertiary level and the later secondary cost-sharing scheme. The all-level policy ended in stages, with no single end year established.",
   },
-  {
-    name: "First phase of education ministry decentralization",
-    nameLocal: "Ministry of Education decentralisation programme",
-    instrument: {"type": "program", "reference": "First phase of the Ministry of Education’s regional decentralisation programme"},
-    yearStart: 1975,
-    active: false,
-    types: ["governance"],
-    pops: ["all"],
-    summary: "Began decentralizing the Ministry of Education’s services to regional offices.",
-    yearUrl: "https://moey.gov.jm/about/",
-    yearExpect: ["started this decentralisation programme in 1975", "Ministry of Education decentralised its services again"],
-    statusUrl: "https://moey.gov.jm/about/",
-    statusExpect: ["suspended in the 1980s", "establishment of six Regional Offices"],
-    note: "The ministry dates the launch to 1975 and the relaunch to 1993, after a suspension in the 1980s. It gives no exact suspension year.",
-  },
 ];
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
