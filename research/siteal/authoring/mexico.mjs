@@ -1315,7 +1315,7 @@ const G = [
     active: false,
     types: ["access","indigenous-ed"],
     pops: ["indigenous","rural"],
-    summary: "Authorized federal schools to teach Spanish literacy and elementary arithmetic, primarily to Indigenous children and adults.",
+    summary: "Authorized the federal executive to open basic literacy schools open to all, especially Indigenous people, with food and clothing to encourage attendance, without overriding state school laws.",
     yearUrl: "https://www.scjn.gob.mx/sites/default/files/publicaciones_scjn/publicacion/2019-02/La%20herencia%20del%20constitucionalismo%20social%20mexicano.pdf",
     yearExpect: ["Ley de Escuelas de Instrucción Rudimentaria","1911"],
     statusUrl: "https://www.scielo.org.mx/scielo.php?lng=es&nrm=iso&pid=S0185-26982019000400162&script=sci_arttext_plus&tlng=es",

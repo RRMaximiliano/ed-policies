@@ -1,0 +1,41 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "mexico-centros-de-capacitacion-para-el-trabajo-1963",
+      "verdict": "OK",
+      "current": "Provides vocational training for employment through a federal network of industrial training centers.",
+      "evidenceUrl": "https://www.asf.gob.mx/Trans/Informes/IR2016ii/Documentos/Auditorias/2016_0144_a.pdf",
+      "evidenceQuote": "En 1962 surgió el plan para implementar los CECATI ... En 1963 se pusieron en operación los 10 primeros CECATI, y en 1965 pasaron a depender de la Dirección General de Educación Secundaria Técnica",
+      "note": "Held reason (original authority versus later arrangements) answered: the federal audit traces one continuous network from the first ten centers of 1963 through the 1982 unit, the 1985 directorate and the DGCFT (1994), which ran the CECATI under budget program E005 in 2016. No creating instrument exists for the 1963 network (the 1982 decree created the managing unit), so the row is the program from its launch year. Status: a December 2025 Ciudad Juárez release quotes a DGCFT deputy director on current CECATI courses and ROCO certification; thin but current and official. Not a duplicate: no DGCFT or CECATI entry exists."
+    },
+    {
+      "id": "mexico-ley-de-instruccion-rudimentaria-1911",
+      "verdict": "UNDERSTATES",
+      "current": "Authorized federal schools to teach Spanish literacy and elementary arithmetic, primarily to Indigenous children and adults.",
+      "proposedSummary": "Authorized the federal executive to open basic literacy schools open to all, especially Indigenous people, with food and clothing to encourage attendance, without overriding state school laws.",
+      "evidenceUrl": "https://www.scjn.gob.mx/sites/default/files/publicaciones_scjn/publicacion/2019-02/La%20herencia%20del%20constitucionalismo%20social%20mexicano.pdf",
+      "evidenceQuote": "Dicha ley autorizaba al ejecutivo federal a establecer escuelas de primeras letras, pero sin afectar a las leyes locales vigentes o futuras. Las escuelas estarían abiertas a todos, especialmente a los indígenas, sin distinción de sexo o edad. La educación no sería obligatoria. Pero para estimular la asistencia, se distribuirían alimentos y vestimenta.",
+      "recordProblems": [
+        {
+          "field": "layer",
+          "current": "framework",
+          "correct": "program",
+          "evidenceUrl": "https://www.scjn.gob.mx/sites/default/files/publicaciones_scjn/publicacion/2019-02/La%20herencia%20del%20constitucionalismo%20social%20mexicano.pdf",
+          "note": "Its main act is authorizing the federal executive to open schools and hand out food and clothing, a service delivered, not general rules for the system or a level. Corrected in research/layers/r16-g1.json."
+        }
+      ],
+      "note": "Year: the SCJN history gives the initiative of 10 May 1911 and promulgation by León de la Barra on 30 May 1911 (the Perfiles Educativos article gives 1 June 1911, the publication). yearEnd 1914 accepted under the successor rule: Perfiles Educativos (2010) says rudimentary instruction was reformulated in 1914 under Vera Estañol (three-year course, new subjects), and its 2019 article names that instrument, the Ley de enseñanza rudimentaria of 1 May 1914. The current summary said it authorized federal schools to teach (it authorized the executive to open them) and left out the open admission, the food and clothing and the state-law carve-out."
+    },
+    {
+      "id": "mexico-ley-del-consejo-del-sistema-nacional-de-1975",
+      "verdict": "OK",
+      "current": "Established a national council to coordinate technical education.",
+      "evidenceUrl": "https://sidof.segob.gob.mx/notas/docFuente/4770363",
+      "evidenceQuote": "La Ley del Consejo del Sistema Nacional de Educación Técnica, publicada en el \"Diario Oficial\" de la Federación el 25 de noviembre de 1975, quedará abrogada a partir de la entrada en vigor de la disposición del Ejecutivo Federal que determine la integración y funciones del Consejo del Sistema Nacional de Educación Tecnológica",
+      "note": "The held reason (when the successor instrument took effect) is answered: the Reglamento del Consejo del Sistema Nacional de Educación Tecnológica, issued 4 January 1979 and published 10 January 1979 (sidof 4772874), determines the council's integration and functions under article 15 and took effect on publication (first transitory article). The 1975 law was therefore abrogated in 1979. Layer institution confirmed (the law created the council)."
+    }
+  ]
+}
