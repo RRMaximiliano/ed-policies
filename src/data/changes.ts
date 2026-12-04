@@ -20,6 +20,16 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-03',
+    pr: 34,
+    items: [
+      {
+        en: 'Peru\'s 2016 Sectoral Policy on Intercultural and Intercultural Bilingual Education was listed twice: as a listed entry and as the documented Intercultural education entry, which covers the same decree (Decreto Supremo 006-2016-MINEDU). The listed copy was removed, for 2,101 policies in all.',
+        es: 'La Política Sectorial de Educación Intercultural y Educación Intercultural Bilingüe de 2016 del Perú figuraba dos veces: como entrada listada y como la entrada documentada de educación intercultural, que cubre el mismo decreto (Decreto Supremo 006-2016-MINEDU). Se eliminó la copia listada, para un total de 2,101 políticas.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-03',
     pr: 31,
     items: [
       {
