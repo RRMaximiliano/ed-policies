@@ -1,0 +1,148 @@
+{
+  "commit": "09861408",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-1901",
+      "verdict": "OK",
+      "current": "Reaffirmed free primary education in national and municipal schools and set compulsory attendance ages of six to fourteen for boys and six to twelve for girls.",
+      "evidenceUrl": "https://revistas.uasb.edu.ec/index.php/procesos/es/article/download/3148/3503",
+      "evidenceQuote": "la primera ley educativa dictada por la Revolución Liberal, la “Ley Orgánica de Instrucción Pública” de 1901 ratificó la gratuidad de la “instrucción primaria” en todas las escuelas nacionales y en las municipales ... La primaria era obligatoria para niños de 6 a 14 años. Para las niñas era obligatoria entre 6 y 12 años.",
+      "note": "Ended 1906 at the next organic law of the same title (successor rule)."
+    },
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-1906",
+      "verdict": "OK",
+      "current": "Set public instruction rules and required qualifying rural estates to maintain mixed schools for workers’ children.",
+      "evidenceUrl": "https://dspace.uazuay.edu.ec/bitstream/datos/6911/1/12866.pdf",
+      "evidenceQuote": "Este modelo de gestión educativa, con algunas variaciones en sus características, se mantuvo hasta 1938, año en el que se expide la “Ley de Educación Primaria y Secundaria”.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1912,
+          "correct": 1938,
+          "evidenceUrl": "https://dspace.uazuay.edu.ec/bitstream/datos/6911/1/12866.pdf",
+          "note": "The 1912 legislative decree amended the law (Anales cites the 1913 edition 'arreglada de acuerdo con el decreto legislativo del 21 de octubre de 1912'); the replacement came in 1938. statusUrl moved to the Universidad del Azuay study, checked with check-urls."
+        }
+      ],
+      "note": "Summary checked against article 47 (rural estates with 20 or more children keep a mixed school)."
+    },
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-codificacion-1912",
+      "verdict": "DUPLICATE",
+      "current": "Codified the public instruction framework, incorporating amendments to the law governing schools, colleges and universities.",
+      "evidenceUrl": "https://revistadigital.uce.edu.ec/index.php/anales/article/view/7734",
+      "evidenceQuote": "Ley Orgánica de Instrucción Pública, edición arreglada de acuerdo con el decreto legislativo del 21 de octubre de 1912 por L. N. Dillón, ministro de Instrucción Pública.",
+      "note": "Removed from the authoring table. The 1912 text is the 1906 law as amended, not a new law, so it is covered by ecuador-ley-organica-de-instruccion-publica-1906, which now ends in 1938. Audit item set to present with the 1906 id; layer line removed from r12-g4.json."
+    },
+    {
+      "id": "ecuador-ley-de-educacion-superior-1937",
+      "verdict": "OK",
+      "current": "Recognized universities’ technical and administrative autonomy and authorized the education minister to close or reorganize higher education institutions.",
+      "evidenceUrl": "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320",
+      "evidenceQuote": "mediante decreto supremo del 7 de junio de 1937, expidió otra Ley de Educación Superior la que, en su artículo 2, mantiene los mismos términos constantes en la Ley de 1925, pero asignándole al Ministro de Educación la atribución para clausurar o reorganizar los establecimientos de educación superior.",
+      "note": "Replaced by the January 1938 law."
+    },
+    {
+      "id": "ecuador-ley-de-educacion-superior-1938",
+      "verdict": "OK",
+      "current": "Granted technical and administrative autonomy to universities and the Loja University Board and allowed universities to issue their own statutes.",
+      "evidenceUrl": "https://biblioteca.corteconstitucional.gob.ec/opac-tmpl/bootstrap/docs/LVS-Apuntes-Universidad.pdf",
+      "evidenceQuote": "El 30 de Marzo de 1964 la Junta Militar de Gobierno expide, por Decreto Supremo, una Ley Orgánica de Educación Superior",
+      "note": "End 1964 kept. The April 1966 decree briefly put back in force the rules in force on 11 July 1963 until the May 1966 law; not enough to change the end year."
+    },
+    {
+      "id": "ecuador-universidad-nacional-de-loja-1943",
+      "verdict": "OVERSTATES",
+      "current": "Elevates the Loja University Board to a national university with faculties of law and social sciences and of science.",
+      "proposedSummary": "Renames the Loja University Board the National University of Loja, made up of a faculty of law and social sciences and a faculty of science.",
+      "evidenceUrl": "https://unl.edu.ec/sites/default/files/2025-10/PEDI_UNL_2024-2028_ACTUALIZADO_PND_2025-2029_VFINAL_OCS_15-10-25.pdf",
+      "evidenceQuote": "El 9 de octubre de 1943, mediante Decreto Ejecutivo, la Junta Universitaria de Loja fue denominada como “Universidad Nacional de Loja” integrada por la Facultad de Jurisprudencia y Ciencias Sociales y la Facultad de Ciencias.",
+      "note": "The source says the decree named the board a national university; 'elevates' went beyond it. Kept as the only UNL entry (national university, public instrument)."
+    },
+    {
+      "id": "ecuador-ley-de-escalafon-y-sueldos-del-magisterio-1944",
+      "verdict": "OK",
+      "current": "Set teacher qualification categories and salary scales and regulated appointments, promotions and professional development.",
+      "evidenceUrl": "https://dspace.utpl.edu.ec/bitstream/123456789/5604/3/UTPL_Gualpa_Parra_Douglas_Oscar_371X2564.pdf",
+      "evidenceQuote": "la Asamblea Nacional Constituyente de 1944 dictó la Ley de Escalafón y Sueldos del Magisterio Nacional, en noviembre de 1944, la misma que tuvo muchos años de vigencia ... Ahora está vigente la Ley de Carrera Docente y Escalafón del Magisterio Ecuatoriano, la misma que se expidió en agosto de 1990",
+      "note": "A teacher statute (appointments, transfers, promotions), in scope under the authoring brief, not a bare pay scale. End 1990 rests on UTPL's sequence of teacher statutes (1938, 1944, 1990); no express repeal found, so this is the weakest end year in Ecuador."
+    },
+    {
+      "id": "ecuador-servicio-ambulante-de-educacion-campesina-1948",
+      "verdict": "OVERSTATES",
+      "current": "Provided educational outreach to rural communities through mobile units with audiovisual equipment and trained school inspectors.",
+      "proposedSummary": "Ran a mobile rural education service set up by the Galo Plaza government and closed when Velasco Ibarra returned to power in 1952.",
+      "evidenceUrl": "https://idus.us.es/server/api/core/bitstreams/a5518b50-1d20-408e-968a-cbf16eff7a58/content",
+      "evidenceQuote": "en 1948, el Gobierno de Galo Plaza (1948-1952) estableció el SAEC, aunque fue clausurado cuatro años más tarde con la vuelta al Gobierno de Velasco Ibarra (1952-1956).",
+      "note": "The only source on the entry does not describe audiovisual units or inspectors; the summary now says only what it supports."
+    },
+    {
+      "id": "ecuador-universidad-tecnica-de-manabi-1952",
+      "verdict": "WRONG",
+      "current": "Establishes the Technical University of Manabí to provide training in agricultural mechanization, veterinary medicine and agronomy and irrigation.",
+      "proposedSummary": "Creates the Technical University of Manabí in Portoviejo with faculties of agricultural engineering and veterinary medicine.",
+      "evidenceUrl": "https://www.utm.edu.ec/images/pedi/data/PEDI_formato_2022-2026-HCU.pdf",
+      "evidenceQuote": "La UTM se creó con dos facultades: Ingeniería Agrícola y Medicina Veterinaria, con las carreras de Ingeniería Agronómica, Ingeniería Agrícola y Medicina Veterinaria.",
+      "note": "The old summary listed agricultural mechanization and irrigation, which no source names. Legislative decree of 29 October 1952 (Registro Oficial 85, 11 December 1952)."
+    },
+    {
+      "id": "ecuador-plan-ecuatoriano-de-educacion-1964-1973-1964",
+      "verdict": "OK",
+      "current": "Set national priorities for expanding schooling and organizing adult education, including literacy, accelerated primary education and craft training.",
+      "evidenceUrl": "https://books.google.com/books/about/Plan_ecuatoriano_de_educaci%C3%B3n.html?id=t7gX0QEACAAJ",
+      "evidenceQuote": "Plan ecuatoriano de educación ... Departamento de Planeamiento Integral de la Educación ... Talleres Gráficos de Educación, 1964",
+      "note": "Titled 1964-1973 term, ended 1973 at the 1973-1977 five-year plan (PUCE, checked by the author; the PUCE repository returned 503 during this read). The summary's adult education items match the book's indexed terms (alfabetización, adultos, capacitación) but the full text could not be read."
+    },
+    {
+      "id": "ecuador-decreto-supremo-n-719-1964",
+      "verdict": "OK",
+      "current": "Authorized additional retirement insurance financed by contributions from public school teachers and their employers.",
+      "evidenceUrl": "https://vlex.ec/vid/expidese-ejecutivo-organica-intercultural-433053554",
+      "evidenceQuote": "la Ley Orgánica de Educación Intercultural ... con la Derogatoria Sexta derogó el Decreto Supremo 719 que autorizaba la contratación de un seguro adicional del magisterio fiscal",
+      "note": "Scope kept for the same reason as Colombia's Ley 114 de 1913: it creates a benefit for a class of teachers. Ended 2011 by the LOEI's sixth repeal provision."
+    },
+    {
+      "id": "ecuador-ley-organica-de-educacion-superior-1964",
+      "verdict": "OK",
+      "current": "Reorganized higher education and gave the executive authority to close and reorganize universities.",
+      "evidenceUrl": "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320",
+      "evidenceQuote": "En el artículo 6 se otorga al Ministerio de Educación la atribución de clausurar y reorganizar parcial o totalmente la Universidad. ... El 8 de enero 1965 nuevamente la Junta Militar de Gobierno expide otra “Ley Orgánica de Educación Superior” en la que se mantienen los mismos principios de la ley de 1964.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1965,
+          "correct": 1966,
+          "evidenceUrl": "https://biblioteca.corteconstitucional.gob.ec/opac-tmpl/bootstrap/docs/LVS-Apuntes-Universidad.pdf",
+          "note": "The December 1964 reissue with codified amendments is the same law; the decree of 6 April 1966 expressly repealed it ('Quedan derogadas la Ley de Educación Superior dictada el 30 de diciembre de 1964 y promulgada el 8 de enero de 1965')."
+        }
+      ],
+      "note": "Anales added as a source."
+    },
+    {
+      "id": "ecuador-ley-organica-de-educacion-superior-y-sus-1964",
+      "verdict": "DUPLICATE",
+      "current": "Codified amendments to the military government’s higher education law.",
+      "evidenceUrl": "https://biblioteca.corteconstitucional.gob.ec/opac-tmpl/bootstrap/docs/LVS-Apuntes-Universidad.pdf",
+      "evidenceQuote": "El 30 de Diciembre de 1964 ... la misma Junta Militar expide una nueva ley de Educación Superior, que contiene algunas modificaciones a la anterior (reformas,codificadas, como dice su texto).",
+      "note": "Removed from the authoring table: the March 1964 law reissued with its amendments codified, so covered by ecuador-ley-organica-de-educacion-superior-1964, which now ends in 1966. Audit item set to present with that id; layer line removed."
+    },
+    {
+      "id": "ecuador-ley-de-educacion-superior-1966",
+      "verdict": "OK",
+      "current": "Restored university autonomy and protected universities and polytechnic schools from executive closure or reorganization.",
+      "evidenceUrl": "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320",
+      "evidenceQuote": "La ley en cuestión suprime el principio de inviolabilidad de los predios universitarios y la no intervención del Estado para clausurarlas o reorganizarlas, como constaba en la ley de 1966.",
+      "note": "Law of 31 May 1966; replaced by the December 1970 law, in force January 1971 (catalog entry ecuador-ley-de-educacion-superior-1970)."
+    },
+    {
+      "id": "ecuador-ley-n-69-05-1969",
+      "verdict": "OK",
+      "current": "Establishes the Technical University of Ambato with specializations in accounting and auditing, administration and management, and industrial technology.",
+      "evidenceUrl": "https://si.uta.edu.ec/posgrado/Registro/Antecedentes.html",
+      "evidenceQuote": "El Congreso Nacional crea la Universidad Técnica de Ambato según Ley N° 69-05, publicando en el Registro Oficial N° 161 del 18 de abril del mismo año. Se establece con tres especialidades: Administración y Gerencia, Auditoría y Contabilidad, y Técnica Industrial",
+      "note": "Law of 14 April 1969."
+    }
+  ]
+}
