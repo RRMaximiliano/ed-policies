@@ -1,0 +1,33 @@
+{
+  "commit": "fb04ef45",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T18:00:00Z",
+  "results": [
+    {
+      "id": "cuba-instituto-de-servicio-exterior-1971",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established the Foreign Service Institute to train Cuban diplomatic personnel.",
+      "evidenceUrl": "https://portal.amelica.org/ameli/journal/332/3323533010/",
+      "evidenceQuote": "El 11 de enero de 1971 ... se instauró el Instituto del Servicio Exterior (ISE) ... Sus objetivos principales fueron la preparación de nuevos cuadros para el Ministerio de Relaciones Exteriores y la impartición de cursos de nivel superior a funcionarios del propio organismo. ... La Ley No.1307 del 29 de julio de 1976 ... dispuso el cese del ISE y la creación del Instituto Superior del Servicio Exterior (ISSE)",
+      "note": "Removed from the authoring table. A single ministry training school for its own staff, and no creating instrument was found (instrument.reference named only the institute). Its successor came from Law 1307 of 1976, already an entry. Audit item set to out-of-scope; layer removed from research/layers/r14-g5.json."
+    },
+    {
+      "id": "cuba-ley-1233-de-1971-1971",
+      "verdict": "UNDERSTATES",
+      "current": "Created a national institute to coordinate preschool education and care, set standards and oversee training for early childhood educators.",
+      "proposedSummary": "Created the Childhood Institute, a national body that unified, supervised and evaluated the work of every organization educating and caring for children under six.",
+      "evidenceUrl": "https://www.redalyc.org/pdf/7322/732280099010.pdf",
+      "evidenceQuote": "El 31 de mayo de 1971 por la ley 1233 del Consejo de Ministros, se crea el Instituto de la Infancia, que surge como organismo de carácter nacional ... sirvió para unificar, supervisar y evaluar el trabajo de todas aquellas organizaciones que se encargaban de la educación de los niños menores de seis años",
+      "note": "yearEnd 1980 confirmed: Valdés Paz lists the Instituto de la Infancia among the bodies dissolved by Decree-Law 31 of 10 January 1980."
+    },
+    {
+      "id": "cuba-instituto-superior-de-diseno-industrial-1984",
+      "verdict": "UNDERSTATES",
+      "current": "Established a higher education institute for professional training in industrial and information design under the National Office of Industrial Design.",
+      "proposedSummary": "Created the Higher Institute of Industrial Design as a higher education center under the National Office of Industrial Design; it later became a faculty of the University of Havana.",
+      "evidenceUrl": "https://www.cibercuba.com/s/gacetaoficial/resolucion-3-de-2006-de-oficina-nacional-de-estadistica-e-informacion",
+      "evidenceQuote": "Mediante Acuerdo del Comité Ejecutivo del Consejo de Ministros, adoptado en fecha 29 de mayo de 1984, fue creado como Centro de Educación Superior, adscrito a la Oficina Nacional de Diseño Industrial, el Instituto Superior de Diseño Industrial",
+      "note": "Kept: a national higher education institute founded by a public instrument. Ended without yearEnd (became a faculty of the University of Havana, dated 2016 or 2017 by different sources)."
+    }
+  ]
+}
