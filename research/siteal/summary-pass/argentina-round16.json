@@ -1,0 +1,72 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "argentina-comision-nacional-de-alfabetizacion-y-1964",
+      "verdict": "OK",
+      "current": "Created a national commission to organize adult literacy work and school construction.",
+      "evidenceUrl": "https://bnm.educacion.gob.ar/digital/documentos/EL004240.pdf",
+      "evidenceQuote": "1964 Dec.8722 Crea la COMISION NACIONAL DE ALFABETIZACION y EDIFICACION ESCOLAR ... Dec.4941 Crea la DIRECCION NACIONAL DE LA CAMPAÑA DE ALFABETIZACION ... en reemplazo de la Comisión Nacional de Alfabetización y la Junta Nacional de Administración del Programa Nacional Intensivo",
+      "note": "Held for the conversion instrument. The 1971 DINEA/CEMUL table names it: Decree 4941 of 1966 replaced the commission, so yearEnd 1966 has a named successor. Not a duplicate of argentina-programa-nacional-intensivo-de-alfabetizacion-y-1965 (a separate 1965 decree created the program and its board). Layer checked against CLAUDE.md: unchanged (institution)."
+    },
+    {
+      "id": "argentina-ley-17-791-1968",
+      "verdict": "OK",
+      "current": "Created a national institute to provide loans, scholarships and other assistance for training and specialization to people with limited means.",
+      "evidenceUrl": "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+      "evidenceQuote": "188 LEY 17791 25/06/1968 Creación del Instituto Nacional de Crédito Educativo para la Igualdad de Oportunidades. Derog. Implicita por Ley 24195, Título VI derogación implícita",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1993,
+          "evidenceUrl": "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+          "note": "The Digesto names the successor (Title VI of Law 24.195, the Federal Education Law of 1993). Under the settled rule the law ends in the year the repealing law took effect, whatever the date of the institute's closure."
+        }
+      ],
+      "note": "Held for a dissolution instrument. The Digesto Jurídico Argentino (Law 26.939, Annex II) supplies the named successor. Layer checked against CLAUDE.md: unchanged (institution)."
+    },
+    {
+      "id": "argentina-ley-16-1854",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Granted each deputy who signed the 1853 Constitution the right to nominate a relative for a scholarship at the College of Monserrat.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-16-280755/texto",
+      "evidenceQuote": "Se acuerda a los Diputados signatarios de la Constitución Nacional dada para la República, en Mayo de 1853, el derecho de disponer de una beca que se establece al efecto en el Colegio Nacional de Monserrat, á favor de un deudo a su eleccion",
+      "note": "Removed from the authoring table. A reward to a closed list of people (the signatory deputies' relatives) at one school, not an education policy; round 13 removed Nicaragua's 1861 decree paying for one poor boy per department at one school on the same ground. Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    },
+    {
+      "id": "argentina-ley-88-1856",
+      "verdict": "OK",
+      "current": "Ratified the decrees that transferred the University of Córdoba and College of Monserrat to national control.",
+      "evidenceUrl": "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+      "evidenceQuote": "LEY 88 Paraná 09/09/1856 Aprueba Decretos de nacionalización de Universidad Mayor de San Carlos y Colegio de Montserrat ... objeto cumplido",
+      "note": "Held for its end. Ended status rests on the Digesto's 'objeto cumplido' (purpose fulfilled), an official finding that the law no longer has effect; no date, so yearEnd stays out. The nationalization refounded the colonial university as a national one, and the catalog has no entry for the 1854 decrees, so not a duplicate. Layer checked against CLAUDE.md: unchanged (institution)."
+    },
+    {
+      "id": "argentina-ley-445-1870",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established scholarships for sixty young people seeking admission to the Paraná Normal School.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-445-281398",
+      "evidenceQuote": "BECAS PARA 60 JOVENES QUE DESEEN INGRESAR A LA ESCUELA NORMAL DE PARANA",
+      "note": "Removed from the authoring table. Scholarships at one school already covered by argentina-escuela-normal-del-parana-1870: a single-school authorization (round 13 precedent, Nicaragua 1861). Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    },
+    {
+      "id": "argentina-ley-758-1875",
+      "verdict": "OK",
+      "current": "Authorized the national executive to establish normal schools in the provinces to train women as teachers.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-758-281747",
+      "evidenceQuote": "AUTORIZA ESTABLECIMIENTO DE ESCUELAS NORMAL DE MAESTRAS EN LAS PROVINCIAS",
+      "note": "Held for its end. Ended status rests on the Digesto's 'objeto cumplido' (Annex II, education, row 19); no date, so yearEnd stays out. A national network of normal schools, not one school. Layer checked against CLAUDE.md: unchanged (institution)."
+    },
+    {
+      "id": "argentina-ley-23-238-1985",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Granted eligible interim teachers dismissed or forced to resign on political or union grounds the right to seek reinstatement and recognition of time out of service.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-23238-24607/texto",
+      "evidenceQuote": "Se reconoce el derecho a la reincorporación a los docentes interinos que revistaran en el Ministerio de Educación y Justicia y que fueran dados de baja ... hasta el 9 de diciembre de 1983 inclusive ... presentarán su solicitud de reincorporación en el término de ciento ochenta (180) días corridos",
+      "note": "Removed from the authoring table (the lead's flag: personnel measure). It reinstates a closed group of the national ministry's interim staff dismissed before 9 December 1983, on claims filed within 180 days, with seniority and pension credit: a one-time personnel measure, like the pay-scale acts and the teacher confirmation laws (for example Ley 17.805) that the Digesto lists beside it, not a teacher statute or program. Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    }
+  ]
+}
