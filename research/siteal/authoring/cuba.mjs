@@ -37,6 +37,7 @@ function label(url) {
   if (h === "static.cambridge.org") return "American Political Science Review, historical appendix";
   if (h === "censoarchivos.cultura.gob.es") return "Archivo Histórico Nacional de España";
   if (h === "www.boe.es") return "Gaceta de Madrid (BOE historical archive)";
+  if (h === "www.ecured.cu") return "EcuRed";
 if (h === 'www.mpiwg-berlin.mpg.de') return 'Max Planck Institute for the History of Science';
 if (h === 'www.medigraphic.com') return 'MEDISAN';
 if (h === 'dialnet.unirioja.es') return 'Revista Caribeña de Ciencias Sociales (Dialnet copy)';
@@ -165,18 +166,19 @@ const G = [
     active: false,
     types: ["access","governance"],
     pops: ["primary","secondary","tertiary"],
-    summary: "Established rules for public instruction across primary, secondary and higher education under Spanish colonial administration.",
-    yearUrl: "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055420000647/resource/name/S0003055420000647sup001.pdf",
-    yearExpect: ["Royal Order in 1844","Ley de Instruccion Publica"],
+    summary: "Set a common plan of public instruction for Cuba and Puerto Rico, dividing teaching into primary, secondary and higher stages under central colonial control.",
+    yearUrl: "https://www.ecured.cu/Sistema_educacional_cubano_hasta_1868",
+    yearExpect: ["promulgación del nuevo plan de Instrucción Pública el 27 de octubre de 1844 para las islas de Cuba y Puerto Rico"],
     statusUrl: "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055420000647/resource/name/S0003055420000647sup001.pdf",
     statusExpect: ["Royal Order in 1844","A new education law was introduced in 1863"],
-    note: "The 1863 gazette dates publication of the earlier plan to 1842. The historical study cites the formal royal approval of the plan on 27 October 1844, the instrument used here. A new island-wide framework followed in 1863.",
+    note: "Second read: the historical study (Paglayan, citing Cruz 1952) gives only the year 1844, not the day; EcuRed now carries the 27 October 1844 date and the plan's scope (Cuba and Puerto Rico, three stages of teaching). The 1863 gazette's preamble mentions a special plan for both islands published on 24 April 1842, an earlier text this row does not cover. A new island-wide framework followed in 1863.",
   },
   {
     name: "Guanabacoa normal school founding decree",
     nameLocal: "Decreto de fundación de la Escuela Normal de Guanabacoa",
     instrument: {"type":"decree","reference":"Decreto de fundación de la Escuela Normal de Guanabacoa, publicado el 21 de septiembre de 1857"},
     yearStart: 1857,
+    yearEnd: 1868,
     active: false,
     types: ["teacher-reform"],
     pops: ["teachers"],
@@ -184,8 +186,8 @@ const G = [
     yearUrl: "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html",
     yearExpect: ["21 de septiembre de 1857","decreto de fundación de la primera Escuela Normal"],
     statusUrl: "https://revistas.udenar.edu.co/index.php/rhec/article/download/6014/7606",
-    statusExpect: ["Guanabacoa","sobrevino su clausura"],
-    note: "The history identifies publication of the founding decree. The normal-school study dates the closure to 1868, but no closure instrument was found.",
+    statusExpect: ["Su labor tuvo lugar hasta 1868","sobrevino su clausura"],
+    note: "Second read: yearEnd 1868 added. Two histories date the closure: the school did not open the 1868-1869 year for lack of municipal fees and closed with the outbreak of the independence war. No closure instrument was found; the end is the closure itself.",
   },
   {
     name: "Colonial public instruction reform of 1863",
@@ -195,7 +197,7 @@ const G = [
     active: false,
     types: ["governance","access","tvet"],
     pops: ["primary","secondary","tertiary"],
-    summary: "Reorganized public instruction in Cuba across primary, secondary and higher education and set rules for professional schools.",
+    summary: "Set a plan of public instruction for Cuba covering primary, secondary, higher and professional education, and made elementary schooling compulsory.",
     yearUrl: "https://www.boe.es/gazeta/dias/1863/07/29/pdfs/GMD-1863-210.pdf",
     yearExpect: ["1863","plan de estudios","isla de Cuba"],
     statusUrl: "https://www.boe.es/gazeta/dias/1880/06/24/pdfs/GMD-1880-176.pdf",
@@ -241,7 +243,7 @@ const G = [
     active: false,
     types: ["financing","governance"],
     pops: ["primary","teachers"],
-    summary: "Earmarked municipal direct-tax surcharges for primary school staff and materials and directed provincial funds to pay outstanding municipal school debts.",
+    summary: "Required Cuban municipalities to pay primary school staff, materials and school debts from direct-tax surcharges, held in provincial primary education funds.",
     yearUrl: "https://www.boe.es/gazeta/dias/1886/04/14/pdfs/GMD-1886-104.pdf",
     yearExpect: ["Madrid 9 de Abril de 1886","recargos sobre las contribuciones directas"],
     statusUrl: "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf",

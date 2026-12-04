@@ -1,0 +1,92 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "cuba-real-orden-de-24-de-agosto-de-1842-1842",
+   "verdict": "OK",
+   "current": "Reorganized the University of Havana under colonial civil oversight, ending its administration by the Dominican order.",
+   "evidenceUrl": "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=1743453",
+   "evidenceQuote": "Los Estatutos que la rigieron hasta esta época cambiaron por Real Orden el 24 de agosto de este mismo año",
+   "note": "The Archivo Histórico Nacional record: a Real Orden of 24 August 1842 changed the statutes and the name to Real Universidad de La Habana, declared it national and subject to government inspection, ending its pontifical status. The record says it was run by religious, not specifically Dominicans, but the summary is no stronger than that. An order of the Spanish crown for Cuba, in scope under the lead ruling. Ended with no end year."
+  },
+  {
+   "id": "cuba-real-orden-de-27-de-octubre-de-1844-1844",
+   "verdict": "UNDERSTATES",
+   "current": "Established rules for public instruction across primary, secondary and higher education under Spanish colonial administration.",
+   "proposedSummary": "Set a common plan of public instruction for Cuba and Puerto Rico, dividing teaching into primary, secondary and higher stages under central colonial control.",
+   "evidenceUrl": "https://www.ecured.cu/Sistema_educacional_cubano_hasta_1868",
+   "evidenceQuote": "la promulgación del nuevo plan de Instrucción Pública el 27 de octubre de 1844 para las islas de Cuba y Puerto Rico",
+   "recordProblems": [
+    {
+     "field": "yearUrl",
+     "current": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055420000647/resource/name/S0003055420000647sup001.pdf",
+     "correct": "https://www.ecured.cu/Sistema_educacional_cubano_hasta_1868",
+     "evidenceUrl": "https://www.ecured.cu/Sistema_educacional_cubano_hasta_1868",
+     "note": "The old year source did not show the 27 October date in the nameLocal; the Paglayan appendix stays as the status source."
+    }
+   ],
+   "note": "The cited study gave only 'a Royal Order in 1844'; EcuRed gives 27 October 1844 and the plan's scope. A search result also attributes the date to a Puerto Rican history on Project Gutenberg, which was down at review time and is not cited. The plan applied to Cuba and Puerto Rico; Puerto Rico is not a catalog country, so one entry. End 1863 stays (the 1863 plan, named in the study)."
+  },
+  {
+   "id": "cuba-decreto-de-fundacion-de-la-escuela-normal-de-1857",
+   "verdict": "OK",
+   "current": "Established a normal school managed by the Piarist order in Guanabacoa to train primary school teachers.",
+   "evidenceUrl": "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html",
+   "evidenceQuote": "El 21 de septiembre de 1857 se publica el decreto de fundación de la primera Escuela Normal",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": null,
+     "correct": 1868,
+     "evidenceUrl": "https://revistas.udenar.edu.co/index.php/rhec/article/download/6014/7606",
+     "note": "\"Su labor tuvo lugar hasta 1868, pues sobrevino su clausura con el estallido del proceso independentista\". A closure is an end; no closure instrument was found."
+    }
+   ],
+   "note": "Decree published 21 September 1857 (eumed history); Piarist school in Guanabacoa for primary teachers. Added yearEnd 1868: both histories date the closure (it did not open the 1868-1869 year and closed with the independence war)."
+  },
+  {
+   "id": "cuba-real-decreto-de-15-de-julio-de-1863-1863",
+   "verdict": "UNDERSTATES",
+   "current": "Reorganized public instruction in Cuba across primary, secondary and higher education and set rules for professional schools.",
+   "proposedSummary": "Set a plan of public instruction for Cuba covering primary, secondary, higher and professional education, and made elementary schooling compulsory.",
+   "evidenceUrl": "https://www.boe.es/gazeta/dias/1863/07/29/pdfs/GMD-1863-210.pdf",
+   "evidenceQuote": "La primera enseñanza elemental es obligatoria para todos los españoles",
+   "note": "Gaceta de Madrid 210 of 29 July 1863 (signed San Ildefonso, 15 July 1863). The plan made elementary schooling compulsory for all Spaniards, a material rule the summary left out. Ended without an end year: the 1880 decree repealed parts and the 1899 and 1900 military orders replaced the rest, but no source names one full replacement."
+  },
+  {
+   "id": "cuba-reglamento-de-instruccion-primaria-de-la-isla-de-1871",
+   "verdict": "OK",
+   "current": "Regulated primary school provision and required rural or seasonal schools for small settlements.",
+   "evidenceUrl": "https://www.boe.es/gazeta/dias/1894/04/21/pdfs/GMD-1894-111.pdf",
+   "evidenceQuote": "reglamento orgánico de la Instrucción primaria en Cuba de 10 de Noviembre de 1871",
+   "note": "The 1894 Gaceta applies arts. 5 and 10 of the 'reglamento orgánico de la Instrucción primaria en Cuba de 10 de Noviembre de 1871' (rural or seasonal schools in places under 500 inhabitants). Ended without an end year: the 6 December 1899 order (Military Order 226, its own row) reorganized primary schooling, but the author found a later royal approval of 1881, so the succession is left open."
+  },
+  {
+   "id": "cuba-real-decreto-de-18-de-junio-de-1880-1880",
+   "verdict": "OK",
+   "current": "Extended Spanish secondary and university rules to Cuba, reorganized faculty appointments and changed the organization of secondary institutes.",
+   "evidenceUrl": "https://www.boe.es/gazeta/dias/1880/06/24/pdfs/GMD-1880-176.pdf",
+   "evidenceQuote": "El orden y régimen á que habrán de sujetarse los estudios de segunda enseñanza y los de Facultad en la isla de Cuba desde el próximo curso serán los establecidos para los de la Península",
+   "note": "Gaceta de Madrid 176: art. 1 applies to Cuba the secondary and university regime of the Peninsula (decree of 29 September 1874 and order of 1875); arts. 6 to 9 reorganize chairs and appointments. End 1900: Varona's report names Military Orders 266 and 267 of 1900 (their own rows)."
+  },
+  {
+   "id": "cuba-real-decreto-de-9-de-abril-de-1886-1886",
+   "verdict": "OVERSTATES",
+   "current": "Earmarked municipal direct-tax surcharges for primary school staff and materials and directed provincial funds to pay outstanding municipal school debts.",
+   "proposedSummary": "Required Cuban municipalities to pay primary school staff, materials and school debts from direct-tax surcharges, held in provincial primary education funds.",
+   "evidenceUrl": "https://www.boe.es/gazeta/dias/1886/04/14/pdfs/GMD-1886-104.pdf",
+   "evidenceQuote": "serán satisfechas desde el próximo año económico con la parte necesaria de los recargos sobre las contribuciones directas",
+   "note": "The decree pays arrears from the same surcharges (one back month with each current month) through provincial primary education funds; it does not direct provincial funds to pay the debts. Art. 3 made the surcharges compulsory for every municipality. Ended without an end year."
+  },
+  {
+   "id": "cuba-real-decreto-de-19-de-junio-de-1890-1890",
+   "verdict": "OK",
+   "current": "Created separate higher normal schools in Havana for men and women training as primary school teachers.",
+   "evidenceUrl": "https://www.boe.es/gazeta/dias/1890/06/23/pdfs/GMD-1890-174.pdf",
+   "evidenceQuote": "se crean dos Escuelas Normales Superiores de Maestros y otras dos de Maestras del mismo grado, que se establecerán, una de cada sexo, en las respectivas capitales de Cuba y Puerto Rico",
+   "note": "Gaceta de Madrid 174, art. 1: two higher normal schools for men and two for women, one of each in the capitals of Cuba and Puerto Rico; Puerto Rico is not a catalog country, so one entry. Ended in 1899 per the historical article, no closure instrument, so no end year."
+  }
+ ]
+}
