@@ -1,0 +1,23 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "el-salvador-decreto-legislativo-n-41-de-1972-1972",
+      "verdict": "OK",
+      "current": "Removed the university authorities, repealed the 1951 Organic Law and placed the university under an interim commission until new authorities took office.",
+      "evidenceUrl": "https://es.wikisource.org/wiki/Decreto_legislativo_de_intervenci%C3%B3n_militar_en_la_Universidad_de_El_Salvador",
+      "evidenceQuote": "Art. 1.–Las actuales autoridades, funcionarios y empleados de la Universidad de El Salvador, cesan, desde la vigencia del presente Decreto ... Art. 3.–Derógase la Ley Orgánica",
+      "note": "Flagged as a university interim board. Kept: beyond the interim commission, the decree repealed the 1951 Organic Law of the national university (article 3), the instrument that ends el-salvador-ley-organica-de-la-universidad-de-el-salvador-1951 in 1972, and it is the 1972 intervention the round 14 second read treated like CAPUES (1977, kept). Not a duplicate of the October 1972 organic law (DL 138), which it preceded. yearEnd 1973: the decree ran until authorities chosen under the new organic law took office; the UES archival study places the new university government formed by the Comisión Normalizadora in 1973."
+    },
+    {
+      "id": "el-salvador-decreto-legislativo-n-108-de-1978-1978",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Replaced the provisional university administration with an interim board and called on the University General Assembly to elect new authorities.",
+      "evidenceUrl": "https://repositorio.ues.edu.sv/server/api/core/bitstreams/14e37153-9e8f-420b-8382-175de94ad0e6/content",
+      "evidenceQuote": "\"Reformas a la Ley Orgánica de la UES\" DL N°108 en Diario Oficial N°236, Tomo 261, del 19 de diciembre de 1978 ... El 3 de febrero de ese año ... se llevó a cabo la elección de autoridades",
+      "note": "Removed from the authoring table and from research/layers/r16-g1.json; audit item set to out-of-scope. The decree amended the 1972 organic law only to swap the CAPUES provisional council for an interim board and have the General Assembly elect authorities (done 3 February 1979): transitional internal governance of one institution already covered, with no new body, program or level rule (round 8 operating-rule ruling; internal rules of a covered institution are duplicates). The end of CAPUES it brought is already the 1978 yearEnd of el-salvador-decreto-legislativo-n-247-de-1977-1977. Its yearEnd 1999 was also wrong: that is the repeal of the organic law, while the interim board ended in 1979."
+    }
+  ]
+}
