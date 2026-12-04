@@ -1,0 +1,95 @@
+{
+  "base": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T23:00:00Z",
+  "results": [
+    {
+      "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
+      "entry": {
+        "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
+        "entryType": "documented",
+        "name": "Free Textbook Commission (creation decree)",
+        "nameLocal": "Decreto que crea la Comisión Nacional de Libros de Texto Gratuitos",
+        "acronym": "CONALITEG",
+        "country": "mexico",
+        "instrument": {
+          "type": "decree",
+          "reference": "DOF 13/02/1959"
+        },
+        "yearStart": 1959,
+        "yearEnd": 1980,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Created a national commission that produced and handed out free textbooks so that primary education would be free of charge in practice.",
+        "summaryLong": "The 1959 decree created the National Free Textbook Commission (Comisión Nacional de los Libros de Texto Gratuitos, CONALITEG) to produce and hand out free textbooks, so that primary education would be free of charge in practice and not only in law. The first free and mandatory textbooks reached primary schools in 1960.",
+        "objectives": [
+          "Make primary education free of charge in practice by giving students their textbooks",
+          "Produce and distribute free textbooks to primary schools across the country"
+        ],
+        "mechanisms": "A national commission produced uniform textbooks and handed them out to primary school students at no cost, and their use was mandatory.",
+        "evidenceQuality": "emerging",
+        "impactSummary": "One study uses a shift-share instrumental variable design that links 1960 literacy rates to the textbook rollout, with census data and the Mexican Health and Aging Study for cohorts born from 1930 to 1965. The program increased literacy, years of education and late-life cognitive engagement, and improved cognition among adults from lower socioeconomic backgrounds in childhood. It is the only causal estimate found, and it measures long-run effects decades after exposure.",
+        "keyOutcomes": [
+          {
+            "metric": "Literacy and years of education",
+            "effect": "Increased for exposed cohorts",
+            "source": "Aguila and Aranda 2026"
+          },
+          {
+            "metric": "Late-life cognitive engagement",
+            "effect": "Increased",
+            "source": "Aguila and Aranda 2026"
+          },
+          {
+            "metric": "Late-life cognition",
+            "effect": "Improved for adults with lower early-life socioeconomic status",
+            "source": "Aguila and Aranda 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Emma Aguila and Rodrigo Aranda",
+            "year": 2026,
+            "title": "Causal effect of mandatory elementary education textbooks on literacy and cognition of low socioeconomic status older adults",
+            "methodology": "instrumental-variables",
+            "journal": "Social Science and Medicine",
+            "doi": "10.1016/j.socscimed.2026.119724",
+            "url": "https://europepmc.org/article/MED/42664748",
+            "keyFinding": "For cohorts born from 1930 to 1965, the 1960 introduction of free and mandatory textbooks increased literacy, years of education and late-life cognitive engagement, and improved cognition for those with lower early-life socioeconomic status."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://sidof.segob.gob.mx/notas/getNewsletter/13-02-1959/Matutina/196156",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://dof.gob.mx/nota_detalle.php?codigo=5489950&fecha=12/07/2017",
+            "label": "Diario Oficial de la Federación",
+            "accessed": "2026-11-30"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/documented/fixes-16.json"
+        }
+      },
+      "applied": [
+        "affectedPopulations: removed secondary; Article 2(I) of the 1959 decree assigns the commission textbooks for primary education (libros de texto destinados a la educación primaria)",
+        "summaryShort and mechanisms: past tense, the instrument is ended (1980)",
+        "summaryLong: the body’s name as Article 1 gives it, Comisión Nacional de los Libros de Texto Gratuitos",
+        "sources: added the 13 February 1959 Diario Oficial issue that prints the decree"
+      ],
+      "skipped": [
+        "nameLocal: kept \"Decreto que crea la Comisión Nacional de Libros de Texto Gratuitos\"; that is the decree’s own title in the 13 February 1959 Diario Oficial (DECRETO que crea la Comisión Nacional de Libros de Texto Gratuitos); only Article 1 adds \"de los\" to the body’s name"
+      ]
+    }
+  ]
+}
