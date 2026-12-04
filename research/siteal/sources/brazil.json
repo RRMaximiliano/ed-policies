@@ -105,6 +105,24 @@
     "fetchedAt": "2026-12-04",
     "checks": {}
   },
+  "https://dichistoriasaude.coc.fiocruz.br/wiki_dicionario/index.php?title=ESCOLA_DE_CIRURGIA_DA_BAHIA": {
+    "status": 504,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Escola de Cirurgia da Bahia": false,
+      "18 de fevereiro de 1808": false
+    }
+  },
+  "https://dichistoriasaude.coc.fiocruz.br/wiki_dicionario/index.php?title=FACULDADE_DE_MEDICINA_E_FARM%C3%81CIA_DO_RIO_DE_JANEIRO": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "cadeira de anatomia, em 2 de abril de 1808": true,
+      "marco da criação da Escola Anatômica, Cirúrgica e Médica do Rio de Janeiro": true
+    }
+  },
   "https://documents.worldbank.org/curated/en/144031468223163630/pdf/multi-page.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -241,6 +259,16 @@
       "Institui o Salário-Educação": true
     }
   },
+  "https://legis.senado.leg.br/norma/391703/publicacao/15722522": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1232 G": true,
+      "2 DE JANEIRO DE 1891": true,
+      "Conselho de Instrucção Superior": true
+    }
+  },
   "https://legis.senado.leg.br/norma/437836": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -267,6 +295,33 @@
       "Em 2007, foi instituído o Programa Escola Acessível": false
     },
     "error": "curl: (56) Recv failure: Connection reset by peer"
+  },
+  "https://mapa.an.gov.br/index.php/assuntos/15-dicionario/57-dicionario-da-administracao-publica-brasileira-do-periodo-colonial/171-escola-anatomica-cirurgica-e-medica-do-rio-de-janeiro": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Foi criada pelo decreto de 2 de abril de 1808": false,
+      "cadeira de anatomia no Hospital Real Militar": false
+    }
+  },
+  "https://mapa.an.gov.br/index.php/dicionario-primeira-republica/1544-faculdades-de-medicina-da-bahia-e-do-rio-de-janeiro": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "3 de outubro de 1832": false,
+      "transformou as academias médico-cirúrgicas em faculdades de medicina": false
+    }
+  },
+  "https://mapa.an.gov.br/index.php/dicionario-primeira-republica/565-reparticao-geral-dos-telegrafos": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "23, de 30 de outubro de 1891": false,
+      "extinguiu a Secretaria de Estado dos Negócios da Instrução Pública": false
+    }
   },
   "https://mapa.an.gov.br/index.php/ultimas-noticias/1654-legislacao-educacional-cem-anos-da-reforma-joao-luis-alves-rocha-vaz": {
     "status": 200,
@@ -312,6 +367,16 @@
     "checks": {
       "ProBNCC-EM": true,
       "foi descontinuado em maio de 2021": true
+    }
+  },
+  "https://periodicos.sbu.unicamp.br/ojs/index.php/histedbr/article/download/8639594/7163": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1890": true,
+      "a Reforma Leôncio de Carvalho vigorou até o início da República": true,
+      "Reforma Benjamin Constant": true
     }
   },
   "https://periodicos.ufs.br/revec/article/download/20573/15442/64878": {
@@ -420,6 +485,16 @@
     },
     "error": "curl: (6) Could not resolve host: portal.mec.gov.br"
   },
+  "https://repositorio.enap.gov.br/server/api/core/bitstreams/e92dd90d-330f-45c5-a498-6c27263b0218/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Escola de Cirurgia da Bahia": false,
+      "18 de fevereiro de 1808": true,
+      "Escola de Cirurgia": true
+    }
+  },
   "https://repositorio.enap.gov.br:443/bitstream/1/550/1/092_02_Programa%20dinheiro%20direto.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -435,6 +510,17 @@
     "fetchedAt": "2026-12-02",
     "checks": {
       "O Reuni foi encerrado em 2012": true
+    }
+  },
+  "https://revistahorizontes.usf.edu.br/horizontes/article/download/1917/1004?inline=1": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1134": true,
+      "Decreto n.": true,
+      "30 de março de 1853": true,
+      "Faculdades de Direito": true
     }
   },
   "https://rondonia.ro.gov.br/seduc/dados-abertos/programas/programa-tempo-de-aprender/": {
@@ -627,6 +713,16 @@
       "aprovado pelo CONANDA em dezembro de 2010": true
     }
   },
+  "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2943460&filename=Tramitacao-INC+443%2F2024": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": true,
+      "criado pelo Decreto Imperial nº 1.428": true,
+      "de 24 de janeiro de 1891": true
+    }
+  },
   "https://www.cnabrasil.org.br/senar": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -652,6 +748,19 @@
     "fetchedAt": "2026-12-03",
     "checks": {
       "O Prouca foi descontinuado em 2013": true
+    }
+  },
+  "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/documentos/constituicao-para-o-imperio-do-brasil": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Art. 179": true,
+      "instrucção primaria": false,
+      "25 de março de 1824": true,
+      "foi substituída pela de 1891": true,
+      "Ato Adicional de 1834": true,
+      "instrução primária e gratuita": true
     }
   },
   "https://www.gov.br/capes/en/access-to-information/actions-and-programs/basic-education-teaching-qualification/pibid/history": {
@@ -2117,6 +2226,24 @@
       "Redação dada pela Emenda Constitucional nº 59, de 2009": true
     }
   },
+  "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao34.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "O ensino religioso será de freqüência facultativa": true,
+      "16 DE JULHO DE 1934": true
+    }
+  },
+  "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Será leigo o ensino ministrado nos estabelecimentos públicos": true,
+      "24 DE FEVEREIRO DE 1891": true
+    }
+  },
   "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc59.htm": {
     "status": 200,
     "contentType": "text/html",
@@ -2458,6 +2585,15 @@
       "o velho CNE cedeu lugar ao novo CNE": true
     }
   },
+  "https://www.scielo.br/scielo.php?pid=S0101-73302013000300006&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "essa lei permaneceu letra morta": true,
+      "colocou o ensino primário sob a jurisdição das Províncias": true
+    }
+  },
   "https://www.sed.sc.gov.br/wp-content/uploads/2024/04/Portaria-649-10-de-julho-2018.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2512,6 +2648,16 @@
     "checks": {
       "realizada pelo Inep desde 1990": true,
       "Saeb": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/carreg_sn/anterioresa1824/cartaregia-39555-29-dezembro-1815-569931-publicacaooriginal-93096-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "29 DE DEZEMBRO DE 1815": true,
+      "crear um curso completo de Cirurgia nessa Cidade": true,
+      "para servir interinamente de Estatutos": true
     }
   },
   "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-4105-11-fevereiro-1942-414724-publicacaooriginal-1-pe.html": {
@@ -2574,6 +2720,97 @@
       "616, DE 9 DE JUNHO DE 1969": true,
       "Centro Nacional de Aperfeiçoamento de Pessoal para Formação Profissional": false,
       "Centro Nacional de Aperfeiçoamento de Pessoal para a Formação Profissional": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1134-30-marco-1853-558786-publicacaooriginal-80354-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "30 de Março de 1853": true,
+      "Cursos Juridicos serão constituidos em Faculdades de Direito": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1331-a-17-fevereiro-1854-590146-publicacaooriginal-115292-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "17 DE FEVEREIRO DE 1854": true,
+      "reforma do ensino primario e secundario do Municipio da Côrte": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1387-28-abril-1854-590272-publicacaooriginal-115439-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "28 de Abril de 1854": true,
+      "Dá novos Estatutos ás Escolas de Medicina": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-1428-12-setembro-1854-508506-publicacaooriginal-1-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "12 DE SETEMBRO DE 1854": true,
+      "Imperial Instituto dos meninos cegos": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-346-19-abril-1890-513750-publicacaooriginal-1-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "19 de Abril de 1890": true,
+      "Instrucção Publica, Correios e Telegraphos": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-7031-a-6-setembro-1878-548011-publicacaooriginal-62957-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "6 DE SETEMBRO DE 1878": true,
+      "cursos nocturnos para adultos": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-7247-19-abril-1879-547933-publicacaooriginal-62862-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "19 DE ABRIL DE 1879": true,
+      "completamente livre o ensino primario e secundario": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-7684-6-marco-1880-546874-publicacaooriginal-61438-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "6 DE MARÇO DE 1880": true,
+      "Fica creada no municipio da Côrte uma Escola Normal": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-8025-16-marco-1881-546192-publicacaooriginal-60106-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "16 DE MARÇO DE 1881": true,
+      "novo Regulamento para a Escola Normal": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-981-8-novembro-1890-515376-publicacaooriginal-1-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Regulamento da Instrucção Primaria e Secundaria do Districto Federal": true,
+      "8 de Novembro de 1890": true,
+      "cursos nocturnos": false
     }
   },
   "https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-3890-1-janeiro-1901-521287-norma-pe.html": {
@@ -2858,6 +3095,45 @@
       "extinta Fundação Nacional para Educação de Jovens e Adultos": true
     }
   },
+  "https://www2.camara.leg.br/legin/fed/decret_sn/anterioresa1824/decreto-39662-1-abril-1813-570187-publicacaooriginal-93334-pe.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto de 1º de abril de 1813": true,
+      "para que lhe sirva de Estatutos": true,
+      "Approva o plano dos Estudos de Cirurgia": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1824-1899/lei-23-30-outubro-1891-507888-publicacaooriginal-1-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "30 DE OUTUBRO DE 1891": true,
+      "Ministerios ou repartições extinctas por esta lei": true,
+      "dos negocios da instrucção": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1824-1899/lei-26-30-dezembro-1891-545784-publicacaooriginal-59166-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Supprimido o Conselho de Instrucção Superior": true,
+      "para o exercicio de 1892": true,
+      "30 DE DEZEMBRO DE 1891": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1824-1899/lei-85-20-setembro-1892-541262-publicacaooriginal-44822-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "20 DE SETEMBRO DE 1892": true,
+      "instrucção primaria": true
+    }
+  },
   "https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-174-6-janeiro-1936-556088-publicacaooriginal-75752-pl.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -3002,6 +3278,17 @@
       "coordenar o processo de avaliação dos cursos de graduação": true
     }
   },
+  "https://www2.camara.leg.br/legin/fed/lei_sn/1824-1899/lei-37274-3-outubro-1832-563716-publicacaooriginal-87775-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "3 de Outubro de 1832": true,
+      "Academias Medico-cirurgicas": true,
+      "3 de outubro de 1832": true,
+      "Academias Medico-cirurgicas do Rio de Janeiro, e da Bahia serão denominadas Escolas, ou Faculdades de Medicina": true
+    }
+  },
   "https://www2.camara.leg.br/legin/fed/lei_sn/1824-1899/lei-38398-15-outubro-1827-566692-publicacaooriginal-90222-pl.html": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -3009,6 +3296,24 @@
     "checks": {
       "15 de outubro de 1827": true,
       "escolas de primeiras letras": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/lei_sn/1824-1899/lei-38401-11-agosto-1827-566698-publicacaooriginal-90225-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "11 de Agosto de 1827": true,
+      "Cursos de sciencias Juridicas": true
+    }
+  },
+  "https://www2.camara.leg.br/legin/fed/leimp/1824-1899/lei-16-12-agosto-1834-532609-publicacaooriginal-14881-pl.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "12 DE AGOSTO DE 1834": true,
+      "Sobre instrução pública e estabelecimentos próprios a promovê-la": true
     }
   },
   "https://www2.camara.leg.br/legin/fed/medpro/1998/medidaprovisoria-1715-3-setembro-1998-365524-publicacaooriginal-1-pe.html": {
