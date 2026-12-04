@@ -56,6 +56,11 @@ const PGN27 = 'https://www.mef.gov.py/sites/default/files/2026-09/Proyecto_PGN_2
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'books.google.com') return 'Google Books (1942 edition)';
+  if (h === 'periodicos.uem.br') return 'Diálogos (Universidade Estadual de Maringá)';
+  if (h === 'enef.edu.py') return 'Escuela Nacional de Educación Física';
+  if (h === 'silpy.congreso.gov.py') return 'Congreso Nacional (legislative information system)';
+  if (h === 'cultura.gov.py') return 'Secretaría Nacional de Cultura';
   if (h === 'realidad-de-la-ayuda.s3.amazonaws.com') return 'Evaluación final del Programa PRODEPA';
   if (h === 'bibliotecanacional.gov.py') return 'Biblioteca Nacional del Paraguay';
   if (h === 'www.snpp.edu.py') return 'Servicio Nacional de Promoción Profesional';
@@ -804,6 +809,54 @@ const G = [
     note: "The national library bibliography lists the ministry’s plan as a 1984 preliminary edition; González Torres (1990) also calls it the plan of 1983, and no approval instrument was found, so the year is the earliest dated edition. The preceding decree of 1983 approved system objectives. The titled term ended in 1994." },
   // Round 14 second read: Ley 1265/1987 (SNPP) removed as a duplicate. It amends Ley 253/1971, which
   // created the same service with the same mandate; the 1971 entry already covers SNPP under its amended rules.
+
+  // Round 16 recoveries.
+  {
+    name: "Secondary and Commercial Education Regulations",
+    nameLocal: "Decreto Nº 11.089",
+    instrument: {"type": "decree", "reference": "Decreto Nº 11.089 de 1942"},
+    yearStart: 1942,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["secondary"],
+    summary: "Regulated secondary and commercial schooling, including school administration, teachers’ duties, and student discipline.",
+    yearUrl: "https://books.google.com/books/about/Decreto_no_11_089_por_el_cual_se_estable.html?id=vHS7AAAAIAAJ",
+    yearExpect: ["Decreto no. 11.089", "1942"],
+    statusUrl: "https://periodicos.uem.br/ojs/index.php/Dialogos/article/download/45760/pdf/",
+    statusExpect: ["El decreto que lo derogó, en 2003", "derogación del decreto 11089/42"],
+    note: "The digitized official publication dates the decree to 1942. Velázquez Seiferheld documents its repeal in 2003 after continued application in the early 2000s, but does not name the repealing decree, and none was found (Decree 468/2003, which regulates Law 1725, was not shown to repeal it). The end year is left out until the repealing decree is named.",
+  },
+  {
+    name: "National School of Physical Education",
+    nameLocal: "Escuela Nacional de Educación Física",
+    instrument: {"type": "decree", "reference": "Decreto-Ley Nº 22.458, de 9 de octubre de 1947"},
+    yearStart: 1947,
+    active: true,
+    types: ["governance", "teacher-reform", "tvet"],
+    pops: ["tertiary", "teachers"],
+    summary: "Creates the National School of Physical Education as a higher education institution for physical education teachers and sports technicians, within a reorganization of the ministry’s physical education offices.",
+    yearUrl: "https://enef.edu.py/v2/index.php/la-institucion/",
+    yearExpect: ["22.458 del 9 de octubre de 1947", "establecimiento de Enseñanza Superior"],
+    statusUrl: "https://enef.edu.py/v2/index.php/historia/",
+    statusExpect: ["En 1947, mediante el Decreto Ley N° 22.458", "Actualmente, la ENEF es una institución de educación superior"],
+    note: "The school was founded on 28 August 1943 by the armed forces; Decree-Law 22.458 of 9 October 1947 reorganized the ministry’s physical education, sports and scouting offices and created the school as a higher education establishment, so it is the creating public instrument. No consolidated text is online: active status rests on the school’s current pages and a congressional technical report that cite the decree-law as its founding instrument, and on the school’s operation under the Education Ministry (since 2005 under the Higher Education Directorate).",
+    urls: ["https://silpy.congreso.gov.py/web/descarga/informetecnicojuridico-101804?preview="],
+  },
+  {
+    name: "Public Instruction Mandate of the Literary Patriotic Society",
+    nameLocal: "Sociedad Patriótica Literaria",
+    instrument: {"type": "decree", "reference": "Bando de 6 de enero de 1812 y acuerdo de 8 de enero de 1812 de la Junta Superior Gubernativa"},
+    yearStart: 1812,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Entrusted the Literary Patriotic Society with directing public instruction under Paraguay’s first governing junta.",
+    yearUrl: "https://cultura.gov.py/2011/05/el-bando-del-6-de-enero-de-1812/",
+    yearExpect: ["8 de enero de 1812", "corporación a la que se encomendó la dirección de la instrucción pública"],
+    statusUrl: "https://cultura.gov.py/2011/05/el-bando-del-6-de-enero-de-1812/",
+    statusExpect: ["La Sociedad Patriótica Literaria tuvo vida efímera"],
+    note: "The bando set out the Junta’s project and the subsequent meeting founded the society. The National Secretariat of Culture documents its brief existence but gives no dissolution date.",
+  },
 ];
 
 await author({ country: 'paraguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });

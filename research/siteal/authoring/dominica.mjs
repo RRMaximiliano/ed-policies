@@ -83,7 +83,7 @@ const gaps = [
     summary: "Replaced the elementary education law and made provision for secondary education.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/10/28/78/00093/UF00102878_00093.pdf",
     yearExpect: ["Education Ordinance, 1949", "No. 3 of 1949"],
-    note: "The 1964 Dominica Herald still identifies No. 3 of 1949. A UWI legal comparison cites Chapter 103 and the 1997 Act expressly repeals that chapter. No revised-law table or cross-citation securely identifies Chapter 103 as No. 3 of 1949.",
+    note: "The 1950 UN return confirms No. 3 of 1949. The 1997 Act and later legal accounts identify the repealed law as Cap. 103. The Documentation Centre holds the 1961 revision, but no accessible chapter header ties those two identifiers together.",
   },
   {
     name: "Dominica Agricultural Scholarship Ordinance",
@@ -94,7 +94,7 @@ const gaps = [
     types: ["tvet", "financing"],
     pops: ["tertiary"],
     summary: "Provided for an agricultural scholarship.",
-    note: "The UK’s 1949 UN return lists the ordinance by name. The legal yearbook and Dominica’s digitized laws did not supply the scholarship provisions or an instrument that repealed or replaced it.",
+    note: "The UN return references the Government Printer’s 1949 ordinances. The Dominica Documentation Centre identifies print gazettes beginning in 1938 and the 1961 laws, but the scholarship ordinance’s substantive provisions and end or continuation remain unverified.",
   },
   {
     name: 'Education Trust Fund Act',

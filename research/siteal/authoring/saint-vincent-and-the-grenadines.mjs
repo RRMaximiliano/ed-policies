@@ -72,7 +72,7 @@ const G = [
     summary: "Governed schooling through the education authorities and denominational boards of management.",
     yearUrl: "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/3423.pdf?VersionId=6sBjUIQJjllF9ixu0W1FzDOLOLtcDNoj",
     yearExpect: ["St. Vincent 1937", "The Education Ordinance"],
-    note: "The Commonwealth Secretariat identifies this as the principal ordinance. The 2006 Act establishes the repeal of Act No. 22 of 1992. The 2009 revision inventories and the 2026 account of the new digitization effort yielded no text of the 1992 Act or link to the 1937 ordinance.",
+    note: "The Commonwealth Secretariat names the 1937 principal ordinance, and the government’s 2008 report describes the Education Act of 1992 as the new framework. The Nova Law presentation URL does not resolve, and the Ministry’s 2006 Act points to the 1992 Act without reproducing its repeals.",
   },
   {
     name: "Pupil Teachers’ Centres",

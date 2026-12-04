@@ -1,0 +1,44 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "dominican-republic-decreto-num-5375-1914",
+      "verdict": "OK",
+      "current": "Restored the University of Santo Domingo by converting the Instituto Profesional into the university.",
+      "evidenceUrl": "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
+      "evidenceQuote": "transforma por decreto Núm. 5375 al Instituto Profesional, en Universidad de Santo Domingo, siendo clausurada el 1916 como consecuencia de la intervención Norteamérica",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1916,
+          "evidenceUrl": "https://map.gob.do/COEDOM/Home/Details/159?Ruta=1",
+          "note": "The official history dates the university's closure to 1916; under the settled rule a closure ends the founding instrument in the year it took effect."
+        }
+      ],
+      "note": "Not a duplicate of dominican-republic-ley-num-602-1859 (the 1859 restoration law that was never executed) or of the 1918 University Teaching Law. Layer institution confirmed."
+    },
+    {
+      "id": "dominican-republic-orden-departamental-num-86-1918",
+      "verdict": "OK",
+      "current": "Set the framework for rural rudimentary schools, which provided three years of primary schooling and sought to reduce illiteracy.",
+      "evidenceUrl": "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+      "evidenceQuote": "Ordenanza N° 186’30, que “derogaba toda otra disposición que le sea contraria”, esto es, que dejaba sin efecto la Orden N° 86 emitida en 1918 por el coronel Lane",
+      "note": "Alfonseca (2022) dates the order to October 1918 (the earlier audit had 1917) and describes the rural rudimentary school it set up, a three-year programme with agriculture and school gardens, as a national programme of the occupation government; the 1930 ordinance superseded it. In scope as the instrument that set up a national type of school, not a curriculum alone. Layer framework kept."
+    },
+    {
+      "id": "dominican-republic-orden-general-num-1-1919",
+      "verdict": "OK",
+      "current": "Authorized guardians to form school societies and assigned the societies responsibility for providing sites and maintaining school buildings.",
+      "evidenceUrl": "https://rmhe.somehide.org/index.php/revista/article/download/391/454",
+      "evidenceQuote": "Frente a sus pares de 1919, las Asociaciones de Amigos de las Escuelas establecidas en 1931",
+      "note": "Order published in Listín Diario on 4 April 1919; it created local Popular Education Societies with duties to supply school sites and buildings. Alfonseca treats the 1931 Associations of Friends of Schools as the replacement of their 1919 predecessors ('sus antecesoras'): a named successor, if not a repeal clause. Kept, marginal. Layer framework kept."
+    }
+  ],
+  "spotChecks": [
+    "dominican-republic-ley-num-89-1931 matches (Ley núm. 89, transfer to the General Superintendency, 1931)",
+    "dominican-republic-proyecto-de-formacion-profesional-1985 matches (Vocational Training Project, 1985)"
+  ]
+}

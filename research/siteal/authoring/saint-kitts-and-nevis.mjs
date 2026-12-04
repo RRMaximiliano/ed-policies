@@ -25,6 +25,10 @@ const sustainableDevelopmentApproval = "https://sknis.gov.kn/2025/12/29/federal-
 const sustainableDevelopmentUpdate = "https://www.sknis.gov.kn/2026/05/29/st-kitts-and-nevis-pioneers-education-for-sustainable-development-with-unesco-support/";
 
 function label(url) {
+  if (url === "https://www.thestkittsnevisobserver.com/oas-recognized-for-work-on-skills-program/") return "The St. Kitts-Nevis Observer";
+  if (url === "https://www.oas.org/dil/AgreeAlpha-S.htm") return "Organization of American States";
+  if (url === "https://files.eric.ed.gov/fulltext/ED414096.pdf") return "Early Childhood Care and Education Directory, Latin America and the Caribbean";
+  if (url === "https://planipolis.iiep.unesco.org/sites/default/files/ressources/st_kitts_nevis_white_paper_ed_development_and_policy_2009-2019.pdf") return "Saint Kitts and Nevis Ministry of Education, White Paper 2009–2019";
   const host = new URL(url).hostname;
   if (host === "nia.gov.kn") return "Nevis Island Administration, Department of Statistics";
   if (host === "nevisblog.com") return "St. Kitts and Nevis Information Service (NevisBlog copy)";
@@ -46,6 +50,38 @@ function label(url) {
 }
 
 const G = [
+  // Round 16 recoveries from the historical audit.
+  {
+    name: "Early Childhood Development Unit",
+    nameLocal: "Early Childhood Development Unit",
+    instrument: {"type": "program", "reference": "Establishment of the Early Childhood Development Unit"},
+    yearStart: 1978,
+    active: true,
+    types: ["early-childhood", "governance"],
+    pops: ["early-childhood"],
+    summary: "Registers and licenses early childhood facilities and monitors and supervises early childhood providers.",
+    statusUrl: "https://education.gov.kn/early-learning/",
+    statusExpect: ["The Early Childhood Development Unit", "registering and licensing all early childhood facilities"],
+    urls: ["https://education.gov.kn/2025/05/27/ecdu-in-gear-to-highlight-40-years-of-providing-opportunities-for-the-federations-children/"],
+    note: "Round 16 second read: held for year. The founding year rests on the 1990s ECCE directory (1978), against a 1981 predecessor unit and 1984 and 1985 anniversaries; the 2025 ministry item counts editions of Child Month, not years of the unit. No founding instrument.",
+  },
+  {
+    name: "Non-Formal Youth Skills Training Programme",
+    nameLocal: "Non-Formal Youth Skills Training Programme",
+    instrument: {"type": "program", "reference": "Government launch of the Youth Skills Training Programme with OAS and USAID support"},
+    yearStart: 1986,
+    active: false,
+    types: ["tvet", "adult-ed"],
+    pops: ["all"],
+    summary: "Provided short occupational training and employment support for out-of-school and unemployed young people.",
+    yearUrl: "https://planipolis.iiep.unesco.org/sites/default/files/ressources/st_kitts_nevis_white_paper_ed_development_and_policy_2009-2019.pdf",
+    yearExpect: ["Youth Skills Training Programme (YSTP)", "The YSTP had been in operation since 1986"],
+    statusUrl: "https://www.thestkittsnevisobserver.com/oas-recognized-for-work-on-skills-program/",
+    statusExpect: ["On Jan. 1, 2007, the National Skills Training Programme replaced the Non-formal Youth Skills Training Programme"],
+    note: "The White Paper names the national programme, dates its launch, and identifies its restructuring into the National Skills Training Programme. Reporting from the successor programme’s 2008 graduation dates the switch to 1 January 2007. The 1989 OAS sub-agreement transferred funds to an existing programme.",
+    yearEnd: 2007,
+    urls: ["https://www.oas.org/dil/AgreeAlpha-S.htm"],
+  },
   // Round 14 education instruments, 1970-1989.
   // Round 12 historical instruments.
   {

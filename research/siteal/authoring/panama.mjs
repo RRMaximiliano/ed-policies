@@ -874,6 +874,19 @@ const G = [
     statusUrl: "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=46453",
     statusExpect: ["Esta ley derogó la ley 40 de 1 de diciembre de 2005"],
   },
+  {
+    name: "Bolivarian University founding decree",
+    nameLocal: "Decreto 50 de 1926",
+    instrument: {"type":"decree","reference":"Decreto 50 de 22 de junio de 1926"},
+    yearStart: 1926,
+    active: false,
+    types: ["governance","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Established the Bolivarian University of Panama on paper as a higher education institution that would incorporate existing professional schools.",
+    statusUrl: "https://www.unachi.ac.pa/assets/descargas/planificacion/doc-3-informe_nacional_educacion_superior-consejo_rectores.pdf",
+    statusExpect: ["se creó el Consejo Universitario","tampoco se materializó"],
+    note: "Held in the round 16 second read (yearUrl removed): the online sources say only that an executive decree of 1926 created the university; the number and date (Decree 50 of 22 June 1926) rest on an offline citation of Estudios (1927) with no copy online, and 22 June is the Amphictyonic Congress anniversary the university was meant to mark. Legispan (via Justia) lists Decreto Ejecutivo 19 of 19 March 1926, Gaceta Oficial 4838, on higher education, a candidate that could not be read. The text published in Estudios (January-February 1927, p. 15) identifies Decree 50 of 22 June 1926, correcting the audit citation. The IESALC national report says the university never materialized. The report traces the existing professional schools into the 1935 university but gives no date when the 1926 decree ceased to have effect.",
+  },
 ];
 
 await author({ country: 'panama', label, dup: DUP, drop: DROP, kept: K, gaps: G });

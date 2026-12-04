@@ -912,6 +912,23 @@ const G = [
     statusExpect: ["se cancela la autorización de funcionamiento de la Universidad Militar de El Salvador","cese la suspensión de los efectos de los actos reclamados"],
     note: "The court records the 1999 withdrawal of authorization and later proceedings. A named repealer for Decree 946 and the exact effective closure date were not verified.",
   },
+  // Round 16 held period items.
+  {
+    name: "University of El Salvador intervention decree",
+    nameLocal: "Decreto Legislativo n.º 41 de 1972",
+    instrument: {"type":"decree","reference":"Decreto Legislativo 41 de 19/07/1972, D.O. 134, Tomo 236"},
+    yearStart: 1972,
+    yearEnd: 1973,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Removed the university authorities, repealed the 1951 Organic Law and placed the university under an interim commission until new authorities took office.",
+    yearUrl: "https://es.wikisource.org/wiki/Decreto_legislativo_de_intervenci%C3%B3n_militar_en_la_Universidad_de_El_Salvador",
+    yearExpect: ["Decreto Legislativo No. 41, del 19 de julio de 1972","Comisión"],
+    statusUrl: "https://repositorio.ues.edu.sv/server/api/core/bitstreams/14e37153-9e8f-420b-8382-175de94ad0e6/content",
+    statusExpect: ["nuevo gobierno universitario propiciado por la Comisión Normalizadora en 1973"],
+    note: "The decree expressly ended the commission's mandate when replacement authorities took office under the new Organic Law. The UES archival history places formation of the new university government in 1973.",
+  },
 ];
 
 await author({ country: 'el-salvador', label, dup: DUP, drop: DROP, kept: K, gaps: G });

@@ -36,6 +36,7 @@ function label(url) {
   if (host === 'www.haiti.org') return 'Embassy of Haiti (MENFP strategy copy)';
   if (host === 'fne.gouv.ht') return 'Fonds national de l’éducation';
   if (host === 'infp.gouv.ht') return 'Institut national de la formation professionnelle';
+  if (host === "fr.wikisource.org") return "Beaubrun Ardouin, Études sur l’histoire d’Haïti";
   if (host.endsWith('pncs.gouv.ht')) return 'Programme national de cantines scolaires';
   if (host.endsWith('onape.gouv.ht')) return 'Office national de partenariat en éducation';
   if (host.endsWith('omrh.gouv.ht') || host === 'assets.cdn.filesafe.space') return 'Le Moniteur';
@@ -374,9 +375,19 @@ export const G = [
     statusExpect: ['Décret du 30 mars 1982', 'Dans le prolongement de cette réforme', 'Cadre d’orientation curriculaire pour le système éducatif haïtien'],
     note: 'The signed decree establishes the three cycles and Creole-language instruction. The MENFP 2024 curriculum framework cites the decree and explicitly continues the work of the Bernard reform.',
   },
-  { name: 'Decree reorganizing vocational training', nameLocal: 'Décret réorganisant la formation professionnelle d’Haïti', yearStart: 1985,
-    yearUrl: INFP, yearExpect: ['décret du 14 mars 1985', 'politique nationale de formation professionnelle'],
-    note: "Article 34 of the 2014 executive bill explicitly proposed repealing the 1985 decree. The INFP history dates the enacted successor to 2018 but gives no repeal clause. The enacted text is needed to verify whether Article 34 survived.",
+  {
+    name: "Decree reorganizing vocational training",
+    nameLocal: "Décret réorganisant la formation professionnelle d’Haïti",
+    instrument: {"type": "decree", "reference": "Décret du 14 mars 1985, Le Moniteur no 23 du 25 mars 1985"},
+    yearStart: 1985,
+    yearEnd: 2018,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["all"],
+    summary: "Set vocational training standards and put ministry-run training institutions under the national training institute, with supervision of private providers.",
+    yearUrl: "https://mit-ayiti.net/wp-content/uploads/2023/06/Haiti-Pacte-National-Education-GTEF-2010-1.pdf",
+    yearExpect: ["décret du 14 mars 1985", "réorganisant la formation professionnelle en Haïti", "tous les établissements publics de formation professionnelle", "établissements privés de formation professionnelle et d’enseignement technique"],
+    note: "Round 16 second read: held for status. The INFP history dates the 2018 law that makes INFP the regulator but does not say it repealed or replaced the 1985 decree; the Gabaud account, Swiss evaluation and MENFP circular cited in the earlier note are not among the checked sources. The enacted 2018 text and its repeal clause are still needed.",
   },
   { name: 'National School Meals Programme', nameLocal: 'Programme national de cantines scolaires', acronym: 'PNCS', yearStart: 1997, active: true,
     instrument: { type: 'program', reference: 'Programme national de cantines scolaires, established 25 July 1997' },
@@ -900,6 +911,37 @@ export const G = [
     statusUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
     statusExpect: ["En mars 1991, par arrêté présidentiel", "crée le Bureau National d’Alphabétisation"],
     note: "The national CONFINTEA report dates the handover from ONPEP. The original creating instrument could not be located. Round 14 second read: yearEnd 1991 dropped; the report says the president created the Bureau National d’Alphabétisation in March 1991 to prepare a new campaign but does not say it replaced ONECA, so no successor is named. Ended: literacy passed to a Secretariat of State in 1994.",
+  },
+
+  // Round 16 period audit.
+  {
+    name: "Reorganization of the Polytechnic School of Haiti",
+    nameLocal: "Décret-loi du 19 septembre 1947",
+    instrument: {"type": "decree", "reference": "Décret-loi du 19 septembre 1947 dénommant l’École des sciences appliquées École polytechnique"},
+    yearStart: 1947,
+    yearEnd: 1961,
+    active: false,
+    types: ["governance", "tvet"],
+    pops: ["tertiary"],
+    summary: "Reorganized the School of Applied Sciences as the Polytechnic School and established sections for civil engineering, architecture, and mechanics and electricity.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07979/02-03-1969.pdf",
+    yearExpect: ["19 Septembre 1947", "Ecole Polytechnique", "Section de Génie Civil"],
+    statusUrl: "https://admission.ueh.edu.ht/entites/details/3",
+    statusExpect: ["Ecole Polytechnique", "absorbée par la Faculté des Sciences à partir de 1961"],
+    note: "The 1969 gazette cites the 19 September decree-law and its three sections. The university’s admissions profile dates the transition to the Faculty of Sciences in 1961.",
+  },
+  {
+    name: "Founding of the Academy of Haiti",
+    nameLocal: "Académie d’Haïti",
+    instrument: {"type": "decree", "reference": "Ordre du président Jean-Pierre Boyer, annoncé dans Le Télégraphe en 1823"},
+    yearStart: 1823,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established a public academy in Port-au-Prince to teach subjects including medicine and law.",
+    statusUrl: "https://fr.wikisource.org/wiki/%C3%89tudes_sur_l%E2%80%99histoire_d%E2%80%99Ha%C3%AFti/Tome_9/4.5",
+    statusExpect: ["cette Académie fut bientôt réduite", "École de médecine attachée à l’hôpital militaire"],
+    note: "Round 16 second read: held for the creating instrument. Ardouin dates the opening (15 January 1823), the internal rules (approved 15 March) and the later reduction to a medical school, but names no creating act; the presidential order in Le Télégraphe given in the reference is not in any cited source.",
   },
 ];
 

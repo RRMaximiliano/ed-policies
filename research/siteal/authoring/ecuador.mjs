@@ -55,6 +55,10 @@ const ARCHIVO = 'https://archivo.asambleanacional.gob.ec/';
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h.endsWith(".epn.edu.ec")) return "Escuela Politécnica Nacional";
+  if (h === "www2.congreso.gob.pe") return "Congreso del Perú, Centro de Documentación y Biblioteca";
+  if (h === "repositoriointerculturalidad.ec") return "Repositorio Interculturalidad, Abya Yala collection";
+  if (h === "oralidadmodernidad.org") return "Oralidad Modernidad, Ecuador EIB country report";
   if (h === "utb.edu.ec") return "Universidad Técnica de Babahoyo";
   if (h === "www.ueb.edu.ec") return "Universidad Estatal de Bolívar";
   if (h === "rdigital.ueb.edu.ec") return "Universidad Estatal de Bolívar, digital repository";
@@ -1411,6 +1415,71 @@ const G = [
     statusExpect: ["Ley Constitutiva", "6909", "mediante el cual obtuvo la actual denominación", "2025"],
     urls: ["https://dspace.utpl.edu.ec/bitstream/123456789/4421/1/TesisVeronicaRemache.pdf"],
     note: "Article 1 of the Polytechnic Statute cites the founding law, no. 6909 in the statute and 69-09 in the legislative archive. It was issued on 18 April and published on 7 May 1969. ESPOCH's cooperation agreement with UNLP in 2025 cites the law as its legal basis and identifies the 1973 decree as a change of name.",
+  },
+  // Round 16: historical policies recovered from the period audit.
+  {
+    name: "Reorganization of the National Polytechnic School",
+    nameLocal: "Decreto Supremo Nº 998",
+    acronym: "EPN",
+    instrument: {"type":"decree","reference":"Decreto Supremo Nº 998 de 04/06/1946, Registro Oficial 609"},
+    yearStart: 1946,
+    active: true,
+    types: ["governance","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Renamed the Higher Polytechnic Institute and established the National Polytechnic School's mandate for scientific teaching, research and consultation.",
+    yearUrl: "https://bibdigital.epn.edu.ec/bitstream/15000/5270/1/T1677.pdf",
+    yearExpect: ["El 4 de Junio de 1946","998, se vuelve a tomar el nombre de Escuela"],
+    statusUrl: "https://webhistorico.epn.edu.ec/wp-content/uploads/2024/08/codificacion_normativo_-_agosto_2024-signed.pdf",
+    statusExpect: ["Decreto Supremo 998","La Escuela Politécnica Nacional será una Institución Científica"],
+    note: "The 1945 decree had set up the separate Higher Polytechnic Institute. Decree 998 set the school's autonomy in relation to the ministry and its scientific mandate. The August 2024 research regulation cites those functions as a legal basis.",
+  },
+  {
+    name: "Creation of Higher Normal Institutes",
+    nameLocal: "Decreto Nº 2113 de 1975",
+    instrument: {"type":"decree","reference":"Decreto Nº 2113 de 13 de marzo de 1975"},
+    yearStart: 1975,
+    yearEnd: 1991,
+    active: false,
+    types: ["teacher-reform","governance"],
+    pops: ["teachers","tertiary"],
+    summary: "Authorized the Ministry of Education to create ten higher normal institutes to train teachers, seven public and three private.",
+    yearUrl: "https://revistas.uasb.edu.ec/index.php/ree/es/article/download/1252/3445",
+    yearExpect: ["2.113 de 13 de marzo de 1975","creación de diez institutos normales superiores"],
+    statusUrl: "https://dspace.utpl.edu.ec/bitstream/123456789/5811/3/UTPL_Arellano_Pena_Nelly_Teresa_371X2572.pdf",
+    statusExpect: ["se convirtieron en Institutos Pedagógicos","acuerdo Ministerial Nº 459/91"],
+    note: "Fabara identifies the 1975 authorization. The teacher education account at UTPL identifies ministerial agreement 459/91 as the instrument that converted the normal institutes into pedagogical institutes.",
+  },
+  {
+    name: "Education and Culture Law of 1977",
+    nameLocal: "Ley de Educación y Cultura",
+    instrument: {"type":"decree","reference":"Decreto Nº 1903 de 01/11/1977, Registro Oficial 461"},
+    yearStart: 1977,
+    yearEnd: 1983,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Extended free and compulsory schooling through the first cycle of secondary education, establishing nine years of basic education.",
+    yearUrl: "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/07187EFCB768D1FD05257EC00060CCED/%24FILE/17_Ley_educ_127_ecuador.pdf#page=11",
+    yearExpect: ["Ley de Educación y Cultura expedida por Decreto No. 1903","noviembre de 1977"],
+    statusUrl: "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/07187EFCB768D1FD05257EC00060CCED/%24FILE/17_Ley_educ_127_ecuador.pdf#page=11",
+    statusExpect: ["Deróganse la Ley de Educación y Cultura","Registro Oficial No. 461"],
+    note: "The Congress of Peru's library holds Law 127 of 1983, whose final article names the 1977 decree, its promulgation and the 1978 amendment, and expressly repeals both instruments.",
+    urls: ["https://repositorio.puce.edu.ec/bitstreams/b11fa534-750f-4ac3-a57b-486cb20018c1/download"],
+  },
+  {
+    name: "Rural Intercultural Bilingual Education Project",
+    nameLocal: "Asesoramiento para la implementación de la Escuela Rural Bilingüe Intercultural del Proyecto EBI",
+    acronym: "PEBI",
+    instrument: {"type":"program","reference":"Convenio de cooperación Ecuador y República Federal de Alemania de 12/12/1984"},
+    yearStart: 1984,
+    active: false,
+    types: ["indigenous-ed","access"],
+    pops: ["indigenous","rural","primary"],
+    summary: "Piloted Kichwa-medium primary schooling in rural Ecuador, produced bilingual teaching materials and advised the national bilingual education directorate.",
+    yearUrl: "https://repositoriointerculturalidad.ec/jspui/bitstream/123456789/9562/1/Educaci%C3%B3n%20intercultural%20biling%C3%BCe%2022%3Amayo%3A2018.pdf#page=72",
+    yearExpect: ["12 de diciembre de 1984","Asesoramiento para la implementación de la Escuela Rural Bilingüe Intercultural"],
+    note: "Round 16 second read: held for status. Rodríguez Cruz (2018) dates the 12 December 1984 cooperation agreement, but no source gives the project closing year: PIE 47-48 marks only the end of the third main phase (1995-1999), and the 2000 GTZ, UNICEF and DINEIB agreement is not called its successor. A bilateral project needs its signing and closing years, as a loan does.",
+    urls: ["https://oralidadmodernidad.org/storage/OM_Estado_Situacion_Educacion_Intercultural_Biling%C3%BCe_Ecuador.pdf#page=22"],
   },
 ];
 

@@ -1,0 +1,32 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "cuba-decreto-ley-de-20-de-marzo-de-1936-1936",
+      "verdict": "OK",
+      "current": "Restored university autonomy at the University of Havana after its suspension in 1935.",
+      "evidenceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf",
+      "evidenceQuote": "fueron reintegrados a sus cátedras dos años más tarde en virtud de la sexta disposición transitoria del Decreto-Ley de 20 de marzo de 1936 sobre Autonomía Universitaria",
+      "note": "Year confirmed by the BNJM history. Fits the existing chain: cuba-decreto-2059-de-1933-1933 (autonomy, ended 1935), cuba-decreto-ley-de-2-de-julio-de-1935-1935 (suspension, ended 1936), this restoration. Ended without yearEnd is allowed: Revista Convivencia says university autonomy disappeared with the January 1962 Higher Education Reform Law, a reason in a source; the 1937 Ley Docente (still held) is the likely earlier successor, not sourced."
+    },
+    {
+      "id": "cuba-maestros-voluntarios-1959",
+      "verdict": "OK",
+      "current": "Recruited and trained volunteers to teach in remote communities.",
+      "evidenceUrl": "https://www.marxists.org/espanol/tematica/partidos/cuba/pcc/1er-congreso/informe-del-cc-al-1er-congreso.pdf",
+      "evidenceQuote": "al llamado de la Revolución marcharon a las montañas 3 mil maestros voluntarios, que eran maestros normalistas y jóvenes de estudios completos o incompletos de educación media, que más tarde se organizaron en la Brigada de Maestros de Vanguardia \"Frank País\"",
+      "note": "The held reason (no closure) is answered as far as the rule needs: the first PCC congress report says the volunteers were later organized into the Frank País vanguard teachers brigade, a reason for ended. No year is sourced, so no yearEnd. Program layer confirmed."
+    },
+    {
+      "id": "cuba-resolucion-ministerial-num-10349-1960",
+      "verdict": "UNDERSTATES",
+      "current": "Created an institute to organize continuing training for teachers.",
+      "proposedSummary": "Created the Higher Institute of Education as the ministry's body for training and upgrading serving teachers, with experimental centers for teaching research.",
+      "evidenceUrl": "https://www.eumed.net/libros-gratis/2011b/975/975.pdf",
+      "evidenceQuote": "Ocurre por medio de la R/M 10349 / 60 la creación del Instituto Superior de Educación (ISE), como organismo de capacitación y perfeccionamiento docente que dentro de sus 16 funciones organiza Centros Experimentales para la investigación pedagógica; tres años más tarde en 1963 mediante la R/M 237/63, se reorganizó la institución y se denominó Instituto de Superación Educacional",
+      "note": "yearEnd 1963 accepted under the round 6 rule for an institution whose founding instrument was replaced: R/M 237/63 reorganized and renamed the institute (later the IPE, 1980, extinguished in 1991-1992). A ministerial resolution that creates a national body, so not an operating rule."
+    }
+  ]
+}

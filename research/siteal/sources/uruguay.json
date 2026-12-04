@@ -19,6 +19,16 @@
       "hasta el 2024 denominada AcreditaCB": true
     }
   },
+  "https://archive.org/download/historiadealescu00arau/historiadealescu00arau_djvu.txt": {
+    "status": 200,
+    "contentType": "text/plain; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Establecimiento  de  la  Escuela  Normal": true,
+      "16  de  1827": true,
+      "según  el  método  lancasteriano": true
+    }
+  },
   "https://archivo.mides.gub.uy/33720/compromiso-cumplido": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -143,6 +153,14 @@
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-04",
     "checks": {}
+  },
+  "https://es.scribd.com/document/497886142/Demarco-Alejandro-Tesis": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "normativo que en los hechos se extendió hasta la desaparición del IIP en 1875": false
+    }
   },
   "https://eva.interior.udelar.edu.uy/pluginfile.php/27490/mod_folder/content/0/ANEP_2008_Historia%20de%20educaci%C3%B3n%20secundaria%201935-2008.pdf?forcedownload=1": {
     "status": 200,
@@ -403,7 +421,20 @@
       "acreditado sistema de enseñanza mutua": true,
       "14 de abril de 1875": true,
       "decreto": true,
-      "Comisión de Instrucción Pública": true
+      "Comisión de Instrucción Pública": true,
+      "13 de marzo de 1848": true,
+      "Reglamento Provisorio": true,
+      "Varela que lo suprime": true
+    }
+  },
+  "https://revista.liberato.com.br/revista/article/download/1070/566": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Tomás Julián Ortiz": true,
+      "16 de julio de 1849": true,
+      "creación de una Escuela Normal": true
     }
   },
   "https://revistafiguras.acatlan.unam.mx/index.php/figuras/article/view/335/741": {
@@ -758,6 +789,17 @@
       "Ley N° 3939": false
     },
     "error": "curl: (28) Failed to connect to www.colibri.udelar.edu.uy port 443 after 20005 ms: Timeout was reached"
+  },
+  "https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/21696/2/Demarco%2C%20Alejandro-Tesis.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "13 de marzo de 1848": false,
+      "Reglamento Provisorio de la Enseñanza Primaria": false,
+      "normativo que en los hechos se extendió hasta la desaparición del IIP en 1875": false
+    },
+    "error": "curl: (28) Failed to connect to www.colibri.udelar.edu.uy port 443 after 20011 ms: Timeout was reached"
   },
   "https://www.colibri.udelar.edu.uy/jspui/bitstream/20.500.12008/22400/1/Oro%C3%B1o%2C%20Mariela%20tesis%20doctorado.pdf": {
     "status": 0,

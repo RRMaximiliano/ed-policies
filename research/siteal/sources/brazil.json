@@ -117,6 +117,15 @@
       "Política Nacional de Educação Infantil": true
     }
   },
+  "https://cev.org.br/biblioteca/iii-plano-setorial-educacao-cultura-desportoo-1980-1985/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "III Plano Setorial de Educação, Cultura e Desporto": true,
+      "Editora MEC. Brasil 1980": true
+    }
+  },
   "https://consuni.ufrj.br/2012/02/07/legislacao/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -229,6 +238,22 @@
       "BR- Fundescola I": true,
       "Closing:": true,
       "06/30/2001": true
+    }
+  },
+  "https://dominiopublico.mec.gov.br/pesquisa/DetalheObraDownload.do?co_midia=2&co_obra=28000&select_action=": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Em 1972 foi aprovado o I Plano Setorial de Educação e Cultura": false
+    }
+  },
+  "https://educa.fcc.org.br/scielo.php?lng=en&pid=S2176-66812021000300723&script=sci_arttext": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Sua efemeridade se deve mais à sua interrupção, em 1964": true
     }
   },
   "https://egov.df.gov.br/wp-content/uploads/2024/04/Plano-Distrital-pela-Primeira-Infancia-2a-edicao-2023-2032.pdf": {
@@ -361,6 +386,15 @@
     "checks": {
       "Decreto-Lei nº 228 de 28/02/1967": true,
       "Revogação Permanente da Norma no Todo": true
+    }
+  },
+  "https://legis.senado.leg.br/norma/552048/publicacao/15716520": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "O primeiro Plano Nacional de Educação surgiu em 1962": true,
+      "conjunto de metas quantitativas e qualitativas": true
     }
   },
   "https://lucasdorioverde.mt.gov.br/arquivos/userfiles/educacao/RELATORIO_DE_GESTAO/RELATORIO_DE_GESTAO_2017_2020_FINAL_22_12.pdf": {
@@ -569,6 +603,13 @@
     },
     "error": "curl: (6) Could not resolve host: portal.mec.gov.br"
   },
+  "https://portal.mec.gov.br/seb/arquivos/pdf/Pro_cons/guia_consulta.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {},
+    "error": "curl: (6) Could not resolve host: portal.mec.gov.br"
+  },
   "https://portal.mec.gov.br/seb/arquivos/pdf/pol_inf_eduinf.pdf": {
     "status": 0,
     "contentType": null,
@@ -606,6 +647,15 @@
       "O Reuni foi encerrado em 2012": true
     }
   },
+  "https://repositorio.unb.br/bitstream/10482/19344/1/2015_Jos%C3%A9RicardoAlbern%C3%A1sLima.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Em 1972 houve o Plano Setorial de Educação e Cultura": true,
+      "PARECER CEB": true
+    }
+  },
   "https://revistahorizontes.usf.edu.br/horizontes/article/download/1917/1004?inline=1": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -617,6 +667,16 @@
       "Faculdades de Direito": true
     }
   },
+  "https://riep.inep.gov.br/server/api/core/bitstreams/5f5e8bbc-669e-4ee1-8fa7-8af5e7c4c935/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "junho de 1983": true,
+      "Programa de Avaliação da Reforma Universitária": true,
+      "Em 1984, o Paru foi desativado": true
+    }
+  },
   "https://rondonia.ro.gov.br/seduc/dados-abertos/programas/programa-tempo-de-aprender/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -625,6 +685,15 @@
       "280": true,
       "19 de fevereiro de 2020": true,
       "Programa Tempo de Aprender": true
+    }
+  },
+  "https://rubi.casaruibarbosa.gov.br/handle/20.500.11997/6312?locale-attribute=en": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1980": true,
+      "III Plano Setorial de Educação, Cultura e Desporto": true
     }
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P006243": {
@@ -1164,6 +1233,14 @@
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-04",
     "checks": {}
+  },
+  "https://www.gov.br/fnde/pt-br/acesso-a-informacao/institucional/biblioteca/media/publicacoes-sistema/dissertacao-de-mestrado-em-educacao-andreia-couto-ribeiro.pdf/@@display-file/file": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Plano Nacional de Educação de 1962, abandonado": true
+    }
   },
   "https://www.gov.br/fnde/pt-br/acesso-a-informacao/legislacao/resolucoes/2007/resolucao-cd-fnde-no-6-de-24-de-abril-de-2007": {
     "status": 200,
@@ -2776,6 +2853,14 @@
       "Instituto Nacional de Pedagogia": false
     }
   },
+  "https://www.scielo.br/j/ea/a/K7qGYkTrDXZB5VHJfprtdKF/?format=pdf&ilang=pt_BR&lang=pt": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "a partir de 1962, substituiu o Conselho Nacional de Educação": true
+    }
+  },
   "https://www.scielo.br/j/edreal/a/ZfQNWd8ByRDbYLL6NCjm48F/?lang=pt": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -2792,6 +2877,12 @@
     "checks": {
       "PRONINFE foi criado em 1989 pela Portaria nº 549": true
     }
+  },
+  "https://www.scielo.br/j/ep/a/yPdqfZ5rJ7G6TCVnmLsnrMC/?format=html&lang=pt&ilang=en": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
   },
   "https://www.scielo.br/j/er/a/mz9gFhhfVSGx5Zv6qGWHVLq/?lang=pt": {
     "status": 200,
@@ -2837,6 +2928,14 @@
     "checks": {
       "17 DE JUNHO DE 2021": true,
       "Programa Institucional de Fomento e Indução da Inovação": true
+    }
+  },
+  "https://www.senado.leg.br/publicacoes/anais/pdf/Anais_Republica/1962/1962%20Livro%204.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "substituiu o já existente Conselho Nacional de Educação": false
     }
   },
   "https://www.sijur.com.br/dou/2025/07/25/portaria-mec-538-gabinete-do-ministro.html": {
@@ -3488,7 +3587,10 @@
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
     "fetchedAt": "2026-12-04",
-    "checks": {}
+    "checks": {
+      "LEI Nº 174, DE 6 DE JANEIRO DE 1936": true,
+      "Plano nacional de educação": true
+    }
   },
   "https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-378-13-janeiro-1937-398059-publicacaooriginal-1-pl.html": {
     "status": 200,
@@ -3729,6 +3831,16 @@
       "LEI Nº 4.464": true,
       "9 DE NOVEMBRO DE 1964": true,
       "ficando revogados o Decreto-Lei nº 4.105": true
+    }
+  },
+  "https://www2.uesb.br/projeto/rehme/wp-content/uploads/2024/03/Educacao-nas-mensagens-presidenciais-vol.-II.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Plano Setorial de Educação e Cultura que define a politica educacional para o triénio 1972/74": true,
+      "do III Plano Setorial": true,
+      "para o período 1980-1985": true
     }
   }
 }

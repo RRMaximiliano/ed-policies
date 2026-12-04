@@ -1,0 +1,42 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "guatemala-ley-constitutiva-de-la-republica-de-guatemala-1879",
+      "verdict": "UNDERSTATES",
+      "current": "Made primary instruction compulsory and required nationally funded primary schooling to be secular and free.",
+      "proposedSummary": "Made primary instruction compulsory and made the instruction the state provided free and secular.",
+      "evidenceUrl": "https://revistasguatemala.usac.edu.gt/omc/article/download/3857/3557",
+      "evidenceQuote": "se destacan la obligatoriedad de la enseñanza primaria y la gratuidad y carácter laico de la impartida por el Estado ... \"Mientras la Asamblea Nacional Constituyente dicta la nueva carta fundamental, se declaran en vigor los títulos I, II, III, V y VI de la Constitución existente antes de las reformas del once de julio de mil novecientos treinta y cinco\" ... El 11 de marzo de 1945, se decreta y sanciona la Constitución de la República",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": "1944",
+          "correct": "1945",
+          "evidenceUrl": "https://revistasguatemala.usac.edu.gt/omc/article/download/3857/3557",
+          "note": "Decree 18 of the Revolutionary Government Junta (28 November 1944) repealed the Constitution but kept Titles I, II, III, V and VI, as they stood before the 1935 reforms, in force until a new charter. Title II (De las Garantías) begins at article 16, so article 18 governed until the Constitution of 11 March 1945. statusExpect rechecked with check-urls."
+        }
+      ],
+      "note": "Kept under the lead ruling on constitution articles: article-specific and substantive (it put compulsory primary and free, secular state instruction into the constitution, after the 1875 and 1879 organic laws had legislated them). The current summary narrowed the free and secular clause to nationally funded primary schooling; the source applies it to the instruction the state provides."
+    },
+    {
+      "id": "guatemala-misiones-ambulantes-de-cultura-inicial-1946",
+      "verdict": "OK",
+      "current": "Sent mobile teams to remote communities to provide basic literacy, health education and agricultural instruction.",
+      "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+      "evidenceQuote": "se instituyen por medio del Acuerdo Gubernativo de fecha 23 de mayo de 1946, las Misiones Ambulantes de Cultura Inicial ... \"En junio de 1952 el departamento de Misiones Culturales pasó a formar parte de la Dirección General de Educación Fundamental\"",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Executive decree-law of May 1946",
+          "correct": "Acuerdo gubernativo de 23 de mayo de 1946",
+          "evidenceUrl": "https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf",
+          "note": "The ILO account (1949) calls it a decree-law of May 1946; the USAC history dates it to the Acuerdo Gubernativo of 23 May 1946. Added the USAC history to urls."
+        }
+      ],
+      "note": "Year 1946 confirmed by the contemporaneous ILO account. yearEnd 1954 accepted as a program end with a reason in a source: the USAC political science study lists the missions among the education policies suppressed after the 1954 counterrevolution. The note now also records the 1952 transfer of the missions department into the Dirección General de Educación Fundamental (an administrative move, not an end). The decree number Villagrán Kramer gives for the suppression is not in any linked source, so it is not cited."
+    }
+  ]
+}

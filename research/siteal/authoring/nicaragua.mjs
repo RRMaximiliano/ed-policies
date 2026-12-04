@@ -50,6 +50,7 @@ if (h === 'files.eric.ed.gov') return 'U.S. Office of Education (ERIC copy)';
   if (h === 'siteal.iiep.unesco.org') return 'SITEAL (IIEP-UNESCO)';
   if (h === 'uil.unesco.org') return 'MINED (report hosted by UNESCO)';
   if (h === 'www.leybook.com') return 'La Gaceta (Leybook transcription)';
+  if (h === 'faolex.fao.org') return 'La Gaceta (FAOLEX copy)';
   if (h === 'sajurin.enriquebolanos.org') return 'Biblioteca Enrique Bolaños, legal archive';
   if (h === 'nicaragua.justia.com') return 'La Gaceta (Justia transcription)';
   if (h === 'www.una.edu.ni') return 'Universidad Nacional Agraria';

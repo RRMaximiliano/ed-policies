@@ -1,0 +1,49 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "brazil-lei-n-174-1936",
+      "verdict": "OK",
+      "current": "Reconstituted the National Council of Education and assigned it responsibility for drafting a national education plan.",
+      "evidenceUrl": "https://www.scielo.br/j/ea/a/K7qGYkTrDXZB5VHJfprtdKF/?format=pdf&ilang=pt_BR&lang=pt",
+      "evidenceQuote": "Conselho Federal de Educação (CFE) que, a partir de 1962, substituiu o Conselho Nacional de Educação (CNE) criado na reforma dos anos 30",
+      "note": "Held for the end of the law's mandate. Law text (6 January 1936): art. 2 gives the council the drafting of the national education plan and art. 16 abolishes the 1931 council once the new one is installed, so this is a refounding with a new mandate, not a duplicate of brazil-decreto-n-19-850-1931 (which ends in 1937). The successor is named: the Federal Council of Education created by the 1961 LDB (brazil-lei-de-diretrizes-e-bases-da-educacao-nacional-1961), in place from 1962. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "brazil-plano-nacional-de-educacao-de-1962-1962",
+      "verdict": "OVERSTATES",
+      "current": "Set national targets for school coverage and teacher qualifications and rules for allocating federal education funds.",
+      "proposedSummary": "Set quantitative and qualitative targets for schooling to be reached over eight years and rules for distributing federal education funds.",
+      "evidenceUrl": "https://legis.senado.leg.br/norma/552048/publicacao/15716520",
+      "evidenceQuote": "Era basicamente um conjunto de metas quantitativas e qualitativas a serem alcançadas num prazo de oito anos. Em 1965, sofreu uma revisão ... Em 1966, uma nova revisão ... introduziu importantes alterações na distribuição dos recursos federais",
+      "note": "Held for the end year. Ended status rests on a source: Amâncio and Castioni say the plan was interrupted in 1964 ('abortado pelos militares em 1964'), and its eight-year horizon (1963 to 1970) has passed; the Senate history records revisions in 1965 and 1966, so yearEnd stays out as the author left it. Teacher qualifications are not named in the recorded sources. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "brazil-i-plano-setorial-de-educacao-e-cultura-1972-1974-1972",
+      "verdict": "OK",
+      "current": "Set education ministry priorities for 1972 to 1974, including wider access to schooling under the first national development plan.",
+      "evidenceUrl": "https://www2.uesb.br/projeto/rehme/wp-content/uploads/2024/03/Educacao-nas-mensagens-presidenciais-vol.-II.pdf",
+      "evidenceQuote": "elaborou-se o Plano Setorial de Educação e Cultura que define a politica educacional para o triénio 1972/74, no qual a educação é considerada instrumento de democratização pela universalização do ensino",
+      "note": "Held for 1971 versus 1972. No approving instrument was found this time either; the author's note cited an MEC study that is on no recorded URL, so the note now says the year is the first of the titled term, as for brazil-ii-plano-setorial-de-educacao-e-cultura-1975-1975, and that the MEC printing may be from 1971. Kept on that precedent; listed among the least sure rows. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "brazil-iii-plano-setorial-de-educacao-cultura-e-1980",
+      "verdict": "OK",
+      "current": "Set education, culture and sport priorities for 1980 to 1985, with basic education measures focused on low-income urban and rural populations.",
+      "evidenceUrl": "https://www2.uesb.br/projeto/rehme/wp-content/uploads/2024/03/Educacao-nas-mensagens-presidenciais-vol.-II.pdf",
+      "evidenceQuote": "para o período 1980-1985, do III Plano Setorial de Educação e Cultura, constituído das seguintes linhas principais de atuação: educação no meio rural educação nas periferias urbanas",
+      "note": "The MEC edition (Centro Esportivo Virtual record) is dated 1980 and the 1984 message gives the 1980 to 1985 term with priority for low-income strata. Titled-term plan, ended. Layer checked against CLAUDE.md: unchanged."
+    },
+    {
+      "id": "brazil-programa-de-avaliacao-da-reforma-universitaria-1983",
+      "verdict": "OVERSTATES",
+      "current": "Surveyed students, faculty and administrators to assess how universities had implemented the higher education reform.",
+      "proposedSummary": "Studied how higher education institutions had carried out the university reform, with institutional self-evaluation as one instrument; it was deactivated in 1984 without its results being published.",
+      "evidenceUrl": "https://riep.inep.gov.br/server/api/core/bitstreams/5f5e8bbc-669e-4ee1-8fa7-8af5e7c4c935/content",
+      "evidenceQuote": "em junho de 1983, teve início o Programa de Avaliação da Reforma Universitária (Paru) ... propondo como um dos instrumentos dessa avaliação interna a autoavaliação. Em 1984, o Paru foi desativado ... os resultados obtidos ... não foram divulgados",
+      "note": "Held for the end year; both recorded sources date the deactivation to 1984 (the Educação e Pesquisa study: 'Um ano depois de iniciado, o PARU foi desativado'). The survey of students, faculty and administrators is in neither source. The 'INEP' source is a 2013 UnB master's thesis held in INEP's repository; the note now says so. Layer checked against CLAUDE.md: unchanged."
+    }
+  ]
+}

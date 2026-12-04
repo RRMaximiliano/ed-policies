@@ -44,6 +44,7 @@ function label(url) {
   if (h.endsWith('.worldbank.org')) return "World Bank project database";
   if (h === 'postgrados.cusam.edu.gt') return 'Proyección Científica (Centro Universitario de San Marcos)';
   if (h.endsWith('usac.edu.gt')) return 'Universidad de San Carlos de Guatemala';
+  if (h === 'archivos.juridicas.unam.mx') return 'International Labour Office (UNAM digital library)';
   if (h === 'cdn.cienciapolitica.usac.glifos.net') return 'Universidad de San Carlos de Guatemala (historical study)';
   if (h.endsWith('mineduc.gob.gt')) return 'Ministerio de Educación (MINEDUC)';
   if (h.endsWith('segeplan.gob.gt')) return 'Secretaría de Planificación y Programación de la Presidencia (SEGEPLAN)';
@@ -876,6 +877,41 @@ const G = [
     statusUrl: "https://www.oacnudh.org/wp-content/uploads/2021/05/TOMO-1.pdf",
     statusExpect: ["entre el 1980 el 1984, el Proyecto de Educación","Programa Nacional de Educación Bilingüe"],
     note: "The OHCHR and ASIES report dates implementation to 1980-1984. PRONEBI was authorized under Acuerdo Gubernativo 1093-84 and began operating in 1985.",
+  },
+  // Round 16 held period items.
+  {
+    name: "Mobile Basic Education Missions",
+    nameLocal: "Misiones Ambulantes de Cultura Inicial",
+    instrument: {"type":"program","reference":"Acuerdo gubernativo de 23 de mayo de 1946"},
+    yearStart: 1946,
+    yearEnd: 1954,
+    active: false,
+    types: ["adult-ed","access"],
+    pops: ["rural","indigenous"],
+    summary: "Sent mobile teams to remote communities to provide basic literacy, health education and agricultural instruction.",
+    yearUrl: "https://archivos.juridicas.unam.mx/www/bjv/libros/16/7616/6_7616.pdf",
+    yearExpect: ["en mayo de 1946","Misiones Ambulantes de Cultura Inicial"],
+    statusUrl: "https://cdn.cienciapolitica.usac.glifos.net/digital/cedec09499.pdf",
+    statusExpect: ["Con la Contrarrevolución de 1954","fueron suprimidas algunas políticas educativas como las Misiones Ambulantes de Cultura Inicial"],
+    urls: ["https://biblioteca.usac.edu.gt/tesis/07/07_2420_v2.pdf"],
+    note: "The contemporaneous ILO account dates the creating instrument to May 1946 (it calls it a decree-law); a USAC history gives it as the Acuerdo Gubernativo of 23 May 1946. In June 1952 the missions department passed to the Dirección General de Educación Fundamental; the USAC political science study records the missions among the policies suppressed after the 1954 counterrevolution, the source of yearEnd. Round 16 second read: instrument reference corrected.",
+  },
+  {
+    name: "Constitutional compulsory primary instruction (1879)",
+    nameLocal: "Ley Constitutiva de la República de Guatemala, artículo 18",
+    instrument: {"type":"law","reference":"Ley Constitutiva de 11/12/1879, art. 18"},
+    yearStart: 1879,
+    yearEnd: 1945,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Made primary instruction compulsory and made the instruction the state provided free and secular.",
+    yearUrl: "https://biblioteca.usac.edu.gt/tesis/04/04_13672.pdf",
+    yearExpect: ["Ley Constitutiva de la República de Guatemala","11 de diciembre de 1879","artículo 18"],
+    statusUrl: "https://revistasguatemala.usac.edu.gt/omc/article/download/3857/3557",
+    statusExpect: ["Se deroga la Constitución de la República","se declaran en vigor los títulos I, II, III, V y VI","El 11 de marzo de 1945, se decreta y sanciona la Constitución de la República","en el Título II “De las Garantías”, específicamente en el artículo 16"],
+    note: "The entry covers only the education guarantee in Article 18. Decree 18 of the Revolutionary Government Junta (28 November 1944) repealed the 1879 Constitution but kept its Titles I, II, III, V and VI, as they stood before the 1935 reforms, in force until a new constitution was issued. Article 18 sits in Title II (Garantías, from article 16), so the clause governed until the Constitution of 11 March 1945. Round 16 second read: yearEnd moved from 1944 to 1945.",
+    urls: [],
   },
 ];
 

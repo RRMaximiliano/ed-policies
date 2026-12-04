@@ -55,6 +55,8 @@ const norm = (id) => ({ yearUrl: BJ(id), yearExpect: lcYear(id), statusUrl: BJ(i
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.scielo.cl") return "Historia, Pontificia Universidad Católica de Chile (SciELO)";
+  if (h === "transparencia.mineduc.cl") return "Ministerio de Educación (Gobierno Transparente)";
   if (h === 'sence.gob.cl') return 'Servicio Nacional de Capacitación y Empleo (SENCE)';
   if (h === 'www.cooperativa.cl' && url.includes('mandatosgraldet.pdf')) return 'Cámara de Diputados (copy at Cooperativa)';
   if (h === 'www.tecnicoprofesional.mineduc.cl' && url.includes('/DR-DL-3166_')) return 'Ministerio de Educación, Educación Técnico Profesional';
@@ -1134,6 +1136,37 @@ const G = [
     statusUrl: "https://www.revistadeeducacion.cl/hitos-de-la-historia-del-mineduc/",
     statusExpect: ["30 de noviembre de 1927", "creó definitivamente el", "Ministerio de Educación Pública"],
     note: "The education ministry’s history dates its replacement to the third ministries law, DFL 7912 of 1927.",
+  },
+  // Round 16: recovered historical landmarks.
+  {
+    name: "National Regulation for Consolidated Schools",
+    nameLocal: "Decreto 22.454",
+    instrument: {"type":"decree","reference":"Decreto 22.454 de 1963"},
+    yearStart: 1963,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","secondary","rural"],
+    summary: "Established a national regulatory framework for consolidated schools that brought different levels of schooling together in one institution.",
+    yearUrl: "https://www.scielo.cl/pdf/historia/v57n2/0717-7194-historia-57-02-0155.pdf",
+    yearExpect: ["1963","Decreto N.º 22454","escuelas consolidadas"],
+    statusUrl: "https://www.museodelaeducacion.gob.cl/sites/www.museodelaeducacion.gob.cl/files/2021-11/%C2%ABLa%20emancipaci%C3%B3n%20de%20la%20escuela%20rural%20a%C3%BAn%20no%20ha%20llegado%C2%BB.%20Historia%20de%20la%20educaci%C3%B3n%20primaria%20rural%20en%20Chile%20%281920-1970%29.pdf",
+    statusExpect: ["supresión de las escuelas consolidadas","en 1974"],
+    note: "Pérez Navarro’s history, published by the national heritage service, dates suppression of the consolidated-school arrangement to 1974. The legal end year is omitted because the repeal or replacement instrument was not located.",
+  },
+  {
+    name: "Teacher Training and Normal School Reorganization Decree",
+    nameLocal: "Decreto Ley 353",
+    instrument: {"type":"decree","reference":"Decreto Ley 353 de 1974, modificado por Decreto Ley 1564 de 1976"},
+    yearStart: 1974,
+    active: true,
+    types: ["teacher-reform","governance"],
+    pops: ["teachers"],
+    summary: "Places teacher training and teaching degrees in state and recognized private universities, creates a coordinating council, and sets how universities take in eligible normal-school students.",
+    yearUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1974-03-15.0.0%23&nombrearchivo=DL-353_15-MAR-1974&radioExportar=Normas",
+    yearExpect: ["Decreto Ley 353","11 de Marzo de 1974","SISTEMA DE FORMACION DOCENTE"],
+    statusUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1976-10-19.0.0%23&nombrearchivo=DL-353&radioExportar=Normas",
+    statusExpect: ["Decreto Ley 353","Tipo Versión: Última Versión De : 19-OCT-1976","Universidades del Estado"],
+    note: "Ley Chile’s current consolidated text is the 19 October 1976 version (amended by Decree-Law 1564), and its record marks the decree not repealed; article 1 still places teacher training in the universities. The ministry’s transparency register, cited before, only records gazette publication (its SI column), so it is not status evidence. The completed normal-school measures are distinct from the decree’s continuing legal status.",
   },
 ];
 

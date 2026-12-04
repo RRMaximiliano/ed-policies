@@ -39,6 +39,8 @@ function label(url) {
   const u = new URL(url);
   const h = u.hostname;
   const p = u.pathname;
+  if (h === 'archive.org' && p.includes('/historiadealescu00arau/')) return 'Orestes Araújo, Historia de la escuela uruguaya (Internet Archive)';
+  if (h === 'revista.liberato.com.br') return 'Revista Liberato';
   if (h === 'ojs.fhce.edu.uy') return 'Contemporánea (Universidad de la República)';
   if (h === 'www.pedeciba.edu.uy') return 'PEDECIBA';
   if (h === 'archivosdocumentales.udelar.edu.uy') return 'Archivo General de la Universidad de la República';
@@ -582,6 +584,39 @@ const G = [
     yearUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=814b7b54-477a-4c25-b3bf-6be05412069d&filters=%7B%22oper_num%22%3A%22UR0058%22%7D", yearExpect: ["UR0058", "1980-09-11"],
     statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1028574637-32804", statusExpect: ["19 de enero de 1984", "canceló la operación"],
     note: "The IDB execution report’s cancellation section gives January 1984, corroborated by the Udelar archival study and contemporary press. The report’s summary gives 1985, which conflicts with both." },
+
+  // Round 16 recoveries.
+  {
+    name: "State Normal School Founding Decree",
+    nameLocal: "Decreto de 16 de mayo de 1827 (Escuela Normal)",
+    instrument: {"type": "decree", "reference": "Decreto de 16 de mayo de 1827, Establecimiento de la Escuela Normal"},
+    yearStart: 1827,
+    active: false,
+    types: ["governance", "teacher-reform"],
+    pops: ["teachers"],
+    summary: "Established a normal school for Lancaster-method teacher training and made study there or an examination a qualification for schoolteachers.",
+    yearUrl: "https://archive.org/download/historiadealescu00arau/historiadealescu00arau_djvu.txt",
+    yearExpect: ["Establecimiento  de  la  Escuela  Normal", "16  de  1827", "según  el  método  lancasteriano"],
+    statusUrl: "https://revista.liberato.com.br/revista/article/download/1070/566",
+    statusExpect: ["Tomás Julián Ortiz", "16 de julio de 1849", "creación de una Escuela Normal"],
+    note: "Araújo reproduces the 1827 founding decree separately from the decree expanding primary schools. Scagliola dates opening to 1829, traces the original school through its last director and records a new normal school authorized in 1849. The first school’s exact closure date is unverified.",
+  },
+  {
+    name: "Provisional Regulations for Primary Education",
+    nameLocal: "Reglamento Provisorio de la Enseñanza Primaria",
+    instrument: {"type": "decree", "reference": "Reglamento Provisorio de la Enseñanza Primaria, de 13 de marzo de 1848"},
+    yearStart: 1848,
+    active: false,
+    types: ["governance", "access"],
+    pops: ["primary", "teachers"],
+    summary: "Regulated primary education under the Institute of Public Instruction.",
+    yearUrl: "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",
+    yearExpect: ["13 de marzo de 1848", "Reglamento Provisorio"],
+    statusUrl: "https://revista.fder.edu.uy/index.php/rfd/article/download/197/219/",
+    statusExpect: ["14 de abril de 1875", "Varela que lo suprime"],
+    note: "Delio identifies the regulation as the framework of the Institute of Public Instruction and documents the institute’s dissolution in 1875. The 1877 Common Education Decree-Law established the successor national framework. The formal expiry of the 1848 provisions is unverified.",
+    urls: ["https://www.impo.com.uy/bases/leyes/1350-1877"],
+  },
 ];
 
 await author({ country: 'uruguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });

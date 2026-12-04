@@ -38,6 +38,8 @@ const BECAS = `${TSC}Acuerdo-0573-SE-2022.pdf`;
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'leahonduras.com') return 'LEA Honduras (Anales de la historia)';
+  if (h === 'blogs.unah.edu.hn' || h === 'cultura.unah.edu.hn') return 'Universidad Nacional Autónoma de Honduras';
   if (h === 'www.zhb-flensburg.de') return "Europa-Universität Flensburg (historical study)";
   if (h === 'ciases.org') return "Quinto Informe Estado de la Región";
   if (h === 'cdihh.ihah.hn') return "Instituto Hondureño de Antropología e Historia";
@@ -762,6 +764,40 @@ const G = [
     statusUrl: "https://ciases.org/wp-content/uploads/2022/05/Politicas-Educacion-Centroamerica-2014.pdf",
     statusExpect: ["Proyecto de Eficiencia de la Educación Primaria","Una vez finalizado ese proyecto se creó la Unidad de Medición"],
     note: "The literature dates the USAID effort from 1986 and reports school implementation in 1987. Sources give 1995 and 1997 as its end. The project’s closure instrument was not located.",
+  },
+  // Round 16 held period items.
+  {
+    name: "Public charter for the Literary Academy of Tegucigalpa",
+    nameLocal: "Decreto legislativo de 10 de marzo de 1846",
+    instrument: {"type":"decree","reference":"Decreto legislativo de 10/03/1846"},
+    yearStart: 1846,
+    yearEnd: 1847,
+    active: false,
+    types: ["governance","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Granted public protection to the Literary Academy of Tegucigalpa and gave its academic degrees recognition throughout Honduras.",
+    yearUrl: "https://blogs.unah.edu.hn/presencia-universitaria/obra-y-legado-de-jose-trinidad-reyes/",
+    yearExpect: ["10 de marzo de 1846","reconocimiento en todo el Estado de los grados adquiridos en la misma"],
+    statusUrl: "https://cultura.unah.edu.hn/assets/Cultura/Revista-de-la-Universidad-2025.pdf",
+    statusExpect: ["por decreto de 13 de septiembre del propio año","se declaró instalada la Academia Literaria de Tegucigalpa y Universidad de Honduras"],
+    note: "The UNAH historical account records the 1846 recognition of degrees. Its journal quotes the 1847 decree and installation account documenting the academy’s conversion into the university.",
+  },
+  {
+    name: "National University of the West founding decree",
+    nameLocal: "Decreto n.º 47 de 3 de abril de 1879",
+    instrument: {"type":"decree","reference":"Decreto 47 de 03/04/1879"},
+    yearStart: 1879,
+    yearEnd: 1885,
+    active: false,
+    types: ["governance","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Founded the National University of the West in Santa Rosa de Copán, with faculties of sciences and letters and of law; Congress closed the university in 1885.",
+    yearUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2195%3Alos-estudiantes-de-la-universidad-de-occidente-repudian-al-br-adan-cuevas-1879&option=com_content&view=article",
+    yearExpect: ["fundación de la Universidad Nacional de Occidente mediante decreto 47 del 3 de abril de 1879"],
+    statusUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2130%3Ala-universidad-nacional-de-occidente&option=com_content&view=article",
+    statusExpect: ["El 3 de marzo de 1885 el Congreso Nacional de la República emitió un decreto clausurando la Universidad Nacional de Occidente"],
+    urls: [],
+    note: "The founding date and number come from an account of the university’s first year. The Santa Rosa institutional history names the congressional decree of 3 March 1885 closing the university. Round 16 second read: the sources name faculties of sciences and letters and of law, not secondary education (secondary schooling was the 1874 Instituto Científico de San Carlos), so the secondary population was dropped.",
   },
 ];
 

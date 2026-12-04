@@ -59,6 +59,7 @@ const FERIAS = 'https://www.argentina.gob.ar/educacion/secretaria-de-educacion/f
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === "jndcbahiablanca2015.com") return "Digesto Jurídico Argentino, Anexo II (archived copy)";
   if (h === 'www.cin.edu.ar') return 'Consejo Interuniversitario Nacional';
   if (h === 'igedeco.uba.ar') return 'Instituto de Investigaciones en Género y Derecho, Universidad de Buenos Aires';
   if (h === 'archivo.consejo.org.ar') return 'Consejo Profesional de Ciencias Económicas (copy of Law 23.569)';
@@ -987,6 +988,72 @@ const G = [
     statusUrl: "https://ri.conicet.gov.ar/server/api/core/bitstreams/23849679-237b-444b-ab33-439dd3350143/content",
     statusExpect: ["la segunda, la ley 3727 de 1898 que mantuvo su vigencia hasta 1949"],
     note: "The study identifies Law 3727 as the operative ministries law until the 1949 reorganization. Law 13.529 created the separate Ministry of Education.",
+  },
+  // Round 16: recovered historical landmarks.
+  {
+    name: "National Commission for Literacy and School Construction",
+    nameLocal: "Comisión Nacional de Alfabetización y Edificación Escolar",
+    instrument: {"type":"decree","reference":"Decreto 8722/1964"},
+    yearStart: 1964,
+    yearEnd: 1966,
+    active: false,
+    types: ["adult-ed","governance"],
+    pops: ["all"],
+    summary: "Created a national commission to organize adult literacy work and school construction.",
+    yearUrl: "https://bnm.educacion.gob.ar/digital/documentos/EL004240.pdf",
+    yearExpect: ["8722","1964","COMISION NACIONAL DE ALFABETIZACION","EDIFICACION ESCOLAR"],
+    statusUrl: "https://bnm.educacion.gob.ar/digital/documentos/EL004240.pdf",
+    statusExpect: ["4941","reemplazo de","Junta Nacional de Administración del Programa Nacional Intensivo"],
+    note: "The adult education directorate’s institutional history names Decree 8722 of 1964 and says Decree 4941 of 1966 replaced the commission and the program administration board. The 1965 literacy program and the 1968 directorate have separate catalog entries.",
+  },
+  {
+    name: "National Institute for Educational Credit and Equal Opportunity",
+    nameLocal: "Ley 17.791",
+    instrument: {"type":"law","reference":"Ley 17.791"},
+    yearStart: 1968,
+    yearEnd: 1993,
+    active: false,
+    types: ["higher-ed-access","governance"],
+    pops: ["low-income"],
+    summary: "Created a national institute to provide loans, scholarships and other assistance for training and specialization to people with limited means.",
+    yearUrl: "https://www.argentina.gob.ar/normativa/nacional/ley-17791-300858/actualizacion",
+    yearExpect: ["25 de junio de 1968","Créase el Instituto Nacional de Crédito Educativo para la Igualdad de Oportunidades"],
+    statusUrl: "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+    statusExpect: ["Creación del Instituto Nacional de Crédito Educativo para la Igualdad de Oportunidades.","24195, Título VI"],
+    note: "The Digesto Jurídico Argentino (Law 26.939, Annex II, education) lists the law as implicitly repealed by Title VI of Law 24.195, the 1993 Federal Education Law, so the end year is that law’s. No date for the institute’s own closure was found.",
+    urls: ["https://www.argentina.gob.ar/normativa/nacional/ley-17791-300858/actualizacion","https://www.argentina.gob.ar/normativa/nacional/norma-231154/texto"],
+  },
+  {
+    name: "Nationalization of the University of Córdoba and College of Monserrat",
+    nameLocal: "Ley 88",
+    instrument: {"type":"law","reference":"Ley 88 de la Confederación Argentina"},
+    yearStart: 1856,
+    active: false,
+    types: ["governance"],
+    pops: ["secondary","tertiary"],
+    summary: "Ratified the decrees that transferred the University of Córdoba and College of Monserrat to national control.",
+    yearUrl: "https://www.argentina.gob.ar/normativa/nacional/norma-280771",
+    yearExpect: ["Ley 88","09-09-1856","NACIONALIZACION DE UNIVERSIDAD MAYOR DE SAN CARLOS"],
+    statusUrl: "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+    statusExpect: ["Aprueba Decretos de nacionalización de Universidad Mayor de San Carlos","objeto cumplido"],
+    note: "The 1856 law ratified the 1854 decrees. The Digesto education annex marks the purpose fulfilled and gives no date for the cessation of the instrument.",
+    urls: ["https://www.argentina.gob.ar/normativa/nacional/norma-280771","https://www.argentina.gob.ar/normativa/nacional/norma-231154/texto"],
+  },
+  {
+    name: "Provincial Network of Normal Schools for Women",
+    nameLocal: "Ley 758",
+    instrument: {"type":"law","reference":"Ley 758"},
+    yearStart: 1875,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers","women-girls"],
+    summary: "Authorized the national executive to establish normal schools in the provinces to train women as teachers.",
+    yearUrl: "https://www.argentina.gob.ar/normativa/nacional/ley-758-281747",
+    yearExpect: ["Ley 758","11-10-1875","AUTORIZA ESTABLECIMIENTO DE ESCUELAS NORMAL DE MAESTRAS EN LAS PROVINCIAS"],
+    statusUrl: "https://jndcbahiablanca2015.com/wp-content/uploads/2014/07/03-Anexo-II-Listado-normas-no-vigentes.pdf",
+    statusExpect: ["Establecimiento de Escuelas Normales de maestras en cada provincia","objeto cumplido"],
+    note: "The Digesto education annex marks the national authorization fulfilled and gives no date for its completion.",
+    urls: ["https://www.argentina.gob.ar/normativa/nacional/ley-758-281747","https://www.argentina.gob.ar/normativa/nacional/norma-231154/texto"],
   },
 ];
 

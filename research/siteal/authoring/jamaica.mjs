@@ -931,19 +931,6 @@ export const G = [
     note: "The Ministry of Justice publishes the consolidated Act with amendment notes. The 1974 national instrument is distinct from the regional agreement and the opening of the Jamaican law school.",
   },
   {
-    name: "Cultural Training Centre",
-    nameLocal: "Cultural Training Centre",
-    instrument: {"type": "program", "reference": "Government consolidation of the four arts schools under the Institute of Jamaica, 1976"},
-    yearStart: 1976,
-    active: true,
-    types: ["governance"],
-    pops: ["tertiary"],
-    summary: "Combined the public schools of art, dance, drama and music into a single tertiary training institution under the Institute of Jamaica.",
-    statusUrl: "https://emc.edu.jm/wp-content/uploads/2024/10/The-Collegiate-Vol-6-Issue-1-compressed.pdf",
-    statusExpect: ["In 1995, the institution was renamed the Edna Manley College", "consolidation of the College under one administrative structure"],
-    note: "The college’s history dates the government’s 1976 consolidation and identifies the 1995 transition to a college with a single administration. The original consolidation instrument was not located. Round 14 second read: held. A public college is kept only with the public instrument that founded it (round 12 and 13 precedent), and none was found; the college history (yearUrl was https://emc.edu.jm/wp-content/uploads/2024/10/The-Collegiate-Vol-6-Issue-1-compressed.pdf) dates the 1976 consolidation. The former yearEnd 1995 was a renaming, not a closure: the institution continues as the Edna Manley College.",
-  },
-  {
     name: "Caribbean Secondary Education Certificate examinations in Jamaica",
     nameLocal: "Caribbean Secondary Education Certificate",
     instrument: {"type": "program", "reference": "Jamaica’s first sitting of the CXC Caribbean Secondary Education Certificate examinations in 1979"},
@@ -958,19 +945,6 @@ export const G = [
     statusUrl: "https://pep.moey.gov.jm/wp-content/uploads/2026/01/PRIORITY-BULLETIN-04-2026-UPDATES-TO-ADMINSTRATION-OF-NATIONAL-EXAMINATIONS-FOR-2025-2026-2.pdf",
     statusExpect: ["2025-2026 CALENDAR OF NATIONAL EXAMINATIONS", "CXC (CSEC and CAPE)"],
     note: "The CXC dates the inaugural examinations to 1979. The Jamaican ministry confirms local participation that year. The subsequent Jamaican CXC Act dates to 1993.",
-  },
-  {
-    name: "G.C. Foster College of Physical Education and Sport",
-    nameLocal: "G.C. Foster College of Physical Education and Sport",
-    instrument: {"type": "program", "reference": "Founding of the G.C. Foster College of Physical Education and Sport, 1980"},
-    yearStart: 1980,
-    active: true,
-    types: ["governance", "teacher-reform"],
-    pops: ["tertiary", "teachers"],
-    summary: "Trains teachers and other professionals in physical education and sport through a public tertiary college.",
-    statusUrl: "https://jis.gov.jm/g-c-foster-college-to-host-physical-education-symposium/",
-    statusExpect: ["G.C. Foster College", "2026"],
-    note: "The college’s quality assurance manual and the education ministry’s timeline date the founding to 1980. Jamaica Information Service reports the college’s teacher development work in 2026. The original creating instrument was not located. Round 14 second read: held. A single public college is kept only with the public instrument that founded it (round 12 and 13 precedent); the quality assurance manual (yearUrl was https://gcfc.edu.jm/wp-content/uploads/2020/02/quality-assurance-manual-2015.pdf) gives only the September 1980 opening.",
   },
   {
     name: "College of Arts, Science and Technology degree-granting reorganization",
@@ -989,6 +963,23 @@ export const G = [
     statusExpect: ["Charter Day” means the 1st day of September, 1995", "shall, from and after that date, hold under the University"],
     note: "The successor University Act identifies the former institution by the 1986 order and dates the legal transition to Charter Day on 1 September 1995.",
     urls: ["https://www.utech.edu.jm/wp-content/uploads/2024/11/Undergraduate-Courses-of-Study.pdf"],
+  },
+
+  // Round 16 period audit.
+  {
+    name: "Free education expansion",
+    nameLocal: "Free education at all levels",
+    instrument: {"type": "program", "reference": "Government free-education policy introduced under Prime Minister Michael Manley in 1973"},
+    yearStart: 1973,
+    active: false,
+    types: ["access", "financing"],
+    pops: ["all"],
+    summary: "Extended free education across the education system, including secondary and tertiary education.",
+    yearUrl: "https://moey.gov.jm/about/",
+    yearExpect: ["1973", "introduced “free education” at all levels of the education system"],
+    statusUrl: "https://documents1.worldbank.org/curated/en/830691468771888579/pdf/multi-page.pdf",
+    statusExpect: ["charging UWI students the equivalent of a fee", "secondarylevel beginning in the 1994/95 school year"],
+    note: "The World Bank documents the restoration of charges at tertiary level and the later secondary cost-sharing scheme. The all-level policy ended in stages, with no single end year established.",
   },
 ];
 

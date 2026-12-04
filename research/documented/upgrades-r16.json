@@ -1,0 +1,147 @@
+{
+  "base": "a25593a3",
+  "model": "claude-opus-5-5 (round 16 upgrades)",
+  "checkedAt": "2026-12-04",
+  "note": "Round 16 upgrades: the FOUND results in research/evaluations/r16-1.json and r16-2.json assigned to this reviewer (7 entries; argentina-ley-445-1870 and ecuador-asesoramiento-para-la-implementacion-de-la-1984 are reviewed elsewhere), plus the two Peruvian entries for the licensed Hornberger (1987) read. One upgraded, eight declined.",
+  "results": [
+    {
+      "id": "ecuador-ley-de-educacion-y-cultura-1977",
+      "upgrade": true,
+      "entry": {
+        "id": "ecuador-ley-de-educacion-y-cultura-1977",
+        "entryType": "documented",
+        "name": "Education and Culture Law of 1977",
+        "nameLocal": "Ley de Educación y Cultura",
+        "country": "ecuador",
+        "instrument": {
+          "type": "decree",
+          "reference": "Decreto Nº 1903 de 01/11/1977, Registro Oficial 461"
+        },
+        "yearStart": 1977,
+        "yearEnd": 1983,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "governance",
+          "access"
+        ],
+        "affectedPopulations": [
+          "all"
+        ],
+        "summaryShort": "Extended free and compulsory schooling through the first cycle of secondary education, establishing nine years of basic education.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://repositorio.puce.edu.ec/bitstreams/b11fa534-750f-4ac3-a57b-486cb20018c1/download",
+            "label": "Pontificia Universidad Católica del Ecuador",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://www2.congreso.gob.pe/sicr/cendocbib/con4_uibd.nsf/07187EFCB768D1FD05257EC00060CCED/%24FILE/17_Ley_educ_127_ecuador.pdf#page=11",
+            "label": "Congreso del Perú, Centro de Documentación y Biblioteca",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/ecuador-round16.json"
+        },
+        "summaryLong": "The Education and Culture Law (Ley de Educación y Cultura), issued by Ecuador's military government as Decreto 1903 in Registro Oficial 461 of November 1977, extended free and compulsory schooling from the six years of primary school through the three-year first cycle (ciclo básico) of secondary school, forming a basic education of nine years. Falco (2015) dates its entry into force to 12 January 1978. It followed a decade in which oil revenue let the state open more schools and colleges, hire more teachers and raise the education budget.\n\nThe law governed the education system until Ley 127 of April 1983, the Education Law, replaced it. The 1983 law kept official education free at every level and compulsory through the primary level and the basic cycle of secondary school, so the nine compulsory years set in 1977 stayed in force.",
+        "objectives": [
+          "Make schooling compulsory for nine years, through the first cycle of secondary education",
+          "Extend free public education through that cycle, joining primary school and lower secondary into one basic education"
+        ],
+        "mechanisms": "The law made the six years of primary school and the three-year basic cycle of secondary school compulsory and free in public schools, so that children were required to stay in school through lower secondary instead of leaving after grade 6. De Paoli (2011) describes it as setting the minimum school-leaving age at 15, which meant that the requirement reached children who were young enough in 1977 and 1978 to still be in school. The Ministry of Education ran the public schools that offered the added grades. The available sources do not describe how attendance was enforced.",
+        "impactSummary": "Two working papers compare Ecuadorian birth cohorts just young enough to fall under the nine-year requirement with slightly older cohorts. With the 1990 census, De Paoli (2011) finds that women in the covered cohorts completed about 0.3 more years of schooling, and no effect at placebo cutoffs one and two years earlier. With a 2006 household survey and a cutoff one cohort later, Falco (2015) finds the law raised completion of lower secondary school by about 4.5 percentage points, while its effect on years of schooling was small and significant only for women (0.29 years, at the 10% level). Both papers use the law mainly as an instrument for schooling (to study teenage motherhood and emigration), rest on cohort comparisons that can also pick up other changes of the late 1970s, and do not measure learning.",
+        "keyOutcomes": [
+          {
+            "metric": "Years of schooling, women aged 24 to 31 in 1990",
+            "effect": "+0.29 to +0.32 years for the cohorts covered by the law, across windows of two to five birth cohorts on each side of the cutoff",
+            "source": "De Paoli 2011"
+          },
+          {
+            "metric": "Completion of lower secondary school, people aged 27 to 57 in 2006",
+            "effect": "+4.5 percentage points (4.1 for men, 4.8 for women)",
+            "source": "Falco 2015"
+          },
+          {
+            "metric": "Years of schooling, people aged 27 to 57 in 2006",
+            "effect": "+0.16 years overall, not significant; +0.29 years for women, significant at the 10% level",
+            "source": "Falco 2015"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Anna De Paoli",
+            "year": 2011,
+            "title": "Education, Teenage Fertility and Labour Market Participation, Evidence from Ecuador",
+            "methodology": "regression-discontinuity",
+            "journal": "Centro Studi Luca d’Agliano Development Studies Working Paper No. 319",
+            "url": "https://www.dagliano.unimi.it/media/WP2011_319.pdf",
+            "keyFinding": "In the 1990 census (29,162 women aged 24 to 31 in the main specification), a cohort discontinuity at the age cutoff of the 1977 law finds that women covered by it completed 0.29 to 0.32 more years of schooling, with no effect at placebo cutoffs one and two years earlier. Using the law as an instrument, each added year of schooling lowered the probability of a first birth before age 19 by about 1 percentage point."
+          },
+          {
+            "authors": "Chiara Falco",
+            "year": 2015,
+            "title": "Education and Migration: Empirical Evidence from Ecuador",
+            "methodology": "regression-discontinuity",
+            "journal": "University of Milano-Bicocca, DEMS Working Paper No. 297",
+            "url": "http://repec.dems.unimib.it/repec/pdf/mibwpaper297.pdf",
+            "keyFinding": "In the December 2006 ENEMDU household survey (27,132 people aged 27 to 57), a cohort discontinuity at the 1964 birth cohort finds that the 1977 law raised the probability of completing lower secondary school by 4.5 percentage points; its effect on years of schooling was 0.16 years and not significant overall, and 0.29 years for women (significant at the 10% level). Using the law as an instrument, completing lower secondary raised the probability of emigrating for women (about 22 percentage points) but not significantly for men."
+          }
+        ]
+      },
+      "applied": [
+        "entryType: listed to documented",
+        "evidenceQuality: not-reviewed to emerging",
+        "added summaryLong, objectives, mechanisms, impactSummary, keyOutcomes and two evaluations (De Paoli 2011, Falco 2015), each read in full",
+        "Falco cited as the 2015 DEMS working paper (opened) instead of the dissertation chapter in the search log, which sits behind a bot check; its first-stage numbers are from table 3 of the working paper",
+        "Lead: policyTypes add access (the law extended compulsory schooling)."
+      ],
+      "skipped": [
+        {
+          "field": "keyReferences",
+          "why": "No source beyond the two studies and the listed sources was opened; the 1977 decree text is not online."
+        },
+        {
+          "field": "policyTypes",
+          "why": "Kept [\"governance\"] as listed; \"access\" fits the extension of compulsory schooling better and is left to the lead."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "costa-rica-plan-nacional-de-educacion-superior-1976-1980-1975",
+      "why": "No effect estimate (category no-effect-estimate): the OPES 1978 assessment compares enrollment at UCR, ITCR and UNA before and during the plan (32,939 in 1975 to 40,745 in 1978) and against the plan’s targets; an enrollment series with no counterfactual does not estimate an effect of the plan. The scan is image-only and was not re-read; the decline rests on the design the search log records."
+    },
+    {
+      "id": "el-salvador-decreto-legislativo-n-41-de-1972-1972",
+      "why": "No effect estimate (category no-effect-estimate): Ávalos Guevara (2010) records that the University of El Salvador admitted no new students in 1972, the year of the military intervention, after 5,968 in 1971; a closure year with no intake is an archival tally of the intervention itself, with no comparison. The thesis PDF did not respond when reopened; the decline rests on the table the search log quotes."
+    },
+    {
+      "id": "peru-servicio-cooperativo-peruano-norteamericano-de-1944",
+      "why": "No effect estimate (category no-effect-estimate): Espinoza (2010) reports the growth of the rural school nuclei the service promoted (22 nuclei with 37,000 pupils in Cuzco and Puno by 1952, about 200,000 later as coverage widened); enrollment growth with no counterfactual is not an effect estimate. The article (digitum.um.es) returned 403 when reopened; the decline rests on the passage the search log quotes. The nuclei also have their own listed entry, peru-nucleos-escolares-campesinos-1946."
+    },
+    {
+      "id": "colombia-decreto-327-de-1979-1979",
+      "why": "No effect estimate (category no-effect-estimate): annex 5 of the Third Education Project completion report (World Bank 1984, report 4931) gives unadjusted mean achievement scores and family background for CASD and non-CASD students in four tracks from the DiSCuS study (for example 52 versus 63 in academic science), and the report reads the gap as showing that CASD students came from poorer, less-educated families; a raw comparison with that selection is not an effect estimate, and the centers it describes were financed from 1973, before the 1979 decree that formed the network."
+    },
+    {
+      "id": "guyana-secondary-departments-in-primary-schools-1962",
+      "why": "No effect estimate (category no-effect-estimate): Howse (2008, World Bank report 53516) reports 2004/05 attendance by school type (about 60% in primary tops against about 80% in general secondary schools) to argue for consolidating the tops; a comparison of school types four decades after the start, with placement by entrance assessment and location, does not separate an effect of the secondary departments."
+    },
+    {
+      "id": "jamaica-free-education-at-all-levels-1973",
+      "why": "No effect estimate (category no-effect-estimate): Nkrumah-Young, Huisman and Powell (2008) compare the growth of Jamaican enrollment at the University of the West Indies under free tuition (429% from 1973 to 1985) with growth in the earlier fee-paying period; an enrollment series across funding regimes has no counterfactual and mixes fee removal with other changes. The full text sits behind academia.edu’s bot check; the decline rests on the passage the search log quotes."
+    },
+    {
+      "id": "peru-politica-nacional-de-educacion-bilingue-1972",
+      "why": "Could not open the study (category could-not-open): Hornberger (1987), read in full through the Harvard Library, compares one Puno Experimental Bilingual Education Project (PEEB) school and community with one traditional school and community; it documents classroom language use (Project teachers used Quechua one third to one half of the time, against under 1%) and describes pupil participation qualitatively; it leaves academic results to the project’s own tests and reports no outcome estimate. PEEB began in 1977 as a pilot under the 1972 policy and the education reform, so a study of it can evaluate a pilot of this policy but not the national policy as a whole. Pellicer and Rockwell (1996), the round 14 comparison of 64 fourth graders in Puno, still cannot be opened (academia.edu returns 403), so the entry stays not reviewed."
+    },
+    {
+      "id": "peru-decreto-ley-n-21156-1975",
+      "why": "No effect estimate (category no-effect-estimate): Hornberger (1987), read in full, treats the decree as part of the policy context but evaluates the Puno pilot (PEEB), which came from the 1972 reform and bilingual education policy, not from the decree’s mandate to teach Quechua at every level; and its comparison of one project school with one traditional school reports classroom language use and qualitative participation, not an outcome estimate. The entry keeps evidence none."
+    }
+  ]
+}

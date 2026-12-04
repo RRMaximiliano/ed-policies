@@ -704,6 +704,22 @@ const G = [
     statusExpect: ["REVISED EDITION 2020","Acceptance by Government of the Agreement is hereby ratified and approved"],
     note: "This is the national Act, which appears in the Attorney General’s current revised laws collection. It gives domestic effect to the regional agreement.",
   },
+  // Round 16 held period items.
+  {
+    name: "Bliss School of Nursing tertiary training",
+    nameLocal: "Bliss School of Nursing",
+    instrument: {"type":"program","reference":"Government opening of the Bliss School of Nursing in 1963"},
+    yearStart: 1963,
+    yearEnd: 2000,
+    active: false,
+    types: ["tvet","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Established tertiary-level nursing education through the government’s Bliss School of Nursing.",
+    statusUrl: "https://ub.edu.bz/wp-content/uploads/2025/08/Student-Handbook-Aug-5-2025.pdf",
+    statusExpect: ["On August 1, 2000, the University of Belize","the Bliss School of Nursing"],
+    urls: ["https://archives.gov.bz/british-honduras-newsletter/"],
+    note: "Held in the round 16 second read (yearUrl removed): 1963 is not a founding year. The British Honduras Newsletter already reports the Belize Hospital School of Nursing in 1957 and 'B.C.H. School of Nursing' graduates in 1968; its 1963 items are a new $1/4 million school building ('Modern School of nursing to be opened', '$1/4 million School of Nursing opened'), and the UB catalog says only that nursing became tertiary around 1963 with the opening of the Bliss School. No instrument creating or refounding the school was found. The University of Belize dates the move to tertiary nursing to the opening of the Bliss School around 1963. The British Honduras Newsletter of 9 December 1963 independently records the opening. The University of Belize incorporated the school in August 2000.",
+  },
 ];
 
 await author({ country: 'belize', label, dup: {}, drop: {}, kept: [], gaps: G });

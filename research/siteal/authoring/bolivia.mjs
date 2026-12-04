@@ -771,6 +771,23 @@ const G = [
     statusExpect: ["Los Distritos que no tienen por lo menos dos Facultades", "dependerán de la Universidad Central de Chuquisaca"],
     note: "The 1930 statute replaced the prior chancellor-led district governance with its system of autonomous and subordinate districts. No source specifically dates repeal of the 1892 district creation law.",
   },
+  // Round 16: recovered historical landmarks.
+  {
+    name: "Independent University District of Tarija",
+    nameLocal: "Ley de 16 de noviembre de 1886",
+    instrument: {"type":"law","reference":"Ley de 16 de noviembre de 1886"},
+    yearStart: 1886,
+    yearEnd: 1930,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Created an independent university district in Tarija with the same officers and staffing allocation as the district of Santa Cruz.",
+    yearUrl: "https://www.lexivox.org/norms/BO-L-18861116.xhtml",
+    yearExpect: ["16 de noviembre de 1886","Se crea un Distrito universitario independiente"],
+    statusUrl: "https://www.uajms.edu.bo/deva/wp-content/uploads/sites/42/2019/10/DCTO.AUTOEVALUACION-ODONT..pdf",
+    statusExpect: ["título que subsistió hasta 1930","es incorporada al régimen de autonomía"],
+    note: "The university’s institutional history explicitly dates the end of the district status to 1930, when it entered the autonomy regime. The foundation of the Universidad Juan Misael Saracho followed in 1946.",
+  },
 ];
 
 await author({ country: 'bolivia', label, dup: DUP, drop: DROP, kept: K, gaps: G });
