@@ -1,0 +1,155 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "paraguay-bando-de-1828-1828",
+   "verdict": "OK",
+   "current": "Made primary education compulsory up to age fourteen and tasked local authorities with checking compliance.",
+   "evidenceUrl": "https://scielo.iics.una.py/scielo.php?lang=es&pid=S2414-89382023000100075&script=sci_arttext",
+   "evidenceQuote": "En 1828 emite un Bando convirtiendo a la educación primaria en obligatoria hasta los catorce años, el control del cumplimiento quedó a cargo de las autoridades del interior",
+   "note": "The same article dates it to September 1828."
+  },
+  {
+   "id": "paraguay-constitucion-de-1870-art-8-1870",
+   "verdict": "OK",
+   "current": "Made primary education compulsory and directed Congress to hear annual reports from the responsible minister.",
+   "evidenceUrl": "https://portalguarani.com/detalles_museos_exposiciones.php?id=27&id_exposicion=335",
+   "evidenceQuote": "Art. 8.- La educación primaria será obligatoria y de atención preferente del Gobierno y el Congreso oirá anualmente los informes",
+   "note": "Kept under the constitution-article ruling (compulsory schooling). The 1940 decree replaced the 1870 charter (\"en substitución de la Carta Política de 1870\")."
+  },
+  {
+   "id": "paraguay-decreto-de-23-de-abril-de-1872-1872",
+   "verdict": "OK",
+   "current": "Created a council to direct and standardize primary and secondary education, inspect schools and propose reforms to the government.",
+   "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+   "evidenceQuote": "El Consejo de Instrucción Pública, creado por Decreto del Gobierno, fecha 23 de Abril de 1872, tiene por objeto mejorar, uniformar y dirigir la enseñanza primaria y secundaria en toda la Republica"
+  },
+  {
+   "id": "paraguay-decreto-de-7-de-marzo-de-1870-1870",
+   "verdict": "OVERSTATES",
+   "current": "Directed local political chiefs to reopen or establish primary schools across the country, made attendance compulsory and assigned public buildings to schools where available.",
+   "proposedSummary": "Ordered the political chiefs to create primary schools in the departments and towns of the Republic and to use state-owned houses for them.",
+   "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+   "evidenceQuote": "ordenaba la los jefes políticos del país la creación de escuelas en los departamentos y villas de la República. El referido decreto también ordenaba que se destinaran las casas de propiedad fiscal",
+   "recordProblems": [
+    {
+     "field": "layer",
+     "current": "framework",
+     "correct": "program",
+     "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+     "note": "Its main act is ordering schools to be created and housed, a delivery of services, not general rules for the level. research/layers/r13-g2.json changed."
+    }
+   ],
+   "note": "Nothing in Florentín or Velázquez Seiferheld says this decree made attendance compulsory; that clause is dropped."
+  },
+  {
+   "id": "paraguay-departamento-de-justicia-culto-e-instruccion-1870",
+   "verdict": "OK",
+   "current": "Established the department with responsibility for public instruction alongside justice and religious affairs.",
+   "evidenceUrl": "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es",
+   "evidenceQuote": "El Departamento de Justicia, Culto e Instrucción Pública, creado el 28 de noviembre de 1870",
+   "note": "Article 104 of the 1870 Constitution lists the Minister of Justicia, Culto e Instrucción Pública. Not a duplicate of the art. 8 row."
+  },
+  {
+   "id": "paraguay-escuela-normal-de-maestras-1896",
+   "verdict": "OK",
+   "current": "Established a national normal school to prepare women for the teaching profession.",
+   "evidenceUrl": "https://www.portalguarani.com/672_mary_monte_de_lopez_moreira/14369_adela_y_celsa_speratti__pioneras_del_magisterio_nacional_2011__autora_mary_monte_de_lopez_moreira.html",
+   "evidenceQuote": "Con el dictamen favorable del organismo educativo y con aprobación del Ejecutivo ... el 7 de marzo de ese mismo año, se consiguió la fundación de la Escuela Normal de Maestras",
+   "note": "García says classes began in 1897; the founding approval is 1896."
+  },
+  {
+   "id": "paraguay-escuela-normal-de-maestros-1896",
+   "verdict": "OVERSTATES",
+   "current": "Established a national normal school to prepare men for the teaching profession and provided scholarships for students with limited resources.",
+   "proposedSummary": "Created a national normal school for male teachers in Asunción with 40 scholarships, under study plans approved by the Education Council.",
+   "evidenceUrl": "https://www.portalguarani.com/672_mary_monte_de_lopez_moreira/14369_adela_y_celsa_speratti__pioneras_del_magisterio_nacional_2011__autora_mary_monte_de_lopez_moreira.html",
+   "evidenceQuote": "El 21 de febrero de 1896, se aprobaron el dictamen de la comisión y los planes de estudio ... se resolvió abrir la matrícula para la Escuela Normal de Maestros ... y dotar de 40 becas",
+   "recordProblems": [
+    {
+     "field": "instrument.reference",
+     "current": "Aprobación gubernativa de la Escuela Normal de Maestros, febrero de 1896",
+     "correct": "Resolución del Consejo de Educación de 21 de febrero de 1896 (planes de estudio y apertura de la Escuela Normal de Maestros)",
+     "evidenceUrl": "https://www.portalguarani.com/672_mary_monte_de_lopez_moreira/14369_adela_y_celsa_speratti__pioneras_del_magisterio_nacional_2011__autora_mary_monte_de_lopez_moreira.html",
+     "note": "The source describes a resolution of the education council, not a government approval."
+    }
+   ],
+   "note": "The source gives 40 scholarships, not scholarships for students with limited resources."
+  },
+  {
+   "id": "paraguay-ley-de-10-de-junio-de-1887-1887",
+   "verdict": "OK",
+   "current": "Required primary schooling.",
+   "evidenceUrl": "https://portalguarani.com/1059_celsa_speratti__.html",
+   "evidenceQuote": "1887 (junio, 10) - Se dicta la ley de obligatoriedad de la instrucción primaria; precepto modificado y ampliado por la de \"Educación Obligatoria\" en 1909",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1909,
+     "correct": null,
+     "evidenceUrl": "https://portalguarani.com/1059_celsa_speratti__.html",
+     "note": "\"Modificado y ampliado\" says the 1909 law amended and extended the precept, not that it repealed or replaced the 1887 law. No named repeal found, so yearEnd is dropped."
+    }
+   ]
+  },
+  {
+   "id": "paraguay-ley-de-12-de-julio-de-1882-1882",
+   "verdict": "OK",
+   "current": "Created a law school attached to the National College.",
+   "evidenceUrl": "https://www.serpajpy.org.py/upload/pdf/pdf-0a4-Autoritarismo-y-Educacio%CC%81n-Vol.II_.pdf",
+   "evidenceQuote": "Ley del 12 de julio de 1882, de creación de la Escuela de Derecho anexa al Colegio Nacional",
+   "note": "The 1889 law founding the National University absorbed the school as its Faculty of Law (same source), a named successor."
+  },
+  {
+   "id": "paraguay-ley-de-15-de-julio-de-1899-1899",
+   "verdict": "OK",
+   "current": "Created the National Education Council and the General Directorate of Schools to direct and administer primary education.",
+   "evidenceUrl": "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es",
+   "evidenceQuote": "El Consejo Nacional de Educación y la Dirección General de Escuelas, creados por Ley del 15 de julio de 1899",
+   "note": "No yearEnd: Decree 3.422 of 1936 abolished the council and Decree 2.707 of 1937 restored its functions, so no single end applies."
+  },
+  {
+   "id": "paraguay-ley-de-24-de-octubre-de-1887-1887",
+   "verdict": "OK",
+   "current": "Centralized school administration, established school councils and inspections, and directed ten percent of proceeds from sales of public lands and yerba mate groves to public instruction.",
+   "evidenceUrl": "https://www.serpajpy.org.py/upload/pdf/pdf-3b1-Autoritarismo-y-Educacio%CC%81n.-Volumen-I.pdf",
+   "evidenceQuote": "para el sostén y fomento de la Instrucción Pública se destinará «el diez por ciento del producto de las ventas de tierras públicas y yerbales»",
+   "note": "Same source: Departamento General de Educación, school councils in each department and inspectors."
+  },
+  {
+   "id": "paraguay-reglamento-general-para-las-escuelas-publicas-1881",
+   "verdict": "UNDERSTATES",
+   "current": "Organized public primary teaching in three grades and set attendance, district school council and teacher requirements.",
+   "proposedSummary": "Organized public primary teaching in three grades, made schooling compulsory from age six to fourteen for boys and to twelve for girls, and set admission, method and teacher rules.",
+   "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+   "evidenceQuote": "Es obligatoria para niños de ambos sexos desde la edad de seis años hasta catorce para los varones y hasta doce para las mujeres",
+   "note": "An executive regulation for the whole primary level (issued under the decree of 17 November 1881), not an operating rule."
+  },
+  {
+   "id": "paraguay-colegio-nacional-de-la-capital-1877",
+   "verdict": "FIXED",
+   "current": "Provides public secondary education in Asunción through the national school established by law in 1877.",
+   "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+   "evidenceQuote": "Percibir de la Aduana el adicional de 4 por ciento señalado por la ley de 4 de enero de 1877, para la creación, sostenimiento y conservación del Colegio Nacional",
+   "recordProblems": [
+    {
+     "field": "instrument.type",
+     "current": "program",
+     "correct": "law",
+     "evidenceUrl": "https://educacion.archivonacional.gov.py/index.php/seccion-educacion?sf_culture=es",
+     "note": "The row is the founding law (El Colegio Nacional, creado por Ley del 4 de enero de 1877)."
+    },
+    {
+     "field": "summaryShort",
+     "current": "Provides public secondary education in Asunción through the national school established by law in 1877.",
+     "correct": "Creates the National College of the Capital, a public secondary school in Asunción, funded at its founding by an additional 4 percent customs duty.",
+     "evidenceUrl": "https://www.portalguarani.com/2376_flavio_florentin/17273_historia_de_la_educacion_en_el_paraguay_de_postguerra_1870_a_1920__por_flavio_florentin_.html",
+     "note": "Says what the founding law did, as for other founding rows of bodies that still exist; financing added to policy types."
+    }
+   ],
+   "note": "Round 13 present-wrong flag (author g2). Layer institution, set by the lead, confirmed. Kept in scope as the national college founded by law, though the author ruled Brazil’s Colégio Pedro II (1837) out of scope as a single school: the lead may want one rule for both."
+  }
+ ]
+}
