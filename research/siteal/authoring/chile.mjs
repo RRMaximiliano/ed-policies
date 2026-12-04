@@ -419,7 +419,7 @@ const G = [
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Creates the University of Bío-Bío by merging the Chillán institute and the 1981 University of Bío-Bío, authorizes the Valdivia professional institute to join the Austral University of Chile, and separately authorizes a foundation to create a private university.",
+    summary: "Creates the University of Bío-Bío by merging the Chillán institute and the 1981 university; separately, lets the Valdivia institute join the Austral University and a foundation create a university.",
     yearUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30124.2024-04-26.0.0%23&nombrearchivo=Ley-18744_29-SEP-1988&radioExportar=Normas",
     yearExpect: ["Ley 18744","1988","CREACION, INTEGRACION Y AUTORIZACION DE UNIVERSIDADES QUE INDICA"],
     statusUrl: "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=30124.2024-04-26.0.0%23&nombrearchivo=Ley-18744_29-SEP-1988&radioExportar=Normas",
