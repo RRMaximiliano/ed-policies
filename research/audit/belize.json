@@ -413,10 +413,11 @@
       "name": "Negro Education Grant in British Honduras",
       "year": 1835,
       "kind": "program",
-      "verdict": "held",
+      "verdict": "present",
       "period": "1800-1899",
-      "reason": "The parliamentary program is documented at imperial scale. A primary allocation naming British Honduras has yet to be verified.",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/0144039X.2018.1505144"
+      "url": "https://www.tandfonline.com/doi/full/10.1080/0144039X.2018.1505144",
+      "id": "jamaica-negro-education-grant-1835",
+      "note": "Round 13 lead ruling: the 1835 Negro Education Grant was one annual vote of the British Parliament, distributed among the British West Indian colonies, and is cataloged once as jamaica-negro-education-grant-1835. A primary source naming a British Honduras allocation was still not found."
     },
     {
       "name": "Education Act of 1850",
@@ -495,5 +496,14 @@
       "reason": "The Commonwealth account dates the transfer to 1896. The contemporary inspector’s account still describes a Board under the 1892 ordinance. The transfer instrument and its legal scope were not located.",
       "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/ilibrary/pdfs/7530.pdf?VersionId=kKu4_K_ufQq9JuzZsfHZj6vbnaBYvGnv"
     }
-  ]
+  ],
+  "secondReadRound13": {
+    "checkedAt": "2026-12-04",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/belize-round13.json",
+    "presentSpotChecked": [
+      "jamaica-negro-education-grant-1835"
+    ],
+    "result": "The held 1835 grant item now points to the single imperial entry under the lead ruling. No wrong present item found."
+  }
 }
