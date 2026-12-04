@@ -1,0 +1,21 @@
+{
+  "reviewedAt": "2026-12-04",
+  "note": "Outcome for each listed entry whose round 17 library review was declined in research/documented/upgrades-r17.json (part 2; replaces part 1, which declined jamaica-national-school-feeding-programme-1939 and is now an upgrade). none: no study estimates an effect of the policy (scripts/documented/apply-evidence-search.mjs marks it from its evaluations file). not-reviewed with related-documented: the evidence sits on the documented entry named in relatedId, which the listed entry should name in relatedDocumented.",
+  "results": [
+    {
+      "id": "peru-politica-nacional-de-educacion-bilingue-1972",
+      "outcome": "not-reviewed",
+      "category": "related-documented",
+      "relatedId": "peru-proyecto-experimental-de-educacion-bilingue-de-1977",
+      "evaluations": "research/evaluations/r14-1.json",
+      "declinedIn": "research/documented/upgrades-r17.json"
+    },
+    {
+      "id": "peru-segundo-proyecto-de-educacion-1984",
+      "outcome": "none",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r7-3.json",
+      "declinedIn": "research/documented/upgrades-r17.json"
+    }
+  ]
+}

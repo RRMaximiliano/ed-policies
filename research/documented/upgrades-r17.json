@@ -1,0 +1,274 @@
+{
+  "base": "cfb0eb5e",
+  "model": "claude-opus-5-5 (round 17 library review, part 2)",
+  "checkedAt": "2026-12-04",
+  "note": "Round 17 library review, part 2; replaces the part 1 decision in cfb0eb5e. Texts read through the Harvard Library (licensed; not copied here): Simeon (1998) for jamaica-national-school-feeding-programme-1939, and Pellicer and Rockwell, chapter IV of Jung and López (eds.), Abriendo la escuela (Morata, pp. 83-104), for the Peruvian bilingual entries. The Puno Experimental Bilingual Education Project (PEEB-P) was missing from the catalog; it was added as a listed row (research/siteal/authoring/peru.mjs, merged with scripts/siteal/merge.mjs --country peru, layer program) and is upgraded here, so apply this file after that merge. The book's year (2003) comes from library catalog records (Morata, PROEIB Andes and InWEnt); the extracted chapter text does not print it. The round 14 search log lists an earlier version in Revista de Lingüística Teórica y Aplicada 34 (1996), not read.",
+  "results": [
+    {
+      "id": "jamaica-national-school-feeding-programme-1939",
+      "upgrade": true,
+      "entry": {
+        "id": "jamaica-national-school-feeding-programme-1939",
+        "entryType": "documented",
+        "name": "National School Feeding Programme",
+        "nameLocal": "National School Feeding Programme",
+        "country": "jamaica",
+        "instrument": {
+          "type": "program",
+          "reference": "National School Feeding Programme"
+        },
+        "yearStart": 1939,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "school-feeding"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Provides meals or snacks to students through schools.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://moey.gov.jm/wp-content/uploads/2022/05/National-School-Nutrition-Policy-May-10-2022-Green-Paper.pdf",
+            "label": "Education ministry of Jamaica",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://moey.gov.jm/wp-content/uploads/2016/02/TERMS-OF-REFERENCE-FOR-HARMONIZATION-OF-SFP-FINAL.pdf",
+            "label": "Education ministry of Jamaica",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://jis.gov.jm/proper-nourishment-key-to-learning/",
+            "label": "Jamaica Information Service",
+            "accessed": "2026-12-03"
+          },
+          {
+            "url": "https://moey.gov.jm/school-feeding-unit/",
+            "label": "Education ministry of Jamaica",
+            "accessed": "2026-12-01"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-03",
+          "log": "research/siteal/summary-pass/jamaica-round9.json"
+        },
+        "coverage": "Over 225,000 students in the cooked lunch component and over 18,732 in the snack component (2022 green paper)",
+        "summaryLong": "Jamaica's National School Feeding Programme is the government's oldest and largest social protection programme. Charitable donors began paying for school lunches in Corporate Area (Kingston and St Andrew) schools in 1926, and the government joined in 1939 in a limited number of schools; the education ministry's 2022 green paper dates the programme from 1939. A review of its evaluation (Simeon 1998) says the government set up a structured programme in 1973, expected to raise school achievement and attendance.\n\nThe programme has two components. Nutrition Products Limited, a ministry agency, bakes and distributes Nutribun snacks (a bun, cake or bread with milk or a drink) from three factories; the Jamaica Information Service reported about 136,000 students served in 2008. The traditional cooked lunch reached 175,000 students in 636 schools that year, and over 225,000 students by the 2022 green paper, which counts over 18,732 in the snack component and lunches five days a week. It serves children from early childhood institutions through secondary school.",
+        "objectives": [
+          "Encourage greater and more regular school attendance",
+          "Alleviate hunger and enhance learning by giving students a meal or a snack",
+          "Teach children the value of food through nutrition education",
+          "Encourage children to grow food by establishing and supporting school gardens"
+        ],
+        "mechanisms": "The education ministry's School Feeding Unit manages both components for public primary and secondary schools, and the Early Childhood Commission runs feeding in early childhood institutions. For the cooked lunch, the ministry supplies staples (rice, cornmeal, flour, cooking oil, corned beef and mackerel) and pays schools a feeding grant and a subsidy per child; students pay a small contribution, which with the subsidy covers cooks, fuel and fresh food, and a child who cannot pay eats free. Nutrition Products Limited produces the Nutribun snacks and distributes them to schools, also for a contribution that poor children do not pay. The list of students who receive meals comes from the Programme of Advancement Through Health and Education (PATH), the cash transfer run by the Ministry of Labour and Social Security.",
+        "impactSummary": "The one effect estimate is Powell, Grantham-McGregor and Elston (1983), known here through the detailed account in Simeon (1998); the original paper is print only and was not read. In a poor rural school outside the programme, researchers gave the standard government school meal (milk with a slice of cake or a meat pastry) as breakfast for one semester to one grade 7 class of low achievers, many of them undernourished (n = 44), and compared it with two control classes (n = 33 given a syrup drink and n = 38 given nothing); with the previous semester as baseline, the fed class gained more in arithmetic and lost less attendance than the controls (both P < 0.01), with no difference in spelling or weight. The evidence is weak: the meal went to one of three classes in one school, for one semester, so the comparison rests on one treated class whose selection the review does not explain; it tests the programme's meal under study conditions rather than the programme as schools deliver it; and the review reports significance levels and charts, not effect sizes. Jennings (2016) compares lunch types among programme schools only and estimates no effect of the programme.",
+        "keyOutcomes": [
+          {
+            "metric": "Arithmetic score (Wide Range Achievement Test), grade 7, end of one semester",
+            "effect": "Higher in the fed class than in the control classes (P < 0.01): about 4.0 against 3.7 items correct, from about 3.5 for both at the start of the semester (read from the chart in Simeon 1998)",
+            "source": "Powell et al. 1983"
+          },
+          {
+            "metric": "School attendance rate, grade 7",
+            "effect": "Fell less in the fed class than in the control classes (P < 0.01): from about 72% to 69%, against about 75% to 68% (read from the chart in Simeon 1998)",
+            "source": "Powell et al. 1983"
+          },
+          {
+            "metric": "Spelling score, grade 7",
+            "effect": "No significant difference between the fed class and the control classes",
+            "source": "Powell et al. 1983"
+          },
+          {
+            "metric": "Weight-for-age, grade 7",
+            "effect": "No difference in weight gain between the fed class and the control classes",
+            "source": "Powell et al. 1983"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Christine Powell, Sally Grantham-McGregor and M. Elston",
+            "year": 1983,
+            "title": "An evaluation of giving the Jamaican government school meal to a class of children",
+            "methodology": "quasi-experimental",
+            "journal": "Human Nutrition: Clinical Nutrition 37C: 381-388",
+            "url": "https://europepmc.org/article/MED/6654697",
+            "keyFinding": "As reported by Simeon (1998): in a rural school outside the programme, the lowest three of ten grade 7 classes were studied; one class (n = 44) received the standard government school meal as breakfast for one semester and two classes (n = 33 and 38) served as controls. Regressions on end-of-semester scores, controlling for the two earlier measurements, sex and age, found higher arithmetic scores and attendance in the fed class (both P < 0.01), even with attendance held constant, and no difference in spelling or weight gain."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Donald T. Simeon",
+            "year": 1998,
+            "title": "School feeding in Jamaica: a review of its evaluation",
+            "source": "American Journal of Clinical Nutrition 67(4 suppl): 790S-794S",
+            "doi": "10.1093/ajcn/67.4.790S"
+          }
+        ]
+      },
+      "applied": [
+        "entryType documented, evidenceQuality low",
+        "summaryLong, objectives and mechanisms from the 2022 green paper, the 2008 Jamaica Information Service article and the School Feeding Unit page, plus the 1973 restructuring from Simeon (1998)",
+        "coverage from the 2022 green paper",
+        "evaluation: Powell, Grantham-McGregor and Elston (1983), read through Simeon (1998) pp. 790S-791S and Figure 1; Europe PMC record 6654697 (abstract) confirms that the meal was the standard Jamaican government school meal",
+        "keyReferences: Simeon (1998)"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Simeon and Grantham-McGregor (1989), the second study in Simeon (1998), is a crossover on missing breakfast in a metabolic ward: it tests a mechanism (hunger and cognition), not an effect of the programme"
+        },
+        {
+          "field": "evaluations",
+          "why": "Jennings (2016) and Grantham-McGregor, Chang and Walker (1998), read in round 17 part 1, estimate no effect of the programme (see cfb0eb5e)"
+        },
+        {
+          "field": "summaryShort",
+          "why": "kept: it is accurate and within the listed-entry rules"
+        }
+      ]
+    },
+    {
+      "id": "peru-proyecto-experimental-de-educacion-bilingue-de-1977",
+      "upgrade": true,
+      "entry": {
+        "id": "peru-proyecto-experimental-de-educacion-bilingue-de-1977",
+        "entryType": "documented",
+        "name": "Experimental Bilingual Education Project of Puno",
+        "nameLocal": "Proyecto Experimental de Educación Bilingüe de Puno",
+        "acronym": "PEEB-P",
+        "country": "peru",
+        "instrument": {
+          "type": "program",
+          "reference": "Convenio de cooperación técnica Perú-República Federal de Alemania (1975)"
+        },
+        "yearStart": 1977,
+        "yearEnd": 1990,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "indigenous-ed"
+        ],
+        "affectedPopulations": [
+          "indigenous",
+          "primary",
+          "rural"
+        ],
+        "summaryShort": "Piloted bilingual primary schooling in Quechua and Aymara in rural Puno, with textbooks for all six grades and teacher training, run by the Education Ministry with German technical cooperation.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://amazoniaperuana.caaap.org.pe/index.php/amazoniaperuana/article/download/164/150/253",
+            "label": "Amazonía Peruana, Centro Amazónico de Antropología y Aplicación Práctica",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://www.redalyc.org/journal/869/86966085002/86966085002.pdf",
+            "label": "Revista Historia de la Educación Latinoamericana (Redalyc)",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/peru-round17.json"
+        },
+        "jurisdiction": "Puno",
+        "coverage": "About 40 rural primary schools in Puno (38 in 1987), after a start in about 100 schools in 1980",
+        "summaryLong": "The Experimental Bilingual Education Project of Puno (Proyecto Experimental de Educación Bilingüe de Puno, PEEB-P) was a pilot of bilingual primary education for Quechua- and Aymara-speaking children in the department of Puno. Peru and West Germany agreed it in 1975 under a technical cooperation agreement, and work began at the end of 1977. It grew out of the 1972 education reform and the National Bilingual Education Policy (Hornberger 1987): it started by applying the basic model of the ministry's Bilingual Education Unit, a transitional model, and became a maintenance programme that used both languages through all six grades of primary school.\n\nThe project ran in three phases: initiation (1977 to 1980), with baseline sociolinguistic research, curricula and the first textbooks; implementation (April 1980 to December 1988), with classroom work, textbooks in Quechua, Aymara and Spanish for the five core subjects of all six grades, and teacher training; and consolidation from January 1989. It ended its activities in 1990 and was handed to the Education Ministry and the Puno regional government in January 1991. A World Bank financed project (Perú-BIRF II) distributed its textbooks to about 700 other rural schools in Puno, and in 1989 the ministry's bilingual education directorate ordered bilingual education extended to about 1,400 rural schools of the department, which was only partly carried out.",
+        "objectives": [
+          "Teach children to use their mother tongue, Quechua or Aymara, fluently in speech and writing",
+          "Teach children to use Spanish effectively as a second language",
+          "Build a primary curriculum that starts from the knowledge and practices of the children's Andean culture and gradually adds content from the wider society"
+        ],
+        "mechanisms": "A team of specialists from the Education Ministry's research institute (INIDE), the Puno education directorate and the German technical cooperation agency (GTZ) ran the project, with German and Peruvian funding. It wrote and printed bilingual textbooks and exercise books for every primary grade, trained rural teachers already in public schools, and supported bilingual teacher training at Puno's teacher training institute and graduate studies at the Universidad Nacional del Altiplano. In project schools the mother tongue was the main language of the first two grades, when children began learning Spanish orally and in writing, and both languages were used in every subject by grade 6. Outside evaluators found that in practice Spanish was taught as a second language much as in other rural schools, while the oral and written use of Quechua and Aymara in class was what set project schools apart.",
+        "impactSummary": "One study compares project pupils with pupils of non-project schools. In a 1987 evaluation commissioned by GTZ, Pellicer and Rockwell (2003) tested the Spanish of 64 fourth graders, eight chosen at random in each of four project schools and four public schools in the same region without the project. Overall, project pupils did as well in Spanish as comparison pupils on all five measures, so the study found no sign that the time given to Quechua and Aymara weakened their Spanish. Among pupils with little Spanish outside school, project pupils did better in oral production, functional use and vocabulary, girls in project schools did better in functional use, and the two best project schools outscored the two best comparison schools; the more structural measures (verb tenses and grammar) showed no advantage. The evidence is weak: one cross-section of eight schools with no baseline, a chapter that does not say how the schools were chosen, subgroups of about 16 pupils compared with rank tests and no adjustment for many comparisons, and a school quality ranking made by the evaluators. The study evaluates this pilot, not the national bilingual education policy of 1972 under which it ran.",
+        "keyOutcomes": [
+          {
+            "metric": "Spanish oral production, functional use, vocabulary, verb tenses and grammar, grade 4, all pupils",
+            "effect": "No significant difference between project and comparison pupils on any of the five measures (64 pupils)",
+            "source": "Pellicer and Rockwell 2003"
+          },
+          {
+            "metric": "Spanish of grade 4 pupils with little access to Spanish outside school",
+            "effect": "Project pupils scored higher in oral production (p = 0.030), functional use (p = 0.016) and vocabulary (p = 0.042); no difference in verb tenses or grammar",
+            "source": "Pellicer and Rockwell 2003"
+          },
+          {
+            "metric": "Spanish of grade 4 girls",
+            "effect": "Girls in project schools scored higher in functional use (p = 0.019); no difference on the other four measures. Boys outscored girls on all five measures in comparison schools but not in project schools",
+            "source": "Pellicer and Rockwell 2003"
+          },
+          {
+            "metric": "Spanish, two highest-rated schools of each group",
+            "effect": "Project pupils scored higher in oral production (p = 0.002), functional use (p < 0.001) and vocabulary (p = 0.003); in the lowest-rated schools, comparison pupils scored higher in verb tenses (p = 0.043)",
+            "source": "Pellicer and Rockwell 2003"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Dora Pellicer and Elsie Rockwell",
+            "year": 2003,
+            "title": "¡Atajámelo ese llama! La apropiación del castellano en las escuelas bilingües de Puno",
+            "methodology": "descriptive",
+            "journal": "In Ingrid Jung and Luis Enrique López (eds.), Abriendo la escuela: Lingüística aplicada a la enseñanza de lenguas, pp. 83-104. Madrid: Ediciones Morata, PROEIB Andes and InWEnt",
+            "keyFinding": "In the external evaluation of 1987, 64 Quechua- and Aymara-speaking fourth graders (eight chosen at random per school) in four project schools and four comparison schools in Puno did oral and written Spanish tasks scored on five measures. Mann-Whitney tests found no overall difference between the groups; project pupils with little Spanish outside school scored higher than their comparison peers in oral production, functional use and vocabulary (p = 0.016 to 0.042), as did project girls in functional use (p = 0.019), and the two best project schools outscored the two best comparison schools. The groups did not differ in out-of-school access to Spanish."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Nancy H. Hornberger",
+            "year": 1987,
+            "title": "Bilingual education success, but policy failure",
+            "source": "Language in Society 16(2): 205-226",
+            "doi": "10.1017/S0047404500012264"
+          },
+          {
+            "authors": "Luis Enrique López",
+            "year": 1990,
+            "title": "Educación bilingüe en Puno: lo hecho y lo por hacer",
+            "source": "Amazonía Peruana 9(18): 127-144",
+            "url": "https://amazoniaperuana.caaap.org.pe/index.php/amazoniaperuana/article/download/164/150/253"
+          },
+          {
+            "authors": "Saúl Bermejo Paredes, Yanet Amanda Maquera Maquera and Luz Yohana Bermejo Gonzáles",
+            "year": 2020,
+            "title": "Procesos de educación intercultural y autosegregación indígena en los aimaras de Puno, Perú",
+            "source": "Revista Historia de la Educación Latinoamericana 22(34): 19-43",
+            "doi": "10.19053/01227238.10101"
+          }
+        ]
+      },
+      "applied": [
+        "new listed row added this round, then documented",
+        "entryType documented, evidenceQuality low, jurisdiction Puno",
+        "summaryLong, objectives and mechanisms from López (1990), Bermejo Paredes et al. (2020), Hornberger (1987) pp. 205-208 and Pellicer and Rockwell pp. 84-88",
+        "coverage from Hornberger (1987) p. 208, López (1990) and Pellicer and Rockwell p. 85 n. 5",
+        "evaluation: Pellicer and Rockwell, pp. 85, 97-102 and Table 4.1 (p. 99)"
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Hornberger (1987) compares classroom language use in one project and one non-project school and reports no outcome estimate (round 16)"
+        },
+        {
+          "field": "evaluations",
+          "why": "Rockwell, Mercado, Muñoz, Pellicer and Quiroz (1989), the full evaluation report (reading, writing and mathematics as well), was not opened; López (1998, Revista Iberoamericana de Educación 17) summarizes it with a sample of 128 pupils, which this entry does not use"
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "peru-politica-nacional-de-educacion-bilingue-1972",
+      "relatedId": "peru-proyecto-experimental-de-educacion-bilingue-de-1977",
+      "why": "Related documented (category related-documented): Pellicer and Rockwell (read in full, pp. 83-104) evaluate the Puno Experimental Bilingual Education Project (PEEB-P), comparing 64 fourth graders in four project schools and four comparison schools in 1987, not the national policy. Hornberger (1987, p. 205) says PEEB began in 1977 as a direct result of the 1972 education reform, and it first applied the model of the ministry's Bilingual Education Unit (p. 208), so it was a regional pilot under this policy; but a comparison of eight Puno schools says nothing about the policy elsewhere. PEEB-P, missing from the catalog, was added and documented this round, and this entry should name it in relatedDocumented."
+    },
+    {
+      "id": "peru-segundo-proyecto-de-educacion-1984",
+      "why": "No effect estimate (category no-effect-estimate): Pellicer and Rockwell (read in full) compare pupils in four schools of the Puno Experimental Bilingual Education Project with four non-project schools in 1987; the chapter says the project was financed by GTZ with the Peruvian government (p. 84, n. 2) and never mentions the World Bank loan. López (1990, Amazonía Peruana, pp. 131-132) describes the World Bank project (Perú-BIRF II) as a separate expansion that sent the project's textbooks to about 700 other Puno schools, so the comparison of the project's own schools cannot separate the loan's contribution. The completion report the round 7 search opened gives no comparison either."
+    }
+  ]
+}

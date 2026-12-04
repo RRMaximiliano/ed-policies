@@ -53,6 +53,7 @@ function label(url) {
   if (h === "ww2.fondoeditorial.uni.edu.pe") return "Universidad Nacional de Ingeniería";
   if (h === "revistas.siep.org.pe") return "Revista Peruana de Investigación Educativa";
   if (h === "revistas.uptc.edu.co") return "Revista Historia de la Educación Latinoamericana";
+  if (h === "www.redalyc.org" && u.pathname.includes("/869/")) return "Revista Historia de la Educación Latinoamericana (Redalyc)";
   if (h === "www.grade.org.pe") return "Grupo de Análisis para el Desarrollo";
   if (h === "dialnet.unirioja.es") return "THĒMIS, Revista de Derecho (Dialnet copy)";
   if (h === "data.iadb.org") return "Inter-American Development Bank";
@@ -1397,6 +1398,24 @@ const G = [
     statusExpect: ["desactivación de la Dirección de Educación Bilingüe en 1992","reemplazada por el Plan Nacional de Capacitación Docente"],
     note: "Vega Orcacitas identifies the 1987 decree. The Amazonía Peruana study explicitly dates deactivation of the directorate to 1992. A bilingual education unit was established later, in 1996.",
     yearEnd: 1992,
+  },
+  {
+    name: "Experimental Bilingual Education Project of Puno",
+    nameLocal: "Proyecto Experimental de Educación Bilingüe de Puno",
+    acronym: "PEEB-P",
+    instrument: {"type":"program","reference":"Convenio de cooperación técnica Perú-República Federal de Alemania (1975)"},
+    yearStart: 1977,
+    yearEnd: 1990,
+    active: false,
+    types: ["indigenous-ed"],
+    pops: ["indigenous","primary","rural"],
+    summary: "Piloted bilingual primary schooling in Quechua and Aymara in rural Puno, with textbooks for all six grades and teacher training, run by the Education Ministry with German technical cooperation.",
+    urls: ["https://amazoniaperuana.caaap.org.pe/index.php/amazoniaperuana/article/download/164/150/253"],
+    yearUrl: "https://www.redalyc.org/journal/869/86966085002/86966085002.pdf",
+    yearExpect: ["El PEEB-P transitó por tres fases: Iniciación (1977-1980)","Proyecto Experimental de Educación Bilingüe de Puno (PEEB-P)"],
+    statusUrl: "https://www.redalyc.org/journal/869/86966085002/86966085002.pdf",
+    statusExpect: ["El PEEB-P concluyó sus actividades en 1990","se hizo entrega del proyecto al Ministerio de Educación del Perú"],
+    note: "Added in the round 17 library review (research/documented/upgrades-r17.json), reversing the round 16 audit's out-of-scope verdict: a national Education Ministry project (INIDE with the Puno education directorate, GTZ technical advice) piloting the bilingual model of the 1972 national policy, like other cataloged pilots. Peru and West Germany agreed the project in 1975; López (1990, Amazonía Peruana) and Bermejo Paredes et al. (2020) date implementation from 1977. Bermejo Paredes et al. say it ended its activities in 1990 and was handed to the Education Ministry and the Puno regional government in January 1991.",
   },
 ];
 
