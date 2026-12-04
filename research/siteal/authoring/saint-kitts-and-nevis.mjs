@@ -60,12 +60,10 @@ const G = [
     types: ["early-childhood", "governance"],
     pops: ["early-childhood"],
     summary: "Registers and licenses early childhood facilities and monitors and supervises early childhood providers.",
-    yearUrl: "https://files.eric.ed.gov/fulltext/ED414096.pdf",
-    yearExpect: ["EARLY CHILDHOOD DEVELOPMENT UNIT", "Founded: 1978"],
     statusUrl: "https://education.gov.kn/early-learning/",
     statusExpect: ["The Early Childhood Development Unit", "registering and licensing all early childhood facilities"],
     urls: ["https://education.gov.kn/2025/05/27/ecdu-in-gear-to-highlight-40-years-of-providing-opportunities-for-the-federations-children/"],
-    note: "The regional directory’s Saint Kitts and Nevis entry dates the unit’s founding to 1978. The ministry identifies it as a current unit and describes its licensing and oversight duties. Its 2025 account dates the 40th celebration of Child Month, an activity of the unit.",
+    note: "Round 16 second read: held for year. The founding year rests on the 1990s ECCE directory (1978), against a 1981 predecessor unit and 1984 and 1985 anniversaries; the 2025 ministry item counts editions of Child Month, not years of the unit. No founding instrument.",
   },
   {
     name: "Non-Formal Youth Skills Training Programme",
