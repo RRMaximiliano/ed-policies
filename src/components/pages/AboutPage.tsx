@@ -188,6 +188,17 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </ul>
         </ReadingSection>
 
+        <ReadingSection title={a.accuracyTitle} id="accuracy">
+          <p>{a.accuracyBody}</p>
+          <ul className="mt-6 border-t border-border">
+            {a.accuracy.map((item) => (
+              <li key={item} className="border-b border-border py-3 text-sm text-muted-foreground">
+                {item}
+              </li>
+            ))}
+          </ul>
+        </ReadingSection>
+
         <ReadingSection title={a.languageTitle} id="language">
           <p>
             {a.languageBody.before}

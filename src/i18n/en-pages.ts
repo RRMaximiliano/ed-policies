@@ -221,6 +221,15 @@ export const enPages = {
       'Every record shows the date it was last checked against its sources, with a link to the check log.',
       'A monthly job rechecks every cited link and lists dated items that are due, such as a law waiting to take effect.',
     ],
+    accuracyTitle: 'How accurate is it',
+    accuracyBody:
+      'In December 2026 a model that had not done the original work re-checked random samples of the catalog, drawn with a fixed seed so anyone can draw them again (research/quality/ in the repository).',
+    accuracy: [
+      'Of 100 entries marked No evaluation found, 1 had a qualifying evaluation study the search had missed and 1 belonged with a documented entry that holds its evidence. Two more cite an evaluation nobody has been able to locate. The estimated miss rate is 2 percent (95 percent interval 0.6 to 7 percent), and at most 4 percent.',
+      'Of 80 listed entries re-read against their sources, 2 had a claim in the summary that the sources do not support (2.5 percent, interval 0.7 to 8.7 percent). None had a wrong year, end year or status. Nine more had minor issues, such as a dead link with a working replacement.',
+      'A second reader decided every borderline layer and re-checked a random 15 percent of the rest: 20 of 262 borderline entries changed layer, and none of the 276 sampled entries was wrong.',
+      'Every problem the samples found was corrected.',
+    ],
     languageTitle: 'Spanish version',
     languageBody: {
       before:

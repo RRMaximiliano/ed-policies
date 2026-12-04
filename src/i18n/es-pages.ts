@@ -218,6 +218,15 @@ export const esPages: PagesDictionary = {
       'Cada ficha muestra la fecha de su última verificación con sus fuentes, con un enlace al registro de verificación.',
       'Un proceso mensual vuelve a revisar cada enlace citado y lista los pendientes con fecha, como una ley que aún no entra en vigor.',
     ],
+    accuracyTitle: 'Qué tan preciso es',
+    accuracyBody:
+      'En diciembre de 2026 un modelo que no hizo el trabajo original volvió a revisar muestras aleatorias del catálogo, extraídas con una semilla fija para que cualquiera pueda repetirlas (research/quality/ en el repositorio).',
+    accuracy: [
+      'De 100 entradas marcadas como No se encontró evaluación, 1 tenía un estudio de evaluación válido que la búsqueda no encontró y 1 correspondía a una entrada documentada que reúne su evidencia. Otras 2 citan una evaluación que nadie ha podido localizar. La tasa estimada de omisión es de 2 por ciento (intervalo de 95 por ciento entre 0.6 y 7 por ciento) y como máximo de 4 por ciento.',
+      'De 80 entradas listadas releídas junto a sus fuentes, 2 tenían en el resumen una afirmación que las fuentes no respaldan (2.5 por ciento, intervalo entre 0.7 y 8.7 por ciento). Ninguna tenía mal el año, el año de término o el estado. Otras 9 tenían problemas menores, como un enlace caído con un reemplazo que funciona.',
+      'Un segundo lector decidió cada capa dudosa y volvió a revisar al azar el 15 por ciento de las demás: 20 de las 262 entradas dudosas cambiaron de capa y ninguna de las 276 entradas de la muestra estaba mal.',
+      'Se corrigió cada problema que encontraron las muestras.',
+    ],
     languageTitle: 'Versión en español',
     languageBody: {
       before:
