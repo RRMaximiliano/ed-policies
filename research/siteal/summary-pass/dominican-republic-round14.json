@@ -1,0 +1,32 @@
+{
+ "commit": "fb04ef45",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "dominican-republic-reglamento-num-1894-1980",
+   "verdict": "WRONG_DOCUMENT",
+   "current": "Regulates technical and vocational training through INFOTEP, including training provision, accreditation of institutions and the organization of apprenticeships.",
+   "evidenceUrl": "https://do.vlex.com/vid/reglamento-n-1894-aplicacion-1112439928",
+   "evidenceQuote": "Reglamento Nº 1894. Para la aplicacion de la ley no. 116, del 16 de enero de 1980, que crea el instituto nacional de formacion tecnico profesional (infotep)",
+   "note": "Removed as a duplicate. It is the implementing regulation of Law 116-80 (dominican-republic-ley-que-crea-el-instituto-nacional-de-1980): its chapters set the institute's nature, objectives and functions, and art. 22 its oversight of collaborating centers. Internal rules of an institution already covered are duplicates (round 12 and 13 precedent), and the audit already treats Decree 543-86 for SEMMA the same way. Audit item set to out-of-scope with the reason."
+  },
+  {
+   "id": "dominican-republic-decreto-num-3466-de-1985-1985",
+   "verdict": "OK",
+   "current": "Authorized the National Council for Higher Education to take academic and administrative measures concerning higher education institutions.",
+   "evidenceUrl": "https://transparencia.uasd.edu.do/wp-content/uploads/2025/01/02_decreto_no._517-96_que_regula_el_funcionamiento_de_la_educacion_superior_en_la_republica_dominicana.pdf",
+   "evidenceQuote": "VISTOS los Decretos 1255 de fecha 25 de julio de 1983; 3466, del 15 de noviembre de 1985; y 259, del 15 de julio de 1996",
+   "note": "The summary repeats the decree's title as the Senate cites it; no full text was found, so it is kept at that level. End 1996: Decree 259-96 (15 July 1996) set a new higher education regulation citing 3466 in its recitals, and Decree 517-96 (art. 45) repealed 259-96 and all contrary provisions. Layer framework confirmed."
+  },
+  {
+   "id": "dominican-republic-decreto-num-2745-de-1985-1985",
+   "verdict": "OVERSTATES",
+   "current": "Creates a public medical insurance agency under the education ministry for public teachers and their families.",
+   "proposedSummary": "Creates the Teachers’ Medical Insurance (SEMMA), a health insurer for teachers attached to the education ministry.",
+   "evidenceUrl": "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/638632966451193526-Resolucion-SEMMA-2024.pdf",
+   "evidenceQuote": "Decreto No. 2745, del 12 de febrero de 1985, que crea el Seguro Médico para Maestros, adscrito a la Secretaría de Estado de Educación",
+   "note": "No source read covers teachers' families, so they are dropped from the summary. Kept in scope: teacher health services are cataloged elsewhere (el-salvador-ley-de-servicios-medicos-y-hospitalarios-para-1968). The 2024 staffing resolution of ARS-SEMMA cites the decree as its basis. Layer institution confirmed."
+  }
+ ]
+}
