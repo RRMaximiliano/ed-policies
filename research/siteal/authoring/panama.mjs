@@ -76,6 +76,9 @@ const L = {
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === "www.educapanama.edu.pa") return "Educa Panamá (Ministerio de Educación)";
+  if (h === "bdigital.binal.ac.pa") return "Biblioteca Nacional de Panamá";
+  if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación de Colombia";
   if (h === 'infojuridica.procuraduria-admon.gob.pa' && /[?&]numsec=(1309|2274|2530|3447|37495)$/.test(url)) return 'Infojurídica (Procuraduría de la Administración)';
 if (h === 'binal.ac.pa') return 'Biblioteca Nacional de Panamá';
 if (h === 'revistas.up.ac.pa') return 'Societas (Universidad de Panamá)';
@@ -218,6 +221,100 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Round 13 landmark audit, 1800 to 1899.
+  {
+    name: "College of the Isthmus founding decree",
+    nameLocal: "Decreto de 6 de octubre de 1823",
+    instrument: {"type":"decree","reference":"Decreto ejecutivo de 6 de octubre de 1823, Gaceta de Colombia 106 de 26 de octubre de 1823"},
+    yearStart: 1823,
+    yearEnd: 1841,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","tertiary"],
+    summary: "Established the College of the Isthmus, incorporated the former seminary and created a Lancasterian primary school and chairs in law, theology and other subjects.",
+    yearUrl: "https://observatorioagn.archivogeneral.gov.co/wp-content/uploads/2026/09/la_guerra_de_los_manuales.pdf",
+    yearExpect: ["Colegio del Istmo de Panamá","6 de octubre de 1823"],
+    statusUrl: "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+    statusExpect: ["se convirtió en Universidad","Decreto N°15 de 1841"],
+    note: "The Colombian Archivo General identifies the date, and the gazette transcription records the decree and schedules installation for January 1824. Decree 15 of 1841 converted the college into the University of the Isthmus.",
+  },
+  {
+    name: "University of the Isthmus founding decree",
+    nameLocal: "Decreto 15 de 1841",
+    instrument: {"type":"decree","reference":"Decreto 15 de 15 de julio de 1841 de la Convención Constituyente del Estado del Istmo"},
+    yearStart: 1841,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Converted the Colegio del Istmo into the University of the Isthmus.",
+    yearUrl: "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+    yearExpect: ["Decreto N°15 de 1841","Universidad del Istmo"],
+    statusUrl: "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+    statusExpect: ["clausuró en 1852","Universidad del Istmo"],
+    note: "The university histories identify the creating decree and report closure in 1852. No closure or replacement instrument was located, so the record has no end year.",
+  },
+  {
+    name: "Public boys’ schools in district seats",
+    nameLocal: "Ley 27 de 1866",
+    instrument: {"type":"law","reference":"Ley 27 de 3 de noviembre de 1866 del Estado Soberano de Panamá"},
+    yearStart: 1866,
+    active: false,
+    types: ["access"],
+    pops: ["primary"],
+    summary: "Ordered the establishment of public primary schools for boys in district seats of the Sovereign State of Panama.",
+    yearUrl: "https://www.educapanama.edu.pa/?q=node%2F1137",
+    yearExpect: ["ley 27 del 3 de noviembre de 1866","Escuela Pública de Varón"],
+    statusUrl: "http://bdigital.binal.ac.pa/bdp/inspu1.pdf",
+    statusExpect: ["mandaba establecer una escuela de varones","La Ley 14 de 20 de Noviembre de 1873"],
+    note: "Educa Panamá identifies the law. Méndez Pereira places the measure before the 1873 reorganization of public schooling. The account does not identify an express repeal or precise replacement of Law 27.",
+  },
+  {
+    name: "Organic Public Instruction Law of the Sovereign State of Panama (1871)",
+    nameLocal: "Ley 5 de 1871",
+    instrument: {"type":"law","reference":"Ley 5 de 21 de enero de 1871 del Estado Soberano de Panamá"},
+    yearStart: 1871,
+    yearEnd: 1873,
+    active: false,
+    types: ["governance","teacher-reform"],
+    pops: ["all"],
+    summary: "Separated public instruction from the executive administration and organized it under a general directorate and departmental subdirectorates.",
+    yearUrl: "https://up-rid.up.ac.pa/759/7/glodia_robles.pdf",
+    yearExpect: ["21 de enero de 1871","Ley 5 Orgánica de Instrucción Pública"],
+    statusUrl: "http://bdigital.binal.ac.pa/bdp/leyes1873-1874-1.pdf",
+    statusExpect: ["Quedan derogadas","adicional i_ reformatori"],
+    note: "Article 48 of Law 14 of 1873 expressly repealed Law 5 of 1871 and the 1872 amending law. The 1872 opening of the normal school is an implementation milestone of this law.",
+  },
+  {
+    name: "Organic Public Instruction Law of the Sovereign State of Panama (1873)",
+    nameLocal: "Ley 14 de 1873",
+    instrument: {"type":"law","reference":"Ley 14 de 20 de noviembre de 1873, orgánica de la Instrucción Pública del Estado"},
+    yearStart: 1873,
+    active: false,
+    types: ["access","governance","financing"],
+    pops: ["primary","teachers"],
+    summary: "Made primary schooling free and compulsory and organized education directorates, district councils and protected school revenues.",
+    yearUrl: "http://bdigital.binal.ac.pa/bdp/leyes1873-1874-1.pdf",
+    yearExpect: ["DE NOVIEMBRE DE 1873","La instruccion pública primaria es obligatoria"],
+    statusUrl: "https://up-rid.up.ac.pa/759/7/glodia_robles.pdf",
+    statusExpect: ["El 20 de noviembre de 1873","terminación del Estado Federal"],
+    note: "The statutory text supplies the rules. Robles documents the end of the federal education regime in 1886. I did not find a text naming the instrument that repealed or fully replaced this law.",
+  },
+  {
+    name: "Women’s normal school of the Sovereign State of Panama",
+    nameLocal: "Ley 1 de 1877",
+    instrument: {"type":"law","reference":"Ley 1 de 1877, orgánica de Instrucción Pública del Estado Soberano de Panamá"},
+    yearStart: 1877,
+    active: false,
+    types: ["teacher-reform","access"],
+    pops: ["teachers","women-girls"],
+    summary: "Established a normal school to train women as teachers in the Sovereign State of Panama.",
+    yearUrl: "http://bdigital.binal.ac.pa/bdp/inspu2.pdf",
+    yearExpect: ["establecida por la Ley","1877, (orgánica de la instrucción pública)","Escuela Normal de Institutoras"],
+    statusUrl: "http://bdigital.binal.ac.pa/bdp/inspu2.pdf",
+    statusExpect: ["restableció (1896)","poco tiempo después esta escuela por falta de recursos"],
+    note: "Méndez Pereira identifies the 1877 founding law, records the opening in 1878 and describes subsequent closures and reopenings. No closure or replacement instrument was found.",
+  },
+
   // Round 12 historical landmarks.
   {
     name: "Founding decree of the normal schools for men and women",
