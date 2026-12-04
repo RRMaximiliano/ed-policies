@@ -738,17 +738,18 @@ export const G = [
   {
     name: "National Institute of Vocational Training",
     nameLocal: "Institut National de Formation Professionnelle",
-    instrument: { "type":"program", "reference":"Creation of the Institut National de Formation Professionnelle (1973)" },
+    instrument: { "type":"decree", "reference":"Décret du 9 octobre 1973 créant l’Institut National de Formation Professionnelle et le Centre Pilote de Formation Professionnelle" },
     yearStart: 1973,
     active: true,
     types: ["governance", "tvet"],
     pops: ["all"],
-    summary: "Created the national institute that runs public vocational training centres and accredits private ones; a 2018 law later made it the regulator of vocational training.",
+    summary: "Created the National Vocational Training Institute to coordinate vocational and continuing training and help firms raise productivity, with a pilot centre to deliver training.",
     yearUrl: "https://infp.gouv.ht/historique-et-mission/",
     yearExpect: ["Créée en 1973", "Institut National de Formation Professionnelle"],
     statusUrl: "https://infp.gouv.ht/",
     statusExpect: ["Calendrier Officiel des Examens 2026", "centres de formation professionnelle publics et privés accrédités par l’INFP"],
-    note: "The institute’s official history distinguishes its foundation from the 2018 law that gave it the wider mandate to regulate the national vocational training system.",
+    urls: ["https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf"],
+    note: "The institute’s official history distinguishes its foundation from the 2018 law that gave it the wider mandate to regulate the national vocational training system. Round 14 second read: the founding measure is the decree of 9 October 1973, which created the INFP and the Centre Pilote de Formation Professionnelle (national CONFINTEA report; the 1975 board appointment cites the decrees of 9 October and 27 November 1973). The summary now states what the decree did.",
   },
   {
     name: "Emergency School Reconstruction Project",
@@ -888,7 +889,6 @@ export const G = [
     instrument: {"type": "program", "reference": "Government reorganization of adult literacy, August 1988"},
     yearStart: 1988,
     acronym: "ONECA",
-    yearEnd: 1991,
     active: false,
     types: ["governance", "adult-ed"],
     pops: ["all"],
@@ -897,7 +897,7 @@ export const G = [
     yearExpect: ["1988, le gouvernement militaire", "remplacer par l’Office National d’Education Communautaire et d’Alphabétisation"],
     statusUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
     statusExpect: ["En mars 1991, par arrêté présidentiel", "crée le Bureau National d’Alphabétisation"],
-    note: "The national CONFINTEA report dates the handover from ONPEP and creation of the successor BNA. The original creating instrument could not be located.",
+    note: "The national CONFINTEA report dates the handover from ONPEP. The original creating instrument could not be located. Round 14 second read: yearEnd 1991 dropped; the report says the president created the Bureau National d’Alphabétisation in March 1991 to prepare a new campaign but does not say it replaced ONECA, so no successor is named. Ended: literacy passed to a Secretariat of State in 1994.",
   },
 ];
 
