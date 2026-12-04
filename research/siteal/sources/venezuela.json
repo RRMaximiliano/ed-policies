@@ -27,6 +27,15 @@
     },
     "error": "Command failed: curl -sSL --connect-timeout 20 --max-time 600 -A Mozilla/5.0 (compatible; ed-policies-catalog/1.0) -o /var/folders/v8/x9lzz55x4271yzgdzddkjxdm0000gn/T/siteal-RfHBX8/body -w %{http_code}\t%{content_type} http://www.gacetaoficial.gob.ve/storage/2023/T028700044090-0-GO_42.737-000.pdf"
   },
+  "https://acienpol.abcdonline.info/bases/biblo/texto/LEYESYDECRETOS/2/1841_1850_173-207.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto de 28 de Noviembre de 1844": false,
+      "enseñanza en las Universidades y Colegios Nacionales": false
+    }
+  },
   "https://archivomaestroprieto.info.ve/index.php/educandos-ninos-jovenes-educadores-comunidad-urbana-y-o-rural-la-escuela-como-eje-del-proceso-educativo/informe-de-la-division-de-higiene-escolar-del-ministerio-de-educacion-nacional": {
     "status": 200,
     "contentType": "text/html",
@@ -54,7 +63,8 @@
       "que mantuvo su vigencia hasta 1915": false,
       "promulgado a 4 de julio de 1912": false,
       "fueron sustituidas por otras en 1924": false,
-      "Ley de Instrucción Primaria, Secundaria y Normalista": false
+      "Ley de Instrucción Primaria, Secundaria y Normalista": false,
+      "a su vez fueron sustituidas por otras en 1924": false
     }
   },
   "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf": {
@@ -79,7 +89,11 @@
       "decreto ley de 1883": true,
       "leyes del código de instrucción pública": true,
       "se organiza la instrucción superior y científica en Venezuela": true,
-      "la modalidad de exámenes para la habilitación de estudios": true
+      "la modalidad de exámenes para la habilitación de estudios": true,
+      "Decreto reglamentario universitario del 28 de noviembre de 1844": true,
+      "Decreto Ejecutivo del 17 de septiembre de 1881": true,
+      "orgánico de los colegios nacionales de varones": true,
+      "septiembre de 1883": true
     }
   },
   "https://bibliofep.fundacionempresaspolar.org/_custom/static/cronologia_hv/zoom/s20-10/1974-2.html": {
@@ -100,6 +114,15 @@
     "checks": {
       "27 de junio de 1870": true,
       "Decreto de Instrucción Pública, Gratuita y Obligatoria": true
+    }
+  },
+  "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/p/paez-jose-antonio-gobiernos-de/": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1839": true,
+      "decreto orgánico de colegios nacionales el 13 de junio": true
     }
   },
   "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/u/universidades/": {
@@ -138,7 +161,10 @@
     "checks": {
       "Código de Instrucción Pública, de 18 de agosto de 1905": true,
       "Se derogan los Códigos": true,
-      "de 1904, y todas las Leyes": true
+      "de 1904, y todas las Leyes": true,
+      "18 de abril de 1904": false,
+      "de 3 de junio de 1897 y de 20 de enero": true,
+      "Resoluciones que contraríen el actual": true
     }
   },
   "https://comisionpresidencialucv.gob.ve/1827-bolivar-y-los-estatutos-republicanos-de-la-universidad/": {
@@ -204,6 +230,15 @@
       "\"publc_sts_nm\": \"Cancelado\"": false,
       "\"publc_sts_nm\":\"Cancelado\"": true
     }
+  },
+  "https://dialnet.unirioja.es/descarga/articulo/7550009.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "de la Instrucción Normalista Pública, vigente hasta 1924": false
+    },
+    "error": "curl: (35) Recv failure: Connection reset by peer"
   },
   "https://dialnet.unirioja.es/descarga/libro/1022123.pdf": {
     "status": 0,
@@ -478,6 +513,15 @@
       "Decreto No. 334": true
     }
   },
+  "https://revista.svhm.org.ve/ediciones/2008/1-2/art-6": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "En 1839 Páez había aprobado el Decreto Orgánico de los Colegios Nacionales": true,
+      "perfeccionado por el Código de Instrucción Pública": true
+    }
+  },
   "https://revistadederechopublico.com/wp-content/uploads/2022/12/9-Leyes_decretos_normativos_y_resoluciones_primer_trimestre_1982_Ana_Maria_Ruggeri.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -514,6 +558,14 @@
       "marzo de 1826": true,
       "normales en las ciudades de Bogotá, Caracas y Quito": true,
       "plan de instrucción pública sobre su organización y arreglo": true
+    }
+  },
+  "https://revistas.uncu.edu.ar/ojs3/index.php/revihistoriargenyame/article/download/3474/2480": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "de la Instrucción Normalista Pública, vigente hasta 1924": true
     }
   },
   "https://revistas.upel.edu.ve/index.php/revinvformpedag/article/download/1604/1530/3121": {
@@ -559,7 +611,10 @@
       "Decreto de creación de la Superintendencia de Educación Nacional": true,
       "4 de marzo de 1936": true,
       "esta superintendencia tuvo vida efímera": true,
-      "cuatro meses": true
+      "cuatro meses": true,
+      "22 de noviembre de 1894": true,
+      "Estatutos reglamentarios para la organización general de la instrucción primaria, gratuita y obligatoria": true,
+      "Ley de Instrucción Normalista Pública": true
     }
   },
   "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/2533/2395/3889": {
@@ -577,7 +632,8 @@
     "checks": {
       "Código de Instrucción Pública de 1897 (con reformas en 1904, 1905, 1910 y 1912)": true,
       "en 1915 se promulgan, en sustitución del Código": true,
-      "1904, 1905, 1910 y 1912": true
+      "1904, 1905, 1910 y 1912": true,
+      "con reformas en 1904, 1905, 1910 y 1912": true
     }
   },
   "https://saber.ucv.ve/bitstream/10872/18797/1/PAE.pdf": {
@@ -825,6 +881,15 @@
       "Ministerio del Poder Popular para la Educación Universitaria": true
     }
   },
+  "https://ve.scielo.org/pdf/edu/v13n45/art02.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "22 de noviembre de 1894": true,
+      "se divide la educación en grados": true
+    }
+  },
   "https://ve.scielo.org/scielo.php?pid=S1316-00872001000200006&script=sci_arttext": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1001,6 +1066,14 @@
       "1.582": false
     }
   },
+  "https://www.cidep.online/files/rldv/02/02-41.%20Colegio%20nacionales..pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Mayo 12 de 1842": true
+    }
+  },
   "https://www.cidep.online/files/rldv/20/20-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1010,7 +1083,9 @@
       "escuelas normales": true,
       "ochocientos noventa y siete": true,
       "se derogan los decretos de 27 de junio de 1870": true,
-      "se derogan los decretos de 27 de junio de 1870, de 24 de setiembre de 1883": true
+      "se derogan los decretos de 27 de junio de 1870, de 24 de setiembre de 1883": true,
+      "Art. 328. Se derogan los Decretos de": true,
+      "Resoluciones que existan sobre Instrucción Pública": true
     }
   },
   "https://www.cidep.online/files/rldv/27a/27a-08.%20C%C3%B3digo%20de%20Instrucci%C3%B3n%20P%C3%BAblica..pdf": {
@@ -1062,6 +1137,14 @@
     "contentType": "application/pdf",
     "fetchedAt": "2026-12-04",
     "checks": {}
+  },
+  "https://www.cidep.online/normativa1821-1922/tomo-02/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley organizando los colegios nacionales (12-05-1842)": true
+    }
   },
   "https://www.cidep.online/normativa1821-1922/tomo-20/": {
     "status": 200,
@@ -1444,6 +1527,15 @@
     },
     "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'www.produccioncientifica.luz.edu.ve'"
   },
+  "https://www.redalyc.org/journal/281/28164959010/28164959010.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "el 17 de septiembre de 1881": true,
+      "colegios nacionales de varones": true
+    }
+  },
   "https://www.redalyc.org/pdf/659/65907806.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1463,6 +1555,14 @@
       "establecida en el código de instrucción pública": true,
       "Universidad del Zulia": true,
       "decreto del Presidente Raimundo Andueza": true
+    }
+  },
+  "https://www.researchgate.net/publication/343386029_Las_escuelas_normales_en_Venezuela_Modelos_pedagogicos_en_su_desarrollo_institucional_1870-1980": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "de la Instrucción Normalista Pública, vigente hasta 1924": false
     }
   },
   "https://www.revistas.upel.edu.ve/index.php/actividadfisicayciencias/article/download/127/180/517": {

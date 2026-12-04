@@ -77,6 +77,17 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://atenea.epn.edu.ec/bitstream/25000/1799/1/convenio_espoch-epn_signed.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2024": false,
+      "6909": true,
+      "Ley Constitutiva": true,
+      "mediante el cual obtuvo la actual denominación": true
+    }
+  },
   "https://biblio.flacsoandes.edu.ec/libros/digital/39605.pdf": {
     "status": 403,
     "contentType": "text/html",
@@ -171,6 +182,46 @@
       "Reglamento General a la Ley Orgánica de Educación Superior": false
     },
     "error": "curl: (28) Failed to connect to ces.gob.ec port 443 after 20002 ms: Timeout was reached"
+  },
+  "https://cimogsys.espoch.edu.ec/vinculacion/download/REGLAMENTO_PARA_LA_SUSCRIPCI%C3%93N_DE_CONVENIOS.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": false,
+      "6909": false,
+      "Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
+    }
+  },
+  "https://constitutionnet.org/sites/default/files/1897.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "14 de enero de 1897": true,
+      "Artículo 36.- La enseñanza es libre": true,
+      "La enseñanza primaria es gratuita y obligatoria": true,
+      "Artículo 37.- Los extranjeros": true
+    }
+  },
+  "https://constitutionnet.org/sites/default/files/1906.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "23 de diciembre de 1906": true,
+      "Artículo 16.- La enseñanza es libre": true,
+      "esencialmente seglares y laicas": true
+    }
+  },
+  "https://core.ac.uk/download/489431268.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "fue al cabo derogada la citada ley por la de 25 de Mayo de 1861": false
+    }
   },
   "https://cortenacional.gob.ec/cnj/images/pdf/sentencias/laboral/2013/R44-2013-J1235-2009.pdf": {
     "status": 0,
@@ -270,6 +321,16 @@
       "10 de Julio de 1985": true
     }
   },
+  "https://derechoecuador.com/Files/Noticias/constitucion_1906.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Constitución de 1906": false,
+      "Artículo 16.- La enseñanza es libre": false,
+      "esencialmente seglares y laicas": false
+    }
+  },
   "https://documents1.worldbank.org/curated/en/099071023130030645/pdf/BOSIB00eef50f70870811709b8efeff1ef3.pdf": {
     "status": 200,
     "contentType": "application/pdf;charset=utf-8",
@@ -350,6 +411,15 @@
     "checks": {
       "69-09, del 18 de abril de 1969": true,
       "Instituto Tecnológico Superior de Chimborazo": true
+    }
+  },
+  "https://dspace.utpl.edu.ec/bitstream/123456789/4421/1/TesisVeronicaRemache.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 6909 del 18 de abril de 1969": true,
+      "Instituto Superior Tecnológico de Chimborazo": true
     }
   },
   "https://dspace.utpl.edu.ec/bitstream/123456789/5604/3/UTPL_Gualpa_Parra_Douglas_Oscar_371X2564.pdf": {
@@ -494,6 +564,15 @@
       "de mínimo el 6% del Producto Interno Bruto": true,
       "Plan Nacional para la Erradicación de la Violencia en el Contexto Educativo": true,
       "Derógase la Ley Orgánica Reformatoria de la Ley Orgánica de Educación Intercultural publicada en el Suplemento del Registro Oficial No. 434": true
+    }
+  },
+  "https://es.scribd.com/document/502793564/Toscano-Historia-universidad-publica-en-Ecuador": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "25 de mayo de 1861": false,
+      "octubre de 1853 a la que se la deroga": false
     }
   },
   "https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOic4ZTAzYWIyNC0xY2I3LTQ4OWEtOTIyMy0wZjdkYjlkM2Y5YWYucGRmJ30%3D": {
@@ -704,6 +783,46 @@
       "Ley Orgánica de Alimentación Escolar": true
     }
   },
+  "https://fileserver-az.core.ac.uk/download/489431268.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "fue al cabo derogada la citada ley por la de 25 de Mayo de 1861": false
+    },
+    "error": "curl: (6) Could not resolve host: fileserver-az.core.ac.uk"
+  },
+  "https://fileserver-az.core.ac.uk/download/pdf/489431268.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "fue al cabo derogada la citada ley por la de 25 de Mayo de 1861": false
+    },
+    "error": "curl: (6) Could not resolve host: fileserver-az.core.ac.uk"
+  },
+  "https://gredos.usal.es/bitstream/handle/10366/140528/DDAFP_SAToscanoVizca%C3%ADno_GobernanzaUniversidadP%C3%BAblicaenEcuador.pdf%3Bjsessionid%3D59F66B61FC30B8860B82ED8D116F8C0D?sequence=1": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "25 de mayo de 1861": false,
+      "octubre de 1853 a la que se la deroga": false
+    }
+  },
+  "https://gredos.usal.es/bitstream/handle/10366/140528/DDAFP_SAToscanoVizca%C3%ADno_GobernanzaUniversidadP%C3%BAblicaenEcuador.pdf?sequence=1": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "25 de mayo de 1861": false,
+      "octubre de 1853 a la que se la deroga": false,
+      "28 de octubre de 1853": false,
+      "Ley de Libertad de": false
+    }
+  },
   "https://hcu.espe.edu.ec/wp-content/uploads/2023/06/RESOLUCION-2023-005.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -747,7 +866,10 @@
       "nueva ley orgánica de 1897": true,
       "un decreto expedido en 1869": true,
       "Ley Orgánica de 1897 que reemplazó la de 1892": true,
-      "contribución subsidiaria como el impuesto fiscal sobre el aguardiente": true
+      "contribución subsidiaria como el impuesto fiscal sobre el aguardiente": true,
+      "28 de octubre de 1853": true,
+      "decreto de libertad de estudios": true,
+      "liberalización de los estudios de nivel secundario y superior": true
     }
   },
   "https://observatorioagn.archivogeneral.gov.co/wp-content/uploads/2026/09/la_guerra_de_los_manuales.pdf": {
@@ -797,6 +919,17 @@
       "tiene su sede en Manta": false
     }
   },
+  "https://rdigital.ueb.edu.ec/jspui/bitstream/123456789/7119/1/Convenio_UEB_y_Espoch_Mayo_2024-signed-signed-signed.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2024": false,
+      "6909": false,
+      "Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
+    }
+  },
   "https://rdigital.ueb.edu.ec/server/api/core/bitstreams/ba5e0e75-7a4c-4e8e-a008-889ee2e4a5dd/content": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -825,6 +958,14 @@
       "el cambio de Gobierno determinó": false,
       "liquidación": false,
       "Velasco": false
+    }
+  },
+  "https://repositorio.flacsoandes.edu.ec/bitstreams/1fd64514-90ef-4992-9edf-277f04df5d20/download": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "25 de mayo de 1861": false
     }
   },
   "https://repositorio.iaen.edu.ec/bitstream/24000/4273/1/Zapata%20Edwin.pdf": {
@@ -1077,6 +1218,17 @@
     "checks": {
       "P152096": true,
       "2015-10": true
+    }
+  },
+  "https://sedici.unlp.edu.ar/bitstream/handle/10915/182695/Documento_completo.pdf-PDFA.pdf?isAllowed=y&sequence=1": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": true,
+      "6909": true,
+      "Ley Constitutiva": true,
+      "mediante el cual obtuvo la actual denominación": true
     }
   },
   "https://si.uta.edu.ec/posgrado/Registro/Antecedentes.html": {
@@ -1667,7 +1819,10 @@
     "checks": {
       "9 de agosto de 1838 y que rigió durante cinco lustros": true,
       "El reglamento completa la organización que imprimió a la": true,
-      "rigió durante cinco lustros": true
+      "rigió durante cinco lustros": true,
+      "estuvo en vigencia ocho largos años": true,
+      "25 de Mayo de 1861": false,
+      "de 1853 a 1861": true
     }
   },
   "https://utb.edu.ec/resena_historica": {
@@ -1690,6 +1845,16 @@
       "Decreto No. 1171 de 9 de agosto de 1971": true,
       "Ley No. 19": false,
       "Universidad Tecnológica Equinoccial": true
+    }
+  },
+  "https://vicerrectoradoacademico.espoch.edu.ec/download/1710815844.pdf": {
+    "status": 404,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "6909": false,
+      "Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
     }
   },
   "https://vlex.ec/vid/593106746": {
@@ -1836,6 +2001,16 @@
       "Velasco Ibarra (1952-1956)": false
     }
   },
+  "https://www.academia.edu/66118258/La_escolarizaci%C3%B3n_de_la_vida_el_esfuerzo_de_construcci%C3%B3n_de_la_modernidad_educativa_en_el_Ecuador_1821_1921_": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "28 de octubre de 1853": false,
+      "decreto de libertad de estudios": false,
+      "liberalización de los estudios de nivel secundario y superior": false
+    }
+  },
   "https://www.academiaecuatorianadelalengua.org/ciencias-artes-garcia-moreno/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1978,6 +2153,17 @@
       "Esmeraldas": true
     }
   },
+  "https://www.ces.gob.ec/documentos/resoluciones/Estatuto_ESPOCH.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "6909": true,
+      "Ley Constitutiva": true,
+      "7 de mayo de 1969": true,
+      "mediante el cual obtuvo la actual denominación": true
+    }
+  },
   "https://www.cortenacional.gob.ec/resources/Produccion_editorial/varios/Memoria%20justicia.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2074,6 +2260,18 @@
       "se crea el Instituto Superior Tecnológico de Chimborazo": false,
       "se cambia la denominación del Instituto Tecnológico del Chimborazo": false,
       "Escuela Superior Politécnica del Chimborazo": false
+    },
+    "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+  },
+  "https://www.espoch.edu.ec/wp-content/uploads/2026/10/AEI2026_Informe-de-Autoevaluacion-Insitucional-Mayo-2026.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2026": false,
+      "6909": false,
+      "Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
     },
     "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
   },
@@ -2288,6 +2486,17 @@
       "Plan Estratégico Institucional PEI-Ministerio de Educación 2021 - 2025": true
     }
   },
+  "https://www.sce.gob.ec/sitio/wp-content/uploads/2025/12/SCE-ESPOCH-CM-NAC-2025-21.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": false,
+      "6909": false,
+      "de 7 de mayo de 1969": false,
+      "Decreto Nro. 1223": false
+    }
+  },
   "https://www.secap.gob.ec/wp-content/uploads/2026/02/1.-PLAN-ESTRATEGICO-SECAP-aprobado.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2343,6 +2552,30 @@
       "Manabí": true,
       "Universidad Laica": true
     }
+  },
+  "https://www.unach.edu.ec/images/galeriajulio/convenioslibros/nacionales/2025/2.febrero/05_02_2025_convenio_entre_la_espoch_y_unach_-_proyectos.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": false,
+      "6909": false,
+      "creada mediante Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
+    },
+    "error": "curl: (28) Failed to connect to www.unach.edu.ec port 443 after 20004 ms: Timeout was reached"
+  },
+  "https://www.unach.edu.ec/images/galeriajulio/convenioslibros/nacionales/2025/2.febrero/05_02_2025_convenio_entre_la_espoch_y_unach_-_proyectos.pdf#page=1": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2025": false,
+      "6909": false,
+      "creada mediante Ley Constitutiva": false,
+      "mediante el cual obtuvo la actual denominación": false
+    },
+    "error": "curl: (28) Failed to connect to www.unach.edu.ec port 443 after 20010 ms: Timeout was reached"
   },
   "https://www.unesco.org/es/early-childhood-education/ecuador-implements-family-care-service-early-childhood-promote-education-and-development": {
     "status": 200,

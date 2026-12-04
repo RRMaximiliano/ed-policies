@@ -51,7 +51,8 @@ function label(url) {
   if (host.endsWith('mof.gov.jm')) return 'Ministry of Finance and the Public Service';
   if (host === 'case.edu.jm') return 'College of Agriculture, Science and Education';
   if (host === 'www.nei.org.jm') return 'National Education Inspectorate';
-  if (host === 'jamaica-gleaner.com') return 'The Gleaner';
+  if (host === 'jamaica-gleaner.com' || host === 'past.jamaica-gleaner.com') return 'The Gleaner';
+  if (host === 'nlj.gov.jm') return 'National Library of Jamaica (ministry paper)';
   if (host === 'www.encyclopedia.com') return 'World Education Encyclopedia';
   if (host === 'open.bu.edu') return 'Boston University (Walbert Dilworth thesis)';
   if (host === 'utoronto.scholaris.ca') return 'University of Toronto (Everton Cummings thesis)';
@@ -602,7 +603,7 @@ export const G = [
   {
     name: "Jamaican Movement for the Advancement of Literacy",
     nameLocal: "Jamaican Movement for the Advancement of Literacy Limited",
-    instrument: {"type": "program", "reference": "Jamaican Movement for the Advancement of Literacy Limited (JAMAL)"},
+    instrument: {"type": "program", "reference": "1974 reorganization of the National Literacy Board as Jamaican Movement for the Advancement of Literacy Limited"},
     yearStart: 1974,
     yearEnd: 2006,
     active: false,
@@ -612,7 +613,8 @@ export const G = [
     yearExpect: ["In 1974, the Board was restructured", "Jamaican Movement for the Advancement of Literacy Limited"],
     statusUrl: "https://jis.gov.jm/jfll-changing-lives/",
     statusExpect: ["A name change from JAMAL to the Jamaican Foundation for Lifelong Learning in 2006", "expansion in the scope of its offerings"],
-    note: "The Jamaican government report to UNESCO dates the restructuring to 1974. JIS dates the transition to 2006, the incorporation year of the successor, which had its public launch in 2007.",
+    urls: ["https://nlj.gov.jm/MinistryPapers/1983/38.pdf", "https://past.jamaica-gleaner.com/article/lead-stories/20250629/illiteracy-independence"],
+    note: "The government report to UNESCO and the ministry's 1983 restructuring paper date the change from the National Literacy Board to JAMAL to 1974. The Gleaner archive records that the limited company took over on 11 November 1974. The ministry's current timeline gives 1973 for the Foundation. The original incorporation papers were not located. JIS dates the change to JFLL to 2006, the successor's incorporation year.",
   },
   {
     name: "Third Education Project",
