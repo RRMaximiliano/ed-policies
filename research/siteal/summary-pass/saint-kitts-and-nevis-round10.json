@@ -1,0 +1,31 @@
+{
+  "commit": "d2fc6f8b",
+  "model": "gpt-6.2-sol",
+  "checkedAt": "2026-12-04",
+  "results": [
+    {
+      "id": "saint-kitts-and-nevis-college-of-further-education-1988",
+      "verdict": "FIXED",
+      "current": "Runs a public tertiary college formed in 1988 from four existing institutions and renamed Clarence Fitzroy Bryant College in 1996.",
+      "proposedSummary": "Established a public tertiary college by combining four existing institutions.",
+      "evidenceUrl": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 2009,
+          "evidenceUrl": "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-13_05-Clarence-Fitzroy-Bryant-College-Act.pdf?download=1",
+          "note": "Sections 3 and 7 re-established the existing college as a body corporate under a Board of Governors on 19 August 2009."
+        },
+        {
+          "field": "implementationStatus",
+          "current": "national",
+          "correct": "ended",
+          "evidenceUrl": "https://www.mof.gov.kn/wp-content/uploads/2016/02/2010_Budget_Address_20100323-1.pdf",
+          "note": "Paragraph 112 of the 2010 Budget Address confirms that the statutory Board of Governors was operating."
+        }
+      ],
+      "note": "The 1988 entry records the original government establishment. The 2008 Act changed the college's legal footing in 2009. The later government report to the UN dates staff secondment and the start of subvention to 2012-2013."
+    }
+  ]
+}
