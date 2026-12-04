@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { markDeclined, markSearched } from '../apply-evidence-search.mjs';
+import { markDeclined, markSearched, releaseHeld } from '../apply-evidence-search.mjs';
 
 const catalog = [
   { id: 'a', entryType: 'listed', evidenceQuality: 'not-reviewed' },
@@ -88,4 +88,32 @@ test('a related-documented decline links the listed entry to the documented one'
   assert.equal(policies[2].evidenceQuality, 'not-reviewed');
   assert.equal(policies[0].relatedDocumented, undefined);
   assert.match(report.skipped[0], /c is not a documented entry/);
+});
+
+test('a related-documented decline on an entry marked none takes it back to not-reviewed', () => {
+  const marked = [
+    { id: 'a', entryType: 'listed', evidenceQuality: 'none', evidenceSearch: { searchedAt: '2026-12-01', searches: 2, log: 'research/evaluations/d.json' } },
+    { id: 'b', entryType: 'documented', evidenceQuality: 'low' },
+  ];
+  const review = { results: [{ id: 'a', outcome: 'not-reviewed', category: 'related-documented', relatedId: 'b' }] };
+  const { policies } = markDeclined(marked, review, {});
+  assert.equal(policies[0].evidenceQuality, 'not-reviewed');
+  assert.equal(policies[0].evidenceSearch, undefined);
+  assert.equal(policies[0].relatedDocumented, 'b');
+  const again = markSearched(policies, file, 'research/evaluations/a.json');
+  assert.equal(again.policies[0].evidenceQuality, 'not-reviewed');
+  assert.match(again.report.skipped[0], /^a: linked to b/);
+});
+
+test('a held entry an earlier run marked none goes back to not-reviewed', () => {
+  const marked = [
+    { id: 'a', entryType: 'listed', evidenceQuality: 'none', evidenceSearch: { searchedAt: '2026-12-01', searches: 2, log: 'research/evaluations/d.json' } },
+    { id: 'c', entryType: 'listed', evidenceQuality: 'none', evidenceSearch: { searchedAt: '2026-12-01', searches: 1, log: 'research/evaluations/d.json' } },
+  ];
+  const { policies, released } = releaseHeld(marked, new Set(['a']));
+  assert.deepEqual(released, ['a']);
+  assert.equal(policies[0].evidenceQuality, 'not-reviewed');
+  assert.equal(policies[0].evidenceSearch, undefined);
+  assert.equal(policies[1], marked[1]);
+  assert.deepEqual(releaseHeld(policies, new Set(['a'])).policies, policies);
 });
