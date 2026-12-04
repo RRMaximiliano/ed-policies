@@ -268,7 +268,7 @@ const G = [
   {
     name: "Educational Innovations Reform",
     nameLocal: "Innovaciones Educacionales",
-    instrument: { type: "program", reference: "Decreto del Poder Ejecutivo de 1973 que crea el Sistema de Formación Docente (número no identificado)" },
+    instrument: { type: "program", reference: "Reforma Innovaciones Educacionales, Ministerio de Educación y Culto (1973); Decreto del Poder Ejecutivo de 1974 que crea el Sistema de Formación Docente (número no identificado)" },
     yearStart: 1973,
     active: false,
     types: ["governance","teacher-reform"],
@@ -278,7 +278,7 @@ const G = [
     yearExpect: ["En el año 1973 se aplica una nueva Reforma Educacional","Innovaciones Educacionales","Sistema de Formación Docente"],
     statusUrl: "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf",
     statusExpect: ["La Reforma Educativa de 1993","un nuevo Sistema Educativo Nacional","innovaciones educacionales del año 1973"],
-    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994. The study says an executive decree created the teacher-training system in 1973; its number was not found.",
+    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994. 1973 is the year the reform was put into effect (the study's text and its chronology agree); the same study's chronology dates the executive decree that suspended the normal schools and created the teacher-training system to 1974, and its number was not found. Round 14 second read: instrument corrected from a 1973 to a 1974 decree.",
     yearEnd: 1994,
     urls: ["https://paraguay.justia.com/nacionales/leyes/ley-258-nov-18-1993/gdoc/"],
   },
@@ -782,7 +782,7 @@ const G = [
   },
 
   // Round 14: education landmarks and founding instruments.
-  { name: "Teaching Career Scale Law", nameLocal: "Ley Nº 416 de 1973", instrument: { type: "law", reference: "Ley Nº 416, de 2 de noviembre de 1973"}, yearStart: 1973, yearEnd: 2001, active: false, types: ["teacher-reform", "governance"], pops: ["teachers"], summary: "Set categories, grades and advancement rules for teachers, supervisors and school leaders in official and recognized institutions.", urls: [],
+  { name: "Teaching Career Scale Law", nameLocal: "Ley Nº 416 de 1973", instrument: { type: "law", reference: "Ley Nº 416, de 2 de noviembre de 1973"}, yearStart: 1973, yearEnd: 2001, active: false, types: ["teacher-reform", "governance"], pops: ["teachers"], summary: "Set a new salary scale for teachers that tied pay increases to in-service training, rural or frontier service and community activities, until the 2001 Educator Statute repealed it.", urls: ["https://documents1.worldbank.org/curated/en/943421468057264535/pdf/multi-page.pdf"],
     yearUrl: "https://documents1.worldbank.org/curated/en/671961468914135452/pdf/multi-page.pdf", yearExpect: ["Law 416", "1973", "Docente"],
     statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/769/ley-n-1725-establece-el-estatuto-del-educador", statusExpect: ["Deróganse el Decreto Ley", "Ley N° 416", "dos mil uno"],
     note: "Article 66 of the 2001 Educator Statute expressly repealed Law 416/1973." },
@@ -794,18 +794,16 @@ const G = [
     yearUrl: "https://digestolegislativo.gov.py/detalles&id=4656", yearExpect: ["Ley Nº 828", "18 de noviembre de 1980"],
     statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/717/de-universidades", statusExpect: ["Derógase la Ley Nº 828/80", "mil novecientos noventa y tres"],
     note: "Article 22 of Law 136/1993 expressly repealed Law 828/1980." },
-  { name: "National Literacy Plan 1983-1994", nameLocal: "Plan Nacional de Alfabetización Por un Paraguay sin analfabetos", instrument: { type: "plan", reference: "Plan Nacional de Alfabetización 1983-1994, Ministerio de Educación y Culto"}, yearStart: 1983, yearEnd: 1994, active: false, types: ["adult-ed", "tvet"], pops: ["all"], summary: "Made literacy the first stage of a broader adult education process that also included basic skills for work.", urls: [],
+  { name: "National Literacy Plan 1983-1994", nameLocal: "Plan Nacional de Alfabetización Por un Paraguay sin analfabetos", instrument: { type: "plan", reference: "Plan Nacional de Alfabetización 1983-1994, Ministerio de Educación y Culto"}, yearStart: 1983, yearEnd: 1994, active: false, types: ["adult-ed", "tvet"], pops: ["all"], summary: "Framed adult literacy as the initial stage of a broader adult education process, under a national plan for 1983 to 1994.", urls: [],
     yearUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/800.pdf", yearExpect: ["1983-1994", "Por un Paraguay sin analfabetos"],
     statusUrl: "https://realidad-de-la-ayuda.s3.amazonaws.com/uploads/document/file/296/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf", statusExpect: ["Plan Nacional de Alfabetización 1983/1994", "Por un Paraguay sin analfabetos"],
     note: "The ministry’s adult-education chronology places the plan in 1983–1994, and the bilateral PRODEPA evaluation identifies those years as the plan’s term." },
-  { name: "Education Development Plan 1983-1994", nameLocal: "Plan de Desarrollo Educacional 1983-1994", instrument: { type: "plan", reference: "Plan de Desarrollo Educacional 1983-1994, Ministerio de Educación y Culto, edición de 1984"}, yearStart: 1984, yearEnd: 1994, active: false, types: ["governance", "access"], pops: ["all"], summary: "Set national priorities for teacher training, vocational and preschool education, adult literacy and regional delivery.", urls: ["https://portalguarani.com/590_dionisio_gonzalez_torres__/20072_la_reforma_del_sistema_educacional__por_dionisio_m_gonzalez_torres__ano_1990.html"],
+  { name: "Education Development Plan 1983-1994", nameLocal: "Plan de Desarrollo Educacional 1983-1994", instrument: { type: "plan", reference: "Plan de Desarrollo Educacional 1983-1994, Ministerio de Educación y Culto, edición de 1984"}, yearStart: 1984, yearEnd: 1994, active: false, types: ["governance", "access"], pops: ["all"], summary: "Stated the aims and general objectives of Paraguayan education for each level and proposed regionalizing its administration, a reform that was not carried out.", urls: ["https://portalguarani.com/590_dionisio_gonzalez_torres__/20072_la_reforma_del_sistema_educacional__por_dionisio_m_gonzalez_torres__ano_1990.html"],
     yearUrl: "https://bibliotecanacional.gov.py/wp-content/uploads/2016/06/Libro-washington-ashwell.pdf", yearExpect: ["Plan de Desarrollo Educacional 1983-1994", "MEC, 1984"],
     statusUrl: "https://portalguarani.com/590_dionisio_gonzalez_torres__/20072_la_reforma_del_sistema_educacional__por_dionisio_m_gonzalez_torres__ano_1990.html", statusExpect: ["Plan de Desarrollo Educacional", "1983-1994"],
-    note: "The national library bibliography and González Torres date the ministry’s plan edition to 1984. The preceding decree of 1983 approved system objectives. The titled term ended in 1994." },
-  { name: "National Professional Promotion Service Reorganization Law", nameLocal: "Ley Nº 1265 de 1987", instrument: { type: "law", reference: "Ley Nº 1265/1987, modificada por las Leyes Nº 1405/1999, 1652/2000 y 2199/2003"}, yearStart: 1987, active: true, types: ["governance", "tvet"], pops: ["all"], summary: "Reorganized the national vocational training service and set its mandate to deliver training for workers and respond to employers’ skill needs.", urls: ["https://www.bacn.gov.py/leyes-paraguayas/940/dispone-la-reorganizacion-"],
-    yearUrl: "https://www.bacn.gov.py/leyes-paraguayas/723/ley-n-1265-modifica-la-ley-n-253-71", yearExpect: ["1265/1987", "El Servicio Nacional de Promoción Profesional"],
-    statusUrl: "https://www.snpp.edu.py/institucional/quienes-somos.html", statusExpect: ["1265/1987", "2199/2003"],
-    note: "Law 1265 replaced the 1971 operating framework. The current SNPP history lists it as amended. Law 2199/2003 repealed its original board provisions, so the summary describes its remaining training mandate." },
+    note: "The national library bibliography lists the ministry’s plan as a 1984 preliminary edition; González Torres (1990) also calls it the plan of 1983, and no approval instrument was found, so the year is the earliest dated edition. The preceding decree of 1983 approved system objectives. The titled term ended in 1994." },
+  // Round 14 second read: Ley 1265/1987 (SNPP) removed as a duplicate. It amends Ley 253/1971, which
+  // created the same service with the same mandate; the 1971 entry already covers SNPP under its amended rules.
 ];
 
 await author({ country: 'paraguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });
