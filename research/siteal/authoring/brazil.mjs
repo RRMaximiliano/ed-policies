@@ -321,7 +321,7 @@ const G = [
     active: false,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Combined Rio de Janeiro’s federal polytechnic and medical schools with its law faculty to form the University of Rio de Janeiro.",
+    summary: "Joined three existing schools in Rio de Janeiro, the federal Polytechnic School, the Faculty of Medicine and a Faculty of Law, to form the University of Rio de Janeiro.",
     yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-14343-7-setembro-1920-570508-publicacaooriginal-93654-pe.html",
     yearExpect: ["DECRETO Nº 14.343", "7 DE SETEMBRO DE 1920"],
     statusUrl: "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19852-11-abril-1931-510363-publicacaooriginal-85620-pe.html",
