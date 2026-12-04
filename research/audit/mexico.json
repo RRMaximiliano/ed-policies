@@ -129,7 +129,8 @@
       "kind": "decree",
       "verdict": "added",
       "id": "mexico-decreto-numero-1849-de-1925-1925",
-      "period": "1900-1969"
+      "period": "1900-1969",
+      "note": "Round 12 second read dropped yearEnd 1940: the source dates the department’s conversion into a general directorate but names no instrument."
     },
     {
       "name": "Ley Orgánica de la Universidad Nacional de México, Autónoma",
@@ -272,11 +273,12 @@
       "name": "Decreto que crea la Comisión Nacional de Libros de Texto Gratuitos",
       "year": 1959,
       "kind": "decree",
-      "verdict": "present-wrong",
+      "verdict": "present",
       "id": "mexico-decreto-que-crea-la-comision-nacional-de-libros-1959",
       "problem": "Article 2 assigned production of primary-school textbooks to the original commission. The catalog also labels secondary students as affected and uses the present tense for an instrument already marked ended. Article 1 names the Comisión Nacional de los Libros de Texto Gratuitos, with the definite article.",
       "url": "https://sidof.segob.gob.mx/notas/getNewsletter/13-02-1959/Matutina/196156",
-      "period": "1900-1969"
+      "period": "1900-1969",
+      "note": "Round 12 second read fixed the present-wrong flag (research/documented/fixes-16.json): affected populations now primary only (Article 2 assigns the commission primary-school textbooks), summary and mechanisms in the past tense, and the summaryLong names the body as Article 1 does. nameLocal kept: the decree’s own title in the Diario Oficial has no \"los\"."
     },
     {
       "name": "Plan Nacional para el Mejoramiento y la Expansión de la Educación Primaria",
@@ -287,12 +289,22 @@
       "period": "1900-1969"
     },
     {
+      "name": "Decreto de 28 de octubre de 1960 que crea el Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+      "year": 1960,
+      "kind": "decree",
+      "verdict": "deferred",
+      "url": "https://dof.gob.mx/abrirPDF.php?anio=1961&archivo=06051961-MAT.pdf&repo=repositorio%2F",
+      "note": "Found in round 12 second read: Article 4 of the 1961 decree (DOF 6 May 1961) repeals the first creation decree, dated 28 October 1960 and published in the DOF of 5 November 1960. The lead may prefer this as the founding row, ended 1961.",
+      "period": "1900-1969"
+    },
+    {
       "name": "Decreto por medio del cual se crea al Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
       "year": 1961,
       "kind": "decree",
       "verdict": "added",
       "id": "mexico-decreto-por-medio-del-cual-se-crea-al-centro-de-1961",
-      "period": "1900-1969"
+      "period": "1900-1969",
+      "note": "Round 12 second read: this 1961 decree repeals an earlier creation decree of 28 October 1960 (separate deferred item)."
     },
     {
       "name": "Decreto por el que se crea el Centro Nacional de Capacitación para la Enseñanza Tecnológica",

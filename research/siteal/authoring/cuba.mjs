@@ -175,7 +175,7 @@ const G = [
     active: false,
     types: ["tvet","governance"],
     pops: ["secondary","tertiary"],
-    summary: "Established elementary commercial schools and a higher commercial school at the University of Havana.",
+    summary: "Created elementary commercial schools and a higher school of commerce.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/35/88/00004/bc1921193602.pdf",
     yearExpect: ["563 de 2 de marzo de 1927","Escuelas Elementales y Superior de Comercio"],
     statusUrl: "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F27442%2F1%2F214396.pdf&origen=BDigital",

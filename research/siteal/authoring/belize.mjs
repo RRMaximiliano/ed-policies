@@ -78,9 +78,8 @@ const G = [
   {
     name: "Education Ordinance (1962)",
     nameLocal: "Education Ordinance, 1962",
-    instrument: { "type":"law","reference":"Ordinance No. 3 of 1962 (later Cap. 29)" },
+    instrument: { "type":"law","reference":"Education Ordinance, No. 3 of 1962" },
     yearStart: 1962,
-    yearEnd: 1991,
     active: false,
     types: ["governance"],
     pops: ["all"],
@@ -89,7 +88,7 @@ const G = [
     yearExpect: ["(1962). Education Ordinance, No. 3","an advisory body"],
     statusUrl: "https://s3.us-east-2.amazonaws.com/cdn.miraquetemiro.org/Education-Act-Belize_12eef1983189b988ee2d5e25234171b0.pdf",
     statusExpect: ["6 of 1991","Education Act, shall stand repealed"],
-    note: "UNESCO’s historical account identifies Ordinance No. 3, and section 48 of Act No. 6 of 1991 repeals the preceding Education Act, Cap. 29.",
+    note: "UNESCO’s historical account identifies Ordinance No. 3 of 1962. Section 48 of the 1991 Education Act repeals the Education Act, Cap. 29 (R.E. 1980-1990), but no source found ties Cap. 29 to the 1962 ordinance, so the row is ended without a yearEnd (round 12 second read).",
   },
   {
     name: "Belize Teachers’ Training College",
@@ -610,7 +609,7 @@ const G = [
   {
     name: "Compulsory Education Ordinance (1915)",
     nameLocal: "An Ordinance to Provide for Compulsory Education in Certain Cases",
-    instrument: { "type":"law","reference":"Ordinance No. 1 of 1915" },
+    instrument: { "type":"law","reference":"Law to provide for Compulsory Education in certain cases, passed January 1915" },
     yearStart: 1915,
     yearEnd: 1926,
     active: false,
@@ -627,7 +626,7 @@ const G = [
     name: "Belize Technical College",
     nameLocal: "Belize Technical College",
     acronym: "BTC",
-    instrument: { "type":"program","reference":"Founding of the Government Technical High School (1952)" },
+    instrument: { "type":"program","reference":"Belize Technical College, established 1952; founding instrument not located" },
     yearStart: 1952,
     yearEnd: 2000,
     active: false,

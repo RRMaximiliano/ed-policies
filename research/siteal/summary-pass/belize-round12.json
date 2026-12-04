@@ -1,0 +1,62 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "belize-an-ordinance-to-provide-for-compulsory-education-1915",
+      "verdict": "OK",
+      "current": "Introduced compulsory school attendance in specified circumstances.",
+      "evidenceUrl": "https://archive.org/download/colonial-office-list-1946/ColonialOfficeList1946.pdf",
+      "evidenceQuote": "A law To provide for Compulsory Education in certain cases, was passed in January, 1915. This law was replaced by Law No. 14 of 1926",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ordinance No. 1 of 1915",
+          "correct": "Law to provide for Compulsory Education in certain cases, passed January 1915",
+          "evidenceUrl": "https://archive.org/download/colonial-office-list-1946/ColonialOfficeList1946.pdf",
+          "note": "No source gives the ordinance number."
+        }
+      ]
+    },
+    {
+      "id": "belize-belize-technical-college-1952",
+      "verdict": "OK",
+      "current": "Established a public technical school offering day and evening instruction.",
+      "evidenceUrl": "https://digitallibrary.un.org/record/840626/files/A_4086_Add.4-EN.pdf",
+      "evidenceQuote": "Courses of a technical nature are conducted at the Belize Technical College which was established in 1952 for day and evening classes.",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Founding of the Government Technical High School (1952)",
+          "correct": "Belize Technical College, established 1952; founding instrument not located",
+          "evidenceUrl": "https://digitallibrary.un.org/record/840626/files/A_4086_Add.4-EN.pdf",
+          "note": "No source uses the name \"Government Technical High School\"."
+        }
+      ]
+    },
+    {
+      "id": "belize-education-ordinance-1962-1962",
+      "verdict": "OK",
+      "current": "Shifted administration of education to the ministry and made the Board of Education an advisory body.",
+      "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
+      "evidenceQuote": "an Education Ordinance (British Honduras, 1996) was passed reducing the Board of Education from being an executive body ... to that of being an advisory body",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1991,
+          "correct": null,
+          "evidenceUrl": "https://s3.us-east-2.amazonaws.com/cdn.miraquetemiro.org/Education-Act-Belize_12eef1983189b988ee2d5e25234171b0.pdf",
+          "note": "Section 48 of the 1991 Act repeals \"the Education Act, CAP. 29, R.E. 1980-1990\"; no source found says Cap. 29 is the 1962 ordinance (no intervening principal act ruled out). yearEnd dropped, row stays ended."
+        },
+        {
+          "field": "instrument.reference",
+          "current": "Ordinance No. 3 of 1962 (later Cap. 29)",
+          "correct": "Education Ordinance, No. 3 of 1962",
+          "evidenceUrl": "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
+          "note": "Same unsourced Cap. 29 link removed."
+        }
+      ]
+    }
+  ]
+}
