@@ -905,12 +905,13 @@
       "id": "mexico-decreto-que-transforma-la-escuela-nacional-1888"
     },
     {
-      "name": "Ley de Instrucción Obligatoria",
+      "name": "Ley sobre Instrucción Primaria en el Distrito y Territorios Federales (Ley de Instrucción Obligatoria)",
       "year": 1888,
       "kind": "law",
       "verdict": "added",
       "period": "1800-1899",
-      "id": "mexico-ley-de-instruccion-obligatoria-1888"
+      "id": "mexico-ley-sobre-instruccion-primaria-en-el-distrito-y-1888",
+      "note": "Round 13 second read: renamed to the enacted title in Dublán y Lozano (no. 10148, promulgated 25 May 1888); old id mexico-ley-de-instruccion-obligatoria-1888."
     },
     {
       "name": "Primer Congreso Nacional de Instrucción Pública",
@@ -950,9 +951,10 @@
       "name": "Ley Reglamentaria de Instrucción Obligatoria en el Distrito Federal y Territorios de Tepic y Baja California",
       "year": 1896,
       "kind": "law",
-      "verdict": "added",
+      "verdict": "present",
       "period": "1800-1899",
-      "id": "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1896"
+      "id": "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1891",
+      "note": "Round 13 second read: the 3 June 1896 decree reformed and reissued the 1891 Ley Reglamentaria under the same title (Dublán y Lozano, legislacion/11502), so it is covered by the 1891 entry; the 1896 row was removed as a duplicate."
     },
     {
       "name": "Ley Reglamentaria de la Instrucción Primaria Superior",
@@ -963,5 +965,14 @@
       "reason": "The 7 November decree organized upper primary instruction as a level. Its full relationship to the 1908 law in the District and territories needs verification.",
       "url": "https://legislacionmexicana.colmex.mx/volumenes/23"
     }
-  ]
+  ],
+  "secondReadRound13": {
+    "checkedAt": "2026-12-04",
+    "model": "claude-opus-5-5",
+    "log": "research/siteal/summary-pass/mexico-round13.json",
+    "presentSpotChecked": [
+      "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1891"
+    ],
+    "result": "The period list had no present item before this read; the one present item now (the 1896 reissue under the 1891 entry) was checked against both texts in Dublán y Lozano. The two held items were left held; the 1890 acuerdo that nationalized the Lancasterian schools is in Dublán y Lozano (legislacion/6935) but Mexico is already over the cap of 12."
+  }
 }
