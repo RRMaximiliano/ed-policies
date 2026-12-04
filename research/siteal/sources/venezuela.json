@@ -27,6 +27,16 @@
     },
     "error": "Command failed: curl -sSL --connect-timeout 20 --max-time 600 -A Mozilla/5.0 (compatible; ed-policies-catalog/1.0) -o /var/folders/v8/x9lzz55x4271yzgdzddkjxdm0000gn/T/siteal-RfHBX8/body -w %{http_code}\t%{content_type} http://www.gacetaoficial.gob.ve/storage/2023/T028700044090-0-GO_42.737-000.pdf"
   },
+  "https://archivomaestroprieto.info.ve/index.php/educandos-ninos-jovenes-educadores-comunidad-urbana-y-o-rural-la-escuela-como-eje-del-proceso-educativo/informe-de-la-division-de-higiene-escolar-del-ministerio-de-educacion-nacional": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "11 de Mayo de 1946": false,
+      "Patronato Nacional de Comedores Escolares": false,
+      "jurisdicción en todo el territorio": false
+    }
+  },
   "https://aveda.org.ve/wp-content/uploads/2022/11/4.-Capitulo-III.-Codificacion-del-derecho-administrativo.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -260,6 +270,15 @@
       "Decreto N° 100": true
     }
   },
+  "https://fingluz.com/memoria-documental/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "15 de junio de 1946": true,
+      "Decreto 334": true
+    }
+  },
   "https://kimera.com/data/redlocal/ver_demos/RLWAYUU_ANT/VERSION/RECURSOS/BIBLIOTECA%20GENERAL/LITERATURA%20VENEZOLANA/Libros%20Venezuela/Historia_de_la_educacion_venezolana.pdf": {
     "status": 0,
     "contentType": null,
@@ -370,7 +389,11 @@
       "Ley Orgánica de la Instrucción del 25 de junio de 1921": true,
       "promulgada el 30 de mayo de 1924": true,
       "Ley de Instrucción primaria, secundaria y normalista": true,
-      "4 de junio de 1924": true
+      "4 de junio de 1924": true,
+      "Decreto de creación de la Superintendencia de Educación Nacional": true,
+      "4 de marzo de 1936": true,
+      "esta superintendencia tuvo vida efímera": true,
+      "cuatro meses": true
     }
   },
   "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/2533/2395/3889": {
@@ -507,6 +530,15 @@
       "se ordena la reorganización del Ministerio del Poder Popular para la Educación Universitaria": true
     }
   },
+  "https://transparenciave.org/wp-content/uploads/2016/07/alimentacion-MEMORIA-2015.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "26/12/1945": true,
+      "Patronato Nacional de Comedores Escolares": true
+    }
+  },
   "https://transparenciave.org/wp-content/uploads/2016/11/02.1.-Ley-de-Presupuesto-2009-T%C3%ADtulo-I-II-1.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -601,7 +633,7 @@
   "https://vlexvenezuela.com/vid/atilio-agelviz-472135238": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "18 de Octubre de 1948": true,
       "211 Extraordinario": true,
@@ -611,7 +643,11 @@
       "Estatuto Provisional de Educación": true,
       "Ley Orgánica de Educación": true,
       "Ley de Educación del 24 de Julio de 1940": true,
-      "publicada en Gaceta Oficial de los Estados Unidos de Venezuela No. 211 Extraordinario": true
+      "publicada en Gaceta Oficial de los Estados Unidos de Venezuela No. 211 Extraordinario": true,
+      "que derogó la Ley de Instrucción del 30/05/1924": true,
+      "Ley de Instrucción Primaria, Secundaria y Normalista del 04/06/1924": true,
+      "22 de Julio de 1955": true,
+      "24.814": true
     }
   },
   "https://vlexvenezuela.com/vid/decision-n-3862-16-785582297": {
@@ -790,7 +826,12 @@
     "fetchedAt": "2026-12-04",
     "checks": {
       "Ley Orgánica de la Instrucción de 1924": true,
-      "30 de Mayo de 1924": true
+      "30 de Mayo de 1924": true,
+      "Código de Instrucción Pública de 1905": true,
+      "Posteriormente, en 1910, se promulga un nuevo Código de Instrucción Pública": true,
+      "establecido en la Ley de 1915": true,
+      "Ley Orgánica de la Instrucción de 1921": true,
+      "25 de Junio de 1921": true
     }
   },
   "https://www.fundayacucho.gob.ve/becarios": {
@@ -819,6 +860,16 @@
     "checks": {
       "Ley de Universidades de 1970": true,
       "propuestas para fortalecer la Ley de Universidades": true
+    }
+  },
+  "https://www.gacetaoficial.io/gaceta-oficial-29086-1969-11-29": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1969": true,
+      "Decreto N° 208": false,
+      "Reglamento para la Educación Permanente de Adultos": false
     }
   },
   "https://www.gacetaoficial.io/gaceta-oficial-41607-2019-04-01": {
@@ -1158,6 +1209,17 @@
       "lanzó la plataforma Edúcate en Venezuela": true,
       "apoyó en 2024 la implementación": true
     }
+  },
+  "https://www.unilim.fr/trahs/index.php?id=543&lang=es": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "primer plan de carácter nacional de alfabetización se ensayó en 1944": false,
+      "6 de febrero de 1946": false,
+      "Patronato Nacional de Alfabetización": false
+    },
+    "error": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
   },
   "https://www.upel.edu.ve/la-universidad-de-los-maestros-celebro-el-xxxvi-aniversario-de-su-consolidacion-reafirmando-su-compromiso-de-contribuir-al-logro-de-una-sociedad-mas-prospera-equitativa-y-solidaria/": {
     "status": 200,
