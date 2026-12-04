@@ -38,6 +38,10 @@ const BECAS = `${TSC}Acuerdo-0573-SE-2022.pdf`;
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (h === 'www.zhb-flensburg.de') return "Europa-Universität Flensburg (historical study)";
+  if (h === 'ciases.org') return "Quinto Informe Estado de la Región";
+  if (h === 'cdihh.ihah.hn') return "Instituto Hondureño de Antropología e Historia";
+  if (h === 'www.tsc.gob.hn' && url.endsWith('/RC-45-2025-DVGP-EDUCREDITO.pdf')) return "Tribunal Superior de Cuentas";
   if (h === 'mhsc.unah.edu.hn') return 'Universidad Nacional Autónoma de Honduras (historical study)';
   if (h === 'cienciassociales.unah.edu.hn') return "Universidad Nacional Autónoma de Honduras (historical study)";
   if (h === 'digitallibrary.un.org' && url.includes('CRC_C_65_Add.2-ES')) return "Government of Honduras (report to the United Nations)";
@@ -697,6 +701,71 @@ const G = [
     yearExpect: ["Ley Reglamentaria de Instrucción Primaria y Normal", "1895"],
     statusUrl: "https://mhsc.unah.edu.hn/dmsdocument/20607-liberalismo-positivista-y-formacion-universitaria-tecnocratica-los-aportes-del-gobierno-de-policarpo-bonilla-1894-1899-pdf",
     statusExpect: ["Reglamento General de Instrucción Primaria", "Reglamento de las Escuelas Superiores de 1898"],
+  },
+  // Round 14 landmark audit (1970-1989).
+  {
+    name: "Normal Education Consolidation Plan",
+    nameLocal: "Plan de Consolidación de la Educación Normal",
+    instrument: {"type":"plan","reference":"Acuerdo 146 EP de 10/01/1973"},
+    yearStart: 1973,
+    active: false,
+    types: ["governance","teacher-reform"],
+    pops: ["teachers"],
+    summary: "Concentrated public primary-teacher training in four normal schools under a national consolidation plan.",
+    yearUrl: "https://www.zhb-flensburg.de/fileadmin/content/spezial-einrichtungen/zhb/dokumente/dissertationen/alas-solis/marioalas-tesis-flensburg-ver-jul2008-ultima.pdf",
+    yearExpect: ["10 de enero de 1973","Plan de Consolidación de la Educación Normal","146 EP"],
+    statusUrl: "https://www.zhb-flensburg.de/fileadmin/content/spezial-einrichtungen/zhb/dokumente/dissertationen/alas-solis/marioalas-tesis-flensburg-ver-jul2008-ultima.pdf",
+    statusExpect: ["administraciones posteriores alteraron este Plan de Consolidación","se fueron creando otras Escuelas Normales"],
+    note: "The account distinguishes the 1973 approval from implementation in 1974 and documents the abandonment of the original four-school limit. It identifies no single instrument ending the plan.",
+  },
+  {
+    name: "Education Credit Institute organic law",
+    nameLocal: "Ley del Instituto de Crédito Educativo",
+    acronym: "EDUCREDITO",
+    instrument: {"type":"law","reference":"Decreto Ley 397 de 08/11/1976, reformado por Decreto 65-2011"},
+    yearStart: 1976,
+    active: true,
+    types: ["financing","higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Establishes a decentralized public institute to provide education credit to Honduran students.",
+    yearUrl: "https://www.tsc.gob.hn/wp-content/uploads/RC-45-2025-DVGP-EDUCREDITO.pdf",
+    yearExpect: ["397","noviembre de 1976","Instituto de Crédito Educativo"],
+    statusUrl: "https://www.tsc.gob.hn/wp-content/uploads/RC-45-2025-DVGP-EDUCREDITO.pdf",
+    statusExpect: ["creado mediante Decreto Ley","noviembre de 1976","otorgar crédito educativo"],
+    note: "The 2025 Tribunal Superior de Cuentas audit identifies Decree 397 and gives 1976, as does the 2016 amending decree. The institute’s web history gives 1975 for the same instrument.",
+  },
+  {
+    name: "National Literacy Plan 1983-1985",
+    nameLocal: "Plan Nacional de Alfabetización 1983-1985",
+    acronym: "PLANALFA",
+    instrument: {"type":"plan","reference":"Plan Nacional de Alfabetización 1983-1985"},
+    yearStart: 1983,
+    yearEnd: 1985,
+    active: false,
+    types: ["adult-ed","access"],
+    pops: ["all"],
+    summary: "Set a national program of literacy instruction for young people and adults during the 1983-1985 planning period.",
+    yearUrl: "https://cdihh.ihah.hn/revistayaxkin/1986_02/Ryaxkin1986_02ElRespetoALasLenguasNativasComoUnDerechoNaturalDeLasComunidadesInd%C3%ADgenas.pdf",
+    yearExpect: ["Plan Nacional de Alfabetización 1983-1985"],
+    statusUrl: "https://cdihh.ihah.hn/revistayaxkin/1986_02/Ryaxkin1986_02ElRespetoALasLenguasNativasComoUnDerechoNaturalDeLasComunidadesInd%C3%ADgenas.pdf",
+    statusExpect: ["Plan Nacional de Alfabetización 1983-1985"],
+    note: "The 1986 Instituto Hondureño de Antropología e Historia article identifies the plan by its dated title. The stated term has passed. This entry is the plan, distinct from the 1980 compulsory-literacy law.",
+  },
+  {
+    name: "Primary Education Efficiency Project",
+    nameLocal: "Proyecto de Eficiencia de la Educación Primaria",
+    acronym: "PEEP",
+    instrument: {"type":"program","reference":"Secretaría de Educación and USAID project (PEEP)"},
+    yearStart: 1986,
+    active: false,
+    types: ["access","teacher-reform","assessment"],
+    pops: ["primary","teachers"],
+    summary: "Supplied primary textbooks, trained teachers and school administrators, and supported achievement testing, school facilities and education research.",
+    yearUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_investigacion_pdf/2145.pdf",
+    yearExpect: ["realizada por la USAID de 1986 a 1997","Proyecto de Eficiencia en la Educación"],
+    statusUrl: "https://ciases.org/wp-content/uploads/2022/05/Politicas-Educacion-Centroamerica-2014.pdf",
+    statusExpect: ["Proyecto de Eficiencia de la Educación Primaria","Una vez finalizado ese proyecto se creó la Unidad de Medición"],
+    note: "The literature dates the USAID effort from 1986 and reports school implementation in 1987. Sources give 1995 and 1997 as its end. The project’s closure instrument was not located.",
   },
 ];
 

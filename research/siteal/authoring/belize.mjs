@@ -687,6 +687,23 @@ const G = [
     statusUrl: "https://archive.org/stream/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt",
     statusExpect: ["THE EDUCATION ORDINANCE, 1892", "code of rules, 1894"],
   },
+  // Round 14 landmark audit (1970-1989).
+  {
+    name: "Caribbean Examinations Council Act",
+    nameLocal: "Caribbean Examinations Council Act",
+    acronym: "CXC",
+    instrument: {"type":"law","reference":"Act 6 of 1972, Chapter 35"},
+    yearStart: 1972,
+    active: true,
+    types: ["governance","assessment"],
+    pops: ["secondary"],
+    summary: "Ratifies Belize’s participation in the regional examinations council, provides for its public financing and regulates the handling of examination materials.",
+    yearUrl: "https://agm.gov.bz/uploads/laws/63976e069e9df_Cap_35_Caribbean_Examination_Council_Act.pdf",
+    yearExpect: ["6 of 1972","CARIBBEAN EXAMINATIONS COUNCIL ACT"],
+    statusUrl: "https://agm.gov.bz/uploads/laws/63976e069e9df_Cap_35_Caribbean_Examination_Council_Act.pdf",
+    statusExpect: ["REVISED EDITION 2020","Acceptance by Government of the Agreement is hereby ratified and approved"],
+    note: "This is the national Act, which appears in the Attorney General’s current revised laws collection. It gives domestic effect to the regional agreement.",
+  },
 ];
 
 await author({ country: 'belize', label, dup: {}, drop: {}, kept: [], gaps: G });
