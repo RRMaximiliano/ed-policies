@@ -1,0 +1,56 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "paraguay-decreto-ley-n-6-436-1941",
+      "verdict": "OK",
+      "current": "Amended the organic teaching statute, classified primary and normal-school teaching staff and set rules on their employment and retirement.",
+      "note": "Ley 1725/2001 (Estatuto del Educador) article 66 expressly repeals the decree-law.",
+      "recordProblems": [
+        {
+          "field": "name",
+          "current": "Organic Statute of the Teaching Profession",
+          "correct": "Amendment of the Organic Law of the Teaching Profession",
+          "evidenceUrl": "https://unves.edu.py/application/files/8916/0614/3745/Revista_Cientifica_de_la_UNVES_N_1.pdf",
+          "note": "The UNVES history: \"se modifica y se amplía la Ley Orgánica del Magisterio mediante Decreto presidencial N° 6.436/41\"; its legislation list: \"que modifica la Ley Orgánica del Magisterio Paraguayo (de 1921)\". The summary already said amended."
+        }
+      ]
+    },
+    {
+      "id": "paraguay-servicio-cooperativo-interamericano-de-educacion-1945",
+      "verdict": "OK",
+      "current": "Supported vocational schools, rural teacher training, curriculum materials and school construction through cooperation between Paraguay and the United States.",
+      "note": "USAID evaluation: SCIDE was formed in 1945 and \"functioned until 1962\"."
+    },
+    {
+      "id": "paraguay-escuela-normal-rural-experimental-de-san-lorenzo-1954",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established a rural teacher-training school in San Lorenzo through cooperation between Paraguay’s education ministry and the United States.",
+      "evidenceUrl": "https://files.eric.ed.gov/fulltext/ED250138.pdf",
+      "evidenceQuote": "the San Lorenzo Rural Normal School (1956)",
+      "note": "Removed from the authoring table. A single pilot normal school, one of the six SCIDE contributions the USAID evaluation lists; single schools are out of scope, and the school is part of the SCIDE entry. Layer line removed from r12-g2.json."
+    },
+    {
+      "id": "paraguay-proyecto-de-desarrollo-de-la-educacion-rural-1962",
+      "verdict": "OK",
+      "current": "Supported regional education centers, rural classrooms, teacher training and instructional materials under a cooperative agreement with the United States.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1970,
+          "correct": 1967,
+          "evidenceUrl": "https://files.eric.ed.gov/fulltext/ED250138.pdf",
+          "note": "USAID evaluation (OCR): between 1962 and 1967 the United States contributed $2.7 million to the REDP, a successor to SCIDE; \"After dissolution of REDP\" cooperation lapsed until 1968. The 1970 date was the start of the next, loan-funded program, which the historical study names only as REDP's follower without dating REDP's end."
+        }
+      ]
+    },
+    {
+      "id": "paraguay-proyecto-de-expansion-de-la-universidad-nacional-1965",
+      "verdict": "OK",
+      "current": "Financed university buildings, laboratory and library equipment, and technical assistance for academic and administrative reforms at the National University of Asunción.",
+      "note": "IDB annual reports: loan of 8 April 1965; listed among projects completed in 1971."
+    }
+  ]
+}
