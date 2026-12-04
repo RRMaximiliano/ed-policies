@@ -95,9 +95,11 @@ const G = [
     types: ["governance"],
     pops: ["primary","teachers"],
     summary: "Dissolved and reconstituted the Board of Public Instruction with a smaller membership that retained Anglican and other denominational representatives.",
+    yearUrl: "https://etheses.durham.ac.uk/id/eprint/9633/1/9633_6422.PDF",
+    yearExpect: ["in 1839, it was dissolved and reconstituted", "it had passed the Legislature in"],
     statusUrl: "https://etheses.durham.ac.uk/id/eprint/9633/1/9633_6422.PDF",
     statusExpect: ["were exclud~d from the Board set up under the 1841 Act"],
-    note: "Held in the round 13 second read: Deans dates the dissolution and reconstitution of the Board of Public Instruction to 1839 but names no act or other instrument, and the catalog ends the 1836 Act, which created the Board, in 1841. The 1839 instrument (an act of the legislature or an appointment by the Governor under the 1836 Act) must be identified before the row can stand.",
+    note: "Deans dates the dissolution and reconstitution of the Board of Public Instruction to 1839 and says the plan passed the Legislature over the dissenters' petition, so the instrument is an act of the colonial legislature; its title and number were not located online, so the citation is descriptive. The Board set up under the 1841 Act replaced this one.",
   },
   {
     name: "School Act (1864)",
