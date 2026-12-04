@@ -23,6 +23,7 @@ const PEI_PAGE = 'https://www.mineducacion.gov.co/portal/micrositios-institucion
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (url.includes("/Ponencias/2019/gaceta_376.pdf")) return "Gaceta del Congreso (Wayback Machine)";
   if (h === "libros.udistrital.edu.co") return "Universidad Distrital Francisco José de Caldas";
   if (h === "digitallibrary.un.org") return "United Nations Digital Library";
   if (h === "colombiaaprende.edu.co") return "Ministerio de Educación Nacional, Colombia Aprende";
@@ -1442,6 +1443,55 @@ const G = [
     statusExpect: ["PROGRAMA NACIONAL DE ALFABETIZACIÓN Y POS‐ALFABETIZACIÓN 1987‐1990"],
     urls: ["https://fecode.edu.co/images/Revista_Educacion-1-100/Revista_Educacion_y_Cultura_No.12.pdf#page=37"],
     note: "The education ministry's inventory lists its 1987 publication and describes a dated action plan with objectives, strategies and projects. The contemporary Educación y Cultura account distinguishes the 1987-1990 plan from the 1985-1986 CAMINA phase. The titled term establishes ended status, and yearEnd is the end of that term (1990), as for the catalog's other plans with a titled term.",
+  },
+  // Round 16: historical policies recovered from the period audit.
+  {
+    name: "Public Instruction Law of 1927",
+    nameLocal: "Ley 56 de 1927",
+    instrument: {"type":"law","reference":"Ley 56 de 10 de noviembre de 1927, Diario Oficial 20645"},
+    yearStart: 1927,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary","secondary","tertiary"],
+    summary: "Set a minimum compulsory education requirement, regulated secondary credentials and university entry, and established the Ministry of National Education under that name.",
+    yearUrl: "https://www.mineducacion.gov.co/1621/articles-102998_archivo_pdf.pdf",
+    yearExpect: ["LEY 56 DE 1927","Poder Ejecutivo – Bogotá, noviembre 10 de 1927"],
+    statusUrl: "https://web.archive.org/web/20240612184712/https://leyes.senado.gov.co/proyectos/images/documentos/Textos%20Radicados/Ponencias/2019/gaceta_376.pdf#page=82",
+    statusExpect: ["Por derogatoria orgánica","389 390 391 392 393 394 395","49 50 55 56 62 76 86"],
+    note: "The archived Gaceta del Congreso 376 lists Ley 56 as already out of force by organic repeal. The Ministry of Justice’s accompanying inventory refers to Laws 4 of 1992 and 115 of 1994. The end year is omitted because the published congressional list does not date the repeal and the two successors took effect at different times.",
+  },
+  {
+    name: "National Primary Education for Adults",
+    nameLocal: "Decreto 378 de 1970",
+    instrument: {"type":"decree","reference":"Decreto 378 de 1970"},
+    yearStart: 1970,
+    yearEnd: 1986,
+    active: false,
+    types: ["adult-ed","access"],
+    pops: ["all"],
+    summary: "Established a five-year primary education program for adults throughout Colombia.",
+    yearUrl: "https://digitallibrary.un.org/record/117140/files/E_1982_3_Add.36-EN.pdf",
+    yearExpect: ["Decree No. 378 of 18 March 1970","established a five-year programme of studies"],
+    statusUrl: "https://www.mineducacion.gov.co/1759/articles-103635_archivo_pdf.pdf",
+    statusExpect: ["deroga el Decreto 378 de 1970","0428 DE 1986"],
+    note: "Colombia's report to the United Nations describes the national framework and the five-year program. Article 17 of Decree 428 of 1986 expressly repealed Decree 378 upon publication.",
+  },
+  {
+    name: "National Network of Teaching Services Centers",
+    nameLocal: "Decreto 327 de 1979",
+    acronym: "CASD",
+    instrument: {"type":"decree","reference":"Decreto 327 de 19 de febrero de 1979, Diario Oficial 35208"},
+    yearStart: 1979,
+    active: false,
+    types: ["governance","tvet"],
+    pops: ["secondary"],
+    summary: "Created a national network of Ministry of Education centers that provided shared teaching services for vocational upper secondary schools.",
+    yearUrl: "https://www.mineducacion.gov.co/1780/articles-103016_archivo_pdf.pdf",
+    yearExpect: ["DECRETO 327 DE 1979","Centros Auxiliares de Servicios Docentes"],
+    statusUrl: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=70184",
+    statusExpect: ["pasaron a ser administrados por las entidades territoriales","2886 de 1994, 1060 de 1995"],
+    urls: ["https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=1548"],
+    note: "The Council of State documents the transition from direct ministry control to territorial administration and cites Decrees 2886 of 1994 and 1060 of 1995. Article 14 of Decree 2886 sets the transfer mechanism. The national status ended through transfers, and the evidence does not give one end year for all centers.",
   },
 ];
 
