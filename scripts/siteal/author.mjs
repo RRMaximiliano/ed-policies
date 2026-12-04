@@ -5,7 +5,7 @@
 // Row shape (kept SITEAL records in `kept`, national policies SITEAL lacks in `gaps`):
 //   { nid?, name, nameLocal, acronym?, instrument, yearStart, yearEnd?, active, status?,
 //     types, pops, summary, urls?, yearUrl?, yearExpect?, statusUrl?, statusExpect?,
-//     note? }
+//     note?, sitealUrl? (null when SITEAL removed the record page) }
 //
 // The two failure modes the Mexico check found are refused here:
 //   - yearUrl: a page that shows the creation or enactment year (the creation
@@ -110,6 +110,19 @@ export function gateRow(row, log) {
   return { missing, errors };
 }
 
+// A row with a nid cites its SITEAL record page first, unless `sitealUrl: null` says
+// the page is gone (SITEAL removed it); the nid stays in provenance either way.
+export function keepsSitealRecord(row) {
+  return Boolean(row.nid) && row.sitealUrl !== null;
+}
+
+// The row's other cited URLs in order, each once, without the SITEAL record page
+// already cited (a row whose yearUrl is that page would otherwise list it twice).
+export function sourceUrls(row, recordUrl) {
+  const urls = [...(row.urls ?? []), row.yearUrl, row.statusUrl];
+  return [...new Set(urls)].filter((u) => u !== recordUrl);
+}
+
 // The URL check log entry for a cited URL. It must exist with status 200 and must
 // not be a bot-check page.
 export function verified(log, url) {
@@ -138,8 +151,8 @@ export async function author({ country, label, dup, drop, kept, gaps }) {
   function build(row) {
     if (row.summary.length > 220) throw new Error(`summary too long (${row.summary.length}): ${row.name}`);
     if (BANNED.test(row.summary)) throw new Error(`banned phrase: ${row.name}`);
-    const urls = [...(row.urls ?? []), row.yearUrl, row.statusUrl];
-    const sources = [...(row.nid ? [sitealSource(row.nid)] : []), ...[...new Set(urls)].map(source)];
+    const record = keepsSitealRecord(row) ? [sitealSource(row.nid)] : [];
+    const sources = [...record, ...sourceUrls(row, record[0]?.url).map(source)];
     return {
       id: idFor(row),
       entryType: 'listed',

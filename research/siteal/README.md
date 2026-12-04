@@ -26,6 +26,10 @@ strips them:
   in `sources`.
 - `_note`: why a year, status or name was chosen when it is not obvious.
 
+A row with a `nid` cites its SITEAL record page first. When SITEAL has removed
+that page, the row sets `sitealUrl: null`: the page is no longer cited and the nid
+stays in `provenance.siteal`.
+
 ## Method rules
 
 `scripts/siteal/author.mjs` checks that every row has both sources and that both were
