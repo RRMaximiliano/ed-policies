@@ -75,7 +75,7 @@ export const G = [
     active: false,
     types: ["access","financing"],
     pops: ["primary","teachers"],
-    summary: "Funded education for children of formerly enslaved people in Jamaica through grants to missionary societies, the Mico Charity and the colonial government.",
+    summary: "Funded schooling for formerly enslaved people and their children across the British West Indies through yearly votes shared among missionary societies, the Mico Charity trustees and colonial governors.",
     yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
     yearExpect: ["in the Years 1835 and 1836","for the Promotion of Negro Education","The Governor of Jamaica"],
     statusUrl: "https://archivesearch.brunel.ac.uk/calmview/Record.aspx?id=BFSS%2F1%2F5%2F1%2F8%2F4&src=CalmView.Catalog",
