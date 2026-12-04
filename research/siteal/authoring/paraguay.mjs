@@ -63,6 +63,11 @@ function label(url) {
   if (h === 'diputados.gov.py') return 'Cámara de Diputados del Paraguay';
   if (h === 'reference-global.com') return 'Middle Atlantic Review of Latin American Studies';
   if (h === 'revistas.uptc.edu.co') return 'Revista Historia de la Educación Latinoamericana';
+  if (h === 'unves.edu.py') return 'Revista Científica de la Universidad Nacional de Villarrica del Espíritu Santo';
+  if (h === 'investigacioninaes.edu.py' || h === 'www.investigacioninaes.edu.py') return 'Instituto Nacional de Educación Superior Dr. Raúl Peña';
+  if (h === 'treaties.un.org') return 'United Nations Treaty Series';
+  if (h === 'files.eric.ed.gov') return 'USAID evaluation (ERIC archive)';
+  if (h === 'www.desarrollo.org.py') return 'Instituto Desarrollo';
   if (h === 'feei.gov.py') return 'Fondo para la Excelencia de la Educación y la Investigación';
   if (h.endsWith('una.py')) return 'Universidad Nacional de Asunción';
   if (h.endsWith('aneaes.gov.py')) return 'ANEAES';
@@ -511,6 +516,76 @@ const G = [
     note: "Round 8 second read: nameLocal is the program title, shortened from the FEEI title (over 150 characters), which continues “en el mejoramiento de las condiciones de aprendizaje y la gestión en instituciones educativas del Paraguay”.",
   },
 
+
+  // Round 12 period landmark audit.
+  {
+    name: "Amendment of the Organic Law of the Teaching Profession",
+    nameLocal: "Decreto-Ley Nº 6.436",
+    instrument: {"type": "decree", "reference": "Decreto-Ley Nº 6.436"},
+    yearStart: 1941,
+    yearEnd: 2001,
+    active: false,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers", "primary"],
+    summary: "Amended the organic teaching statute, classified primary and normal-school teaching staff and set rules on their employment and retirement.",
+    yearUrl: "https://unves.edu.py/application/files/8916/0614/3745/Revista_Cientifica_de_la_UNVES_N_1.pdf",
+    yearExpect: ["6.436/41", "25 de abril de 1941"],
+    statusUrl: "https://www.bacn.gov.py/leyes-paraguayas/769/establece-el-estatuto-del-educador",
+    statusExpect: ["Deróganse el Decreto Ley N° 6436 de fecha 25 de abril de 1941", "Fecha de Promulgación: 13-09-2001"],
+    note: "The UNVES history quotes the classification in article 2. Article 66 of the 2001 Education Workers Statute expressly repealed the decree-law. Round 12 second read: the UNVES history and its legislation list describe the decree-law as modifying and extending the Ley Orgánica del Magisterio of 1921, so the name says amendment.",
+  },
+  {
+    name: "Inter-American Cooperative Education Service",
+    nameLocal: "Servicio Cooperativo Interamericano de Educación",
+    instrument: {"type": "program", "reference": "Decreto-Ley Nº 8.635/1945"},
+    yearStart: 1945,
+    yearEnd: 1962,
+    active: false,
+    types: ["tvet", "teacher-reform", "infrastructure"],
+    pops: ["primary", "rural", "teachers"],
+    summary: "Supported vocational schools, rural teacher training, curriculum materials and school construction through cooperation between Paraguay and the United States.",
+    yearUrl: "https://treaties.un.org/doc/publication/unts/volume%20162/v162.pdf",
+    yearExpect: ["8635 de fecha 10 de Mayo de 1945", "programa cooperativo de educaci6n en el Paraguay"],
+    statusUrl: "https://www.desarrollo.org.py/admin/app/webroot/pdf/publications/01-10-2015-10-50-19-1849350728.pdf",
+    statusExpect: ["El SCIDE finalizó en", "1962 y un nuevo proyecto, Desarrollo de la Educación Rural (REDP) tomó su lugar"],
+    note: "The UN treaty series identifies the decree-law approving the basic agreement. USAID’s retrospective evaluation reports the service ended in 1962.",
+    acronym: "SCIDE",
+    urls: ["https://files.eric.ed.gov/fulltext/ED250138.pdf"],
+  },
+  {
+    name: "Rural Education Development Project",
+    nameLocal: "Proyecto de Desarrollo de la Educación Rural",
+    instrument: {"type": "program", "reference": "Programa de cooperación educativa Paraguay–Estados Unidos (1962)"},
+    yearStart: 1962,
+    yearEnd: 1967,
+    active: false,
+    types: ["teacher-reform", "infrastructure", "curriculum"],
+    pops: ["primary", "rural", "teachers"],
+    summary: "Supported regional education centers, rural classrooms, teacher training and instructional materials under a cooperative agreement with the United States.",
+    yearUrl: "https://www.desarrollo.org.py/admin/app/webroot/pdf/publications/01-10-2015-10-50-19-1849350728.pdf",
+    yearExpect: ["1962 y un nuevo proyecto, Desarrollo de la Educación Rural (REDP) tomó su lugar"],
+    statusUrl: "https://files.eric.ed.gov/fulltext/ED250138.pdf",
+    statusExpect: ["Development Project (REDP), a successor", "en 1962' and' 1967", "After dissolution of REDP"],
+    note: "Round 12 second read: USAID’s impact evaluation (scanned, OCR text) says the United States funded the REDP from 1962 to 1967 and that cooperation lapsed after its dissolution until 1968, so the row ends in 1967, not with the 1970 loan program. The historical study dates the start to SCIDE’s end in 1962. The 1970 to 1976 USAID loan (526-L-021) that the evaluation is named after is a later project.",
+    acronym: "REDP",
+    urls: ["https://files.eric.ed.gov/fulltext/ED250138.pdf"],
+  },
+  {
+    name: "National University of Asunción Expansion Project",
+    nameLocal: "Proyecto de Expansión de la Universidad Nacional de Asunción",
+    instrument: {"type": "program", "reference": "IDB loan 106/TF-PR (PR0062)"},
+    yearStart: 1965,
+    yearEnd: 1971,
+    active: false,
+    types: ["infrastructure", "governance"],
+    pops: ["tertiary"],
+    summary: "Financed university buildings, laboratory and library equipment, and technical assistance for academic and administrative reforms at the National University of Asunción.",
+    yearUrl: "https://web.archive.org/web/20240605211206id_/https://publications.iadb.org/publications/english/document/Inter-American-Development-Bank-Sixth-Annual-Report-1965.pdf",
+    yearExpect: ["loan of April 8, 1965", "UNIVERSIDAD NACIONAL DE ASUNCION", "provide scientific equipment"],
+    statusUrl: "https://web.archive.org/web/20240530094659id_/https://publications.iadb.org/publications/english/document/Inter-american-development-bank-annual-report-1971.pdf",
+    statusExpect: ["the projects completed in 1971 were", "University of Asunción in Para"],
+    note: "The IDB’s 1965 annual report gives the approval date and components. Its 1971 annual report lists the expansion among the projects completed that year.",
+  },
 ];
 
 await author({ country: 'paraguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });

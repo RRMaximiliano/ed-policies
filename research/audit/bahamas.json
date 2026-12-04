@@ -21,6 +21,21 @@
       "title": "World Bank, The Bahamas project portfolio",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&rows=500&countrycode_exact=BS",
       "covers": "1970-2026"
+    },
+    {
+      "title": "Law Reform and Revision Commission, Chronological Tables of the Statute Law, Table No. 1",
+      "url": "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+      "covers": "1799-2015"
+    },
+    {
+      "title": "United Kingdom, United Nations report on non-self-governing territories, Bahamas education chapter",
+      "url": "https://digitallibrary.un.org/record/839450/files/A_2134_Add.10-EN.pdf",
+      "covers": "1926-1951"
+    },
+    {
+      "title": "Bahamas Technical and Vocational Institute annual report, institutional history",
+      "url": "https://btvi.edu.bs/wp-content/uploads/2025/05/BTVI-Annual-Report-FINAL-8.27.24.pdf",
+      "covers": "1949-2024"
     }
   ],
   "items": [
@@ -75,63 +90,138 @@
       "year": 1908,
       "kind": "law",
       "verdict": "present",
-      "id": "bahamas-education-act-1908-1908"
+      "id": "bahamas-education-act-1908-1908",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same Act (No. 7 of 1908)."
     },
     {
       "name": "Secondary Education Act of 1926",
       "year": 1926,
       "kind": "law",
       "verdict": "present",
-      "id": "bahamas-secondary-education-act-1926-1926"
+      "id": "bahamas-secondary-education-act-1926-1926",
+      "period": "1900-1969"
     },
     {
       "name": "Secondary School Act of 1927",
       "year": 1927,
       "kind": "law",
       "verdict": "present",
-      "id": "bahamas-secondary-school-act-1927-1927"
+      "id": "bahamas-secondary-school-act-1927-1927",
+      "period": "1900-1969"
+    },
+    {
+      "name": "National Technical School",
+      "year": 1949,
+      "kind": "institution",
+      "verdict": "added",
+      "id": "bahamas-national-technical-school-1949",
+      "sourceUrl": "https://btvi.edu.bs/wp-content/uploads/2025/05/BTVI-Annual-Report-FINAL-8.27.24.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Bahamas Junior Certificate",
       "year": 1953,
       "kind": "exam",
       "verdict": "present",
-      "id": "bahamas-bahamas-junior-certificate-1953"
+      "id": "bahamas-bahamas-junior-certificate-1953",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same examination."
+    },
+    {
+      "name": "Education Amendment Act No. 13 of 1953",
+      "year": 1953,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The official chronological table identifies the act and its repeal in 1962. The original text was unavailable to determine the substance and scope of the amendment.",
+      "sourceUrl": "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Houghton and Hutchinson review of education",
+      "year": 1958,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The colonial review recommended changes. The resulting enacted general framework is covered by the Education Act of 1962.",
+      "sourceUrl": "https://www.thebahamasweekly.com/publish/bis-news-updates/Bannister_contribution_on_Bill_to_Incorporate_BTVI10566.shtml",
+      "period": "1900-1969"
     },
     {
       "name": "The Bahamas Teachers’ College",
       "year": 1961,
       "kind": "institution",
       "verdict": "present",
-      "id": "bahamas-the-bahamas-teachers-college-1961"
+      "id": "bahamas-the-bahamas-teachers-college-1961",
+      "period": "1900-1969"
     },
     {
       "name": "Education Act of 1962",
       "year": 1962,
       "kind": "law",
       "verdict": "present",
-      "id": "bahamas-education-act-1962"
+      "id": "bahamas-education-act-1962",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Transfer of the Board of Education’s functions to the Minister",
+      "year": 1963,
+      "kind": "law",
+      "verdict": "added",
+      "id": "bahamas-education-amendment-no-2-act-1963-1963",
+      "sourceUrl": "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Education Officers’ Salaries and Allowances Act",
+      "year": 1964,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "sourceUrl": "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables",
+      "period": "1900-1969",
+      "reason": "A pay-scale act for education officers in designated public posts, repealed by the Public Service Act of 1969: an operating instrument like a budget. Removed in the round 12 second read.",
+      "url": "https://laws.bahamas.gov.bs/cms/useful-links/supplementary-volume.html?download=5%3Achronological-tables"
     },
     {
       "name": "Common Entrance Examination",
       "year": 1966,
       "kind": "exam",
-      "verdict": "added",
-      "id": "bahamas-common-entrance-examination-1966"
+      "verdict": "present",
+      "id": "bahamas-common-entrance-examination-1966",
+      "period": "1900-1969"
     },
     {
       "name": "Apprenticeship Act",
       "year": 1968,
       "kind": "law",
       "verdict": "present",
-      "id": "bahamas-apprenticeship-act-1968"
+      "id": "bahamas-apprenticeship-act-1968",
+      "period": "1900-1969"
     },
     {
       "name": "San Salvador Teachers’ College",
       "year": 1968,
       "kind": "institution",
       "verdict": "present",
-      "id": "bahamas-san-salvador-teachers-college-1968"
+      "id": "bahamas-san-salvador-teachers-college-1968",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Hope and Leys education reports",
+      "year": 1968,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "These reports made recommendations on secondary and post-secondary education. The government identifies them as reports in its education timeline.",
+      "sourceUrl": "https://www.ministryofeducationbahamas.com/es/about-us",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Williams report on technical education",
+      "year": 1969,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The report reviewed technical education and made recommendations. The official history does not identify it as an adopted technical education plan.",
+      "sourceUrl": "https://www.ministryofeducationbahamas.com/es/about-us",
+      "period": "1900-1969"
     },
     {
       "name": "Focus on the Future: White Paper on Education",

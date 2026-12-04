@@ -25,7 +25,7 @@ const PAPDEF2_STATUS = 'https://www.ibe.unesco.org/sites/default/files/medias/fi
 function label(url) {
   const host = new URL(url).hostname;
   if (host === "ufdcimages.uflib.ufl.edu") return "Le Moniteur (University of Florida copy)";
-  if (host === "www.ueh.edu.ht") return "Université d’État d’Haïti";
+  if (host === "www.ueh.edu.ht" || host === "admission.ueh.edu.ht") return "Université d’État d’Haïti";
   if (host === 'www.haiti.org') return 'Embassy of Haiti (MENFP strategy copy)';
   if (host === 'fne.gouv.ht') return 'Fonds national de l’éducation';
   if (host === 'infp.gouv.ht') return 'Institut national de la formation professionnelle';
@@ -63,6 +63,58 @@ export const documentedDuplicate = {
 };
 
 export const G = [
+  // Round 12 period audit.
+  {
+    name: "First Higher Normal School order", nameLocal: "Arrêté du 4 mai 1939 instituant une École Normale Supérieure",
+    instrument: {"type":"decree","reference":"Arrêté du 4 mai 1939"},
+    yearStart: 1939, yearEnd: 1947, active: false,
+    types: ["governance","teacher-reform"], pops: ["teachers","tertiary"],
+    summary: "Established a higher normal school in Port-au-Prince.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05864/09-01-1947.pdf",
+    yearExpect: ["Arrete du 4 Mai 1939","Ecole Normale"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05864/09-01-1947.pdf",
+    statusExpect: ["creant l’Universite d’Haiti","Ecole Superieure affiliee"],
+    note: "The preamble of the 1947 founding law identifies the 1939 order. The 1947 law recreated the school within the University of Haiti and replaced conflicting laws and orders.",
+  },
+  {
+    name: "National School Administration Reform Law (1946)", nameLocal: "Loi du 15 octobre 1946 réformant l’enseignement haïtien",
+    instrument: {"type":"law","reference":"Loi promulguée le 15 octobre 1946, Le Moniteur nº 98, 21 octobre 1946"},
+    yearStart: 1946, yearEnd: 1947, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Created a general directorate to organize urban and rural education and brought school inspection under its authority.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
+    yearExpect: ["21 Octobre 1946","DIRECTION","GENERALE DE L"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05861/08-21-1947.pdf",
+    statusExpect: ["Octobre 1946 creant","DIRECTION GENERALE DE","EDUCATION NATION.ALE"],
+    note: "The October 1946 gazette distinguishes the legislative vote on 11 October from promulgation on 15 October. The August 1947 law cites the 1946 law and sets up a replacement directorate with a new structure.",
+  },
+  {
+    name: "Higher Normal School founding law", nameLocal: "Loi du 28 juillet 1947 créant une École Normale Supérieure",
+    acronym: "ENS",
+    instrument: {"type":"law","reference":"Loi du 28 juillet 1947, Le Moniteur nº 73, 1er septembre 1947"},
+    yearStart: 1947, yearEnd: 1969, active: false,
+    types: ["governance","teacher-reform"], pops: ["tertiary","teachers"],
+    summary: "Established a university-affiliated higher normal school to prepare teachers for secondary schools and higher education in arts and sciences.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05864/09-01-1947.pdf",
+    yearExpect: ["Septembre 1947","Ecole Superieure affiliee"],
+    statusUrl: "https://admission.ueh.edu.ht/entites/details/2",
+    statusExpect: ["Par la loi du 23 janvier 1969, elle est devenue Faculté des Lettres et de Pédagogie"],
+    urls: ["https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf"],
+    note: "The 1969 decree recites the 1947 law and replaces the school with the Faculty of Letters and Pedagogy. The university also records the 1973 restoration of the normal school.",
+  },
+  {
+    name: "Faculty of Letters and Pedagogy founding decree", nameLocal: "Décret du 23 janvier 1969 créant la Faculté des Lettres et de Pédagogie",
+    instrument: {"type":"decree","reference":"Décret du 23 janvier 1969, Le Moniteur nº 9, 30 janvier 1969"},
+    yearStart: 1969, yearEnd: 1973, active: false,
+    types: ["governance","teacher-reform"], pops: ["tertiary","teachers"],
+    summary: "Replaced the Higher Normal School with a faculty offering theoretical and practical training in letters, arts and pedagogy.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",
+    yearExpect: ["23 Janvier 1969","Faculté des Lettres et de Pédagogie"],
+    statusUrl: "https://admission.ueh.edu.ht/entites/details/2",
+    statusExpect: ["Le 9 octobre 1973, la Faculté des Lettres est redevenue Ecole Normale Supérieure"],
+    note: "The gazette publishes separate decrees for the faculty and the literacy office on the same date. The university history identifies the faculty’s return to normal-school status in 1973.",
+  },
+
   // Historical additions through 1969.
   {
     name: "Public Instruction Law (1820)", nameLocal: "Loi du 4 juillet 1820 sur l’instruction publique",
@@ -154,7 +206,7 @@ export const G = [
   },
   {
     name: "National Office for Literacy and Community Action (creation decree)", nameLocal: "Décret du 23 janvier 1969",
-    instrument: {"type":"decree","reference":"Décret du 23 janvier 1969, Le Moniteur nº 10, 30 janvier 1969"},
+    instrument: {"type":"decree","reference":"Décret du 23 janvier 1969, Le Moniteur nº 9, 30 janvier 1969"},
     yearStart: 1969, yearEnd: 1986, active: false,
     types: ["adult-ed","governance"], pops: ["all"],
     summary: "Reorganized the community education office as an autonomous office for adult literacy and community development.",

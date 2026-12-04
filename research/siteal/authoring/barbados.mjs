@@ -50,6 +50,39 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 12 historical instruments.
+  {
+    name: "Barbados Technical Institute",
+    nameLocal: "Barbados Technical Institute",
+    instrument: {"type":"program","reference":"Government establishment of the Technical Institute"},
+    yearStart: 1953,
+    yearEnd: 1972,
+    active: false,
+    types: ["tvet"],
+    pops: ["tertiary"],
+    summary: "Established a government technical institute for technical and vocational training, which merged into the Samuel Jackman Prescod Polytechnic in 1972.",
+    yearUrl: "https://uwispace.sta.uwi.edu/bitstreams/d094ebb4-bc7b-4ace-8f65-094ae8aa8c24/download#page=6",
+    yearExpect: ["1953","The Technical Institute was established"],
+    statusUrl: "https://www.sjpi.edu.bb/wp-content/uploads/2024/08/SJPI-Student-Handbook-2024-2025.pdf",
+    statusExpect: ["In 1972","merged with the Barbados Technical Institute"],
+    note: "The ministry history dates establishment to 1953. The 2010 human resource strategy gives 1952 as opening, without identifying a founding instrument. The Polytechnic dates the merger to 1972.",
+  },
+  {
+    name: "Education (Amendment) Act, 1943",
+    nameLocal: "Education (Amendment) Act, 1943",
+    instrument: {"type":"law","reference":"Act 1943-3"},
+    yearStart: 1943,
+    yearEnd: 1983,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Transferred executive responsibility for education to a department headed by a director and made the Education Board advisory.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/cc9324eb-76e3-493e-9b8a-f3c0adfd09a7/content",
+    yearExpect: ["Act 1943-3","the post of Director of Education was created"],
+    statusUrl: "https://library.barbadosparliament-laws.com/interactive/Cap_41.html#:~:text=the%20Education%20Acts",
+    statusExpect: ["the Education Acts","Education (Loan Fund) Act are repealed","31st May, 1983"],
+    note: "The historical study cites Act 1943-3, and the education ministry dates the transfer to 1943. The 1981 Act repealed the former Education Acts under section 67 when that section commenced in 1983.",
+  },
   {
     name: "Education Act (1890)",
     nameLocal: "Education Act",

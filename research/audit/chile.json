@@ -36,6 +36,21 @@
       "title": "World Bank Projects and Operations country project records",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=CL&rows=500",
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    },
+    {
+      "title": "Biblioteca del Congreso Nacional, Legislación, educación y Senado",
+      "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf",
+      "covers": "Historical education legislation, including the compulsory schooling, school construction and 1960s reform packages."
+    },
+    {
+      "title": "Ministerio de Educación, Hitos de la historia del MINEDUC",
+      "url": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "covers": "Education administration and reforms with dates from 1837 to 2022, including the 1927 and 1953 institutional changes."
+    },
+    {
+      "title": "Weinstein et al., ¿Posición olvidada? Una mirada desde la normativa a la historia de la dirección escolar en Chile (1929-2009)",
+      "url": "https://www.scielo.cl/scielo.php?pid=S0718-69242010000200004&script=sci_arttext",
+      "covers": "School leadership and national teacher-service statutes from 1929 to 2009."
     }
   ],
   "secondRead": {
@@ -110,14 +125,18 @@
       "year": 1920,
       "kind": "law",
       "verdict": "present",
-      "id": "chile-ley-3654-1920"
+      "id": "chile-ley-3654-1920",
+      "sourceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=19446&idParte=",
+      "period": "1900-1969",
+      "note": "Round 12 second read: flag declined. LeyChile metadata for Decreto 5291 give promulgation 22 November 1929 (\"Santiago, 22 de Noviembre de 1929\") and publication 19 May 1930; the settled rule dates an instrument by promulgation, so the entry's 1929 is right. Original flag: The entry dates Decreto 5291 to 1929. BCN dates promulgation and publication of the consolidated text to 1930. The enabling Ley 4659 dates to 1929."
     },
     {
       "name": "Reforma Educacional",
       "year": 1927,
       "kind": "decree",
       "verdict": "present",
-      "id": "chile-reforma-educacional-1927"
+      "id": "chile-reforma-educacional-1927",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 5291 (texto definitivo de la Ley de Educación Primaria Obligatoria)",
@@ -125,43 +144,49 @@
       "kind": "decree",
       "verdict": "present",
       "id": "chile-ley-3654-1920",
-      "note": "The catalog entry covers the founding statute and its consolidated text.",
-      "sourceUrl": "https://nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=19446"
+      "note": "BCN dates promulgation of the consolidated text to 22 November 1929 (publication 19 May 1930) under the enabling Ley 4.659 of 1929. The catalog groups both primary texts under the 1920 policy.",
+      "sourceUrl": "https://www.bcn.cl/leychile/Navegar?idNorma=19446&idParte=",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto con Fuerza de Ley 280",
       "year": 1931,
       "kind": "decree",
       "verdict": "present",
-      "id": "chile-decreto-con-fuerza-de-ley-280-1931"
+      "id": "chile-decreto-con-fuerza-de-ley-280-1931",
+      "period": "1900-1969"
     },
     {
       "name": "Universidad Técnica del Estado",
       "year": 1947,
       "kind": "institution",
       "verdict": "present",
-      "id": "chile-universidad-tecnica-del-estado-1947"
+      "id": "chile-universidad-tecnica-del-estado-1947",
+      "period": "1900-1969"
     },
     {
       "name": "Consejo de Rectores de las Universidades Chilenas",
       "year": 1954,
       "kind": "institution",
       "verdict": "present",
-      "id": "chile-consejo-de-rectores-de-las-universidades-1954"
+      "id": "chile-consejo-de-rectores-de-las-universidades-1954",
+      "period": "1900-1969"
     },
     {
       "name": "Ley 15.720",
       "year": 1964,
       "kind": "law",
       "verdict": "present",
-      "id": "chile-ley-15-720-1964"
+      "id": "chile-ley-15-720-1964",
+      "period": "1900-1969"
     },
     {
       "name": "Programa de Alimentación Escolar",
       "year": 1964,
       "kind": "program",
       "verdict": "present",
-      "id": "chile-programa-de-alimentacion-escolar-1964"
+      "id": "chile-programa-de-alimentacion-escolar-1964",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 27952 (estructura de educación básica y media)",
@@ -169,28 +194,32 @@
       "kind": "decree",
       "verdict": "held",
       "reason": "The historical record explains the eight-year basic and four-year secondary structure. The status of the decree itself is unresolved. Round 9: The official legislative history of LOCE expressly names Decreto 27952 in explaining the previous grade structure. It describes the structure’s history and changes but does not state that all of Decreto 27952 was superseded.",
-      "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/97/DTO-27952_20-DIC-1965.pdf?isAllowed=y&sequence=4"
+      "sourceUrl": "https://bibliotecadigital.mineduc.cl/bitstream/handle/20.500.12365/97/DTO-27952_20-DIC-1965.pdf?isAllowed=y&sequence=4",
+      "period": "1900-1969"
     },
     {
       "name": "Primer Proyecto de Formación Profesional",
       "year": 1965,
       "kind": "loan",
       "verdict": "present",
-      "id": "chile-primer-proyecto-de-formacion-profesional-1965"
+      "id": "chile-primer-proyecto-de-formacion-profesional-1965",
+      "period": "1900-1969"
     },
     {
       "name": "Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas",
       "year": 1967,
       "kind": "institution",
       "verdict": "present",
-      "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967"
+      "id": "chile-centro-de-perfeccionamiento-experimentacion-e-1967",
+      "period": "1900-1969"
     },
     {
       "name": "Prueba Nacional",
       "year": 1968,
       "kind": "exam",
       "verdict": "present",
-      "id": "chile-prueba-nacional-1968"
+      "id": "chile-prueba-nacional-1968",
+      "period": "1900-1969"
     },
     {
       "name": "Ley que crea corporación denominada Junta Nacional de Jardines Infantiles",
@@ -642,6 +671,152 @@
       "verdict": "held",
       "reason": "Round 9 second read moved it back to held. The March 2024 'Actualización del Plan de Acción' updates the 2022 plan rather than replacing it, so it gives no end date, and no 2025-2026 source shows the plan in use. Scope is doubtful too: the document calls itself a guide to orient technical higher education institutions.",
       "url": "https://educacion.uahurtado.cl/wpsite/wp-content/uploads/2024/06/PLAN-DE-ACCION-TP-2024.pdf"
+    },
+    {
+      "name": "Decreto Ley 800 (organización interna del Ministerio de Instrucción Pública)",
+      "year": 1925,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Set the existing ministry’s internal sections and operating arrangements.",
+      "sourceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1.564 (traspaso de facultades al Ministerio de Instrucción Pública)",
+      "year": 1927,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The ministry dates the transfer of powers from education councils and the university. The full instrument and successor relationship to the later 1927 decrees remain unverified.",
+      "sourceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 7.912",
+      "year": 1927,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "chile-decreto-con-fuerza-de-ley-7-912-1927",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto Ley 352 (Sección de Educación Rural)",
+      "year": 1932,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The ministry history verifies the creation of the rural education section. It does not identify when that section’s founding arrangement ended.",
+      "sourceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley 5.989",
+      "year": 1937,
+      "kind": "law",
+      "verdict": "added",
+      "id": "chile-ley-5-989-1937",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 4.129",
+      "year": 1949,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "chile-decreto-con-fuerza-de-ley-4-129-1949",
+      "period": "1900-1969",
+      "note": "Round 12 second read: renamed from chile-decreto-4-129-1949; Decreto 227 of 1951 cites it as DFL 4.129 of 12 May 1949."
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 227",
+      "year": 1951,
+      "kind": "decree",
+      "verdict": "present",
+      "id": "chile-decreto-con-fuerza-de-ley-4-129-1949",
+      "period": "1900-1969",
+      "note": "Round 12 second read: the 1951 decree only fixed the definitive text of DFL 4.129 of 1949, so it is covered by that entry, which now ends in 1953 at DFL 280. The separate row was removed as a duplicate."
+    },
+    {
+      "name": "Ley 10.259",
+      "year": 1952,
+      "kind": "law",
+      "verdict": "added",
+      "id": "chile-ley-10-259-1952",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto con Fuerza de Ley 104",
+      "year": 1953,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "chile-decreto-con-fuerza-de-ley-104-1953",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Desarrollo de Colegios Universitarios Regionales (BID CH0095)",
+      "year": 1962,
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB verifies the approval and closed status. Its attached report is a quarterly progress report and does not establish the closing year.",
+      "sourceUrl": "https://www.iadb.org/en/project/CH0095",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 22.454 (escuelas consolidadas)",
+      "year": 1963,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical study identifies the national regulation of consolidated schools. A dated repeal or replacement of the decree was not verified.",
+      "sourceUrl": "https://www.scielo.cl/scielo.php?pid=S0717-71942024000200155&script=sci_arttext",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan Extraordinario de Enseñanza Primaria",
+      "year": 1964,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "chile-plan-extraordinario-de-ensenanza-primaria-1964",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 27.954 (promoción a séptimo básico)",
+      "year": 1965,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Set the procedure for promotion to seventh grade in the transition to the new structure.",
+      "sourceUrl": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 2.541",
+      "year": 1966,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "chile-decreto-2-541-1966",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley 16.526 (supresión del bachillerato como requisito universitario)",
+      "year": 1966,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The original text establishes the secondary completion credential and ends the old bachillerato requirement. Current validity of the full law, including its national evaluation provisions, was not confirmed.",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=28511",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Prueba de Aptitud Académica",
+      "year": 1966,
+      "kind": "exam",
+      "verdict": "added",
+      "id": "chile-prueba-de-aptitud-academica-1966",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1.586 (coordinadores regionales)",
+      "year": 1967,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Regulated the functions of regional coordinators within the existing education ministry.",
+      "sourceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
+      "period": "1900-1969"
     }
   ]
 }

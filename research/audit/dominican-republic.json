@@ -26,6 +26,21 @@
       "title": "World Bank, Dominican Republic project portfolio",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&rows=500&countrycode_exact=DO",
       "covers": "1959-2026"
+    },
+    {
+      "title": "National Library, Collection of Public Instruction Orders, September 1917 to December 1918",
+      "url": "https://bd.bnphu.gob.do/items/d8ff2224-0810-4fba-9f51-382adbbef32b",
+      "covers": "1917-1918"
+    },
+    {
+      "title": "Dominican Republic, official gazette No. 7302",
+      "url": "https://tile.loc.gov/storage-services/service/ll/llflg/do/27/06/19/51/00/do2706195100/do2706195100.pdf",
+      "covers": "1951"
+    },
+    {
+      "title": "Dominican Academy of History, Historia general del pueblo dominicano, volume IV",
+      "url": "https://hgpdvol4.academiadominicanahistoria.org.do/287/",
+      "covers": "1916-1924"
     }
   ],
   "items": [
@@ -91,56 +106,161 @@
       "verdict": "held",
       "reason": "The legal collection and historical accounts distinguish the decree’s 4 July 1902 date from publication on 12 July in Gaceta Oficial 1456. Estudios Sociales identifies the 1918 reform, but does not date the replacement of the directorate created in Article 1.",
       "sourceUrl": "https://catalogo.academiadominicanahistoria.org.do/opac-tmpl/files/libros/RodriguezDemoriziE_Hostos_Santo_Domingo_VolII_2004.pdf",
-      "url": "https://estudiossociales.bono.edu.do/index.php/es/article/download/713/700"
+      "url": "https://estudiossociales.bono.edu.do/index.php/es/article/download/713/700",
+      "period": "1900-1969"
     },
     {
       "name": "Organic and Regulatory Code of Common Education",
       "year": 1914,
       "kind": "decree",
       "verdict": "present",
-      "id": "dominican-republic-codigo-organico-y-reglamentario-de-1914"
+      "id": "dominican-republic-codigo-organico-y-reglamentario-de-1914",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same code (decree of 23 November 1914)."
+    },
+    {
+      "name": "Decree restoring the University of Santo Domingo",
+      "year": 1914,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The national archive identifies the 16 November decree transforming the Instituto Profesional into the university. The 1918 university law provides a candidate successor, but the sources checked did not establish when the 1914 decree ceased to operate.",
+      "sourceUrl": "https://colecciones.agn.gob.do/opac/ficha.php?codopac=OUARC&idpag=0037391390&informatico=00035774FO",
+      "period": "1900-1969"
     },
     {
       "name": "Compulsory Instruction Law",
       "year": 1917,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-de-instruccion-obligatoria-1917"
+      "id": "dominican-republic-ley-de-instruccion-obligatoria-1917",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same law (Executive Order 114 of 1917)."
+    },
+    {
+      "name": "Executive Order 86 on rudimentary rural instruction",
+      "year": 1917,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical account identifies the order as a rural education measure. A source establishing its repeal or replacement was unavailable.",
+      "sourceUrl": "https://hgpdvol4.academiadominicanahistoria.org.do/287/",
+      "period": "1900-1969"
     },
     {
       "name": "Public Education Administration Law (Executive Order 145)",
       "year": 1918,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-para-la-direccion-de-la-ensenanza-1918"
+      "id": "dominican-republic-ley-para-la-direccion-de-la-ensenanza-1918",
+      "period": "1900-1969"
+    },
+    {
+      "name": "General Studies Law (1918)",
+      "year": 1918,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "sourceUrl": "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+      "period": "1900-1969",
+      "reason": "The curriculum law of Order 145: the OECD review says it set the curriculum of each level, while the organic and administration laws of the same order set the structure and governing bodies. Removed in the round 12 second read.",
+      "url": "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf"
+    },
+    {
+      "name": "Organic Law on Public Instruction (1918)",
+      "year": 1918,
+      "kind": "law",
+      "verdict": "added",
+      "id": "dominican-republic-ley-organica-de-ensenanza-publica-1918",
+      "sourceUrl": "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "University Teaching Law (1918)",
+      "year": 1918,
+      "kind": "law",
+      "verdict": "added",
+      "id": "dominican-republic-ley-para-la-ensenanza-universitaria-1918",
+      "sourceUrl": "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: yearEnd 1937 dropped: the source does not say Law 1398 of 1937 replaced the 1918 law."
+    },
+    {
+      "name": "Executive Order 1 on Popular Education Societies",
+      "year": 1919,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical account identifies the order as establishing the societies. It does not establish their legal succession to the parent and school associations organized under the later education law.",
+      "sourceUrl": "https://hgpdvol4.academiadominicanahistoria.org.do/287/",
+      "period": "1900-1969"
     },
     {
       "name": "Transfer of public instruction to the General Superintendency",
       "year": 1931,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-num-89-1931"
+      "id": "dominican-republic-ley-num-89-1931",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same law (Law 89 of 21 February 1931)."
+    },
+    {
+      "name": "General Studies Law amendment (1932)",
+      "year": 1932,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "sourceUrl": "https://bibliotecaunapec.blob.core.windows.net/tesis/TPG_CI_MRH_06_2018_ET180316.pdf",
+      "period": "1900-1969",
+      "reason": "Amended the 1918 General Studies Law (the curriculum law); the sources describe it only as a new general studies law. Removed in the round 12 second read.",
+      "url": "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf"
     },
     {
       "name": "Creation of the Secretariat of State for Education and Fine Arts",
       "year": 1934,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-num-786-1934"
+      "id": "dominican-republic-ley-num-786-1934",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same law (Law 786 of 30 November 1934)."
     },
     {
       "name": "University Organization Law",
       "year": 1937,
       "kind": "law",
-      "verdict": "added",
-      "id": "dominican-republic-ley-num-1398-sobre-organizacion-1937"
+      "verdict": "present",
+      "id": "dominican-republic-ley-num-1398-sobre-organizacion-1937",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Law 543 establishing emergency literacy schools",
+      "year": 1941,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The university historical study dates the law to 3 September 1941 and identifies the schools as an adult literacy measure. A repeal, closure or dated replacement of the schools was unavailable.",
+      "sourceUrl": "https://repositoriovip-api.uasd.edu.do/server/api/core/bitstreams/280461a7-dc77-4b30-aee7-b576905c0d99/content",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Rural normal schools and teacher training centres under Order 942-50",
+      "year": 1950,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical study identifies the order for teacher training centres and rural normal schools. The government body register also cites a 1950 instrument numbered 842. A creating text and evidence of the succession of the original order were unavailable.",
+      "sourceUrl": "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/23700UniversidadRepublicaDominicanaBalanceMedioSiglo1961-2005.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Organic Education Law (1951)",
       "year": 1951,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-organica-de-educacion-1951"
+      "id": "dominican-republic-ley-organica-de-educacion-1951",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Compulsory Primary Education Law No. 2962",
+      "year": 1951,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The gazette identifies the separate law that replaced the 1917 compulsory schooling order. The effective end of Law 2962 needs evidence because the 1997 general law does not identify Law 2962 by number in its repeal clause.",
+      "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llflg/do/27/06/19/51/00/do2706195100/do2706195100.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "University Organization Law No. 5130",
@@ -149,28 +269,79 @@
       "verdict": "held",
       "reason": "The congressional collection dates Law 5130 to 15 May 1959. Fernández Pichardo traces the university’s governance transition to Law 5778 of 1961 but still identifies provisions of Law 5130 on degree revalidation in 1980. UASD’s history records later statutes without identifying when the remaining parts of Law 5130 ceased to apply.",
       "sourceUrl": "https://tile.loc.gov/storage-services/service/ll/llflg/do/23/11/19/61/00/do2311196100/do2311196100.pdf",
-      "url": "https://www.cee.edu.mx/rlee/revista/r1971_1980/r_texto/t_1980_1_07.pdf"
+      "url": "https://www.cee.edu.mx/rlee/revista/r1971_1980/r_texto/t_1980_1_07.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Teacher Training and Improvement Plan under Resolution 1026-59",
+      "year": 1959,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The teacher education study identifies Resolution 1026-59 and cites the 1967 expansion of the plan to the eastern pilot region. It does not establish when the national program ended or was replaced.",
+      "sourceUrl": "https://repositorio.unphu.edu.do/bitstream/handle/123456789/1369/Necesidades%20formativas%20del%20profesorado%20universitario%20de%20la%20UNPHU%2C%20en%20relaci%C3%B3n%20con%20la%20atenci%C3%B3n%20a%20la%20diversidad.pdf?sequence=1",
+      "period": "1900-1969"
     },
     {
       "name": "University Autonomy Law (UASD)",
       "year": 1961,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-5778-1961"
+      "id": "dominican-republic-ley-5778-1961",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same law (UASD autonomy, Law 5778)."
     },
     {
       "name": "Legal recognition of Universidad Católica Madre y Maestra",
       "year": 1962,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-num-6150-1962"
+      "id": "dominican-republic-ley-num-6150-1962",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Founding agreement for the Higher Institute of Agriculture",
+      "year": 1962,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "sourceUrl": "https://www.isa.edu.do/sobre-isa/?section=historia",
+      "period": "1900-1969",
+      "reason": "An agreement (text not found) among the State, a private association and USAID that set up one private school awarding the secondary-level Bachiller Agrícola. A single private school. Removed in the round 12 second read.",
+      "url": "https://www.isa.edu.do/sobre-isa/?section=historia"
+    },
+    {
+      "name": "Law 5893 reorganizing the National Education Council and national education planning",
+      "year": 1962,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The Senate archive identifies the law and its amendments. The Ministry history confirms the creation of the planning commission. The original text and a source establishing when the full instrument was superseded were unavailable.",
+      "sourceUrl": "https://memoriahistorica.senadord.gob.do/items/19ec0030-25f1-4226-afde-b736ca130a0a/full",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Transfer of religious affairs to the education secretariat under Decree 16",
+      "year": 1965,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The official ministry history identifies the decree and transfer on 4 September 1965. It does not date the end of the transferred ministry mandate.",
+      "sourceUrl": "https://www.sismap.gob.do/Central/uploads/evidencias/636719208630777812-MOF-VERSIN-PRELIMINAR-28-8-2018.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Private Higher Education Law",
       "year": 1966,
       "kind": "law",
       "verdict": "present",
-      "id": "dominican-republic-ley-num-273-1966"
+      "id": "dominican-republic-ley-num-273-1966",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decree 1090 recognizing the Pedro Henríquez Ureña National University",
+      "year": 1967,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1980 legal history identifies the recognition decree and its 21 March 1967 date. A current source establishing the continuing legal effect or replacement of that decree was unavailable.",
+      "sourceUrl": "https://www.cee.edu.mx/rlee/revista/r1971_1980/r_texto/t_1980_1_07.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "First Education Project",

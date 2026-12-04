@@ -21,6 +21,21 @@
       "title": "World Bank, Jamaica project portfolio",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&rows=500&countrycode_exact=JM",
       "covers": "1966-2026"
+    },
+    {
+      "title": "Government of Jamaica, Laws of Jamaica passed in 1914",
+      "url": "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+      "covers": "1914"
+    },
+    {
+      "title": "Walbert Dilworth, The history of education in Jamaica, 1838–1958",
+      "url": "https://open.bu.edu/handle/2144/15006",
+      "covers": "1838-1958"
+    },
+    {
+      "title": "Planning Institute of Jamaica, Central Planning Unit historical timeline",
+      "url": "https://www.pioj.gov.jm/?p=361",
+      "covers": "1955-1969"
     }
   ],
   "items": [
@@ -33,12 +48,41 @@
       "id": "jamaica-elementary-education-law-1892-1892"
     },
     {
+      "name": "Government Farm School",
+      "year": 1910,
+      "kind": "institution",
+      "verdict": "added",
+      "id": "jamaica-government-farm-school-1910",
+      "sourceUrl": "https://www.moa.gov.jm/content/minister-shaw-addresses-case-students-109th-anniversary-celebration-founders%E2%80%99-day",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Elementary Education Law (1914)",
+      "year": 1914,
+      "kind": "law",
+      "verdict": "added",
+      "id": "jamaica-elementary-education-law-1914-1914",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Secondary Education Law (1914)",
+      "year": 1914,
+      "kind": "law",
+      "verdict": "added",
+      "id": "jamaica-secondary-education-law-1914-1914",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+      "period": "1900-1969"
+    },
+    {
       "name": "National School Feeding Programme",
       "year": 1939,
       "kind": "program",
-      "verdict": "added",
+      "verdict": "present",
       "sourceUrl": "https://www.mof.gov.jm/wp-content/uploads/Public-Expenditure-Review-of-the-Education-Sector-in-Jamaica-2.pdf",
-      "id": "jamaica-national-school-feeding-programme-1939"
+      "id": "jamaica-national-school-feeding-programme-1939",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same programme."
     },
     {
       "name": "Kandel Report on Secondary Education",
@@ -46,7 +90,17 @@
       "kind": "other",
       "verdict": "out-of-scope",
       "reason": "A commissioned review with recommendations. The subsequent adopted plan is audited separately.",
-      "sourceUrl": "https://moey.gov.jm/about/"
+      "sourceUrl": "https://moey.gov.jm/about/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan for Post-Primary Education in Jamaica",
+      "year": 1946,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "The archive identifies the 1946 instrument and contemporary research cites it separately from the 1957–1967 plan. The material checked does not establish formal adoption of the 1946 proposal.",
+      "sourceUrl": "https://findingaids.library.nyu.edu/archives/rism_vf_001/contents/aspace_ref11035/",
+      "period": "1900-1969"
     },
     {
       "name": "National Plan for Jamaica (education provisions)",
@@ -55,21 +109,33 @@
       "verdict": "held",
       "reason": "The Ministry timeline calls the policy a 1947 national plan. NYU holds the 1946 Plan for Post-Primary Education, and Lindsay describes a distinct National Plan for Jamaica 1957-1967. The records do not establish the full instrument adopted in 1947 or the transition out of it.",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "url": "https://findingaids.library.nyu.edu/archives/rism_vf_001/contents/aspace_ref11035/"
+      "url": "https://findingaids.library.nyu.edu/archives/rism_vf_001/contents/aspace_ref11035/",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Teachers’ Pensions Act",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "added",
+      "id": "jamaica-pensions-teachers-act-1947",
+      "sourceUrl": "https://laws.moj.gov.jm/library/statute/the-pensions-teachers-act",
+      "period": "1900-1969"
     },
     {
       "name": "Jamaica Library Service Act",
       "year": 1949,
       "kind": "law",
       "verdict": "present",
-      "id": "jamaica-jamaica-library-service-act-1949"
+      "id": "jamaica-jamaica-library-service-act-1949",
+      "period": "1900-1969"
     },
     {
       "name": "Royal Charter of the University College of the West Indies",
       "year": 1949,
       "kind": "decree",
       "verdict": "present",
-      "id": "jamaica-royal-charter-of-the-university-college-of-the-1949"
+      "id": "jamaica-royal-charter-of-the-university-college-of-the-1949",
+      "period": "1900-1969"
     },
     {
       "name": "Colonial Education Law",
@@ -78,7 +144,8 @@
       "verdict": "held",
       "reason": "Dilworth identifies Education Law, Chapter 106, in a 1950 Government Printer edition, but also cites a teachers’ journal discussion of the Education Law 1949. The 1965 Act clearly repeals Chapter 106. FIU’s 1949 legislative volume did not yield a retrievable assent clause establishing whether promulgation was in 1949 or 1950.",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "url": "https://open.bu.edu/handle/2144/15006"
+      "url": "https://open.bu.edu/handle/2144/15006",
+      "period": "1900-1969"
     },
     {
       "name": "Ministry of Education and Social Welfare",
@@ -87,29 +154,70 @@
       "verdict": "held",
       "reason": "The Ministry’s timeline identifies the combined ministry’s creation in June 1953. Dilworth cites Law 18 of 1958 for merging the Ministry of Education and the Education Department but does not identify the combined portfolio’s creating instrument or when social welfare was transferred out.",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "url": "https://open.bu.edu/handle/2144/15006"
+      "url": "https://open.bu.edu/handle/2144/15006",
+      "period": "1900-1969"
     },
     {
       "name": "Education Advisory Council",
       "year": 1956,
       "kind": "institution",
-      "verdict": "added",
+      "verdict": "present",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "id": "jamaica-education-amendment-law-1956-1956"
+      "id": "jamaica-education-amendment-law-1956-1956",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Moneague teacher training college",
+      "year": 1956,
+      "kind": "institution",
+      "verdict": "added",
+      "id": "jamaica-moneague-emergency-training-college-1956",
+      "sourceUrl": "https://www.ucj.org.jm/wp-content/uploads/2017/07/IIEP-UNESCO-UCJ-Jamaica-Integrated-HE-FLP-FINAL-October-20-2021.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Common Entrance Examination",
       "year": 1957,
       "kind": "exam",
       "verdict": "present",
-      "id": "jamaica-common-entrance-examination-1957"
+      "id": "jamaica-common-entrance-examination-1957",
+      "period": "1900-1969",
+      "secondRead": "Round 12 second read: spot-checked. Same examination."
+    },
+    {
+      "name": "National Plan for Jamaica 1957-1967 (education provisions)",
+      "year": 1957,
+      "kind": "plan",
+      "verdict": "added",
+      "id": "jamaica-a-national-plan-for-jamaica-1957-1967-1957",
+      "sourceUrl": "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Merger of Jamaica’s Ministry and Department of Education",
+      "year": 1958,
+      "kind": "law",
+      "verdict": "added",
+      "id": "jamaica-education-amendment-law-1958-1958",
+      "sourceUrl": "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+      "period": "1900-1969"
     },
     {
       "name": "College of Arts, Science and Technology Scheme",
       "year": 1959,
       "kind": "program",
       "verdict": "present",
-      "id": "jamaica-college-of-arts-science-and-technology-scheme-1959"
+      "id": "jamaica-college-of-arts-science-and-technology-scheme-1959",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Residential Youth Camps Project",
+      "year": 1959,
+      "kind": "program",
+      "verdict": "held",
+      "reason": "The Planning Institute timeline identifies the early residential camps. The 1968 ministry paper distinguishes these from the short island-wide camps that operated from 1956. A dated creating decision and a source identifying the end or replacement of the residential program were unavailable.",
+      "sourceUrl": "https://nlj.gov.jm/MinistryPapers/1968/19.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Common Entrance 70:30 allocation rule",
@@ -118,36 +226,41 @@
       "verdict": "held",
       "reason": "The Ministry dates introduction to 1962. World Bank education reports date abolition to 1972 and 1973 respectively, and the World Education Encyclopedia gives 1974. A dated ministry decision or implementation circular is needed to reconcile the end year.",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "url": "https://documents.worldbank.org/curated/en/825961468771888238/pdf/multi-page.pdf"
+      "url": "https://documents.worldbank.org/curated/en/825961468771888238/pdf/multi-page.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Royal Charter of the University of the West Indies",
       "year": 1962,
       "kind": "decree",
       "verdict": "present",
-      "id": "jamaica-royal-charter-of-the-university-of-the-west-1962"
+      "id": "jamaica-royal-charter-of-the-university-of-the-west-1962",
+      "period": "1900-1969"
     },
     {
       "name": "Education Act",
       "year": 1965,
       "kind": "law",
       "verdict": "present",
-      "id": "jamaica-education-act-1965"
+      "id": "jamaica-education-act-1965",
+      "period": "1900-1969"
     },
     {
       "name": "First Education Project",
       "year": 1966,
       "kind": "loan",
       "verdict": "present",
-      "id": "jamaica-first-education-project-1966"
+      "id": "jamaica-first-education-project-1966",
+      "period": "1900-1969"
     },
     {
       "name": "New Deal for Education",
       "year": 1966,
       "kind": "plan",
-      "verdict": "added",
+      "verdict": "present",
       "sourceUrl": "https://moey.gov.jm/about/",
-      "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966"
+      "id": "jamaica-new-deal-for-education-in-independent-jamaica-1966",
+      "period": "1900-1969"
     },
     {
       "name": "Second Education Project",

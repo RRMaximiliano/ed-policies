@@ -1,0 +1,145 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "argentina-ley-4-699-1905",
+      "verdict": "OK",
+      "current": "Approves the national and provincial agreement to establish a national university in La Plata and authorizes federal funding for its installation.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-4699-232937/texto",
+      "evidenceQuote": "Apruébase el convenio celebrado entre el Poder Ejecutivo de la Nación y el de la Provincia de Buenos Aires... sobre establecimiento de una Universidad Nacional en la Ciudad de La Plata",
+      "note": "Sanctioned 19 September 1905 (InfoLEG). Arts. 1 and 2 approve the agreement and authorize federal spending for the university. Active: the December 2024 official register of national universities cites the law as the founding instrument, as for the existing UTN row."
+    },
+    {
+      "id": "argentina-decreto-de-reforma-de-los-estatutos-de-la-1918",
+      "verdict": "OVERSTATES",
+      "current": "Reorganized Córdoba’s national university, including faculty governing councils and a role for students in choosing their members.",
+      "proposedSummary": "Reformed the statutes of the National University of Córdoba during the 1918 federal intervention, granting many of the student reform movement's demands.",
+      "evidenceUrl": "https://difusion.pci.unc.edu.ar/unciencia/2018/hora-americana/uha.html",
+      "evidenceQuote": "El 12 de octubre de 1918 se suscribió un decreto de reformas, que contempló ampliamente los reclamos estudiantiles",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1923,
+          "correct": null,
+          "evidenceUrl": "https://www.unc.edu.ar/node/279",
+          "note": "The source says only that in May 1923 the university was intervened and its statutes \"modificados\"; it names no instrument that replaced the 1918 statutes, and a search found none. yearEnd dropped; the row stays ended."
+        }
+      ],
+      "note": "Neither source shows the faculty councils or student votes the summary named; the decree text was not located. Year 1918 is right (decree of 12 October 1918)."
+    },
+    {
+      "id": "argentina-ley-10-861-1919",
+      "verdict": "OK",
+      "current": "Creates a national university headquartered in Santa Fe with faculties in Santa Fe, Rosario, Paraná and Corrientes.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-10861-194742/texto",
+      "evidenceQuote": "Créase un instituto universitario dotado de personería jurídica... y se denominará 'Universidad Nacional del Litoral'",
+      "note": "InfoLEG gives the sanction (27 September 1919) and a 1920 republication \"por haber aparecido con error\", not the promulgation; the author note claimed the page records the promulgation and was corrected. UNL dates the law to 17 October 1919 (https://www.unl.edu.ar/institucional/historia-de-la-universidad-nacional-del-litoral/), so 1919 stands."
+    },
+    {
+      "id": "argentina-convenio-decreto-de-nacionalizacion-de-la-1921",
+      "verdict": "OK",
+      "current": "Transfers the provincial university to the national government and provides the basis for its operation as a national institution.",
+      "evidenceUrl": "https://medios.unt.edu.ar/2021/04/02/unt-cumple-100-anos-nacionalizacion/",
+      "evidenceQuote": "concretado en 1921, el 3 de Abril de ese año, con el convenio-decreto suscripto entre la provincia y el Estado Nacional",
+      "note": "The 2024 official register dates UNT to \"1912 / 1920 LEY 11027\" (the provincial founding law and the budget law that authorized nationalization); the row correctly takes the 1921 convenio-decreto that carried it out, as the Cuyo row takes the 1939 decree under budget Ley 12.578."
+    },
+    {
+      "id": "argentina-decreto-26-971-1939",
+      "verdict": "OK",
+      "current": "Creates a national university for Mendoza, San Juan and San Luis and assigns it existing educational institutions.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto-26971-1939-194864/texto",
+      "evidenceQuote": "En cumplimiento a lo dispuesto en la Ley N° 12.578, fúndase la Universidad Nacional de Cuyo... perteneciente a las Provincias de Mendoza, San Juan y San Luis",
+      "note": "Decree of 21 March 1939. The 2024 register calls it \"LEY 26971\"; it is a decree."
+    },
+    {
+      "id": "argentina-decreto-18-411-1943",
+      "verdict": "OK",
+      "current": "Made Catholic religious instruction an ordinary subject in public primary, secondary and special schools, with an exemption for pupils whose parents objected.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-12978-45200/normas-modifican",
+      "evidenceQuote": "DECRETO 18411 DEL 31/12/1943 ... DEROGASE LA LEY N° 12.978 POR LA QUE SE RATIFICA EL DECRETO N° 18.411/43",
+      "recordProblems": [
+        {
+          "field": "yearUrl",
+          "current": "https://www.mundoagrario.unlp.edu.ar/article/download/MAe143/12672?inline=1",
+          "correct": "https://www.argentina.gob.ar/normativa/nacional/ley-12978-45200/normas-modifican",
+          "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-12978-45200/normas-modifican",
+          "note": "The year source was a passing mention in an article about rural normal schools. The InfoLEG record of the ratifying Ley 12.978 dates the decree to 31/12/1943 and also carries the 1955 repeal."
+        }
+      ],
+      "note": "The InfoLEG text of Ley 12.978 is a 404; histories of the decree (Catholic instruction as an ordinary subject in public primary, secondary and special schools, exemption at the parents’ request) agree with the summary."
+    },
+    {
+      "id": "argentina-ley-13-529-1949",
+      "verdict": "OK",
+      "current": "Established a separate Ministry of Education and assigned it responsibility for national education, science and culture.",
+      "evidenceUrl": "https://www.boletinoficial.gob.ar/seccion/primera/19490715",
+      "evidenceQuote": "COMPETENCIA DE LOS MINISTERIOS. Tengase por ley de la Nación 13.529.",
+      "note": "Boletín Oficial of 15 July 1949. Ley 14.303 (1954), art. 8: \"Se derogan las Leyes 13.529, 14.121 y disposiciones complementarias\". The article numbers in instrument.reference could not be read online (no InfoLEG text)."
+    },
+    {
+      "id": "argentina-decreto-ley-154-1956",
+      "verdict": "OK",
+      "current": "Creates a national university in Bahía Blanca on the basis of the Instituto Tecnológico del Sur.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/decreto_ley-154-1956-194850/texto",
+      "evidenceQuote": "DECRETO-LEY N° 154 Créase en Bahía Blanca la Universidad Nacional del Sur."
+    },
+    {
+      "id": "argentina-decreto-ley-22-299-1956",
+      "verdict": "OK",
+      "current": "Creates a national university for the northeast by bringing together preexisting higher education institutions in the region.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-233314",
+      "evidenceQuote": "CREASE LA UNIVERSIDAD NACIONAL DEL NORDESTE, DESTINADA A SATISFACER LAS EXIGENCIAS DE CULTURA SUPERIOR DE LAS PROVINCIAS DE CORRIENTES, CHACHO, FORMOSA Y MISIONES",
+      "note": "Decree-law of 14 December 1956, never published in the Boletín Oficial (InfoLEG)."
+    },
+    {
+      "id": "argentina-programa-nacional-intensivo-de-alfabetizacion-y-1965",
+      "verdict": "OK",
+      "current": "Organized a national campaign to teach literacy and provide elementary education to adults.",
+      "evidenceUrl": "https://www.saiehe.org.ar/anuario/revista/article/download/444/437/919",
+      "evidenceQuote": "por el Decreto n° 2754/65 se creó el Programa Nacional Intensivo de Alfabetización y Educación de Adultos (PNIAEA), que dependía de la CNAEE",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1968,
+          "evidenceUrl": "https://argentinahistorica.com.ar/intro_libros?cap=457&doc=87&tema=26",
+          "note": "The status source names the successor and its year: the 1968 ministerial restructuring created DINEA, \"nuevo organismo que asumió la actividad\" of the literacy campaign directorate (the existing DINEA row starts in 1968). The CNE program document is titled \"1964-1968\"."
+        }
+      ]
+    },
+    {
+      "id": "argentina-ley-16-912-1966",
+      "verdict": "WRONG",
+      "current": "Put the national universities under interim administration and transferred university council powers to rectors and deans.",
+      "proposedSummary": "Left sitting rectors and deans in provisional charge of national universities, gave the education ministry the powers of university councils and barred student groups from political activity.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-46586/texto",
+      "evidenceQuote": "correspondiendo al Ministerio de Educación el ejercicio de las atribuciones reservadas por sus estatutos a los Consejos Superiores o Directivos",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://www.psi.uba.ar/academica/carrerasdegrado/profesorado/sitios_catedras/901_teoria_y_sistema/material/descargas/doc3.pdf",
+          "correct": "https://bnm.educacion.gob.ar/digital/documentos/EL000362.pdf",
+          "evidenceUrl": "https://bnm.educacion.gob.ar/digital/documentos/EL000362.pdf",
+          "note": "The UBA handout only lists the two laws. The BNM legal digest names the succession: the 1966 transitional regime (leyes 16.912 y 17.148), then \"Diez meses más tarde, la ley 17.245 ... estableció un régimen orgánico común\"."
+        }
+      ],
+      "note": "The summary said council powers went to rectors and deans; art. 3 gives them to the Ministry of Education and leaves rectors and deans with provisional administrative functions. Art. 8 bars political activity by student centers."
+    },
+    {
+      "id": "argentina-ley-17-878-1968",
+      "verdict": "OK",
+      "current": "Authorized the national executive to transfer federal primary schools to provincial governments by agreement.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/ley-17878-300924",
+      "evidenceQuote": "DEROGADA POR LEY 18586 (B.O. 26-02-1970)-TRANSFIERE ESCUELAS A LAS PROVINCIAS-"
+    },
+    {
+      "id": "argentina-ley-17-987-1968",
+      "verdict": "OK",
+      "current": "Creates the National University of Rosario and transfers Rosario-based faculties and institutions from the National University of the Littoral.",
+      "evidenceUrl": "https://www.argentina.gob.ar/normativa/nacional/norma-231594/texto",
+      "evidenceQuote": "Créase la Universidad Nacional de Rosario, que se regirá por las disposiciones de la ley orgánica de las Universidades Nacionales Nº 17.245"
+    }
+  ]
+}

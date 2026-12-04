@@ -1,0 +1,105 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "costa-rica-reglamento-organico-del-personal-docente-de-las-1906",
+      "verdict": "OK",
+      "current": "Set qualifications for public primary teachers and recognized normal-school diplomas as proof of eligibility.",
+      "note": "MEP report: decree of 24 December 1906, raised to statute in 1920; the Archivo Nacional study confirms the normal-school diploma requirement. Layer framework kept."
+    },
+    {
+      "id": "costa-rica-ley-organica-del-personal-docente-1920",
+      "verdict": "UNDERSTATES",
+      "current": "Put the rules governing public primary school teachers into statute, replacing the 1906 organic regulations.",
+      "proposedSummary": "Gave statutory rank to the 1906 teacher regulations, setting the requirements to teach in public primary schools, rules for appointment and tenure, and teacher categories.",
+      "evidenceUrl": "https://www.dgan.go.cr/ran/index.php/RAN/article/download/487/401?inline=1",
+      "evidenceQuote": "El 15 de agosto de 1920 se le dio rango de ley al Reglamento del Personal Docente (formulado en 1906) a través de la Ley N°48",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ley Orgánica del Personal Docente de 1920",
+          "correct": "Ley 48 de 1920 (Ley Orgánica del Personal Docente)",
+          "evidenceUrl": "https://www.dgan.go.cr/ran/index.php/RAN/article/download/487/401?inline=1",
+          "note": "The archival study names the law number."
+        }
+      ],
+      "note": "No yearEnd: the MEP report names the successors (Civil Service Statute, Teaching Career Law) without dating the end of this law."
+    },
+    {
+      "id": "costa-rica-decreto-533-de-1924-1924",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Creates a public Montessori preschool in San José and appoints its first director and teachers.",
+      "evidenceUrl": "https://www.mep.go.cr/sites/default/files/2024-06/Preescolar.pdf",
+      "evidenceQuote": "Habiendo local y útiles preparados para el establecimiento de una escuelita infantil en esta capital",
+      "note": "Removed from the authoring table. The decree opens one kindergarten in San José under the existing General Education Law and names its staff: a single school. Its active status also rested on a 2025 news item about the school, which shows the school exists, not that the 1924 decree is in force. Audit item set to out-of-scope."
+    },
+    {
+      "id": "costa-rica-decreto-16-de-1936-1936",
+      "verdict": "OK",
+      "current": "Reorganized the Normal School into humanities and education sections, with a higher-level track for training teachers.",
+      "note": "Kept as the reorganization that the UCR history says gave the Normal School its tertiary character from 1937 (a refounding with a different mandate), ended by Law 362 of 1940. Borderline: it is mainly a study-plan reform of one national school."
+    },
+    {
+      "id": "costa-rica-decreto-ejecutivo-10-de-1940-1940",
+      "verdict": "OVERSTATES",
+      "current": "Founded a public school that provided free special education for children with intellectual, hearing or speech disabilities.",
+      "proposedSummary": "Founded a public special education school for children with intellectual, hearing or speech disabilities, who were admitted on the opinion of the school health service physician.",
+      "evidenceUrl": "https://www.scielo.sa.cr/scielo.php?pid=S1409-47032015000100005&script=sci_arttext",
+      "evidenceQuote": "Su ingreso a la institución, estaría sujeto al dictamen del médico jefe del Departamento Sanitario preescolar y escolar",
+      "note": "No source says the school was free. yearEnd 1944 kept: the study names Law 61 of 1944 as the school's constituent law."
+    },
+    {
+      "id": "costa-rica-ley-3-de-1940-1940",
+      "verdict": "UNDERSTATES",
+      "current": "Created a Physical Education Directorate and an advisory council under the education secretariat and placed youth physical education under state supervision.",
+      "proposedSummary": "Created a Physical Education Directorate with an advisory council in the education secretariat to oversee school and amateur sport, public sports facilities and sports associations.",
+      "evidenceUrl": "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=16715&param2=",
+      "evidenceQuote": "el ámbito de actuación de la Dirección General comprendía tanto la práctica deportiva escolar como la realizada por las asociaciones de aficionados",
+      "note": "The law covered sport generally, not only youth physical education. yearEnd 1966 kept: ICODER says Law 3656 of 1966 repealed it in full."
+    },
+    {
+      "id": "costa-rica-ley-12-de-1944-1944",
+      "verdict": "OK",
+      "current": "Creates a savings and loan fund for serving and retired education personnel.",
+      "note": "Law 12 of 13 October 1944 created the ANDE loans fund (today Caja de Ahorro y Préstamos de la ANDE); PGR opinion OJ-017-2026 applies its article 2."
+    },
+    {
+      "id": "costa-rica-ley-constitutiva-de-la-escuela-de-ensenanza-1944",
+      "verdict": "OK",
+      "current": "Establishes the public Special Education School’s governance and declares the education of children with disabilities a matter of public interest.",
+      "note": "SCIJ current text: article 1 declares the education of these children of public interest, article 2 creates the school with four sections. Kept as a refounding with a wider mandate than the 1940 decree."
+    },
+    {
+      "id": "costa-rica-decreto-26-de-1950-1950",
+      "verdict": "OK",
+      "current": "Reestablished the Normal School as a specialized institution for preparing teachers for public primary schools.",
+      "note": "Archivo Nacional study: Decree 26 of 14 February 1950 set the school's exclusive purpose; second period 1950 to 1973, absorbed by the UNA under Law 5182."
+    },
+    {
+      "id": "costa-rica-ley-del-patronato-nacional-de-ciegos-1957",
+      "verdict": "OVERSTATES",
+      "current": "Creates a public board that coordinates services for blind people and supports rehabilitation, education and vocational training.",
+      "proposedSummary": "Creates the National Board for the Blind, an autonomous body that leads policy for people with visual disabilities through advice, training and coordination with other public and private bodies.",
+      "evidenceUrl": "https://sites.google.com/expedientesmideplan.go.cr/organizacion-sector-publico/patronato-nacional-de-ciegos-panaci",
+      "evidenceQuote": "mediante la realización de acciones de asesoría y capacitación, coordinación con otras instituciones públicas y privadas",
+      "note": "The sources describe advice, training and coordination; neither shows the board providing education or rehabilitation services under Law 2171. Borderline scope: a disability services body; kept for its training role."
+    },
+    {
+      "id": "costa-rica-decreto-numero-10-de-1914-1914",
+      "verdict": "FIXED",
+      "current": "Established a national normal school in Heredia to train primary school teachers.",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1973,
+          "correct": 1940,
+          "evidenceUrl": "https://www.dgan.go.cr/ran/index.php/RAN/article/download/487/401?inline=1",
+          "note": "Law 362 of 26 August 1940 incorporated the school into the University of Costa Rica as its School of Pedagogy. The 1950 to 1973 school rests on Decree 26 of 1950, its own entry; Law 5182 of 1973 ended that later school."
+        }
+      ],
+      "note": "Flagged present-wrong item. statusUrl changed to the Archivo Nacional study; the UNA page stays as a source."
+    }
+  ]
+}

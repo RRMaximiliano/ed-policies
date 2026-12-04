@@ -45,6 +45,23 @@ function label(url) {
 }
 
 const G = [
+  // Round 12 historical instruments.
+  {
+    name: "Teachers College",
+    nameLocal: "Teachers College",
+    instrument: {"type":"program","reference":"Government establishment of the Teachers College"},
+    yearStart: 1967,
+    yearEnd: 1988,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers","tertiary"],
+    summary: "Opened a college to train teachers who were already working in schools.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/499fff18-fbb9-401c-9eae-21491430805a/content",
+    yearExpect: ["The Teachers college was established in 1967","teachers who were already teaching in the system"],
+    statusUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/499fff18-fbb9-401c-9eae-21491430805a/content",
+    statusExpect: ["started in 1988 with the amalgamation","The Teachers College formed the Division of Teacher Education"],
+    note: "The national higher education report identifies the founding and the merger into the College of Further Education. No founding instrument surfaced.",
+  },
   {
     name: "Education Ordinance (1964)",
     nameLocal: "Education Ordinance",

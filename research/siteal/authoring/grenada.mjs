@@ -4,6 +4,8 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === "uwispace.sta.uwi.edu") return "University of the West Indies, Edward L. Cox’s historical study";
+  if (host === "climateresilience.gov.gd") return "Grenada Ministry of Climate Resilience";
   if (host === "archive.org") return "British Board of Education, 1905 colonial education survey";
   if (host === "conven.org") return "Grenada Ministry of Education, official CPEA results (reproduced by Conven)";
   if (host === "api.parliament.uk") return "UK Parliament, Historic Hansard";
@@ -27,6 +29,7 @@ function label(url) {
 }
 
 const gaps = [
+  // Round 12 historical instruments.
   {
     name: "Elementary Education Ordinance (1888)",
     nameLocal: "Elementary Instruction Ordinance",

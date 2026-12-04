@@ -26,6 +26,26 @@
       "title": "World Bank, Brazil project portfolio and completion reports",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=BR&rows=650&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay,majorsector_percent,sector",
       "covers": "1949-2025"
+    },
+    {
+      "title": "Câmara dos Deputados: federal legislative database (from Decreto 3.890/1901)",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-3890-1-janeiro-1901-521287-norma-pe.html",
+      "covers": "1901-1969 (federal laws and decrees)"
+    },
+    {
+      "title": "Pessanha and Silva: historical and legal comparison of Brazilian secondary schooling",
+      "url": "https://www.scielo.br/j/er/a/mz9gFhhfVSGx5Zv6qGWHVLq/?lang=pt",
+      "covers": "1890-1971 (federal reforms; detailed comparison from 1931)"
+    },
+    {
+      "title": "Arquivo Nacional: the João Luís Alves–Rocha Vaz education reform",
+      "url": "https://mapa.an.gov.br/index.php/ultimas-noticias/1654-legislacao-educacional-cem-anos-da-reforma-joao-luis-alves-rocha-vaz",
+      "covers": "1911-1925 (early republican federal reorganization)"
+    },
+    {
+      "title": "Universidade Federal do Rio de Janeiro: legislation and statutes",
+      "url": "https://consuni.ufrj.br/2012/02/07/legislacao/",
+      "covers": "1920-1967 (founding and successive organization of the federal university in Rio)"
     }
   ],
   "items": [
@@ -38,53 +58,167 @@
       "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/documentos/lei-de-criacao-das-escolas-de-primeiras-letras/"
     },
     {
+      "name": "Decreto nº 3.890 (Epitácio Pessoa Code for Federal Secondary and Higher Education)",
+      "year": 1901,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-3-890-1901"
+    },
+    {
       "name": "Decreto nº 7.566 (Escolas de Aprendizes Artífices)",
       "year": 1909,
       "kind": "decree",
       "verdict": "present",
-      "id": "brazil-decreto-n-7-566-1909"
+      "id": "brazil-decreto-n-7-566-1909",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto nº 8.659 (Rivadávia Corrêa Organic Law for Federal Education)",
+      "year": 1911,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-8-659-1911"
+    },
+    {
+      "name": "Decreto nº 11.530 (Carlos Maximiliano Reform of Secondary and Higher Education)",
+      "year": 1915,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-11-530-1915"
+    },
+    {
+      "name": "Decreto nº 14.343 (Founding Decree of the University of Rio de Janeiro)",
+      "year": 1920,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-14-343-1920"
+    },
+    {
+      "name": "Decreto nº 16.782-A (Rocha Vaz Reform of Federal Education)",
+      "year": 1925,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-16-782-a-1925"
     },
     {
       "name": "Ministério dos Negócios da Educação e Saúde Pública",
       "year": 1930,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-ministerio-dos-negocios-da-educacao-e-saude-1930"
+      "id": "brazil-ministerio-dos-negocios-da-educacao-e-saude-1930",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto nº 19.850 (Creation of the National Council of Education)",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-19-850-1931"
     },
     {
       "name": "Decreto nº 19.851 (Estatuto das Universidades Brasileiras)",
       "year": 1931,
       "kind": "decree",
       "verdict": "present",
-      "id": "brazil-estatuto-das-universidades-brasileiras-1931"
+      "id": "brazil-estatuto-das-universidades-brasileiras-1931",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto nº 19.852 (Reorganization of the University of Rio de Janeiro)",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "Round 12 second read: removed. The decree set the internal organization of the existing University of Rio de Janeiro under the 1931 university statute without refounding it; the university is covered by its 1920 founding decree (brazil-decreto-n-14-343-1920), which ends at this decree."
+    },
+    {
+      "name": "Decreto nº 19.890 (Francisco Campos Secondary Education Reform)",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-19-890-1931"
+    },
+    {
+      "name": "Decreto nº 20.158 (Francisco Campos Commercial Education Reform)",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-n-20-158-1931"
+    },
+    {
+      "name": "Lei nº 174 (Organização do Conselho Nacional de Educação)",
+      "year": 1936,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The law reconstituted the council upon its installation in 1937 and assigned it work on a national education plan. The first LDB created the Federal Council, but the effective end of the 1936 law’s specific mandate still requires verification.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-174-6-janeiro-1936-556088-publicacaooriginal-75752-pl.html"
     },
     {
       "name": "Instituto Nacional de Pedagogia",
       "year": 1937,
       "kind": "institution",
-      "verdict": "added",
-      "id": "brazil-instituto-nacional-de-pedagogia-1937"
+      "verdict": "present",
+      "id": "brazil-instituto-nacional-de-pedagogia-1937",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Lei nº 452 (Universidade do Brasil)",
+      "year": 1937,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The 1945 autonomy decree expressly retained the purposes set in the 1937 law. The Chamber records partial repeal and no express repeal of the whole law. The university’s later statutes and renaming do not establish when this instrument as a whole ended.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-452-5-julho-1937-398060-publicacaooriginal-1-pl.html"
     },
     {
       "name": "Decreto-Lei nº 4.048 (SENAI)",
       "year": 1942,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-servico-nacional-de-aprendizagem-industrial-1942"
+      "id": "brazil-servico-nacional-de-aprendizagem-industrial-1942",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto-Lei nº 4.073 (Lei Orgânica do Ensino Industrial)",
       "year": 1942,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-organica-do-ensino-industrial-1942"
+      "id": "brazil-lei-organica-do-ensino-industrial-1942",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto-Lei nº 4.105 (National Union of Students Recognition Decree)",
+      "year": 1942,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-lei-n-4-105-1942"
     },
     {
       "name": "Decreto-Lei nº 4.244 (Lei Orgânica do Ensino Secundário)",
       "year": 1942,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-organica-do-ensino-secundario-1942"
+      "id": "brazil-lei-organica-do-ensino-secundario-1942",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto-Lei nº 4.958 (Fundo Nacional de Ensino Primário)",
+      "year": 1942,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The Chamber reproduces the founding instrument and the 1961 bill to reform the fund. The bill does not establish enactment or the closure or replacement of the original fund.",
+      "url": "https://imagem.camara.leg.br/Imagem/d/pdf/DCD25JUL1961.pdf"
     },
     {
       "name": "Sistema S (conjunto de serviços autônomos)",
@@ -92,63 +226,117 @@
       "kind": "other",
       "verdict": "out-of-scope",
       "reason": "An umbrella for legally distinct founding instruments. SENAI dates to 1942 and is the institution examined by Villalobos Barría and Klasen (2016). SENAC, SENAR, SENAT and SESCOOP have separate education mandates.",
-      "url": "https://portal.mec.gov.br/cne/arquivos/pdf/pceb029_05.pdf"
+      "url": "https://portal.mec.gov.br/cne/arquivos/pdf/pceb029_05.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto-Lei nº 6.141 (Lei Orgânica do Ensino Comercial)",
       "year": 1943,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-organica-do-ensino-comercial-1943"
+      "id": "brazil-lei-organica-do-ensino-comercial-1943",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto-Lei nº 8.393 (Autonomia da Universidade do Brasil)",
+      "year": 1945,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The decree granted legal personality and administrative, financial, academic and disciplinary autonomy. The Chamber records no express repeal, and a dated replacement or recent application of this decree remains unverified.",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8393-17-dezembro-1945-458284-publicacaooriginal-1-pe.html"
     },
     {
       "name": "Decreto-Lei nº 8.529 (Lei Orgânica do Ensino Primário)",
       "year": 1946,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-organica-do-ensino-primario-1946"
+      "id": "brazil-lei-organica-do-ensino-primario-1946",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto-Lei nº 8.621 (SENAC)",
       "year": 1946,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-servico-nacional-de-aprendizagem-comercial-1946"
+      "id": "brazil-servico-nacional-de-aprendizagem-comercial-1946",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto-Lei nº 9.613 (Lei Orgânica do Ensino Agrícola)",
       "year": 1946,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-organica-do-ensino-agricola-1946"
+      "id": "brazil-lei-organica-do-ensino-agricola-1946",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Lei Orgânica do Ensino Normal",
+      "year": 1946,
+      "kind": "decree",
+      "verdict": "present",
+      "period": "1900-1969",
+      "id": "brazil-lei-organica-do-ensino-normal-1946"
     },
     {
       "name": "Decreto nº 29.741 (CAPES)",
       "year": 1951,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-campanha-nacional-de-aperfeicoamento-de-pessoal-1951"
+      "id": "brazil-campanha-nacional-de-aperfeicoamento-de-pessoal-1951",
+      "url": "https://www.gov.br/capes/pt-br/assuntos/noticias/manuscritos-e-textos-datilografados-testemunham-surgimento-da-capes",
+      "period": "1900-1969",
+      "note": "Round 12 second read: flag confirmed and fixed. The row now ends in 1964, when Decreto 53.932 merged the campaign into the Coordenação (CAPES history), instead of at the 1990 formal revocation. Original flag: The catalog uses the 1990 formal repeal as the campaign’s end. CAPES dates the original campaign’s institutional replacement to 1964, when Decreto 53.932 combined it with two other bodies to form the Coordenação."
+    },
+    {
+      "name": "Lei nº 1.920 (Criação do Ministério da Saúde)",
+      "year": 1953,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "Creates and organizes a separate health ministry. The remaining education ministry changes name under one clause.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-1920-25-julho-1953-367058-publicacaooriginal-1-pl.html"
     },
     {
       "name": "Programa Nacional de Alimentação Escolar",
       "year": 1955,
       "kind": "program",
       "verdict": "present",
-      "id": "brazil-pnae"
+      "id": "brazil-pnae",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Lei nº 3.552 (Reorganização do ensino industrial federal)",
+      "year": 1959,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The Chamber records partial repeal and individual federal schools were reorganized in stages. A whole-instrument successor or recent application of the remaining provisions needs verification.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1950-1959/lei-3552-16-fevereiro-1959-354292-norma-pl.html"
+    },
+    {
+      "name": "Lei nº 3.998 (Authorization of the University of Brasília Foundation)",
+      "year": 1961,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-lei-n-3-998-1961"
     },
     {
       "name": "Lei nº 4.024 (Primeira LDB)",
       "year": 1961,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-de-diretrizes-e-bases-da-educacao-nacional-1961"
+      "id": "brazil-lei-de-diretrizes-e-bases-da-educacao-nacional-1961",
+      "period": "1900-1969"
     },
     {
       "name": "Movimento de Educação de Base",
       "year": 1961,
       "kind": "program",
       "verdict": "present",
-      "id": "brazil-movimento-de-educacao-de-base-1961"
+      "id": "brazil-movimento-de-educacao-de-base-1961",
+      "period": "1900-1969"
     },
     {
       "name": "Plano Nacional de Educação de 1962",
@@ -156,42 +344,120 @@
       "kind": "plan",
       "verdict": "held",
       "reason": "A chapter in Educação em Movimento dates abandonment to the 1964 military coup and identifies later sector plans. The legislative history of the 2001 PNE documents revisions to the 1962 plan in both 1965 and 1966. The effective end year remains unresolved.",
-      "url": "https://legis.senado.gov.br/norma/552048/publicacao/15716520"
+      "url": "https://legis.senado.gov.br/norma/552048/publicacao/15716520",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Programa Intensivo de Preparação da Mão-de-Obra Industrial (Intensive Workforce Training Program)",
+      "year": 1963,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-programa-intensivo-de-preparacao-da-mao-de-obra-1963"
+    },
+    {
+      "name": "Decreto nº 53.932 (Coordenação do Aperfeiçoamento de Pessoal de Nível Superior)",
+      "year": 1964,
+      "kind": "decree",
+      "verdict": "deferred",
+      "period": "1900-1969",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-53932-26-maio-1964-393973-publicacaooriginal-1-pe.html"
+    },
+    {
+      "name": "Lei nº 4.464 (Student Representation Law)",
+      "year": 1964,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-lei-n-4-464-1964"
     },
     {
       "name": "Programa Nacional de Alfabetização",
       "year": 1964,
       "kind": "program",
       "verdict": "present",
-      "id": "brazil-programa-nacional-de-alfabetizacao-1964"
+      "id": "brazil-programa-nacional-de-alfabetizacao-1964",
+      "period": "1900-1969"
     },
     {
       "name": "Salário-Educação",
       "year": 1964,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-salario-educacao-1964"
+      "id": "brazil-salario-educacao-1964",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto nº 60.455-A (Plano de Reestruturação da UFRJ)",
+      "year": 1967,
+      "kind": "decree",
+      "verdict": "deferred",
+      "period": "1900-1969",
+      "url": "https://consuni.ufrj.br/2012/02/07/legislacao/"
+    },
+    {
+      "name": "Decreto-Lei nº 228 (Reformulação da representação estudantil)",
+      "year": 1967,
+      "kind": "decree",
+      "verdict": "deferred",
+      "period": "1900-1969",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6680-16-agosto-1979-357052-publicacaooriginal-1-pl.html"
+    },
+    {
+      "name": "Lei nº 5.327 (National School Materials Foundation)",
+      "year": 1967,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-lei-n-5-327-1967"
     },
     {
       "name": "Lei nº 5.379 (MOBRAL)",
       "year": 1967,
       "kind": "program",
       "verdict": "present",
-      "id": "brazil-movimento-brasileiro-de-alfabetizacao-1967"
+      "id": "brazil-movimento-brasileiro-de-alfabetizacao-1967",
+      "period": "1900-1969"
     },
     {
       "name": "Lei nº 5.537 (INDEP, posteriormente FNDE)",
       "year": 1968,
       "kind": "institution",
       "verdict": "present",
-      "id": "brazil-lei-que-cria-o-instituto-nacional-de-1968"
+      "id": "brazil-lei-que-cria-o-instituto-nacional-de-1968",
+      "period": "1900-1969"
     },
     {
       "name": "Lei nº 5.540 (Reforma Universitária)",
       "year": 1968,
       "kind": "law",
       "verdict": "present",
-      "id": "brazil-lei-da-reforma-universitaria-1968"
+      "id": "brazil-lei-da-reforma-universitaria-1968",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Centro Nacional de Aperfeiçoamento de Pessoal para a Formação Profissional",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "present",
+      "period": "1900-1969",
+      "id": "brazil-centro-nacional-de-aperfeicoamento-de-pessoal-1969"
+    },
+    {
+      "name": "Decreto-Lei nº 477 (Decree-Law on Disciplinary Offenses in Education Institutions)",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "brazil-decreto-lei-n-477-1969"
+    },
+    {
+      "name": "Decreto-Lei nº 869",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "present",
+      "period": "1900-1969",
+      "id": "brazil-decreto-lei-n-869-1969"
     },
     {
       "name": "Lei nº 5.692 (Reforma do ensino de 1º e 2º graus)",

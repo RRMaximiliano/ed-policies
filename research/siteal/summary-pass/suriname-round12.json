@@ -1,0 +1,61 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "suriname-surinaamse-rechtsschool-1948",
+      "verdict": "OK",
+      "current": "Opened a law school to provide a local route to legal training before its incorporation into the University of Suriname.",
+      "note": "Van Kempen dates the opening to 1948; the University of Suriname (founded 1 November 1968) names the Rechtsschool as a predecessor. A search for a founding verordening in the Gouvernementsblad found none online, so the history page stays the year source. National higher education institution, in scope."
+    },
+    {
+      "id": "suriname-didactisch-instituut-1966",
+      "verdict": "WRONG",
+      "current": "Prepares teachers for secondary schools through the institute now known as the Instituut voor de Opleiding van Leraren.",
+      "proposedSummary": "Trained secondary school teachers until its courses were placed in the new Instituut voor de Opleiding van Leraren in 1971.",
+      "evidenceUrl": "https://backoffice.biblio.ugent.be/download/1270312/1270330",
+      "evidenceQuote": "de ingestelde M.O- opleidingen van Het Didactisch Instituut, thans in het op 1 oktober 1971 ingestelde Instituut voor de Opleiding van Leraren zijn ondergebracht. G.B. 1971 no. 173",
+      "recordProblems": [
+        {
+          "field": "isActive",
+          "current": true,
+          "correct": false,
+          "evidenceUrl": "https://backoffice.biblio.ugent.be/download/1270312/1270330",
+          "note": "The IOL was instituted on 1 October 1971 by its own instrument and took over the courses; the IOL is already an entry (suriname-instituut-voor-de-opleiding-van-leraren-1971). The row presented the IOL as the same body continuing, which would duplicate that entry."
+        },
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 1971,
+          "evidenceUrl": "https://backoffice.biblio.ugent.be/download/1270312/1270330",
+          "note": "Named successor with year: Ministerial Decision No. 7606 of 15 November 1971 (G.B. 1971 No. 173)."
+        },
+        {
+          "field": "instrument.reference",
+          "current": "Creation of the Didactisch Instituut, renamed Instituut voor de Opleiding van Leraren in 1969",
+          "correct": "Establishment of the Didactisch Instituut; its secondary-teacher courses moved to the IOL under Ministerial Decision No. 7606 (G.B. 1971 No. 173)",
+          "evidenceUrl": "https://backoffice.biblio.ugent.be/download/1270312/1270330",
+          "note": "The 1969 renaming is not supported by the legal inventory."
+        }
+      ],
+      "note": "name changed to \"Didactic Institute\" so it does not share the IOL entry's English name; the id is unchanged."
+    },
+    {
+      "id": "suriname-algemene-middelbare-school-1950",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Provides university-preparatory upper secondary schooling, originally through a three-year course after lower secondary school.",
+      "note": "Removed from the authoring table. Eersel (1967) describes one school opened in 1950 (\"Deze school werd ... in 1950 gerealiseerd als de algemene middelbare school\"): a single school. Its status also rested on a foreign qualifications profile, not the school."
+    },
+    {
+      "id": "suriname-middelbare-handelsschool-1962",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Created a separate secondary school for commercial studies from two divisions of the Algemene Middelbare School.",
+      "note": "Removed from the authoring table. Two divisions of the AMS made into \"een zelfstandige school\" in 1962: a single school."
+    }
+  ],
+  "spotChecks": [
+    "suriname-surinaamse-kweekschool-1949 matches (van Kempen: Kweekschool opened 1949)",
+    "suriname-universiteitswet-1966 matches (UvS studiegids: university founded 1968 under it)"
+  ]
+}

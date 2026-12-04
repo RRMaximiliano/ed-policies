@@ -26,6 +26,21 @@
       "title": "World Bank Projects and Operations country project records",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=BO&rows=500",
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    },
+    {
+      "title": "Ministerio de Educación, Hitos de la educación en Bolivia",
+      "url": "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+      "covers": "Twentieth-century historical studies of rural and Indigenous schooling, teacher education and the 1952-1973 reforms."
+    },
+    {
+      "title": "El estado de la educación en el Estado: una mirada a la formación ciudadana, línea del tiempo histórica",
+      "url": "https://www.kas.de/documents/288373/288422/2.%2BEl%2Bestado%2Bde%2Bla%2Beducacio%CC%81n%2Bweb%2Bfinal%2Breducido.pdf",
+      "covers": "Historical chronology of Bolivian education, including the separate 1900-1952 and 1952-1994 sections."
+    },
+    {
+      "title": "Compendio de leyes de 1825-2007, Archivo Histórico del Congreso Nacional (LexiVox transcriptions)",
+      "url": "https://www.lexivox.org/norms/BO-DL-19300725.xhtml",
+      "covers": "Historical codes and decrees, including the 1930 statute, 1955 code and 1968-1969 reform decrees."
     }
   ],
   "secondRead": {
@@ -108,7 +123,9 @@
       "year": 1909,
       "kind": "institution",
       "verdict": "present",
-      "id": "bolivia-escuela-normal-de-profesores-y-preceptores-de-la-1909"
+      "id": "bolivia-escuela-normal-de-profesores-y-preceptores-de-la-1909",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: Same Sucre normal school; the ministry history (Hitos) dates its founding to 1909."
     },
     {
       "name": "Estatuto sobre Educación Pública",
@@ -116,42 +133,55 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The university autonomy clauses and later reforms are documented. No source establishes when the full statute ceased to govern education. Round 9: The educational legislation chronology and the 1930 text identify the autonomy statute and later constitutional framework. The 1937 education journal points to a new statute, whose date and operative relation to the 1930 provisions remain to be verified.",
-      "sourceUrl": "https://www.lexivox.org/norms/BO-DL-19300725.html"
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DL-19300725.html",
+      "period": "1900-1969"
     },
     {
       "name": "Escuela Ayllu de Warisata",
       "year": 1931,
       "kind": "institution",
       "verdict": "present",
-      "id": "bolivia-escuela-ayllu-de-warisata-1931"
+      "id": "bolivia-escuela-ayllu-de-warisata-1931",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: Same school; the ministry history dates Warisata to 1931."
     },
     {
       "name": "Reglamento de Educación Indigenal",
       "year": 1939,
       "kind": "decree",
       "verdict": "present",
-      "id": "bolivia-reglamento-de-educacion-indigenal-1939"
+      "id": "bolivia-reglamento-de-educacion-indigenal-1939",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: Same 1939 regulation (name and year match the catalog entry)."
     },
     {
       "name": "Estatuto de Educación Nacional",
       "year": 1952,
       "kind": "law",
       "verdict": "present",
-      "id": "bolivia-estatuto-de-educacion-nacional-1952"
+      "id": "bolivia-estatuto-de-educacion-nacional-1952",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: Same 1952 statute (name, year and decree-law match)."
     },
     {
       "name": "Código de la Educación Boliviana",
       "year": 1955,
       "kind": "law",
       "verdict": "present",
-      "id": "bolivia-codigo-de-la-educacion-boliviana-1955"
+      "id": "bolivia-codigo-de-la-educacion-boliviana-1955",
+      "reason": "The summary describes education as universally free and compulsory. Article 1 makes state-provided education free and primary education compulsory. The ended instrument also needs a past-tense summary.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DL-19550120.xhtml",
+      "period": "1900-1969",
+      "note": "Flagged present-wrong by the author (scope of compulsory schooling, tense). Partly declined: article 1 says education \"Es universal, gratuita y obligatoria\"; only the commission preamble calls primary the one free and compulsory service. Fixed the tense in the round 12 second read; see research/siteal/summary-pass/bolivia-round12.json."
     },
     {
       "name": "Reglamento del Escalafón Nacional del Servicio de Educación",
       "year": 1957,
       "kind": "decree",
       "verdict": "present",
-      "id": "bolivia-reglamento-del-escalafon-nacional-del-servicio-1957"
+      "id": "bolivia-reglamento-del-escalafon-nacional-del-servicio-1957",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: Same 1957 regulation (DS 4688; name and year match)."
     },
     {
       "name": "Decreto Supremo N.º 10704",
@@ -481,6 +511,188 @@
       "verdict": "held",
       "reason": "Round 9 second read moved it back to held. The ministry pages show a single 2026 cohort (classes April to August 2026, certificates by 28 August 2026); no source shows a later intake or a closure, so neither active nor ended can be sourced.",
       "url": "https://www.minedu.gob.bo/index.php?Itemid=470&id=256&option=com_content"
+    },
+    {
+      "name": "Ley de 6 de febrero de 1900 (unificación de la instrucción primaria)",
+      "year": 1900,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "Françoise Martínez dates the law to 1900 from the legislative yearbook, correcting the chronology’s 1901 date. A repeal or successor was not verified.",
+      "sourceUrl": "https://dialnet.unirioja.es/descarga/articulo/3302255.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan General de Educación (Decreto de 28 de diciembre de 1908)",
+      "year": 1908,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The chronology gives the date and a national role. The full plan and evidence showing the transition to its replacement were not located.",
+      "sourceUrl": "https://www.kas.de/documents/288373/288422/2.%2BEl%2Bestado%2Bde%2Bla%2Beducacio%CC%81n%2Bweb%2Bfinal%2Breducido.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Escuela Normal de Preceptores Indígenas",
+      "year": 1911,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "bolivia-escuela-normal-de-preceptores-indigenas-1911",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto para la educación de la raza indígena",
+      "year": 1919,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1930 statute explicitly incorporates the 1919 instrument with modifications. The ministry history places the statute in the early rural school system. No repeal or exact replacement date for the 1919 text was confirmed.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DL-19300725.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley de 10 de noviembre de 1938 (dirección de los ciclos elementales)",
+      "year": 1938,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The law temporarily gave the ministry authority over elementary education. A chronology describes reorganization of a council in 1940, but the corresponding instrument was not located.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-L-19381110-2.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Escuelas de Fronteras (Decreto de 30 de agosto de 1939)",
+      "year": 1939,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The chronology and the legal history identify the creation of frontier schools. No dated closure or current instrument for this system was verified.",
+      "sourceUrl": "https://www.kas.de/documents/288373/288422/2.%2BEl%2Bestado%2Bde%2Bla%2Beducacio%CC%81n%2Bweb%2Bfinal%2Breducido.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Nuevo Código de la Educación, Bases y Formas de la Política Educacional",
+      "year": 1939,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "A legal history transcribes part of the May 1939 decree. Its relation to the separate Indigenous Education Regulation and its exact legal succession require the complete texts.",
+      "sourceUrl": "https://pdfcoffee.com/politicas-educativas-en-bolivia-tomo-iipdf-pdf-free.html",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Constitución Política del Estado",
+      "year": 1945,
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The guarantee for integral Indigenous school nuclei belongs to Article 167 of the constitution. No separately issued education instrument was identified for this item.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-CPE-19451124.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Comisión de Reforma Educacional",
+      "year": 1953,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "bolivia-comision-de-reforma-educacional-1953",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Escuela Normal Rural de Villa Serrano (Ley 93)",
+      "year": 1961,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The law creates a rural normal school at Villa Serrano. Academic accounts document later conversion to alternative education but give no instrument or date for the change.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-L-93.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Nueva estructura y plan innovado de la educación normal boliviana",
+      "year": 1963,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "bolivia-nueva-estructura-y-plan-innovado-de-la-educacion-1963",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Equipamiento para la Universidad Mayor de San Andrés (BID BO0079)",
+      "year": 1964,
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB project page gives the approval year and says closed. Its borrower report covers 1969 construction and expenditures without stating the actual closing year.",
+      "sourceUrl": "https://www.iadb.org/en/project/BO0079",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley N.º 352",
+      "year": 1967,
+      "kind": "institution",
+      "verdict": "added",
+      "id": "bolivia-ley-n-352-1967",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Consejo Supremo de Educación (Decreto Supremo 8471)",
+      "year": 1968,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The decree created a permanent council. The 1968 organic statute still assigns it authority, and no subsequent abolition or legal succession date was verified.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DS-8471.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto Orgánico de Educación (Decreto Supremo 8588)",
+      "year": 1968,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The ministry history identifies both this statute and the 1973 education framework. A source establishing whether and when the latter displaced the full 1968 administrative statute was not verified.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DS-8588.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Reglamento de Asociaciones Educativas",
+      "year": 1968,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "bolivia-reglamento-de-asociaciones-educativas-1968",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto Supremo 8601",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "bolivia-decreto-supremo-8601-1969",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Dirección Nacional de Educación de Adultos y No Formal",
+      "year": 1969,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The chronology dates creation. Neither the creating instrument nor a source documenting the transition to the present adult-education directorate was verified.",
+      "sourceUrl": "https://www.kas.de/documents/288373/288422/2.%2BEl%2Bestado%2Bde%2Bla%2Beducacio%CC%81n%2Bweb%2Bfinal%2Breducido.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto de Educación Normal (Decreto Supremo 8717)",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The full statute is available. The historical sources point to later normal school reforms, but no dated instrument explicitly replacing this statute was verified.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DS-8717.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Estatuto de Evaluación Escolar (Decreto Supremo 8945)",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The decree establishes a school evaluation framework. Later histories name a new national evaluation decree in 1974, but a source showing its operative succession was not verified.",
+      "sourceUrl": "https://www.lexivox.org/norms/BO-DS-8945.xhtml",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Primer Congreso Pedagógico Nacional",
+      "year": 1969,
+      "kind": "other",
+      "verdict": "added",
+      "id": "bolivia-primer-congreso-pedagogico-nacional-1969",
+      "period": "1900-1969"
     }
   ]
 }

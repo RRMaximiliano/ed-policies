@@ -59,6 +59,9 @@ function label(url) {
   const h = u.hostname;
   if (h === 'oei.int') return 'Organization of Ibero-American States';
   if (h === 'do.vlex.com') return 'Dominican Official Gazette (vLex copy)';
+  if (h === 'bibliotecaunapec.blob.core.windows.net') return 'Universidad APEC library';
+  if (h === 'proetp2.edu.do') return 'PROETP II higher education report';
+  if (h === 'www.isa.edu.do') return 'Universidad ISA';
   if (h === "biblioteca.isfodosu.edu.do") return "ISFODOSU library (SEESCyT and IESALC legislative history)";
   if (h === "unicda.edu.do") return "Universidad Dominico Americana (Law 139-01 copy)";
   if (h === "graduacion.pucmm.edu.do") return "Pontificia Universidad Católica Madre y Maestra";
@@ -187,6 +190,32 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Round 12 period audit.
+  {
+    name: "Organic Law on Public Instruction (1918)", nameLocal: "Ley Orgánica de Enseñanza Pública",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 145, 5 de abril de 1918"},
+    yearStart: 1918, yearEnd: 1951, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Organized public instruction into primary, secondary, normal, vocational, special and university branches.",
+    yearUrl: "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+    yearExpect: ["Ley Orgánica de Enseñanza Pública","1918"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["quedan derogad>ts la L<ly Orgánica de Enseñanza Pública"],
+    note: "Order 145 promulgated several separately titled laws. Article 89 of Law 2909 expressly repealed this organic law alongside the administration and general studies laws.",
+  },
+  {
+    name: "University Teaching Law (1918)", nameLocal: "Ley para la Enseñanza Universitaria",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 145, 5 de abril de 1918"},
+    yearStart: 1918, active: false,
+    types: ["governance"], pops: ["tertiary"],
+    summary: "Organized university teaching by defining the faculties and governing bodies of the University of Santo Domingo.",
+    yearUrl: "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+    yearExpect: ["Ley para la Enseñanza Universitaria","1918"],
+    statusUrl: "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+    statusExpect: ["Ley Orgánica Universitaria No. 1398","1937"],
+    note: "Round 12 second read: yearEnd 1937 dropped. The education-sector report describes the 1918 law and then the 1937 organic university law (Law 1398), but it does not say that the later law replaced or repealed the 1918 law, and the 1937 text was not found online. The law is ended, with no sourced end year.",
+  },
+
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
   // dominican-republic-ley-organica-de-educacion-1951 and dominican-republic-ley-5778-1961

@@ -31,6 +31,36 @@
       "title": "World Bank Projects and Operations country project records",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=PY&rows=500",
       "covers": "Project approvals across the full country portfolio. Screened individual sector shares and loan closing years."
+    },
+    {
+      "title": "Ministerio de Educación y Ciencias: Historia de la educación técnica en Paraguay",
+      "url": "https://informacionpublica.paraguay.gov.py/public/333858-40980HISTORIALEDUCACIONTECNICAENPARAGUAYRecuperadoautomticamentepdf-40.980HISTORIALEDUCACIONTECNICAENPARAGUAYRecuperadoautomticamente.pdf",
+      "covers": "1811-1970s (technical education and national reforms)"
+    },
+    {
+      "title": "Rubén Darío Argüello Godoy, INAES: La educación del Paraguay en la historia",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9",
+      "covers": "1811-1998 (Paraguayan national policy and teacher training)"
+    },
+    {
+      "title": "OAS mission report on science and mathematics education in Paraguay",
+      "url": "https://elgranerocomun.net/IMG/pdf/EGC_OEA_INFORME_abril_1966.pdf",
+      "covers": "1942-1966 (contemporary account of secondary education)"
+    },
+    {
+      "title": "Soto Vera and Velázquez: Ramón Indalecio Cardozo and the Escuela Activa",
+      "url": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/9381/8225",
+      "covers": "1898-1932 (primary and normal-school reforms)"
+    },
+    {
+      "title": "United Nations Treaty Series: extension of Paraguay–United States cooperative education agreement",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20162/v162.pdf",
+      "covers": "1945-1951 (original agreement and authorized extension)"
+    },
+    {
+      "title": "USAID: Paraguay Rural Education Development Project impact evaluation",
+      "url": "https://files.eric.ed.gov/fulltext/ED250138.pdf",
+      "covers": "1945-1982 (cooperative education and the subsequent rural project)"
     }
   ],
   "secondRead": {
@@ -86,11 +116,101 @@
       "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
     },
     {
+      "name": "Plan Franco (reforma de los estudios del bachillerato)",
+      "year": 1904,
+      "kind": "plan",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "The ministry history describes a six-year bachillerato curriculum, with courses and program content rather than a separate national education plan.",
+      "url": "https://informacionpublica.paraguay.gov.py/public/333858-40980HISTORIALEDUCACIONTECNICAENPARAGUAYRecuperadoautomticamentepdf-40.980HISTORIALEDUCACIONTECNICAENPARAGUAYRecuperadoautomticamente.pdf"
+    },
+    {
+      "name": "Reforma de la Educación Primaria de Manuel Riquelme",
+      "year": 1915,
+      "kind": "plan",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "The historical account describes an attempt to revise primary teaching that did not take hold. An adopted system-wide instrument was not identified.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Decreto Nº 13.443 (Unificación de las escuelas normales)",
+      "year": 1921,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The UNVES history identifies the dated merger of the Escuela Normal del Paraguay and Escuela Normal de Profesores. The date the merged school’s founding instrument ceased to apply remains unverified.",
+      "url": "https://unves.edu.py/application/files/8916/0614/3745/Revista_Cientifica_de_la_UNVES_N_1.pdf"
+    },
+    {
+      "name": "Ley Orgánica del Magisterio Nacional",
+      "year": 1922,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "INAES dates the initial statute to 1922, while the published historical bibliography refers to a law of 1921. The original law’s promulgation and citation require confirmation.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Ley Nº 689 (reforma escolar de Ramón Indalecio Cardozo)",
+      "year": 1924,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The historical study identifies the 1924 primary reform by number, but the relationship between the law and the December implementing decree and the date the original framework ended are unverified.",
+      "url": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/9381/8225"
+    },
+    {
       "name": "Ley 1.048",
       "year": 1929,
       "kind": "law",
       "verdict": "present",
-      "id": "paraguay-ley-1-048-1929"
+      "id": "paraguay-ley-1-048-1929",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley sobre escuelas de adultos en establecimientos industriales",
+      "year": 1931,
+      "kind": "law",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "INAES records a law requiring industrial establishments to pay for adult schools for workers, but the instrument citation and repeal or successor remain unverified.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Reforma de la Enseñanza Secundaria de Justo Pastor Benítez",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "INAES describes a national five-year common course and differentiated sixth year. The congressional account dates the reform to 1931–1956. The approving instrument’s number and full scope remain unverified.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Decreto Nº 47.212 (plan de la Escuela Normal de Profesores)",
+      "year": 1933,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "The cited Registro Oficial title identifies a study plan for Escuela Normal de Profesores Presidente Franco No. 1, rather than an instrument setting rules for the whole normal-school level.",
+      "url": "https://es.scribd.com/document/380006334/Serpaj-Volumen-II"
+    },
+    {
+      "name": "Decreto-Ley Nº 6.436 (Amendment of the Organic Law of the Teaching Profession)",
+      "year": 1941,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "paraguay-decreto-ley-n-6-436-1941"
+    },
+    {
+      "name": "Decreto Nº 11.089 (Reglamentación de la Enseñanza Secundaria y Comercial)",
+      "year": 1942,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The 1966 OAS mission still cited its teacher eligibility rule after the 1956 secondary reform. A repeal or full replacement of the 1942 framework has not been located.",
+      "url": "https://elgranerocomun.net/IMG/pdf/EGC_OEA_INFORME_abril_1966.pdf"
     },
     {
       "name": "Decreto Ley N.º 19.392 (organización ministerial)",
@@ -98,21 +218,67 @@
       "kind": "decree",
       "verdict": "held",
       "reason": "The ministry history establishes reorganization. Later ministry charters did not settle when this decree-law ceased to apply. Round 9: The MEF institutional report and the 2016 ministry profile reproduce the 1943 origin. The later MEC organic charter supplies a new framework without identifying a provision or effective date superseding the 1943 general reorganization.",
-      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972"
+      "sourceUrl": "https://repositorio.cepal.org/handle/11362/5972",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto-Ley Nº 9.470 (Carta Orgánica del Ministerio de Educación)",
+      "year": 1945,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The 1946 ministry bulletin and the historical study identify the 1945 organic decree. The 2017 organic charter is an eventual successor, but more evidence is needed on which earlier instrument replaced the 1945 structure and when.",
+      "url": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/4372/5782"
+    },
+    {
+      "name": "Servicio Cooperativo Interamericano de Educación (Inter-American Cooperative Education Service)",
+      "year": 1945,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "paraguay-servicio-cooperativo-interamericano-de-educacion-1945"
+    },
+    {
+      "name": "Escuela Nacional de Educación Física",
+      "year": 1947,
+      "kind": "institution",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The historical account dates the founding, but the creating instrument and the date of closure or replacement remain unverified.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Escuela Técnica Vocacional",
+      "year": 1949,
+      "kind": "institution",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The INAES history names the school, its creation year and occupations taught. The founding instrument and evidence of its continued application or replacement remain unverified.",
+      "url": "https://www.investigacioninaes.edu.py/Publicaciones/index.php/RC/article/download/educpara/5ciies07/9"
+    },
+    {
+      "name": "Escuela Normal Rural Experimental de San Lorenzo (Experimental Rural Normal School of San Lorenzo)",
+      "year": 1954,
+      "kind": "program",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "Round 12 second read: removed. A single pilot normal school, which the USAID evaluation lists among the contributions of SCIDE (paraguay-servicio-cooperativo-interamericano-de-educacion-1945); single schools are out of scope."
     },
     {
       "name": "Carta Orgánica de la Universidad Nacional de Asunción",
       "year": 1956,
       "kind": "law",
       "verdict": "present",
-      "id": "paraguay-carta-organica-de-la-universidad-nacional-de-1956"
+      "id": "paraguay-carta-organica-de-la-universidad-nacional-de-1956",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 24.063",
       "year": 1956,
       "kind": "decree",
       "verdict": "present",
-      "id": "paraguay-decreto-24-063-1956"
+      "id": "paraguay-decreto-24-063-1956",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto N.º 29.594 (reforma preescolar y primaria)",
@@ -120,28 +286,66 @@
       "kind": "decree",
       "verdict": "held",
       "reason": "The 1957 primary reform is documented. The 1973 instrument mainly covers secondary schooling and does not prove the end of the earlier primary framework. Round 9: The MEC’s historical journal discusses the curricular changes and the later basic-education reform. Neither it nor the General Education Law dates the end of the 1957 primary and preschool framework.",
-      "sourceUrl": "https://ojs.mec.gov.py/index.php/rpe/article/download/104/194/708?inline=1"
+      "sourceUrl": "https://ojs.mec.gov.py/index.php/rpe/article/download/104/194/708?inline=1",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 9.350",
       "year": 1960,
       "kind": "decree",
       "verdict": "present",
-      "id": "paraguay-decreto-9-350-1960"
+      "id": "paraguay-decreto-9-350-1960",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Proyecto de Desarrollo de la Educación Rural (Rural Education Development Project)",
+      "year": 1962,
+      "kind": "program",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "paraguay-proyecto-de-desarrollo-de-la-educacion-rural-1962"
+    },
+    {
+      "name": "Préstamo para construcción de escuelas citado por el Banco Mundial",
+      "year": 1963,
+      "kind": "loan",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The Bank mission reports education ministry disbursements from an IDB loan in 1963–1964. The project number and actual approval and closing dates were not verified; 1963 is the first reported disbursement year.",
+      "url": "https://documents1.worldbank.org/curated/en/342381468072232948/pdf/multi0page.pdf"
     },
     {
       "name": "Colegio Experimental Paraguay-Brasil",
       "year": 1964,
       "kind": "institution",
       "verdict": "present",
-      "id": "paraguay-colegio-experimental-paraguay-brasil-1964"
+      "id": "paraguay-colegio-experimental-paraguay-brasil-1964",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto Nº 10.175 (Centros Regionales de Educación)",
+      "year": 1965,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1900-1969",
+      "reason": "The official scan establishes authorization and the original center structure. The 1974 teacher education system changed the normal-school component while keeping the centers. Evidence of the original decree’s full replacement or current force remains unverified.",
+      "url": "https://informacionpublica.paraguay.gov.py/public/865007-Decreto_10175_AAo1965pdf-Decreto_10175_AAo1965.pdf"
+    },
+    {
+      "name": "Proyecto de Expansión de la Universidad Nacional de Asunción (National University of Asunción Expansion Project)",
+      "year": 1965,
+      "kind": "loan",
+      "verdict": "added",
+      "period": "1900-1969",
+      "id": "paraguay-proyecto-de-expansion-de-la-universidad-nacional-1965"
     },
     {
       "name": "Decreto Ley N.º 31.003",
       "year": 1968,
       "kind": "decree",
-      "verdict": "added",
-      "id": "paraguay-decreto-ley-n-31-003-1968"
+      "verdict": "present",
+      "id": "paraguay-decreto-ley-n-31-003-1968",
+      "period": "1900-1969"
     },
     {
       "name": "Plan de Desarrollo Educacional 1969-1980",

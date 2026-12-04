@@ -3,6 +3,8 @@ import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === 'archive.org' && url.endsWith('/ColonialOfficeList1946.pdf')) return "British Colonial Office (Internet Archive)";
+  if (host === 'digitallibrary.un.org' && url.includes('A_4086_Add.4-EN.pdf')) return "United Nations (British Honduras report)";
   if (host === 'archive.org' && url.includes('educationalsyst04educgoog')) return 'British Board of Education (Internet Archive)';
   if (host === 'archives.gov.bz') return "Belize Archives and Records Service";
   if (host === 'decfinder.devme.ai') return "USAID Development Experience Clearinghouse (DECfinder archive)";
@@ -76,15 +78,17 @@ const G = [
   {
     name: "Education Ordinance (1962)",
     nameLocal: "Education Ordinance, 1962",
-    instrument: {"type": "law", "reference": "Ordinance No. 3 of 1962"},
+    instrument: { "type":"law","reference":"Education Ordinance, No. 3 of 1962" },
     yearStart: 1962,
     active: false,
     types: ["governance"],
     pops: ["all"],
-    summary: "Shifted responsibility for education administration to the ministry and made the Board of Education an advisory body.",
+    summary: "Shifted administration of education to the ministry and made the Board of Education an advisory body.",
     yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/7eb93f7c-5ec6-4dea-8e65-78ce6442d563/content",
-    yearExpect: ["(1962). Education Ordinance, No. 3", "an advisory body"],
-    note: "Belize’s archives index a 1971 amendment to the 1962 ordinance, and a Supreme Court decision confirms the 1991 Act’s commencement. The revised Chapter 29 text or a source explicitly identifying it as Ordinance No. 3 of 1962 remains missing.",
+    yearExpect: ["(1962). Education Ordinance, No. 3","an advisory body"],
+    statusUrl: "https://s3.us-east-2.amazonaws.com/cdn.miraquetemiro.org/Education-Act-Belize_12eef1983189b988ee2d5e25234171b0.pdf",
+    statusExpect: ["6 of 1991","Education Act, shall stand repealed"],
+    note: "UNESCO’s historical account identifies Ordinance No. 3 of 1962. Section 48 of the 1991 Education Act repeals the Education Act, Cap. 29 (R.E. 1980-1990), but no source found ties Cap. 29 to the 1962 ordinance, so the row is ended without a yearEnd (round 12 second read).",
   },
   {
     name: "Belize Teachers’ Training College",
@@ -600,6 +604,40 @@ const G = [
     statusUrl: "https://www.moecst.gov.bz/wp-content/uploads/2025/01/Abstract-of-Education-Statistics-2023-2024.pdf",
     statusExpect: ["A Belize Diagnostic Assessment Test (BDAT) for each grade level was introduced in the 2021-22 school year but discontinued thereafter."],
     note: "The assessment policy dates first use to 2021. The ministry statistical abstract dates the all-grade rollout to the 2021-22 school year and says it was discontinued thereafter.",
+  },
+  // Historical instruments, 1900–1969.
+  {
+    name: "Compulsory Education Ordinance (1915)",
+    nameLocal: "An Ordinance to Provide for Compulsory Education in Certain Cases",
+    instrument: { "type":"law","reference":"Law to provide for Compulsory Education in certain cases, passed January 1915" },
+    yearStart: 1915,
+    yearEnd: 1926,
+    active: false,
+    types: ["governance","access"],
+    pops: ["primary"],
+    summary: "Introduced compulsory school attendance in specified circumstances.",
+    yearUrl: "https://files.eric.ed.gov/fulltext/ED448087.pdf",
+    yearExpect: ["Compulsory schooling with exceptions became law in 1915"],
+    statusUrl: "https://archive.org/download/colonial-office-list-1946/ColonialOfficeList1946.pdf",
+    statusExpect: ["This law was replaced by Law No. 14 of 1926"],
+    note: "The British Colonial Office lists the law as passed in January 1915 and identifies Ordinance No. 14 of 1926 as its replacement.",
+  },
+  {
+    name: "Belize Technical College",
+    nameLocal: "Belize Technical College",
+    acronym: "BTC",
+    instrument: { "type":"program","reference":"Belize Technical College, established 1952; founding instrument not located" },
+    yearStart: 1952,
+    yearEnd: 2000,
+    active: false,
+    types: ["tvet"],
+    pops: ["secondary"],
+    summary: "Established a public technical school offering day and evening instruction.",
+    yearUrl: "https://digitallibrary.un.org/record/840626/files/A_4086_Add.4-EN.pdf",
+    yearExpect: ["Belize Technical College","established in 1952 for day and evening classes"],
+    statusUrl: "https://ub.edu.bz/about-university-of-belize/",
+    statusExpect: ["On August 1, 2000","the Belize Technical College (BTC)"],
+    note: "The UN’s period report identifies the start. The University of Belize records the college’s institutional merger in 2000.",
   },
 ];
 

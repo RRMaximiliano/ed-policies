@@ -1,0 +1,117 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "mexico-casas-del-pueblo-1923",
+      "verdict": "OK",
+      "current": "Organized rural schools as community centers for educating children and adults.",
+      "evidenceUrl": "https://periodicos.ufpb.br/index.php/rec/article/download/58022/33789/166082",
+      "evidenceQuote": "Formalmente las Casas del Pueblo en México dejaron de ser tales en 1925",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Programa de la Escuela Rural de la Secretaría de Educación Pública (1923)",
+          "correct": "Secretaría de Educación Pública, rural schools called Casas del Pueblo (1923 to 1925); no creating instrument located",
+          "evidenceUrl": "https://periodicos.ufpb.br/index.php/rec/article/download/58022/33789/166082",
+          "note": "Neither cited source names a document called \"Programa de la Escuela Rural\"; the reference no longer invents one."
+        }
+      ]
+    },
+    {
+      "id": "mexico-misiones-culturales-1923",
+      "verdict": "OK",
+      "current": "Sent teams of specialists to rural communities to train teachers and provide practical instruction to residents.",
+      "evidenceUrl": "https://historicas.unam.mx/publicaciones/publicadigital/libros/276-02/276-02-05-41-proyectosyrealidades.pdf",
+      "evidenceQuote": "Las misiones culturales, que habían sido suprimidas en 1938 por el general Lázaro Cárdenas, resurgieron en 1942",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Programa de Acción de los Misioneros (SEP, 1923)",
+          "correct": "Secretaría de Educación Pública, first cultural mission at Zacualtipán, Hidalgo (1923)",
+          "evidenceUrl": "https://periodicos.ufpb.br/index.php/rec/article/download/58022/33789/166082",
+          "note": "No source names a \"Programa de Acción de los Misioneros\"; UFPB dates the first mission to Zacualtipán in 1923."
+        }
+      ]
+    },
+    {
+      "id": "mexico-decreto-numero-1849-de-1925-1925",
+      "verdict": "OK",
+      "current": "Authorized the Secretariat of Public Education to establish a directorate to oversee federal and private secondary schools.",
+      "evidenceUrl": "https://www.puees.unam.mx/rodriguez/index.php?idart=5194&seccion=articulo",
+      "evidenceQuote": "se encargará de la dirección técnica y administrativa de las escuelas secundarias federales, de la inspección y control de las escuelas secundarias particulares",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1940,
+          "correct": null,
+          "evidenceUrl": "https://portalacademico.cch.unam.mx/repositorio-de-sitios/historico-social/historia-de-mexico-2/HMIICultura_Vida/ReformaEducativa.htm",
+          "note": "The source says the department \"se convertiría en la Dirección General de Escuelas Secundarias en 1940\": a conversion of the body with no named instrument. Successor rule: yearEnd dropped, row stays ended."
+        }
+      ]
+    },
+    {
+      "id": "mexico-escuelas-regionales-campesinas-1933",
+      "verdict": "OK",
+      "current": "Combined teacher preparation and agricultural training in regional schools serving rural communities.",
+      "evidenceUrl": "https://www.rmhe.somehide.org/index.php/anuario/article/download/662/682/3198",
+      "evidenceQuote": "Para el año de 1933 solo dos ERC fueron organizadas",
+      "note": "dialnet.unirioja.es reset every connection from this host, so the cited yearUrl and statusUrl could not be reread; the author’s check log shows both strings passed. The 2025 Anuario Mexicano de Historia de la Educación article (recorded with check-urls) confirms the first ERC in 1933 and their conversion into practical agriculture schools and rural normal schools under Ávila Camacho, one closing in 1941."
+    },
+    {
+      "id": "mexico-ley-organica-de-educacion-1939",
+      "verdict": "OK",
+      "current": "Regulated public education and private participation under the socialist education provisions of the 1934 constitutional reform.",
+      "evidenceUrl": "https://tesiunamdocumentos.dgb.unam.mx/ptb2011/enero/0665558/0665558_A1.pdf",
+      "evidenceQuote": "la Ley Orgánica de Educación, promulgada el 30 de diciembre de 1939 ... La segunda fue publicada en el Diario Oficial de la Federación el 23 de enero de 1942"
+    },
+    {
+      "id": "mexico-ley-que-crea-el-instituto-nacional-de-bellas-1946",
+      "verdict": "OK",
+      "current": "Establishes the national institute that organizes professional arts education and participates in implementing school arts and literature programs.",
+      "evidenceUrl": "https://www.diputados.gob.mx/LeyesBiblio/pdf/193_171215.pdf",
+      "evidenceQuote": "La organización y desarrollo de la educación profesional en todas las ramas de las Bellas Artes",
+      "note": "The Chamber of Deputies index of laws in force lists the law (DOF 31/12/1946, last reform 17/12/2015)."
+    },
+    {
+      "id": "mexico-centro-regional-de-educacion-fundamental-para-1950",
+      "verdict": "OK",
+      "current": "Established a center in Mexico to train fundamental education personnel and develop teaching materials for Latin America.",
+      "evidenceUrl": "https://www2.camara.leg.br/legin/fed/decleg/2007/decretolegislativo-371-21-dezembro-2007-567386-republicacao-141502-pl.html",
+      "evidenceQuote": "assinou com a \"UNESCO\", em 21 de outubro de 1974, um Acordo para estabelecer tal Centro, deixando sem efeito o Acordo assinado em 11 de setembro de 1950"
+    },
+    {
+      "id": "mexico-instituto-latinoamericano-de-la-cinematografia-1956",
+      "verdict": "OK",
+      "current": "Established an institute in Mexico to develop and share audiovisual teaching materials.",
+      "evidenceUrl": "https://www.ilce.edu.mx/docs/ILCE/tratados/ILCE_CONVENIO_CYARS.pdf",
+      "evidenceQuote": "efectuó el depósito de su Instrumento de Ratificación a dicho Convenio el 8 de febrero de 1979 y que el mencionado Convenio entró en vigor en la misma fecha",
+      "recordProblems": [
+        {
+          "field": "statusUrl",
+          "current": "https://www.ilce.edu.mx/index.php/ilce/normativa-ilce",
+          "correct": "https://www.ilce.edu.mx/docs/ILCE/tratados/ILCE_CONVENIO_CYARS.pdf",
+          "evidenceUrl": "https://www.ilce.edu.mx/docs/ILCE/tratados/ILCE_CONVENIO_CYARS.pdf",
+          "note": "yearEnd 1979 rested on an uncited treaty registry; the old status page shows only the 1978 signing. ILCE’s compilation of the 1978 convention records its entry into force for Mexico on 8 February 1979. yearEnd unchanged."
+        }
+      ]
+    },
+    {
+      "id": "mexico-decreto-por-medio-del-cual-se-crea-al-centro-de-1961",
+      "verdict": "UNDERSTATES",
+      "current": "Created a public research and advanced studies center for scientific and technical training.",
+      "proposedSummary": "Created the IPN’s Center for Research and Advanced Studies as a decentralized body to train researchers, specialist teachers and experts, replacing a decree of October 1960.",
+      "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1961&archivo=06051961-MAT.pdf&repo=repositorio%2F",
+      "evidenceQuote": "Este Decreto abroga el expedido con fecha 28 de octubre de 1960, publicado en el \"Diario Oficial\" de la Federación de 5 noviembre del mismo año",
+      "note": "The 1961 decree is not the first creating instrument: a decree of 28 October 1960 (DOF 5 November 1960) first created the center. Kept as the 1961 decree (yearStart 1961, signed 17 April 1961, DOF 6 May 1961, repealed 1982); the 1960 decree is added to the audit as deferred. A lead decision whether the row should instead be the 1960 decree."
+    },
+    {
+      "id": "mexico-decreto-por-el-que-se-crea-el-centro-nacional-de-1962",
+      "verdict": "OK",
+      "current": "Created a national center to train technical teachers and help organize industrial training for workers and instructors.",
+      "evidenceUrl": "https://dof.gob.mx/abrirPDF.php?anio=1962&archivo=25071962-MAT.pdf&repo=repositorio%2F",
+      "evidenceQuote": "Preparar profesores de enseñanza técnica media y de especializada ... Cooperar en la organización de cursos en las fábricas, talleres o instituciones especiales de capacitación de mano de obra"
+    }
+  ]
+}

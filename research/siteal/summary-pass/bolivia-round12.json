@@ -1,0 +1,79 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "bolivia-escuela-normal-de-preceptores-indigenas-1911",
+      "verdict": "OK",
+      "current": "Organized a normal school in La Paz to train teachers for fixed and itinerant Indigenous schools, with practical instruction for rural settings.",
+      "evidenceUrl": "https://ariadnaediciones.cl/images/pdf/HistoriaPoliticaDeLosDiscursosEducativos.pdf",
+      "evidenceQuote": "el 8 de abril de 1911, cuando se promulgó el decreto en que se \"Organiza y reglamenta la Escuela Normal de Preceptores Indígenas en la Ciudad de La Paz\"",
+      "note": "The ministry curriculum (SITEAL copy) dates the school to 1910 and says the rural normal schools were closed under Saavedra in 1921; the row keeps the 1911 decree that organized it and, as the author did, no yearEnd (a closure by government, no instrument)."
+    },
+    {
+      "id": "bolivia-comision-de-reforma-educacional-1953",
+      "verdict": "OK",
+      "current": "Created a commission to study the education system and prepare proposals for a national education reform.",
+      "evidenceUrl": "https://www.derechoteca.com/legal-tech-bolivia-bo-d-lex-norma/decreto-supremo-3441-del-30-junio-1953",
+      "evidenceQuote": "D.S. 3441 DE 30 DE JUNIO 1953.- SE ORGANIZA COMISIÓN REFORMA EDUCACIONAL",
+      "note": "The ministry history (Suárez) says the commission was charged with drafting the education code; the 1955 code cites its draft. Kept as a separate entry, like the catalog’s Guatemala 1997 and Panama 1970 reform commissions."
+    },
+    {
+      "id": "bolivia-reglamento-de-asociaciones-educativas-1968",
+      "verdict": "OK",
+      "current": "Set national rules for professional and trade-union associations of teachers, as well as student and parent organizations.",
+      "evidenceUrl": "https://www.lexivox.org/norms/BO-DS-8600.xhtml",
+      "evidenceQuote": "Los maestros de la República pueden constituir dos tipos de asociaciones: Profesionales y Sindicales.",
+      "note": "LexiVox heads the decree 25 December 1968; DS 8978 (7 November 1969) and the ministry history date it 4 December 1968. Year 1968 either way. Repealed by DS 8978."
+    },
+    {
+      "id": "bolivia-nueva-estructura-y-plan-innovado-de-la-educacion-1963",
+      "verdict": "OK",
+      "current": "Reorganized teacher education and set out a revised structure for the normal school system.",
+      "evidenceUrl": "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+      "evidenceQuote": "A principios de 1963 y fruto del primer seminario se emitió un decreto: \"Nueva estructura y plan innovado de la educación normal boliviana\"",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1969,
+          "correct": null,
+          "evidenceUrl": "https://www.lexivox.org/norms/BO-DS-8717.xhtml",
+          "note": "DS 8717 (6 April 1969) sets a new structure for the normal school system but does not name the 1963 decree, and the ministry history does not say it replaced it. No named successor: yearEnd dropped; the row stays ended."
+        }
+      ]
+    },
+    {
+      "id": "bolivia-ley-n-352-1967",
+      "verdict": "OK",
+      "current": "Creates a technical university in Trinidad and assigns it public revenues for its operation.",
+      "evidenceUrl": "https://www.lexivox.org/norms/BO-L-352.xhtml",
+      "evidenceQuote": "Con la denominación de \"General Ballivián\" créase la Universidad Técnica del Beni bajo el régimen constitucional de la autonomía universitaria."
+    },
+    {
+      "id": "bolivia-decreto-supremo-8601-1969",
+      "verdict": "OK",
+      "current": "Set the structure of regular school, adult, special and extracurricular education and divided regular schooling into basic, intermediate and middle cycles.",
+      "evidenceUrl": "https://repositorio.uasb.edu.bo/server/api/core/bitstreams/67d8aeac-ee64-49ae-8fa7-ec8298b64677/content",
+      "evidenceQuote": "cinco años para el nivel educativo básico, tres para intermedio y cuatro años para nivel medio, sistema de división de grados, que durará muchos años después hasta que llegue la reforma neoliberal de 1994",
+      "note": "The 1973 Ley de la Educación Boliviana (DS 10704) could not be read online (LexiVox returned an empty page) to check whether it repealed the decree; the ministry history ties the structure to the 1994 reform, so 1994 stays."
+    },
+    {
+      "id": "bolivia-primer-congreso-pedagogico-nacional-1969",
+      "verdict": "OK",
+      "current": "Called a national congress to examine Bolivia’s education system and propose changes.",
+      "evidenceUrl": "https://www.lexivox.org/norms/BO-DS-8903.xhtml",
+      "evidenceQuote": "Dispónese la realización del Primer Congreso Pedagógico Nacional... con el objeto de estudiar y evaluar los aspectos técnicos y pedagógicos del sistema escolar boliviano",
+      "note": "Layer changed from program to institution, as for the catalog’s 1984 Argentine pedagogical congress. The ministry history says it met in January 1970."
+    },
+    {
+      "id": "bolivia-codigo-de-la-educacion-boliviana-1955",
+      "verdict": "FIXED",
+      "current": "Declares education a supreme function of the state and makes it universal, free and compulsory, and organizes the school system and the teaching career.",
+      "proposedSummary": "Declared education a supreme function of the state and universal, free and compulsory, and organized the school system and the teaching career.",
+      "evidenceUrl": "https://www.lexivox.org/norms/BO-DL-19550120.xhtml",
+      "evidenceQuote": "Artículo 1°.- La Educación boliviana se estructura sobre las siguientes bases fundamentales: Es suprema función del Estado... Es universal, gratuita y obligatoria",
+      "note": "Flagged present-wrong (scope of compulsory schooling). Partly declined: article 1 of both the LexiVox text and the SITEAL copy says education \"Es universal, gratuita y obligatoria\"; only the commission’s preamble calls primary the one free and compulsory service. Fixed the tense (the code ended in 1994). Fixed in the authoring table."
+    }
+  ]
+}

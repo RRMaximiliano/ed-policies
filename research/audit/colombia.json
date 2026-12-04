@@ -21,6 +21,26 @@
       "title": "IIEP UNESCO SITEAL, Colombia: Perfil del país",
       "url": "https://siteal.iiep.unesco.org/pais/colombia",
       "covers": "1990s-2020s"
+    },
+    {
+      "title": "Alfredo Molano and César Vera, Evolución de la política educativa durante el siglo XX, part I",
+      "url": "https://cepaz.upn.edu.co/wp-content/uploads/2024/05/Molano-A-y-Vera-C-1982-Evolucion-de-la-Politica-Educativa-durante-el-Siglo-XX_Primera-parte-1900_1957_Centro-de-investigaciones-Universidad-Pedagogica-Nacional-1.pdf",
+      "covers": "1900-1957"
+    },
+    {
+      "title": "Archivo General de la Nación, La guerra de los manuales y la enseñanza de la historia",
+      "url": "https://observatorioagn.archivogeneral.gov.co/wp-content/uploads/2026/09/la_guerra_de_los_manuales.pdf",
+      "covers": "1870s-1990s"
+    },
+    {
+      "title": "Alba Nidia Triana Ramírez, Formación de maestros rurales colombianos",
+      "url": "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/1619/1616",
+      "covers": "1946-1994"
+    },
+    {
+      "title": "Ministerio de Educación Nacional, Normativa histórica: Decretos",
+      "url": "https://www.mineducacion.gov.co/portal/normativa/Decretos/",
+      "covers": "1904-present"
     }
   ],
   "items": [
@@ -53,19 +73,37 @@
       "id": "colombia-ministerio-de-instruccion-publica-1886"
     },
     {
-      "name": "Public Instruction Law",
+      "name": "Ley 39 de 1903",
       "year": 1903,
       "kind": "law",
-      "verdict": "held",
-      "reason": "The Council of State's 2022 unification ruling traces Law 39's territorial financing rules to the 1975 nationalization. Universidad Distrital's Historia del pensamiento pedagógico colombiano links its pedagogical principles to Law 115 in 1994. The two sources leave the date of replacement of the whole law open."
+      "verdict": "added",
+      "id": "colombia-ley-39-de-1903-1903",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 491 de 1904",
       "year": 1904,
       "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-491-de-1904-1904",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley 114 de 1913",
+      "year": 1913,
+      "kind": "law",
+      "verdict": "added",
+      "id": "colombia-ley-114-de-1913-1913",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley 17 de 1923 (Ministry of Public Instruction and Public Health)",
+      "year": 1923,
+      "kind": "law",
       "verdict": "held",
-      "reason": "The ministry's 1904 text and the 2020 Revista Historia de la Educación Colombiana study establish the implementing decree and later curricular changes. Neither the early decrees nor the 1994 general framework gives the date the whole implementing decree ceased to apply.",
-      "url": "https://www.mineducacion.gov.co/1780/articles-102515_archivo_pdf.pdf"
+      "reason": "The ministry history dates the combined portfolio to 1923. The law is chiefly an administrative reorganization across ministries and the legal effect of provisions outside education was not established.",
+      "url": "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1",
+      "period": "1900-1969"
     },
     {
       "name": "Ley 56 de 1927",
@@ -73,70 +111,246 @@
       "kind": "law",
       "verdict": "held",
       "reason": "The Judicial Branch index identifies a later repeal of Article 39, and the ministry reproduces the 1930 decree implementing compulsory schooling. The effective date of a repeal or successor for all of Law 56 remains unverified.",
-      "url": "https://www.mineducacion.gov.co/1621/article-102998.html"
+      "url": "https://www.mineducacion.gov.co/1621/article-102998.html",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1951 de 1927",
+      "year": 1927,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-1951-de-1927-1927",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1790 de 1930 (compulsory primary education)",
+      "year": 1930,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The decree set rules for compulsory primary education and school census boards. The expiration or replacement of the decree’s whole framework remains unclear.",
+      "url": "https://www.mineducacion.gov.co/1621/articles-102963_archivo_pdf.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1487 de 1932 (primary, secondary and teacher training reform)",
+      "year": 1932,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The decree defined primary, secondary and teacher training together. Separate later reforms changed each branch, without establishing a single replacement or express repeal for the instrument.",
+      "url": "https://www.mineducacion.gov.co/1621/articles-102974_archivo_pdf.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 227 de 1933 (women’s secondary and university access)",
+      "year": 1933,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The historical study identifies the extension of the 1932 secondary rules to women. The date of replacement or repeal of the amending measure remains unclear.",
+      "url": "https://www.uniatlantico.edu.co/wp-content/uploads/2024/12/Participacio%CC%81n-poli%CC%81tica-y-ciudadani%CC%81a-de-las-mujeres-en-Colombia-Barranquilla-desde-lo-local.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Ley 68 de 1935",
       "year": 1935,
       "kind": "law",
       "verdict": "present",
-      "id": "colombia-ley-68-de-1935-1935"
+      "id": "colombia-ley-68-de-1935-1935",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: same law (National University organic law), ended 1963 at Ley 65 de 1963."
+    },
+    {
+      "name": "Ley 32 de 1936 (equal admission to educational institutions)",
+      "year": 1936,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The official text establishes the admission guarantee. Bogotá’s legal database cross-references later legislation without establishing the status of the original guarantee and sanctions.",
+      "url": "https://www.mineducacion.gov.co/1621/articles-102894_archivo_pdf.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Programa de Alimentación Escolar",
       "year": 1941,
       "kind": "program",
       "verdict": "present",
-      "id": "colombia-pae"
+      "id": "colombia-pae",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: the documented PAE entry starts in 1941 (school restaurants)."
+    },
+    {
+      "name": "Ley 97 de 1945 (primary teachers’ rank and benefits)",
+      "year": 1945,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The Judicial Branch identifies the law. Later rules changed ranking boards, but did not establish the status of the law’s benefits and ranking provisions together.",
+      "url": "https://sidn.ramajudicial.gov.co/Legislacion/BusquedaExtendidaFuenteNormativa?NumeroResultados=100&page=131",
+      "period": "1900-1969"
     },
     {
       "name": "Escuelas Radiofónicas de Radio Sutatenza",
       "year": 1947,
       "kind": "program",
       "verdict": "present",
-      "id": "colombia-escuelas-radiofonicas-de-radio-sutatenza-1947"
+      "id": "colombia-escuelas-radiofonicas-de-radio-sutatenza-1947",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: same program, 1947 to 1994."
     },
     {
       "name": "Decreto 2586 de 1950",
       "year": 1950,
       "kind": "institution",
       "verdict": "present",
-      "id": "colombia-decreto-2586-de-1950-1950"
+      "id": "colombia-decreto-2586-de-1950-1950",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: same decree, the ICETEX creation decree."
+    },
+    {
+      "name": "Decreto 2242 de 1951",
+      "year": 1951,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1900-1969",
+      "reason": "Round 12 second read: an operating rule. The decree replaced the national and sectional teacher ranking boards with two boards inside the ministry and asked them to propose new ranking rules (article 4); it set no ranking rules itself, so it is internal organization of the ministry's ranking administration. Removed from the catalog."
+    },
+    {
+      "name": "Cursos Radiales para el Magisterio Rural",
+      "year": 1955,
+      "kind": "program",
+      "verdict": "added",
+      "id": "colombia-cursos-radiales-para-el-magisterio-rural-1955",
+      "period": "1900-1969"
     },
     {
       "name": "Servicio Nacional de Aprendizaje",
       "year": 1957,
       "kind": "institution",
       "verdict": "present",
-      "id": "colombia-servicio-nacional-de-aprendizaje-1957"
+      "id": "colombia-servicio-nacional-de-aprendizaje-1957",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Primer Plan Quinquenal de Educación",
+      "year": 1957,
+      "kind": "plan",
+      "verdict": "held",
+      "reason": "Sources date the planning project to 1956 and publication of the first plan to 1957. The Ministry history describes later implementation but does not establish the plan’s formal end or titled term.",
+      "url": "https://www.mineducacion.gov.co/1621/articles-208800_archivo_pdf_libro2.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 199 de 1958",
+      "year": 1958,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-199-de-1958-1958",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1637 de 1960",
+      "year": 1960,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-1637-de-1960-1960",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Ley 111 de 1960",
+      "year": 1960,
+      "kind": "law",
+      "verdict": "added",
+      "id": "colombia-ley-111-de-1960-1960",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 45 de 1962",
+      "year": 1962,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-45-de-1962-1962",
+      "period": "1900-1969"
     },
     {
       "name": "Ley 65 de 1963",
       "year": 1963,
       "kind": "law",
       "verdict": "present",
-      "id": "colombia-ley-65-de-1963-1963"
+      "id": "colombia-ley-65-de-1963-1963",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1710 de 1963",
+      "year": 1963,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-1710-de-1963-1963",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 1955 de 1963",
+      "year": 1963,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "colombia-decreto-1955-de-1963-1963",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Plan de Estudios for the primary grades of the 1963 reform",
+      "year": 1963,
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "The curriculum document is covered through Decree 1710 as the instrument setting national primary education rules.",
+      "period": "1900-1969"
+    },
+    {
+      "name": "IDB loan CO0111 (engineering instruction at Universidad de los Andes)",
+      "year": 1965,
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB confirms approval and a closed status. The public project record does not provide a closing date.",
+      "url": "https://www.iadb.org/es/proyecto/CO0111",
+      "period": "1900-1969"
+    },
+    {
+      "name": "IDB loan CO0113 (university campus construction and equipment)",
+      "year": 1966,
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB confirms approval and a closed status. The public project record does not provide a closing date.",
+      "url": "https://www.iadb.org/en/project/CO0113",
+      "period": "1900-1969"
     },
     {
       "name": "Decreto 3156 de 1968",
       "year": 1968,
       "kind": "institution",
       "verdict": "present",
-      "id": "colombia-decreto-3156-de-1968-1968"
+      "id": "colombia-decreto-3156-de-1968-1968",
+      "period": "1900-1969"
     },
     {
       "name": "Préstamo BIRF 552-CO",
       "year": 1968,
       "kind": "loan",
       "verdict": "present",
-      "id": "colombia-prestamo-birf-552-co-1968"
+      "id": "colombia-prestamo-birf-552-co-1968",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Decreto 3157 de 1968 (education ministry and sector reorganization)",
+      "year": 1968,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1976 decree repealed much of the organization chart, while Decree 878 of 1977 still cited articles 29 to 36 for regional education funds. No source established the status of the whole instrument.",
+      "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=67178",
+      "period": "1900-1969"
     },
     {
       "name": "Institutos Nacionales de Educación Media Diversificada",
       "year": 1969,
       "kind": "decree",
-      "verdict": "added",
-      "id": "colombia-institutos-nacionales-de-educacion-media-1969"
+      "verdict": "present",
+      "id": "colombia-institutos-nacionales-de-educacion-media-1969",
+      "period": "1900-1969",
+      "secondRead": "Spot-checked in the round 12 second read: same instrument, Decreto 1962 de 1969 (INEM)."
     },
     {
       "name": "Escuela Nueva",

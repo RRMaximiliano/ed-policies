@@ -10,6 +10,8 @@ const sourceLabels = {
   "gem-report-education-profiles.unesco.org": "UNESCO Global Education Monitoring Report",
   "www.uvs.edu": "Anton de Kom Universiteit van Suriname",
   "suriname.nu": "Geneeskundige School retrospective (Suriname Anda archive)",
+  "vlaanderen.be": "NARIC-Vlaanderen",
+  "imeao.com": "IMEAO schools",
   "dna.sr": "De Nationale Assemblee van Suriname",
   "gov.sr": "Government of Suriname",
   "iadb.org": "Inter-American Development Bank",
@@ -20,6 +22,7 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://suriname.nu/301ges/eeuw12.html") return "Suriname.nu historical overview";
   const hostname = new URL(url).hostname;
   return Object.entries(sourceLabels).find(([domain]) =>
     hostname === domain || hostname.endsWith(`.${domain}`))?.[1] ?? hostname;
@@ -30,6 +33,39 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 12 historical instruments.
+  {
+    name: "Suriname Law School",
+    nameLocal: "Surinaamse Rechtsschool",
+    instrument: {"type":"program","reference":"Establishment of the Surinaamse Rechtsschool"},
+    yearStart: 1948,
+    yearEnd: 1968,
+    active: false,
+    types: ["higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Opened a law school to provide a local route to legal training before its incorporation into the University of Suriname.",
+    yearUrl: "https://www.dbnl.org/tekst/kemp009gesc04_01/kemp009gesc04_01_0002.php#:~:text=In%201948%20opende%20de%20Surinaamse%20Rechtsschool",
+    yearExpect: ["In 1948 opende de Surinaamse Rechtsschool haar deuren"],
+    statusUrl: "https://www.uvs.edu/wp-content/uploads/2025/12/STUDIEGIDS-ECONOMIE-2025-2026-met-aangepast-algemeen-deel-20sept25.pdf",
+    statusExpect: ["opgericht op 1 november 1968 als voortzetting","Surinaamse Rechtsschool"],
+    note: "The historical study dates the opening. No founding instrument surfaced. The university identifies the law school as a predecessor of its initial faculty.",
+  },
+  {
+    name: "Didactic Institute",
+    nameLocal: "Didactisch Instituut",
+    instrument: {"type":"program","reference":"Establishment of the Didactisch Instituut; its secondary-teacher courses moved to the IOL under Ministerial Decision No. 7606 (G.B. 1971 No. 173)"},
+    yearStart: 1966,
+    yearEnd: 1971,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers","tertiary"],
+    summary: "Trained secondary school teachers until its courses were placed in the new Instituut voor de Opleiding van Leraren in 1971.",
+    yearUrl: "https://suriname.nu/301ges/eeuw12.html",
+    yearExpect: ["opgericht in 1966 als Didactisch Instituut"],
+    statusUrl: "https://backoffice.biblio.ugent.be/download/1270312/1270330",
+    statusExpect: ["MO-opleidingen van het didactisch","instituut zijn ondergebracht in het Instituut voor de opleiding van leraren"],
+    note: "The historical overview gives the 1966 founding and original title. No founding instrument surfaced. Round 12 second read: the university legal inventory records that Ministerial Decision No. 7606 (G.B. 1971 No. 173) placed the institute's secondary-teacher courses in the IOL instituted on 1 October 1971, which has its own entry (suriname-instituut-voor-de-opleiding-van-leraren-1971); the earlier claim of a 1969 renaming and continuous activity is replaced.",
+  },
   {
     name: "Provisional Primary Education Act of 1876",
     nameLocal: "Wet van 8 december 1876 (G.B. 1877 No. 10)",

@@ -1,0 +1,32 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "barbados-barbados-technical-institute-1953",
+      "verdict": "OVERSTATES",
+      "current": "Established a public institute that delivered technical and vocational training at craft level.",
+      "proposedSummary": "Established a government technical institute for technical and vocational training, which merged into the Samuel Jackman Prescod Polytechnic in 1972.",
+      "evidenceUrl": "https://www.sjpi.edu.bb/wp-content/uploads/2024/08/SJPI-Student-Handbook-2024-2025.pdf",
+      "evidenceQuote": "In 1972 however, additional satellite locations ... were added, when the institution was merged with the Barbados Technical Institute (BTI).",
+      "note": "Neither cited source says the institute trained at craft level; the ministry history only records that it was established in 1953."
+    },
+    {
+      "id": "barbados-education-amendment-act-1943-1943",
+      "verdict": "OK",
+      "current": "Transferred executive responsibility for education to a department headed by a director and made the Education Board advisory.",
+      "note": "Act 1943-3 created the post of Director of Education and made the Education Board advisory (UWI thesis; ministry history 1943). Section 67 of the 1981 Act, in force 31 May 1983, repeals the Education Acts. Layer institution confirmed."
+    },
+    {
+      "id": "barbados-housecraft-centre-1945",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Opened a public training centre in domestic science for women.",
+      "note": "Removed from the authoring table. A single domestic-science training centre in Bay Street with no founding instrument: a single school, which the round 12 scope excludes. Sources also disagree on its end (ministry history 1981, Smith 1982)."
+    }
+  ],
+  "spotChecks": [
+    "barbados-higher-education-loan-fund-act-1953 matches (ministry history lists the first loans under the 1953 Act; repealed by section 67 of the 1981 Act from 1983)",
+    "barbados-samuel-jackman-prescod-polytechnic-1969 matches (SJPI handbook: created 1969 as SJPP)"
+  ]
+}
