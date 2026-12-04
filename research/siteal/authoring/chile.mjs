@@ -238,7 +238,7 @@ const K = [
 const G = [
   // Round 15.
   {
-    name: "Training and Employment Statute",
+    name: "New Training and Employment Statute",
     nameLocal: "Ley 19.518",
     instrument: {"type": "law", "reference": "Ley 19.518"},
     yearStart: 1997,
