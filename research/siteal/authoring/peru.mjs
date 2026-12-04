@@ -39,6 +39,13 @@ const LEY27818 = 'https://cdn.www.gob.pe/uploads/document/file/4049767/Ley%20278
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === "ww2.fondoeditorial.uni.edu.pe") return "Universidad Nacional de Ingeniería";
+  if (h === "revistas.siep.org.pe") return "Revista Peruana de Investigación Educativa";
+  if (h === "revistas.uptc.edu.co") return "Revista Historia de la Educación Latinoamericana";
+  if (h === "www.grade.org.pe") return "Grupo de Análisis para el Desarrollo";
+  if (h === "dialnet.unirioja.es") return "THĒMIS, Revista de Derecho (Dialnet copy)";
+  if (h === "data.iadb.org") return "Inter-American Development Bank";
+  if (h === "www.essalud.gob.pe") return "EsSalud, Revista Informaciones Sociales archive";
   if (h === 'www.une.edu.pe' || u.pathname === '/une') return 'Universidad Nacional de Educación Enrique Guzmán y Valle';
   if (h === 'idbdocs.iadb.org') return 'Inter-American Development Bank';
   if (h === 'repositorio.up.edu.pe') return 'Universidad del Pacífico';
@@ -220,6 +227,123 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+  // Round 12: historical landmarks, 1900 to 1969.
+  {
+    name: "University Statute under Benavides",
+    nameLocal: "Estatuto Universitario",
+    instrument: {"type":"decree", "reference":"Estatuto Universitario de 28 de junio de 1935, en ejecución de la Ley N.º 7824"},
+    yearStart: 1935,
+    yearEnd: 1941,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Reorganized university governance and restored operations at San Marcos under a statute that removed student representation.",
+    yearUrl: "https://dialnet.unirioja.es/descarga/articulo/6269851.pdf",
+    yearExpect: ["28 de junio de 1935", "Estatuto Universitario"],
+    statusUrl: "https://dialnet.unirioja.es/descarga/articulo/6269851.pdf",
+    statusExpect: ["Ley Orgánica de Educación Pública 9359", "1941"],
+    note: "Law 7824 authorized reopening institutions. The 1935 statute set university rules that the 1941 organic law subsequently replaced.",
+    urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/07824.pdf"],
+  },
+  {
+    name: "University Statute of 1946",
+    nameLocal: "Ley N.º 10555",
+    instrument: {"type":"law", "reference":"Ley N.º 10555"},
+    yearStart: 1946,
+    yearEnd: 1949,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Established a national university statute that recognized university autonomy and gave students a role in institutional governance.",
+    yearUrl: "https://ww2.fondoeditorial.uni.edu.pe/Historia%20de%20la%20UNI%20Vol%20IV.pdf",
+    yearExpect: ["10555", "1946"],
+    statusUrl: "https://ww2.fondoeditorial.uni.edu.pe/Historia%20de%20la%20UNI%20Vol%20IV.pdf",
+    statusExpect: ["11003", "1949"],
+    note: "The 1949 decree expressly repealed the 1946 statute. The Congress scans contain the original laws and the UNI history documents their succession.",
+    urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/10555.pdf", "https://www.leyes.congreso.gob.pe/Documentos/Leyes/11003.pdf"],
+  },
+  {
+    name: "Rural School Nuclei",
+    nameLocal: "Núcleos Escolares Campesinos",
+    instrument: {"type":"program", "reference":"Proyecto de educación rural aprobado por el Congreso en 1946"},
+    yearStart: 1946,
+    active: false,
+    types: ["access", "indigenous-ed"],
+    pops: ["primary", "rural", "indigenous"],
+    summary: "Grouped rural Indigenous schools around central schools that supported satellite classrooms and provided agricultural and community education.",
+    yearUrl: "https://revistas.siep.org.pe/index.php/RPIE/es/article/download/417/377?inline=1",
+    yearExpect: ["Núcleos Escolares Campesinos", "1946"],
+    statusUrl: "https://revistas.uptc.edu.co/index.php/historia_educacion_latinamerican/article/download/10101/9724?inline=1",
+    statusExpect: ["habían dejado de operar", "1972"],
+    note: "The 1945 Arequipa declaration set out binational principles. Congress approved the Peruvian rural education project in 1946. The historical study documents that the nuclei had ceased operating by the 1972 reform without establishing an exact closure year.",
+    acronym: "NEC",
+  },
+  {
+    name: "Magisterial Palms Award",
+    nameLocal: "Condecoración de Palmas Magisteriales",
+    instrument: {"type":"decree", "reference":"Decreto Ley N.º 11192"},
+    yearStart: 1949,
+    active: true,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Establishes a national award recognizing contributions to Peruvian education.",
+    yearUrl: "https://www.gob.pe/institucion/minedu/informes-publicaciones/1307864-cronologia-historica-del-ministerio-de-educacion",
+    yearExpect: ["1949", "11192", "Palmas Magisteriales"],
+    statusUrl: "https://busquedas.elperuano.pe/dispositivo/NL/2317267-6",
+    statusExpect: ["11192", "Palmas Magisteriales"],
+    note: "The latest amending regulation cites the founding decree and governs the award.",
+  },
+  {
+    name: "Basic Sciences Department Project at San Marcos",
+    nameLocal: "Creación del Departamento de Ciencias Básicas",
+    instrument: {"type":"program", "reference":"IDB PE0070 (46/TF-PE)"},
+    yearStart: 1962,
+    yearEnd: 1970,
+    active: false,
+    types: ["financing"],
+    pops: ["tertiary"],
+    summary: "Financed laboratory equipment, advanced courses and fellowships to strengthen basic science teaching and research at San Marcos.",
+    yearUrl: "https://data.iadb.org/api/action/datastore_search?resource_id=814b7b54-477a-4c25-b3bf-6be05412069d&q=PE0070",
+    yearExpect: ["PE0070", "1962-11-15", "Basic Science Dep. Creation"],
+    statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1028574637-54121",
+    statusExpect: ["Al haberse concluido la. etapa de desembolsos", "DICIEMBRE", "1970"],
+    note: "The university’s final account reports completed disbursements and settlement of the revolving acquisition fund at the end of 1970.",
+  },
+  {
+    name: "Education Development Plan 1965-1969",
+    nameLocal: "Plan de Desarrollo Educativo, 1965-1969",
+    instrument: {"type":"plan", "reference":"Ministerio de Educación Pública, Plan de Desarrollo Educativo, 1965-1969 (Lima, 1964)"},
+    yearStart: 1964,
+    yearEnd: 1969,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Set a five-year framework for expanding primary, secondary and technical education, strengthening teacher education and organizing school supervision.",
+    yearUrl: "https://www.essalud.gob.pe/patrimonioculturaldelanacion/pdf/23-REVISTA-INFORMACIONES-SOCIALES-1964-1966.pdf",
+    yearExpect: ["Plan de des.arrollo educativo, 1965-1969", "Lima, 1964"],
+    statusUrl: "https://www.essalud.gob.pe/patrimonioculturaldelanacion/pdf/23-REVISTA-INFORMACIONES-SOCIALES-1964-1966.pdf",
+    statusExpect: ["1965-1969"],
+    note: "The contemporary bibliography dates the published plan to 1964. Its stated term ran through 1969.",
+    urls: ["https://www.une.edu.pe/Oficina_de_Calidad/wp-content/uploads/2020/12/Revista-Cantuta-19.pdf"],
+  },
+  {
+    name: "Peruvian Teachers Statute and Career Scale",
+    nameLocal: "Ley N.º 15215",
+    instrument: {"type":"law", "reference":"Ley N.º 15215"},
+    yearStart: 1964,
+    yearEnd: 1980,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
+    summary: "Set employment and career progression rules for teachers, including separate scales for credentialed and uncredentialed teachers.",
+    yearUrl: "https://www.grade.org.pe/wp-content/uploads/ddt32.pdf",
+    yearExpect: ["Ley 15215 (1964)", "Tiempo de permanencia"],
+    statusUrl: "https://www.grade.org.pe/wp-content/uploads/ddt32.pdf",
+    statusExpect: ["Ley 22875 (1980)", "Tiempo de permanencia"],
+    note: "The GRADE study compares the successive career laws. The 1980 replacement text is available as a scan in the Congress archive.",
+    urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/15215.pdf", "https://www.leyes.congreso.gob.pe/Documentos/Leyes/22875.pdf"],
+  },
+
   {
     name: "National Institute of Scholarships and Educational Credit",
     nameLocal: "Instituto Nacional de Becas y Crédito Educativo",
