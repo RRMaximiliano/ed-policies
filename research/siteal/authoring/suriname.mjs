@@ -28,6 +28,8 @@ function label(url) {
   if (url === "https://repository.overheid.nl/frbr/sgd/19041905/0000359384/1/pdf/SGD_19041905_0001135.pdf") return "Dutch States General, Suriname colonial budget for 1906, explanatory memorandum";
   if (url === "https://suriname.nu/301ges/eeuw12.html") return "Suriname.nu historical overview";
   const hostname = new URL(url).hostname;
+  if (hostname === "www.sris.sr") return "Suriname Legal Information Service";
+  if (hostname === "ub1.uvs.edu") return "Suriname Official Gazette, Anton de Kom University copy";
   return Object.entries(sourceLabels).find(([domain]) =>
     hostname === domain || hostname.endsWith(`.${domain}`))?.[1] ?? hostname;
 }
@@ -37,6 +39,39 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Academic Decree renewing the University of Suriname",
+    nameLocal: "Academisch Besluit",
+    instrument: {"type": "decree", "reference": "Staatsbesluit van 10 juli 1986, S.B. 1986 no. 39"},
+    yearStart: 1986,
+    active: true,
+    types: ["governance", "higher-ed-access"],
+    pops: ["tertiary"],
+    summary: "Renews the university’s mandate for teaching, research and public service and establishes three faculties and rules for admissions, degrees and examinations.",
+    yearUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf#page=28",
+    yearExpect: ["Academisch Besluit 1986", "S.B. 1986 no. 39"],
+    statusUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf#page=28",
+    statusExpect: ["Academisch Besluit 1986", "Vervalt bij de inwerkingtreding van de nieuwe Universiteitswet"],
+    note: "The decree was issued in 1986 with retrospective effect to October 1983. The 2026 Assembly proposal identifies this decree among the instruments whose repeal depends on enactment and commencement of a new university law.",
+    urls: ["https://www.sris.sr/wp-content/uploads/2025/08/S.B.-1986-no.-39-Academisch-besluit.pdf"],
+  },
+  {
+    name: "University of Suriname Governing Board Decree",
+    nameLocal: "Besluit Universiteitsbestuur",
+    instrument: {"type": "decree", "reference": "Staatsbesluit van 27 april 1988, S.B. 1988 no. 32"},
+    yearStart: 1988,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Reconstitutes the university’s governing board, transfers management powers from earlier bodies and requires it to evaluate academic programmes and governance.",
+    yearUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf#page=28",
+    yearExpect: ["Besluit Universiteitsbestuur van 1988", "S.B. 1988 no.32"],
+    statusUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf#page=28",
+    statusExpect: ["Besluit Universiteitsbestuur", "Vervalt bij de inwerkingtreding van de nieuwe Universiteitswet"],
+    note: "Articles 2 to 4, 11 and 12 of the Gazette decree establish a new board with university-wide authority, suspend the previous authorities and repeal the 1983 steering group. The 2026 Assembly inventory lists this decree for conditional future repeal.",
+    urls: ["https://ub1.uvs.edu/site/local/SB/SB%201988/SB%201988,%20No%2032.pdf"],
+  },
   // Nineteenth-century education instruments.
   {
     name: "Government Normal School",

@@ -7,6 +7,8 @@ function label(url) {
   if (url === "https://archive.org/download/educationalsyst04educgoog/educationalsyst04educgoog_djvu.txt") return "British Board of Education, Educational Systems of the Chief Crown Colonies, vol. 12";
   if (url === "https://ufdcimages.uflib.ufl.edu/AA/00/09/72/47/00668/1875112401.pdf") return "Trinidad Royal Gazette, proclamation confirming Ordinance No. 13 of 1875";
   const host = new URL(url).hostname.replace(/^www\./, '');
+  if (host === "mic.co.tt") return "MIC Institute of Technology";
+  if (host === "mtti.gov.tt") return "Ministry of Trade, Investment and Tourism";
   if (host === "ufdcimages.uflib.ufl.edu") return "Port-of-Spain Gazette, Board of Industrial Training notice";
   if (host === "uwispace.sta.uwi.edu") return "University of the West Indies institutional repository";
   if (host === "sta.uwi.edu") return "University of the West Indies, St. Augustine";
@@ -32,6 +34,53 @@ function label(url) {
 }
 
 const G = [
+  // Round 14 education instruments, 1970-1989.
+  {
+    name: "Metal Industries Company",
+    nameLocal: "Metal Industries Company Limited",
+    instrument: {"type": "program", "reference": "Government, UNDP/UNIDO and industry joint venture; Metal Industries Company Limited"},
+    yearStart: 1974,
+    acronym: "MIC",
+    active: true,
+    types: ["tvet"],
+    pops: ["tertiary"],
+    summary: "Provides industrial and vocational training through the public institute now known as the MIC Institute of Technology.",
+    yearUrl: "https://www.mic.co.tt/about-us/",
+    yearExpect: ["Metal Industries Company Limited", "was established in 1974 as a joint venture"],
+    statusUrl: "https://mtti.gov.tt/map/",
+    statusExpect: ["MIC-IT", "premier training provider for its Manufacturing Apprenticeship Programme"],
+    note: "The institute dates the original joint venture to 1974. The Trade Ministry names it as the training provider for the current manufacturing apprenticeship.",
+  },
+  {
+    name: "Council of Legal Education Act",
+    nameLocal: "Council of Legal Education Act",
+    instrument: {"type": "law", "reference": "Act No. 41 of 1975, Chap. 39:50"},
+    yearStart: 1975,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Incorporates the regional Council of Legal Education and gives domestic effect to provisions of the agreement that established it.",
+    yearUrl: "https://laws.gov.tt/ttdll-web2/revision/list?currentid=970&offset=0&q=educ",
+    yearExpect: ["Council of Legal Education", "Year - 1975"],
+    statusUrl: "https://laws.gov.tt/ttdll-web2/revision/list?currentid=970&offset=0&q=educ",
+    statusExpect: ["Council of Legal Education", "Chap. 39:50", "as at December 31st 2016 2006 Revised Edition"],
+    note: "The Law Revision Commission gives the original act number and year and lists the revised chapter.",
+  },
+  {
+    name: "Education (Amendment) Act, 1981",
+    nameLocal: "Education (Amendment) Act, 1981",
+    instrument: {"type": "law", "reference": "Act No. 1 of 1981, amending Chap. 39:01"},
+    yearStart: 1981,
+    active: true,
+    types: ["teacher-reform", "governance"],
+    pops: ["teachers"],
+    summary: "Revises recognition and collective bargaining rules for associations representing teachers in the Teaching Service.",
+    yearUrl: "https://laws.gov.tt/ttdll-web2/revision/download/8696?type=amendment",
+    yearExpect: ["No. 1 of 1981", "21st April, 1981", "appropriate recognised association"],
+    statusUrl: "https://laws.gov.tt/ttdll-web2/revision/download/118173?type=amendment",
+    statusExpect: ["1 of 1981", "Teaching Service Registration Recognition and Certification Board"],
+    note: "The Act records assent in April 1981. The revised principal Act carries the amendment’s union recognition provisions.",
+  },
   // Nineteenth-century education instruments.
   {
     name: "Lord Harris’s ward school system",
