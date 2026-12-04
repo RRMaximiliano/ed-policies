@@ -20,6 +20,20 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 49,
+    items: [
+      {
+        en: '63 policies from 1812 to 1987 were added, for 2,769 in all. They had been held back from the period lists because a year or end date could not be sourced; a second search in digitized gazettes, law collections and later repeal clauses found what was missing. They include Colombia\'s 1927 law on minimum compulsory schooling, Brazil\'s 1962 national education plan, Guatemala\'s 1879 constitutional guarantee of free, compulsory and secular primary instruction, Ecuador\'s 1977 Education and Culture Law and Jamaica\'s 1973 policy of free education at all levels. A second model checked each and removed or held back 19.',
+        es: 'Se agregaron 63 políticas de 1812 a 1987, para un total de 2,769. Habían quedado en espera en las listas por periodo porque no se había podido documentar un año o una fecha de término; una segunda búsqueda en gacetas digitalizadas, colecciones de leyes y cláusulas derogatorias posteriores encontró lo que faltaba. Entre ellas están la ley de Colombia de 1927 sobre la escolaridad mínima obligatoria, el plan nacional de educación de Brasil de 1962, la garantía constitucional de Guatemala de 1879 de instrucción primaria gratuita, obligatoria y laica, la Ley de Educación y Cultura de Ecuador de 1977 y la política de Jamaica de 1973 de educación gratuita en todos los niveles. Un segundo modelo revisó cada una y eliminó o dejó en espera 19.',
+      },
+      {
+        en: 'Ecuador\'s 1977 Education and Culture Law, which extended compulsory schooling from six to nine years, is rated emerging: two cohort studies find that women covered by the law completed about 0.3 more years of schooling.',
+        es: 'La Ley de Educación y Cultura de Ecuador de 1977, que extendió la escolaridad obligatoria de seis a nueve años, tiene calificación emergente: dos estudios de cohortes encuentran que las mujeres alcanzadas por la ley completaron cerca de 0.3 años más de escolaridad.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 48,
     items: [
       {
