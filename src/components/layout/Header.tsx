@@ -15,6 +15,7 @@ const GITHUB_URL = 'https://github.com/RRMaximiliano/ed-policies';
 // pathname is compared without its language prefix.
 const NAV = [
   { href: '/', label: 'browse', matches: ['/', '/policies', '/countries', '/topics', '/compare'] },
+  { href: '/colonial', label: 'colonial', matches: ['/colonial'] },
   { href: '/about', label: 'about', matches: ['/about'] },
   { href: '/contribute', label: 'contribute', matches: ['/contribute'] },
 ] as const;
