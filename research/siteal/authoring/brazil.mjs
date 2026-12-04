@@ -35,6 +35,7 @@ function label(url) {
   if (h.endsWith('camara.leg.br')) return 'Câmara dos Deputados';
   if (h === 'meb.org.br') return 'Movimento de Educação de Base';
   if (h === 'siteal.iiep.unesco.org') return 'SITEAL (IIEP-UNESCO)';
+  if (h === 'consuni.ufrj.br') return 'Universidade Federal do Rio de Janeiro';
   if (url.includes('gov.br/mec/')) return 'Ministério da Educação';
   if (url.includes('gov.br/fnde/')) return 'FNDE';
   if (url.includes('gov.br/inep/')) return 'INEP';
@@ -43,6 +44,8 @@ function label(url) {
   if (h === 'repositorio.ipea.gov.br') return 'Ipea';
   if (h === 'files.cercomp.ufg.br') return 'Universidade Federal de Goiás';
   if (h === 'periodicos.ufs.br') return 'Revista de Estudos de Cultura';
+  if (h === 'www.scielo.br' && url.includes('/j/er/')) return 'Educar em Revista (SciELO)';
+  if (h === 'www.scielo.br' && url.includes('/j/rbhe/')) return 'Revista Brasileira de História da Educação (SciELO)';
   if (h === 'www.scielo.br') return 'Educação & Realidade (SciELO)';
   return 'Governo do Brasil';
 }
@@ -215,7 +218,7 @@ const G = [
   { name: "Organic Law on Agricultural Education", nameLocal: "Lei Orgânica do Ensino Agrícola", instrument: { type: "decree", reference: "Decreto-Lei nº 9.613/1946" }, yearStart: 1946, yearEnd: 1962, active: false, types: ["tvet", "governance"], pops: ["rural", "secondary"], summary: "Organized agricultural education into two cycles and provided for technical training, agricultural teaching and shorter vocational courses.", yearUrl: "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del9613.htm", yearExpect: ["9.613, de 20 de agôsto de 1946", "Lei Orgânica do Ensino Agrícola"], statusUrl: "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm", statusExpect: ["Os cursos industrial, agrícola e comercial serão ministrados em dois ciclos", "Esta lei entrará em vigor no ano seguinte ao de sua publicação"], note: "The technical education chapter of Lei 4.024/1961 set the successor regime for industrial, agricultural and commercial secondary courses. Article 120 brought the new law into force in 1962." },
   { name: "Organic Law on Normal Education", nameLocal: "Lei Orgânica do Ensino Normal", instrument: { type: "decree", reference: "Decreto-Lei nº 8.530/1946" }, yearStart: 1946, yearEnd: 1962, active: false, types: ["teacher-reform", "governance"], pops: ["teachers", "primary"], summary: "Organized primary teacher preparation into two cycles and provided for specialization and administrator training in education institutes.", yearUrl: "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del8530.htm", yearExpect: ["8.530, de 2 de janeiro de 1946", "Lei Orgânica do Ensino Normal"], statusUrl: "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm", statusExpect: ["Da Formação do Magistério para o Ensino Primário e Médio", "A formação de docentes para o ensino primário far-se-á", "Esta lei entrará em vigor no ano seguinte ao de sua publicação"], note: "Articles 52 to 57 of Lei 4.024/1961 set the successor regime for normal education and primary teacher preparation. Article 120 brought the new law into force in 1962." },
   { name: "Organic Law on Primary Education", nameLocal: "Lei Orgânica do Ensino Primário", instrument: { type: "decree", reference: "Decreto-Lei nº 8.529/1946" }, yearStart: 1946, yearEnd: 1962, active: false, types: ["governance", "adult-ed"], pops: ["primary"], summary: "Set national rules for primary education and established a separate supplementary course for adolescents and adults.", yearUrl: "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-8529-2-janeiro-1946-458442-norma-pe.html", yearExpect: ["8.529, DE 2 DE JANEIRO DE 1946", "Lei Orgânica do Ensino Primário"], statusUrl: "https://www.planalto.gov.br/ccivil_03/leis/l4024.htm", statusExpect: ["Do Ensino Primário", "O ensino primário será ministrado, no mínimo, em quatro séries anuais", "Esta lei entrará em vigor no ano seguinte ao de sua publicação"], note: "The primary education chapter of Lei 4.024/1961 set the successor regime. The Câmara record carries no express full repeal. Article 120 brought the new law into force in 1962." },
-  { name: "National Campaign for the Advancement of Higher Education Personnel", nameLocal: "Campanha Nacional de Aperfeiçoamento de Pessoal de Nível Superior", acronym: "CAPES", instrument: {"type": "decree", "reference": "Decreto nº 29.741/1951"}, yearStart: 1951, yearEnd: 1990, active: false, types: ["higher-ed-access"], pops: ["tertiary"], summary: "Set up a commission under the education minister to run a national campaign to train specialized higher-level personnel and promote postgraduate study centres.", yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-publicacaooriginal-1-pe.html", yearExpect: ["DECRETO Nº 29.741, DE 11 DE JULHO DE 1951", "Campanha Nacional de aperfeiçoamento de pessoal de nível superior"], statusUrl: "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-norma-pe.html", statusExpect: ["Decreto nº 99678 de 8 de Novembro de 1990", "Revogada"], note: "Round 6 second read: the row records the 1951 founding decree, which instituted a campaign commission, not today's CAPES foundation. The Câmara record lists its revocation by Decreto 99.678 of November 1990; that year MP 150 extinguished CAPES, Lei 8.028/1990 recreated it, and Lei 8.405/1992 later made it a foundation. Replaces brazil-coordenacao-de-aperfeicoamento-de-pessoal-de-1951." },
+  { name: "National Campaign for the Advancement of Higher Education Personnel", nameLocal: "Campanha Nacional de Aperfeiçoamento de Pessoal de Nível Superior", acronym: "CAPES", instrument: {"type": "decree", "reference": "Decreto nº 29.741/1951"}, yearStart: 1951, yearEnd: 1964, active: false, types: ["higher-ed-access"], pops: ["tertiary"], summary: "Set up a commission under the education minister to run a national campaign to train specialized higher-level personnel and promote postgraduate study centres.", yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-publicacaooriginal-1-pe.html", yearExpect: ["DECRETO Nº 29.741, DE 11 DE JULHO DE 1951", "Campanha Nacional de aperfeiçoamento de pessoal de nível superior"], statusUrl: "https://www.gov.br/capes/pt-br/assuntos/noticias/manuscritos-e-textos-datilografados-testemunham-surgimento-da-capes", statusExpect: ["até 1964 quando, finalmente, a CAPES passa a ser oficialmente uma Coordenação", "Decreto 29.741, de 11 de julho de 1951"], urls: ["https://www2.camara.leg.br/legin/fed/decret/1950-1959/decreto-29741-11-julho-1951-336144-norma-pe.html", "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-53932-26-maio-1964-393973-publicacaooriginal-1-pe.html"], note: "Round 12 second read (flagged present-wrong, fixed): Decreto 53.932 of 26 May 1964 merged the campaign with COSUPI and PROTEC into the Coordenação do Aperfeiçoamento de Pessoal de Nível Superior with a wider mandate, and CAPES dates the end of the campaign to that year, so the row ends in 1964 rather than at the 1990 formal revocation. Round 6 second read: the row records the 1951 founding decree, which instituted a campaign commission, not today's CAPES foundation. The Câmara record lists its revocation by Decreto 99.678 of November 1990; that year MP 150 extinguished CAPES, Lei 8.028/1990 recreated it, and Lei 8.405/1992 later made it a foundation. Replaces brazil-coordenacao-de-aperfeicoamento-de-pessoal-de-1951." },
   { name: "Basic Education Movement", nameLocal: "Movimento de Educação de Base", acronym: "MEB", instrument: {"type": "program", "reference": "Decreto nº 50.370/1961"}, yearStart: 1961, yearEnd: 1991, active: false, types: ["adult-ed"], pops: ["rural", "low-income"], summary: "Committed federal backing and budget funds to the bishops' Basic Education Movement for a 1961 to 1965 plan of radio schools in the North, Northeast and Center-West.", yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-publicacaooriginal-1-pe.html", yearExpect: ["21 de março de 1961", "Movimento de Educação de Base"], statusUrl: "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-50370-21-marco-1961-390046-norma-pe.html", statusExpect: ["DECRETO Nº 50.370, DE 21 DE MARÇO DE 1961", "Decreto de 25 de Abril de 1991", "Revogada"], note: "Round 6 second read: the row is the federal decree, which the Câmara record shows revoked by the Decreto of 25 April 1991. MEB itself continues as a civil society organization of the bishops' conference (meb.org.br), outside this instrument." },
   { name: "Creation of the Ministry of Education and Public Health", nameLocal: "Ministério dos Negócios da Educação e Saúde Pública", instrument: {"type": "decree", "reference": "Decreto nº 19.402/1930"}, yearStart: 1930, yearEnd: 1937, active: false, types: ["governance"], pops: ["all"], summary: "Created a Ministry of Education and Public Health in charge of teaching, public health and hospital assistance and placed existing federal schools and services under it.", yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19402-14-novembro-1930-515729-publicacaooriginal-1-pe.html", yearExpect: ["DECRETO Nº 19.402, DE 14 DE NOVEMBRO DE 1930", "Ministério dos Negócios da Educação e Saude Pública"], statusUrl: "https://www.planalto.gov.br/ccivil_03/leis/1930-1949/l0378.htm", statusExpect: ["378, DE 13 DE JANEIRO DE 1937", "O Ministerio da Educação e Saude Publica passa a denominar-se Ministerio da Educação e Saude"], note: "Recovered in the round 6 second read. Lei 378 of January 1937 gave the ministry a new organization and name, which ends the founding decree's regime. The Câmara record also lists the decree's formal revocation by Decreto 99.678/1990." },
   { name: "Statute of Brazilian Universities", nameLocal: "Estatuto das Universidades Brasileiras", instrument: {"type": "decree", "reference": "Decreto nº 19.851/1931"}, yearStart: 1931, yearEnd: 1991, active: false, types: ["governance"], pops: ["tertiary"], summary: "Made the university the preferred form of higher education and set the aims, governing bodies and administrative organization of Brazilian universities.", yearUrl: "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19851.htm", yearExpect: ["19.851, DE 11 DE ABRIL DE 1931", "Estatuto das Universidades Brasileiras"], statusUrl: "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19851.htm", statusExpect: ["Revogado pelo Decreto nº 99.999, de 1991"], note: "Recovered in the round 6 second read. Planalto records the express revocation by Decreto 99.999 of 1991, used as yearEnd. The 1961 LDB and Lei 5.540/1968 replaced its regime in practice, but no source found names either as its successor, so the express revocation date stands." },
@@ -331,17 +334,17 @@ const G = [
     nameLocal: "Decreto nº 16.782-A",
     instrument: {"type": "decree", "reference": "Decreto nº 16.782-A"},
     yearStart: 1925,
-    yearEnd: 1991,
+    yearEnd: 1931,
     active: false,
     types: ["governance", "access"],
     pops: ["primary", "secondary", "tertiary"],
     summary: "Reorganized federal secondary and higher education, set terms for federal aid to primary schooling and established a National Department of Education.",
     yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-16782-a-13-janeiro-1925-517461-publicacaooriginal-1-pe.html",
     yearExpect: ["DECRETO Nº 16.782-A", "1925"],
-    statusUrl: "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-16782-a-13-janeiro-1925-517461-norma-pe.html",
-    statusExpect: ["Decreto nº 99999 de 11 de Janeiro de 1991", "1991"],
-    note: "The 1931 decrees superseded the secondary and university provisions and the council separately. The end date records formal repeal of the whole decree, including its other provisions.",
-    urls: ["https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19850-11-abril-1931-515692-publicacaooriginal-1-pe.html", "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19890-18-abril-1931-504631-republicacao-141247-pe.html"],
+    statusUrl: "https://www.scielo.br/j/er/a/mz9gFhhfVSGx5Zv6qGWHVLq/?lang=pt",
+    statusExpect: ["Carlos Maximiliano (1915) e João Luiz Alves (1925); Francisco Campos (1931)"],
+    note: "Round 12 second read: ended in 1931, when the Francisco Campos decrees (19.850 on the council, 19.851 and 19.890 on higher and secondary education) replaced its regime; the history of secondary reforms names the 1931 reform as the successor. The Chamber also records the formal repeal of the whole decree by Decreto 99.999 of 1991, which the row no longer uses as its end.",
+    urls: ["https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19850-11-abril-1931-515692-publicacaooriginal-1-pe.html", "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19890-18-abril-1931-504631-republicacao-141247-pe.html", "https://www2.camara.leg.br/legin/fed/decret/1920-1929/decreto-16782-a-13-janeiro-1925-517461-norma-pe.html"],
   },
   {
     name: "Creation of the National Council of Education",
@@ -361,26 +364,9 @@ const G = [
     urls: ["https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-174-6-janeiro-1936-556088-publicacaooriginal-75752-pl.html", "https://legis.senado.leg.br/norma/437836"],
   },
   {
-    name: "Reorganization of the University of Rio de Janeiro",
-    nameLocal: "Decreto nº 19.852",
-    instrument: {"type": "decree", "reference": "Decreto nº 19.852"},
-    yearStart: 1931,
-    yearEnd: 1946,
-    active: false,
-    types: ["governance"],
-    pops: ["tertiary"],
-    summary: "Reorganized the University of Rio de Janeiro, brought more federal schools into it and established its university-wide governing bodies.",
-    yearUrl: "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-19852-11-abril-1931-510363-publicacaooriginal-85620-pe.html",
-    yearExpect: ["DECRETO Nº 19.852", "11 DE ABRIL DE 1931"],
-    statusUrl: "https://www2.camara.leg.br/legin/fed/decret/1940-1949/decreto-21321-18-junho-1946-326230-publicacaooriginal-1-pe.html",
-    statusExpect: ["DECRETO Nº 21.321", "18 DE JUNHO DE 1946", "Aprova o Estatuto da Universidade do Brasil"],
-    note: "The 1937 law retained compatible provisions of the 1931 decree pending a statute. Decreto 21.321 approved the new statute in 1946 and repealed a provisional charter issued that January.",
-    urls: ["https://www2.camara.leg.br/legin/fed/lei/1930-1939/lei-452-5-julho-1937-398060-publicacaooriginal-1-pl.html", "https://consuni.ufrj.br/2012/02/07/legislacao/"],
-  },
-  {
     name: "Francisco Campos Secondary Education Reform",
     nameLocal: "Decreto nº 19.890",
-    instrument: {"type": "decree", "reference": "Decreto nº 19.890"},
+    instrument: {"type": "decree", "reference": "Decreto nº 19.890; consolidado pelo Decreto nº 21.241/1932"},
     yearStart: 1931,
     yearEnd: 1942,
     active: false,
@@ -435,7 +421,7 @@ const G = [
     active: true,
     types: ["governance", "higher-ed-access"],
     pops: ["tertiary"],
-    summary: "Authorizes a public foundation to establish and maintain the University of Brasília as an institution for higher education and research.",
+    summary: "Authorizes the federal government to set up the University of Brasília Foundation, an autonomous body charged with creating and maintaining the University of Brasília.",
     yearUrl: "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-3998-15-dezembro-1961-376850-publicacaooriginal-1-pl.html",
     yearExpect: ["LEI Nº 3.998", "15 DE DEZEMBRO DE 1961"],
     statusUrl: "https://unb.br/images/Noticias/2024/Documentos/PDA_UnB_2024_2026.pdf",
