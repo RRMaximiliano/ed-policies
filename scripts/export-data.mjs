@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Writes the catalog as downloadable files for researchers:
 //
-//   public/data/policies.json  the full catalog, byte for byte src/data/policies.json
+//   public/data/policies.json  the full catalog: src/data/policies.json with each entry's
+//                              layer from src/data/layers.json, after entryType
 //   public/data/policies.csv   one row per policy, flat fields
 //   public/data/studies.csv    one row per evaluation study of a documented policy
 //
@@ -18,12 +19,14 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadLayers, withLayers } from './lib/layers.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export const POLICY_COLUMNS = [
   'id',
   'entryType',
+  'layer',
   'name',
   'nameLocal',
   'acronym',
@@ -70,6 +73,7 @@ export function policyRows(policies, siteUrl) {
   return policies.map((p) => ({
     id: p.id,
     entryType: p.entryType,
+    layer: p.layer,
     name: p.name,
     nameLocal: p.nameLocal,
     acronym: p.acronym,
@@ -97,14 +101,20 @@ export function studyRows(policies) {
   );
 }
 
+// The downloadable JSON: each entry as stored, with its layer after entryType.
+export function catalogJson(policies) {
+  const records = policies.map(({ id, entryType, layer, ...rest }) => ({ id, entryType, layer, ...rest }));
+  return `${JSON.stringify(records, null, 2)}\n`;
+}
+
 export async function exportData({ root = ROOT, outDir = path.join(root, 'public/data') } = {}) {
   const raw = await readFile(path.join(root, 'src/data/policies.json'), 'utf8');
-  const policies = JSON.parse(raw);
+  const policies = withLayers(JSON.parse(raw), loadLayers(root));
   const siteUrl = await readSiteUrl(root);
   const policyCsv = policyRows(policies, siteUrl);
   const studyCsv = studyRows(policies);
   await mkdir(outDir, { recursive: true });
-  await writeFile(path.join(outDir, 'policies.json'), raw);
+  await writeFile(path.join(outDir, 'policies.json'), catalogJson(policies));
   await writeFile(path.join(outDir, 'policies.csv'), toCsv(POLICY_COLUMNS, policyCsv));
   await writeFile(path.join(outDir, 'studies.csv'), toCsv(STUDY_COLUMNS, studyCsv));
   return { policies: policyCsv.length, studies: studyCsv.length, outDir };

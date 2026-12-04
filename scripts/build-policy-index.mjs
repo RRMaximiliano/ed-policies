@@ -15,6 +15,8 @@
 // colonial page's data (src/data/colonial.json and colonial-independence.json) as
 // that language shows it, read through src/data/colonial.ts.
 //
+// Every entry carries its layer from src/data/layers.json (scripts/lib/layers.mjs).
+//
 // The output is gitignored and rebuilt by predev, prebuild and pretypecheck.
 // Keep INDEX_FIELDS in step with PolicyIndexEntry in src/types/policy.ts.
 
@@ -28,6 +30,7 @@ import {
   localizeColonialEntry,
   localizeIndependenceRow,
 } from './lib/localize.mjs';
+import { loadLayers, withLayers } from './lib/layers.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const input = join(root, 'src/data/policies.json');
@@ -52,6 +55,7 @@ export const INDEX_FIELDS = [
   'summaryShort',
   'entryType',
   'evidenceQuality',
+  'layer',
 ];
 
 export function toIndexEntry(policy) {
@@ -98,7 +102,7 @@ function writeIndex(file, policies) {
 }
 
 function main() {
-  const policies = JSON.parse(readFileSync(input, 'utf8'));
+  const policies = withLayers(JSON.parse(readFileSync(input, 'utf8')), loadLayers(root));
   writeIndex('policy-index.json', policies);
   writeIfChanged(join(generated, 'catalog-meta.json'), `${JSON.stringify(catalogMeta(policies))}\n`);
   for (const lang of LANGS) {

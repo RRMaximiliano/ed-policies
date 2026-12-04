@@ -68,6 +68,7 @@ test('exportData writes three files that round-trip', async () => {
   await mkdir(path.join(root, 'src/data'), { recursive: true });
   await mkdir(path.join(root, 'src/lib'), { recursive: true });
   await copyFile(FIXTURE, path.join(root, 'src/data/policies.json'));
+  await copyFile(path.join(HERE, 'fixtures/layers.json'), path.join(root, 'src/data/layers.json'));
   await writeFile(
     path.join(root, 'src/lib/site.ts'),
     "export const SITE_ORIGIN = 'https://site.test';\nexport const SITE_URL = `${SITE_ORIGIN}/base`;\n",
@@ -76,7 +77,17 @@ test('exportData writes three files that round-trip', async () => {
   const r = await exportData({ root, outDir });
   assert.deepEqual([r.policies, r.studies], [3, 2]);
 
-  assert.equal(await readFile(path.join(outDir, 'policies.json'), 'utf8'), await readFile(FIXTURE, 'utf8'));
+  // The stored entries, each with its layer after entryType.
+  const json = JSON.parse(await readFile(path.join(outDir, 'policies.json'), 'utf8'));
+  const fixture = JSON.parse(await readFile(FIXTURE, 'utf8'));
+  const withoutLayer = json.map((p) => {
+    const copy = { ...p };
+    delete copy.layer;
+    return copy;
+  });
+  assert.deepEqual(withoutLayer, fixture);
+  assert.deepEqual(json.map((p) => p.layer), ['program', 'program', 'framework']);
+  assert.deepEqual(Object.keys(json[0]).slice(0, 3), ['id', 'entryType', 'layer']);
 
   const policies = parseCsv(await readFile(path.join(outDir, 'policies.csv'), 'utf8'));
   assert.equal(policies.length, 3);
@@ -85,6 +96,7 @@ test('exportData writes three files that round-trip', async () => {
   assert.equal(policies[0].yearEnd, '');
   assert.equal(policies[0].isActive, 'true');
   assert.equal(policies[2].studyCount, '');
+  assert.equal(policies[2].layer, 'framework');
   assert.equal(policies[2].pageUrl, 'https://site.test/base/policies/brazil-ceara-lei-1');
 
   const studies = parseCsv(await readFile(path.join(outDir, 'studies.csv'), 'utf8'));
