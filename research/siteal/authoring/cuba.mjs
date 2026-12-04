@@ -33,6 +33,7 @@ const RES_16_2021 = 'https://siteal.iiep.unesco.org/sites/default/files/sit_acci
 function label(url) {
   const h = new URL(url).hostname;
   if (h === "latizzadecuba.org") return "Juan Valdés Paz, La evolución del poder en la Revolución cubana";
+  if (url === "https://www.redalyc.org/pdf/1815/181522340010.pdf") return "Ciencias Holguín (Redalyc copy)";
   if (h === "www.redalyc.org") return "Revista Varela (Redalyc copy)";
   if (h === "www.rmhe.somehide.org") return "Revista Mexicana de Historia de la Educación";
   if (h === "revistas.udenar.edu.co") return "Revista Historia de la Educación Colombiana";
@@ -57,6 +58,8 @@ if (h === 'obtienearchivo.bcn.cl') return 'Biblioteca del Congreso Nacional de C
   if (h.endsWith('mes.gob.cu')) return 'Ministerio de Educación Superior (MES)';
   if (h.endsWith('granma.cu')) return 'Granma';
   if (h === 't.me' && url.includes('/UCLVCU')) return 'Universidad Central Marta Abreu de Las Villas';
+  if (h === "centroconvivencia.org") return "Revista Convivencia";
+  if (h === "www.marxists.org") return "PCC congress report (Marxists Internet Archive copy)";
   if (h === 'www.eumed.net') return 'Revista Caribeña de Ciencias Sociales';
   if (h === 'www.ipscuba.net') return 'IPS Cuba';
   if (h.endsWith('cibercuba.com') && url.includes('/gacetaoficial/')) return 'Gaceta Oficial de la República de Cuba (copia en CiberCuba)';
@@ -468,14 +471,21 @@ const G = [
     note: "CEPAL dates the launch to 1961. Accounts describe graduation cohorts and later rural training schools. A closure or successor for the national plan remains unverified. Round 7: Historical accounts describe rural students graduating and continuing community work. No dated national closure or successor was verified. Round 9: CEPAL’s overview and contemporary coverage in Cuba Socialista identify cohorts and rural training after the launch. Neither dates national closure or a successor for the program.",
   },
   {
-    name: "Higher Institute of Education (creation resolution)", nameLocal: "Resolución Ministerial núm. 10349",
+    name: "Higher Institute of Education (creation resolution)",
+    nameLocal: "Resolución Ministerial núm. 10349",
     instrument: {"type":"decree","reference":"Resolución Ministerial núm. 10349 de 20 de abril de 1960"},
-    yearStart: 1960, active: false,
-    types: ["teacher-reform"], pops: ["teachers"],
+    yearStart: 1960,
+    yearEnd: 1963,
+    active: false,
+    types: ["teacher-reform"],
+    pops: ["teachers"],
     summary: "Created an institute to organize continuing training for teachers.",
     yearUrl: "https://www.eumed.net/libros-gratis/2013a/1295/trabajo-metodologico.html",
     yearExpect: ["Resolución Ministerial No.10349 del 20 de abril del año 1960","Instituto Superior de Educación"],
-    note: "Two accounts identify 1963 as a name change, with conflicting names for the institute. The resolution’s repeal or current validity remains unverified. Round 7: Historical accounts describe the 1963 institutional renaming without identifying repeal or continuing application of the founding resolution. Round 9: The teacher-education histories identify Resolution 10349 and the name change to ISE in 1963. Accounts of the later institutes do not identify the date when the original resolution ceased to apply.",
+    statusUrl: "https://www.eumed.net/libros-gratis/2011b/975/975.pdf",
+    statusExpect: ["1963 mediante la R/M 237/63","se reorganizó la institución y se denominó Instituto de Superación Educacional"],
+    urls: ["https://www.redalyc.org/pdf/1815/181522340010.pdf"],
+    note: "A history of in-service education names Resolution 237/63 as the reorganization of the original institute. Ciencias Holguín independently identifies the 1963 successor and distinguishes the subsequent Instituto de Perfeccionamiento Educacional.",
   },
   {
     name: "Worker and Peasant Faculties", nameLocal: "Facultades Obreras y Campesinas",
@@ -502,7 +512,6 @@ const G = [
 
   { name: 'First School Law of the Republic', nameLocal: 'Primera Ley Escolar de la República de Cuba', instrument: { type: 'law', reference: 'Ley de 8 de junio de 1909' }, yearStart: 1909, active: false, types: ['governance'], pops: ['primary'], summary: 'Set the basic rules for primary education in the Republic of Cuba.', yearUrl: MINED_HISTORY, yearExpect: ['8 de Junio de 1909 fue aprobada la Primera Ley Escolar'], note: "Held: Historical sources detail amendments in 1911, 1916, 1918 and under the 1937 Teaching Law. Searches found no text establishing full replacement or repeal. Second pass: The University of Oviedo and Cienfuegos school histories trace amendments and expansion of the law, without identifying a full repeal by the 1937 or 1959 reforms. Round 7: The histories reviewed establish later amendments and school laws. No source names a specific year when the earlier school law was fully replaced. Round 9: The Cienfuegos schooling history distinguishes the 1909 law, intervening legislation, and the 1937 Teaching Law. It does not state that the 1937 law replaced the 1909 law in full or give a repeal date." },
   { name: 'Teaching Law of 1937', nameLocal: 'Ley Docente de 1937', instrument: { type: 'law', reference: 'Ley Docente de enero de 1937' }, yearStart: 1937, active: false, types: ['governance'], pops: ['all'], summary: 'Legislated on the autonomy of the University of Havana, reorganized primary and secondary education and set up the National Council of Education and Culture.', yearUrl: MINED_HISTORY, yearExpect: ['La Ley Docente de enero de 1937'], note: "Held: MINED's history describes the law. Searches in the 1959 reform and 1961 nationalization records found no clause naming its repeal or a date for full replacement. Second pass: University historical collections and the 1959 text document the education reorganization. The reviewed material does not identify a clause repealing the Teaching Law in full. Round 7: Historical accounts describe the 1937 and 1959 frameworks, without establishing full replacement of the Teaching Law. Round 9: The Cienfuegos history and sources on Law 680 and school nationalization document the later changes. The reviewed texts do not identify the effective replacement of the Teaching Law as a whole." },
-  { name: 'Volunteer Teachers', nameLocal: 'Maestros Voluntarios', instrument: { type: 'program' }, yearStart: 1959, active: false, types: ['teacher-reform', 'access'], pops: ['primary', 'rural', 'teachers'], summary: 'Called on lower and upper secondary students to go to remote areas to teach, creating the corps of volunteer teachers.', yearUrl: MINED_TEACHER_HISTORY, yearExpect: ['En el propio 1959 se hizo un llamado', 'así nacieron los Maestros Voluntarios'], note: "Held: Sources on the first brigade and the later Maestros Populares and pedagogical schools do not give a closure or replacement date for the volunteer program. Second pass: Checked historical studies and recollections for a transfer to Maestros Populares. They document recruitment and training cohorts without giving an end for the volunteer program. Round 7: Granma identifies graduation cohorts through June 1961. The cohort dates do not establish formal closure of the volunteer program. Round 9: The historical account of the January 1961 graduation identifies a cohort. The later accounts of popular teachers and national teacher training do not give the end of the national Volunteer Teachers program." },
   { name: 'Higher Education Reform Law (1962)', nameLocal: 'Ley de Reforma de la Enseñanza Superior', instrument: { type: 'law', reference: 'Ley de 10 de enero de 1962' }, yearStart: 1962, active: true, types: ['governance'], pops: ['tertiary'], summary: 'Reforms higher education; the Education Ministry\'s November 2026 draft Education Law would repeal it.', yearUrl: MINED_DRAFT, yearExpect: ['Ley de Reforma de la Ensenanza Superior, de 10 de enero de 1962'], statusUrl: MINED_DRAFT, statusExpect: ['Ley de Reforma de la Ensenanza Superior, de 10 de enero de 1962'], note: 'No official text of the 1962 law was found online, so the summary states only what the draft law says about it. The draft\'s repeal clause is the evidence that it is in force. ' + RECHECK },
   { name: 'Primary teacher schools (Minas-Topes-Tarará plan)', nameLocal: 'Escuelas para Maestros Primarios (plan Minas-Topes-Tarará)', instrument: { type: 'program' }, yearStart: 1962, active: false, types: ['teacher-reform'], pops: ['teachers'], summary: 'Replaced the normal schools with primary teacher schools on a five-year plan taught at Minas del Frío, Topes de Collantes and Tarará.', yearUrl: MINED_TEACHER_HISTORY, yearExpect: ['en 1962, con la clausura de las Escuelas Normales', 'plan conocido como Minas-Topes-Tarará'], statusUrl: 'https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html', statusExpect: ['los planes de escuelas Minas, Topes, Tarará (1961-1974)', 'escuelas formadoras de maestros primarios (1974- 1998)'], note: 'Cuban education researchers date the model’s replacement by provincial primary teacher schools to 1974. MINED’s official history gives 1962 as the formal creation year and places the provincial transition in the early 1970s. The study dates the start of the model to 1961.', yearEnd: 1974 },
   { name: 'Workers\' Technical Training (Decree-Law 45)', nameLocal: 'Decreto-Ley 45 De la Capacitación Técnica de los Trabajadores', instrument: { type: 'decree', reference: 'Decreto-Ley 45 de 17 de julio de 1981' }, yearStart: 1981, yearEnd: 2018, active: false, types: ['tvet', 'adult-ed'], pops: ['all'], summary: 'Regulated the technical training of workers until Decree-Law 350/2017 replaced it.', yearUrl: DL_350_2017, yearExpect: ['Derogar el Decreto Ley No. 45 de 17 de julio de 1981'], statusUrl: DL_350_2017, statusExpect: ['Derogar el Decreto Ley No. 45 de 17 de julio de 1981', 'Gaceta Oficial No.13 Extraordinaria de 13 de febrero de 2018'], note: 'Decree-Law 350/2017 (third final provision) repeals Decree-Law 45 of 17 July 1981. Decree-Law 350 was signed on 25 October 2017 and published in Gaceta Oficial No. 13 Extraordinaria of 13 February 2018, so the repeal took effect in 2018.' },
@@ -595,6 +604,37 @@ const G = [
   // Ministry of Higher Education removed as out of scope. They set academic operating
   // rules (study in the distance mode, enrollment, progression, withdrawal, academic
   // records); they create no institution, program or right.
+  {
+    name: "University of Havana autonomy restoration decree-law",
+    nameLocal: "Decreto-Ley de 20 de marzo de 1936",
+    instrument: {"type":"decree","reference":"Decreto-Ley de 20 de marzo de 1936"},
+    yearStart: 1936,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Restored university autonomy at the University of Havana after its suspension in 1935.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/82/07/00055/Revista%20BNJM_1967_enero-marzo.pdf",
+    yearExpect: ["20 de marzo de 1936","Autonomía Universitaria"],
+    statusUrl: "https://centroconvivencia.org/wp-content/uploads/2024/08/REVISTA-CONVIVENCIA-No100-CARTA-PAGINAS.pdf",
+    statusExpect: ["Ley de Reforma de la Enseñanza Superior","desapareció la autonomía universitaria"],
+    note: "The Biblioteca Nacional history dates the restoration decree. The history of the 1962 overhaul identifies the end of the autonomous governance model. It does not establish the effective cessation date of this specific 1936 decree.",
+  },
+  {
+    name: "Volunteer Teachers",
+    nameLocal: "Maestros Voluntarios",
+    instrument: {"type":"program"},
+    yearStart: 1959,
+    active: false,
+    types: ["teacher-reform","access"],
+    pops: ["primary","rural","teachers"],
+    summary: "Recruited and trained volunteers to teach in remote communities.",
+    yearUrl: "https://www.mined.gob.cu/formacion-pedagogica/formacion-del-personal-pedagogico/",
+    yearExpect: ["En el propio 1959 se hizo un llamado","así nacieron los Maestros Voluntarios"],
+    statusUrl: "https://www.marxists.org/espanol/tematica/partidos/cuba/pcc/1er-congreso/informe-del-cc-al-1er-congreso.pdf",
+    statusExpect: ["maestros voluntarios","más tarde se organizaron en la Brigada de Maestros de Vanguardia"],
+    urls: ["https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F66549%2F2%2F184690.pdf&origen=BDigital"],
+    note: "MINED dates the recruitment call to 1959, before the first training cohorts of 1960. The first PCC congress report traces the volunteers into the Frank País brigade. A December 1963 speech reports that most remaining volunteers made up the brigade by then, without giving the effective transfer date.",
+  },
 ];
 
 await author({ country: 'cuba', label, dup: DUP, drop: DROP, kept: K, gaps: G });
