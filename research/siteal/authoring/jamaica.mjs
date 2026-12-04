@@ -22,6 +22,9 @@ function label(url) {
   if (host === "www.mona.uwi.edu" && url.endsWith("/entry/5517")) return "University of the West Indies, Mona";
   if (host === "uwimuseum.wordpress.com") return "University of the West Indies Museum";
   if (host === 'laws.moj.gov.jm') return 'Laws of Jamaica';
+  if (host === 'agc.gov.jm') return 'Attorney General’s Chambers of Jamaica';
+  if (host === 'moneaguecollege.edu.jm') return 'The Moneague College';
+  if (host === 'www.moa.gov.jm') return 'Ministry of Agriculture of Jamaica';
   if (host.endsWith('moey.gov.jm')) return 'Education ministry of Jamaica';
   if (host === 'jis.gov.jm') return 'Jamaica Information Service';
   if (host === 'jtc.gov.jm') return 'Jamaica Teaching Council';
@@ -58,6 +61,93 @@ export const documentedDuplicate = {
 };
 
 export const G = [
+  // Round 12 period audit.
+  {
+    name: "Government Farm School", nameLocal: "Government Farm School",
+    instrument: {"type":"program"},
+    yearStart: 1910, yearEnd: 1982, active: false,
+    types: ["tvet","governance"], pops: ["tertiary"],
+    summary: "Opened a public farm school for agricultural training that later operated as the Jamaica School of Agriculture.",
+    yearUrl: "https://www.moa.gov.jm/content/minister-shaw-addresses-case-students-109th-anniversary-celebration-founders%E2%80%99-day",
+    yearExpect: ["Government Farm School, was founded on January 25, 1910"],
+    statusUrl: "https://jis.gov.jm/case-commemorate-105th-anniversary/",
+    statusExpect: ["the name was changed to Jamaica School of Agriculture, which was closed in 1982"],
+    note: "The agriculture ministry dates the founding to 25 January 1910. No original founding text was located. The Jamaica Information Service identifies the 1942 change as a renaming and records the school’s closure in 1982.",
+  },
+  {
+    name: "Secondary Education Law (1914)", nameLocal: "Secondary Education Law, 1914",
+    instrument: {"type":"law","reference":"Law No. 34 of 1914"},
+    yearStart: 1914, active: false,
+    types: ["governance","access"], pops: ["secondary"],
+    summary: "Gave the Jamaica Schools Commission oversight of public secondary schooling and provided for establishing schools in underserved population centres.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+    yearExpect: ["The Secondary Education Law, 1914","LAW 34"],
+    statusUrl: "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+    statusExpect: ["created the Education Authority to replace the Jamaica Schools Commission and the Board of Education"],
+    note: "The 1914 law gives the Schools Commission central oversight. Dilworth identifies the consolidated Education Law that replaced it with the Education Authority. The date of the successor’s promulgation was not established between the 1949 teachers’ journal reference and the 1950 Government Printer edition.",
+  },
+  {
+    name: "Elementary Education Law (1914)", nameLocal: "Elementary Education Law, 1914",
+    instrument: {"type":"law","reference":"Law No. 35 of 1914"},
+    yearStart: 1914, active: false,
+    types: ["governance","access"], pops: ["primary"],
+    summary: "Reorganized public elementary schooling under a Board of Education and made provision for school inspection and management.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/06/39/18/00076/Laws%20of%20Jamaica%201914%20pdf%20Opt.pdf",
+    yearExpect: ["The Elementary Education Law, 1914","JAMAICA—LAW 35 OF 1914"],
+    statusUrl: "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+    statusExpect: ["created the Education Authority to replace the Jamaica Schools Commission and the Board of Education","Education Law, Chapter 106"],
+    note: "The 1914 law sets the elementary framework and specifies the Board’s powers. Dilworth traces the Board’s replacement and quotes the successor Education Law’s rules for elementary schools. The date of the successor’s promulgation was not established between the 1949 teachers’ journal reference and the 1950 Government Printer edition.",
+  },
+  {
+    name: "Teachers’ Pensions Act", nameLocal: "Pensions (Teachers) Act",
+    instrument: {"type":"law","reference":"Pensions (Teachers) Act (1947)"},
+    yearStart: 1947, yearEnd: 2018, active: false,
+    types: ["teacher-reform"], pops: ["teachers"],
+    summary: "Set eligibility and payment rules for pensions, gratuities and other allowances for teachers.",
+    yearUrl: "https://laws.moj.gov.jm/library/statute/the-pensions-teachers-act",
+    yearExpect: ["Pensions (Teachers) Act","November 21, 1947"],
+    statusUrl: "https://agc.gov.jm/wp-content/uploads/2017/12/Acts-2017-Dec-Update.pdf",
+    statusExpect: ["The Pensions (Public Service) Act","the Pensions (Teachers) Act and the Provident Fund Act"],
+    urls: ["https://jis.gov.jm/house-approves-pension-reform-grants-early-retirement-with-full-benefits-for-public-officers/"],
+    note: "The Ministry of Justice gives the Act’s operational date in 1947. Section 39 of the Public Service Act repealed it. The Ministry of Finance dates commencement of the repealer to 1 April 2018.",
+  },
+  {
+    name: "Moneague teacher training college", nameLocal: "Moneague Emergency Training College",
+    instrument: {"type":"program"},
+    yearStart: 1956, active: true,
+    types: ["teacher-reform","governance"], pops: ["tertiary","teachers"],
+    summary: "Trains teachers at a public college established to prepare primary school teachers.",
+    yearUrl: "https://www.ucj.org.jm/wp-content/uploads/2017/07/IIEP-UNESCO-UCJ-Jamaica-Integrated-HE-FLP-FINAL-October-20-2021.pdf",
+    yearExpect: ["Moneague College","established as a teacher-training institution in 1956"],
+    statusUrl: "https://moneaguecollege.edu.jm/student-orientation/",
+    statusExpect: ["Since its establishment in 1956","teacher education","multidisciplinary tertiary institution"],
+    note: "Dilworth reports the original emergency college name in 1960. The university council and IIEP date its opening to 1956. The college reports that teacher education continued as it broadened its offering in 1993. No original founding text was located.",
+  },
+  {
+    name: "National Plan for Jamaica 1957-1967 (education provisions)", nameLocal: "A National Plan for Jamaica 1957-1967",
+    instrument: {"type":"plan","reference":"Central Planning Unit, A National Plan for Jamaica 1957-1967"},
+    yearStart: 1957, yearEnd: 1967, active: false,
+    types: ["access","governance"], pops: ["primary","secondary"],
+    summary: "Set a national development agenda that included extending post-primary education.",
+    yearUrl: "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+    yearExpect: ["A National Plan for Jamaica 1957-1967, Government Printer","Post-Primary Education"],
+    statusUrl: "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+    statusExpect: ["A National Plan for Jamaica 1957-1967, Government Printer"],
+    note: "Dilworth cites the 1957 Government Printer edition and reviews the plan’s education provisions. The end year follows the term in the plan’s title.",
+  },
+  {
+    name: "Merger of Jamaica’s Ministry and Department of Education", nameLocal: "Education (Amendment) Law, 1958",
+    instrument: {"type":"law","reference":"Law No. 18 of 1958"},
+    yearStart: 1958, yearEnd: 1965, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Merged the Ministry of Education and the Education Department and transferred the former director’s statutory functions to the minister.",
+    yearUrl: "https://open.bu.edu/server/api/core/bitstreams/b909d6de-2d12-4ce3-b278-c18df3fea8fc/content",
+    yearExpect: ["In March of 1958 the Education Law was amended","Education Law - No. 18"],
+    statusUrl: "https://laws.moj.gov.jm/library/statute/the-education-act",
+    statusExpect: ["An act to repeal the education law"],
+    note: "Dilworth cites the 1958 amending law and reproduces the Ministry’s 1959 account of the merger. The 1965 Education Act repealed the amended Education Law, Chapter 106.",
+  },
+
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
   // jamaica-education-act-1965

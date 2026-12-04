@@ -21,6 +21,26 @@
       "title": "World Bank, Haiti project portfolio",
       "url": "https://search.worldbank.org/api/v2/projects?format=json&rows=500&countrycode_exact=HT",
       "covers": "1956-2026"
+    },
+    {
+      "title": "Government of Haiti, Chronological Index of Haitian Legislation, education section",
+      "url": "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+      "covers": "1804-2000"
+    },
+    {
+      "title": "United Nations, Mission to Haiti, education chapter",
+      "url": "https://digitallibrary.un.org/record/4012986/files/UNST_ECA%2802%29_H2-EN.pdf?ln=en",
+      "covers": "1931-1949"
+    },
+    {
+      "title": "Le Moniteur, education administration reform of October 1946",
+      "url": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
+      "covers": "1941-1946"
+    },
+    {
+      "title": "Le Moniteur, reorganization of literacy and teacher education",
+      "url": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",
+      "covers": "1945-1969"
     }
   ],
   "items": [
@@ -47,7 +67,8 @@
       "verdict": "held",
       "reason": "The 1901 gazette identifies the law and its repeal of the 1860 law. The government’s UNESCO legal report and the available school administration guide did not establish a dated repeal or current operative application of the 1901 law.",
       "sourceUrl": "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
-      "url": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/00928/1901-11-11.pdf"
+      "url": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/00928/1901-11-11.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Law reorganizing primary education",
@@ -56,35 +77,157 @@
       "verdict": "held",
       "reason": "The 1920 Revue pédagogique dates promulgation to 19 August 1919. St-Fort’s history distinguishes that reform from the later urban and rural changes under Dartigue but gives no system-wide repeal date.",
       "sourceUrl": "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
-      "url": "https://education.persee.fr/doc/revpe_2021-4111_1920_num_76_1_10354"
+      "url": "https://education.persee.fr/doc/revpe_2021-4111_1920_num_76_1_10354",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Technical Service of Agriculture and Vocational Education",
+      "year": 1923,
+      "kind": "institution",
+      "verdict": "held",
+      "reason": "The agriculture ministry’s retrospective dates creation to 1923, while a history dates the administrative decision to December 1922. The 1931 transfer is documented, but the promulgation or decision that established the institution was unavailable.",
+      "sourceUrl": "https://www.haitidocs.org/doc/marndr-2011-plan-directeur-vulgarisation-agricole",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Central School of Agriculture founding law",
+      "year": 1924,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "Bellegarde dates the founding law to 25 February. A period account identifies an August 1943 decree-law governing the school, but a text establishing the extent or date of supersession was unavailable.",
+      "sourceUrl": "https://classiques.uqam.ca/classiques/bellegarde_dantes/Nation_haitienne/Nation_haitienne.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "National Service for Agricultural Production and Rural Education reorganization",
+      "year": 1931,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "Bellegarde traces the reorganized service to three presidential orders in 1931 and a confirming law in 1932. A source identifying the effective creation instrument and the succession of that specific instrument was unavailable.",
+      "sourceUrl": "https://classiques.uqam.ca/classiques/bellegarde_dantes/Nation_haitienne/Nation_haitienne.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Rural schooling and agricultural production law of 30 September 1935",
+      "year": 1935,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The 1945 and 1947 gazettes cite the 1935 law. The later measures transferred school functions, but the date that the agricultural service’s governing law ceased to operate could not be established.",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05861/08-21-1947.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "First Higher Normal School order",
+      "year": 1939,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "haiti-arrete-du-4-mai-1939-instituant-une-ecole-1939",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05864/09-01-1947.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Directorate for Urban Education founding decree-law",
+      "year": 1941,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The index distinguishes the 29 September founding instrument from the 30 September urban education law. The 1946 and 1947 statutes reorganized school administration, but the original 1941 text and the date at which the founding decree was superseded were unavailable.",
+      "sourceUrl": "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "First Literacy Campaign",
       "year": 1944,
       "kind": "program",
       "verdict": "present",
-      "id": "haiti-campagne-de-desanalphabetisation-1944"
+      "id": "haiti-campagne-de-desanalphabetisation-1944",
+      "period": "1900-1969"
     },
     {
       "name": "University of Haiti reorganization (1944)",
       "year": 1944,
       "kind": "decree",
       "verdict": "present",
-      "id": "haiti-decret-loi-du-27-decembre-1944-1944"
+      "id": "haiti-decret-loi-du-27-decembre-1944-1944",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Department of National Education founding decree-law",
+      "year": 1945,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The gazette shows the renamed department gained oversight of education at every level. The 1946 and 1947 laws reorganized its directorates, but a source establishing when the departmental decree-law ceased to operate was unavailable.",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05649/11-01-1945.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Transfer of rural schools to the Department of National Education",
+      "year": 1945,
+      "kind": "decree",
+      "verdict": "held",
+      "reason": "The 1946 law cites the 14 December 1945 decree-law transferring rural schools from the agriculture department. It recognizes the transfer without identifying the legal endpoint of the earlier instrument.",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "National School Administration Reform Law (1946)",
+      "year": 1946,
+      "kind": "law",
+      "verdict": "added",
+      "id": "haiti-loi-du-15-octobre-1946-reformant-l-enseignement-1946",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Marbial Valley Fundamental Education Project",
       "year": 1947,
       "kind": "program",
       "verdict": "present",
-      "id": "haiti-projet-pilote-d-education-de-base-de-la-vallee-1947"
+      "id": "haiti-projet-pilote-d-education-de-base-de-la-vallee-1947",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Directorate General of National Education reorganization",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The August 1947 gazette replaces the directorate framework and unifies rural and urban services. Later texts alter those structures. The date at which this law was superseded could not be established.",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05861/08-21-1947.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Higher Normal School founding law",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "added",
+      "id": "haiti-loi-du-28-juillet-1947-creant-une-ecole-normale-1947",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05864/09-01-1947.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "National Adult Education Campaign law",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The 1947 index identifies legislation organizing a countrywide campaign, and the 1969 decree cites earlier literacy legislation. A source establishing the campaign’s end separately from the Marbial pilot was unavailable.",
+      "sourceUrl": "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+      "period": "1900-1969"
+    },
+    {
+      "name": "Nationalization of the School of Applied Sciences as the Polytechnic School of Haiti",
+      "year": 1947,
+      "kind": "law",
+      "verdict": "held",
+      "reason": "The index identifies the 13 September law placing the school within the university. A source establishing the school’s subsequent legal succession was unavailable.",
+      "sourceUrl": "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "Adult Literacy Campaign (1958)",
       "year": 1958,
       "kind": "program",
       "verdict": "present",
-      "id": "haiti-campagne-d-alphabetisation-des-adultes-1958"
+      "id": "haiti-campagne-d-alphabetisation-des-adultes-1958",
+      "period": "1900-1969"
     },
     {
       "name": "Compulsory School Attendance Decree",
@@ -93,28 +236,43 @@
       "verdict": "held",
       "reason": "The government’s UNESCO legal report identifies the 8 December 1960 decree. The 1982 education reform and recent administration materials did not identify it as repealed or currently operative.",
       "sourceUrl": "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
-      "url": "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf"
+      "url": "https://www.unesco.org/education/edurights/media/resources/file/20161216_Haiti.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "State University of Haiti (creation decree)",
       "year": 1960,
       "kind": "decree",
       "verdict": "present",
-      "id": "haiti-decret-du-16-decembre-1960-1960"
+      "id": "haiti-decret-du-16-decembre-1960-1960",
+      "period": "1900-1969"
     },
     {
       "name": "National Office of Community Education (creation law)",
       "year": 1961,
       "kind": "law",
       "verdict": "present",
-      "id": "haiti-loi-du-14-septembre-1961-1961"
+      "id": "haiti-loi-du-14-septembre-1961-1961",
+      "period": "1900-1969"
     },
     {
       "name": "National Office for Literacy and Community Action (creation decree)",
       "year": 1969,
       "kind": "decree",
-      "verdict": "present",
-      "id": "haiti-decret-du-23-janvier-1969-1969"
+      "verdict": "present-wrong",
+      "id": "haiti-decret-du-23-janvier-1969-1969",
+      "period": "1900-1969",
+      "reason": "The instrument reference cites Le Moniteur nº 10. The 30 January 1969 issue carrying the decree is nº 9.",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf"
+    },
+    {
+      "name": "Faculty of Letters and Pedagogy founding decree",
+      "year": 1969,
+      "kind": "decree",
+      "verdict": "added",
+      "id": "haiti-decret-du-23-janvier-1969-creant-la-faculte-des-1969",
+      "sourceUrl": "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",
+      "period": "1900-1969"
     },
     {
       "name": "National Institute of Vocational Training",

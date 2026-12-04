@@ -59,6 +59,9 @@ function label(url) {
   const h = u.hostname;
   if (h === 'oei.int') return 'Organization of Ibero-American States';
   if (h === 'do.vlex.com') return 'Dominican Official Gazette (vLex copy)';
+  if (h === 'bibliotecaunapec.blob.core.windows.net') return 'Universidad APEC library';
+  if (h === 'proetp2.edu.do') return 'PROETP II higher education report';
+  if (h === 'www.isa.edu.do') return 'Universidad ISA';
   if (h === "biblioteca.isfodosu.edu.do") return "ISFODOSU library (SEESCyT and IESALC legislative history)";
   if (h === "unicda.edu.do") return "Universidad Dominico Americana (Law 139-01 copy)";
   if (h === "graduacion.pucmm.edu.do") return "Pontificia Universidad Católica Madre y Maestra";
@@ -187,6 +190,69 @@ const K = [
 
 // ---------- national policies SITEAL lacks ----------
 const G = [
+  // Round 12 period audit.
+  {
+    name: "Organic Law on Public Instruction (1918)", nameLocal: "Ley Orgánica de Enseñanza Pública",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 145, 5 de abril de 1918"},
+    yearStart: 1918, yearEnd: 1951, active: false,
+    types: ["governance"], pops: ["all"],
+    summary: "Organized public instruction into primary, secondary, normal, vocational, special and university branches.",
+    yearUrl: "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+    yearExpect: ["Ley Orgánica de Enseñanza Pública","1918"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["quedan derogad>ts la L<ly Orgánica de Enseñanza Pública"],
+    note: "Order 145 promulgated several separately titled laws. Article 89 of Law 2909 expressly repealed this organic law alongside the administration and general studies laws.",
+  },
+  {
+    name: "General Studies Law (1918)", nameLocal: "Ley General de Estudios",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 145, 5 de abril de 1918"},
+    yearStart: 1918, yearEnd: 1951, active: false,
+    types: ["governance","curriculum"], pops: ["all"],
+    summary: "Set the courses of study for primary, secondary, teacher training, vocational, special and university education.",
+    yearUrl: "https://www.oecd.org/content/dam/oecd/es/publications/reports/2008/02/reviews-of-national-policies-for-education-dominican-republic-2008_g1gh8ddf/9789264043756-es.pdf",
+    yearExpect: ["Ley General de Estudios","1918"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["Enseñanza Pública y la Ley General de","del 5 de abril de 1918"],
+    note: "Article 89 of Law 2909 expressly repealed the 1918 law and Law 418, which it describes as a modification of the earlier law.",
+  },
+  {
+    name: "University Teaching Law (1918)", nameLocal: "Ley para la Enseñanza Universitaria",
+    instrument: {"type":"law","reference":"Orden Ejecutiva núm. 145, 5 de abril de 1918"},
+    yearStart: 1918, yearEnd: 1937, active: false,
+    types: ["governance"], pops: ["tertiary"],
+    summary: "Organized university teaching by defining the faculties and governing bodies of the University of Santo Domingo.",
+    yearUrl: "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+    yearExpect: ["Ley para la Enseñanza Universitaria","1918"],
+    statusUrl: "https://proetp2.edu.do/wp-content/uploads/2019/11/EduSuperior.-Producto1-1.pdf",
+    statusExpect: ["Ley Orgánica Universitaria No. 1398","1937"],
+    note: "The education-sector report traces university governance from the 1918 law to the organic university law of 1937, which reorganized the faculties. No express repeal clause for the university law was located.",
+  },
+  {
+    name: "General Studies Law amendment (1932)", nameLocal: "Ley núm. 418",
+    instrument: {"type":"law","reference":"Ley núm. 418, 5 de diciembre de 1932"},
+    yearStart: 1932, yearEnd: 1951, active: false,
+    types: ["governance","curriculum"], pops: ["all"],
+    summary: "Revised the statutory framework for courses of study established by the 1918 General Studies Law.",
+    yearUrl: "https://bibliotecaunapec.blob.core.windows.net/tesis/TPG_CI_MRH_06_2018_ET180316.pdf",
+    yearExpect: ["Ley 418 del 5 de diciembre del 1932"],
+    statusUrl: "https://bibliotecadelcongreso.gob.do/leyes/1951_Tomo1.pdf",
+    statusExpect: ["que de la última hiciera la Ley N9 418"],
+    note: "Article 89 of Law 2909 expressly repealed Law 418 along with the 1918 law that it modified.",
+  },
+  {
+    name: "Founding agreement for the Higher Institute of Agriculture", nameLocal: "Acuerdo de creación del Instituto Superior de Agricultura",
+    acronym: "ISA",
+    instrument: {"type":"program","reference":"Acuerdo del 3 de agosto de 1962 entre el Estado dominicano, APEDI y USAID"},
+    yearStart: 1962, yearEnd: 1986, active: false,
+    types: ["governance","tvet"], pops: ["tertiary"],
+    summary: "Established a higher institute for training in agriculture and related fields through an agreement with APEDI and USAID.",
+    yearUrl: "https://www.isa.edu.do/sobre-isa/?section=historia",
+    yearExpect: ["03 de agosto de 1962","firma del acuerdo que deja establecido al Instituto Superior de Agricultura"],
+    statusUrl: "https://biblioteca.isfodosu.edu.do/opac-tmpl/files/tc/17305-EvolucionyorientacionesdelalegislacionenlaeducacionsuperiorDominicana.pdf",
+    statusExpect: ["obtuvo categoría de Universidad","30 de julio de 1986"],
+    note: "The institution and a Senate resolution identify the public-private founding agreement. The education ministry and IESALC distinguish that institute from the degree-granting institution recognized by Decree 651 in 1986. The original agreement was unavailable.",
+  },
+
   // Historical additions through 1969.
   // Existing catalog entries skipped as duplicates:
   // dominican-republic-ley-organica-de-educacion-1951 and dominican-republic-ley-5778-1961
