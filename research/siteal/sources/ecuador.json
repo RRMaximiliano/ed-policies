@@ -9,6 +9,25 @@
       "2340/OC-EC": true
     }
   },
+  "https://academiahistoria.org.ec/index.php/boletinesANHE/article/download/261/562/1091": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "18 de abril de 1969 se publica": false,
+      "69-05": false
+    },
+    "error": "curl: (6) Could not resolve host: academiahistoria.org.ec"
+  },
+  "https://aps.pt/wp-content/uploads/2017/08/tematica_DPR45f990cfec622_1-1.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "La primera Ley de Escalafón fue dictada en 1938": true,
+      "fue derogada en corto tiempo": true
+    }
+  },
   "https://archivo.asambleanacional.gob.ec/index.php/ley-1981-1983": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -58,6 +77,46 @@
     "fetchedAt": "2026-12-01",
     "checks": {}
   },
+  "https://biblio.flacsoandes.edu.ec/libros/digital/39605.pdf": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "plan ecuatoriano de educación 1964-1973": false,
+      "plan quinquenal de educación 1973-1977": false
+    }
+  },
+  "https://biblioteca.bne.gob.ec/cgi-bin/koha/opac-search.pl?q=an%3A18323": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Edición oficial arreglada de acuerdo con el decreto legislativo de 21 de octubre de 1912": false,
+      "Ley orgánica de instrucción pública": false,
+      "decreto legislativo de 21 de octubre de 1912": false
+    }
+  },
+  "https://biblioteca.corteconstitucional.gob.ec/opac-tmpl/bootstrap/docs/LVS-Apuntes-Universidad.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "La referida ley se expide el 27 de enero de 1938": true,
+      "En 1938 se reafirma y consolida la autonomía universitaria": true,
+      "Las Universidades y la Junta Universitaria de Loja son autónomas": true,
+      "El 30 de Marzo de 1964 la Junta Militar de Gobierno expide": true,
+      "una Ley Orgánica de Educación Superior": true,
+      "Ley Orgánica de Educación Superior": true,
+      "de 8 de Enero de 1965": true,
+      "nueva ley de Educación Superior": true,
+      "ALGUNAS DE LAS DISPOSICIONES FUNDAMENTALES DE LA LEY DE EDUCACION SUPERIOR DE 1966": true,
+      "31 de Mayo de 1966": true,
+      "El 30 de Diciembre de 1964": true,
+      "reformas,codificadas": true,
+      "Quedan derogadas la Ley de Educación Superior dictada el 30 de": true,
+      "6 de Abril de 1966": true
+    }
+  },
   "https://biologia.epn.edu.ec/index.php/galeria-home/historia": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -65,6 +124,33 @@
     "checks": {
       "Esta reapertura duró, apenas, algo más de dos años, hasta mayo de 1937": true,
       "se reincorpora las funciones de la Escuela Politécnica a la Facultad de Ciencias": true
+    }
+  },
+  "https://books.google.com/books/about/Ley_org%C3%A1nica_de_instrucci%C3%B3n_p%C3%BAblica.html?id=SEoXAAAAYAAJ": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1906": true,
+      "Ley Orgánica de Instrucción Pública": true
+    }
+  },
+  "https://books.google.com/books/about/Plan_ecuatoriano_de_educaci%C3%B3n.html?id=t7gX0QEACAAJ": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1964": true,
+      "Plan ecuatoriano de educación": true
+    }
+  },
+  "https://ccpe.org.ec/wp-content/uploads/2026/08/Ley-de-Contadores.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "fue sustituida por la Ley de Carrera Docente y Escalafón del Magisterio": true,
+      "16-ago-1990": true
     }
   },
   "https://ces.gob.ec/wp-content/uploads/2019/10/Reglamento-General-a-la-LOES.pdf": {
@@ -76,6 +162,17 @@
       "Reglamento General a la Ley Orgánica de Educación Superior": false
     },
     "error": "curl: (28) Failed to connect to ces.gob.ec port 443 after 20002 ms: Timeout was reached"
+  },
+  "https://cortenacional.gob.ec/cnj/images/pdf/sentencias/laboral/2013/R44-2013-J1235-2009.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Escalafón del Magisterio dictada mediante Decreto Supremo No. 2 de 10 de enero de 1938": false,
+      "18 de noviembre de 1944": false,
+      "Sueldos del Magisterio Nacional": false
+    },
+    "error": "curl: (6) Could not resolve host: cortenacional.gob.ec"
   },
   "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22EC-L1018%22%7D": {
     "status": 200,
@@ -214,6 +311,33 @@
       "04/30/81": true,
       "ECUADOR FIRST EDUCATION PROJECT": true,
       "approval was obtained in June, 1968": true
+    }
+  },
+  "https://dspace.uazuay.edu.ec/bitstream/datos/6911/1/12866.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "se mantuvo hasta 1938": true,
+      "Ley de Educación Primaria y Secundaria": true
+    }
+  },
+  "https://dspace.utpl.edu.ec/bitstream/123456789/10913/1/Tapia_Segura_Silvia_Gabriela.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "69-09, del 18 de abril de 1969": true,
+      "Instituto Tecnológico Superior de Chimborazo": true
+    }
+  },
+  "https://dspace.utpl.edu.ec/bitstream/123456789/5604/3/UTPL_Gualpa_Parra_Douglas_Oscar_371X2564.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley de Escalafón y Sueldos del Magisterio Nacional": true,
+      "se expidió en agosto de 1990": true
     }
   },
   "https://educacion.gob.ec/wp-content/plugins/download-monitor/download.php?force=0&id=19983": {
@@ -480,6 +604,25 @@
       "MINEDUC-MINEDUC-2023-00010-A": false
     }
   },
+  "https://esilecstorage.s3.amazonaws.com/biblioteca_silec/REGOFPDF/2017/3D24737A108F74D21AE82665518AF991F32BC549.pdf": {
+    "status": 403,
+    "contentType": "application/xml",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 69-09": false,
+      "modificado por Decreto 1223": false
+    }
+  },
+  "https://espoch.edu.ec/wp-content/uploads/2025/10/Plan-Estrategico-de-Desarrollo-Institucional-2025-2026.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "69-09": false,
+      "Instituto Superior Tecnológico Chimborazo": false
+    },
+    "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
+  },
   "https://evaluaciones.evaluacion.gob.ec/BI/historico-ser-bachiller/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -497,6 +640,84 @@
     "checks": {
       "Registro Oficial No. 187 de 21 de abril de 2020": true,
       "Ley Orgánica de Alimentación Escolar": true
+    }
+  },
+  "https://idus.us.es/server/api/core/bitstreams/a5518b50-1d20-408e-968a-cbf16eff7a58/content": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "en 1948, el Gobierno de Galo Plaza": true,
+      "estableció el SAEC": true,
+      "fue clausurado cuatro años más tarde": true,
+      "Velasco Ibarra (1952-1956)": true
+    }
+  },
+  "https://oig.cepal.org/sites/default/files/2011_leyeducintercultural_ecu.pdf": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto Supremo 719": false,
+      "financiar la jubilación de los profesores": false
+    }
+  },
+  "https://repositorio.bne.gob.ec/xmlui/handle/34000/18550?show=full": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1906": false,
+      "Ley Orgánica de Instrucción Pública": false
+    }
+  },
+  "https://repositorio.flacsoandes.edu.ec/bitstream/10469/11198/2/CCE-REE-V18-N56-1965.pdf": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ambulante de Educación Campesina": false,
+      "1948 a 1952": false,
+      "el cambio de Gobierno determinó": false,
+      "liquidación": false,
+      "Velasco": false
+    }
+  },
+  "https://repositorio.iaen.edu.ec/bitstream/24000/5047/6/Tesis%20Rodrigo%20Reinoso%20%28Yolanda%20Torres%29.pdf": {
+    "status": 503,
+    "contentType": "text/html; charset=iso-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1964a Plan Ecuatoriano de Educación 1964-1973": false,
+      "Plan Decenal de Educación (1964-1973)": false
+    }
+  },
+  "https://repositorio.iaen.edu.ec/bitstream/24000/6374/1/DEL%20POZO%20HERNAN.pdf": {
+    "status": 503,
+    "contentType": "text/html; charset=iso-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "El 21 de octubre de 1912": false,
+      "La verdaderamente nueva ley": false,
+      "se dictó en 1938": false
+    }
+  },
+  "https://repositorio.puce.edu.ec/bitstreams/b11fa534-750f-4ac3-a57b-486cb20018c1/download": {
+    "status": 200,
+    "contentType": "application/pdf;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "plan ecuatoriano de educación 1964-1973": true,
+      "plan quinquenal de educación 1973-1977": true
+    }
+  },
+  "https://repositorio.uasb.edu.ec/server/api/core/bitstreams/58cf4192-9a45-4fe9-b0fc-0b61c2d75f32/content": {
+    "status": 403,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "junio de 1937": false,
+      "Ley de Educación Superior": false
     }
   },
   "https://repositorio.uasb.edu.ec/server/api/core/bitstreams/e65ed1f5-b396-4082-8943-8ae18955361c/content": {
@@ -519,10 +740,18 @@
       "en 1925, obtuvo completa autonomía en lo técnico y en lo administrativo": true
     }
   },
+  "https://repositorio.uisek.edu.ec/bitstream/123456789/73/1/La%20falta%20de%20limites%20a%20la%20autonom%C3%ADa%20universitaria.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "una nueva Ley de Educación Superior fue promulgada en 1971": true
+    }
+  },
   "https://revistadigital.uce.edu.ec/index.php/anales/article/download/1352/1320": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "mediante decreto del día 6 octubre de 1925, la Ley de Educación Superior": true,
       "en cuyo artículo 2 se reconoce la autonomía de las universidades": true,
@@ -532,8 +761,74 @@
       "Esta Ley, que reemplazaba a la de 1971": true,
       "Registro Oficial N° 243 de 14 de mayo de 1982": true,
       "Ley de Universidades y Escuelas Politécnicas": true,
-      "En el año 2000, el Congreso Nacional expide una nueva Ley de Educación Superior": true
+      "En el año 2000, el Congreso Nacional expide una nueva Ley de Educación Superior": true,
+      "7 de junio de 1937": true,
+      "otra Ley de Educación Superior": true,
+      "como constaba en la ley de 1966": true
     }
+  },
+  "https://revistadigital.uce.edu.ec/index.php/anales/article/view/7734": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "decreto legislativo del 21 de octubre de 1912": true,
+      "Ley orgánica de instrucción pública": true
+    }
+  },
+  "https://revistadigital.uce.edu.ec/index.php/anales/issue/download/741/828": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "7 de junio de 1937": false,
+      "otra Ley de Educación Superior": false
+    }
+  },
+  "https://revistas.uasb.edu.ec/index.php/procesos/es/article/download/3148/3503": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "la primera ley educativa dictada por la Revolución Liberal": true,
+      "Ley Orgánica de Instrucción Pública": true,
+      "1901 ratificó la gratuidad": true,
+      "de 1906": true
+    }
+  },
+  "https://revistas.uasb.edu.ec/index.php/procesos/es/article/view/3148/4917": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "la primera ley educativa dictada por la Revolución Liberal": false,
+      "Ley Orgánica de Instrucción Pública": false,
+      "1901 ratificó la gratuidad": false,
+      "de 1906": false
+    }
+  },
+  "https://revistas.uasb.edu.ec/index.php/ree/es/article/download/1252/1228/4711": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://revistas.uasb.edu.ec/index.php/ree/es/article/download/1252/3445": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://scielo.senescyt.gob.ec/pdf/rae/v3n1/2631-2816-rae-3-01-00020.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1967": false,
+      "Ley de Escalafón y Sueldos del Magisterio Nacional": false,
+      "Plan Ecuatoriano de Educación": false
+    },
+    "error": "curl: (28) Failed to connect to scielo.senescyt.gob.ec port 443 after 20005 ms: Timeout was reached"
   },
   "https://search.worldbank.org/api/v2/projects?format=json&id=P007039&fl=id,project_name,boardapprovaldate,closingdate,status,project_abstract,countryshortname": {
     "status": 200,
@@ -578,6 +873,16 @@
     "checks": {
       "P152096": true,
       "2015-10": true
+    }
+  },
+  "https://si.uta.edu.ec/posgrado/Registro/Antecedentes.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1969": true,
+      "69-05": true,
+      "El Congreso Nacional crea la Universidad Técnica de Ambato": true
     }
   },
   "https://siau.senescyt.gob.ec/wp-content/uploads/2025/11/20251107-BN-IEC2025-Bases.pdf": {
@@ -1059,6 +1364,16 @@
       "295/2013": true
     }
   },
+  "https://studylib.es/doc/2693921/0001--12.12.1952--decr.crea.utm": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "DECRETO DE CREACIÓN DE LA UNIVERSIDAD TÉCNICA DE MANABÍ": false,
+      "21 de noviembre de1952": false,
+      "REFORMADO POR DECRETO LEGISLATIVO": false
+    }
+  },
   "https://unae.edu.ec/inicio/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1085,6 +1400,36 @@
       "numeral 2 artículo 4 de la Ley de Creación de la Universidad Nacional de Educación": true,
       "RESOLUCIÓN-SE-003-No.-004-2025-CSU": true,
       "a los diez días del mes de enero de dos mil veinte y cinco": true
+    }
+  },
+  "https://unl.edu.ec/sites/default/files/2025-10/PEDI_UNL_2024-2028_ACTUALIZADO_PND_2025-2029_VFINAL_OCS_15-10-25.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "El 9 de octubre de 1943, mediante Decreto Ejecutivo": true,
+      "Universidad Nacional de Loja": true,
+      "2025-2029": true,
+      "la Junta Universitaria de Loja fue denominada": true
+    }
+  },
+  "https://vlex.ec/vid/593106746": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Escalafón del Magisterio dictada mediante Decreto Supremo No. 2 de 10 de enero de 1938": true,
+      "18 de noviembre de 1944": true,
+      "Sueldos del Magisterio Nacional": true
+    }
+  },
+  "https://vlex.ec/vid/expidese-ejecutivo-organica-intercultural-433053554": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "719 de 8 de abril de 1964": true,
+      "Seguro Adicional del Magisterio Fiscal": true
     }
   },
   "https://vlex.ec/vid/mineduc-mineduc-2023-00010-928491307": {
@@ -1182,6 +1527,26 @@
       "Programa de Financiamiento para Instituciones del Sistema de Educación Superior": true
     }
   },
+  "https://www.academia.edu/100045065/La_educaci%C3%B3n_de_las_mujeres_ecuatorianas_a_trav%C3%A9s_de_los_Informes_de_Ministros_de_1930_a_1940": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "se derogó la Ley de Educación (1912)": false,
+      "Ley Orgánica de Educación Pública": false
+    }
+  },
+  "https://www.academia.edu/37065615/Educaci%C3%B3n_intercultural_biling%C3%BCe_interculturalidad_y_plurinacionalidad_en_el_Ecuador_Luchas_y_experiencias_del_movimiento_ind%C3%ADgena_desde_Dolores_Cacuango_hasta_la_Revoluci%C3%B3n_Ciudadana_Vol_1": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "en 1948, el Gobierno de Galo Plaza": false,
+      "estableció el SAEC": false,
+      "fue clausurado cuatro años más tarde": false,
+      "Velasco Ibarra (1952-1956)": false
+    }
+  },
   "https://www.academiaecuatorianadelalengua.org/ciencias-artes-garcia-moreno/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1231,6 +1596,15 @@
       "fue fundada el 26 de abril de 1900": true
     }
   },
+  "https://www.asambleanacional.gob.ec/es/noticia/9275-piden-que-el-pleno-apruebe-resolucion-para-el-pago-de": {
+    "status": 200,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "dejó sin efecto el Decreto Supremo 719": true,
+      "disposición derogatoria sexta": true
+    }
+  },
   "https://www.asambleanacional.gob.ec/es/system/files/ro-ref-loes-ro-297-sup-02-08-2018.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1243,10 +1617,26 @@
   "https://www.caces.gob.ec/wp-content/uploads/2026/10/1.1-BASE-DE-DATOS-IES-LEGALMENTE-RECONOCIDAS-OCTUBRE-2026.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "2026": true,
-      "CONSERVATORIO SUPERIOR NACIONAL DE MÚSICA": true
+      "CONSERVATORIO SUPERIOR NACIONAL DE MÚSICA": true,
+      "ESCUELA SUPERIOR POLITÉCNICA DE CHIMBORAZO": true
+    }
+  },
+  "https://www.cervantesvirtual.com/obra-visor/historia-de-la-cultura-ecuatoriana--0/html/0027fcd4-82b2-11df-acc7-002185ce6064_28.html": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {}
+  },
+  "https://www.cervantesvirtual.com/s3/BVMC_OBRAS/002/7fc/d48/2b2/11d/fac/c70/021/85c/e60/64/mimes/0027fcd4-82b2-11df-acc7-002185ce6064_28.html": {
+    "status": 403,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Manuela Cañizares": false,
+      "Ley de Enseñanza Secundaria": false
     }
   },
   "https://www.ces.gob.ec/documentos/Normativa/LOES.pdf": {
@@ -1297,6 +1687,16 @@
       "Promoción de 7.655 estudiantes del SAFPI": true
     }
   },
+  "https://www.educacionsuperior.gob.ec/wp-content/uploads/downloads/2012/12/Transformar-la-Universidad-para-Transformar-la-Sociedad.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ecuador: autonomía universitaria en Constituciones y leyes": false,
+      "Registro Oficial No. 411": false
+    },
+    "error": "curl: (28) Failed to connect to educacion.gob.ec port 443 after 20007 ms: Timeout was reached"
+  },
   "https://www.epn.edu.ec/historia/": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -1309,6 +1709,18 @@
       "Se funda la Escuela Politécnica Nacional mediante Decreto de la Convención Nacional del Ecuador": true,
       "decreta la reapertura de la institución": true
     }
+  },
+  "https://www.espoch.edu.ec/wp-content/uploads/2026/01/Plan-Estrategico-de-la-Facultad-de-Mecanica-2025-2026.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 69-09 del 07 de mayo de 1969": false,
+      "se crea el Instituto Superior Tecnológico de Chimborazo": false,
+      "se cambia la denominación del Instituto Tecnológico del Chimborazo": false,
+      "Escuela Superior Politécnica del Chimborazo": false
+    },
+    "error": "curl: (60) SSL certificate problem: unable to get local issuer certificate"
   },
   "https://www.espol.edu.ec/es/la-espol/historia": {
     "status": 200,
@@ -1411,6 +1823,16 @@
       "31/12/2024": true
     }
   },
+  "https://www.persee.fr/doc/bifea_0303-7495_1999_num_28_3_1373": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1938": false,
+      "Ley Orgánica de Educación Pública de la República del Ecuador": false
+    }
+  },
   "https://www.presidencia.gob.ec/wp-content/uploads/downloads/2013/03/2009-12-15-DISCURSO-ESTUDIANTES-PRUEBAS-SER-WEB.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1419,6 +1841,15 @@
       "Desde 1996 hasta el año 2007": true,
       "las pruebas APRENDO": true,
       "4 de junio de 2008 la implementación de las pruebas SER ECUADOR": true
+    }
+  },
+  "https://www.redalyc.org/pdf/126/12629104.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1938": true,
+      "Ley Orgánica de Educación Pública de la República del Ecuador": true
     }
   },
   "https://www.registroficial.gob.ec/edicion-especial-no-253-7/": {
@@ -1468,6 +1899,15 @@
       "restaurado por Decreto Ejecutivo No. 1494": true
     }
   },
+  "https://www.uea.edu.ec/web/v2/wp-content/uploads/2024/12/resolucion_0294_convenio_uea-_universidad_tecnica_de_ambato-signed-signed-signed.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley Nº 69-05 el 14 de abril de 1969": true,
+      "publicada en el Registro Oficial Nº 161": true
+    }
+  },
   "https://www.unesco.org/es/early-childhood-education/ecuador-implements-family-care-service-early-childhood-promote-education-and-development": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1492,6 +1932,25 @@
     "checks": {
       "El 03 de marzo de 2022": true,
       "Modelo Educativo Unidocente/Bidocente/Pluridocente": true
+    }
+  },
+  "https://www.utm.edu.ec/images/pdf/EstatutoOrganico2022.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto Legislativo dictado el 29 de octubre de 1952": true,
+      "Universidad Técnica de Manabí": true
+    }
+  },
+  "https://www.utm.edu.ec/images/pedi/data/PEDI_formato_2022-2026-HCU.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2026": true,
+      "el Congreso Nacional creó la Universidad Técnica de Manabí": true,
+      "la actividad académica se inició en 1954": true
     }
   }
 }
