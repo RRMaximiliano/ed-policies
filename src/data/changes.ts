@@ -20,6 +20,20 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 48,
+    items: [
+      {
+        en: 'The About page now reports the accuracy of the entries added for 1800 to 1989: of a random sample of 60, re-read against their sources by a model from a different family than the two that wrote and checked them, 2 had an error (3.3 percent) and none had a wrong year, end year or status.',
+        es: 'La página Acerca de informa ahora la precisión de las entradas agregadas para 1800 a 1989: de una muestra aleatoria de 60, releídas junto a sus fuentes por un modelo de una familia distinta de las dos que las redactaron y revisaron, 2 tenían un error (3.3 por ciento) y ninguna tenía mal el año, el año de término o el estado.',
+      },
+      {
+        en: 'Colombia\'s 1982 National Instruction Campaign (CAMINA) no longer cites Decree 3161 of 1982 as its founding instrument: that decree extended the earlier Simón Bolívar campaign until CAMINA was organized.',
+        es: 'La Campaña de Instrucción Nacional (CAMINA) de Colombia de 1982 ya no cita el Decreto 3161 de 1982 como su instrumento de creación: ese decreto prorrogó la campaña Simón Bolívar hasta que se organizara la CAMINA.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 45,
     items: [
       {
