@@ -578,6 +578,16 @@
       "LEY-18956": true
     }
   },
+  "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=False&exportar_con_notas_bcn=False&exportar_con_notas_originales=False&exportar_formato=pdf&hddResultadoExportar=6010.1974-03-15.0.0%23&nombrearchivo=DL-353_15-MAR-1974&radioExportar=Normas": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto Ley 353": true,
+      "11 de Marzo de 1974": true,
+      "SISTEMA DE FORMACION DOCENTE": true
+    }
+  },
   "https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=19446.1930-05-19.0.0%23&nombrearchivo=Decreto-5291_19-MAY-1930&radioExportar=Normas": {
     "status": 200,
     "contentType": "application/pdf",
@@ -2037,6 +2047,17 @@
     },
     "error": "curl: (28) Failed to connect to subeduc.mineduc.cl port 443 after 20006 ms: Timeout was reached"
   },
+  "https://transparencia.mineduc.cl/normativa_a7c.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "353": true,
+      "Fija normas sobre el sistema de formación docente y dispone medidas relativas a las Escuelas Normales del país": true,
+      "Ver texto vigente": true,
+      "19-10-76": true
+    }
+  },
   "https://traspaso.digital.gob.cl/ministerio-de-educacion/subsecretaria-de-educacion-superior/": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -3343,6 +3364,15 @@
       "cierre definitivo de las escuelas normales": true
     }
   },
+  "https://www.museodelaeducacion.gob.cl/sites/www.museodelaeducacion.gob.cl/files/2021-11/%C2%ABLa%20emancipaci%C3%B3n%20de%20la%20escuela%20rural%20a%C3%BAn%20no%20ha%20llegado%C2%BB.%20Historia%20de%20la%20educaci%C3%B3n%20primaria%20rural%20en%20Chile%20%281920-1970%29.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "supresión de las escuelas consolidadas": true,
+      "en 1974": true
+    }
+  },
   "https://www.portal.usach.cl/historia-resumen": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
@@ -3398,6 +3428,16 @@
     "checks": {
       "Equipamiento para Establecimientos de Educación Media Técnico Profesional": true,
       "implementado desde 2007": true
+    }
+  },
+  "https://www.scielo.cl/pdf/historia/v57n2/0717-7194-historia-57-02-0155.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1963": true,
+      "Decreto N.º 22454": true,
+      "escuelas consolidadas": true
     }
   },
   "https://www.senado.cl/comunicaciones/noticias/148-anos-del-decreto-amunategui": {
