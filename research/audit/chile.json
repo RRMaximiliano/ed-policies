@@ -1,6 +1,6 @@
 {
   "country": "chile",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "overviews": [
     {
       "title": "Biblioteca Nacional, Memoria Chilena, Primeras universidades en Chile",
@@ -51,6 +51,16 @@
       "title": "Weinstein et al., ¿Posición olvidada? Una mirada desde la normativa a la historia de la dirección escolar en Chile (1929-2009)",
       "url": "https://www.scielo.cl/scielo.php?pid=S0718-69242010000200004&script=sci_arttext",
       "covers": "School leadership and national teacher-service statutes from 1929 to 2009."
+    },
+    {
+      "title": "Alfabetizar a la población (Memoria Chilena)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-333803.html",
+      "covers": "1813-1920"
+    },
+    {
+      "title": "Historia del profesorado en Chile (Memoria Chilena)",
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-553907.html",
+      "covers": "1842-1981"
     }
   ],
   "secondRead": {
@@ -76,26 +86,29 @@
       "sourceUrl": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0018634.pdf"
     },
     {
-      "name": "Instituto Nacional (fundación y reapertura)",
+      "sourceUrl": "https://www.bcn.cl/laborparlamentaria/documento?id=639698",
+      "statusSourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html",
+      "name": "Decreto de fundación del Instituto Nacional",
       "year": 1813,
       "kind": "institution",
-      "verdict": "added",
-      "sourceUrl": "https://www.bcn.cl/laborparlamentaria/documento?id=639698",
-      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813",
-      "statusSourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
+      "verdict": "present",
+      "period": "1800-1899",
+      "id": "chile-decreto-de-fundacion-del-instituto-nacional-1813"
     },
     {
-      "name": "Escuela Normal de Preceptores",
-      "year": 1842,
-      "kind": "institution",
-      "verdict": "added",
-      "id": "chile-escuela-normal-de-preceptores-1842"
-    },
-    {
-      "name": "Universidad de Chile",
+      "name": "Decreto de fundación de la Escuela Normal de Preceptores",
       "year": 1842,
       "kind": "institution",
       "verdict": "present",
+      "period": "1800-1899",
+      "id": "chile-escuela-normal-de-preceptores-1842"
+    },
+    {
+      "name": "Ley orgánica de la Universidad de Chile",
+      "year": 1842,
+      "kind": "institution",
+      "verdict": "present",
+      "period": "1800-1899",
       "id": "chile-universidad-de-chile-1842"
     },
     {
@@ -103,21 +116,24 @@
       "year": 1860,
       "kind": "law",
       "verdict": "present",
+      "period": "1800-1899",
       "id": "chile-ley-general-de-instruccion-primaria-1860"
     },
     {
+      "sourceUrl": "https://www.archivonacional.gob.cl/decreto-amunategui-mujeres-la-universidad?noredirect=1",
       "name": "Decreto Amunátegui (acceso de las mujeres a exámenes universitarios)",
       "year": 1877,
       "kind": "decree",
       "verdict": "held",
-      "reason": "The BCN chronology confirms the decree. It does not date its repeal or name a formal successor. Round 9: The National Archive and Senate histories confirm the decree and its implementation. The 1879 secondary and higher education framework does not identify the examination-access decree as superseded.",
-      "sourceUrl": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf"
+      "period": "1800-1899",
+      "reason": "The National Archive confirms the decree and the change it made. The subsequent legal sources reviewed did not establish repeal, replacement or current force of the decree itself."
     },
     {
       "name": "Ley de Instrucción Secundaria y Superior",
       "year": 1879,
       "kind": "law",
       "verdict": "present",
+      "period": "1800-1899",
       "id": "chile-ley-de-instruccion-secundaria-y-superior-1879"
     },
     {
@@ -817,6 +833,132 @@
       "reason": "Regulated the functions of regional coordinators within the existing education ministry.",
       "sourceUrl": "https://www.revistadeeducacion.cl/hitos-la-historia-del-mineduc/",
       "period": "1900-1969"
+    },
+    {
+      "name": "Reglamento de Instrucción Primaria (escuelas de primeras letras)",
+      "year": 1813,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The decree required free local schools and teacher qualifications. The BCN history confirms it was recognized after independence. A source naming the disposition of the 1813 instrument itself is still needed.",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?i=1154346"
+    },
+    {
+      "name": "Restablecimiento del Instituto Nacional",
+      "year": 1819,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The historical account describes reopening the institute on the same terms as in 1813, without a different mandate to catalog.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
+    },
+    {
+      "name": "Escuela Normal de Enseñanza Mutua",
+      "year": 1821,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-escuela-normal-de-ensenanza-mutua-1821"
+    },
+    {
+      "name": "Fomento de la enseñanza pública: adopción del sistema de Lancáster",
+      "year": 1822,
+      "kind": "decree",
+      "verdict": "held",
+      "period": "1800-1899",
+      "reason": "The published act documents government backing of mutual instruction. The surviving account does not identify the instrument that terminated or replaced that measure.",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1117141"
+    },
+    {
+      "name": "Constitución de 1833, artículos 153 y 154",
+      "year": 1833,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-constitucion-de-1833-articulos-153-y-154-1833"
+    },
+    {
+      "name": "Decreto de 1 de febrero de 1837",
+      "year": 1837,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-decreto-de-1-de-febrero-de-1837-1837"
+    },
+    {
+      "name": "Reglamento para el Instituto Nacional",
+      "year": 1843,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "Internal rules for the institute already represented by its founding instrument.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-651.html"
+    },
+    {
+      "name": "Creación de la Escuela de Artes y Oficios de Santiago",
+      "year": 1849,
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The founding measure concerned a single vocational school. The subsequent national technical university is a separate instrument outside this period.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-682.html"
+    },
+    {
+      "name": "Escuela Normal de Preceptoras",
+      "year": 1854,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-escuela-normal-de-preceptoras-1854"
+    },
+    {
+      "name": "Decreto de libertad de exámenes",
+      "year": 1872,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-decreto-de-libertad-de-examenes-1872"
+    },
+    {
+      "name": "Reforma constitucional de 1874, artículo 12 n.º 6",
+      "year": 1874,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-reforma-constitucional-de-1874-articulo-12-n-6-1874"
+    },
+    {
+      "name": "Ley de Ministerios de 21 de junio de 1887",
+      "year": 1887,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-ley-de-ministerios-de-21-de-junio-de-1887-1887"
+    },
+    {
+      "name": "Instituto Pedagógico",
+      "year": 1889,
+      "kind": "decree",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-instituto-pedagogico-1889"
+    },
+    {
+      "name": "Plan de estudios para el Instituto Pedagógico",
+      "year": 1890,
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "period": "1800-1899",
+      "reason": "The decree set the institute’s course of study. The 1889 founding instrument covers creation of the body.",
+      "sourceUrl": "https://www.memoriachilena.gob.cl/602/w3-article-546518.html"
+    },
+    {
+      "name": "Ley 1296",
+      "year": 1899,
+      "kind": "law",
+      "verdict": "added",
+      "period": "1800-1899",
+      "id": "chile-ley-1296-1899"
     }
   ]
 }
