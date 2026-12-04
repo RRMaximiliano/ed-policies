@@ -187,7 +187,7 @@ const G = [
     active: false,
     types: ["governance","access"],
     pops: ["primary","secondary"],
-    summary: "Abolished the central instruction board and transferred its powers to departmental boards, directing the government to create boards where none existed.",
+    summary: "Abolished the general instruction board and transferred its powers to departmental boards, directing the government to create boards where none existed.",
     yearUrl: "https://sajurin.enriquebolanos.org/docs/CL-JDR-1825-1840-498.pdf",
     yearExpect: ["Decreto de 8 de octubre de 1840","juntas promotoras"],
     statusUrl: "https://www.leybook.com/doc/16133",

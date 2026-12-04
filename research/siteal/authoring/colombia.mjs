@@ -951,7 +951,7 @@ const G = [
     active: false,
     types: ["governance", "access"],
     pops: ["primary", "indigenous"],
-    summary: "Ordered public elementary schools in towns with their own funds, in convents and in parishes of over thirty households across the department of Cundinamarca, then all of New Granada.",
+    summary: "Ordered public elementary schools in towns with their own funds, in convents and in parishes of over thirty households across the department of Cundinamarca, which then covered all of New Granada.",
     yearUrl: "https://publicaciones.banrepcultural.org/index.php/boletin_cultural/article/download/1970/2026",
     yearExpect: ["6 de octubre de 1820", "escuelas para la enseñanza de las primeras letras"],
     statusUrl: "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
