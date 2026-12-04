@@ -1,0 +1,154 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "colombia-decreto-sobre-establecimiento-de-escuelas-1820",
+   "verdict": "UNDERSTATES",
+   "current": "Ordered public elementary schools in towns across the Cundinamarca department and assigned their costs according to the type of settlement.",
+   "proposedSummary": "Ordered public elementary schools in towns with their own funds, in convents and in parishes of over thirty households across the department of Cundinamarca, then all of New Granada.",
+   "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+   "evidenceQuote": "En octubre de 1820, el general Francisco de Paula Santander ... decreta la constitución de escuelas públicas en las ciudades y villas que tuviesen recursos propios. En este decreto también se señala que en cada convento habrá una escuela pública ... las parroquias que contaren con más de treinta vecinos, tendrán una escuela pública, costeada por éstos.",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1821,
+     "correct": null,
+     "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+     "note": "IDEP: the 1821 law \"reafirma lo señalado en el decreto\"; no source names a repeal, so no end year. statusUrl moved to IDEP."
+    }
+   ],
+   "note": "Real (BanRep, IDEP). Department of Cundinamarca in 1820 was the Gran Colombia department covering New Granada; the summary says so to avoid reading it as the modern department. Colombia-only instrument, so not covered by the multi-territory ruling. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ley-sobre-establecimiento-de-escuelas-de-1821",
+   "verdict": "UNDERSTATES",
+   "current": "Required elementary schools in settlements with at least one hundred households, set local funding rules and authorized teacher training in the monitorial method.",
+   "proposedSummary": "Required an elementary school in every settlement of at least one hundred households across Gran Colombia, set how teachers were paid and authorized monitorial normal schools.",
+   "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+   "evidenceQuote": "El 2 de agosto de 1821, se promulga la Ley 8 sobre creación de escuelas de primeras letras ... Además de los aspectos referidos a ubicación de las escuelas, pago de los maestros y materias de enseñanza, la ley busca la uniformidad",
+   "note": "Kept as the single entry for this Gran Colombia law under the lead ruling (one entry per multi-territory instrument; Colombia is the country whose sources document it: AGN, IDEP, Udenar). venezuela-ley-sobre-establecimiento-de-escuelas-de-1821 and ecuador-ley-sobre-establecimiento-de-escuelas-de-1821 removed; their audit items point here. Summary now names the Gran Colombia scope. Date: Congress passed it 2 August, promulgated 6 August. No end year. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-decreto-sobre-establecimiento-de-escuelas-1822",
+   "verdict": "OVERSTATES",
+   "current": "Ordered monitorial normal schools in Bogotá and Caracas and in Quito once liberated, with trainees to return to teach the method in their provinces.",
+   "proposedSummary": "Ordered monitorial normal schools in Bogotá, Caracas and Quito, to which the provinces of Gran Colombia sent young men to learn the method and return to teach it.",
+   "evidenceUrl": "https://revistas.udenar.edu.co/index.php/rhec/article/download/4130/5673?inline=1",
+   "evidenceQuote": "expidió, el 26 de enero de 1822, un decreto, en el que ordenó establecer Normales en las ciudades de Bogotá, Caracas y Quito, y que de las provincias colombianas se enviaran jóvenes a aprender el método para que regresasen a enseñar a sus territorios",
+   "note": "\"in Quito once liberated\" is not in the sources and was dropped. Kept as the single entry for this Gran Colombia decree; venezuela-decreto-sobre-establecimiento-de-escuelas-1822 removed and Ecuador's deferred 1822 item now points here. Not a duplicate of the 1821 law: the law authorized normal schools (art. 15), the decree created them. Layer institution confirmed (creates the normal schools)."
+  },
+  {
+   "id": "colombia-ley-sobre-organizacion-y-arreglo-de-la-1826",
+   "verdict": "OVERSTATES",
+   "current": "Organized public education from elementary schools through universities, creating a general directorate and provincial education authorities.",
+   "proposedSummary": "Organized public instruction across Gran Colombia from elementary schools to central universities in Bogotá, Caracas and Quito, under a General Directorate of Public Instruction.",
+   "evidenceUrl": "https://biblat.unam.mx/hevila/BoletindelaAcademiaNacionaldelaHistoriaCaracas/1980/vol63/no250/7.pdf",
+   "evidenceQuote": "La Ley de la Gran Colombia de 18 de marzo de 1826 creó la Dirección General de Instrucción Pública, la cual disponía que para Venezuela existiese una Subdirección de Instrucción Pública",
+   "note": "\"provincial education authorities\" was not supported; the summary now gives the General Directorate (Academia Nacional de la Historia, Caracas) and the central universities in Bogotá, Caracas and Quito (AGN: \"se consolidó la creación de las universidades centrales en Bogotá, Caracas y Quito\"). Kept as the single entry for this Gran Colombia law; the Venezuela and Ecuador rows removed. IDEP: \"Hasta este año de 1842 se mantuvo el plan de 1826\" in New Granada, but Venezuela and Ecuador replaced it separately, so no end year. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-decreto-organizando-las-universidades-1842",
+   "verdict": "OK",
+   "current": "Reorganized public universities under central oversight and set their authorities, faculties and rules for granting degrees.",
+   "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+   "evidenceQuote": "el Congreso de la República emitió el Decreto 1° de diciembre de 1842, orgánico de las universidades ... centralizando los estudios y volviendo más exigentes los requisitos para obtener títulos académicos",
+   "note": "End 1850 confirmed: the ministry history says the 1850 law abolished the universities, and IDEP says the Law of 15 May 1850 repealed all earlier education provisions. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-decreto-sobre-establecimiento-y-arreglo-de-las-1844",
+   "verdict": "OK",
+   "current": "Set rules for establishing and supervising elementary and normal schools and for preparing primary-school teachers in New Granada.",
+   "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+   "evidenceQuote": "La institución funcionó en el marco de la reforma Ospina, plasmada en el Decreto 2 de noviembre de 1844, funcionó alrededor de cinco años y luego se vio sometida a los cambios de la Ley 15 de mayo de 1850 sobre Instrucción Pública, que derogó todas las disposiciones anteriores sobre educación.",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": null,
+     "correct": 1850,
+     "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+     "note": "Named successor with a general repeal clause; statusUrl moved to IDEP and checked."
+    }
+   ],
+   "note": "Year from the OEI article's citation of the Registro oficial (Decreto del 2 de noviembre de 1844, Establecimiento y arreglo de las escuelas). Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ley-sobre-instruccion-publica-1850",
+   "verdict": "OK",
+   "current": "Allowed free teaching in all fields, ended most degree requirements for professional practice and converted the government universities into national colleges.",
+   "evidenceUrl": "https://centrovirtual.idep.edu.co/wp-content/uploads/2015/12/HistoriaEducaB0G%20Tomol.pdf",
+   "evidenceQuote": "en dicha ley quedó consagrada la libertad de enseñanza en todos los ramos de las Ciencias, las Letras y las Artes (Ley mayo 15 de 1850, art. 1º); se restó toda importancia a los títulos académicos y se determinó el ejercicio profesional libre de grados ... la abolición de las tres universidades del país, que fueron convertidas en colegios nacionales",
+   "note": "No end year (none named). Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ley-66-de-1867-1867",
+   "verdict": "OK",
+   "current": "Authorized the executive to establish the National University in Bogotá and organize its constituent schools.",
+   "evidenceUrl": "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
+   "evidenceQuote": "Ley 66 de 1867 ... Fecha de Expedición: 22/09/1867",
+   "note": "Sanctioned 22 September 1867. No end year: the 1935 organic law (colombia-ley-68-de-1935-1935) reorganized the university, but no source says it repealed Law 66. Layer institution confirmed."
+  },
+  {
+   "id": "colombia-articulo-41-de-la-constitucion-politica-de-1886-1886",
+   "verdict": "OK",
+   "current": "Required public education to follow the Catholic religion and made primary instruction paid for by public funds free and voluntary.",
+   "evidenceUrl": "https://revistas.upb.edu.co/index.php/derecho/article/download/6187/5814/11563",
+   "evidenceQuote": "se les presentó a los reformadores de 1936 cuando la enseñanza privada había adquirido las proporciones que ya había alcanzado y entonces resolvieron cambiar el artículo por el de la libertad de enseñanza, reservándose para el Estado la \"suprema inspección y vigilancia de los institutos docentes públicos y privados\"",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1991,
+     "correct": 1936,
+     "evidenceUrl": "https://revistas.upb.edu.co/index.php/derecho/article/download/6187/5814/11563",
+     "note": "The entry is the article, and its text was replaced by the 1936 constitutional reform; 1991 is the repeal of the constitution as a whole."
+    }
+   ],
+   "note": "Kept under the constitution-article ruling: a named article that set Catholic public education and free, non-compulsory publicly funded primary instruction. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-decreto-595-de-1886-1886",
+   "verdict": "OVERSTATES",
+   "current": "Reorganized primary schooling under national supervision and placed public instruction within the Catholic framework of the Regeneration.",
+   "proposedSummary": "Organized public primary instruction under the national Ministry of Public Instruction and made textbooks for teaching religion compulsory in the schools.",
+   "evidenceUrl": "https://www.redalyc.org/pdf/869/86922549006.pdf",
+   "evidenceQuote": "DECRETO 595 DE 1886 (9 de octubre) Por el cual se organiza la Instrucción Pública Primaria. El Ministro de Instrucción Pública José Domingo Ospina ... establece la obligatoriedad de los textos escolares para la enseñanza de la religión",
+   "recordProblems": [
+    {
+     "field": "yearEnd",
+     "current": 1892,
+     "correct": null,
+     "evidenceUrl": "https://www.mineducacion.gov.co/1780/articles-416059_recurso_14.pdf",
+     "note": "The ministry table periodizes the Núñez reform (1886-1892) and the Zerda plan; no source says Decree 349 of 1892 or Decree 429 of 1893 repealed Decree 595."
+    }
+   ],
+   "note": "Summary now says what the sources show the decree did. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ley-35-de-1888-1888",
+   "verdict": "OK",
+   "current": "Approved the concordat that required Catholic education and gave bishops oversight of religion, morals and textbooks in public schools.",
+   "evidenceUrl": "https://www.jesuspinzonortiz.com/camara/basedoc/ley/1988/ley_0035_1988.html",
+   "evidenceQuote": "ARTICULO 12. En las universidades y en los colegios, en las escuelas y en los demás centros de enseñanza, la educación e instrucción pública se organizará y dirigirá en conformidad con los dogmas y la moral de la Religión católica ... ARTICULO 13 ... los respectivos ordinarios diocesanos ... ejercerán el derecho ... de inspección y de revisión de textos.",
+   "note": "Law 35 of 27 February 1888 (Diario Oficial 7311); the URL path says 1988 but the text is the 1888 law. End 1975 confirmed: the 1973 concordat \"deja sin vigor y efecto el que las Altas Partes Contratantes firmaron en Roma el 31 de diciembre de 1887, aprobado por la Ley 35 de 1888\" and took effect on 2 July 1975; that string added to statusExpect and checked. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ley-89-de-1892-1892",
+   "verdict": "OVERSTATES",
+   "current": "Set a national framework for schools and higher education, assigning primary school oversight and funding among the central government and territorial authorities.",
+   "proposedSummary": "Divided public instruction into departmental primary schooling and national secondary and professional instruction, organized in detail by Decree 349 of 1892.",
+   "evidenceUrl": "https://revistas.unal.edu.co/index.php/hisysoc/article/download/50414/54626/280207?inline=1",
+   "evidenceQuote": "Decreto 349 de 1892, en cuyo artículo 1o se leía: \"La Instrucción Pública se divide en Departamental y Nacional. De acuerdo con lo dispuesto en el artículo 185 de la Constitución y por la Ley 89 de 1892, es Instrucción Pública Departamental la primaria o de primeras letras. Por Instrucción Nacional se entiende la secundaria y la profesional\"",
+   "note": "The funding split among levels of government was not in the sources; the summary now gives the division the decree states. End 1903 kept under the successor rule: the same article calls Law 39 of 1903 the new code built on the Zerda plan. Layer framework confirmed."
+  },
+  {
+   "id": "colombia-ministerio-de-instruccion-publica-1886",
+   "verdict": "FIXED",
+   "current": "Creates the Ministry of Public Instruction, renamed the Ministry of National Education in 1928, which still formulates national education policy.",
+   "proposedSummary": "Creates the Ministry of Public Instruction, renamed the Ministry of Instruction and Public Health in 1923 and the Ministry of National Education in 1928, which still formulates national education policy.",
+   "evidenceUrl": "https://www.mineducacion.gov.co/1780/w3-article-85243.html?_noredirect=1",
+   "evidenceQuote": "En junio de 1923, cambia el nombre de Ministerio de Instrucción Pública por el de Ministerio de Instrucción y Salubridad Públicas y, desde el 1º de enero de 1928 se le identifica con el nombre de Ministerio de Educación Nacional, según lo dispuso la Ley 56 de 1927",
+   "note": "Flagged present-wrong (listed entry): confirmed and fixed in the authoring table; yearExpect now also checks the 1923 name and Law 56 of 1927 on the same page. Gran Colombia rule: not relevant (an 1886 national law). No fixes file needed (listed entry)."
+  }
+ ]
+}
