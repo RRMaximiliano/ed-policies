@@ -39,6 +39,13 @@ const LEY27818 = 'https://cdn.www.gob.pe/uploads/document/file/4049767/Ley%20278
 function label(url) {
   const u = new URL(url);
   const h = u.hostname;
+  if (h === "www.puees.unam.mx") return "Universidad Nacional Autónoma de México";
+  if (h === "www.govinfo.gov") return "U.S. Office of Education (GovInfo)";
+  if (h === "treaties.un.org") return "United Nations Treaty Series";
+  if (h === "repositoriointerculturalidad.ec") return "FLACSO Andes (digital repository copy)";
+  if (h === "andina.pe") return "Agencia Peruana de Noticias Andina";
+  if (h === "acervo.socioambiental.org") return "Instituto Socioambiental (documentary collection)";
+  if (h === "amazoniaperuana.caaap.org.pe") return "Amazonía Peruana, Centro Amazónico de Antropología y Aplicación Práctica";
   if (h === 'mesavirtual.untumbes.edu.pe') return 'Universidad Nacional de Tumbes';
   if (h === 'www.sunedu.gob.pe') return 'SUNEDU';
   if (h === 'centroderecursos.cultura.pe') return 'Ministerio de Cultura, Centro de Recursos Interculturales';
@@ -1305,6 +1312,91 @@ const G = [
     statusUrl: "https://www.leyes.congreso.gob.pe/LeyNoNume.aspx?xBusqueda=Por_Texto&xOrden=F_DACION&xTexto=sustituyendo+reglamento",
     statusExpect: ["24/04/1885", "Sustituyendo Reglamento de Instrucción Pública del 16 de marzo de 1884 por el de 18 de marzo de 1876"],
     note: "The original regulation is identified as 16 May 1884 in the congressional archive and in the historical monograph. The Constituent Assembly restored the 1876 regulation in April 1885. Its decree refers to the replaced instrument as 16 March, a discrepancy with the original and the monograph.",
+  },
+  // Round 16: recovered historical landmarks.
+  {
+    name: "University Teaching Chair Reform",
+    nameLocal: "Ley N.º 4002",
+    instrument: {"type":"law","reference":"Ley N.º 4002 de 13 de octubre de 1919"},
+    yearStart: 1919,
+    yearEnd: 1920,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Authorized the executive to fill university teaching chairs declared vacant for inadequate instruction using a temporary procedure that involved student votes.",
+    yearUrl: "https://www.puees.unam.mx/publicaciones/Libros/Ordorika2026_RebeldiaYPoliticaEstudiantil.pdf",
+    yearExpect: ["1919","Ley N.º 4002","vacancia de las cátedras deficientes"],
+    statusUrl: "https://www.puees.unam.mx/publicaciones/Libros/Ordorika2026_RebeldiaYPoliticaEstudiantil.pdf",
+    statusExpect: ["Ley Orgánica de Educación de 1920","posteriormente recogidas"],
+    urls: ["https://www.leyes.congreso.gob.pe/Documentos/Leyes/04002.pdf"],
+    note: "The Congress facsimile dates promulgation to 13 October 1919 and makes the appointment procedure temporary until the new instruction law. Rivas Huarcaya identifies the 1920 Organic Law as the subsequent framework that incorporated the 1919 reform measures.",
+  },
+  {
+    name: "University Statute of 1928",
+    nameLocal: "Estatuto Universitario",
+    instrument: {"type":"decree","reference":"Estatuto Universitario de 23 de julio de 1928, dictado en virtud de la Ley 6041"},
+    yearStart: 1928,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Placed universities under a National Council for University Education and strengthened government oversight of university administration and teaching.",
+    yearUrl: "https://www.govinfo.gov/content/pkg/GOVPUB-I16-b170f98d60e60f344a1c78253a987897/pdf/GOVPUB-I16-b170f98d60e60f344a1c78253a987897.pdf",
+    yearExpect: ["estatuto universitario declarado en vigor","Decreto supremo de 23 de julio de 1928"],
+    statusUrl: "https://www.puees.unam.mx/publicaciones/Libros/Ordorika2026_RebeldiaYPoliticaEstudiantil.pdf",
+    statusExpect: ["se dejó sin efecto el Estatuto Universitario de 1928 y se retornó a la Ley Universitaria de 1920"],
+    urls: [],
+    note: "The contemporary U.S. Office of Education bibliography dates the July statute promulgated under Law 6041. Rivas Huarcaya documents the return to the 1920 framework after the 1930 fall of Leguía, before the separate provisional statute of February 1931.",
+    yearEnd: 1930,
+  },
+  {
+    name: "Peruvian and United States Cooperative Education Service",
+    nameLocal: "Servicio Cooperativo Peruano Norteamericano de Educación",
+    acronym: "SECPANE",
+    instrument: {"type":"program","reference":"Acuerdo básico de 4 de abril de 1944"},
+    yearStart: 1944,
+    yearEnd: 1962,
+    active: false,
+    types: ["access","teacher-reform","tvet"],
+    pops: ["primary","teachers","rural"],
+    summary: "Established a binational education program that supported rural schools, vocational instruction, teacher training and teaching materials in Peru.",
+    yearUrl: "https://treaties.un.org/doc/Publication/UNTS/Volume%20150/v150.pdf",
+    yearExpect: ["April 4, 1944","cooperative educational program in Perú"],
+    statusUrl: "https://repositoriointerculturalidad.ec/jspui/bitstream/123456789/32727/1/275.%20El%20programa%20indigenista%20Andino%201951-1973.pdf",
+    statusExpect: ["1962 el gobierno norteamericano canceló el Secpane","lo reemplazó una misión del Teachers College"],
+    note: "The UN Treaty Series identifies the founding agreement of 4 April 1944. The record dates the cooperative program from that agreement. The service was formally constituted during the later rollout. Prieto dates cancellation and replacement by a Teachers College mission to 1962.",
+  },
+  {
+    name: "Official Recognition and Compulsory Teaching of Quechua",
+    nameLocal: "Decreto Ley N.º 21156",
+    instrument: {"type":"law","reference":"Decreto Ley N.º 21156, artículo 2"},
+    yearStart: 1975,
+    yearEnd: 2011,
+    active: false,
+    types: ["indigenous-ed"],
+    pops: ["all","indigenous"],
+    summary: "Recognized Quechua as an official language and required it to be taught at every level of education from the 1976 school year.",
+    yearUrl: "https://www.leyes.congreso.gob.pe/Documentos/2016_2021/Boletin_de_Normas_Legales/NL20170810.pdf",
+    yearExpect: ["21156","(1975)","enseñanza obligatoria del quechua en todos los niveles de educación"],
+    statusUrl: "https://andina.pe/agencia/noticia-promulgan-ley-que-regula-uso-lenguas-originarias-peru-367322.aspx",
+    statusExpect: ["2011","La presente norma deroga el Decreto Ley 21156","Ley 29735"],
+    note: "Article 2 set the nationwide education mandate. The fourth complementary provision of Law 29735 expressly repealed Decree Law 21156 in 2011.",
+  },
+  {
+    name: "General Directorate of Bilingual Intercultural Education",
+    nameLocal: "Dirección General de Educación Bilingüe",
+    acronym: "DIGEB",
+    instrument: {"type":"decree","reference":"Decreto Supremo 014-87-ED"},
+    yearStart: 1987,
+    active: false,
+    types: ["indigenous-ed","governance"],
+    pops: ["indigenous"],
+    summary: "Created a ministry directorate to coordinate bilingual education for Indigenous students.",
+    yearUrl: "https://acervo.socioambiental.org/sites/default/files/documents/KPL00006.pdf",
+    yearExpect: ["014-87-ED","Dirección General Educación Bilingüe, 9 de diciembre de 1987"],
+    statusUrl: "https://amazoniaperuana.caaap.org.pe/index.php/amazoniaperuana/article/download/766/510",
+    statusExpect: ["desactivación de la Dirección de Educación Bilingüe en 1992","reemplazada por el Plan Nacional de Capacitación Docente"],
+    note: "Vega Orcacitas identifies the 1987 decree. The Amazonía Peruana study explicitly dates deactivation of the directorate to 1992. A bilingual education unit was established later, in 1996.",
+    yearEnd: 1992,
   },
 ];
 
