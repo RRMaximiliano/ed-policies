@@ -253,7 +253,7 @@ const G = [
   {
     name: "Educational Innovations Reform",
     nameLocal: "Innovaciones Educacionales",
-    instrument: { type: "program", reference: "Ministerio de Educación y Culto" },
+    instrument: { type: "program", reference: "Decreto del Poder Ejecutivo de 1973 que crea el Sistema de Formación Docente (número no identificado)" },
     yearStart: 1973,
     active: false,
     types: ["governance","teacher-reform"],
@@ -263,7 +263,7 @@ const G = [
     yearExpect: ["En el año 1973 se aplica una nueva Reforma Educacional","Innovaciones Educacionales","Sistema de Formación Docente"],
     statusUrl: "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf",
     statusExpect: ["La Reforma Educativa de 1993","un nuevo Sistema Educativo Nacional","innovaciones educacionales del año 1973"],
-    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994.",
+    note: "The national teacher-training study identifies the reform launched by Law 258 of 1993 as the successor. That law scheduled implementation from 1994. The study says an executive decree created the teacher-training system in 1973; its number was not found.",
     yearEnd: 1994,
     urls: ["https://paraguay.justia.com/nacionales/leyes/ley-258-nov-18-1993/gdoc/"],
   },
