@@ -1,0 +1,39 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T00:00:00Z",
+  "results": [
+    {
+      "id": "bolivia-ley-de-10-de-noviembre-de-1938-1938",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Temporarily assigned the Education Ministry responsibility for organizing and directing the elementary cycles while the National Education Council was reorganized.",
+      "evidenceUrl": "https://gacetaoficialdebolivia.gob.bo/normas/verGratis_gob/46462",
+      "evidenceQuote": "Artículo único.—Mientras se organice el Concejo Nacional de Educación, de acuerdo a ley, el Ministerio de Educación Pública y Asuntos Indígenas, asumirá la integridad de las atribuciones de organización y dirección de los ciclos elementales de educación.",
+      "note": "Removed from the authoring table. A one-article stopgap that lasted until the decree of 5 December 1938 constituted the provisional council: an interim administrative arrangement, not a policy of its own (the lead's addendum treats Venezuela's one-year provisional reorganization of 1900 the same way). Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    },
+    {
+      "id": "bolivia-ley-93-1961",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Established a public rural teacher training school in Chuquisaca, now the Franz Tamayo Higher Teacher Training School in Villa Serrano.",
+      "evidenceUrl": "https://www.minedu.gob.bo/files/publicaciones/directorio_2015.pdf",
+      "evidenceQuote": "Logrando el 14 de enero de 1961 con el D. ley 93 en la que dice \"Crease en el Cantón Pescado Provincia Belisario Boeto, Departamento de Chuquisaca una Escuela Normal Rural\"",
+      "note": "Removed from the authoring table. One rural normal school created at a local community's request, one of the country's many normal schools: a single school, which the round 12 scope excludes (Paraguay's San Lorenzo rural normal school was removed on the same ground). Its active status also rested on the school operating today, not on the 1961 law being in force. Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    },
+    {
+      "id": "bolivia-decreto-supremo-8945-1969",
+      "verdict": "OUT_OF_SCOPE",
+      "current": "Set rules for evaluating school performance, including a five-point grading scale and procedures for diagnosis and promotion.",
+      "evidenceUrl": "https://www.lexivox.org/norms/BO-DS-8945.xhtml",
+      "evidenceQuote": "ESTATUTO DE LA EVALUACIÓN ... escala de calificaciones numéricas",
+      "note": "Removed from the authoring table (the lead's flag: operating rule?). A grading scale and diagnosis and promotion procedures are academic and progression rules, which the round 8 rule treats as operating rules; it creates no exam, body or system. The yearEnd was also weak: DS 11499 of 1974 repeals 'Decreto Supremo Nº 08955', an unrelated decree, and only its operative provisions suggest the succession. Audit item set to out-of-scope. Layer line removed from r16-g3.json."
+    },
+    {
+      "id": "bolivia-ley-de-16-de-noviembre-de-1886-1886",
+      "verdict": "OK",
+      "current": "Created an independent university district in Tarija with the same officers and staffing allocation as the district of Santa Cruz.",
+      "evidenceUrl": "https://www.uajms.edu.bo/deva/wp-content/uploads/sites/42/2019/10/DCTO.AUTOEVALUACION-ODONT..pdf",
+      "evidenceQuote": "La Univ. \"Juan Misael Saracho\", se creó como distrito universitario por ley del 16 de noviembre de 1886, título que subsistió hasta 1930, año en que es incorporada al régimen de autonomía. Sin embargo, por no existir en Tarija las condiciones exigidas por el Estatuto Orgánico de la universidad (EOU), no se le reconoció esa jerarquía, y recién en 1946 se funda como Universidad Mayor",
+      "note": "Held for a link to the later reorganization. The university's own history names the successor (the 1930 university autonomy regime, under which Tarija lost university status) and the year. Law text (Lexivox): single article creating the district. The public university body of the department, founded by law, so in scope. Layer checked against CLAUDE.md: unchanged (institution)."
+    }
+  ]
+}
