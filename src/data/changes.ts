@@ -20,6 +20,24 @@ export interface ChangeGroup {
 export const CHANGES: ChangeGroup[] = [
   {
     date: '2026-12-04',
+    pr: 45,
+    items: [
+      {
+        en: '28 landmarks that the period lists had left out at their country caps were added, for 2,706 policies in all: ten Argentine national universities founded in 1972 to 1974, Peru\'s National University of Tumbes, Brazil\'s 1964 CAPES coordinating agency, the Bahamas\' 1804 Education Act, nineteenth-century laws on national colleges and public instruction in Colombia, Ecuador and Venezuela, and Chile\'s 1997 training and employment statute. A second model checked each and removed four.',
+        es: 'Se agregaron 28 hitos que las listas por periodo habían dejado fuera por el tope de cada país, para un total de 2,706 políticas: diez universidades nacionales argentinas fundadas entre 1972 y 1974, la Universidad Nacional de Tumbes del Perú, la coordinación CAPES de Brasil de 1964, la Ley de Educación de las Bahamas de 1804, leyes del siglo XIX sobre colegios nacionales e instrucción pública en Colombia, Ecuador y Venezuela, y el estatuto de capacitación y empleo de Chile de 1997. Un segundo modelo revisó cada uno y eliminó cuatro.',
+      },
+      {
+        en: 'Chile\'s 1997 training and employment statute is rated emerging, from six studies of its training tax credit and apprenticeship bonus. The strongest, a regression discontinuity at the credit\'s wage thresholds, finds a small rise in training and no effect on wages or formal employment.',
+        es: 'El estatuto de capacitación y empleo de Chile de 1997 tiene calificación emergente, a partir de seis estudios de su franquicia tributaria y su bonificación al aprendizaje. El más sólido, una regresión discontinua en los umbrales salariales de la franquicia, encuentra un aumento pequeño de la capacitación y ningún efecto sobre los salarios ni el empleo formal.',
+      },
+      {
+        en: 'Corrections: Chile\'s territorial integration scholarship now covers Chiloé, added by Law 21.689 of 2024; Bolivia\'s first national pedagogical congress cites its convening decree (Supreme Decree 08903 of 1969) and says it met in January 1970.',
+        es: 'Correcciones: la beca de integración territorial de Chile cubre ahora Chiloé, que incorporó la Ley 21.689 de 2024; el primer congreso pedagógico nacional de Bolivia cita su decreto de convocatoria (Decreto Supremo 08903 de 1969) y señala que se reunió en enero de 1970.',
+      },
+    ],
+  },
+  {
+    date: '2026-12-04',
     pr: 42,
     items: [
       {
