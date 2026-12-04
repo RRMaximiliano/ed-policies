@@ -18,6 +18,26 @@ export interface ChangeGroup {
 }
 
 export const CHANGES: ChangeGroup[] = [
+  // Counts from the provisional src/data/layers.json (scripts/layers/provisional.mjs);
+  // recount when the reviewed classification replaces it, and set the PR number.
+  {
+    date: '2026-12-03',
+    pr: 31,
+    items: [
+      {
+        en: 'Every policy now sits in one of four layers, by what its instrument mainly does: 268 institutions (a body created or reorganized, such as a ministry or university), 689 framework laws (the rules of the system or a level), 277 plans or strategies and 868 programs. The layer shows on each policy, in the table and cards, and as a filter on the home page. The About page explains the layers.',
+        es: 'Cada política pertenece ahora a una de cuatro capas, según lo que hace principalmente su instrumento: 268 instituciones (un organismo creado o reorganizado, como un ministerio o una universidad), 689 leyes marco (las reglas del sistema o de un nivel), 277 planes o estrategias y 868 programas. La capa aparece en cada política, en la tabla y las tarjetas, y como filtro en la página de inicio. La página Acerca de explica las capas.',
+      },
+      {
+        en: 'An institution, framework law or plan with no evaluation study found now reads Not an impact-evaluation target instead of No evaluation found (1,142 policies), since impact evaluations estimate the effects of programs, not of the instrument that founds a body or sets the rules. The data still records that a search found nothing. The 76 such policies with evaluation studies keep their ratings, and programs keep No evaluation found.',
+        es: 'Una institución, ley marco o plan sin estudios de evaluación encontrados dice ahora No es objeto de evaluación de impacto en lugar de No se encontró evaluación (1,142 políticas), porque las evaluaciones de impacto estiman el efecto de programas, no del instrumento que funda un organismo o fija las reglas. Los datos siguen registrando que una búsqueda no encontró nada. Las 76 de estas políticas que tienen estudios de evaluación conservan su calificación, y los programas siguen diciendo No se encontró evaluación.',
+      },
+      {
+        en: 'The downloads carry each policy\'s layer: a layer column in policies.csv and a layer field in policies.json.',
+        es: 'Las descargas incluyen la capa de cada política: una columna layer en policies.csv y un campo layer en policies.json.',
+      },
+    ],
+  },
   {
     date: '2026-12-03',
     pr: 28,

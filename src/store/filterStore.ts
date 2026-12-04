@@ -4,8 +4,9 @@ import {
   Country,
   PolicyType,
   AffectedPopulation,
-  EvidenceQuality,
+  EvidenceDisplay,
   InstrumentType,
+  PolicyLayer,
 } from '@/types/policy';
 import { EARLIEST_POLICY_YEAR, LATEST_POLICY_YEAR } from '@/data/catalogMeta';
 
@@ -18,6 +19,7 @@ export const DEFAULT_FILTERS: FilterState = {
   affectedPopulations: [],
   evidenceQuality: [],
   instrumentTypes: [],
+  layers: [],
   activeOnly: false,
   yearRange: [EARLIEST_POLICY_YEAR, LATEST_POLICY_YEAR],
 };
@@ -28,8 +30,9 @@ interface FilterStore extends FilterState {
   toggleCountry: (country: Country) => void;
   togglePolicyType: (type: PolicyType) => void;
   toggleAffectedPopulation: (population: AffectedPopulation) => void;
-  toggleEvidenceQuality: (quality: EvidenceQuality) => void;
+  toggleEvidenceQuality: (quality: EvidenceDisplay) => void;
   toggleInstrumentType: (type: InstrumentType) => void;
+  toggleLayer: (layer: PolicyLayer) => void;
   setActiveOnly: (active: boolean) => void;
   setYearRange: (range: [number, number]) => void;
   clearFilters: () => void;
@@ -82,6 +85,13 @@ export const useFilterStore = create<FilterStore>()((set, get) => ({
         : [...state.instrumentTypes, type],
     })),
 
+  toggleLayer: (layer) =>
+    set((state) => ({
+      layers: state.layers.includes(layer)
+        ? state.layers.filter((l) => l !== layer)
+        : [...state.layers, layer],
+    })),
+
   setActiveOnly: (active) => set({ activeOnly: active }),
 
   setYearRange: (range) => set({ yearRange: range }),
@@ -99,6 +109,7 @@ export const useFilterStore = create<FilterStore>()((set, get) => ({
       state.affectedPopulations.length > 0 ||
       state.evidenceQuality.length > 0 ||
       state.instrumentTypes.length > 0 ||
+      state.layers.length > 0 ||
       state.activeOnly ||
       state.yearRange[0] !== DEFAULT_FILTERS.yearRange[0] ||
       state.yearRange[1] !== DEFAULT_FILTERS.yearRange[1]
@@ -114,6 +125,7 @@ export const useFilterStore = create<FilterStore>()((set, get) => ({
     count += state.affectedPopulations.length;
     count += state.evidenceQuality.length;
     count += state.instrumentTypes.length;
+    count += state.layers.length;
     if (state.activeOnly) count++;
     if (
       state.yearRange[0] !== DEFAULT_FILTERS.yearRange[0] ||

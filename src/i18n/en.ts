@@ -1,13 +1,14 @@
 import {
   AFFECTED_POPULATION_LABELS,
   COUNTRY_LABELS,
-  EVIDENCE_QUALITY_DESCRIPTIONS,
-  EVIDENCE_QUALITY_LABELS,
+  EVIDENCE_DESCRIPTIONS,
+  EVIDENCE_LABELS,
   IMPLEMENTATION_STATUS_LABELS,
   INSTRUMENT_TYPE_LABELS,
+  POLICY_LAYER_LABELS,
   POLICY_TYPE_LABELS,
   STUDY_METHODOLOGY_LABELS,
-  type EvidenceQuality,
+  type EvidenceDisplay,
 } from '@/types/policy';
 import type { Lang } from './paths';
 
@@ -106,18 +107,21 @@ export const en = {
     policyType: POLICY_TYPE_LABELS,
     population: AFFECTED_POPULATION_LABELS,
     status: IMPLEMENTATION_STATUS_LABELS,
-    evidence: EVIDENCE_QUALITY_LABELS,
-    evidenceDescription: EVIDENCE_QUALITY_DESCRIPTIONS,
-    /** "High evidence", but "No evaluation found" and "Not reviewed" stand alone. */
+    /** Keyed by display state (src/lib/evidence.ts), in display order. */
+    evidence: EVIDENCE_LABELS,
+    evidenceDescription: EVIDENCE_DESCRIPTIONS,
+    /** "High evidence", but the three states without a rating stand alone. */
     evidencePhrase: {
       high: 'High evidence',
       moderate: 'Moderate evidence',
       emerging: 'Emerging evidence',
       low: 'Low evidence',
-      none: EVIDENCE_QUALITY_LABELS.none,
-      'not-reviewed': EVIDENCE_QUALITY_LABELS['not-reviewed'],
-    } as Record<EvidenceQuality, string>,
+      none: EVIDENCE_LABELS.none,
+      'not-target': EVIDENCE_LABELS['not-target'],
+      'not-reviewed': EVIDENCE_LABELS['not-reviewed'],
+    } as Record<EvidenceDisplay, string>,
     instrument: INSTRUMENT_TYPE_LABELS,
+    layer: POLICY_LAYER_LABELS,
     method: STUDY_METHODOLOGY_LABELS,
   },
 
@@ -128,7 +132,8 @@ export const en = {
     policies: 'Policies',
     countries: 'Countries',
     active: 'Active',
-    withStudies: 'With studies',
+    /** Counts policies with at least one evaluation study, whatever their layer. */
+    withStudies: 'With evaluation studies',
     updated: (date: string) => `Updated ${date}.`,
     howChecked: 'How entries are checked',
     download: 'Download the data (CSV, JSON)',
@@ -216,6 +221,7 @@ export const en = {
     country: 'Country',
     policyType: 'Policy type',
     evidence: 'Evidence',
+    layer: 'Layer',
     addFilter: (label: string) => `Add ${label.toLowerCase()} filter`,
     activeOnly: 'Active only',
     more: 'More filters',
@@ -270,6 +276,8 @@ export const en = {
     years: 'Years',
     evidence: 'Evidence',
     studies: 'Studies',
+    layer: 'Layer',
+    layerAndType: 'Layer and type',
     type: 'Type',
     target: 'Target',
     openDetails: (name: string) => `Open details for ${name}`,
@@ -338,6 +346,9 @@ export const en = {
     noStudies: 'No evaluation studies yet.',
     noStudiesBody:
       'We found no evaluation study that estimates its effect. The catalog lists it because it happened, which also makes it a candidate for future research.',
+    /** The same, for an institution, framework law or plan (evidence "not-target"). */
+    noStudiesNotTarget:
+      'We found no evaluation study of it. It creates a public body, sets the rules of the system or plans it, and impact evaluations estimate the effects of programs, not of instruments like this one.',
     references: 'Key references',
     /** Shown on an entry whose text is not in this language yet. Null in English. */
     untranslated: null as string | null,
@@ -365,6 +376,7 @@ export const en = {
       country: 'Country',
       years: 'Years',
       instrument: 'Instrument',
+      layer: 'Layer',
       policyType: 'Policy type',
       population: 'Target population',
       summary: 'Summary',

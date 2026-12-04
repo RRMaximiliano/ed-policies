@@ -3,6 +3,7 @@
 import { useMemo } from 'react';
 import { PolicyIndexEntry, FilterState } from '@/types/policy';
 import { filterPolicies, startedIn } from '@/lib/filterPolicies';
+import { evidenceDisplay } from '@/lib/evidence';
 import { useSearch } from './useSearch';
 
 export function usePolicies(
@@ -30,6 +31,7 @@ export function usePolicies(
     affectedPopulations,
     evidenceQuality,
     instrumentTypes,
+    layers,
     activeOnly,
     yearRange,
   } = filters;
@@ -38,9 +40,9 @@ export function usePolicies(
       filterPolicies(
         allPolicies,
         // No year range: this step keeps every year.
-        { countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, activeOnly }
+        { countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, layers, activeOnly }
       ),
-    [allPolicies, countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, activeOnly]
+    [allPolicies, countries, policyTypes, affectedPopulations, evidenceQuality, instrumentTypes, layers, activeOnly]
   );
   const policiesAnyYear = useSearch(filteredByFilters, filters.searchQuery);
   const [from, to] = yearRange;
@@ -82,6 +84,7 @@ export function useFilterOptions(policies: PolicyIndexEntry[]) {
     const populationCounts = new Map<string, number>();
     const evidenceCounts = new Map<string, number>();
     const instrumentCounts = new Map<string, number>();
+    const layerCounts = new Map<string, number>();
 
     policies.forEach((policy) => {
       // Country
@@ -102,11 +105,11 @@ export function useFilterOptions(policies: PolicyIndexEntry[]) {
         instrumentCounts.set(type, (instrumentCounts.get(type) || 0) + 1);
       }
 
-      // Evidence quality
-      evidenceCounts.set(
-        policy.evidenceQuality,
-        (evidenceCounts.get(policy.evidenceQuality) || 0) + 1
-      );
+      layerCounts.set(policy.layer, (layerCounts.get(policy.layer) || 0) + 1);
+
+      // Evidence, by display state (the filter's values)
+      const evidence = evidenceDisplay(policy);
+      evidenceCounts.set(evidence, (evidenceCounts.get(evidence) || 0) + 1);
     });
 
     return {
@@ -115,6 +118,7 @@ export function useFilterOptions(policies: PolicyIndexEntry[]) {
       populationCounts,
       evidenceCounts,
       instrumentCounts,
+      layerCounts,
     };
   }, [policies]);
 }

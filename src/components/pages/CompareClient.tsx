@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import { DocumentedPolicy, PolicyView } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { fetchPolicyRecord } from '@/lib/data';
 import { BackLink } from '@/components/layout/IndexHeader';
 import { formatPlace, formatYears } from '@/lib/format';
@@ -158,6 +159,7 @@ function CompareMatrix({ policies }: { policies: PolicyView[] }) {
             render={(policy) => formatPlace(labels.country[policy.country], policy.jurisdiction)}
           />
           <CompareRow label={rows.years} policies={policies} render={(policy) => formatYears(policy, t)} />
+          <CompareRow label={rows.layer} policies={policies} render={(policy) => labels.layer[policy.layer]} />
           {policies.some((policy) => policy.instrument) && (
             <CompareRow
               label={rows.instrument}
@@ -207,8 +209,8 @@ function CompareMatrix({ policies }: { policies: PolicyView[] }) {
             policies={policies}
             render={(policy) => (
               <div className="space-y-2">
-                <EvidenceMeter quality={policy.evidenceQuality} t={t} />
-                <p className="text-muted-foreground">{labels.evidenceDescription[policy.evidenceQuality]}</p>
+                <EvidenceMeter quality={evidenceDisplay(policy)} t={t} />
+                <p className="text-muted-foreground">{labels.evidenceDescription[evidenceDisplay(policy)]}</p>
               </div>
             )}
           />

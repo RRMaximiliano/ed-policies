@@ -9,11 +9,13 @@ import {
   COUNTRY_LABELS,
   Country,
   DEFAULT_POLICY_SORT,
-  EVIDENCE_QUALITY_LABELS,
-  EvidenceQuality,
+  EVIDENCE_LABELS,
+  EvidenceDisplay,
   INSTRUMENT_TYPE_LABELS,
   InstrumentType,
+  POLICY_LAYER_LABELS,
   POLICY_TYPE_LABELS,
+  PolicyLayer,
   PolicySortKey,
   PolicySortState,
   PolicyType,
@@ -33,8 +35,11 @@ const sortDirections: SortDirection[] = ['asc', 'desc'];
 const knownCountries = Object.keys(COUNTRY_LABELS) as Country[];
 const knownTypes = Object.keys(POLICY_TYPE_LABELS) as PolicyType[];
 const knownPopulations = Object.keys(AFFECTED_POPULATION_LABELS) as AffectedPopulation[];
-const knownEvidence = Object.keys(EVIDENCE_QUALITY_LABELS) as EvidenceQuality[];
+// Display states: ?evidence=not-target lists the institutions, framework laws
+// and plans with no evaluation found, ?evidence=none the programs.
+const knownEvidence = Object.keys(EVIDENCE_LABELS) as EvidenceDisplay[];
 const knownInstruments = Object.keys(INSTRUMENT_TYPE_LABELS) as InstrumentType[];
+const knownLayers = Object.keys(POLICY_LAYER_LABELS) as PolicyLayer[];
 
 export function useUrlSync({
   sort,
@@ -54,6 +59,7 @@ export function useUrlSync({
   const affectedPopulations = useFilterStore((state) => state.affectedPopulations);
   const evidenceQuality = useFilterStore((state) => state.evidenceQuality);
   const instrumentTypes = useFilterStore((state) => state.instrumentTypes);
+  const layers = useFilterStore((state) => state.layers);
   const activeOnly = useFilterStore((state) => state.activeOnly);
   const yearRange = useFilterStore((state) => state.yearRange);
 
@@ -73,6 +79,7 @@ export function useUrlSync({
       affectedPopulations: parseList(searchParams.get('populations'), knownPopulations),
       evidenceQuality: parseList(searchParams.get('evidence'), knownEvidence),
       instrumentTypes: parseList(searchParams.get('instruments'), knownInstruments),
+      layers: parseList(searchParams.get('layers'), knownLayers),
       activeOnly: searchParams.get('active') === 'true',
       yearRange: parseYearRange(
         searchParams.get('yearStart'),
@@ -110,6 +117,9 @@ export function useUrlSync({
     if (instrumentTypes.length > 0) {
       params.set('instruments', instrumentTypes.join(','));
     }
+    if (layers.length > 0) {
+      params.set('layers', layers.join(','));
+    }
     if (activeOnly) {
       params.set('active', 'true');
     }
@@ -138,6 +148,7 @@ export function useUrlSync({
     countries,
     evidenceQuality,
     instrumentTypes,
+    layers,
     pathname,
     policyTypes,
     router,

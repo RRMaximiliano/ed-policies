@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { EvidenceQuality, PolicyType } from '@/types/policy';
+import { EvidenceDisplay, PolicyLayer, PolicyType } from '@/types/policy';
 import { ArrowUpRight, Download } from 'lucide-react';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
 import { ReadingHeader, ReadingSection } from '@/components/layout/ReadingSection';
@@ -75,16 +75,42 @@ export function AboutPage({ lang }: { lang: Lang }) {
           </p>
         </ReadingSection>
 
+        <ReadingSection title={a.layersTitle} id="layers">
+          {a.layersBody.map((paragraph) => (
+            <p key={paragraph} className="mt-4 first:mt-0">
+              {paragraph}
+            </p>
+          ))}
+          <dl className="mt-6 border-t border-border">
+            {(Object.keys(a.layerGlosses) as PolicyLayer[]).map((layer) => (
+              <div
+                key={layer}
+                className="grid gap-x-6 gap-y-0.5 border-b border-border py-2.5 sm:grid-cols-[13rem_1fr]"
+              >
+                <dt>
+                  <Link
+                    href={localizeHref(lang, `/?layers=${layer}`)}
+                    className="text-foreground transition-colors duration-150 ease-out hover:text-accent"
+                  >
+                    {t.labels.layer[layer]}
+                  </Link>
+                </dt>
+                <dd className="text-sm text-muted-foreground sm:pt-0.5">{a.layerGlosses[layer]}</dd>
+              </div>
+            ))}
+          </dl>
+        </ReadingSection>
+
         <ReadingSection title={a.ratingsTitle}>
           <p>{a.ratingsBody}</p>
           <dl className="mt-6 border-t border-border">
-            {(Object.keys(t.labels.evidence) as EvidenceQuality[]).map((quality) => (
+            {(Object.keys(t.labels.evidence) as EvidenceDisplay[]).map((quality) => (
               <div
                 key={quality}
                 className="grid gap-x-6 gap-y-1 border-b border-border py-3 sm:grid-cols-[13rem_minmax(0,1fr)]"
               >
                 <dt className="pt-0.5">
-                  <EvidenceMeter quality={quality} t={t} />
+                  <EvidenceMeter quality={quality} t={t} wrap />
                 </dt>
                 <dd className="text-sm text-muted-foreground">{t.labels.evidenceDescription[quality]}</dd>
               </div>

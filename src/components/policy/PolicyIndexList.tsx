@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { PolicyView } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { formatPlace, formatYears } from '@/lib/format';
 import { localizeHref } from '@/i18n/paths';
 import type { Dictionary } from '@/i18n/en';
@@ -55,8 +56,9 @@ export function PolicyIndexList({
                 <span className="text-foreground">{policy.jurisdiction}</span>
               )}
               <span>{formatYears(policy, t)}</span>
+              <span>{t.labels.layer[policy.layer]}</span>
               <span>{t.labels.status[policy.implementationStatus]}</span>
-              <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+              <EvidenceMeter quality={evidenceDisplay(policy)} t={t} wrap className="md:text-left" />
             </p>
           </Link>
         </li>

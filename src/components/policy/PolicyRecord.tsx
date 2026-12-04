@@ -1,7 +1,8 @@
 import Link from 'next/link';
-import { DocumentedPolicy, PolicyView, Source } from '@/types/policy';
+import { PolicyView, Source } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { distinctNameLocal, formatDate, formatYears } from '@/lib/format';
 import { REPO_URL } from '@/lib/site';
 import { localizeHref } from '@/i18n/paths';
@@ -97,7 +98,7 @@ export function PolicyRecord({
     <div className="break-words">
       <header>
         <p className="meta flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
-          <EvidenceMeter quality={policy.evidenceQuality} t={t} phrase />
+          <EvidenceMeter quality={evidenceDisplay(policy)} t={t} phrase />
           <span aria-hidden>·</span>
           <span>{t.labels.status[policy.implementationStatus]}</span>
           {policy.isActive && (
@@ -125,12 +126,25 @@ export function PolicyRecord({
           <span aria-hidden>·</span>
           <span>{formatYears(policy, t)}</span>
         </p>
-        {policy.instrument && (
-          <p className="meta mt-1 text-muted-foreground">
-            {t.labels.instrument[policy.instrument.type]}
-            {policy.instrument.reference && <>, {policy.instrument.reference}</>}
-          </p>
-        )}
+        <p className="meta mt-1 flex flex-wrap gap-x-3 gap-y-1 text-muted-foreground">
+          <span className="text-foreground">{t.labels.layer[policy.layer]}</span>
+          {/* A plan or program instrument names its layer already: show only its reference. */}
+          {policy.instrument && (policy.instrument.type !== policy.layer || policy.instrument.reference) && (
+            <>
+              <span aria-hidden>·</span>
+              <span>
+                {policy.instrument.type === policy.layer
+                  ? policy.instrument.reference
+                  : (
+                    <>
+                      {t.labels.instrument[policy.instrument.type]}
+                      {policy.instrument.reference && <>, {policy.instrument.reference}</>}
+                    </>
+                  )}
+              </span>
+            </>
+          )}
+        </p>
         {policy.coverage && (
           <p lang={textLang} className="mt-2 max-w-[65ch] text-sm text-muted-foreground">
             {policy.coverage}
@@ -204,7 +218,7 @@ function DocumentedBody({
   as,
   taxonomy,
 }: {
-  policy: DocumentedPolicy;
+  policy: Extract<PolicyView, { entryType: 'documented' }>;
   t: Dictionary;
   textLang: 'en' | undefined;
   as: SectionHeadingTag;
@@ -244,11 +258,11 @@ function DocumentedBody({
         title={t.record.evidence}
         as={as}
         aside={
-          <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+          <EvidenceMeter quality={evidenceDisplay(policy)} t={t} />
         }
       >
         <p className="max-w-[65ch] text-sm text-muted-foreground">
-          {t.labels.evidenceDescription[policy.evidenceQuality]}
+          {t.labels.evidenceDescription[evidenceDisplay(policy)]}
         </p>
         <p lang={textLang} className="mt-4 max-w-[65ch]">
           {policy.impactSummary}
@@ -309,7 +323,9 @@ function DocumentedBody({
         ) : (
           <div className="max-w-[65ch]">
             <p className="text-foreground">{t.record.noStudies}</p>
-            <p className="mt-1 text-muted-foreground">{t.record.noStudiesBody}</p>
+            <p className="mt-1 text-muted-foreground">
+              {evidenceDisplay(policy) === 'not-target' ? t.record.noStudiesNotTarget : t.record.noStudiesBody}
+            </p>
           </div>
         )}
       </Section>

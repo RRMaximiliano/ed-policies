@@ -22,13 +22,14 @@ import { DEFAULT_FILTERS } from '@/store/filterStore';
 import {
   Country,
   DEFAULT_POLICY_SORT,
-  EvidenceQuality,
+  EvidenceDisplay,
   PolicyIndexEntry,
   PolicySortState,
   PolicyType,
 } from '@/types/policy';
 import { CATALOG_UPDATED } from '@/data/catalogMeta';
 import { formatCount } from '@/lib/format';
+import { EVIDENCE_RANK, evidenceDisplay } from '@/lib/evidence';
 import { useT } from '@/i18n/context';
 import { localizeHref } from '@/i18n/paths';
 import type { Dictionary } from '@/i18n/en';
@@ -41,7 +42,7 @@ const pageSize = 100;
 // The ratings a policy can have only with at least one evaluation study
 // (scripts/validate-policies.mjs enforces it), so this filter matches the
 // hero's "with studies" count.
-const RATED: EvidenceQuality[] = ['high', 'moderate', 'emerging', 'low'];
+const RATED: EvidenceDisplay[] = ['high', 'moderate', 'emerging', 'low'];
 
 function scrollToResults() {
   document.getElementById('results')?.scrollIntoView({ block: 'start' });
@@ -59,14 +60,9 @@ function scrollToYears() {
   document.getElementById('years-heading')?.focus({ preventScroll: true });
 }
 
-const evidenceRank: Record<EvidenceQuality, number> = {
-  high: 5,
-  moderate: 4,
-  emerging: 3,
-  low: 2,
-  none: 1,
-  'not-reviewed': 0,
-};
+// By display state: ratings, then "No evaluation found", "Not an
+// impact-evaluation target" and "Not reviewed" (EVIDENCE_RANK).
+const evidenceRank = (policy: PolicyIndexEntry) => EVIDENCE_RANK[evidenceDisplay(policy)];
 
 // The home page browser. Each language's home page passes its own light index
 // (HomeEn, HomeEs), so a page's bundle carries one language's index only.
@@ -269,6 +265,7 @@ export function PolicyBrowser({ policyIndex }: { policyIndex: PolicyIndexEntry[]
           populationCounts={filterOptions.populationCounts}
           evidenceCounts={filterOptions.evidenceCounts}
           instrumentCounts={filterOptions.instrumentCounts}
+          layerCounts={filterOptions.layerCounts}
         />
 
         <section id="results" aria-labelledby="results-heading" className="mt-10 scroll-mt-6">
@@ -502,7 +499,7 @@ function sortPolicies(policies: PolicyIndexEntry[], sort: PolicySortState, t: Di
       return primary;
     }
 
-    const evidenceTie = (evidenceRank[b.evidenceQuality] - evidenceRank[a.evidenceQuality]);
+    const evidenceTie = evidenceRank(b) - evidenceRank(a);
     if (evidenceTie !== 0) {
       return evidenceTie;
     }
@@ -530,7 +527,7 @@ function compareBySortKey(
     case 'year':
       return a.yearStart - b.yearStart;
     case 'evidence':
-      return evidenceRank[a.evidenceQuality] - evidenceRank[b.evidenceQuality];
+      return evidenceRank(a) - evidenceRank(b);
     case 'studies':
       return (a.studyCount ?? -1) - (b.studyCount ?? -1);
     case 'relevance':

@@ -3,6 +3,7 @@
 import { PolicyIndexEntry } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { formatPlace, formatYears } from '@/lib/format';
 import { useT } from '@/i18n/context';
 
@@ -53,8 +54,12 @@ export function PolicyCardsView({
                   <span aria-hidden className="mr-2">·</span>
                   {formatYears(policy, t)}
                 </span>
+                <span className="whitespace-nowrap">
+                  <span aria-hidden className="mr-2">·</span>
+                  {t.labels.layer[policy.layer]}
+                </span>
               </span>
-              <EvidenceMeter quality={policy.evidenceQuality} t={t} className="shrink-0 pt-0.5" />
+              <EvidenceMeter quality={evidenceDisplay(policy)} t={t} wrap className="pt-0.5" />
             </span>
           </button>
         </li>
