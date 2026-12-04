@@ -22,6 +22,9 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url === "https://static1.squarespace.com/static/5eac1fed211fff29b8d37ffa/t/5eb2faef951ceb235bc6bece/1729472295155/NDP%2BKRANT%2BDIGITAAL.pdf") return "Suriname National Democratic Party, Revo newspaper";
+  if (url === "https://cidh.oas.org/countryrep/suriname85eng/chap.8.htm") return "Inter-American Commission on Human Rights";
+  if (url === "https://digitallibrary.un.org/record/162701/files/E_1990_5_Add.20-ES.pdf") return "Suriname report to the United Nations on economic, social and cultural rights";
   if (url === "https://repository.overheid.nl/frbr/sgd/18781879/0000406495/1/pdf/SGD_18781879_0001232.pdf") return "Koloniaal verslag van 1878, Suriname education return for 1877";
   if (url === "https://repository.overheid.nl/frbr/sgd/19051906/0000357503/1/pdf/SGD_19051906_0001076.pdf") return "Dutch States General, Suriname colonial budget for 1907, explanatory memorandum";
   if (url === "https://www.dbnl.org/tekst/_oso001199601_01/_oso001199601_01_0002.php") return "Mies van Niekerk, Differentieel maatschappelijk succes Creolen en Hindostanen in Suriname";
@@ -39,6 +42,40 @@ const K = [];
 
 // National policies outside SITEAL.
 const G = [
+  // Round 16 recoveries from the historical audit.
+  {
+    name: "University of Suriname provisional arrangements decree",
+    nameLocal: "Decreet Voorlopige Voorzieningen Universiteit",
+    instrument: {"type": "decree", "reference": "Decreet C-50B of 8 April 1983, S.B. 1983 no. 35"},
+    yearStart: 1983,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Authorizes the government to make interim arrangements for reorganizing the University of Suriname by executive decision.",
+    yearUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf",
+    yearExpect: ["S.B. 1983 no. 35", "Decreet Voorlopige Voorzieningen"],
+    statusUrl: "https://www.dna.sr/media/fh3jhpb5/26-2007-initiatiefnemers-c-dijksteel-ea-aanb-initiatiefvoorstel-adekus-wet-2026.pdf",
+    statusExpect: ["S.B. 1983 no. 35", "Vervalt bij de inwerkingtreding van de", "nieuwe Universiteitswet"],
+    urls: ["https://www.sris.sr/wp-content/uploads/2025/08/S.B.-1986-no.-39-Academisch-besluit.pdf", "https://www.dna.sr/wetgeving/ontwerpwetten-bij-dna/ingediende-wetten/"],
+    note: "The 1986 Academic Decree identifies No. 35 as its enabling decree and describes its authority to make provisional arrangements by Staatsbesluit. The 2026 bill’s transitional table lists No. 35 as in force before the proposed repeal and distinguishes it from the 1981 provisional decree that had already lapsed. The Assembly lists the proposal among submitted bills.",
+  },
+  {
+    name: "Alfa 84 national literacy campaign",
+    nameLocal: "Alfa 84",
+    instrument: {"type": "program", "reference": "National literacy campaign of the Ministry of Education and Science"},
+    yearStart: 1984,
+    yearEnd: 1985,
+    active: false,
+    types: ["adult-ed", "access"],
+    pops: ["all"],
+    summary: "Taught reading and writing to children and adults through a national literacy campaign.",
+    yearUrl: "https://cidh.oas.org/countryrep/suriname85eng/chap.8.htm",
+    yearExpect: ["In 1984 the Government commenced a literacy program for children and adults called Alfa 84"],
+    statusUrl: "https://static1.squarespace.com/static/5eac1fed211fff29b8d37ffa/t/5eb2faef951ceb235bc6bece/1729472295155/NDP%2BKRANT%2BDIGITAAL.pdf",
+    statusExpect: ["eind 1985 ALFA84 abrupt beëindigd", "regeringswisseling"],
+    urls: ["https://digitallibrary.un.org/record/162701/files/E_1990_5_Add.20-ES.pdf"],
+    note: "Suriname’s UN report and the IACHR date implementation to 1984. A later account published by the NDP describes a ceremonial launch in September 1983 and the government ending the campaign in late 1985.",
+  },
   // Round 14 education instruments, 1970-1989.
   {
     name: "Academic Decree renewing the University of Suriname",
