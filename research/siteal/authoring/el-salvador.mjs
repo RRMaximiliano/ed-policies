@@ -643,7 +643,7 @@ const G = [
     active: false,
     types: ["adult-ed"],
     pops: ["all"],
-    summary: "Established a national literacy campaign using adult education brigades and requiring students to assist with literacy instruction.",
+    summary: "Replaced the literacy bodies of 1949 and 1950 with a national literacy crusade that expanded fundamental education brigades doing community development work.",
     yearUrl: "https://fusades.org/publicaciones/boletn_no._112_abril_2010.pdf",
     yearExpect: ["Ley de la Cruzada Nacional de la Alfabetización","227, 11 de diciembre de 1962"],
     statusUrl: "https://rd.udb.edu.sv/server/api/core/bitstreams/7ec5fd0f-7450-4ccc-8bdc-c84068c0c2fb/content",
