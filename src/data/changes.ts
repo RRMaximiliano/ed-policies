@@ -18,23 +18,33 @@ export interface ChangeGroup {
 }
 
 export const CHANGES: ChangeGroup[] = [
-  // Counts from the provisional src/data/layers.json (scripts/layers/provisional.mjs);
-  // recount when the reviewed classification replaces it, and set the PR number.
   {
-    date: '2026-12-03',
+    date: '2026-12-04',
     pr: 31,
     items: [
       {
-        en: 'Every policy now sits in one of four layers, by what its instrument mainly does: 268 institutions (a body created or reorganized, such as a ministry or university), 689 framework laws (the rules of the system or a level), 277 plans or strategies and 868 programs. The layer shows on each policy, in the table and cards, and as a filter on the home page. The About page explains the layers.',
-        es: 'Cada política pertenece ahora a una de cuatro capas, según lo que hace principalmente su instrumento: 268 instituciones (un organismo creado o reorganizado, como un ministerio o una universidad), 689 leyes marco (las reglas del sistema o de un nivel), 277 planes o estrategias y 868 programas. La capa aparece en cada política, en la tabla y las tarjetas, y como filtro en la página de inicio. La página Acerca de explica las capas.',
+        en: 'Every policy now sits in one of four layers, by what its instrument mainly does: 390 institutions (a body created or reorganized, such as a ministry or university), 536 framework laws (the rules of the system or a level), 288 plans or strategies and 888 programs. The layer shows on each policy, in the table and cards, and as a filter on the home page. The About page explains the layers.',
+        es: 'Cada política pertenece ahora a una de cuatro capas, según lo que hace principalmente su instrumento: 390 instituciones (un organismo creado o reorganizado, como un ministerio o una universidad), 536 leyes marco (las reglas del sistema o de un nivel), 288 planes o estrategias y 888 programas. La capa aparece en cada política, en la tabla y las tarjetas, y como filtro en la página de inicio. La página Acerca de explica las capas.',
       },
       {
-        en: 'An institution, framework law or plan with no evaluation study found now reads Not an impact-evaluation target instead of No evaluation found (1,142 policies), since impact evaluations estimate the effects of programs, not of the instrument that founds a body or sets the rules. The data still records that a search found nothing. The 76 such policies with evaluation studies keep their ratings, and programs keep No evaluation found.',
-        es: 'Una institución, ley marco o plan sin estudios de evaluación encontrados dice ahora No es objeto de evaluación de impacto en lugar de No se encontró evaluación (1,142 políticas), porque las evaluaciones de impacto estiman el efecto de programas, no del instrumento que funda un organismo o fija las reglas. Los datos siguen registrando que una búsqueda no encontró nada. Las 76 de estas políticas que tienen estudios de evaluación conservan su calificación, y los programas siguen diciendo No se encontró evaluación.',
+        en: 'An institution, framework law or plan with no evaluation study found now reads Not an impact-evaluation target instead of No evaluation found (1,134 policies), since impact evaluations estimate the effects of programs, not of the instrument that founds a body or sets the rules. The data still records that a search found nothing. The 62 such policies with evaluation studies keep their ratings, and programs keep No evaluation found.',
+        es: 'Una institución, ley marco o plan sin estudios de evaluación encontrados dice ahora No es objeto de evaluación de impacto en lugar de No se encontró evaluación (1,134 políticas), porque las evaluaciones de impacto estiman el efecto de programas, no del instrumento que funda un organismo o fija las reglas. Los datos siguen registrando que una búsqueda no encontró nada. Las 62 de estas políticas que tienen estudios de evaluación conservan su calificación, y los programas siguen diciendo No se encontró evaluación.',
       },
       {
         en: 'The downloads carry each policy\'s layer: a layer column in policies.csv and a layer field in policies.json.',
         es: 'Las descargas incluyen la capa de cada política: una columna layer en policies.csv y un campo layer en policies.json.',
+      },
+      {
+        en: 'A model classified every policy into a layer and a second model decided all 262 borderline cases and re-checked a random 15 percent of the rest, finding no errors in the sample.',
+        es: 'Un modelo clasificó cada política en una capa y un segundo modelo decidió los 262 casos dudosos y volvió a revisar al azar el 15 por ciento de las demás, sin encontrar errores en la muestra.',
+      },
+      {
+        en: 'The About page now reports how accurate the catalog is, from random samples re-checked by a model that had not done the original work: about 2 percent of No evaluation found verdicts missed a study, and 2 of 80 listed entries had a summary claim the sources do not support. Every problem found was corrected; among them, Chile\'s CRA school libraries now have an evidence rating (low).',
+        es: 'La página Acerca de informa ahora qué tan preciso es el catálogo, a partir de muestras aleatorias revisadas por un modelo que no hizo el trabajo original: cerca de 2 por ciento de los veredictos No se encontró evaluación omitían un estudio, y 2 de 80 entradas listadas tenían en el resumen una afirmación que las fuentes no respaldan. Se corrigió cada problema encontrado; entre ellos, las bibliotecas escolares CRA de Chile tienen ahora una calificación de evidencia (baja).',
+      },
+      {
+        en: 'The 449 Caribbean policies with no evaluation found were searched again in regional sources (the Caribbean Development Bank, the University of the West Indies, CXC, the OECS, UNICEF). Five candidate studies turned up and none estimates an effect of the policy, so the evidence in the smaller Caribbean states is thin because little has been evaluated there.',
+        es: 'Las 449 políticas del Caribe sin evaluación encontrada se volvieron a buscar en fuentes regionales (el Banco de Desarrollo del Caribe, la Universidad de las Indias Occidentales, el CXC, la OECO, UNICEF). Aparecieron cinco estudios candidatos y ninguno estima un efecto de la política, así que la evidencia en los estados más pequeños del Caribe es escasa porque allí se ha evaluado poco.',
       },
     ],
   },
