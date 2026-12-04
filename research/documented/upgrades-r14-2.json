@@ -1,0 +1,228 @@
+{
+  "base": "f4f2b6fb",
+  "model": "claude-opus-5-5 (group r14-2)",
+  "checkedAt": "2026-12-04T12:00:00-05:00",
+  "note": "Round 14 upgrades: the 9 FOUND results assigned to this group (6 from research/evaluations/r14-2.json, 3 from r14-3.json), reviewed under upgrade-brief.md, the round 5 and round 8 addenda and the round 14 addendum (be strict: instruments from 1970 to 1989). One upgraded (Colombia's Hogares Comunitarios de Bienestar, emerging); 8 declined with no effect estimate.",
+  "results": [
+    {
+      "id": "colombia-programa-de-hogares-comunitarios-de-bienestar-1986",
+      "upgrade": true,
+      "entry": {
+        "id": "colombia-programa-de-hogares-comunitarios-de-bienestar-1986",
+        "entryType": "documented",
+        "name": "Community Childcare Homes",
+        "nameLocal": "Programa de Hogares Comunitarios de Bienestar",
+        "acronym": "HCB",
+        "country": "colombia",
+        "instrument": {
+          "type": "program",
+          "reference": "Documento CONPES 2278 de 1986; Ley 89 de 1988"
+        },
+        "yearStart": 1986,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "early-childhood",
+          "access"
+        ],
+        "affectedPopulations": [
+          "early-childhood",
+          "low-income"
+        ],
+        "summaryShort": "Provides early education, care and nutrition to children in low-income communities through home-based services supported by the family welfare institute.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/SA/lineamientos-entornos-nacionales-2016.pdf",
+            "label": "Ministerio de Salud y Protección Social",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://sisjur.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=193471",
+            "label": "Secretaría Jurídica Distrital de Bogotá",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/colombia-round14.json"
+        },
+        "summaryLong": "Hogares Comunitarios de Bienestar (HCB) is Colombia's community childcare program, run by the Colombian Family Welfare Institute (ICBF). The National Council for Economic and Social Policy (CONPES) approved it at the end of 1986 within the plan against absolute poverty, as a way to care for the poorest children under seven in urban areas and rural centers, and Ley 89 de 1988 added 1 percent to the payroll contribution that funds ICBF, earmarked for the program. That law defined the homes as ones set up with ICBF grants to families so that, working with their neighbors and using mostly local resources, they meet the nutrition, health, protection and development needs of the poorest children. The program grew quickly and reached national coverage in 1996.\n\nIn a traditional home, a community mother (madre comunitaria), chosen by local parents and approved by ICBF, cares for 12 to 14 children under six (under five where the transition grade exists) in her own house five days a week, serves them meals that cover 50 to 70 percent of their daily calories and nutrients, and runs play-based learning activities. Children must come from the two poorest levels of the SISBEN targeting index. Over time ICBF added other forms: group, workplace and multiple homes that bring several homes together, social nurseries, and FAMI homes for pregnant women and children under two. In 2009 the program counted 78,700 homes and 1,206,287 users across its forms.",
+        "objectives": [
+          "Meet the basic nutrition, health, protection and development needs of children under seven from the poorest families",
+          "Support the psychosocial, moral and physical development of children in poverty",
+          "Care for children through community mothers, with neighbors' participation and mostly local resources"
+        ],
+        "mechanisms": "ICBF gives each home a grant (beca) that covers food rations, consumable and durable teaching materials, a stipend for the community mother, equipment, and cleaning and fuel, and it supplies the fortified food supplement Bienestarina. Parents' associations, and later cooperatives, family compensation funds and NGOs under contracts with ICBF, administer the money for groups of homes. Families pay a monthly fee to the community mother, set by the parents' association (in 2008 about 37 percent of a daily minimum wage). Community mothers must meet ICBF requirements on schooling and housing, are trained by ICBF and the national training service (SENA), monitor the children's growth, and refer them to health services and vaccination. ICBF finances the program from a payroll contribution on public and private employers.",
+        "impactSummary": "No study randomized the program, which was already national when it was first evaluated, so the evidence comes from quasi-experimental comparisons of participants and similar non-participants. Studies that instrument participation with distance to the nearest home, local fees and local slots find that participation raised children's height for age, by about 0.35 to 0.49 standard deviations for a five-year-old with two years in a home, and that teenagers who had attended were more likely to be in school; simple comparisons show the opposite, because the poorest children enroll. The official 2009 evaluation, which matched participants with eligible non-participants in 2007, found lower malnutrition only for children aged 25 to 48 months, more diarrhea and respiratory infections, lower cognitive scores than non-participants, and better cognitive and social scores the longer children had attended, while a matching study of the same data found cognitive gains of 0.15 to 0.30 standard deviations after at least 15 months and no gain in nutrition. All of these studies evaluate the program in the 2000s, after two decades of operation, and rest on assumptions about distance, fees or selection on observed traits; the rural studies share one survey, and the 2009 evaluation, Bernal and Fernández and Lopez-Avila share another.",
+        "keyOutcomes": [
+          {
+            "metric": "Height for age, child aged 60 months with 24 months in a community home (instrumental variables)",
+            "effect": "+0.35 standard deviations in poor rural towns and +0.49 in the national health survey",
+            "source": "Attanasio et al. 2013"
+          },
+          {
+            "metric": "School attendance at ages 13 to 17, ever attended a community home before school age (instrumental variables)",
+            "effect": "+19.8 percentage points (standard error 9.3) on an average attendance rate of 63 percent",
+            "source": "Attanasio and Vera-Hernández 2004"
+          },
+          {
+            "metric": "Height for age, one year in a community home (instrumental variables)",
+            "effect": "+0.12 standard deviations, not statistically different from one year of Familias en Acción",
+            "source": "Attanasio et al. 2009"
+          },
+          {
+            "metric": "Chronic malnutrition, children aged 37 to 48 months with 5 to 15 months in the program, against matched non-participants",
+            "effect": "-2.3 percentage points; no effect, or higher malnutrition, under 25 months and over 48 months",
+            "source": "Bernal et al. 2009"
+          },
+          {
+            "metric": "Receptive vocabulary (TVIP), participants against matched non-participants",
+            "effect": "-4.1 points on a mean of 90.5",
+            "source": "Bernal et al. 2009"
+          },
+          {
+            "metric": "Grade 5 SABER score, attended a community home as a young child (instrumental variables, 1,890 students)",
+            "effect": "+14.5 points in percent of correct answers, driven by language; not significant without language",
+            "source": "Bernal et al. 2009"
+          },
+          {
+            "metric": "Cognitive development, at least 15 months in the program against one month or less (ages 3 to 6)",
+            "effect": "+0.15 to +0.30 standard deviations; no significant gain in nutritional status",
+            "source": "Bernal and Fernández 2013"
+          },
+          {
+            "metric": "Socioemotional skills, at least 15 months in the program against one month or less (over age 3)",
+            "effect": "+0.12 to +0.30 standard deviations",
+            "source": "Bernal and Fernández 2013"
+          },
+          {
+            "metric": "Mothers' discipline methods, longer against shorter exposure (matching)",
+            "effect": "More frequent use of non-physical methods",
+            "source": "Lopez-Avila 2019"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Orazio P. Attanasio and Marcos Vera-Hernández",
+            "year": 2004,
+            "title": "Medium and Long Run Effects of Nutrition and Child Care: Evaluation of a Community Nursery Programme in Rural Colombia",
+            "methodology": "instrumental-variables",
+            "journal": "Institute for Fiscal Studies, EDePo Working Paper EWP04/06",
+            "url": "https://discovery.ucl.ac.uk/id/eprint/14749/1/14749.pdf",
+            "keyFinding": "Using the 2002 and 2003 Familias en Acción evaluation survey in rural towns where that program did not operate, and instrumenting attendance with the household's and the town's distance to the nearest home, the authors find that having attended a community home before age six raised school attendance at ages 13 to 17 by 19.8 percentage points (standard error 9.3; 2,991 children), against an average of 63 percent, with no significant effect at ages 8 to 12. Ordinary least squares estimates are near zero, consistent with the poorest children selecting into the program."
+          },
+          {
+            "authors": "Orazio Attanasio, Julieta Trias and Marcos Vera-Hernández",
+            "year": 2009,
+            "title": "Old and New Welfare: The Relative Effect on Child Nutrition",
+            "methodology": "instrumental-variables",
+            "journal": "FAO Hunger-Free Latin America and the Caribbean Initiative, Working Paper 08",
+            "url": "https://www.oda-alc.org/documento/old-and-new-welfare-the-relative-effect-on-child-nutrition/",
+            "keyFinding": "With the first two waves of the Familias en Acción evaluation survey (8,640 child observations) and instrumental variables for both programs, one year in a community home raised height for age by 0.12 standard deviations (t = 2.44) and lowered the probability of diarrhea and respiratory infection by 3 to 5 points; the height effect was not statistically different from one year of the Familias en Acción cash transfer (p = 0.54)."
+          },
+          {
+            "authors": "Universidad de los Andes and Profamilia (team directed by Alejandro Gaviria and Raquel Bernal), for the Departamento Nacional de Planeación and ICBF",
+            "year": 2009,
+            "title": "Evaluación de impacto del programa Hogares Comunitarios de Bienestar del ICBF",
+            "methodology": "propensity-score",
+            "journal": "Departamento Nacional de Planeación, Sinergia",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Prensa/Publicaciones/4-Evaluacion_%20Impacto_HCB.pdf",
+            "keyFinding": "A 2007 national sample of children in randomly chosen homes and eligible non-participants nearby (22,652 children for nutrition) was compared by kernel matching. Participation had no significant overall effect on malnutrition but lowered chronic and global malnutrition by about 2 to 3 percentage points at ages 25 to 48 months (for example, chronic malnutrition 2.3 points lower at 37 to 48 months); participants had more diarrhea and respiratory infections and lower cognitive scores than non-participants (receptive vocabulary 4.1 points lower), and cognitive and social scores improved with months of attendance. An instrumental variables analysis of 1,890 grade 6 students, using municipal slots per 1,000 poor residents, found SABER grade 5 scores 14.5 points higher for former participants, driven by language."
+          },
+          {
+            "authors": "Orazio P. Attanasio, Vincenzo Di Maro and Marcos Vera-Hernández",
+            "year": 2013,
+            "title": "Community Nurseries and the Nutritional Status of Poor Children. Evidence from Colombia",
+            "methodology": "instrumental-variables",
+            "journal": "The Economic Journal, 123(571), 1025-1058",
+            "doi": "10.1111/ecoj.12020",
+            "url": "https://www.homepages.ucl.ac.uk/~uctpjrt/Files/hogares_EJ.pdf",
+            "keyFinding": "Instrumenting participation with distance to the nearest home, the town's fee and the town's slots, in the rural Familias en Acción survey and the 2005 national health survey (6,170 children), the authors estimate that a 60-month-old child with 24 months in a community home is 0.35 (rural) to 0.49 (national) standard deviations taller for age; effects are larger at the bottom of the height distribution, and placebo tests on birth weight and mother's height find no effect. Ordinary least squares estimates are zero or negative."
+          },
+          {
+            "authors": "Raquel Bernal and Camila Fernández",
+            "year": 2013,
+            "title": "Subsidized childcare and child development in Colombia: Effects of Hogares Comunitarios de Bienestar as a function of timing and length of exposure",
+            "methodology": "propensity-score",
+            "journal": "Social Science and Medicine, 97, 241-249",
+            "doi": "10.1016/j.socscimed.2012.10.029",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23312302/",
+            "keyFinding": "Among 10,173 beneficiary children aged 3 to 6 surveyed in 2007, matching children with long exposure to those enrolled for a month or less, at least 15 months in the program raised cognitive development by 0.15 to 0.30 standard deviations and socioemotional skills by 0.12 to 0.30 standard deviations (over age 3), with no significant gain in nutritional status; the estimated benefit-cost ratio was 1.0 to 2.7."
+          },
+          {
+            "authors": "Diana Lopez-Avila",
+            "year": 2019,
+            "title": "Child discipline and social programs: evidence from Colombia",
+            "methodology": "propensity-score",
+            "journal": "Journal of Development Effectiveness, 11(1), 15-42",
+            "doi": "10.1080/19439342.2019.1595088",
+            "url": "https://econpapers.repec.org/article/tafjdevef/v_3a11_3ay_3a2019_3ai_3a1_3ap_3a15-42.htm",
+            "keyFinding": "Using the 2007 evaluation data and propensity score matching on length of exposure, mothers of children who had attended a community home longer used non-physical discipline methods more often; the paper's regression discontinuity part covers several programs together, not this one."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Departamento Nacional de Planeación and Instituto Colombiano de Bienestar Familiar",
+            "year": 2009,
+            "title": "Evaluación de impacto del programa Hogares Comunitarios de Bienestar del ICBF (chapter 1, Los Hogares Comunitarios de Bienestar)",
+            "source": "Departamento Nacional de Planeación, Sinergia",
+            "url": "https://colaboracion.dnp.gov.co/CDT/Prensa/Publicaciones/4-Evaluacion_%20Impacto_HCB.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Duplicate check: no documented entry covers Colombia's Hogares Comunitarios de Bienestar (the documented guatemala-programa-de-hogares-comunitarios-1995 is Guatemala's program; Colombia's de Cero a Siempre and the later move to child development centers are separate policies).",
+        "Opened Attanasio and Vera-Hernández (2004), IFS EWP04/06, full text: kept for Table 5.6 (school attendance at 13 to 17, IV 0.198, SE 0.093) and the Table 5.2 sample (2,991); the nutrition and female labor supply results are not used as outcomes because the 2013 published paper supersedes the nutrition part.",
+        "Opened Attanasio, Trias and Vera-Hernández (2009), FAO HFLAC WP 08, full text: kept for Table 6.2 (one year of HC: HAZ +0.12, t 2.44; equality with Familias en Acción p = 0.54; diarrhea -0.03 and respiratory infection -0.05). It reuses the Familias en Acción evaluation survey.",
+        "Opened Attanasio, Di Maro and Vera-Hernández (2013), June 2012 accepted version on the author's site, full text: kept for section 6.3 (0.35 and 0.49 z-scores for 24 months of exposure at 60 months), Table 6.1, Table 6.2 (quantiles), and the placebo tests in Table 7.1; ENDS sample 6,170 (exposure).",
+        "Added the official 2009 impact evaluation (DNP Sinergia publication of the Universidad de los Andes and Profamilia evaluation), which the search opened but did not list: matching of participants and eligible non-participants (Tables 5, 6 and the cognitive tables), and an IV analysis of SABER grade 5 scores (Table 13, 1,890 students, +14.5, driven by language). Mapped matching to propensity-score (the report matches on the log odds of participation).",
+        "Opened the Bernal and Fernández (2013) abstract on PubMed: kept (10,173 children aged 3 to 6; matching long against one month or less of exposure; cognitive +0.15 to 0.30 SD, socioemotional +0.12 to 0.30 SD after 15 months, no nutrition gain). Same 2007 data as the 2009 evaluation.",
+        "Opened the Lopez-Avila (2019) published abstract on EconPapers and the 2015 working paper (CEDLAS): kept only the HCB exposure matching result, stated without numbers because the published full text is behind a paywall and the working-paper magnitudes may differ; its regression discontinuity pools several programs and is not used.",
+        "Rated emerging, not the proposed moderate: six quasi-experimental studies, none randomized, resting on IV exclusion restrictions (distance, fee, slots) or selection on observables, with inconsistent nutrition findings (IV height gains; the matching evaluation finds gains only at 25 to 48 months and Bernal and Fernández none) and cognitive results that differ by comparison. When unsure, the lower level.",
+        "impactSummary says the studies evaluate the mature program in the 2000s and that they share two surveys. summaryLong and mechanisms rely on the DNP 2009 publication (chapter 1 and section 2 description) and the program description in Attanasio et al. 2013; added the DNP publication to keyReferences.",
+        "Kept every listed field (sources, lastChecked); no provenance on the listed entry. summaryShort unchanged."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Did not add Bernal, Attanasio, Peña and Vera-Hernández (2019) on the move from community homes to child development centers, or Bernal (2015) on training community mothers: both evaluate later changes to the program, not the program itself."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "brazil-emenda-constitucional-n-24-de-1983-1983",
+      "why": "No effect estimate (category no-effect-estimate): IPEA's 1986 monitoring report (published 1987) states that the federal education ministry budget rose 41.7 percent in real terms from 1984 to 1985 and 86.4 percent from 1984 to 1986 with the Calmon amendment; a three-year federal budget series with no counterfactual (the same page says Calmon treasury funds were 65 percent of the 1985 budget and FINSOCIAL about 20 percent) does not estimate an effect of the amendment. A search for difference-in-differences, discontinuity or synthetic control studies of the amendment found none."
+    },
+    {
+      "id": "colombia-ley-43-de-1975-1975",
+      "why": "No effect estimate (category no-effect-estimate): the 1981 DNP and education ministry analysis in Planeación y Desarrollo compares executed national spending on secondary nationalization (268.6 million pesos in 1976 to 3,191.2 million in 1980) with the law's schedule; a compliance and cost series with no counterfactual does not estimate an effect of the law on schooling. No causal study of the 1975 nationalization was found."
+    },
+    {
+      "id": "dominica-youth-skills-training-programme-1982",
+      "why": "No effect estimate (category no-effect-estimate): the Government Information Service reports a Youth Development Division tracer of 562 former trainees, 60 percent of whom had worked since training (75 percent in four modules); post-training employment of participants with no baseline and no comparison group is not an effect estimate, and the underlying tracer report was not found."
+    },
+    {
+      "id": "uruguay-ciclo-basico-unico-de-la-educacion-media-plan-1986",
+      "why": "No effect estimate (category no-effect-estimate): Rama et al. (1992) compare 1987 repetition in grades 1 and 2 under the CBU promotion rules with grade 3 under the old exam rules (9.3 and 10.3 against 14.0 percent in Montevideo public schools), a single-year comparison across different grades in which lower repetition follows mechanically from the new promotion rule; Rama et al. (1994) give a national enrollment series before and after the first CBU cohort; neither has a counterfactual for the plan."
+    },
+    {
+      "id": "uruguay-decreto-n-921-973-1973",
+      "why": "No effect estimate (category no-effect-estimate): Alonso (2022) reports from a 1985 union report that university instructors' basic salary bought a little over half what it did in 1973, and Markarian (2015) counts 984 disciplinary investigation files from 1973 to 1984; a salary comparison across the dictatorship and an archival tally of files, with no comparison, do not estimate an effect of the intervention decree."
+    },
+    {
+      "id": "costa-rica-pruebas-nacionales-de-bachillerato-1988",
+      "why": "No effect estimate (category no-effect-estimate): González-Alvarado et al. (2020) recompute 2016 pass rates with and without the grading curve (nationally 41.15 percent passed without it and 73.48 percent with it); scoring scenarios within the exam regime measure the curve, not an effect of requiring the exams. A search for discontinuity or other causal studies of the bachillerato exams found none."
+    },
+    {
+      "id": "costa-rica-reglamento-general-de-los-colegios-cientificos-1989",
+      "why": "No effect estimate (category no-effect-estimate): Mainieri Hidalgo et al. (1997) report science knowledge gains of 30.10 and 32.97 points at two science high schools against 14.64 points at one regular school for students admitted by exam and tested with admission-exam items, a school-type comparison that cannot separate selection from the schools, and it covers the 1995 to 1996 cohort after Decreto 21731-MICIT-MEP repealed this decree in 1992; Coto-Chinchilla et al. (2025) is a cross-section of 2023 Biology Olympiad participants by school type."
+    },
+    {
+      "id": "jamaica-caribbean-secondary-education-certificate-1979",
+      "why": "No effect estimate (category no-effect-estimate): Gordon (2019), Table 7.7, compares 1979 pass rates of different candidate groups in CXC and GCE subject exams (English A: 39.1 percent CXC General, 31.8 percent Basic, 41.1 percent GCE); pass rates on two different exams with different pass grades describe the exams, not an effect of introducing CSEC."
+    }
+  ]
+}
