@@ -35,6 +35,16 @@
       "La Resolucion es solo aplicable en el curso escolar 2019-2020": true
     }
   },
+  "https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetail.htm?id=1743453": {
+    "status": 200,
+    "contentType": "text/html;charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "En 1842": true,
+      "Real Orden el 24 de agosto": true,
+      "Real Universidad de La Habana": true
+    }
+  },
   "https://dialnet.unirioja.es/descarga/articulo/10459265.pdf": {
     "status": 0,
     "contentType": null,
@@ -54,6 +64,27 @@
       "30 de junio de 1900": true
     }
   },
+  "https://dialnet.unirioja.es/servlet/tesis?codigo=250301": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "plan de estudios de 1880": false,
+      "1895 a 1898": false
+    },
+    "error": "curl: (35) Recv failure: Connection reset by peer"
+  },
+  "https://digitalcollections.library.miami.edu/digital/collection/cubanlaw/id/41390/": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1871": false,
+      "Reglamento de Instrucción Primaria": false,
+      "Noviembre último": false
+    }
+  },
   "https://files.core.ac.uk/download/pdf/39002113.pdf": {
     "status": 522,
     "contentType": "text/plain; charset=UTF-8",
@@ -70,6 +101,27 @@
     "checks": {
       "nacionalizó": true,
       "preescolar": true
+    }
+  },
+  "https://gredos.usal.es/bitstream/handle/10366/116237/X%20Cihela.%20Vol.I.pdf?isAllowed=y&sequence=1": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "27 de octubre de 1844": false,
+      "Plan general de instrucción pública para las islas de Cuba": false,
+      "Este plan estuvo vigente hasta 1863": false
+    }
+  },
+  "https://gredos.usal.es/bitstream/handle/10366/136435/Planes_de_estudio_y_programas_en_las_pos.pdf?sequence=1": {
+    "status": 200,
+    "blocked": true,
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "27 de octubre de 1844": false,
+      "Plan de Instrucción pública para las Islas de Cuba": false
     }
   },
   "https://investigacion.utpl.edu.ec/sites/default/files/2023-12/La%20investigacio%CC%81n%20al%20servicio%20Tomo%20II%20interactivo%20%281%29.pdf": {
@@ -152,6 +204,15 @@
     },
     "error": "curl: (6) Could not resolve host: recursos.educoas.org"
   },
+  "https://repositorio.4metrica.org/bitstream/handle/001/245/Informe%20No.%2040.pdf?isAllowed=y&sequence=5": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "dos escuelas en La Habana": false,
+      "funcionaron hasta diciembre de 1899": false
+    }
+  },
   "https://repositorio.cepal.org/server/api/core/bitstreams/7cbadab9-c79f-4d2b-ad56-c1dc43e5522e/content": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -181,6 +242,15 @@
       "se fundaron las Escuelas Normales": false
     },
     "error": "curl: (6) Could not resolve host: revistas.ucpejv.edu.cu"
+  },
+  "https://revistas.udenar.edu.co/index.php/rhec/article/download/6014/7606": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Guanabacoa": true,
+      "sobrevino su clausura": true
+    }
   },
   "https://siteal.iiep.unesco.org/bdnp/252/desarrollo-educacion-informe-nacional-2004": {
     "status": 200,
@@ -367,6 +437,16 @@
       "Autonomía Universitaria": false
     }
   },
+  "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055420000647/resource/name/S0003055420000647sup001.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Royal Order in 1844": true,
+      "Ley de Instruccion Publica": true,
+      "A new education law was introduced in 1863": true
+    }
+  },
   "https://studylib.es/doc/3152663/resoluci%C3%B3n-no.-120": {
     "status": 403,
     "contentType": "text/html; charset=UTF-8",
@@ -437,6 +517,58 @@
     "checks": {
       "decreto 364 De la Formación y Desarrollo de la Fuerza de Trabajo Calificada": false,
       "PROFET": false
+    }
+  },
+  "https://www.boe.es/gazeta/dias/1863/07/29/pdfs/GMD-1863-210.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1863": true,
+      "la organización de la Universidad": true,
+      "24 de Abril de 1842": true,
+      "isla de Cuba": true,
+      "plan de estudios vigente": true,
+      "plan de estudios": true
+    }
+  },
+  "https://www.boe.es/gazeta/dias/1880/06/24/pdfs/GMD-1880-176.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Quedan derogadas": true,
+      "plan de estudios de 15 de Julio de 1863": true,
+      "Madrid 18 de Junio de 1880": true,
+      "estudios de segunda enseñanza y los de Facultad": true
+    }
+  },
+  "https://www.boe.es/gazeta/dias/1886/04/14/pdfs/GMD-1886-104.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Madrid 9 de Abril de 1886": true,
+      "recargos sobre las contribuciones directas": true
+    }
+  },
+  "https://www.boe.es/gazeta/dias/1890/06/23/pdfs/GMD-1890-174.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Madrid 19 de Junio de 1890": true,
+      "se crean dos Escuelas Normales Superiores": true
+    }
+  },
+  "https://www.boe.es/gazeta/dias/1894/04/21/pdfs/GMD-1894-111.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Noviembre de 1871": true,
+      "reglamento orgánico": true,
+      "Escuelas de campo": true
     }
   },
   "https://www.cibercuba.com/s/gacetaoficial/pdf/go_o_031_2010.pdf": {
@@ -510,12 +642,14 @@
   "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "los planes de escuelas Minas, Topes, Tarará (1961-1974)": true,
       "escuelas formadoras de maestros primarios (1974- 1998)": true,
       "se declaran extinguidas las antiguas Escuelas Normales de Maestros": true,
-      "680 de 24 de diciembre de 1959": true
+      "680 de 24 de diciembre de 1959": true,
+      "21 de septiembre de 1857": true,
+      "decreto de fundación de la primera Escuela Normal": true
     }
   },
   "https://www.eumed.net/rev/caribe/2017/08/formacion-maestros-cuba.html#reforma": {
@@ -545,13 +679,19 @@
   "https://www.govinfo.gov/content/pkg/SERIALSET-04083_00_00/pdf/SERIALSET-04083_00_00.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "civil order No. 226, Headquarters Division of Cuba, December 6, 1899": true,
       "order No. 226, series of 1899, which preceded the present school law": true,
       "Each board of education shall have the management and control of the public schools": true,
       "In August, 1900, the time of the publication of this order": true,
-      "order No. 368": true
+      "order No. 368": true,
+      "period of reorganization for all of the branches": true,
+      "orders No. 266, No. 267": true,
+      "the central government has to meet all the expenses of public instruction": true,
+      "with the general funds of the island": true,
+      "December 6, 1899, with the view of reorganizing completely primary": true,
+      "superintendent of schools of Cuba": true
     }
   },
   "https://www.granma.cu/cuba/2017-05-22/breves-apuntes-sobre-el-nivel-medio-22-05-2017-10-05-57": {
@@ -792,6 +932,24 @@
     "checks": {
       "militar nº 266 de fecha 30 de junio de 1900": true,
       "Plan Varona": true
+    }
+  },
+  "https://www.olacademica.org/legacy/la-revolucion-y-las-escuelas-de-maestros-en-cuba-antes-y-despues-de-1959.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "por Real Decreto de junio de 1890": true,
+      "funcionó hasta 1899": true
+    }
+  },
+  "https://www.rmhe.somehide.org/index.php/revista/article/download/43/53/2219": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "desaparecido con la instauración oficial": true,
+      "en 1899": true
     }
   }
 }
