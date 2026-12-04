@@ -2,8 +2,6 @@
 import { author } from '../../../scripts/siteal/author.mjs';
 
 function label(url) {
-  if (url === "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf") return "UK Parliamentary Papers, Papers Relative to the Abolition of Slavery, Part I, Schedule A";
-  if (url === "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB") return "Patricia T. Rooke, A Scramble for Souls: The Impact of the Negro Education Grant";
   if (url === "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf") return "British Guiana Ministry of Education and Social Development, Triennial Report";
   if (url === "https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt") return "A. J. Pound, Supplement to the Magisterial Law of British Guiana";
   const host = new URL(url).hostname.replace(/^www\./, '');
@@ -33,25 +31,11 @@ function label(url) {
 const G = [
   // Nineteenth-century education instruments.
   {
-    name: "Negro Education Grant",
-    nameLocal: "Negro Education Grant",
-    instrument: {"type": "program", "reference": "UK parliamentary vote for Negro education, 1835"},
-    yearStart: 1835,
-    active: false,
-    types: ["access"],
-    pops: ["primary"],
-    summary: "Subsidized schooling for formerly enslaved people and their children through religious societies and other education providers.",
-    yearUrl: "https://www.cloudshare.regeneratedidentities.org/LA/Irish%20Publishing%20Press/Slave%20Trade%2084/Slavery%20Abolition%20Act.%20Papers%20outlining%20the%20measures%20adopted%20by%20Her%20Majesty%27s%20Government%20for%20giving%20effect%20to%20the%20Slavery%20Abolition%20Act.%28Part-1%29.pdf",
-    yearExpect: ["voted by Parliament in the Years 1835 and 1836", "for the Promotion of Negro Education", "British Guiana:"],
-    statusUrl: "https://www.cambridge.org/core/journals/history-of-education-quarterly/article/abs/scramble-for-souls-the-impact-of-the-negro-education-grant-on-evangelical-missionaries-in-the-british-west-indies/E034997BE8BB68D49CB705B38CB69EBB",
-    statusExpect: ["Negro Education Grant, which spanned a decade from 1835-45"],
-    note: "Territorial application of the imperial grant. Schedule A lists the territory under allocations to education providers. The published history dates the end of the imperial grant to 1845. No single successor instrument was identified.",
-  },
-  {
     name: "First Board of Education",
     nameLocal: "Board of Education",
     instrument: {"type": "program", "reference": "British Guiana colonial government establishment of the Board of Education"},
     yearStart: 1850,
+    yearEnd: 1854,
     active: false,
     types: ["governance"],
     pops: ["primary"],
@@ -60,7 +44,7 @@ const G = [
     yearExpect: ["In 1850 the first Board of Education was created"],
     statusUrl: "https://parliament.gov.gy/documents/documents-laid/18980-29._ministry_of_educationa_and_social_development-triennial_report-_1957_to_1960.pdf",
     statusExpect: ["The Board was dissolved aftei;- four years", "second"],
-    note: "The colonial ministry states that the first board was dissolved after four years and that a second board was appointed. No separate founding or dissolution instrument was located.",
+    note: "The colonial ministry states that the first board, created in 1850, was dissolved after four years (so in 1854) and that a second board was appointed. No separate founding or dissolution instrument was located; the official text is not online, so the ministry history is the year and status source.",
   },
   {
     name: "Board of Education Ordinance (1876)",
@@ -114,7 +98,7 @@ const G = [
   {
     name: "Education Act",
     nameLocal: "Education Act",
-    instrument: { type: "law", reference: "Ordinance No. 3 of 1876, Cap. 39:01" },
+    instrument: { type: "law", reference: "Ordinance No. 14 of 1876 (cited as Act 3 of 1876 in the Laws of Guyana), Cap. 39:01" },
     yearStart: 1876,
     active: true,
     types: ["governance", "access"],
@@ -124,12 +108,13 @@ const G = [
     yearExpect: ["EDUCATION ACT", "3 of 1876"],
     statusUrl: "https://www.mola.gov.gy/public/laws/Volume%209%20Cap.%2036.02%20-%2046.071696884543.pdf",
     statusExpect: ["CHAPTER 39:01", "PART I ELEMENTARY EDUCATION", "L.R.O. 1/2012"],
-    note: "The official consolidation identifies the ordinance as No. 3 of 1876 and lists 3 February 1877 as its commencement date.",
+    urls: ["https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt"],
+    note: "The official consolidation identifies the ordinance as No. 3 of 1876 and lists 3 February 1877 as its commencement date. Round 13 second read (flagged present-wrong): Pound's contemporary chronological list numbers the Elementary Education Ordinance No. 14 of 1876 (amended by No. 6 of 1882) and gives No. 3 of 1876 to the Lunatic Asylum, so the reference now gives the contemporary number and the consolidation's citation.",
   },
   {
     name: "Government Training College Act",
     nameLocal: "Government Training College Act",
-    instrument: { type: "law", reference: "Ordinance No. 2 of 1877, Cap. 39:03" },
+    instrument: { type: "law", reference: "Ordinance No. 6 of 1877 (cited as Act 2 of 1877 in the Laws of Guyana), Cap. 39:03" },
     yearStart: 1877,
     active: true,
     types: ["teacher-reform", "governance"],
@@ -139,7 +124,8 @@ const G = [
     yearExpect: ["GOVERNMENT TRAINING COLLEGE ACT", "2 of 1877"],
     statusUrl: "https://www.mola.gov.gy/public/laws/Volume%209%20Cap.%2036.02%20-%2046.071696884464.pdf",
     statusExpect: ["CHAPTER 39:03", "L.R.O. 1/2012"],
-    note: "The Ministry of Legal Affairs lists the consolidated chapter. The statute describes the training college as originally constituted.",
+    urls: ["https://archive.org/download/supplementtothem00poun/supplementtothem00poun_djvu.txt"],
+    note: "The Ministry of Legal Affairs lists the consolidated chapter. The statute describes the training college as originally constituted. Round 13 second read (flagged present-wrong): Pound's contemporary digest cites the same long title, an ordinance to establish and regulate an institution for the training of teachers for primary schools, as Ordinance No. 6 of 1877, so the reference now gives the contemporary number and the consolidation's citation.",
   },
   {
     name: "Industrial Training Act",
