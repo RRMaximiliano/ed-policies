@@ -1,0 +1,277 @@
+{
+  "base": "4805f502",
+  "model": "claude-opus-5-5 (group r12-1)",
+  "checkedAt": "2026-12-04T00:30:00-05:00",
+  "note": "Round 12 upgrades: the eight FOUND results in research/evaluations/r12-1.json, r12-2.json and r12-3.json, reviewed under upgrade-brief.md, the round 5 and round 8 addenda and the round 12 addendum (be strict: instruments from 1900 to 1969). Two upgraded, six declined with no effect estimate.",
+  "results": [
+    {
+      "id": "chile-plan-extraordinario-de-ensenanza-primaria-1964",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-plan-extraordinario-de-ensenanza-primaria-1964",
+        "entryType": "documented",
+        "name": "Extraordinary Primary Education Plan",
+        "nameLocal": "Plan Extraordinario de Enseñanza Primaria",
+        "country": "chile",
+        "instrument": {
+          "type": "plan",
+          "reference": "Plan Extraordinario de Enseñanza Primaria"
+        },
+        "yearStart": 1964,
+        "yearEnd": 1965,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "infrastructure",
+          "access"
+        ],
+        "affectedPopulations": [
+          "primary"
+        ],
+        "summaryShort": "Expanded primary enrollment for 1965 by registering unenrolled children, building classrooms where places were short and training new teachers.",
+        "evidenceQuality": "emerging",
+        "sources": [
+          {
+            "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F12717%2F15%2F19660521.pdf",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf",
+            "label": "Biblioteca del Congreso Nacional (Ley Chile)",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://obtienearchivo.bcn.cl/obtieneimagen?id=documentos/10221.1/40584/1/187936.pdf",
+            "label": "Biblioteca del Congreso Nacional (Discursos del Presidente Frei)",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/chile-round12.json"
+        },
+        "summaryLong": "The Extraordinary Primary Education Plan, which President Eduardo Frei Montalva announced on 18 November 1964 as the extraordinary school enrollment plan for primary education, set out to absorb in 1965 all unmet demand for primary schooling. Primary education was already compulsory and free by law, but the government estimated a deficit of 248,460 children aged 7 to 15 and set a target of 200,000 new places, so that no child whose family sought a place would be left without one, without lowering the quality of teaching. The plan called for 5,000 new primary teaching posts, 5,000 new classes and about 3,000 new classrooms, at a cost of 40,038,275 escudos, along with school breakfasts and lunches for more than 800,000 children.\n\nThe plan ran mainly during 1965, with classroom construction and accelerated teacher training continuing into 1966. In his message to Congress of 21 May 1966, Frei reported that the plan had raised national enrollment by 174,178 pupils in 1965, 155,417 of them in public schools, against about 40,000 a year over the previous five years, and that 5,000 primary teachers had started work. He also reported 6,038 classrooms in 1,535 new school buildings under the national school construction plan, 1,009 of the buildings in rural areas. The plan preceded the education reform decrees of December 1965, which extended compulsory basic education from six to eight grades.",
+        "objectives": [
+          "Absorb in 1965 the real demand for primary school places",
+          "Create 200,000 new places so that no child who sought enrollment was left without one, without lowering the quality of teaching",
+          "Provide 5,000 new primary teaching posts and build or fit out the classrooms needed for the new classes"
+        ],
+        "mechanisms": "The Ministry of Public Education brought primary examinations forward and asked parents to register every child aged 7 to 15 between 7 and 23 December 1964, at schools or, where there was no school, at police (Carabineros) posts; schools registered every applicant whatever their capacity. The registrations located unmet demand, and the ministry allocated new classrooms to communities in proportion to the number of unenrolled primary-age children, while existing schools took extra pupils through double shifts and redistribution. Classrooms of a standard 6 by 9 meter prefabricated design were built by the Sociedad Constructora de Establecimientos Educacionales with community participation, by the army with communities, and by university students and other young volunteers. New classes were staffed by recent normal school graduates, secondary school graduates given an accelerated teacher training course, returning teachers and serving teachers who chose to add 12 hours a week, and the ministry supplied the new classrooms with teaching guides, textbooks and materials.",
+        "impactSummary": "One quasi-experimental study estimates the plan's long-run effects. Lucas and McEwan compare adults born in 1940 to 1959 across 79 departments whose classroom construction varied with their 1960 enrollment gap, using pooled census samples from 1982 to 2017. The fully exposed 1959 cohort born in the most-treated department completed 1.1 more years of schooling than one born in the least-treated department, mostly in grades 5 to 8, and was more likely to work and to work in a higher-skill occupation; gains were larger for women, and mothers' exposure raised their children's schooling while fathers' exposure did not. The estimates cover the whole package delivered where gaps were largest (classrooms, new teachers and materials), use a 1960 census proxy for the registration data that guided construction, and assume that high- and low-deficit departments would otherwise have followed parallel trends; the December 1965 reform that extended basic education to eight grades took effect across the country at the same time.",
+        "keyOutcomes": [
+          {
+            "metric": "Change in departmental net enrollment rate of children aged 7 to 15, 1960 to 1970, per percentage point of treatment intensity",
+            "effect": "+0.65 percentage points (standard error 0.04)",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "Completed years of schooling, 1959 birth cohort, most-treated against least-treated department",
+            "effect": "+1.1 years (event study; 1.2 years from the linear exposure model), against a mean of 6.5 years for earlier cohorts in more-treated departments",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "Completed at least grade 7, 1959 birth cohort, most-treated against least-treated department",
+            "effect": "+20 percentage points",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "Employed in the census week, 1959 birth cohort, most-treated against least-treated department",
+            "effect": "+11 percentage points, against 43% for earlier cohorts in more-treated departments",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "Employed in a higher-skill occupation, 1959 birth cohort, most-treated against least-treated department",
+            "effect": "+6 percentage points, against 7% for earlier cohorts in more-treated departments",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "On-time grade progression of children aged 7 to 21 whose mothers were born in 1959, most-treated against least-treated department",
+            "effect": "+9.5 percentage points (22% above a base of 44%); no detectable effect of fathers' exposure",
+            "source": "Lucas and McEwan 2026"
+          },
+          {
+            "metric": "Completed years of schooling of children aged 22 and older whose mothers were born in 1959, most-treated against least-treated department",
+            "effect": "+0.98 years, against a mean of 10.7",
+            "source": "Lucas and McEwan 2026"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Adrienne M. Lucas and Patrick J. McEwan",
+            "year": 2026,
+            "title": "Building opportunity: the intergenerational effects of Chilean school construction",
+            "methodology": "difference-in-differences",
+            "journal": "Journal of Public Economics, vol. 260, 105702 (also NBER Working Paper 35042, May 2026)",
+            "doi": "10.1016/j.jpubeco.2026.105702",
+            "url": "https://www.nber.org/system/files/working_papers/w35042/w35042.pdf",
+            "keyFinding": "An event study comparing birth cohorts of 1940 to 1959 across 79 departments with different construction intensity (one minus the 1960 net enrollment rate), in pooled 1982, 1992, 2002 and 2017 census samples (1,146,899 adults with schooling data), found no pre-trends and effects that grew with years of exposure: the 1959 cohort born in the most-treated department completed 1.1 more years of schooling than one born in the least-treated department, with the largest gains in grades 5 to 8, and was 11 percentage points more likely to work and 6 points more likely to work in a higher-skill occupation. Women gained more than men, closing the gender gap in schooling, and mothers' exposure raised their children's on-time grade progression and completed schooling; fathers' exposure did not. The authors put the marginal value of public funds at about 13 including the children's gains."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Eduardo Frei Montalva",
+            "year": 1964,
+            "title": "Discurso sobre el Plan Extraordinario de Matrículas Escolares para la enseñanza primaria, 18 de noviembre de 1964",
+            "source": "Discursos del Presidente Frei, Biblioteca del Congreso Nacional",
+            "url": "https://obtienearchivo.bcn.cl/obtieneimagen?id=documentos/10221.1/40584/1/187936.pdf"
+          },
+          {
+            "authors": "Eduardo Frei Montalva",
+            "year": 1966,
+            "title": "Mensaje presidencial, Sesión del Congreso Pleno en 21 de mayo de 1966",
+            "source": "Sesiones del Congreso Nacional, Biblioteca del Congreso Nacional",
+            "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=recursoslegales%2F10221.3%2F12717%2F15%2F19660521.pdf"
+          },
+          {
+            "authors": "Felipe Rivera Polo",
+            "year": 2023,
+            "title": "Legislación educativa y Senado (1813-1973), Serie Estudio 04-23",
+            "source": "Biblioteca del Congreso Nacional, Departamento de Estudios, Extensión y Publicaciones",
+            "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=repositorio%2F10221%2F34409%2F1%2FEstudio_N_04_23_Legislacion_Educacion_y_Senado.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Read NBER Working Paper 35042 (May 2026) in full: research design, data, sections 5 to 8 and Appendix Table A1. Confirmed the Journal of Public Economics version through Crossref (vol. 260, article 105702, August 2026, same title and authors); the journal page redirects to Elsevier and was not read, so every number comes from the working paper.",
+        "Kept it: it evaluates this plan by name (the Special Plan for Primary Instruction of 1965) and estimates its effect with a difference-in-differences event study across birth cohorts and departments. Mapped to difference-in-differences. Sample size checked: the years-of-schooling N in Table A1 sums to 1,146,899, as the search reported.",
+        "Rated emerging: one well-designed quasi-experimental study; no second study.",
+        "Rewrote the key finding from the paper; added the enrollment first stage, labor and intergenerational outcomes, and the limits (bundled treatment, a 1960 census proxy for the registration data, parallel trends, the concurrent December 1965 reform) to impactSummary.",
+        "Wrote summaryLong, objectives and mechanisms from Frei's address of 18 November 1964 (added as a source), his 21 May 1966 message to Congress and the BCN study already among the sources, with the allocation rule and staffing taken from the paper's section 2. Past tense: the plan ended.",
+        "Fixed summaryShort: the plan built new classrooms and trained teachers, not only enlarged buildings.",
+        "Duplicate check: no documented Chile entry covers the 1965 plan; the documented 1964 school feeding program and the listed JUNAEB law, CPEIP and vocational projects are separate policies."
+      ],
+      "skipped": [
+        {
+          "field": "yearEnd",
+          "why": "Kept 1965 from the listed entry; the paper says construction and accelerated teacher training continued into 1966, which summaryLong states. The lead can widen the years if it prefers."
+        }
+      ]
+    },
+    {
+      "id": "brazil-programa-intensivo-de-preparacao-da-mao-de-obra-1963",
+      "upgrade": true,
+      "entry": {
+        "id": "brazil-programa-intensivo-de-preparacao-da-mao-de-obra-1963",
+        "entryType": "documented",
+        "name": "Intensive Workforce Training Program",
+        "nameLocal": "Programa Intensivo de Preparação da Mão-de-Obra Industrial",
+        "acronym": "PIPMO",
+        "country": "brazil",
+        "instrument": {
+          "type": "program",
+          "reference": "Decreto nº 53.324/1963; Decreto nº 70.882/1972"
+        },
+        "yearStart": 1963,
+        "yearEnd": 1982,
+        "isActive": false,
+        "implementationStatus": "ended",
+        "policyTypes": [
+          "tvet",
+          "adult-ed"
+        ],
+        "affectedPopulations": [
+          "secondary"
+        ],
+        "summaryShort": "Provided accelerated training for industrial workers and later expanded vocational training to other sectors.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://www2.camara.leg.br/legin/fed/decret/1970-1979/decreto-70882-27-julho-1972-419201-publicacaooriginal-1-pe.html",
+            "label": "Câmara dos Deputados",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://www2.camara.leg.br/legin/fed/decret/1960-1969/decreto-53324-18-dezembro-1963-393393-publicacaooriginal-1-pe.html",
+            "label": "Câmara dos Deputados",
+            "accessed": "2026-12-04"
+          },
+          {
+            "url": "https://www2.camara.leg.br/legin/fed/decret/1980-1987/decreto-87795-11-novembro-1982-437704-publicacaooriginal-1-pe.html",
+            "label": "Câmara dos Deputados",
+            "accessed": "2026-12-04"
+          }
+        ],
+        "lastChecked": {
+          "date": "2026-12-04",
+          "log": "research/siteal/summary-pass/brazil-round12.json"
+        },
+        "summaryLong": "Decree 53.324 of 18 December 1963 approved the Intensive Program for the Preparation of Industrial Labor (PIPMO) in the Ministry of Education and Culture. Its Directorate of Industrial Education ran it through a national coordinator and regional coordinators, with technical-industrial schools, industrial firms, public bodies and employer and worker organizations taking part, and it was paid from the national primary and secondary education funds. The program answered a shortage of skilled labor: before it began, Brazil was estimated to need about 5,000 technicians and 60,000 skilled workers a year, while technical and vocational schools graduated about 1,000 and 12,000 in 1963. Its first target was to train 46,185 people in 20 months as skilled workers, foremen, junior technicians, industrial technicians and instructors, mainly by upgrading and retraining workers already in industry.\n\nDecree 70.882 of 27 July 1972 turned it into the Intensive Program for the Preparation of Labor, still called PIPMO, under the ministry's Department of Secondary Education, and widened it to second-level vocational qualifications and the training of adolescents and adults for occupations in every economic sector, in line with Law 5.692 of 1971. It remained a transitional body with administrative and financial autonomy and its own fund within the National Education Development Fund (FNDE), and the decree set up a working group to divide training work among PIPMO, SENAI and SENAC. Decree 75.081 of 1974 moved it to the Ministry of Labor, and Decree 87.795 of 11 November 1982 abolished it and transferred its assets and staff to the National Rural Vocational Training Service (SENAR).",
+        "objectives": [
+          "Train quickly the skilled workers, foremen and technicians that Brazilian industry lacked, mainly by upgrading and retraining workers already employed",
+          "From 1972, provide second-level vocational qualifications and qualify and train adolescents and adults for occupations in every economic sector"
+        ],
+        "mechanisms": "PIPMO ran short courses through training agreements with firms, technical schools, training centers and other public and private bodies, using unused capacity in existing schools and training centers. Regional coordinators had wide freedom to arrange courses and teaching methods with local industry. Federal funds paid for the courses, from the national primary and secondary education funds at first and, after 1972, through a special fund in the FNDE that could also receive state, municipal and outside money. From 1972 a national administration commission and state commissions, appointed by the Minister of Education and Culture, ran the program.",
+        "impactSummary": "The only evaluation found is the one Morris Horowitz and Manuel Zymelman made for the Ministry of Education and CINTERFOR after the first 20 months, published by the ILO in 1966 and read here in Stoikov's 1975 ILO summary, which reproduces its tables. Among trainees interviewed, the share earning less than one minimum salary fell from 12.9% before the course to 7.0% at the interview, and the share earning more than five minimum salaries rose from 9.9% to 15.5%; 52% of supervisors' replies rated trained workers more efficient than untrained ones. These are before-and-after figures for participants and supervisors' opinions, with no comparison group: earnings before the course were recalled, the time between course and interview is not given, and wage growth over the period counts as gain. The evaluation covers the first industrial phase only, not the program after its 1972 expansion.",
+        "keyOutcomes": [
+          {
+            "metric": "Share of interviewed trainees earning less than one minimum salary, before the course and at the interview",
+            "effect": "12.9% to 7.0%",
+            "source": "Stoikov 1975"
+          },
+          {
+            "metric": "Share of interviewed trainees earning more than five minimum salaries, before the course and at the interview",
+            "effect": "9.9% to 15.5%",
+            "source": "Stoikov 1975"
+          },
+          {
+            "metric": "Supervisors' rating of trained workers against workers without the program",
+            "effect": "52% of replies more efficient, 29% equally efficient, 3% less efficient",
+            "source": "Stoikov 1975"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Vladimir Stoikov",
+            "year": 1975,
+            "title": "The economics of recurrent education and training",
+            "methodology": "descriptive",
+            "journal": "International Labour Office, chapter 5, pp. 60-63 (summarizing Horowitz and Zymelman, \"Evaluation of training in Brazil\", Training for Progress, vol. 5, no. 4, 1966)",
+            "url": "https://www.ilo.org/public/libdoc/ilo/1975/75B09_4.pdf#page=64",
+            "keyFinding": "Summarizing the 1966 evaluation of the program's first 20 months (interviews with 3,393 trainees, dropouts, supervisors, teachers and administrators), the chapter reports that the share of trainees earning less than one minimum salary fell from 12.9% before the course to 7.0% at the interview and the share earning more than five minimum salaries rose from 9.9% to 15.5%, in both semi-industrial and industrial areas. Of supervisors comparing trained with untrained workers, 52% of replies said more efficient and 29% equally efficient. There is no comparison group."
+          }
+        ]
+      },
+      "applied": [
+        "Read Stoikov (1975), ILO, chapter 5, pp. 59-63, including Table 3 (rendered from the scan): earnings of respondents before the course and at the interview, by area, reproduced from Horowitz and Zymelman, \"Evaluation of training in Brazil\", Training for Progress, vol. 5, no. 4 (1966).",
+        "Kept it as descriptive, low, under the rule that a before-and-after measure of the policy's own participants is the minimum: Table 3 gives trainees' earnings before and after the course. The search's key finding (supervisors' ratings) is an opinion measure and is reported only as a secondary outcome. This is a borderline keep; if the lead reads recalled earnings in minimum-salary multiples with no comparison group as no effect estimate, decline it as no-effect-estimate.",
+        "Omitted sampleSize-style claims about trainees: the 3,393 interviews cover all respondent groups, and the chapter does not give the number of trainees in Table 3.",
+        "Set the study url to the PDF page that holds printed page 60 (the search's #page=65 is printed page 61).",
+        "Wrote summaryLong, objectives and mechanisms from Decrees 53.324/1963, 70.882/1972 and 87.795/1982 (the listed sources, all opened) and the ILO chapter. Past tense: the program was abolished in 1982.",
+        "Duplicate check: no documented entry covers PIPMO; SENAI, SENAC and the 1987 Skills Formation Project are separate listed entries."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "The 1966 Horowitz and Zymelman article and the 1967 Portuguese report were not found online; the ILO chapter that reproduces their tables is the source cited."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "argentina-ley-16-912-1966",
+      "why": "No effect estimate (category no-effect-estimate): Lamaisón, Garaño and Bianco (2025) count CONICET resignations after the 1966 university intervention (13 in 1966, 44 in 1967) from archives, with no control group or counterfactual, which the round 12 addendum declines."
+    },
+    {
+      "id": "chile-prueba-de-aptitud-academica-1966",
+      "why": "No effect estimate (category no-effect-estimate): Fischer and Repetto (2003) and Manzi et al. (2008) are predictive-validity studies of the PAA among admitted students; they measure the test, not an effect of introducing it."
+    },
+    {
+      "id": "honduras-campana-nacional-de-alfabetizacion-de-adultos-1950",
+      "why": "No effect estimate (category no-effect-estimate): Cruz del Cid (2022) reports from archives that 8,822 examinees learned to read and write in the first stage, an exam tally with no comparison and an unknown number examined."
+    },
+    {
+      "id": "uruguay-ley-n-3-976-1912",
+      "why": "No effect estimate (category no-effect-estimate): Sosa (2018) reprints a 1921 count of girls enrolled in the women's section and in coeducational institutions, a study of where girls enrolled with no counterfactual."
+    },
+    {
+      "id": "uruguay-ley-n-5-383-1916",
+      "why": "No effect estimate (category no-effect-estimate): the Ministry of Education and Culture (2014) compares aggregate secondary enrollment before and after the 1916 fee waiver, an enrollment trend with no comparison group and with concurrent expansions of provision (it concludes the waiver shows no visible impact)."
+    },
+    {
+      "id": "venezuela-decreto-n-120-1969",
+      "why": "No effect estimate (category no-effect-estimate): Equipo CERPE (1981) describes the industrial track's share of diversified secondary enrollment (17% in 1971-72, 7% in 1978-79) from national aggregates, with no design that separates the decree's effect."
+    }
+  ]
+}
