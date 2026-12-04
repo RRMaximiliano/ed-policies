@@ -1,0 +1,66 @@
+{
+ "commit": "ec79a304",
+ "model": "claude-opus-5-5",
+ "checkedAt": "2026-12-04",
+ "results": [
+  {
+   "id": "panama-decreto-de-6-de-octubre-de-1823-1823",
+   "verdict": "OUT_OF_SCOPE",
+   "current": "Established the College of the Isthmus, incorporated the former seminary and created a Lancasterian primary school and chairs in law, theology and other subjects.",
+   "evidenceUrl": "https://observatorioagn.archivogeneral.gov.co/wp-content/uploads/2026/09/la_guerra_de_los_manuales.pdf",
+   "evidenceQuote": "Colegio de Pamplona (6 de marzo de 1823); Colegio del Istmo de Panamá (6 de octubre de 1823); Colegio San José de Guanentá (22 de mayo de 1824)",
+   "note": "Removed from the authoring table. The decree founded one provincial secondary college, one of about a dozen colleges Gran Colombia created or reorganized in provincial capitals (Tunja, Medellín, Cali, Pamplona, Cartagena...), not a national body or the state model school of the national-college ruling: a single school under the round 12 precedent, like the Colegio Balboa (1888) and Costa Rica’s San Luis Gonzaga already set out of scope. The summary also overstated it: the Societas history gives chairs of philosophy and theology in 1824 and law only requested in 1835. The college’s conversion into a university is covered by panama-decreto-15-de-1841-1841. Audit item set to out-of-scope; layer line removed from r13-g5."
+  },
+  {
+   "id": "panama-decreto-15-de-1841-1841",
+   "verdict": "OK",
+   "current": "Converted the Colegio del Istmo into the University of the Isthmus.",
+   "evidenceUrl": "https://revistas.up.ac.pa/index.php/societas/article/download/1907/1816?inline=1",
+   "evidenceQuote": "Este Colegio, durante la constitución del Estado Libre del Istmo (1840), se convirtió en Universidad, mediante Decreto N°15 de 1841, con el nombre de Universidad del Istmo",
+   "note": "A university founded by the instrument of the Isthmus’s own (independent) government of 1840 to 1841. The same history reports closure in 1852 for lack of funds; no closing instrument, so no yearEnd, as the author left it."
+  },
+  {
+   "id": "panama-ley-27-de-1866-1866",
+   "verdict": "OVERSTATES",
+   "current": "Ordered the establishment of public primary schools for boys in district seats of the Sovereign State of Panama.",
+   "proposedSummary": "Ordered a public boys’ primary school in each departmental capital of the Sovereign State of Panama, teaching reading, writing, grammar, geography, civility and bookkeeping.",
+   "evidenceUrl": "http://bdigital.binal.ac.pa/bdp/inspu1.pdf",
+   "evidenceQuote": "inspirando la Ley por la cual se mandaba establecer una escuela de varones en las cabeceras de departamento ; nada fue posible realizar",
+   "recordProblems": [
+    {
+     "field": "name",
+     "current": "Public boys’ schools in district seats",
+     "correct": "Public boys’ schools in departmental capitals",
+     "evidenceUrl": "http://bdigital.binal.ac.pa/bdp/inspu1.pdf",
+     "note": "Méndez Pereira says the law ordered a boys’ school in the departmental capitals (cabeceras de departamento), not in district seats; Educa Panamá lists the subjects."
+    }
+   ],
+   "note": "The summary widened the group (district seats outnumber departmental capitals). Méndez Pereira adds that nothing could be done until 1871; Educa Panamá dates the first state school under the law to January 1868. No repeal or successor named, so no yearEnd."
+  },
+  {
+   "id": "panama-ley-5-de-1871-1871",
+   "verdict": "OK",
+   "current": "Separated public instruction from the executive administration and organized it under a general directorate and departmental subdirectorates.",
+   "evidenceUrl": "https://up-rid.up.ac.pa/759/7/glodia_robles.pdf",
+   "evidenceQuote": "el 21 de enero de 1871 se promulgó la Ley 5 Orgánica de Instrucción Pública ... se proclama que la instrucción pública sería independiente de la administración ejecutiva; se adoptaba la organización de una dirección general y subdirecciones",
+   "note": "End 1873 checked: article 48 of Law 14 of 1873 (state gazette compilation) repeals Law 5 of 1871 and its 1872 amending law."
+  },
+  {
+   "id": "panama-ley-14-de-1873-1873",
+   "verdict": "OK",
+   "current": "Made primary schooling free and compulsory and organized education directorates, district councils and protected school revenues.",
+   "evidenceUrl": "http://bdigital.binal.ac.pa/bdp/inspu1.pdf",
+   "evidenceQuote": "Esa ley estableció como gratuita y obligatoria la enseñanza primaria ... creaba una Dirección General en la Capital del Estado, Subdirectores en las cabeceras de Departamento y Consejos Administrativos en los Distritos . Las rentas del ramo se declaraban «sagradas e inviolables»",
+   "note": "Article 40 of the text makes primary instruction compulsory with fines. Méndez Pereira calls Law 1 of 1877 the state’s organic public instruction law, which suggests it replaced Law 14, but no source read says so; no yearEnd, as the author left it."
+  },
+  {
+   "id": "panama-ley-1-de-1877-1877",
+   "verdict": "UNDERSTATES",
+   "current": "Established a normal school to train women as teachers in the Sovereign State of Panama.",
+   "proposedSummary": "Established, within the State’s organic public instruction law, a normal school to train women teachers; it opened in 1878 with three students and soon closed for lack of funds.",
+   "evidenceUrl": "http://bdigital.binal.ac.pa/bdp/inspu2.pdf",
+   "evidenceQuote": "la Escuela Normal de Institutoras, establecida por la Ley 1 de 1877, (orgánica de la instrucción pública) y fundada por el mismo General Correoso en 1878 . Nació enclenque, sólo tuvo el primer año tres alumnas",
+   "note": "Law 1 of 1877 was the state’s organic public instruction law; its other provisions were not found online, so the row stays limited to the normal school (layer institution kept). Reopened in 1896 under Governor Arango (held audit item). No yearEnd."
+  }
+ ]
+}
