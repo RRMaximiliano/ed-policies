@@ -1,0 +1,45 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "honduras-campana-nacional-de-alfabetizacion-de-adultos-1950",
+      "verdict": "OVERSTATES",
+      "current": "Opened literacy centers to teach adults reading, writing and basic arithmetic, with a focus on rural communities.",
+      "proposedSummary": "Opened literacy centers across the country under a November 1950 ministry order, starting in rural areas, to teach adults to read and write.",
+      "evidenceUrl": "https://cienciassociales.unah.edu.hn/dmsdocument/15806-robin-cruz-del-cid-pdf",
+      "evidenceQuote": "para 1950 se inició una campaña de alfabetización promovida por la extensión agrícola en zonas rurales ... esta se inició el tres de noviembre por orden del Ministerio de Educación",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": 1951,
+          "correct": null,
+          "evidenceUrl": "https://cienciassociales.unah.edu.hn/dmsdocument/15806-robin-cruz-del-cid-pdf",
+          "note": "\"El trabajo de alfabetización duró tres meses\" reports the first round, but the same page quotes the 1952 ministry bulletin saying the campaign continued and would be reformed. No closure source: yearEnd dropped, row stays ended."
+        }
+      ],
+      "note": "Arithmetic is not in the source."
+    },
+    {
+      "id": "honduras-reglamento-general-de-educacion-primaria-1967",
+      "verdict": "OK",
+      "current": "Regulated compulsory and free primary schooling, including the structure of schools, enrollment, teaching and supervision.",
+      "note": "Weakest status in this group: the 2014 basic education rules (statusUrl) do not name or repeal the 1967 regulation. Kept ended because the 2012 Fundamental Education Law replaced primary schooling with the basic level and the 2014 rules govern it; no yearEnd."
+    },
+    {
+      "id": "honduras-ley-de-escalafon-del-magisterio-1968",
+      "verdict": "OK",
+      "current": "Established a national teaching career framework with rules on appointments, professional ranks and employment conditions.",
+      "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/11181.pdf",
+      "evidenceQuote": "Que la Ley de Escalafón del Magisterio, que actualmente regula entre otros aspectos, lo referente a la escala de puestos y salarios de los maestros, está desactualizada."
+    },
+    {
+      "id": "honduras-escuela-nacional-de-ciencias-forestales-1969",
+      "verdict": "OK",
+      "current": "Created a national school to train forestry technicians.",
+      "evidenceUrl": "https://www.tsc.gob.hn/wp-content/uploads/43-2014-DFEP-ESNACIFOR.pdf",
+      "evidenceQuote": "fue creada mediante Acuerdo Nº 15 EP del 6 de enero de 1969 ... en 1993 con el Decreto Legislativo Nº 136-93 se convierte en una entidad descentralizada"
+    }
+  ]
+}
