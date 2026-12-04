@@ -228,7 +228,8 @@ export const enPages = {
       'Of 100 entries marked No evaluation found, 1 had a qualifying evaluation study the search had missed and 1 belonged with a documented entry that holds its evidence. Two more cite an evaluation nobody has been able to locate. The estimated miss rate is 2 percent (95 percent interval 0.6 to 7 percent), and at most 4 percent.',
       'Of 80 listed entries re-read against their sources, 2 had a claim in the summary that the sources do not support (2.5 percent, interval 0.7 to 8.7 percent). None had a wrong year, end year or status. Nine more had minor issues, such as a dead link with a working replacement.',
       'A second reader decided every borderline layer and re-checked a random 15 percent of the rest: 20 of 262 borderline entries changed layer, and none of the 276 sampled entries was wrong.',
-      'Every problem the samples found was corrected.',
+      'Of 60 entries added later in December 2026 for 1800 to 1989, re-read against their sources by a model from a different family than the two that wrote and checked them, 2 had an error: one cited the wrong decree, which was corrected, and one was judged out of scope, a call that conflicts with the catalog\'s rule for national colleges and is recorded with the sample (3.3 percent, interval 0.9 to 11.4 percent; 1.7 percent if that rule stands). None had a wrong year, end year or status. Twelve had minor issues, mostly how a source is labeled.',
+      'Every problem the earlier samples found was corrected.',
     ],
     languageTitle: 'Spanish version',
     languageBody: {

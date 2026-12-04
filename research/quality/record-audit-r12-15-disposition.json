@@ -1,0 +1,47 @@
+{
+  "base": "aa74a21f",
+  "lead": "claude-opus-5-5",
+  "decidedAt": "2026-12-04T11:51:39Z",
+  "audit": "research/quality/record-audit-r12-15.json",
+  "sample": "research/quality/sample-records-r12-15.json",
+  "results": [
+    {
+      "id": "colombia-campana-de-instruccion-nacional-1982",
+      "auditVerdict": "ERROR",
+      "disposition": "fixed",
+      "what": "Instrument changed from Decreto 3161 de 1982 (which extends the Simón Bolívar campaign until CAMINA is organized) to the campaign itself, launched 17 September 1982; summary limited to what the sources show; Spanish updated."
+    },
+    {
+      "id": "ecuador-decreto-de-creacion-del-instituto-nacional-mejia-1897",
+      "auditVerdict": "ERROR",
+      "disposition": "kept",
+      "what": "The auditor reads it as a single school. The round 13 lead ruling keeps national model colleges founded by a public instrument (Paraguay Colegio Nacional 1877, Colégio Pedro II 1837); the Constituent Assembly created the Instituto Nacional Mejía as the national institute in Quito. Kept; counted both ways in the reported rate."
+    },
+    {
+      "id": "mexico-ley-organica-de-instruccion-publica-en-el-1869",
+      "auditVerdict": "MINOR",
+      "disposition": "no change",
+      "what": "The flagged Colmex volume is the status source, cited for the 1890s laws that replaced parts of the 1869 law, not a year source."
+    },
+    {
+      "note": "Source-label MINORs (Barbados 1943, Bolivia CEUB, Chile 1821, Cuba Orden Militar 267) and thin-source MINORs are recorded, not fixed: labels come from shared per-host rules in the authoring scripts."
+    }
+  ],
+  "rates": {
+    "n": 60,
+    "errors": 2,
+    "errorRatePct": 3.3,
+    "wilson95": [
+      "0.9",
+      "11.4"
+    ],
+    "errorsIfMejiaUpheld": 1,
+    "errorRateIfMejiaUpheldPct": 1.7,
+    "wilson95IfMejiaUpheld": [
+      "0.3",
+      "8.9"
+    ],
+    "minor": 12,
+    "yearOrStatusErrors": 0
+  }
+}

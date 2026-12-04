@@ -225,7 +225,8 @@ export const esPages: PagesDictionary = {
       'De 100 entradas marcadas como No se encontró evaluación, 1 tenía un estudio de evaluación válido que la búsqueda no encontró y 1 correspondía a una entrada documentada que reúne su evidencia. Otras 2 citan una evaluación que nadie ha podido localizar. La tasa estimada de omisión es de 2 por ciento (intervalo de 95 por ciento entre 0.6 y 7 por ciento) y como máximo de 4 por ciento.',
       'De 80 entradas listadas releídas junto a sus fuentes, 2 tenían en el resumen una afirmación que las fuentes no respaldan (2.5 por ciento, intervalo entre 0.7 y 8.7 por ciento). Ninguna tenía mal el año, el año de término o el estado. Otras 9 tenían problemas menores, como un enlace caído con un reemplazo que funciona.',
       'Un segundo lector decidió cada capa dudosa y volvió a revisar al azar el 15 por ciento de las demás: 20 de las 262 entradas dudosas cambiaron de capa y ninguna de las 276 entradas de la muestra estaba mal.',
-      'Se corrigió cada problema que encontraron las muestras.',
+      'De 60 entradas agregadas más tarde en diciembre de 2026 para 1800 a 1989, releídas junto a sus fuentes por un modelo de una familia distinta de las dos que las redactaron y revisaron, 2 tenían un error: una citaba un decreto equivocado, que se corrigió, y otra se consideró fuera del alcance, un criterio que contradice la regla del catálogo para los colegios nacionales y que queda registrado con la muestra (3.3 por ciento, intervalo entre 0.9 y 11.4 por ciento; 1.7 por ciento si esa regla se mantiene). Ninguna tenía mal el año, el año de término o el estado. Doce tenían problemas menores, sobre todo en cómo se rotula una fuente.',
+      'Se corrigió cada problema que encontraron las muestras anteriores.',
     ],
     languageTitle: 'Versión en español',
     languageBody: {
