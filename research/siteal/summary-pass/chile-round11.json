@@ -1,0 +1,22 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "chile-plan-2015-2018-educacion-para-la-igualdad-de-2015",
+      "verdict": "OK",
+      "current": "Set out training, guidance, research and coordination measures to advance gender equality from preschool through higher education and bring a gender perspective into education reform.",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "https://siteal.iiep.unesco.org/bdnp/172/plan-2015-2018-educacion-igualdad-genero",
+          "correct": "(removed; the plan PDF on SITEAL remains)",
+          "evidenceUrl": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/educacion_para_la_igualdad_de_genero._plan_2015-2018.pdf",
+          "note": "The record page returns 404."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The SITEAL record page for nid 172 returns 404 (rechecked 2026-12-03); other SITEAL pages and the plan PDF on SITEAL load. The row sets sitealUrl: null, so the dead page is no longer cited; nid 172 stays in provenance. The plan PDF supports the term and content; year, end and summary unchanged."
+    }
+  ]
+}

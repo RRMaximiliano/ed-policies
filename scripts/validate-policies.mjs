@@ -5,6 +5,11 @@
  * script must run without a TS toolchain). Any schema change there must be
  * mirrored here in the same commit.
  *
+ * It also checks the layers file (layers.json beside the policies file, so
+ * src/data/layers.json by default): one valid layer for every entry and no key
+ * that is not an entry. A policies file given on the command line with no
+ * layers.json beside it (a draft in /tmp) skips that check and says so.
+ *
  * Usage: node scripts/validate-policies.mjs [path/to/policies.json]
  * Exit 0 on success, exit 1 with a per-entry error list on failure.
  */
@@ -15,6 +20,7 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dataPath = process.argv[2] ?? join(root, 'src', 'data', 'policies.json');
+const layersPath = join(dirname(dataPath), 'layers.json');
 
 const COUNTRIES = [
   'antigua-and-barbuda', 'argentina', 'bahamas', 'barbados', 'belize',
@@ -43,6 +49,9 @@ const ENTRY_TYPES = ['documented', 'listed'];
 const EVIDENCE_RATINGS = ['high', 'moderate', 'emerging', 'low', 'none'];
 
 const INSTRUMENT_TYPES = ['law', 'decree', 'program', 'plan'];
+
+// PolicyLayer in src/types/policy.ts.
+const LAYERS = ['institution', 'framework', 'plan', 'program'];
 
 // Fields only a documented entry carries. A listed entry that has them should
 // be promoted to documented instead.
@@ -323,6 +332,38 @@ for (const p of policies) {
   validatePolicy(p, errors, byId);
 }
 
+// Layers: { "<policy id>": "<layer>" }, one key per entry, sorted by id.
+let layersChecked = false;
+if (existsSync(layersPath)) {
+  layersChecked = true;
+  let layers;
+  try {
+    layers = JSON.parse(readFileSync(layersPath, 'utf8'));
+  } catch (e) {
+    errors.push(`layers.json: cannot be read or parsed: ${e.message}`);
+  }
+  if (layers !== undefined) {
+    if (!layers || typeof layers !== 'object' || Array.isArray(layers)) {
+      errors.push('layers.json: must be an object of policy id to layer');
+    } else {
+      for (const p of policies) {
+        if (!isNonEmptyString(p?.id)) continue;
+        if (!Object.hasOwn(layers, p.id)) errors.push(`[${p.id}] has no layer in layers.json`);
+        else if (!LAYERS.includes(layers[p.id])) {
+          errors.push(`[${p.id}] layer "${layers[p.id]}" in layers.json must be one of ${LAYERS.join(', ')}`);
+        }
+      }
+      for (const id of Object.keys(layers)) {
+        if (!byId.has(id)) errors.push(`layers.json: "${id}" is not a policy id`);
+      }
+      const keys = Object.keys(layers);
+      if (keys.some((id, i) => i > 0 && keys[i - 1] > id)) errors.push('layers.json: keys must be sorted by id');
+    }
+  }
+} else if (process.argv[2] === undefined) {
+  errors.push(`layers.json: ${layersPath} is missing`);
+}
+
 if (errors.length > 0) {
   console.error(`FAILED: ${errors.length} error(s) in ${dataPath}\n`);
   for (const e of errors) console.error(`  - ${e}`);
@@ -331,5 +372,6 @@ if (errors.length > 0) {
 
 const listedCount = policies.filter((p) => p.entryType === 'listed').length;
 console.log(
-  `OK: ${policies.length} policies validated (${policies.length - listedCount} documented, ${listedCount} listed)`
+  `OK: ${policies.length} policies validated (${policies.length - listedCount} documented, ${listedCount} listed)` +
+    (layersChecked ? ', every one with a layer' : `; no layers.json beside ${dataPath}, layers not checked`)
 );

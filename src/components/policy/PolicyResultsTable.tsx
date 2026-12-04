@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { PolicyIndexEntry, PolicySortKey, PolicySortState } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { formatPlace, formatYears } from '@/lib/format';
 import { localizeHref } from '@/i18n/paths';
 import { useT } from '@/i18n/context';
@@ -29,7 +30,8 @@ const sortableColumns: Array<{
   { key: 'name', label: 'policy', className: 'min-w-[14rem] xl:min-w-[16rem]' },
   { key: 'country', label: 'country' },
   { key: 'year', label: 'years' },
-  { key: 'evidence', label: 'evidence' },
+  // Room for "Not an impact-evaluation target" on two lines.
+  { key: 'evidence', label: 'evidence', className: 'min-w-[11rem]' },
   { key: 'studies', label: 'studies' },
 ];
 
@@ -74,7 +76,7 @@ export function PolicyResultsTable({
                 />
               </th>
             ))}
-            <th className="min-w-[10rem] px-3 py-3 font-normal">{t.table.type}</th>
+            <th className="min-w-[10rem] px-3 py-3 font-normal">{t.table.layerAndType}</th>
             <th className="hidden min-w-[10rem] py-3 pl-3 font-normal xl:table-cell">{t.table.target}</th>
           </tr>
         </thead>
@@ -132,10 +134,13 @@ export function PolicyResultsTable({
                   {formatYears(policy, t)}
                 </td>
                 <td className="px-3 py-4">
-                  <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+                  <EvidenceMeter quality={evidenceDisplay(policy)} t={t} wrap />
                 </td>
                 <td className="meta px-3 py-4 text-foreground">{policy.studyCount ?? '-'}</td>
-                <td className="px-3 py-4 text-sm text-muted-foreground">{typeList(policy)}</td>
+                <td className="px-3 py-4 text-sm text-muted-foreground">
+                  <span className="meta block text-foreground">{t.labels.layer[policy.layer]}</span>
+                  <span className="mt-1 block">{typeList(policy)}</span>
+                </td>
                 <td className="hidden py-4 pl-3 text-sm text-muted-foreground xl:table-cell">
                   {formatList(
                     policy.affectedPopulations.map((population) => t.labels.population[population]),
@@ -181,7 +186,9 @@ export function PolicyResultsTable({
                   <span aria-hidden>·</span>
                   <span>{formatYears(policy, t)}</span>
                   <span aria-hidden>·</span>
-                  <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+                  <span>{t.labels.layer[policy.layer]}</span>
+                  <span aria-hidden>·</span>
+                  <EvidenceMeter quality={evidenceDisplay(policy)} t={t} wrap />
                   {studies !== null && (
                     <>
                       <span aria-hidden>·</span>

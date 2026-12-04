@@ -21,8 +21,10 @@ with no research is a first-class entry, never second-class.
 
 ## Architecture
 
-- **Data**: `src/data/policies.json` (one array) typed by `src/types/policy.ts`.
-  `Policy` is a union on `entryType`: `DocumentedPolicy | ListedPolicy`. The English
+- **Data**: `src/data/policies.json` (one array) typed by `src/types/policy.ts`
+  as `PolicyData`, a union on `entryType`: `DocumentedPolicy | ListedPolicy`.
+  `Policy` is `PolicyData` plus `layer` from `src/data/layers.json` (see Layers); every
+  page and generated file reads entries with their layer. The English
   label maps (`COUNTRY_LABELS`, `POLICY_TYPE_LABELS`, ...) live in the types file, but
   components read labels from the dictionary (`t.labels.*`, see Languages). Read the
   JSON through `src/data/catalog.ts` (`allPolicies`, or `catalogFor(lang)` and
@@ -82,6 +84,26 @@ with no research is a first-class entry, never second-class.
   returns null for listed entries (the index carries the same value as `studyCount`),
   and the table shows "-". `provenance.siteal` keys
   entries merged from the SITEAL policy database.
+- **Layers**: every entry has exactly one layer, by its instrument's main act:
+  `institution` (creates, refounds, merges or reorganizes a public body, or is the
+  organic law of one), `framework` (general rules for the system or a whole level),
+  `plan` (a plan, strategy or agenda) or `program` (delivers services, goods, money,
+  training or testing). They live in `src/data/layers.json` (`{ "<id>": "<layer>" }`,
+  sorted by id), not in `policies.json`, so the research scripts that rewrite entries
+  never drop them; a new entry needs a line there or `npm run validate` and
+  `npm run data` fail. `src/data/catalog.ts` attaches them for English pages,
+  `scripts/lib/layers.mjs` for the generated catalogs, the index and the downloads
+  (a `layer` column and field). `scripts/layers/provisional.mjs` wrote a provisional
+  file from the instrument type and name; never rerun it over a reviewed one.
+- **Evidence display rule** (`evidenceDisplay()` in `src/lib/evidence.ts`): the data
+  keeps `none`, but an institution, framework law or plan whose evidence is `none`
+  shows the display state `not-target`, "Not an impact-evaluation target" ("No es
+  objeto de evaluación de impacto"): founding a body or setting rules is not what an
+  impact evaluation estimates. Ratings show in every layer; `not-reviewed` and every
+  program keep their labels. Components take the display state (`EvidenceDisplay`),
+  never `evidenceQuality` directly: the meter, labels, the home evidence filter and
+  its counts (`?evidence=not-target`), and the evidence sort (ratings, then `none`,
+  `not-target`, `not-reviewed`).
 - **Colonial page**: `/colonial` lists `src/data/colonial.json` (education instruments
   made under colonial rule before 1800, typed by `src/types/colonial.ts`) and the catalog
   entries that started before their country's year in `src/data/colonial-independence.json`.
@@ -90,7 +112,8 @@ with no research is a first-class entry, never second-class.
   duplicates the enums. Spanish text is in `translations/es/colonial.json` and
   `colonial-independence.json` (same source hash rule; `--stamp --country colonial`).
 - **Validation**: `scripts/validate-policies.mjs` duplicates the enum lists on purpose
-  (runs without TS). **Any schema change in `src/types/policy.ts` must update this
+  (runs without TS) and checks `layers.json` (beside the policies file) against the
+  catalog. **Any schema change in `src/types/policy.ts` must update this
   script in the same commit.**
 - **Routes**: `/` (client-side browser: filters + table + dialog), `/policies/[id]`
   (static page per policy via `generateStaticParams`), `/countries/[country]`,
@@ -98,7 +121,8 @@ with no research is a first-class entry, never second-class.
   `/contribute`, each again under `/es`; `sitemap.ts` (both languages, with
   alternates), and the static JSON under `/data/`.
 - **State**: `src/store/filterStore.ts` (Zustand, not persisted) +
-  `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`).
+  `src/hooks/useUrlSync.ts` (filters <-> URL params, e.g. `?countries=peru`,
+  `?layers=institution`).
 - **Search**: `src/hooks/useSearch.ts` (Fuse.js); command palette is Cmd/Ctrl+K.
 - **Paging**: the home table and cards views mount 100 rows and show a "Show 100 more"
   control. The limit resets when the filtered list changes.
@@ -138,14 +162,17 @@ with no research is a first-class entry, never second-class.
     boxed regions, no cards in cards, no shadows except dialog, sheet, popover and
     the compare tray. Square corners. An evidence level is a four-segment meter
     (low, emerging, moderate, high) filled up to the level in its color, next to
-    the label in sentence case Archivo; `none` is four empty outlines and
-    `not-reviewed` four baseline ticks (`src/lib/evidence.ts`). Never chips. No eyebrow labels, stat tiles, decorative
+    the label in sentence case Archivo; `none` is four empty outlines,
+    `not-target` one hairline across the meter and `not-reviewed` four baseline
+    ticks (`src/lib/evidence.ts`). Never chips. No eyebrow labels, stat tiles, decorative
     icons on bullets, or side-bar callouts.
   - Copy: sentence case, plain verbs, "and" instead of "&" in prose, no em or en
     dashes (use hyphens or periods). "Policy" and "evaluation study" are the names.
     Spanish follows the same rules in neutral Latin American Spanish ("y", never
     "&"): "política" and "estudio de evaluación"; evidence levels Alta, Moderada,
-    Emergente, Baja, "No se encontró evaluación" and "Sin revisar". New copy goes in
+    Emergente, Baja, "No se encontró evaluación", "No es objeto de evaluación de
+    impacto" and "Sin revisar"; layers Institución, Ley marco, Plan o estrategia and
+    Programa. New copy goes in
     both dictionaries, never inline in a component.
   - `scripts/check-design.mjs` (part of `npm run verify`) fails on `[#` color classes
     under `src/`, on em or en dashes in `.ts`/`.tsx` files, on "&" in the

@@ -12,6 +12,7 @@ export const esPages: PagesDictionary = {
     reportError: { before: '¿Encontró un error o un estudio de evaluación que falta? Consulte la ', link: 'guía para contribuir', after: '.' },
     country: 'País',
     jurisdiction: 'Jurisdicción',
+    layer: 'Capa',
     instrument: 'Instrumento',
     years: 'Años',
     status: 'Estado',
@@ -32,7 +33,7 @@ export const esPages: PagesDictionary = {
     lede: (country) =>
       `Políticas educativas de ${country}, tanto programas nacionales como pilotos locales, evaluadas o no.`,
     policies: (n) => plural(n, 'Política', 'Políticas'),
-    evaluated: 'Evaluadas',
+    evaluated: 'Con estudios de evaluación',
     active: 'Vigentes',
     empty: 'Todavía no hay políticas catalogadas',
     emptyBody: (country) => `El catálogo todavía no tiene políticas de ${country}. Si conoce alguna, agréguela.`,
@@ -114,9 +115,23 @@ export const esPages: PagesDictionary = {
       link: 'Education Lab for Latin America (ELLA)',
       after: ' de la Escuela de Posgrado en Educación de Harvard.',
     },
+    layersTitle: 'Capas de política',
+    layersBody: [
+      'Cada política pertenece a una de cuatro capas, según lo que hace principalmente su instrumento. Las capas se apilan: una ley crea un ministerio o una universidad, una ley marco fija las reglas con que funciona el sistema, un plan fija sus metas para un período, y los programas entregan servicios, dinero o bienes a estudiantes, docentes, familias y escuelas.',
+      'Las evaluaciones de impacto estiman qué cambió un programa para las personas a las que llegó, frente a un grupo de comparación que no lo recibió. El instrumento que funda un organismo o fija las reglas de todo el sistema no tiene esa comparación, así que no es objeto de evaluación de impacto. Cuando una búsqueda no encuentra estudios sobre uno de ellos, su evidencia dice No es objeto de evaluación de impacto en lugar de No se encontró evaluación. Si hay estudios, conserva su calificación como cualquier otra política.',
+    ],
+    layerGlosses: {
+      institution:
+        'Crea, refunda, fusiona o reorganiza un organismo público: una universidad, un ministerio, un consejo, una agencia, un instituto, un colegio, una escuela normal o un servicio de formación. Incluye la ley orgánica de una sola institución.',
+      framework:
+        'Fija reglas generales para el sistema educativo o un nivel completo: leyes generales de educación, obligatoriedad y gratuidad, estatutos y carreras docentes, descentralización, inclusión y lengua de instrucción.',
+      plan: 'Un plan, una estrategia o una agenda nacional, por lo general para un período determinado.',
+      program:
+        'Entrega servicios, bienes, dinero, formación o pruebas: programas y proyectos, préstamos, transferencias, becas, alimentación escolar, textos escolares, infraestructura, exámenes nacionales y radio y televisión educativas.',
+    },
     ratingsTitle: 'Calificaciones de evidencia',
     ratingsBody:
-      'Cada política documentada recibe una de cinco calificaciones, según qué tan rigurosos y consistentes son sus estudios de evaluación. Una política listada tiene su instrumento, año, resumen y fuentes. Aparece como Sin revisar hasta que alguien busca sus estudios de evaluación, y como No se encontró evaluación si la búsqueda no encuentra ninguno.',
+      'Cada política documentada recibe una de cinco calificaciones, según qué tan rigurosos y consistentes son sus estudios de evaluación. Una política listada tiene su instrumento, año, resumen y fuentes. Aparece como Sin revisar hasta que alguien busca sus estudios de evaluación, y como No se encontró evaluación si la búsqueda no encuentra ninguno, o No es objeto de evaluación de impacto si es una institución, una ley marco o un plan.',
     methodsTitle: 'Métodos de estudio',
     methodsBody: 'Las calificaciones dan más peso a los estudios de evaluación cuyos métodos permiten identificar efectos causales.',
     methods: [
@@ -202,6 +217,15 @@ export const esPages: PagesDictionary = {
       'Las entradas documentadas se auditaron en la web en diciembre de 2026. Se eliminaron los estudios inventados o mal citados, y se bajaron calificaciones donde los estudios no las respaldaban.',
       'Cada ficha muestra la fecha de su última verificación con sus fuentes, con un enlace al registro de verificación.',
       'Un proceso mensual vuelve a revisar cada enlace citado y lista los pendientes con fecha, como una ley que aún no entra en vigor.',
+    ],
+    accuracyTitle: 'Qué tan preciso es',
+    accuracyBody:
+      'En diciembre de 2026 un modelo que no hizo el trabajo original volvió a revisar muestras aleatorias del catálogo, extraídas con una semilla fija para que cualquiera pueda repetirlas (research/quality/ en el repositorio).',
+    accuracy: [
+      'De 100 entradas marcadas como No se encontró evaluación, 1 tenía un estudio de evaluación válido que la búsqueda no encontró y 1 correspondía a una entrada documentada que reúne su evidencia. Otras 2 citan una evaluación que nadie ha podido localizar. La tasa estimada de omisión es de 2 por ciento (intervalo de 95 por ciento entre 0.6 y 7 por ciento) y como máximo de 4 por ciento.',
+      'De 80 entradas listadas releídas junto a sus fuentes, 2 tenían en el resumen una afirmación que las fuentes no respaldan (2.5 por ciento, intervalo entre 0.7 y 8.7 por ciento). Ninguna tenía mal el año, el año de término o el estado. Otras 9 tenían problemas menores, como un enlace caído con un reemplazo que funciona.',
+      'Un segundo lector decidió cada capa dudosa y volvió a revisar al azar el 15 por ciento de las demás: 20 de las 262 entradas dudosas cambiaron de capa y ninguna de las 276 entradas de la muestra estaba mal.',
+      'Se corrigió cada problema que encontraron las muestras.',
     ],
     languageTitle: 'Versión en español',
     languageBody: {

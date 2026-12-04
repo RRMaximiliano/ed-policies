@@ -11,7 +11,7 @@ import {
 } from '@/components/ui/sheet';
 import { FilterSidebar } from '@/components/filters/FilterSidebar';
 import { DEFAULT_FILTERS, useFilterStore } from '@/store/filterStore';
-import { Country, EvidenceQuality, PolicyType } from '@/types/policy';
+import { Country, EvidenceDisplay, PolicyLayer, PolicyType } from '@/types/policy';
 import { evidencePhrase } from '@/lib/evidence';
 import { useT } from '@/i18n/context';
 import { ChevronDown, X } from 'lucide-react';
@@ -22,6 +22,7 @@ interface FilterToolbarProps {
   populationCounts?: Map<string, number>;
   evidenceCounts?: Map<string, number>;
   instrumentCounts?: Map<string, number>;
+  layerCounts?: Map<string, number>;
 }
 
 export function FilterToolbar({
@@ -30,6 +31,7 @@ export function FilterToolbar({
   populationCounts,
   evidenceCounts,
   instrumentCounts,
+  layerCounts,
 }: FilterToolbarProps) {
   const {
     searchQuery,
@@ -38,6 +40,7 @@ export function FilterToolbar({
     affectedPopulations,
     evidenceQuality,
     instrumentTypes,
+    layers,
     activeOnly,
     yearRange,
     toggleCountry,
@@ -45,6 +48,7 @@ export function FilterToolbar({
     toggleAffectedPopulation,
     toggleEvidenceQuality,
     toggleInstrumentType,
+    toggleLayer,
     setSearchQuery,
     setActiveOnly,
     setYearRange,
@@ -77,10 +81,18 @@ export function FilterToolbar({
 
   const evidenceOptions = useMemo(
     () =>
-      (Object.keys(labels.evidence) as EvidenceQuality[]).filter(
+      (Object.keys(labels.evidence) as EvidenceDisplay[]).filter(
         (quality) => (evidenceCounts?.get(quality) || 0) > 0
       ),
     [evidenceCounts, labels]
+  );
+
+  const layerOptions = useMemo(
+    () =>
+      (Object.keys(labels.layer) as PolicyLayer[]).filter(
+        (layer) => (layerCounts?.get(layer) || 0) > 0
+      ),
+    [layerCounts, labels]
   );
 
   return (
@@ -115,13 +127,25 @@ export function FilterToolbar({
         <QuickSelect
           label={t.filters.evidence}
           addLabel={t.filters.addFilter(t.filters.evidence)}
-          onChange={(value) => toggleEvidenceQuality(value as EvidenceQuality)}
+          onChange={(value) => toggleEvidenceQuality(value as EvidenceDisplay)}
           options={evidenceOptions
             .filter((quality) => !evidenceQuality.includes(quality))
             .map((quality) => ({
               value: quality,
               label: labels.evidence[quality],
               count: evidenceCounts?.get(quality),
+            }))}
+        />
+        <QuickSelect
+          label={t.filters.layer}
+          addLabel={t.filters.addFilter(t.filters.layer)}
+          onChange={(value) => toggleLayer(value as PolicyLayer)}
+          options={layerOptions
+            .filter((layer) => !layers.includes(layer))
+            .map((layer) => ({
+              value: layer,
+              label: labels.layer[layer],
+              count: layerCounts?.get(layer),
             }))}
         />
 
@@ -149,6 +173,7 @@ export function FilterToolbar({
                 populationCounts={populationCounts}
                 evidenceCounts={evidenceCounts}
                 instrumentCounts={instrumentCounts}
+                layerCounts={layerCounts}
               />
             </div>
           </SheetContent>
@@ -182,6 +207,13 @@ export function FilterToolbar({
               key={quality}
               label={evidencePhrase(quality, t) ?? quality}
               onRemove={() => toggleEvidenceQuality(quality)}
+            />
+          ))}
+          {layers.map((layer) => (
+            <FilterChip
+              key={layer}
+              label={labels.layer[layer] ?? layer}
+              onRemove={() => toggleLayer(layer)}
             />
           ))}
           {instrumentTypes.map((type) => (

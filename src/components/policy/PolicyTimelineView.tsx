@@ -3,6 +3,7 @@
 import { useMemo } from 'react';
 import { PolicyIndexEntry } from '@/types/policy';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { formatPlace } from '@/lib/format';
 import { useT } from '@/i18n/context';
 
@@ -62,7 +63,9 @@ export function PolicyTimelineView({
                     <span className="meta mt-1 flex flex-wrap gap-x-2 text-muted-foreground">
                       <span>{formatPlace(t.labels.country[policy.country], policy.jurisdiction)}</span>
                       <span aria-hidden>·</span>
-                      <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+                      <span>{t.labels.layer[policy.layer]}</span>
+                      <span aria-hidden>·</span>
+                      <EvidenceMeter quality={evidenceDisplay(policy)} t={t} wrap />
                     </span>
                   </span>
                 </button>

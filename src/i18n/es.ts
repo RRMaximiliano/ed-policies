@@ -12,6 +12,7 @@ const evidence = {
   emerging: 'Emergente',
   low: 'Baja',
   none: 'No se encontró evaluación',
+  'not-target': 'No es objeto de evaluación de impacto',
   'not-reviewed': 'Sin revisar',
 };
 
@@ -180,6 +181,8 @@ export const es: Dictionary = {
       emerging: 'Evidencia inicial de estudios cuasiexperimentales o de ensayos aleatorizados en etapa temprana',
       low: 'Evidencia limitada, sobre todo de estudios descriptivos o correlacionales',
       none: 'Alguien buscó y no encontró ningún estudio de evaluación que estime un efecto',
+      'not-target':
+        'Crea un organismo público, fija las reglas del sistema o lo planifica. Las evaluaciones de impacto estiman el efecto de programas, así que no se espera ninguna. Una búsqueda no encontró estudios del instrumento en sí',
       'not-reviewed': 'Tomada de fuentes oficiales. Nadie ha buscado todavía estudios de evaluación',
     },
     evidencePhrase: {
@@ -188,6 +191,7 @@ export const es: Dictionary = {
       emerging: 'Evidencia emergente',
       low: 'Evidencia baja',
       none: evidence.none,
+      'not-target': evidence['not-target'],
       'not-reviewed': evidence['not-reviewed'],
     },
     instrument: {
@@ -195,6 +199,12 @@ export const es: Dictionary = {
       decree: 'Decreto',
       program: 'Programa',
       plan: 'Plan o estrategia',
+    },
+    layer: {
+      institution: 'Institución',
+      framework: 'Ley marco',
+      plan: 'Plan o estrategia',
+      program: 'Programa',
     },
     method: {
       rct: 'Ensayo controlado aleatorizado',
@@ -217,7 +227,7 @@ export const es: Dictionary = {
     policies: 'Políticas',
     countries: 'Países',
     active: 'Vigentes',
-    withStudies: 'Con estudios',
+    withStudies: 'Con estudios de evaluación',
     updated: (date) => `Actualizado el ${date}.`,
     howChecked: 'Cómo se verifican las entradas',
     download: 'Descargar los datos (CSV, JSON)',
@@ -301,6 +311,7 @@ export const es: Dictionary = {
     country: 'País',
     policyType: 'Tipo de política',
     evidence: 'Evidencia',
+    layer: 'Capa',
     addFilter: (label) => `Agregar filtro de ${label.toLowerCase()}`,
     activeOnly: 'Solo vigentes',
     more: 'Más filtros',
@@ -353,6 +364,8 @@ export const es: Dictionary = {
     years: 'Años',
     evidence: 'Evidencia',
     studies: 'Estudios',
+    layer: 'Capa',
+    layerAndType: 'Capa y tipo',
     type: 'Tipo',
     target: 'Población',
     openDetails: (name) => `Abrir los detalles de ${name}`,
@@ -421,6 +434,8 @@ export const es: Dictionary = {
     noStudies: 'Todavía no hay estudios de evaluación.',
     noStudiesBody:
       'No encontramos ningún estudio de evaluación que estime su efecto. El catálogo la incluye porque existió, lo que también la vuelve candidata para investigaciones futuras.',
+    noStudiesNotTarget:
+      'No encontramos ningún estudio de evaluación sobre ella. Crea un organismo público, fija las reglas del sistema o lo planifica, y las evaluaciones de impacto estiman el efecto de programas, no de instrumentos como este.',
     references: 'Referencias clave',
     untranslated: 'Esta entrada aún no está traducida. El texto se muestra en inglés.',
   },
@@ -447,6 +462,7 @@ export const es: Dictionary = {
       country: 'País',
       years: 'Años',
       instrument: 'Instrumento',
+      layer: 'Capa',
       policyType: 'Tipo de política',
       population: 'Población objetivo',
       summary: 'Resumen',

@@ -4,6 +4,7 @@ import { useState, useSyncExternalStore } from 'react';
 import { PolicyIndexEntry } from '@/types/policy';
 import { PolicyName } from '@/components/policy/PolicyName';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { formatCount, formatPlace, formatYears } from '@/lib/format';
 import { useT } from '@/i18n/context';
 
@@ -75,7 +76,7 @@ export function CatalogSample({
               <span aria-hidden>·</span>
               <span>{formatYears(policy, t)}</span>
               <span aria-hidden>·</span>
-              <EvidenceMeter quality={policy.evidenceQuality} t={t} />
+              <EvidenceMeter quality={evidenceDisplay(policy)} t={t} />
               <span aria-hidden>·</span>
               <span>{t.common.studies(policy.studyCount ?? 0)}</span>
             </p>

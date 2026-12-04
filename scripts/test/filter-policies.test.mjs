@@ -12,6 +12,7 @@ function filters(overrides = {}) {
     affectedPopulations: [],
     evidenceQuality: [],
     instrumentTypes: [],
+    layers: [],
     activeOnly: false,
     yearRange: ALL_YEARS,
     ...overrides,
@@ -25,6 +26,7 @@ function entry(id, overrides = {}) {
     policyTypes: ['school-feeding'],
     affectedPopulations: ['primary-students'],
     evidenceQuality: 'not-reviewed',
+    layer: 'program',
     isActive: false,
     yearStart: 2001,
     yearEnd: null,
@@ -144,4 +146,29 @@ test('the listed part of a partly covered bar is what the catalog lists from it'
   assert.deepEqual([all.total, all.evaluated], [6, 2]);
   assert.deepEqual([part.total, part.evaluated], [listed.length, 2]);
   assert.equal(listed.length, 2);
+});
+
+test('the layer filter keeps the chosen layers', () => {
+  const policies = [
+    entry('ministry', { layer: 'institution' }),
+    entry('law', { layer: 'framework' }),
+    entry('feeding', { layer: 'program' }),
+  ];
+  assert.deepEqual(ids(filterPolicies(policies, filters({ layers: ['institution', 'program'] }))), ['ministry', 'feeding']);
+  assert.deepEqual(ids(filterPolicies(policies, filters())), ['ministry', 'law', 'feeding']);
+});
+
+test('the evidence filter matches display states, so none and not-target filter apart', () => {
+  const policies = [
+    entry('program-none', { layer: 'program', evidenceQuality: 'none' }),
+    entry('law-none', { layer: 'framework', evidenceQuality: 'none' }),
+    entry('law-rated', { layer: 'framework', evidenceQuality: 'low' }),
+    entry('plan-unreviewed', { layer: 'plan', evidenceQuality: 'not-reviewed' }),
+  ];
+  assert.deepEqual(ids(filterPolicies(policies, filters({ evidenceQuality: ['none'] }))), ['program-none']);
+  assert.deepEqual(ids(filterPolicies(policies, filters({ evidenceQuality: ['not-target'] }))), ['law-none']);
+  assert.deepEqual(ids(filterPolicies(policies, filters({ evidenceQuality: ['low', 'not-reviewed'] }))), [
+    'law-rated',
+    'plan-unreviewed',
+  ]);
 });

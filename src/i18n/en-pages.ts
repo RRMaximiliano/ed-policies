@@ -1,4 +1,4 @@
-import type { PolicyType } from '@/types/policy';
+import type { PolicyLayer, PolicyType } from '@/types/policy';
 import type { ColonialInstrumentType, ColonialPower } from '@/types/colonial';
 
 // English prose that only server-rendered pages read (policy, country and topic
@@ -14,6 +14,7 @@ export const enPages = {
     reportError: { before: 'Found an error, or an evaluation study we missed? See the ', link: 'contribution guide', after: '.' },
     country: 'Country',
     jurisdiction: 'Jurisdiction',
+    layer: 'Layer',
     instrument: 'Instrument',
     years: 'Years',
     status: 'Status',
@@ -34,7 +35,8 @@ export const enPages = {
     lede: (country: string) =>
       `Education policies from ${country}, national programs and local pilots alike, evaluated or not.`,
     policies: (n: number) => plural(n, 'Policy', 'Policies'),
-    evaluated: 'Evaluated',
+    // Policies with at least one evaluation study, in any layer.
+    evaluated: 'With evaluation studies',
     active: 'Active',
     empty: 'No policies cataloged yet',
     emptyBody: (country: string) => `The catalog has no policies from ${country} yet. If you know one, add it.`,
@@ -116,9 +118,23 @@ export const enPages = {
       link: 'Education Lab for Latin America (ELLA)',
       after: ' at the Harvard Graduate School of Education.',
     },
+    layersTitle: 'Policy layers',
+    layersBody: [
+      'Every policy sits in one of four layers, by what its instrument mainly does. The layers stack: a law creates a ministry or a university, a framework law sets the rules the system runs on, a plan sets its goals for a period, and programs deliver services, money or goods to students, teachers, families and schools.',
+      'Impact evaluations estimate what a program changed for the people it reached, against a comparison that did not get it. The instrument that founds a body or sets the rules of the whole system has no such comparison, so it is not an impact-evaluation target. When a search finds no study of one, its evidence reads Not an impact-evaluation target instead of No evaluation found. When studies exist, it keeps its rating like any other policy.',
+    ],
+    layerGlosses: {
+      institution:
+        'Creates, refounds, merges or reorganizes a public body: a university, ministry, council, agency, institute, college, normal school or training service. Includes the organic law of a single institution.',
+      framework:
+        'Sets general rules for the education system or a whole level: general education laws, compulsory and free schooling, teacher statutes and careers, decentralization, inclusion and language of instruction.',
+      plan: 'A national plan, strategy or agenda, usually for a set period.',
+      program:
+        'Delivers services, goods, money, training or testing: programs and projects, loans, transfers, scholarships, school feeding, textbooks, infrastructure, national examinations, and educational radio and television.',
+    } as Record<PolicyLayer, string>,
     ratingsTitle: 'Evidence ratings',
     ratingsBody:
-      'Each documented policy gets one of five ratings, based on how rigorous and consistent its evaluation studies are. A listed policy has its instrument, year, summary and sources. It shows Not reviewed until someone searches for its evaluation studies, and No evaluation found if the search turns up none.',
+      'Each documented policy gets one of five ratings, based on how rigorous and consistent its evaluation studies are. A listed policy has its instrument, year, summary and sources. It shows Not reviewed until someone searches for its evaluation studies, and No evaluation found if the search turns up none, or Not an impact-evaluation target for an institution, framework law or plan.',
     methodsTitle: 'Study methods',
     methodsBody: 'Ratings give the most weight to evaluation studies whose methods can identify causal effects.',
     methods: [
@@ -204,6 +220,15 @@ export const enPages = {
       'Documented entries were audited against the web in December 2026. Studies that were invented or misreported were removed, and ratings were lowered where the studies did not support them.',
       'Every record shows the date it was last checked against its sources, with a link to the check log.',
       'A monthly job rechecks every cited link and lists dated items that are due, such as a law waiting to take effect.',
+    ],
+    accuracyTitle: 'How accurate is it',
+    accuracyBody:
+      'In December 2026 a model that had not done the original work re-checked random samples of the catalog, drawn with a fixed seed so anyone can draw them again (research/quality/ in the repository).',
+    accuracy: [
+      'Of 100 entries marked No evaluation found, 1 had a qualifying evaluation study the search had missed and 1 belonged with a documented entry that holds its evidence. Two more cite an evaluation nobody has been able to locate. The estimated miss rate is 2 percent (95 percent interval 0.6 to 7 percent), and at most 4 percent.',
+      'Of 80 listed entries re-read against their sources, 2 had a claim in the summary that the sources do not support (2.5 percent, interval 0.7 to 8.7 percent). None had a wrong year, end year or status. Nine more had minor issues, such as a dead link with a working replacement.',
+      'A second reader decided every borderline layer and re-checked a random 15 percent of the rest: 20 of 262 borderline entries changed layer, and none of the 276 sampled entries was wrong.',
+      'Every problem the samples found was corrected.',
     ],
     languageTitle: 'Spanish version',
     languageBody: {

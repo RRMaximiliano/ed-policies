@@ -5,6 +5,7 @@ import { catalogFor, policyFor } from '@/data/catalog';
 import { PolicyView } from '@/types/policy';
 import { PolicyRecord } from '@/components/policy/PolicyRecord';
 import { EvidenceMeter } from '@/components/policy/EvidenceMeter';
+import { evidenceDisplay } from '@/lib/evidence';
 import { PolicyIndexList } from '@/components/policy/PolicyIndexList';
 import { distinctNameLocal, formatPlace, formatYears, studyCount } from '@/lib/format';
 import { relatedPolicies } from '@/lib/related';
@@ -155,6 +156,7 @@ export function PolicyPage({ lang, id }: { lang: Lang; id: string }) {
               {policy.jurisdiction && (
                 <FactRow label={t.policyPage.jurisdiction} value={policy.jurisdiction} />
               )}
+              <FactRow label={t.policyPage.layer} value={t.labels.layer[policy.layer]} />
               {policy.instrument && (
                 <FactRow label={t.policyPage.instrument} value={t.labels.instrument[policy.instrument.type]} />
               )}
@@ -162,7 +164,7 @@ export function PolicyPage({ lang, id }: { lang: Lang; id: string }) {
               <FactRow label={t.policyPage.status} value={t.labels.status[policy.implementationStatus]} />
               <FactRow
                 label={t.policyPage.evidence}
-                value={<EvidenceMeter quality={policy.evidenceQuality} t={t} />}
+                value={<EvidenceMeter quality={evidenceDisplay(policy)} t={t} />}
               />
               {studies !== null && <FactRow label={t.policyPage.studies} value={String(studies)} />}
             </dl>

@@ -5,8 +5,9 @@ import {
   Country,
   PolicyType,
   AffectedPopulation,
-  EvidenceQuality,
+  EvidenceDisplay,
   InstrumentType,
+  PolicyLayer,
 } from '@/types/policy';
 import { Checkbox } from '@/components/ui/checkbox';
 import { ScrollArea } from '@/components/ui/scroll-area';
@@ -20,6 +21,7 @@ interface FilterSidebarProps {
   populationCounts?: Map<string, number>;
   evidenceCounts?: Map<string, number>;
   instrumentCounts?: Map<string, number>;
+  layerCounts?: Map<string, number>;
 }
 
 export function FilterSidebar({
@@ -28,6 +30,7 @@ export function FilterSidebar({
   populationCounts,
   evidenceCounts,
   instrumentCounts,
+  layerCounts,
 }: FilterSidebarProps) {
   const {
     countries,
@@ -35,12 +38,14 @@ export function FilterSidebar({
     affectedPopulations,
     evidenceQuality,
     instrumentTypes,
+    layers,
     activeOnly,
     toggleCountry,
     togglePolicyType,
     toggleAffectedPopulation,
     toggleEvidenceQuality,
     toggleInstrumentType,
+    toggleLayer,
     setActiveOnly,
     clearFilters,
     hasActiveFilters,
@@ -93,7 +98,7 @@ export function FilterSidebar({
 
           {/* Evidence Quality */}
           <FilterSection title={t.filters.evidenceQuality} defaultOpen>
-            {(Object.keys(labels.evidence) as EvidenceQuality[]).map((quality) => (
+            {(Object.keys(labels.evidence) as EvidenceDisplay[]).map((quality) => (
               <FilterCheckbox
                 key={quality}
                 id={`evidence-${quality}`}
@@ -101,6 +106,20 @@ export function FilterSidebar({
                 checked={evidenceQuality.includes(quality)}
                 count={evidenceCounts?.get(quality)}
                 onChange={() => toggleEvidenceQuality(quality)}
+              />
+            ))}
+          </FilterSection>
+
+          {/* Layers */}
+          <FilterSection title={t.filters.layer} defaultOpen>
+            {(Object.keys(labels.layer) as PolicyLayer[]).map((layer) => (
+              <FilterCheckbox
+                key={layer}
+                id={`layer-${layer}`}
+                label={labels.layer[layer]}
+                checked={layers.includes(layer)}
+                count={layerCounts?.get(layer)}
+                onChange={() => toggleLayer(layer)}
               />
             ))}
           </FilterSection>

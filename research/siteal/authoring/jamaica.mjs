@@ -154,7 +154,8 @@ export const G = [
     yearExpect: ["New Deal in Education 1966"],
     statusUrl: "https://www.encyclopedia.com/places/latin-america-and-caribbean/caribbean-political-geography/jamaica",
     statusExpect: ["The New Deal gave way to the Education Thrust in 1973"],
-    note: "The Ministry of Education dates the New Deal to 1966. The World Education Encyclopedia names the 1973 Education Thrust as its successor.",
+    urls: ["https://documents1.worldbank.org/curated/en/311301468262491638/pdf/multi0page.pdf"],
+    note: "The Ministry of Education dates the New Deal to 1966. The World Education Encyclopedia names the 1973 Education Thrust as its successor. The World Bank's September 1966 appraisal of the government's education project (Report TO-553a) supports the junior secondary, agricultural, technical and teacher-training content.",
   },
 
   { name: 'Education Act', nameLocal: 'Education Act', yearStart: 1965, active: true,

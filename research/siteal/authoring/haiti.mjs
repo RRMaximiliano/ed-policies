@@ -193,7 +193,7 @@ export const G = [
     instrument: {"type":"law","reference":"Loi du 14 septembre 1961 créant l’Office National d’Éducation Communautaire"},
     yearStart: 1961, yearEnd: 1969, active: false,
     types: ["adult-ed","governance"], pops: ["all"],
-    summary: "Established a national office for community education and adult literacy.",
+    summary: "Established the National Office of Community Education (ONEC), which a 1969 decree renamed and charged with national literacy policy.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",
     yearExpect: ["Loi du 14 Septembre 1961, créant l’Office National"],
     statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/07978/01-30-1969.pdf",

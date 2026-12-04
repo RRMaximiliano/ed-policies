@@ -15829,7 +15829,7 @@
   },
   {
     "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
-    "entryType": "listed",
+    "entryType": "documented",
     "name": "School Libraries Program (CRA)",
     "nameLocal": "Bibliotecas Escolares CRA (Centro de Recursos para el Aprendizaje)",
     "acronym": "CRA",
@@ -15848,7 +15848,7 @@
       "secondary"
     ],
     "summaryShort": "Sets up and stocks libraries (learning resource centers) in publicly funded schools and trains staff to run them.",
-    "evidenceQuality": "none",
+    "evidenceQuality": "low",
     "sources": [
       {
         "url": "https://siteal.iiep.unesco.org/bdnp/149/programa-centro-recursos-aprendizaje-cra-mision-evaluacion",
@@ -15864,6 +15864,11 @@
         "url": "https://www.dipres.gob.cl/597/articles-430886_doc_pdf.pdf",
         "label": "Dirección de Presupuestos (DIPRES)",
         "accessed": "2026-12-01"
+      },
+      {
+        "url": "https://web.archive.org/web/2020id_/https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+        "label": "Centro de Políticas Públicas UC (archived copy)",
+        "accessed": "2026-12-03"
       }
     ],
     "provenance": {
@@ -15872,14 +15877,66 @@
       ]
     },
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/chile.json"
+      "date": "2026-12-03",
+      "log": "research/documented/upgrades-r11-1.json"
     },
-    "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/a.json"
-    }
+    "summaryLong": "Bibliotecas Escolares CRA (Centros de Recursos para el Aprendizaje) is the Ministry of Education's school library program, run by the Subsecretaría de Educación since 1994. It gives collections of books, in print and digital form, to schools that receive state subsidies, and it trains the people who run each library. Schools take part each year by having their director sign a letter of commitment (acta de compromiso) that covers the use of the books, the library space, the staff in charge, the library management system and the use of the library in lesson plans. The government's monitoring report names the problem it addresses as students' limited access to reading materials, and its purpose as wide access to those materials.\n\nThe program reaches most subsidized schools. A 2017 study put coverage at about 92% of basic education students and 94% of secondary students in subsidized schools. In 2023 the program counted 2,294,003 beneficiary students, 80.8% of its target population, spent about 4.9 billion pesos, and trained 267 library staff who passed at least one course. A 2019 evaluation of government programs by the budget office rated its performance poor. The 2027 budget bill funds it under the Recursos Educativos line of the ministry.",
+    "objectives": [
+      "Give students in state-subsidized schools wide access to books and other reading materials",
+      "Train library teams to manage school libraries and lend their collections",
+      "Link the school library to the curriculum and to classroom teaching"
+    ],
+    "mechanisms": "Each year the program sends collections of books to subsidized schools whose directors sign or renew the letter of commitment, with schools already in the program served first. The letter sets minimum conditions drawn from the rules on teaching materials and school buildings that schools must meet for state recognition. Each library is run by a team: a pedagogical coordinator, a teacher who links the library to the curriculum, and a person in charge (encargado), who may be a librarian, teacher, administrator or education assistant and who serves users and keeps the collection. The program trains these staff and gives schools guides on using the collection in teaching.",
+    "impactSummary": "One study estimates how part of the program relates to reading scores. Strasser, Narea and Martínez followed about 7,000 schools from 2010 to 2015 and compared SIMCE reading scores within the same school in years with and without a CRA library staff member, controlling for the previous score, vulnerability and enrollment. Having a staff member showed no consistent relationship with scores: the estimate changed sign across grades and was significant only in grade 8, where it was negative (1.4 points), and hiring or losing a staff member did not change scores in any grade. A second analysis of the 2011 library census found no consistent link between library characteristics and later scores. The study covers library staffing and practices, not the presence of a CRA library, which almost every subsidized school has, and the authors read their results as associations, not causal effects.",
+    "keyOutcomes": [
+      {
+        "metric": "SIMCE reading score, school with a CRA library staff member against the same school without one (grades 2, 4, 6 and 10)",
+        "effect": "No significant difference (0.22, -0.47, -0.20 and 0.31 points)",
+        "source": "Strasser et al. 2018"
+      },
+      {
+        "metric": "SIMCE reading score, grade 8, school with a CRA library staff member against the same school without one",
+        "effect": "-1.4 points (standard error 0.66), significant at 5%",
+        "source": "Strasser et al. 2018"
+      },
+      {
+        "metric": "Change in SIMCE reading score when a school hires or loses its CRA library staff member",
+        "effect": "No significant change in any grade (hiring: 0.6 to 1.3 points)",
+        "source": "Strasser et al. 2018"
+      },
+      {
+        "metric": "SIMCE reading scores 2012 to 2014 predicted from library characteristics in the 2011 CRA census",
+        "effect": "No consistent association; each characteristic significant in at most two of six models",
+        "source": "Strasser et al. 2018"
+      }
+    ],
+    "evaluations": [
+      {
+        "authors": "Katherine Strasser, Marigen Narea and Claudia Martínez",
+        "year": 2018,
+        "title": "Gestión de las bibliotecas escolares y su relación con los resultados de lectura: cómo optimizar el uso de los recursos existentes",
+        "methodology": "descriptive",
+        "journal": "Propuestas para Chile, Concurso Políticas Públicas 2017, Centro de Políticas Públicas UC, chapter II, pp. 43-75",
+        "url": "https://web.archive.org/web/2020id_/https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+        "keyFinding": "A panel of about 7,000 subsidized schools (2010 to 2015) with school fixed effects and the lagged score found no consistent relationship between having a CRA library staff member and SIMCE reading scores: estimates changed sign across grades, the only significant one was negative (grade 8, -1.4 points), and hiring or losing a staff member did not change scores. Library characteristics from the 2011 CRA census did not consistently predict later scores. The authors read the results as associations."
+      }
+    ],
+    "keyReferences": [
+      {
+        "authors": "Ministerio de Desarrollo Social y Familia and Dirección de Presupuestos",
+        "year": 2024,
+        "title": "Monitoreo y seguimiento oferta pública 2023: Centro de Lectura y Biblioteca Escolar (CRA)",
+        "source": "Banco Integrado de Programas Sociales",
+        "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_139589.pdf"
+      },
+      {
+        "authors": "Dirección de Presupuestos",
+        "year": 2026,
+        "title": "Proyecto de Ley de Presupuestos para el año 2027: Recursos Educativos, cuadro comparativo 2026-2027",
+        "source": "Dirección de Presupuestos, Gobierno de Chile",
+        "url": "https://www.dipres.gob.cl/597/articles-430886_doc_pdf.pdf"
+      }
+    ]
   },
   {
     "id": "chile-bono-logro-escolar-2013",
@@ -20819,7 +20876,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -21063,7 +21120,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 6,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -22614,7 +22671,7 @@
       "all",
       "teachers"
     ],
-    "summaryShort": "Equips public schools with technology and connectivity and trains teachers to teach digital skills, programming and robotics.",
+    "summaryShort": "Equipped public schools with technology and connectivity and trained teachers to teach digital skills, programming and robotics.",
     "evidenceQuality": "none",
     "sources": [
       {
@@ -22639,8 +22696,8 @@
       "log": "research/evaluations/b.json"
     },
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/argentina.json"
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/argentina-round11.json"
     }
   },
   {
@@ -37803,8 +37860,8 @@
       "log": "research/evaluations/a.json"
     },
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/costa-rica.json"
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/costa-rica-round11.json"
     }
   },
   {
@@ -38149,7 +38206,7 @@
       "secondary"
     ],
     "summaryShort": "Creates a drug prevention program from preschool through basic education and makes drug prevention a curriculum theme through upper secondary in public and private schools.",
-    "evidenceQuality": "none",
+    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarTextoCompleto?idFichaNorma=46036&version=48558&busqueda=",
@@ -38162,11 +38219,6 @@
         "accessed": "2026-12-01"
       }
     ],
-    "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/a.json"
-    },
     "lastChecked": {
       "date": "2026-12-01",
       "log": "research/siteal/summary-pass/costa-rica.json"
@@ -40895,11 +40947,6 @@
     "evidenceQuality": "none",
     "sources": [
       {
-        "url": "https://siteal.iiep.unesco.org/bdnp/172/plan-2015-2018-educacion-igualdad-genero",
-        "label": "SITEAL (IIEP-UNESCO)",
-        "accessed": "2026-12-01"
-      },
-      {
         "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/educacion_para_la_igualdad_de_genero._plan_2015-2018.pdf",
         "label": "SITEAL (IIEP-UNESCO)",
         "accessed": "2026-12-01"
@@ -40917,8 +40964,8 @@
       "log": "research/evaluations/a.json"
     },
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/chile-extra.json"
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/chile-round11.json"
     }
   },
   {
@@ -48253,9 +48300,9 @@
       "log": "research/siteal/summary-pass/brazil-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/g.json"
+      "searchedAt": "2026-12-03",
+      "searches": 6,
+      "log": "research/evaluations/r11-fixes.json"
     }
   },
   {
@@ -48307,7 +48354,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48363,7 +48410,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48585,7 +48632,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 10,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48639,7 +48686,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48827,7 +48874,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48872,7 +48919,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48916,7 +48963,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -48969,7 +49016,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -49023,7 +49070,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 9,
+      "searches": 10,
       "log": "research/evaluations/g.json"
     }
   },
@@ -49173,7 +49220,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 8,
+      "searches": 10,
       "log": "research/evaluations/g.json"
     }
   },
@@ -49314,7 +49361,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 17,
       "log": "research/evaluations/g.json"
     }
   },
@@ -49831,7 +49878,7 @@
     }
   },
   {
-    "id": "costa-rica-programa-de-alimentacion-y-nutricion-del-escolar-1987",
+    "id": "costa-rica-programa-de-alimentacion-y-nutricion-del-escolar-1974",
     "entryType": "listed",
     "name": "Student Food and Nutrition Program (school meals)",
     "nameLocal": "Programa de Alimentación y Nutrición del Escolar y del Adolescente",
@@ -49841,7 +49888,7 @@
       "type": "program",
       "reference": "Decreto Ejecutivo 44940-MEP"
     },
-    "yearStart": 1987,
+    "yearStart": 1974,
     "isActive": true,
     "implementationStatus": "national",
     "policyTypes": [
@@ -49868,7 +49915,7 @@
       {
         "url": "https://mep.go.cr/sites/default/files/2022-08/estudio-sobre-efecto-de-la-asignacion-recursos.pdf",
         "label": "Ministerio de Educación Pública (MEP)",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-04"
       },
       {
         "url": "https://sinalevi.go.cr/ResultadosNormativa/_CargarFicha?idFichaNorma=104222&version=145554",
@@ -49881,14 +49928,14 @@
         2250
       ]
     },
-    "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/costa-rica-round2.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
       "searches": 6,
       "log": "research/evaluations/h.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/costa-rica-round11.json"
     }
   },
   {
@@ -51701,7 +51748,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 6,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -51756,7 +51803,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 6,
       "log": "research/evaluations/g.json"
     }
   },
@@ -51864,7 +51911,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -51912,7 +51959,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -52012,7 +52059,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -52898,9 +52945,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -52942,9 +52989,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -52991,9 +53038,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53031,9 +53078,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53076,9 +53123,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53126,9 +53173,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53172,9 +53219,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53215,9 +53262,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53257,9 +53304,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 8,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53297,9 +53344,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53348,9 +53395,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53399,9 +53446,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 9,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 11,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53448,9 +53495,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53495,9 +53542,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53545,9 +53592,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53585,9 +53632,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53625,9 +53672,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53665,9 +53712,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 5,
-      "log": "research/evaluations/e.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53704,9 +53751,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53749,9 +53796,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53800,9 +53847,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53935,9 +53982,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 7,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -53975,9 +54022,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54023,9 +54070,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54072,9 +54119,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54123,9 +54170,9 @@
       "log": "research/siteal/summary-pass/jamaica-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54167,9 +54214,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54210,9 +54257,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54253,9 +54300,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54306,9 +54353,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54349,9 +54396,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54399,9 +54446,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54444,9 +54491,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54490,9 +54537,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54537,9 +54584,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54588,9 +54635,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 7,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54633,9 +54680,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 8,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54682,9 +54729,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54725,9 +54772,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54771,9 +54818,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 13,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 9,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -54819,9 +54866,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55059,9 +55106,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 8,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55116,9 +55163,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 11,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55163,9 +55210,9 @@
       "log": "research/siteal/summary-pass/haiti-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55206,9 +55253,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55250,9 +55297,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55297,9 +55344,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/e.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55338,9 +55385,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55384,9 +55431,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55433,9 +55480,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55474,9 +55521,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55607,9 +55654,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55650,9 +55697,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 10,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55766,9 +55813,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55811,9 +55858,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55850,9 +55897,9 @@
       "log": "research/siteal/summary-pass/barbados-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -55900,9 +55947,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/e.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55945,9 +55992,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -55994,9 +56041,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 7,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56039,9 +56086,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56084,9 +56131,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56123,9 +56170,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56168,9 +56215,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/e.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56207,9 +56254,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56251,9 +56298,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/e.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56297,9 +56344,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56337,9 +56384,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56381,9 +56428,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56421,9 +56468,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56462,9 +56509,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 9,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56503,9 +56550,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 8,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56548,9 +56595,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56664,9 +56711,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 7,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56713,9 +56760,9 @@
       "log": "research/siteal/summary-pass/bahamas-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/e.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -56758,9 +56805,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -56802,9 +56849,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -56844,9 +56891,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -56888,9 +56935,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -56927,9 +56974,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -56977,9 +57024,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57027,9 +57074,9 @@
       "log": "research/siteal/summary-pass/suriname-round8b.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57064,9 +57111,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57248,9 +57295,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57293,9 +57340,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57337,9 +57384,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57376,9 +57423,9 @@
       "log": "research/siteal/summary-pass/suriname-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 6,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57415,9 +57462,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57459,9 +57506,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57503,9 +57550,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57547,9 +57594,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57594,9 +57641,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57678,9 +57725,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57721,9 +57768,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57767,9 +57814,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57817,9 +57864,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 9,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 6,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57861,9 +57908,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57901,9 +57948,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57947,9 +57994,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -57990,9 +58037,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58182,9 +58229,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 14,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58222,9 +58269,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58266,9 +58313,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58306,9 +58353,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58346,9 +58393,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58391,9 +58438,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58430,9 +58477,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58473,9 +58520,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58812,9 +58859,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58854,9 +58901,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58896,9 +58943,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -58997,9 +59044,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 5,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -59046,9 +59093,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -59091,9 +59138,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -59135,9 +59182,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -59179,9 +59226,9 @@
       }
     ],
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     },
     "lastChecked": {
       "date": "2026-12-03",
@@ -59222,9 +59269,9 @@
       "log": "research/siteal/summary-pass/guyana-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -59267,9 +59314,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59306,9 +59353,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59347,9 +59394,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59391,9 +59438,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59437,9 +59484,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 3,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59482,9 +59529,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59527,9 +59574,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59578,9 +59625,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59624,9 +59671,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 4,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59671,9 +59718,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59879,9 +59926,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -59996,9 +60043,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -60039,9 +60086,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/f.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -60078,9 +60125,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -60117,9 +60164,9 @@
       "log": "research/siteal/summary-pass/belize-round2.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-01",
-      "searches": 2,
-      "log": "research/evaluations/f.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -60228,7 +60275,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 7,
+      "searches": 6,
       "log": "research/evaluations/g.json"
     }
   },
@@ -60367,7 +60414,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 20,
       "log": "research/evaluations/g.json"
     }
   },
@@ -60423,7 +60470,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -60570,7 +60617,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 12,
       "log": "research/evaluations/g.json"
     }
   },
@@ -60772,7 +60819,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 8,
       "log": "research/evaluations/g.json"
     }
   },
@@ -61570,7 +61617,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 6,
+      "searches": 5,
       "log": "research/evaluations/g.json"
     }
   },
@@ -61618,7 +61665,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 4,
+      "searches": 6,
       "log": "research/evaluations/g.json"
     }
   },
@@ -61675,7 +61722,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 10,
+      "searches": 4,
       "log": "research/evaluations/g.json"
     }
   },
@@ -61730,7 +61777,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 6,
+      "searches": 10,
       "log": "research/evaluations/g.json"
     }
   },
@@ -63059,7 +63106,7 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-01",
-      "searches": 5,
+      "searches": 6,
       "log": "research/evaluations/g.json"
     }
   },
@@ -63321,9 +63368,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63374,9 +63421,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63420,9 +63467,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 2,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63465,9 +63512,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63510,9 +63557,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63553,9 +63600,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63597,9 +63644,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63640,9 +63687,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63684,9 +63731,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -63907,9 +63954,9 @@
       "log": "research/siteal/summary-pass/barbados-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -65102,9 +65149,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65143,13 +65190,13 @@
       }
     ],
     "lastChecked": {
-      "date": "2026-12-01",
-      "log": "research/siteal/summary-pass/dominica-round4.json"
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/dominica-round11.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65202,9 +65249,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65246,9 +65293,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 3,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65286,9 +65333,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65330,9 +65377,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65370,9 +65417,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65411,9 +65458,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65560,9 +65607,9 @@
       "log": "research/siteal/summary-pass/dominica-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -65594,11 +65641,6 @@
         "accessed": "2026-12-01"
       },
       {
-        "url": "https://siteal.iiep.unesco.org/bdnp/3965/resolucion-1322013-establece-gratuidad-educacion-media-personas-jovenes-adultas-prepara",
-        "label": "SITEAL (IIEP-UNESCO)",
-        "accessed": "2026-12-02"
-      },
-      {
         "url": "https://www.ministeriodeeducacion.gob.do/servicios/padres-y-alumnos/prepara-educacion-secundaria-de-personas-jovenes-y-adultas",
         "label": "MINERD",
         "accessed": "2026-12-02"
@@ -65609,14 +65651,14 @@
         3965
       ]
     },
-    "lastChecked": {
-      "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/dominican-republic-round4.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-02",
       "searches": 6,
       "log": "research/evaluations/j.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/dominican-republic-round11.json"
     }
   },
   {
@@ -66234,9 +66276,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 2,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66282,9 +66324,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66337,9 +66379,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66387,9 +66429,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66436,9 +66478,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66479,9 +66521,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66519,9 +66561,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66566,9 +66608,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66613,9 +66655,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66664,9 +66706,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66706,9 +66748,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66756,9 +66798,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66795,9 +66837,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66836,9 +66878,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 5,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -66881,9 +66923,9 @@
       "log": "research/siteal/summary-pass/grenada-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68160,9 +68202,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68206,9 +68248,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 3,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68251,9 +68293,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68295,9 +68337,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68344,9 +68386,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 3,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68386,9 +68428,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 3,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68431,9 +68473,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 3,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68477,9 +68519,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68521,9 +68563,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68567,9 +68609,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68611,9 +68653,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68656,9 +68698,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 9,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 6,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68696,9 +68738,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
+      "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/i.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68742,9 +68784,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68782,9 +68824,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68826,9 +68868,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68866,9 +68908,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68907,9 +68949,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68946,9 +68988,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 7,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -68987,9 +69029,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69036,9 +69078,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69077,9 +69119,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69116,9 +69158,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69157,9 +69199,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 7,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69207,9 +69249,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 7,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69246,9 +69288,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69295,9 +69337,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69465,9 +69507,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69516,9 +69558,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69557,9 +69599,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69598,9 +69640,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69645,9 +69687,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -69689,9 +69731,9 @@
       "log": "research/siteal/summary-pass/suriname-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -69734,9 +69776,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round4.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/j.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -69986,9 +70028,9 @@
       "log": "research/siteal/summary-pass/grenada-round5.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -70034,9 +70076,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round5.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -70082,9 +70124,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round5.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/i.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -70125,9 +70167,9 @@
       "log": "research/siteal/summary-pass/antigua-and-barbuda-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -70543,9 +70585,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70582,9 +70624,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70627,9 +70669,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70672,9 +70714,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70717,9 +70759,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70761,9 +70803,9 @@
       "log": "research/siteal/summary-pass/bahamas-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -70806,9 +70848,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -70948,9 +70990,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 10,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -70989,9 +71031,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71040,9 +71082,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71082,9 +71124,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71131,9 +71173,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 8,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71181,9 +71223,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71219,9 +71261,9 @@
       "log": "research/siteal/summary-pass/barbados-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -71264,9 +71306,9 @@
       "log": "research/siteal/summary-pass/belize-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 15,
-      "log": "research/evaluations/r6-1.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -71308,9 +71350,9 @@
       "log": "research/siteal/summary-pass/belize-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 13,
-      "log": "research/evaluations/r6-1.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -71347,9 +71389,9 @@
       "log": "research/siteal/summary-pass/belize-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 15,
-      "log": "research/evaluations/r6-1.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74142,9 +74184,9 @@
       "log": "research/siteal/summary-pass/grenada-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -74288,7 +74330,7 @@
     "country": "guatemala",
     "instrument": {
       "type": "law",
-      "reference": "Decreto Legislativo 1500 de 1927"
+      "reference": "Ley Orgánica de Educación Pública, 14 de diciembre de 1927"
     },
     "yearStart": 1927,
     "yearEnd": 1933,
@@ -74309,14 +74351,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/guatemala-round6.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-02",
       "searches": 4,
       "log": "research/evaluations/r6-1.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/guatemala-round11.json"
     }
   },
   {
@@ -74553,7 +74595,7 @@
       "secondary",
       "tertiary"
     ],
-    "summaryShort": "Provides vocational training in home economics and hospitality at the government school formerly called the Carnegie Trade School.",
+    "summaryShort": "Provides post-secondary training in home economics and hospitality at a government school founded in 1933 on a Carnegie grant and taken over by the government in 1937.",
     "evidenceQuality": "none",
     "sources": [
       {
@@ -74567,14 +74609,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/guyana-round6.json"
-    },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/guyana-round11.json"
     }
   },
   {
@@ -74618,9 +74660,9 @@
       "log": "research/siteal/summary-pass/guyana-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -74661,9 +74703,9 @@
       "log": "research/siteal/summary-pass/guyana-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -74705,9 +74747,9 @@
       "log": "research/siteal/summary-pass/guyana-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -74750,9 +74792,9 @@
       "log": "research/siteal/summary-pass/guyana-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -74794,9 +74836,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74832,9 +74874,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74871,9 +74913,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74916,9 +74958,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74955,9 +74997,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -74981,7 +75023,7 @@
     "affectedPopulations": [
       "all"
     ],
-    "summaryShort": "Established a national office for community education and adult literacy.",
+    "summaryShort": "Established the National Office of Community Education (ONEC), which a 1969 decree renamed and charged with national literacy policy.",
     "evidenceQuality": "none",
     "sources": [
       {
@@ -74990,14 +75032,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-02",
-      "log": "research/siteal/summary-pass/haiti-round6.json"
-    },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/haiti-round11.json"
     }
   },
   {
@@ -75041,9 +75083,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75079,9 +75121,9 @@
       "log": "research/siteal/summary-pass/haiti-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 7,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75421,9 +75463,9 @@
       "log": "research/siteal/summary-pass/jamaica-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75469,9 +75511,9 @@
       "log": "research/siteal/summary-pass/jamaica-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75513,9 +75555,9 @@
       "log": "research/siteal/summary-pass/jamaica-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75558,9 +75600,9 @@
       "log": "research/siteal/summary-pass/jamaica-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -75598,9 +75640,9 @@
       "log": "research/siteal/summary-pass/jamaica-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -78951,9 +78993,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -78994,9 +79036,9 @@
       "log": "research/siteal/summary-pass/saint-kitts-and-nevis-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -79037,9 +79079,9 @@
       "log": "research/siteal/summary-pass/saint-lucia-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -79075,9 +79117,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -79123,9 +79165,9 @@
       "log": "research/siteal/summary-pass/saint-vincent-and-the-grenadines-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -79161,9 +79203,9 @@
       "log": "research/siteal/summary-pass/suriname-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79205,9 +79247,9 @@
       "log": "research/siteal/summary-pass/suriname-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79250,9 +79292,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79302,9 +79344,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79349,9 +79391,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79401,9 +79443,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79455,9 +79497,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 4,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79500,9 +79542,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6b.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 5,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79547,9 +79589,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 8,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 6,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -79591,9 +79633,9 @@
       "log": "research/siteal/summary-pass/trinidad-and-tobago-round6.json"
     },
     "evidenceSearch": {
-      "searchedAt": "2026-12-02",
-      "searches": 6,
-      "log": "research/evaluations/r6-3.json"
+      "searchedAt": "2026-12-03",
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -80211,7 +80253,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80261,8 +80303,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80311,8 +80353,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80362,8 +80404,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80412,8 +80454,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80457,8 +80499,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80502,8 +80544,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -80552,8 +80594,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -81415,8 +81457,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81459,8 +81501,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81502,8 +81544,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81548,8 +81590,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81593,8 +81635,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81638,8 +81680,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81680,8 +81722,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81724,8 +81766,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81767,8 +81809,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -81809,8 +81851,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -81852,8 +81894,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -81900,8 +81942,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -81948,8 +81990,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -81990,8 +82032,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -82030,8 +82072,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -82078,8 +82120,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -82124,8 +82166,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82165,8 +82207,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82208,8 +82250,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82250,8 +82292,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 11,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82278,7 +82320,7 @@
       "teachers"
     ],
     "summaryShort": "Integrated practical agriculture into rural primary education through school gardens and teacher training.",
-    "evidenceQuality": "none",
+    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://obra-gruesa.cultura.gob.cl/wp-content/uploads/2024/10/Distance_education-2.pdf",
@@ -82294,11 +82336,6 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/belize-round7.json"
-    },
-    "evidenceSearch": {
-      "searchedAt": "2026-12-03",
-      "searches": 9,
-      "log": "research/evaluations/r7-1.json"
     }
   },
   {
@@ -82338,8 +82375,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82390,8 +82427,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 12,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -82440,8 +82477,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -85285,23 +85322,28 @@
       "primary",
       "secondary"
     ],
-    "summaryShort": "Funded changes to school management through the New School System Program.",
+    "summaryShort": "Funded reforms in volunteer departments, municipalities and schools to decentralize education management, give schools more autonomy and form complete schools offering basic education to grade 9.",
     "evidenceQuality": "none",
     "sources": [
+      {
+        "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=443714",
+        "label": "Gobierno de Colombia",
+        "accessed": "2026-12-04"
+      },
       {
         "url": "https://data.iadb.org/api/3/action/datastore_search?resource_id=dfa0c412-6570-4375-9ee1-267bdb39070e&filters=%7B%22oper_num%22%3A%22CO0142%22%7D",
         "label": "Inter-American Development Bank",
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/colombia-round7.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 7,
       "log": "research/evaluations/r7-3.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/colombia-round11.json"
     }
   },
   {
@@ -85955,8 +85997,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -86004,8 +86046,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -86045,8 +86087,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -86087,8 +86129,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -86130,8 +86172,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -86386,7 +86428,7 @@
       {
         "url": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
         "label": "Organization of Ibero-American States",
-        "accessed": "2026-12-03"
+        "accessed": "2026-12-04"
       },
       {
         "url": "https://oei.int/wp-content/uploads/2015/05/plan-nacional-de-alfabetizacion.pdf",
@@ -86423,12 +86465,16 @@
       "access"
     ],
     "affectedPopulations": [
-      "rural",
-      "low-income"
+      "all"
     ],
-    "summaryShort": "Provided adult literacy and basic education, initially in rural communities and low-income urban neighborhoods, before expanding nationally.",
+    "summaryShort": "Provided literacy and basic education for adults in two phases, the second of which extended the program across the country from late 1998.",
     "evidenceQuality": "none",
     "sources": [
+      {
+        "url": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
+        "label": "Organization of Ibero-American States",
+        "accessed": "2026-12-04"
+      },
       {
         "url": "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/2013_rpb_prodepa_evaluacion_final_15_de_marzo_2013conanexo.pdf",
         "label": "SITEAL (IIEP-UNESCO)",
@@ -86440,14 +86486,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/dominican-republic-round7.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 8,
       "log": "research/evaluations/r7-2.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/dominican-republic-round11.json"
     }
   },
   {
@@ -86524,7 +86570,7 @@
       {
         "url": "https://oei.int/wp-content/uploads/2009/01/estado-situacional-de-la-educacion-de-jovenes-y-adultos-en-la-republica-dominicana.pdf",
         "label": "Organization of Ibero-American States",
-        "accessed": "2026-12-03"
+        "accessed": "2026-12-04"
       }
     ],
     "lastChecked": {
@@ -88226,8 +88272,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88266,8 +88312,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88306,8 +88352,8 @@
     ],
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     },
     "lastChecked": {
       "date": "2026-12-03",
@@ -88356,8 +88402,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88401,8 +88447,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88442,8 +88488,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88483,8 +88529,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88530,7 +88576,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -88571,8 +88617,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -89198,7 +89244,7 @@
       "indigenous"
     ],
     "summaryShort": "Expanded rural primary school places, financed teaching materials and training, and introduced afternoon shifts.",
-    "evidenceQuality": "none",
+    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://search.worldbank.org/api/v2/projects?format=json&id=P007199&fl=id,project_name,boardapprovaldate,closingdate,projectstatusdisplay",
@@ -89209,11 +89255,6 @@
     "lastChecked": {
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/guatemala-round7.json"
-    },
-    "evidenceSearch": {
-      "searchedAt": "2026-12-03",
-      "searches": 10,
-      "log": "research/evaluations/r7-1.json"
     }
   },
   {
@@ -89258,8 +89299,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89302,8 +89343,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89349,8 +89390,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89395,8 +89436,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89440,8 +89481,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89482,8 +89523,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89524,8 +89565,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89569,8 +89610,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89609,8 +89650,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -89655,8 +89696,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89695,8 +89736,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89739,8 +89780,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89855,8 +89896,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89898,8 +89939,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89941,8 +89982,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -89988,8 +90029,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 10,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90029,8 +90070,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 10,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90071,8 +90112,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90114,8 +90155,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90410,25 +90451,36 @@
     ],
     "affectedPopulations": [
       "primary",
-      "secondary"
+      "secondary",
+      "rural"
     ],
-    "summaryShort": "Supported the expansion of lower secondary schooling and reforms to the organization and delivery of basic and upper secondary education.",
+    "summaryShort": "Funded school plans, service packages and new schools to expand grades 7 to 9 in rural basic education centers, and supported the education ministry's capacity to serve schools.",
     "evidenceQuality": "none",
     "sources": [
+      {
+        "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=416491",
+        "label": "Inter-American Development Bank",
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35388453",
+        "label": "Inter-American Development Bank",
+        "accessed": "2026-12-04"
+      },
       {
         "url": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35789286",
         "label": "Inter-American Development Bank",
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/honduras-round7.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 8,
       "log": "research/evaluations/r7-1.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/honduras-round11.json"
     }
   },
   {
@@ -90470,7 +90522,7 @@
     ],
     "lastChecked": {
       "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/honduras-round7.json"
+      "log": "research/siteal/summary-pass/honduras-round11.json"
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
@@ -90773,8 +90825,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90818,8 +90870,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90861,8 +90913,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -90988,8 +91040,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91032,8 +91084,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91083,8 +91135,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91122,8 +91174,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91293,8 +91345,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 10,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91336,8 +91388,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -91415,8 +91467,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -93164,7 +93216,7 @@
     "country": "paraguay",
     "instrument": {
       "type": "program",
-      "reference": "Ministerio de Educación y Culto"
+      "reference": "Decreto del Poder Ejecutivo de 1973 que crea el Sistema de Formación Docente (número no identificado)"
     },
     "yearStart": 1973,
     "yearEnd": 1994,
@@ -93193,14 +93245,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/paraguay-round7.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 5,
       "log": "research/evaluations/r7-4.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/paraguay-round11.json"
     }
   },
   {
@@ -94187,8 +94239,8 @@
     ],
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     },
     "yearEnd": 2009,
     "lastChecked": {
@@ -94234,8 +94286,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94275,8 +94327,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94322,8 +94374,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94370,8 +94422,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94414,8 +94466,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94459,8 +94511,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94504,8 +94556,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94545,8 +94597,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94586,8 +94638,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94626,8 +94678,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94668,8 +94720,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94707,8 +94759,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94751,8 +94803,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94796,8 +94848,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94837,8 +94889,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94879,8 +94931,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94923,7 +94975,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -94959,8 +95011,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95003,8 +95055,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95046,8 +95098,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95091,8 +95143,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95174,8 +95226,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95226,8 +95278,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95271,8 +95323,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95310,8 +95362,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95358,8 +95410,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95401,8 +95453,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -95448,8 +95500,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r7-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -96715,8 +96767,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -97161,8 +97213,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97202,8 +97254,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97243,8 +97295,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97284,7 +97336,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97323,8 +97375,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97368,8 +97420,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97410,8 +97462,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97459,7 +97511,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97497,8 +97549,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97546,8 +97598,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97595,8 +97647,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97639,8 +97691,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97679,8 +97731,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -97724,8 +97776,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97764,8 +97816,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97804,8 +97856,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r8-1.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -97849,8 +97901,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-1.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -100050,8 +100102,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -100096,8 +100148,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -100136,8 +100188,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -100176,8 +100228,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -101190,8 +101242,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -101231,8 +101283,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -101269,8 +101321,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -101414,8 +101466,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 10,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 7,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101464,8 +101516,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101509,8 +101561,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101556,8 +101608,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101601,8 +101653,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101651,8 +101703,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -101733,8 +101785,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-3.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -101850,8 +101902,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 13,
-      "log": "research/evaluations/r8-3.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -101890,8 +101942,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-3.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -102127,8 +102179,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -102167,8 +102219,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -102207,8 +102259,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -102250,8 +102302,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 6,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -102463,7 +102515,7 @@
       "low-income"
     ],
     "summaryShort": "Funded community educators and parent training to support early childhood development in underserved areas.",
-    "evidenceQuality": "none",
+    "evidenceQuality": "not-reviewed",
     "sources": [
       {
         "url": "https://documents1.worldbank.org/curated/en/629991468049140635/pdf/multi-page.pdf",
@@ -102480,11 +102532,7 @@
       "date": "2026-12-03",
       "log": "research/siteal/summary-pass/mexico-round8.json"
     },
-    "evidenceSearch": {
-      "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-1.json"
-    }
+    "relatedDocumented": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014"
   },
   {
     "id": "mexico-proyecto-de-financiamiento-de-la-educacion-1998",
@@ -104026,8 +104074,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104076,8 +104124,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104119,8 +104167,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104164,7 +104212,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104203,8 +104251,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104248,8 +104296,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104288,7 +104336,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104326,8 +104374,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 9,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104370,8 +104418,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104410,7 +104458,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104453,7 +104501,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104495,8 +104543,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104542,7 +104590,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104584,8 +104632,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104624,7 +104672,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104668,8 +104716,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104714,8 +104762,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 11,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 5,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -104761,8 +104809,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -104813,8 +104861,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -104853,8 +104901,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -104901,7 +104949,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 7,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -104941,8 +104989,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -104986,8 +105034,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -105036,8 +105084,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -105169,7 +105217,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -105209,7 +105257,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r8-4.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -105257,8 +105305,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 8,
-      "log": "research/evaluations/r8-4.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -106049,7 +106097,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 2,
-      "log": "research/evaluations/r9-2.json"
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -106569,8 +106617,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -106612,8 +106660,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -106663,8 +106711,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -106708,8 +106756,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -106753,8 +106801,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-1.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -107836,7 +107884,7 @@
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
       "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -107886,8 +107934,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -107934,8 +107982,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -108100,8 +108148,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 2,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -108146,8 +108194,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -108189,8 +108237,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 4,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -108270,6 +108318,11 @@
     "evidenceQuality": "none",
     "sources": [
       {
+        "url": "https://documents1.worldbank.org/curated/en/311301468262491638/pdf/multi0page.pdf",
+        "label": "World Bank",
+        "accessed": "2026-12-04"
+      },
+      {
         "url": "https://jis.gov.jm/speeches/sectoral-presentation-20092010-by-the-minister-of-education-hon-andrew-holness/",
         "label": "Jamaica Information Service",
         "accessed": "2026-12-03"
@@ -108280,14 +108333,14 @@
         "accessed": "2026-12-03"
       }
     ],
-    "lastChecked": {
-      "date": "2026-12-03",
-      "log": "research/siteal/summary-pass/jamaica-round9.json"
-    },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 5,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-1.json"
+    },
+    "lastChecked": {
+      "date": "2026-12-03",
+      "log": "research/siteal/summary-pass/jamaica-round11.json"
     }
   },
   {
@@ -108331,8 +108384,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   },
   {
@@ -109064,8 +109117,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -109108,8 +109161,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -109158,8 +109211,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -109204,8 +109257,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 7,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-3.json"
     }
   },
   {
@@ -109250,8 +109303,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109301,8 +109354,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 3,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109355,8 +109408,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 4,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109404,8 +109457,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109465,8 +109518,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 6,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 1,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109510,8 +109563,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109551,8 +109604,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 3,
-      "log": "research/evaluations/r9-2.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-2.json"
     }
   },
   {
@@ -109973,8 +110026,8 @@
     },
     "evidenceSearch": {
       "searchedAt": "2026-12-03",
-      "searches": 18,
-      "log": "research/evaluations/r10-1.json"
+      "searches": 2,
+      "log": "research/evaluations/r11-carib-1.json"
     }
   }
 ]

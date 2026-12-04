@@ -1,0 +1,146 @@
+{
+  "base": "30c8bd55",
+  "model": "claude-opus-5-5 (group r11-1)",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "note": "Round 11: the evidence audit (research/quality/evidence-audit-a.json) found a study the round 1 search (research/evaluations/a.json) missed for an entry whose upgrade was declined in research/documented/upgrades-a.json. Reviewed under the upgrade rules and the round 5 addendum. One listed entry (Mexico's 1992 initial education loan) is linked to the documented program it financed instead of upgraded.",
+  "results": [
+    {
+      "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+      "upgrade": true,
+      "entry": {
+        "id": "chile-bibliotecas-escolares-cra-centro-de-recursos-1994",
+        "entryType": "documented",
+        "name": "School Libraries Program (CRA)",
+        "nameLocal": "Bibliotecas Escolares CRA (Centro de Recursos para el Aprendizaje)",
+        "acronym": "CRA",
+        "country": "chile",
+        "instrument": {
+          "type": "program"
+        },
+        "yearStart": 1994,
+        "isActive": true,
+        "implementationStatus": "national",
+        "policyTypes": [
+          "curriculum"
+        ],
+        "affectedPopulations": [
+          "primary",
+          "secondary"
+        ],
+        "summaryShort": "Sets up and stocks libraries (learning resource centers) in publicly funded schools and trains staff to run them.",
+        "evidenceQuality": "low",
+        "sources": [
+          {
+            "url": "https://siteal.iiep.unesco.org/bdnp/149/programa-centro-recursos-aprendizaje-cra-mision-evaluacion",
+            "label": "SITEAL (IIEP-UNESCO)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_139589.pdf",
+            "label": "Banco Integrado de Programas Sociales (MDSF and DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://www.dipres.gob.cl/597/articles-430886_doc_pdf.pdf",
+            "label": "Dirección de Presupuestos (DIPRES)",
+            "accessed": "2026-12-01"
+          },
+          {
+            "url": "https://web.archive.org/web/2020id_/https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+            "label": "Centro de Políticas Públicas UC (archived copy)",
+            "accessed": "2026-12-03"
+          }
+        ],
+        "provenance": {
+          "siteal": [
+            149
+          ]
+        },
+        "lastChecked": {
+          "date": "2026-12-01",
+          "log": "research/siteal/summary-pass/chile.json"
+        },
+        "summaryLong": "Bibliotecas Escolares CRA (Centros de Recursos para el Aprendizaje) is the Ministry of Education's school library program, run by the Subsecretaría de Educación since 1994. It gives collections of books, in print and digital form, to schools that receive state subsidies, and it trains the people who run each library. Schools take part each year by having their director sign a letter of commitment (acta de compromiso) that covers the use of the books, the library space, the staff in charge, the library management system and the use of the library in lesson plans. The government's monitoring report names the problem it addresses as students' limited access to reading materials, and its purpose as wide access to those materials.\n\nThe program reaches most subsidized schools. A 2017 study put coverage at about 92% of basic education students and 94% of secondary students in subsidized schools. In 2023 the program counted 2,294,003 beneficiary students, 80.8% of its target population, spent about 4.9 billion pesos, and trained 267 library staff who passed at least one course. A 2019 evaluation of government programs by the budget office rated its performance poor. The 2027 budget bill funds it under the Recursos Educativos line of the ministry.",
+        "objectives": [
+          "Give students in state-subsidized schools wide access to books and other reading materials",
+          "Train library teams to manage school libraries and lend their collections",
+          "Link the school library to the curriculum and to classroom teaching"
+        ],
+        "mechanisms": "Each year the program sends collections of books to subsidized schools whose directors sign or renew the letter of commitment, with schools already in the program served first. The letter sets minimum conditions drawn from the rules on teaching materials and school buildings that schools must meet for state recognition. Each library is run by a team: a pedagogical coordinator, a teacher who links the library to the curriculum, and a person in charge (encargado), who may be a librarian, teacher, administrator or education assistant and who serves users and keeps the collection. The program trains these staff and gives schools guides on using the collection in teaching.",
+        "impactSummary": "One study estimates how part of the program relates to reading scores. Strasser, Narea and Martínez followed about 7,000 schools from 2010 to 2015 and compared SIMCE reading scores within the same school in years with and without a CRA library staff member, controlling for the previous score, vulnerability and enrollment. Having a staff member showed no consistent relationship with scores: the estimate changed sign across grades and was significant only in grade 8, where it was negative (1.4 points), and hiring or losing a staff member did not change scores in any grade. A second analysis of the 2011 library census found no consistent link between library characteristics and later scores. The study covers library staffing and practices, not the presence of a CRA library, which almost every subsidized school has, and the authors read their results as associations, not causal effects.",
+        "keyOutcomes": [
+          {
+            "metric": "SIMCE reading score, school with a CRA library staff member against the same school without one (grades 2, 4, 6 and 10)",
+            "effect": "No significant difference (0.22, -0.47, -0.20 and 0.31 points)",
+            "source": "Strasser et al. 2018"
+          },
+          {
+            "metric": "SIMCE reading score, grade 8, school with a CRA library staff member against the same school without one",
+            "effect": "-1.4 points (standard error 0.66), significant at 5%",
+            "source": "Strasser et al. 2018"
+          },
+          {
+            "metric": "Change in SIMCE reading score when a school hires or loses its CRA library staff member",
+            "effect": "No significant change in any grade (hiring: 0.6 to 1.3 points)",
+            "source": "Strasser et al. 2018"
+          },
+          {
+            "metric": "SIMCE reading scores 2012 to 2014 predicted from library characteristics in the 2011 CRA census",
+            "effect": "No consistent association; each characteristic significant in at most two of six models",
+            "source": "Strasser et al. 2018"
+          }
+        ],
+        "evaluations": [
+          {
+            "authors": "Katherine Strasser, Marigen Narea and Claudia Martínez",
+            "year": 2018,
+            "title": "Gestión de las bibliotecas escolares y su relación con los resultados de lectura: cómo optimizar el uso de los recursos existentes",
+            "methodology": "descriptive",
+            "journal": "Propuestas para Chile, Concurso Políticas Públicas 2017, Centro de Políticas Públicas UC, chapter II, pp. 43-75",
+            "url": "https://web.archive.org/web/2020id_/https://politicaspublicas.uc.cl/web/content/uploads/2019/03/Libro-Propuestas-para-Chile-2017.pdf",
+            "keyFinding": "A panel of about 7,000 subsidized schools (2010 to 2015) with school fixed effects and the lagged score found no consistent relationship between having a CRA library staff member and SIMCE reading scores: estimates changed sign across grades, the only significant one was negative (grade 8, -1.4 points), and hiring or losing a staff member did not change scores. Library characteristics from the 2011 CRA census did not consistently predict later scores. The authors read the results as associations."
+          }
+        ],
+        "keyReferences": [
+          {
+            "authors": "Ministerio de Desarrollo Social y Familia and Dirección de Presupuestos",
+            "year": 2024,
+            "title": "Monitoreo y seguimiento oferta pública 2023: Centro de Lectura y Biblioteca Escolar (CRA)",
+            "source": "Banco Integrado de Programas Sociales",
+            "url": "https://bips.ministeriodesarrollosocial.gob.cl/docs/informes/2023/PRG2023_139589.pdf"
+          },
+          {
+            "authors": "Dirección de Presupuestos",
+            "year": 2026,
+            "title": "Proyecto de Ley de Presupuestos para el año 2027: Recursos Educativos, cuadro comparativo 2026-2027",
+            "source": "Dirección de Presupuestos, Gobierno de Chile",
+            "url": "https://www.dipres.gob.cl/597/articles-430886_doc_pdf.pdf"
+          }
+        ]
+      },
+      "applied": [
+        "Opened Strasser, Narea and Martínez, chapter II of Propuestas para Chile, Concurso Políticas Públicas 2017 (published March 2018), from the Wayback copy the audit used; the politicaspublicas.uc.cl original now returns 404. Read the abstract, methods and the results of studies 1, 2 and 3 (Tables 3, 4a, 4b, 5 and 6).",
+        "Kept it: it is about this program (CRA libraries in subsidized schools) and estimates an outcome (SIMCE reading) against a comparison: within-school changes in CRA library staffing over 2010 to 2015 with school fixed effects and the lagged score (study 1), and library census characteristics predicting later scores with controls (study 2). Mapped to descriptive, because the authors read both as associations and the treatment is not assigned.",
+        "Did not use study 3: it evaluates the Viva Leer program of Fundación La Fuente and Copec in 75 schools, not CRA.",
+        "Rated low: one correlational study, with null results. The impactSummary says it covers a component (staffing and library practices), not the presence of a CRA library.",
+        "Year 2018 for the publication (the book's imprint is Santiago, March 2018); the audit's 2017 is the contest year in the title.",
+        "Did not use MINEDUC-OEI 2010 (declined in upgrades-a.json: no effect estimate) or the Instituto de Economía UC 2008 impact evaluation the chapter cites (no association between having a CRA and SIMCE reading), which was not opened.",
+        "Wrote summaryLong, objectives and mechanisms from the 2023 BIPS monitoring report, the study's description of the program and the 2027 budget bill; the listed entry's summaryShort, year and status are unchanged.",
+        "Duplicate check: no documented Chile entry covers school libraries. The listed Leo Primero y Sumo Primero plan (2019) and Biblioteca Migrante project (2018) are separate programs."
+      ],
+      "skipped": [
+        {
+          "field": "evaluations",
+          "why": "Instituto de Economía UC (2008), the impact evaluation of CRA cited in the chapter, was not located online."
+        }
+      ]
+    }
+  ],
+  "declined": [
+    {
+      "id": "mexico-proyecto-de-educacion-inicial-1992",
+      "relatedId": "mexico-programa-educacion-inicial-y-basica-comunitaria-2014",
+      "why": "Related documented: the loan (World Bank 3518-ME, P007716) financed the non-formal initial education program of parent groups led by community educators, which CONAFE ran as the implementing agency from 1993 and which continued under the restructured PAREB loan to 1999 (completion report, 1997); the documented entry covers the same CONAFE Educación Inicial component, now part of the Programa Educación Inicial y Básica Comunitaria, and carries its two randomized trials (Fernald et al. 2017; Cárdenas, Evans and Holland 2024). Those trials measure the program in 2009 to 2014, long after the loan closed, so they are evidence for the documented program, not for this loan; following the catalog's loan precedents (guatemala-proyecto-de-reforma-de-la-educacion-basica-1997 to guatemala-pronade, honduras-proyecto-de-educacion-comunitaria-2001 to honduras-proheco), the entry stays not-reviewed and names the documented entry."
+    }
+  ]
+}

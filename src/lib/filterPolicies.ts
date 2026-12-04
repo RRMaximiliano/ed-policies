@@ -1,4 +1,6 @@
 import type { FilterState, PolicyIndexEntry } from '@/types/policy';
+// Relative, with the extension, so the node tests (scripts/test/) can load this file.
+import { evidenceDisplay } from './evidence.ts';
 
 type FilterablePolicy = Pick<
   PolicyIndexEntry,
@@ -6,6 +8,7 @@ type FilterablePolicy = Pick<
   | 'policyTypes'
   | 'affectedPopulations'
   | 'evidenceQuality'
+  | 'layer'
   | 'isActive'
   | 'yearStart'
 > & { instrument?: { type: string } };
@@ -43,10 +46,16 @@ export function filterPolicies<T extends FilterablePolicy>(
       return false;
     }
 
+    // By display state, so "No evaluation found" and "Not an impact-evaluation
+    // target" filter apart although both are "none" in the data.
     if (
       filters.evidenceQuality.length > 0 &&
-      !filters.evidenceQuality.includes(policy.evidenceQuality)
+      !filters.evidenceQuality.includes(evidenceDisplay(policy))
     ) {
+      return false;
+    }
+
+    if (filters.layers.length > 0 && !filters.layers.includes(policy.layer)) {
       return false;
     }
 

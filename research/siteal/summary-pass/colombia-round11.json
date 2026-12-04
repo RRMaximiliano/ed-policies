@@ -1,0 +1,25 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "colombia-programa-nuevo-sistema-escolar-1999",
+      "verdict": "UNDERSTATES",
+      "current": "Funded changes to school management through the New School System Program.",
+      "proposedSummary": "Funded reforms in volunteer departments, municipalities and schools to decentralize education management, give schools more autonomy and form complete schools offering basic education to grade 9.",
+      "evidenceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=443714",
+      "evidenceQuote": "a) fortalecer la gerencia educativa y la autonomía escolar; b) implantar mecanismos que aseguren eficiencia y equidad social en la asignación de recursos; c) garantizar a los alumnos de los colegios del programa el ciclo completo de educación básica",
+      "recordProblems": [
+        {
+          "field": "sources",
+          "current": "IDB open-data record only",
+          "correct": "add the IDB loan proposal, document 443714",
+          "evidenceUrl": "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=443714",
+          "note": "Supports the summary's content."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). The IDB open-data record has no objective. The IDB project page blocks scripted access (403), but its documents load from idbdocs: the loan proposal (document 443714) says the program would reform management and resource allocation in 5 to 8 departments and 100 to 160 municipalities that join voluntarily, strengthen school autonomy, and form 500 to 800 complete schools guaranteeing basic education to grade 9. Added to sources."
+    }
+  ]
+}

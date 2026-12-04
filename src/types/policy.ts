@@ -167,22 +167,45 @@ export const IMPLEMENTATION_STATUS_LABELS: Record<ImplementationStatus, string> 
 export type EvidenceRating = 'high' | 'moderate' | 'emerging' | 'low' | 'none';
 export type EvidenceQuality = EvidenceRating | 'not-reviewed';
 
-export const EVIDENCE_QUALITY_LABELS: Record<EvidenceQuality, string> = {
+/**
+ * What a page shows for an entry's evidence: its rating, except that an
+ * institution, framework law or plan whose rating is 'none' shows
+ * 'not-target' (evidenceDisplay() in src/lib/evidence.ts). The data keeps
+ * 'none'; 'not-target' exists only on the site (filters, URL, meter, labels).
+ */
+export type EvidenceDisplay = EvidenceQuality | 'not-target';
+
+// In display order: the evidence filter, the About legend and the evidence sort follow it.
+export const EVIDENCE_LABELS: Record<EvidenceDisplay, string> = {
   high: 'High',
   moderate: 'Moderate',
   emerging: 'Emerging',
   low: 'Low',
   none: 'No evaluation found',
+  'not-target': 'Not an impact-evaluation target',
   'not-reviewed': 'Not reviewed',
 };
 
-export const EVIDENCE_QUALITY_DESCRIPTIONS: Record<EvidenceQuality, string> = {
+export const EVIDENCE_DESCRIPTIONS: Record<EvidenceDisplay, string> = {
   high: 'Multiple RCTs or rigorous quasi-experimental studies with consistent findings',
   moderate: 'At least one well-designed RCT or multiple high-quality quasi-experimental studies',
   emerging: 'Promising evidence from quasi-experimental studies or early-stage RCTs',
   low: 'Limited evidence, primarily descriptive or correlational studies',
   none: 'Someone searched and found no evaluation study that estimates an effect',
+  'not-target':
+    'Creates a public body, sets the rules of the system, or plans it. Impact evaluations estimate the effect of programs, so none is expected. A search found no study of the instrument itself',
   'not-reviewed': 'Listed from official sources. Nobody has searched for evaluation studies yet',
+};
+
+// Policy layers: what an entry's main act is (src/data/layers.json, one per
+// policy). Definitions in CLAUDE.md. scripts/validate-policies.mjs duplicates the list.
+export type PolicyLayer = 'institution' | 'framework' | 'plan' | 'program';
+
+export const POLICY_LAYER_LABELS: Record<PolicyLayer, string> = {
+  institution: 'Institution',
+  framework: 'Framework law',
+  plan: 'Plan or strategy',
+  program: 'Program',
 };
 
 // Key outcomes from evaluations
@@ -339,7 +362,16 @@ export interface ListedPolicy extends PolicyBase {
   sources: Source[];
 }
 
-export type Policy = DocumentedPolicy | ListedPolicy;
+/** An entry as src/data/policies.json stores it. */
+export type PolicyData = DocumentedPolicy | ListedPolicy;
+
+/**
+ * A catalog entry as every page reads it: the stored entry plus its layer from
+ * src/data/layers.json, attached in src/data/catalog.ts and by
+ * scripts/build-policy-index.mjs. Kept apart from policies.json so the research
+ * scripts that rewrite entries never drop it.
+ */
+export type Policy = PolicyData & { layer: PolicyLayer };
 
 /**
  * An entry as a page in one language shows it. On a Spanish page the text
@@ -371,6 +403,7 @@ export type PolicyIndexEntry = Pick<
   | 'summaryShort'
   | 'entryType'
   | 'evidenceQuality'
+  | 'layer'
 > & { studyCount: number | null };
 
 /** Long text the home page search reads, fetched once the first query is typed. */
@@ -384,8 +417,10 @@ export interface FilterState {
   countries: Country[];
   policyTypes: PolicyType[];
   affectedPopulations: AffectedPopulation[];
-  evidenceQuality: EvidenceQuality[];
+  /** Display states (EvidenceDisplay), so "none" and "not-target" filter apart. */
+  evidenceQuality: EvidenceDisplay[];
   instrumentTypes: InstrumentType[];
+  layers: PolicyLayer[];
   activeOnly: boolean;
   /** Start years, both ends included (src/lib/filterPolicies.ts). */
   yearRange: [number, number];

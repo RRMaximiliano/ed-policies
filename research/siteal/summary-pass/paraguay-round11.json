@@ -1,0 +1,24 @@
+{
+  "commit": "30c8bd55",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03T22:10:00-05:00",
+  "results": [
+    {
+      "id": "paraguay-innovaciones-educacionales-1973",
+      "verdict": "OK",
+      "current": "Reorganized teacher preparation by replacing normal schools with a national training system, and introduced changes to school curricula.",
+      "evidenceUrl": "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf",
+      "evidenceQuote": "En el año 1973 se aplica una nueva Reforma Educacional ... denominada Innovaciones Educacionales que suspende las escuelas normales y crea por Decreto del Poder Ejecutivo el Sistema de Formación Docente",
+      "recordProblems": [
+        {
+          "field": "instrument.reference",
+          "current": "Ministerio de Educación y Culto",
+          "correct": "Decreto del Poder Ejecutivo de 1973 que crea el Sistema de Formación Docente (número no identificado)",
+          "evidenceUrl": "https://aulapyahu.una.py/wp-content/uploads/2022/04/DiagnosticoAulaPyahu.pdf",
+          "note": "The creating decree is named by the source but its number is not."
+        }
+      ],
+      "note": "Round 11 fix of the record audit (MINOR). instrument.reference named a ministry, not an instrument. The UNA diagnostic says the 1973 reform 'crea por Decreto del Poder Ejecutivo el Sistema de Formación Docente'; a search found no number for that decree. The reference now names the executive decree and says its number was not identified. Year, end and summary unchanged."
+    }
+  ]
+}
