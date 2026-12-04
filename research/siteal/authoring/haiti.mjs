@@ -71,21 +71,6 @@ export const documentedDuplicate = {
 export const G = [
   // Round 13 period audit.
   {
-    name: "Public schools in the Constitution of 1805",
-    nameLocal: "Constitution de 1805, dispositions générales, article 19",
-    instrument: {"type":"law","reference":"Constitution impériale du 20 mai 1805, dispositions générales, art. 19"},
-    yearStart: 1805,
-    active: false,
-    types: ["access","governance"],
-    pops: ["primary"],
-    summary: "Provided for a public school for children in each military division of independent Haiti.",
-    yearUrl: "https://mjp.univ-perp.fr/constit/ht1805.htm",
-    yearExpect: ["Constitution du 20 mai 1805","Dans chaque division militaire, une école publique sera établie"],
-    statusUrl: "https://mjp.univ-perp.fr/constit/ht1806.htm",
-    statusExpect: ["L’Empire ne lui survit pas","le 27 décembre","le 17 février 1807"],
-    note: "Article 19 appears in the separately numbered general provisions. The imperial constitution ended with the first empire. The successor republic and northern state adopted separate constitutions in 1806 and 1807, so no single national successor year is assigned.",
-  },
-  {
     name: "Free public instruction in the Constitution of 1816",
     nameLocal: "Constitution de 1816, article 36",
     instrument: {"type":"law","reference":"Constitution du 2 juin 1816, art. 36"},
@@ -190,7 +175,7 @@ export const G = [
     active: false,
     types: ["governance"],
     pops: ["primary","secondary"],
-    summary: "Abolished the Higher Council of Public Instruction and placed school supervision with inspectors and local commissions.",
+    summary: "Entrusted the supervision of all public and private schools to a corps of inspectors under the secretary of state and to local commissions in every commune, repealing the 1878 law.",
     yearUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/40/18/00001/UF00074018_00001.pdf",
     yearExpect: ["le 2 octobre 1884","Loi du 24 septembre 1884","le Conseil supérieur de l’Instruction publique"],
     statusUrl: "https://ufdcimages.uflib.ufl.edu/UF/00/07/68/54/05764/10-21-1946.pdf",
