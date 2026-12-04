@@ -296,6 +296,16 @@
       "Colombia por la primera infancia": true
     }
   },
+  "https://colombiaaprende.edu.co/sites/default/files/files_public/archivos_contenidos/Orientacion%20Recursos%20Colecci%C3%B3n%20Educacion%20formal%20adultos.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Camina Aprendamos 1982-1986": true,
+      "Acción Educativo Cultural, 1986-1990": true,
+      "subsistema de educación popular": true
+    }
+  },
   "https://contenidos.mineducacion.gov.co/ntg/men/pdf/Libro.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -366,6 +376,18 @@
       "cambiado por el de bachiller pedagógico": false
     },
     "error": "curl: (35) Recv failure: Connection reset by peer"
+  },
+  "https://digitallibrary.un.org/record/117140/files/E_1982_3_Add.36-EN.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "until 31 December 1982 by Decree No. 3161 of 1982": true,
+      "181 and 1234 of 1982": true,
+      "educational nuclei": true,
+      "Plan for the Development of the Educational Sector 1982-1986": true,
+      "to bring basic education to the most disadvantaged groups": true
+    }
   },
   "https://documents1.worldbank.org/curated/en/113771468914954363/pdf/multi0page.pdf": {
     "status": 200,
@@ -481,6 +503,56 @@
       "colegios completos": true
     }
   },
+  "https://jesuspinzonortiz.com/camara/basedoc/decreto/1977/decreto_0128_1977.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "DECRETO 128 DE 1977": true,
+      "estatuto del personal docente": true,
+      "Decreto 2277 de 1979": true,
+      "derogado por el articulo 82 del Decreto 2277 de 1979": true
+    }
+  },
+  "https://jesuspinzonortiz.com/camara/basedoc/ley/1976/ley_0034_1976.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 34 DE 1976": true,
+      "Créase la Universidad Popular del Cesar": true
+    }
+  },
+  "https://jurinfo.jep.gov.co/Normograma/compilacion/docs/ley_0024_1988.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 24 DE 1988": true,
+      "se reestructura el Ministerio de Educación Nacional": true,
+      "Artículo derogado por el Artículo 58 del Decreto 2127 de 1992": true
+    }
+  },
+  "https://leyes.senado.gov.co/proyectos/images/documentos/textos%20radicados/ponencias/2001/gaceta_55.pdf": {
+    "status": 404,
+    "contentType": "text/html; charset=iso-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto 2412 de agosto 19 de 1982": false,
+      "La expedición de la Ley 30 de 1992, deja sin vigencia los anteriores decretos": false,
+      "Decreto 1820 de junio de 1983": false
+    }
+  },
+  "https://leyes.senado.gov.co/proyectos/images/documentos/textos%20radicados/ponencias/2001/gaceta_55.pdf#page=8": {
+    "status": 404,
+    "contentType": "text/html; charset=iso-8859-1",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto 2412 de agosto 19 de 1982": false,
+      "La expedición de la Ley 30 de 1992, deja sin vigencia los anteriores decretos": false,
+      "Decreto 1820 de junio de 1983": false
+    }
+  },
   "https://leyes.senado.gov.co/proyectos/images/documentos/textos%20radicados/ponencias/2006/gaceta_326%20%20.pdf": {
     "status": 404,
     "contentType": "text/html; charset=iso-8859-1",
@@ -488,6 +560,32 @@
     "checks": {
       "1.2.2 Derogado": false,
       "Ley No. 111 del 30 de Diciembre de 1960": false
+    }
+  },
+  "https://libros.udistrital.edu.co/index.php/invest/catalog/download/152/181/465?inline=1": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto 088 de 1976": true,
+      "Ley General de Educación": true
+    }
+  },
+  "https://media.unesco.org/sites/default/files/webform/mtd001/88_2013_formulario-esp.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "programa Camina y creación de la Universidad a Distancia, 1982-1986": false
+    },
+    "error": "curl: (56) Recv failure: Connection reset by peer"
+  },
+  "https://media.unesco.org/sites/default/files/webform/mtd001/88_2013_formulario-esp.pdf#page=7": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "programa Camina y creación de la Universidad a Distancia, 1982-1986": false
     }
   },
   "https://mineducacion.gov.co/1759/w3-printer-398340.html": {
@@ -508,6 +606,19 @@
     "checks": {
       "1969": false,
       "enseñanza media diversificada": false
+    },
+    "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
+  },
+  "https://mineducacion.gov.co/normatividad/1753/w3-article-104535.html": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 0029 de Febrero 15 de 1989": false,
+      "alcalde nombra y traslada docentes": false,
+      "se encuentra derogada": false,
+      "Ley 715 de 2001": false,
+      "Ley 60 de 1993": false
     },
     "error": "curl: (60) SSL: no alternative certificate subject name matches target host name 'mineducacion.gov.co'"
   },
@@ -673,6 +784,15 @@
       "Por el cual se reglamenta la prestación del servicio educativo en el marco del Sistema de Responsabilidad Penal para Adolescentes": true
     }
   },
+  "https://normograma.icfes.gov.co/compilacion/docs/resolucion_icfes_0187_2013.htm": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decretos 2343 de 1980 y 2232 de 2003": true,
+      "fueron subrogadas con la Ley 1324 de 2009": true
+    }
+  },
   "https://normograma.icfes.gov.co/compilacion/docs/resolucion_mineducacion_15224_2020.htm": {
     "status": 200,
     "contentType": "text/html",
@@ -772,6 +892,15 @@
       "las Escuelas Radiofónicas": true
     }
   },
+  "https://repositorio.sena.edu.co/handle/11404/1612": {
+    "status": 200,
+    "contentType": "text/html;charset=utf-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "17 de septiembre de 1982": true,
+      "campaña de instrucción Nacional Camina": true
+    }
+  },
   "https://repositorio.unal.edu.co/bitstreams/01d2446e-69e5-492d-9404-3c597034403e/download": {
     "status": 200,
     "contentType": "application/pdf;charset=UTF-8",
@@ -861,6 +990,15 @@
       "cambiado por el de bachiller pedagógico": true
     }
   },
+  "https://rieda.crefal.edu.mx/index.php/rieda/article/view/641": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "entre 1985 y 1986 bajo el lema CAMINA": false
+    },
+    "error": "curl: (7) Failed to connect to rieda.crefal.edu.mx port 443 after 88 ms: Couldn't connect to server"
+  },
   "https://rieoei.org/historico/documentos/rie45a08.htm": {
     "status": 200,
     "contentType": "text/html",
@@ -940,6 +1078,16 @@
       "Plan Institucional de Orientación Escolar 2026": true
     }
   },
+  "https://sgeneral.unad.edu.co/images/documentos/externos/decretos/1997/SGRAL_LEY396_05081997.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 396 DE 1997": true,
+      "creada mediante Ley 52 de 1981": true,
+      "A partir de la vigencia de la presente Ley": true
+    }
+  },
   "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201876/Ley%20033%20de%201876.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -977,6 +1125,24 @@
     "checks": {
       "LEY 111 DE 1960": false,
       "magisterio de Enseñanza Primaria": true
+    }
+  },
+  "https://sidn.ramajudicial.gov.co/SIDN/NORMATIVA/TEXTOS_COMPLETOS/7_LEYES/LEYES%201976/Ley%2034%20de%201976.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 34 DE 1976": false,
+      "Universidad Popular del Cesar": true
+    }
+  },
+  "https://sisjur.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=193471": {
+    "status": 200,
+    "contentType": "text/html;charset=Windows-1252",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "RESOLUCIÓN 3088 DE 2026": true,
+      "servicios de Hogares Comunitarios de Bienestar": true
     }
   },
   "https://sisjur.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?i=15864": {
@@ -1023,6 +1189,15 @@
       "DECRETO 481 DE 2025": true,
       "(Abril 30)": true,
       "Sistema Educativo Ind": true
+    }
+  },
+  "https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=26652": {
+    "status": 200,
+    "contentType": "text/html;charset=Windows-1252",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "la Ley 60 de 1993 en desarrollo del claro mandato": true,
+      "se produjo la derogatoria de la Ley 43 de 1975": true
     }
   },
   "https://www.alimentosparaaprender.gov.co/11-mision-vision-funciones-y-deberes/funciones-y-deberes": {
@@ -1091,6 +1266,15 @@
       "PLANEDH 2021-2034": true,
       "fue adoptado en 2009 y actualizado en 2021": false,
       "articulan y desarrollan en la Estrategia": true
+    }
+  },
+  "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php/norma.php?i=1483": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Decreto 1246 de 1990": true,
+      "deroga el Decreto 181 de 1982": true
     }
   },
   "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=106634": {
@@ -1285,6 +1469,29 @@
       "Derogado por el Artículo 37 del Decreto 1210 de 1993": true
     }
   },
+  "https://www.icbf.gov.co/hogares-comunitarios-de-bienestar-multiples": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Hogares Comunitarios de Bienestar": false,
+      "19/05/2025": false,
+      "salud, educación, cultura, recreación": false
+    },
+    "error": "curl: (28) SSL connection timeout"
+  },
+  "https://www.icbf.gov.co/sites/default/files/ley_27_de_1974.pdf": {
+    "status": 0,
+    "contentType": null,
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 27 DE 1974": false,
+      "Créanse los centros de atención integral al preescolar": false,
+      "Los Centros de Atención Integral al Preescolar hacen parte del Sistema Nacional de Bienestar Familiar": false,
+      "Parágrafo modificado por el artículo 1 de la Ley 28 de 1981": false
+    },
+    "error": "curl: (28) SSL connection timeout"
+  },
   "https://www.icfes.gov.co/wp-content/uploads/2024/11/Descargue-AQUI-el-marco-de-referencia-Intervencion-en-procesos-sociales-saber-pro.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1314,6 +1521,15 @@
       "a 22 de enero de 1976": true,
       "Decreto derogado por el articulo 22 del Decreto 81 de 1980": true,
       "deroga el Decreto 3156 de 1968": true
+    }
+  },
+  "https://www.jesuspinzonortiz.com/camara/basedoc/ley/1981/ley_0052_1981.html": {
+    "status": 200,
+    "contentType": "text/html",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 52 DE 1981": true,
+      "Créase la Unidad Universitaria del Sur de Bogotá": true
     }
   },
   "https://www.jesuspinzonortiz.com/camara/basedoc/ley/1988/ley_0035_1988.html": {
@@ -1368,7 +1584,7 @@
   "https://www.mineducacion.gov.co/1621/articles-102584_archivo_pdf.pdf": {
     "status": 200,
     "contentType": "application/pdf",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "DECRETO NUMERO 088 DE 1976": true,
       "se reestructura el sistema educativo": true
@@ -1391,6 +1607,33 @@
       "1487 DE 1932": true,
       "comprenderá seis años": true,
       "Quedan derogadas las disposiciones ejecutivas contrarias": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1621/articles-103244_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2343 DE 1980": true,
+      "exámenes de estado para el ingreso a la educación superior": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1621/articles-103523_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "2412 DE 1982": true,
+      "Educación Abierta y a Distancia": true
+    }
+  },
+  "https://www.mineducacion.gov.co/1621/articles-103622_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1820 DE 1983": true,
+      "Educación Superior Abierta y a Distancia": true
     }
   },
   "https://www.mineducacion.gov.co/1621/articles-103663_archivo_pdf.pdf": {
@@ -1567,6 +1810,15 @@
       "Visto el artículo 40 de la Ley 39 de 1903": true
     }
   },
+  "https://www.mineducacion.gov.co/1780/articles-103247_archivo_pdf.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "DECRETO NUMERO 2346 DE 1980": true,
+      "Campaña de Alfabetización de Adultos Simón Bolívar": true
+    }
+  },
   "https://www.mineducacion.gov.co/1780/articles-104221_archivo_pdf.pdf": {
     "status": 200,
     "contentType": "application/pdf",
@@ -1718,6 +1970,18 @@
       "Ley 89 de 1892": true
     }
   },
+  "https://www.mineducacion.gov.co/normatividad/1753/w3-article-104535.html": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Ley 0029 de Febrero 15 de 1989": true,
+      "alcalde nombra y traslada docentes": true,
+      "se encuentra derogada": true,
+      "Ley 715 de 2001": true,
+      "Ley 60 de 1993": true
+    }
+  },
   "https://www.mineducacion.gov.co/portal/Ministerio/Informacion-Institucional/85252:Funciones-y-deberes": {
     "status": 200,
     "contentType": "text/html;charset=UTF-8",
@@ -1782,6 +2046,15 @@
       "El programa “Colombia Bilingüe 2014-2018” se ha estructurado con el propósito de fortalecer el aprendizaje del inglés": true
     }
   },
+  "https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/VS/PP/SA/lineamientos-entornos-nacionales-2016.pdf": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "Documento CONPES 2278 de 1986": true,
+      "Proyecto Hogares Comunitarios de Bienestar": true
+    }
+  },
   "https://www.povertyactionlab.org/evaluation/vouchers-private-schooling-colombia?lang=en": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
@@ -1825,12 +2098,33 @@
       "Esta prerrogativa fue suprimida del ordenamiento jurídico a través de la Ley 91 de 1989": false
     }
   },
+  "https://www.unicesar.edu.co/facultades_pregrado/pregradoface/contaduria-publica/": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "1976": true,
+      "Ley 34": true,
+      "Universidad Popular del Cesar": true
+    }
+  },
   "https://www.worldbank.org/en/news/feature/2024/03/01/investing-in-colombia-s-future-how-innovative-financing-unlocked-higher-education": {
     "status": 200,
     "contentType": "text/html; charset=utf-8",
     "fetchedAt": "2026-12-01",
     "checks": {
       "reached out to the World Bank in 2002, securing a $200 million loan": true
+    }
+  },
+  "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=10580": {
+    "status": 200,
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-12-04",
+    "checks": {
+      "LEY 27 DE 1974": true,
+      "Ley 28 de 1981": true,
+      "centros de atención integral al pre-escolar": true,
+      "Sistema Nacional de Bienestar Familiar": true
     }
   },
   "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=1216": {
@@ -1847,7 +2141,7 @@
   "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=288": {
     "status": 200,
     "contentType": "text/html; charset=UTF-8",
-    "fetchedAt": "2026-12-03",
+    "fetchedAt": "2026-12-04",
     "checks": {
       "Ley 43 de 1975": true,
       "se nacionaliza la educacion primaria y secundaria": true
