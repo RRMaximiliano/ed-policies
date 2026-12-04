@@ -59,6 +59,7 @@ export const es: Dictionary = {
   nav: {
     label: 'Principal',
     browse: 'Explorar',
+    colonial: 'Época colonial',
     about: 'Acerca de',
     contribute: 'Contribuir',
     github: 'GitHub',
