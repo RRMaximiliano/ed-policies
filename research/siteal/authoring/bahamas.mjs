@@ -779,7 +779,7 @@ const G = [
     note: "The revised Act attributes provisions on notices and revocation of consent at further-education institutions to Act 15 of 1970. The 2026 Education Act repeals the amended law.",
   },
   {
-    name: "Education for National Progress, 1976–1981",
+    name: "Education for National Progress, 1976-1981",
     nameLocal: "Education for National Progress",
     instrument: {"type": "plan", "reference": "Ministry of Education and Culture, Education for National Progress, June 1976"},
     yearStart: 1976,
@@ -805,12 +805,10 @@ const G = [
     types: ["assessment"],
     pops: ["primary"],
     summary: "Measures achievement against national standards through assessments in grades three and six.",
-    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/313eebaa-2a61-44ef-8b4e-6bcb2e3781b9/content",
-    yearExpect: ["National Assessment was introduced", "6 (1986)"],
     statusUrl: "https://76e8ca5c-b0d6-41c1-a80e-fa1785909945.filesusr.com/ugd/e822df_f464053edf804d579355c94c95eda12b.pdf",
     statusExpect: ["GRADE LEVEL ASSESSMENT TEST", "THIRD GRADE EXAMINATION TESTING PERIOD ENDS ON THURSDAY MAY 14TH, 2026"],
     urls: ["https://www.bahamasb2b.com/download/educational-reform-bahamas-keva-bethel.pdf"],
-    note: "The national conference report dates the grade 3 and 6 assessment to 1986. Bethel dates a broader standardized assessment initiative to 1985 and documents results for the named primary-level GLAT from 1986.",
+    note: "The national conference report dates the grade 3 and 6 assessment to 1986. Bethel dates a broader standardized assessment initiative to 1985 and documents results for the named primary-level GLAT from 1986. Round 14 second read: held. The sources disagree on the first year and the grades (Bethel: introduced in 1985 at grades 3, 6 and 8; the 2001 national conference report, yearUrl was https://uwispace.sta.uwi.edu/server/api/core/bitstreams/313eebaa-2a61-44ef-8b4e-6bcb2e3781b9/content: grade 6 in 1986), and no creating instrument names the test. Publish when a source settles the first year.",
   },
 ];
 
