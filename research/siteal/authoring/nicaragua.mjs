@@ -50,6 +50,7 @@ if (h === 'files.eric.ed.gov') return 'U.S. Office of Education (ERIC copy)';
   if (h === 'siteal.iiep.unesco.org') return 'SITEAL (IIEP-UNESCO)';
   if (h === 'uil.unesco.org') return 'MINED (report hosted by UNESCO)';
   if (h === 'www.leybook.com') return 'La Gaceta (Leybook transcription)';
+  if (h === 'faolex.fao.org') return 'La Gaceta (FAOLEX copy)';
   if (h === 'sajurin.enriquebolanos.org') return 'Biblioteca Enrique Bolaños, legal archive';
   if (h === 'nicaragua.justia.com') return 'La Gaceta (Justia transcription)';
   if (h === 'www.una.edu.ni') return 'Universidad Nacional Agraria';
@@ -1321,6 +1322,37 @@ const G = [
     statusUrl: "https://sajurin.enriquebolanos.org/docs/2984.pdf",
     statusExpect: ["la Central de Managua, fundada en 1941", "1946, respectivamente", "fueron clausuradas"],
     note: "Round 9: The Gazette transcription gives the founding decree. Tünnermann Bernheim dates the government closure of this institution to 1946.",
+  },
+  {
+    name: "National School of Agriculture at El Picacho creation law",
+    nameLocal: "Ley de 29 de abril de 1913",
+    instrument: {"type":"law","reference":"Ley de 29 de abril de 1913, La Gaceta 136 de 17/06/1913"},
+    yearStart: 1913,
+    active: false,
+    types: ["tvet","governance"],
+    pops: ["secondary"],
+    summary: "Directed the executive to create a national agriculture school at El Picacho in Chinandega to train students in farming.",
+    yearUrl: "https://www.leybook.com/doc/15104",
+    yearExpect: ["Managua, 29 de abril de 1913","El Poder Ejecutivo procederá á la mayor brevedad posible á crear una Escuela Nacional de Agricultura"],
+    statusUrl: "https://faolex.fao.org/docs/pdf/nic175756anx.pdf",
+    statusExpect: ["Registro de Normas Sin Vigencia o Derecho Histórico","El Poder Ejecutivo procederá a crear una Escuela Nacional de","17/06/1913"],
+    note: "Unlike the 1910 authorization, the 1913 law directed immediate creation at a specified national estate and set the mandate. The food security legal digest lists the 1913 law in its historical register. It gives no cessation date. A 1917 appropriation expressly referenced the 1913 school, confirming that it was a distinct measure from the earlier general authorization.",
+    urls: ["https://sajurin.enriquebolanos.org/docs/CLAD%20-%201917-1919%20-%20074.pdf"],
+  },
+  {
+    name: "Experimental learning modules and credit-based final semester decree",
+    nameLocal: "Decreto Ejecutivo 77 de 23 de mayo de 1979",
+    instrument: {"type":"decree","reference":"Decreto Ejecutivo 77 de 23 de mayo de 1979, La Gaceta 114"},
+    yearStart: 1979,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Established experimental learning modules and a credit-based final semester and directed the ministry to select institutions at different education levels.",
+    yearUrl: "https://sajurin.enriquebolanos.org/docs/G-1979-05-24.pdf",
+    yearExpect: ["1979","Mejorar el Rendimiento Escolar","No. 77"],
+    statusUrl: "https://siteal.iiep.unesco.org/sites/default/files/sit_accion_files/ley_1902.pdf",
+    statusExpect: ["Registro de Normas sin Vigencia o Derecho Histórico","mejorar el rendimiento escolar","23/05/1979"],
+    note: "Articles 1 and 2 established an experiment across education levels and delegated site selection. The decree entered into force upon publication. The education legal digest lists it as historical without a cessation date. Actual take-up remains unverified. This May decree is distinct from the September 1979 decree of the same number on school uniforms.",
   },
 ];
 
