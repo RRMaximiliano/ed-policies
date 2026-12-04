@@ -269,7 +269,7 @@ const G = [
     urls: ["https://www.mna.gub.uy/innovaportal/file/11078/1/mec-140-anios-educacion-pueblo.pdf"],
   },
   {
-    name: "Creation of the National Council of Primary and Normal Education",
+    name: "National Council of Primary and Normal Education Law",
     nameLocal: "Ley Nº 6.627",
     instrument: {"type": "law", "reference": "Ley Nº 6.627"},
     yearStart: 1918,
@@ -277,7 +277,7 @@ const G = [
     active: false,
     types: ["governance", "teacher-reform"],
     pops: ["primary", "teachers"],
-    summary: "Created a national council to administer public primary and teacher education and set its membership and responsibilities.",
+    summary: "Renamed the General Directorate of Public Instruction as the National Council of Primary and Normal Education and set the council's seven-member composition and appointment rules.",
     yearUrl: "https://www.impo.com.uy/bases/leyes/6627-1918",
     yearExpect: ["Ley N° 6627", "Promulgación: 26/07/1918"],
     statusUrl: "https://www.impo.com.uy/bases/leyes-originales/14101-1973/70",
@@ -302,7 +302,7 @@ const G = [
     urls: ["https://udelar.edu.uy/historia", "https://www.impo.com.uy/bases/decretos-ley/9309-1934"],
   },
   {
-    name: "General Directorate of Industrial Education",
+    name: "Industrial Education Directorate and Council Law",
     nameLocal: "Ley Nº 9.341",
     instrument: {"type": "law", "reference": "Ley Nº 9.341"},
     yearStart: 1934,
@@ -315,7 +315,7 @@ const G = [
     yearExpect: ["Ley N° 9341", "Promulgación: 05/04/1934", "Director General de Enseñanza"],
     statusUrl: "https://www.oitcinterfor.org/sites/default/files/file_publicacion/barreto.pdf",
     statusExpect: ["9.341 de 5 de abril de 1934", "10.225 de 9 de setiembre de 1942", "Dirección General de la Enseñanza Industrial"],
-    note: "The act also approved a budget, but article 1 reorganized national industrial education. The ILO legal history reproduces the replacement of the directorate’s governance by the 1942 university act.",
+    note: "Article 1 approved the 1934 budget of the existing Dirección General de la Enseñanza Industrial; article 2 enacted the articles of the bill that placed industrial and agricultural-industrial schools under a Director General and an eight-member council. The ILO legal history reproduces the replacement of the directorate’s governance by the 1942 university act.",
   },
   {
     name: "Autonomy of the University of Labour of Uruguay",
