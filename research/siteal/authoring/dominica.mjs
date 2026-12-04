@@ -31,7 +31,7 @@ const gaps = [
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Gives domestic force to provisions of the regional Council of Legal Education agreement, including the recognition of its certificate for admission to practice.",
+    summary: "Gives force of law in Dominica to the regional agreement's rule that admission to practise law requires the Council of Legal Education's Legal Education Certificate, with transitional savings.",
     yearUrl: "https://www.unesco.org/es/right-education/observatory/list",
     yearExpect: ["Council of Legal Education Act - 1975"],
     statusUrl: "https://www.education.gov.dm/services/education-laws.html",
@@ -42,7 +42,7 @@ const gaps = [
   {
     name: "Youth Skills Training Programme",
     nameLocal: "Youth Skills Training Programme",
-    instrument: {"type": "program", "reference": "Government-supported USAID and OAS Youth Skills Training Programme"},
+    instrument: {"type": "program", "reference": "Youth Skills Training Programme, started in 1982 and taken over by the Government of Dominica in 1988"},
     yearStart: 1982,
     acronym: "YSTP",
     active: true,
@@ -53,7 +53,7 @@ const gaps = [
     yearExpect: ["The Youth Skills Training Programme in Dominica started in 1982"],
     statusUrl: "https://pressroomopm.gov.dm/youth-development-division-reaffirms-commitment-to-empowering-dominicas-youth-through-skills-and-leadership-programmes/",
     statusExpect: ["Youth Skills Training Programme (YSTP)", "2025–2026 Training Plan"],
-    note: "The ministry dates the original programme to 1982 and full government takeover to 1988. The Prime Minister’s Office reports current operations.",
+    note: "The ministry dates the original programme to 1982 and full government takeover to 1988. The earlier reference called it government-supported USAID and OAS programme; no source cited shows the 1982 funders or the government role before 1988, so the reference now says only what the minister states (round 14 second read). The Prime Minister’s Office reports current operations.",
   },
   // Round 12 historical instruments.
   {
