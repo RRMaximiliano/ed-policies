@@ -1,0 +1,39 @@
+{
+  "base": "e2dbdd48",
+  "model": "claude-opus-5-5 (group r11-2, Caribbean sweep upgrades)",
+  "checkedAt": "2026-12-03",
+  "note": "Round 11: FOUND results from the Caribbean regional re-search (research/evaluations/r11-carib-1.json, r11-carib-2.json, r11-carib-3.json; 5 entries, all already marked none). 0 upgraded, 5 declined: 4 with no effect estimate, 1 because the only study is a restricted thesis that could not be opened. No loan entry was involved, so no related-documented declines.",
+  "results": [],
+  "declined": [
+    {
+      "id": "belize-rural-education-and-agriculture-programme-1976",
+      "why": "Nicholas (1990) is a restricted Marquette master's essay: the repository page gives only the title, which says REAP pupils outperformed non-REAP pupils on the National Selection Examination, and an abstract with no data, and the full text returns 403; Edmond's earlier comparison was not located either; could not open the study.",
+      "category": "could-not-open",
+      "evaluations": "research/evaluations/r11-carib-1.json"
+    },
+    {
+      "id": "jamaica-human-employment-and-resource-training-national-1982",
+      "why": "Knight (1992, Tables 15 and 16) sets a cumulative count of post-training placements for 1982 to 1988 (partly imputed from a 1986 tracer study, with every Solidarity trainee assumed employed, and with the graduates' employment in 1988 unknown) against 1987 national employment rates for ages 14 to 34, and says the data are too sketchy for meaningful analysis of employment impact; a placement count against a population benchmark of other ages and dates, not an effect estimate; no effect estimate.",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r11-carib-1.json"
+    },
+    {
+      "id": "guyana-secondary-school-reform-project-1996",
+      "why": "The 2005 completion report (Figures 4 and 5) charts CXC pass rates of two General Secondary pilot schools that already outperformed the national average against a national average that includes them and that took the project's curriculum and exams nationwide, says Grades I to IV pass rates rose at roughly the same rate in both, and notes no cohort had the full new curriculum before 2006; no effect estimate, as round 7 also found (research/documented/upgrades-r7-2.json).",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r11-carib-2.json"
+    },
+    {
+      "id": "trinidad-and-tobago-second-education-project-1972",
+      "why": "The 1983 audit (para. 4.19) compares 1980 failure rates of full-time students at the project-relocated San Fernando Technical Institute and at John Donaldson in one exam year (technician courses 22.2 against 20.9 percent; craft courses 32.6 against 24.0 percent), different institutes with different students and no baseline from the old San Fernando institute; a level comparison of two institutions, not an effect of the project; no effect estimate.",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r11-carib-2.json"
+    },
+    {
+      "id": "saint-lucia-universal-secondary-education-2006",
+      "why": "Leonce and Preville (2019) code USE as having reached primary completion age in 2006 or later, which in the single 2016 Labour Force Survey is an age cutoff (about 22 or younger) in a logit that also controls for age, its square and cube and for educational attainment, the policy's main channel; the odds ratio of 1.70 (p = 0.13, 3,615 observations, Tables 7 and 8) is not significant, and the text reads it in the opposite direction to the table; eligibility by age does not separate the policy from being young in the labour market; no effect estimate.",
+      "category": "no-effect-estimate",
+      "evaluations": "research/evaluations/r11-carib-3.json"
+    }
+  ]
+}
