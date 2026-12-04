@@ -76,6 +76,9 @@ const L = {
 
 function label(url) {
   const h = new URL(url).hostname;
+  if (url === "https://sertv.gob.pa/organizacion/") return "Sistema Estatal de Radio y Televisión";
+  if (h === "pax.unesco.org") return "UNESCO, depositary records";
+  if (h === "cancilleria.gov.co") return "Ministerio de Relaciones Exteriores de Colombia, tratado depositario";
   if (h === "www.educapanama.edu.pa") return "Educa Panamá (Ministerio de Educación)";
   if (h === "bdigital.binal.ac.pa") return "Biblioteca Nacional de Panamá";
   if (h === "observatorioagn.archivogeneral.gov.co") return "Archivo General de la Nación de Colombia";
@@ -221,6 +224,86 @@ const K = [
 
 // ---------- gaps (national policies SITEAL lacks) ----------
 const G = [
+
+  // Round 14: national education instruments, 1970-1989.
+  {
+    name: "Ratification of the Regional Convention on Recognition of Higher Education Qualifications",
+    nameLocal: "Ley 1 de 1975",
+    instrument: {"type": "law", "reference": "Ley 1 de 23/10/1975, G.O. 18079"},
+    yearStart: 1975,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Approves the regional agreement on recognition of higher education studies, diplomas and degrees.",
+    yearUrl: "https://docs.panama.justia.com/federales/leyes/1-de-1975-may-4-1976.pdf",
+    yearExpect: ["23-10-1975", "CONVENIO REGIONAL DE CONVALIDACION DE", "18079"],
+    statusUrl: "https://pax.unesco.org/la/country-pa-es.html",
+    statusExpect: ["1975-03-10", "Convenio Regional de Convalidación de Estudios, Títulos y Diplomas de Educación Superior"],
+    note: "The foreign ministry identifies Law 1, signed in October 1975 and published in May 1976. UNESCO lists Panama’s March 1975 deposit and shows no denunciation for Panama.",
+  },
+  {
+    name: "Experimental Educational Television Channel 11",
+    nameLocal: "Canal Once Telexperimental",
+    instrument: {"type": "program", "reference": "Canal Once Telexperimental"},
+    yearStart: 1977,
+    yearEnd: 2005,
+    active: false,
+    types: ["digital-inclusion"],
+    pops: ["all"],
+    summary: "Established an educational television channel that broadcast cultural and instructional programming under the Ministry of Education.",
+    yearUrl: "https://sertv.gob.pa/organizacion/",
+    yearExpect: ["En 1977 se crea el Canal Once Telexperimental"],
+    statusUrl: "https://panama.justia.com/federales/leyes/58-de-2005-dec-29-2005/gdoc/",
+    statusExpect: ["realizadas por la Radio y Televisión Educativa", "Esta Ley comenzará a regir desde su promulgación"],
+    note: "The state broadcaster dates this channel’s creation to 1977 and public transmissions to 1978. Its institutional history and 2010 report identify Channel 11 as part of the state system created by Law 58 of 2005. The 1971 Education Insurance law funded an earlier broadcasting service.",
+  },
+  {
+    name: "Panama’s Accession to the Andrés Bello Agreement",
+    nameLocal: "Ley 3 de 1980",
+    instrument: {"type": "law", "reference": "Ley 3 de 30/10/1980, G.O. 19306"},
+    yearStart: 1980,
+    yearEnd: 1996,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Approved Panama’s accession to the Andrés Bello Agreement on educational, scientific and cultural integration.",
+    yearUrl: "https://docs.panama.justia.com/federales/leyes/3-de-1980-apr-28-1981.pdf",
+    yearExpect: ["30-10-1980", "ANDRES BELLO"],
+    statusUrl: "https://cancilleria.gov.co/node/2456",
+    statusExpect: ["February 22, 1996", "Andrés Bello Agreement"],
+    note: "The law is dated October 1980 and was published in April 1981. Panama ratified the successor founding agreement in February 1996, when the Colombian depositary records its entry into force for Panama.",
+  },
+  {
+    name: "Organic Law of the Technological University of Panama",
+    nameLocal: "Ley 17 de 1984",
+    instrument: {"type": "law", "reference": "Ley 17 de 9/10/1984, G.O. 20166"},
+    yearStart: 1984,
+    active: true,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Defines the Technological University of Panama as a state university and sets its teaching, scientific research and governance responsibilities.",
+    yearUrl: "https://panama.justia.com/federales/leyes/17-de-1984-oct-19-1984/gdoc/",
+    yearExpect: ["9 de Octubre de 1984", "Por la cual se organiza la Universidad Tecnológica de Panamá"],
+    statusUrl: "https://utp.ac.pa/sites/default/files/documentos/2026/pdf/compendio_de_la_ley_organica.pdf#page=3",
+    statusExpect: ["9 de octubre de 1984", "La Universidad Tecnológica de Panamá impartirá la educación superior"],
+    note: "Law 18 of 1981 created the university under a provisional arrangement. Law 17 established its permanent organization. The university’s current compendium includes the amendments made by Law 57 of 1996.",
+  },
+  {
+    name: "Abolition of Enrollment Fees in Public Schools",
+    nameLocal: "Ley 13 de 1987",
+    instrument: {"type": "law", "reference": "Ley 13 de 28/07/1987, G.O. 20858"},
+    yearStart: 1987,
+    active: true,
+    types: ["financing", "governance"],
+    pops: ["all"],
+    summary: "Eliminates enrollment fees in public schools and uses Education Insurance revenue to cover expenses previously financed by those fees.",
+    yearUrl: "https://panama.justia.com/federales/leyes/13-de-1987-aug-5-1987/gdoc/",
+    yearExpect: ["De 28 de julio de 1987", "SE ELIMINA EL COBRO DE MATRICULA EN LAS ESCUELAS OFICIALES"],
+    statusUrl: "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad/article/download/6966/5345",
+    statusExpect: ["Ley 13 de 1987", "Fondo de Seguro Educativo"],
+    note: "Law 16 of 1987 revised specified Education Insurance allocations. A 2025 University of Panama study identifies the Education Insurance contribution collected under Law 13. The January 2026 Gazette cites Law 13 in an appointment decree for the commission that manages the worker education share of the fund. The catalog’s 1971 entry covers creation of the insurance fund.",
+  },
+
   // Round 13 landmark audit, 1800 to 1899.
   {
     name: "University of the Isthmus founding decree",
