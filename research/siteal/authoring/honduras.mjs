@@ -790,14 +790,14 @@ const G = [
     yearEnd: 1885,
     active: false,
     types: ["governance","higher-ed-access"],
-    pops: ["tertiary","secondary"],
-    summary: "Established the National University of the West in Santa Rosa de Copán to provide secondary and professional education.",
+    pops: ["tertiary"],
+    summary: "Founded the National University of the West in Santa Rosa de Copán, with faculties of sciences and letters and of law, which Congress closed in 1885.",
     yearUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2195%3Alos-estudiantes-de-la-universidad-de-occidente-repudian-al-br-adan-cuevas-1879&option=com_content&view=article",
     yearExpect: ["fundación de la Universidad Nacional de Occidente mediante decreto 47 del 3 de abril de 1879"],
     statusUrl: "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2130%3Ala-universidad-nacional-de-occidente&option=com_content&view=article",
     statusExpect: ["El 3 de marzo de 1885 el Congreso Nacional de la República emitió un decreto clausurando la Universidad Nacional de Occidente"],
     urls: [],
-    note: "The founding date and number come from an account of the university’s first year. The Santa Rosa institutional history names the congressional decree of 3 March 1885 closing the university.",
+    note: "The founding date and number come from an account of the university’s first year. The Santa Rosa institutional history names the congressional decree of 3 March 1885 closing the university. Round 16 second read: the sources name faculties of sciences and letters and of law, not secondary education (secondary schooling was the 1874 Instituto Científico de San Carlos), so the secondary population was dropped.",
   },
 ];
 

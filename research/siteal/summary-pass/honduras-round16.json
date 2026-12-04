@@ -1,0 +1,33 @@
+{
+  "commit": "aee47e5f",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T20:00:00Z",
+  "results": [
+    {
+      "id": "honduras-decreto-legislativo-de-10-de-marzo-de-1846-1846",
+      "verdict": "OK",
+      "current": "Granted public protection to the Literary Academy of Tegucigalpa and gave its academic degrees recognition throughout Honduras.",
+      "evidenceUrl": "https://cultura.unah.edu.hn/assets/Cultura/Revista-de-la-Universidad-2025.pdf",
+      "evidenceQuote": "La Cámara Legislativa, a petición de la Municipalidad de esta ciudad, por su decreto de 10 de marzo de 1846, acordó su protección al nuevo establecimiento y lo elevó a ser Universidad del Estado, con la denominación de Academia Literaria de Tegucigalpa ... el 11 de agosto aprobó los Estatutos de la Academia para que esta ya no dependiera de la ley de 10 de marzo",
+      "note": "Checked against the round 8 founding-instrument rule. The catalog already has honduras-decreto-de-13-de-septiembre-de-1847-1847 (conversion into the University of the State). The 1846 legislative decree is a distinct earlier instrument: it gave public protection and nationally valid degrees to what had been a private society (founded 14 December 1845), so it is the public founding of the Academy, and the 1847 decrees refounded it as a university with a cloister and statutes. Kept, with yearEnd 1847: the UNAH journal says the 11 August 1847 statutes freed the Academy from the 1846 law. Note for the lead: the 2025 UNAH article reports a dispute (Albany Flores) that dates the university itself to the 1846 decree; the catalog keeps the traditional 1847 founding."
+    },
+    {
+      "id": "honduras-decreto-n-47-de-3-de-abril-de-1879-1879",
+      "verdict": "OVERSTATES",
+      "current": "Established the National University of the West in Santa Rosa de Copán to provide secondary and professional education.",
+      "proposedSummary": "Founded the National University of the West in Santa Rosa de Copán, with faculties of sciences and letters and of law, which Congress closed in 1885.",
+      "evidenceUrl": "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2130%3Ala-universidad-nacional-de-occidente&option=com_content&view=article",
+      "evidenceQuote": "En 1883 se reportan dos facultades: la facultad de Ciencias y Letras ... y la Facultad de Jurisprudencia y Ciencias Sociales y Políticas ... El 3 de marzo de 1885 el Congreso Nacional de la República emitió un decreto clausurando la Universidad Nacional de Occidente",
+      "recordProblems": [
+        {
+          "field": "affectedPopulations",
+          "current": "tertiary, secondary",
+          "correct": "tertiary",
+          "evidenceUrl": "https://leahonduras.com/index.php?Itemid=1438&catid=89%3Aanales-de-la-historia&id=2195%3Alos-estudiantes-de-la-universidad-de-occidente-repudian-al-br-adan-cuevas-1879&option=com_content&view=article",
+          "note": "Secondary schooling in Santa Rosa was the 1874 Instituto Científico de San Carlos; the university was created for the higher cycle."
+        }
+      ],
+      "note": "Held reason (no copy of the 1885 closure decree) answered only through a secondary source: the LEA Honduras history, drawn from Bueso Yescas, Santa Rosa de los Llanos (tomo II), names the congressional decree of 3 March 1885 and its reason. Accepted as a named, dated closure. The summary claimed secondary education, which no source supports."
+    }
+  ]
+}
