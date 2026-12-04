@@ -1,0 +1,984 @@
+{
+  "base": "0a073367",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-04T12:00:00Z",
+  "scope": "The 199 entries round 13 added (1800 to 1899) and the 5 existing entries whose Spanish was refreshed between 99da0b84 and 0a073367: name (Spanish-speaking countries) and summaryShort, read against the English and nameLocal.",
+  "results": [
+    {
+      "id": "antigua-and-barbuda-leeward-islands-education-act-1890",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Hizo obligatoria la escolarización de los niños de 5 a 12 años en las Islas de Sotavento, restringió el trabajo de esos menores, ordenó proveer suficientes edificios escolares y estableció inspectores de distrito y juntas locales de educación.",
+          "after": "Hizo obligatoria la escolarización de los niños de 5 a 12 años en las islas de Sotavento británicas (Leeward Islands), limitó su trabajo, ordenó proveer suficientes edificios escolares y estableció inspectores de distrito y juntas locales de educación.",
+          "why": "In Spanish geography \"islas de Sotavento\" usually means the islands off the Venezuelan coast; the English names the British Leeward Islands colony (same fix as round 6). \"restringió el trabajo de esos menores\" became \"limitó su trabajo\" to keep the sentence within 260 characters."
+        }
+      ]
+    },
+    {
+      "id": "argentina-decreto-de-7-de-febrero-de-1881-1881",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-escuela-normal-del-parana-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-2737-1890",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-3727-1898",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-463-1871",
+      "verdict": "OK"
+    },
+    {
+      "id": "argentina-ley-80-1856",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-of-1816-1816",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-of-1821-1821",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Puso las escuelas subvencionadas por el gobierno bajo la dirección de comisionados de educación y reunió tres escuelas de Nassau en una sola Escuela Central.",
+          "after": "Puso las escuelas subvencionadas por el gobierno bajo la dirección de comisionados de educación y reunió tres escuelas de Nassau en una sola Central School.",
+          "why": "English proper name of the Nassau school kept as written."
+        }
+      ]
+    },
+    {
+      "id": "bahamas-education-act-of-1822-1822",
+      "verdict": "OK"
+    },
+    {
+      "id": "bahamas-education-act-of-1839-1839",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Disolvió y reconstituyó la Junta de Instrucción Pública con menos miembros, manteniendo a representantes anglicanos y de otras confesiones.",
+          "after": "Disolvió y reconstituyó la Board of Public Instruction con menos miembros, manteniendo a representantes anglicanos y de otras confesiones.",
+          "why": "English proper name of the colonial board kept as written."
+        }
+      ]
+    },
+    {
+      "id": "bahamas-school-act-of-1864-1864",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Reorganizó el sistema de escuelas públicas, hizo de la inspección la función principal del secretario de la Junta y extendió a los maestros el derecho a pensión.",
+          "after": "Reorganizó el sistema de escuelas públicas, hizo de la inspección la función principal del secretario de la junta y extendió a los maestros el derecho a pensión.",
+          "why": "The English says only \"the Board\"; with the proper name kept in English elsewhere, a capitalized Spanish \"Junta\" read as a different named body."
+        }
+      ]
+    },
+    {
+      "id": "barbados-legislative-grant-for-popular-education-1846",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-education-act-of-1850-1850",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-education-ordinance-1892-1892",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Restableció la Junta de Educación colonial y fijó las condiciones para subvencionar escuelas, entre ellas la inspección y el acceso sin distinción de religión o raza.",
+          "after": "Restableció la Board of Education colonial y fijó las condiciones para subvencionar escuelas, entre ellas la inspección y el acceso sin distinción de religión o raza.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "belize-regulations-of-1868-1868",
+      "verdict": "OK"
+    },
+    {
+      "id": "belize-regulations-of-1877-for-government-aided-schools-1877",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-decreto-de-15-de-diciembre-de-1879-1879",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-ley-de-15-de-octubre-de-1892-1892",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-ley-de-24-de-octubre-de-1884-1884",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-universidad-mayor-de-san-andres-1831",
+      "verdict": "OK"
+    },
+    {
+      "id": "bolivia-universidad-mayor-de-san-simon-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-constituicao-de-1824-art-179-xxxii-1824",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-constituicao-de-1891-art-72-6-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decisao-n-2-de-18-de-fevereiro-de-1808-1808",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-de-2-de-abril-de-1808-1808",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-1-232-g-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-1-331-a-1854",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-1-428-1854",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-346-1890",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-7-247-1879",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-7-684-1880",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-decreto-n-981-1890",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-de-11-de-agosto-de-1827-1827",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-de-15-de-outubro-de-1827-1827",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-de-3-de-outubro-de-1832-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "brazil-lei-n-16-de-1834-art-10-2-1834",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-constitucion-de-1833-articulos-153-y-154-1833",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-decreto-de-1-de-febrero-de-1837-1837",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-decreto-de-libertad-de-examenes-1872",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-escuela-normal-de-ensenanza-mutua-1821",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-escuela-normal-de-preceptoras-1854",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-instituto-pedagogico-1889",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-1296-1899",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-ley-de-ministerios-de-21-de-junio-de-1887-1887",
+      "verdict": "OK"
+    },
+    {
+      "id": "chile-reforma-constitucional-de-1874-articulo-12-n-6-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-articulo-41-de-la-constitucion-politica-de-1886-1886",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-595-de-1886-1886",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-organizando-las-universidades-1842",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-sobre-establecimiento-de-escuelas-1820",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-sobre-establecimiento-de-escuelas-1822",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-decreto-sobre-establecimiento-y-arreglo-de-las-1844",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-35-de-1888-1888",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-66-de-1867-1867",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-89-de-1892-1892",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-sobre-establecimiento-de-escuelas-de-1821",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-sobre-instruccion-publica-1850",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ley-sobre-organizacion-y-arreglo-de-la-1826",
+      "verdict": "OK"
+    },
+    {
+      "id": "colombia-ministerio-de-instruccion-publica-1886",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-constitucion-politica-de-1847-titulo-viii-1847",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-constitucion-politica-de-1869-titulo-iv-1869",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-decreto-77-de-1888-1888",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-decreto-xxxii-de-1874-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-33-de-1881-1881",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-64-de-1832-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-ley-7-de-1878-1878",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-reglamento-de-la-instruccion-primaria-1869",
+      "verdict": "OK"
+    },
+    {
+      "id": "costa-rica-reglamento-organico-de-instruccion-publica-1849",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-decreto-de-fundacion-de-la-escuela-normal-de-1857",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-decreto-de-15-de-julio-de-1863-1863",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-decreto-de-18-de-junio-de-1880-1880",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-decreto-de-19-de-junio-de-1890-1890",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-decreto-de-9-de-abril-de-1886-1886",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-orden-de-24-de-agosto-de-1842-1842",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-real-orden-de-27-de-octubre-de-1844-1844",
+      "verdict": "OK"
+    },
+    {
+      "id": "cuba-reglamento-de-instruccion-primaria-de-la-isla-de-1871",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-constitucion-de-1844-articulo-29-1844",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-decreto-de-31-de-diciembre-de-1866-1866",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-decreto-num-271-1852",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-2281-1884",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-2712-1889",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-3877-1899",
+      "verdict": "OK"
+    },
+    {
+      "id": "dominican-republic-ley-num-602-1859",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-decreto-de-creacion-de-las-corporaciones-1867",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-decreto-de-creacion-del-instituto-nacional-mejia-1897",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-decreto-organico-de-ensenanza-publica-1836",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-decreto-reglamentario-de-instruccion-publica-1838",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-de-instruccion-publica-1897",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-de-instruccion-publica-dada-por-la-asamblea-1878",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-1863",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-1869",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-organica-de-instruccion-publica-1892",
+      "verdict": "OK"
+    },
+    {
+      "id": "ecuador-ley-reformatoria-de-la-instruccion-publica-1871",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-decreto-del-gobierno-de-8-de-octubre-de-1832-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-decreto-ejecutivo-de-15-de-octubre-de-1874-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-decreto-ejecutivo-de-22-de-septiembre-de-1874-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-decreto-legislativo-de-5-de-septiembre-de-1832-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-decreto-sobre-autonomia-de-la-universidad-de-el-1898",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-ley-organica-y-reglamentaria-de-instruccion-1885",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-reglamento-de-educacion-publica-primaria-1889",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-reglamento-de-escuelas-de-primeras-letras-1861",
+      "verdict": "OK"
+    },
+    {
+      "id": "el-salvador-reglamento-de-instruccion-publica-primaria-1873",
+      "verdict": "OK"
+    },
+    {
+      "id": "grenada-education-ordinance-1882",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Centralizó la enseñanza primaria bajo una Junta de Educación y reorganizó la ayuda pública a las escuelas.",
+          "after": "Centralizó la enseñanza primaria bajo una Board of Education y reorganizó la ayuda pública a las escuelas.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "grenada-primary-school-aid-act-of-january-1875-1875",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Concedió ayuda pública a las escuelas primarias confesionales bajo la supervisión de la Junta de Educación.",
+          "after": "Concedió ayuda pública a las escuelas primarias confesionales bajo la supervisión de la Board of Education.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "guatemala-acuerdo-de-creacion-del-ministerio-especial-de-1872",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-bases-para-el-arreglo-general-de-la-instruccion-1832",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-decreto-131-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-decreto-167-1876",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-decreto-que-restablece-la-universidad-de-la-1840",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-ley-organica-de-instruccion-publica-primaria-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-ley-organica-de-instruccion-superior-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "guatemala-ley-organica-y-reglamentaria-de-instruccion-1882",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-board-of-education-1850",
+      "verdict": "OK"
+    },
+    {
+      "id": "guyana-board-of-education-ordinance-1876-1876",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Estableció una Junta de Educación encargada de supervisar las escuelas elementales.",
+          "after": "Estableció una Board of Education encargada de supervisar las escuelas elementales.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "haiti-constitution-de-1816-article-36-1816",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-constitution-de-1874-article-33-1874",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-loi-du-2-octobre-1884-sur-la-surveillance-et-l-1884",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-loi-du-29-decembre-1848-sur-l-instruction-1848",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-loi-du-29-octobre-1878-sur-la-surveillance-et-l-1878",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-loi-du-4-juillet-1820-sur-l-instruction-publique-1820",
+      "verdict": "OK"
+    },
+    {
+      "id": "haiti-ordonnance-du-20-novembre-1818-1818",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-ley-reglamentaria-de-la-instruccion-primaria-y-1895",
+      "verdict": "OK"
+    },
+    {
+      "id": "honduras-reglamento-de-instruccion-primaria-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "jamaica-elementary-education-amending-law-1899-1899",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Modificó las edades de admisión a la escuela elemental, autorizó ayudas para clases autorizadas de jardín de infancia y condicionó las subvenciones públicas a la gratuidad de la enseñanza para los niños de seis a trece años.",
+          "after": "Modificó las edades de admisión a la escuela elemental, autorizó subvenciones para clases de kindergarten aprobadas y condicionó las subvenciones públicas a la gratuidad de la enseñanza para los niños de seis a trece años.",
+          "why": "\"jardín de infancia\" is peninsular Spanish and \"autorizadas\" echoed \"autorizó\"; \"grants\" is \"subvenciones\" everywhere else in the sentence and the catalog."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-negro-education-grant-1835",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Financió la escolarización de las personas anteriormente esclavizadas y de sus hijos en las Antillas Británicas con partidas anuales distribuidas entre las sociedades misioneras, los administradores de la Fundación Mico y los gobernadores coloniales.",
+          "after": "Financió la escolarización de las personas anteriormente esclavizadas y de sus hijos en las Antillas Británicas con partidas anuales distribuidas entre las sociedades misioneras, los administradores de la Mico Charity y los gobernadores coloniales.",
+          "why": "\"Mico Charity\" is the institution's English proper name; \"Fundación Mico\" was a back-translation."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-secondary-education-law-1892-1892",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Autorizó escuelas secundarias costeadas con fondos públicos en centros de población con oferta insuficiente y las puso bajo la supervisión de la Junta de Educación.",
+          "after": "Autorizó escuelas secundarias costeadas con fondos públicos en centros de población con oferta insuficiente y las puso bajo la supervisión de la Board of Education.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "jamaica-the-schools-commission-law-1879-1879",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Creó la Comisión de Escuelas de Jamaica para supervisar las escuelas sostenidas por fundaciones y elaborar planes para administrarlas.",
+          "after": "Creó la Jamaica Schools Commission para supervisar las escuelas sostenidas por fundaciones y elaborar planes para administrarlas.",
+          "why": "English proper name of the body kept as written."
+        }
+      ]
+    },
+    {
+      "id": "mexico-articulo-3-de-la-constitucion-federal-de-1857-1857",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-constitucion-de-cadiz-titulo-ix-de-la-1812",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-de-arreglo-de-la-instruccion-publica-en-1861",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-que-establece-la-escuela-normal-para-1885",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-que-establece-una-direccion-general-de-1842",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-que-reorganiza-la-instruccion-publica-y-1896",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-que-suprime-la-universidad-de-mexico-y-1833",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-decreto-que-transforma-la-escuela-nacional-1888",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-de-instruccion-publica-1865",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-organica-de-instruccion-publica-en-el-1867",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-organica-de-instruccion-publica-en-el-1869",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-reglamentaria-de-instruccion-obligatoria-en-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-ley-sobre-instruccion-primaria-en-el-distrito-y-1888",
+      "verdict": "OK"
+    },
+    {
+      "id": "mexico-plan-general-de-estudios-1854",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-acuerdo-de-28-de-febrero-de-1867-1867",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-16-de-mayo-de-1835-1835",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-21-de-octubre-de-1825-1825",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-22-de-marzo-de-1861-1861",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-3-de-abril-de-1879-1879",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-3-de-marzo-de-1893-1893",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-decreto-de-8-de-octubre-de-1840-1840",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Suprimió la Junta Central de Instrucción Pública, transfirió sus atribuciones a las juntas departamentales y ordenó al Gobierno establecerlas donde no existieran.",
+          "after": "Suprimió la junta central de instrucción, transfirió sus atribuciones a las juntas departamentales y ordenó al Gobierno establecerlas donde no existieran.",
+          "why": "The Spanish invented a capitalized proper name; the English says \"the central instruction board\" and the decree itself calls it \"la junta jeneral\" (summary-pass evidence quote)."
+        }
+      ]
+    },
+    {
+      "id": "nicaragua-decreto-por-el-que-se-manda-fundar-un-tercer-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "nicaragua-se-establece-una-escuela-normal-para-indios-1895",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-decreto-15-de-1841-1841",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-1-de-1877-1877",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-14-de-1873-1873",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-27-de-1866-1866",
+      "verdict": "OK"
+    },
+    {
+      "id": "panama-ley-5-de-1871-1871",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-bando-de-1828-1828",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-colegio-nacional-de-la-capital-1877",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-constitucion-de-1870-art-8-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-decreto-de-23-de-abril-de-1872-1872",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-decreto-de-7-de-marzo-de-1870-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-departamento-de-justicia-culto-e-instruccion-1870",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-escuela-normal-de-maestras-1896",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-escuela-normal-de-maestros-1896",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-de-10-de-junio-de-1887-1887",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-de-12-de-julio-de-1882-1882",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-de-15-de-julio-de-1899-1899",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-ley-de-24-de-octubre-de-1887-1887",
+      "verdict": "OK"
+    },
+    {
+      "id": "paraguay-reglamento-general-para-las-escuelas-publicas-1881",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Organizó la enseñanza primaria pública en tres grados, hizo obligatoria la escolarización de los seis a los catorce años para los niños y hasta los doce para las niñas, y fijó reglas de admisión, enseñanza y ejercicio del magisterio.",
+          "after": "Organizó la enseñanza primaria pública en tres grados, hizo obligatoria la escolarización de los seis a los catorce años para los niños y hasta los doce para las niñas, y fijó reglas sobre la admisión, el método de enseñanza y los maestros.",
+          "why": "The English says \"method\"; \"enseñanza\" alone lost it."
+        }
+      ]
+    },
+    {
+      "id": "peru-escuela-normal-central-de-lima-1822",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-escuela-normal-de-mujeres-1876",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ley-406-1856",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-ministerio-de-instruccion-publica-beneficencia-y-1837",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1876",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-reglamento-general-de-instruccion-publica-1884",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-restablecimiento-del-ministerio-de-instruccion-1839",
+      "verdict": "OK"
+    },
+    {
+      "id": "peru-universidad-de-trujillo-1824",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-gouvernements-koeliescholen-1890",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-normaalschool-1877",
+      "verdict": "OK"
+    },
+    {
+      "id": "suriname-wet-van-8-december-1876-g-b-1877-no-10-1876",
+      "verdict": "OK"
+    },
+    {
+      "id": "trinidad-and-tobago-elementary-education-amendment-1891",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Creó una Junta de Educación propia para Tobago, exigió certificados de aptitud a todos los maestros de primaria y fijó sueldos por categoría del certificado, con subvenciones por asistencia y bonificaciones para directores.",
+          "after": "Creó una Board of Education propia para Tobago, exigió certificados de aptitud a todos los maestros de primaria y fijó sueldos por categoría del certificado, con subvenciones por asistencia y bonificaciones para directores.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "trinidad-and-tobago-elementary-education-ordinance-1890-1890",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Reconstituyó la Junta de Educación y sustituyó la ayuda ligada a los resultados por subvenciones para los edificios, el equipamiento y los sueldos de los maestros de las escuelas subvencionadas.",
+          "after": "Reconstituyó la Board of Education y sustituyó la ayuda ligada a los resultados por subvenciones para los edificios, el equipamiento y los sueldos de los maestros de las escuelas subvencionadas.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "trinidad-and-tobago-elementary-education-ordinance-tobago-1899",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Puso las escuelas elementales de Tobago bajo la Junta de Educación de Trinidad y Tobago y mantuvo las normas vigentes en Tobago hasta que la Junta ejerció sus atribuciones.",
+          "after": "Puso las escuelas elementales de Tobago bajo la Board of Education de Trinidad y Tobago y mantuvo las normas vigentes en Tobago hasta que la Board ejerciera sus atribuciones.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\"). \"ejerciera\": the Board's use of its powers lay ahead when the ordinance was made."
+        }
+      ]
+    },
+    {
+      "id": "trinidad-and-tobago-lord-harris-s-ward-school-system-1851",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "summaryShort",
+          "before": "Estableció escuelas primarias laicas y gratuitas financiadas por los distritos, una Junta de Educación y una escuela de formación de maestros costeada con fondos públicos.",
+          "after": "Estableció escuelas primarias laicas y gratuitas financiadas por los distritos, una Board of Education y una escuela de formación de maestros costeada con fondos públicos.",
+          "why": "English proper name of a colonial body kept as written, as the brief requires and as the existing Caribbean entries already write it (\"la Board of Education\")."
+        }
+      ]
+    },
+    {
+      "id": "trinidad-and-tobago-ordinance-no-13-of-1875-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-bases-constitutivas-de-los-internatos-normales-1882",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-de-13-de-setiembre-de-1847-1847",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-de-14-de-abril-de-1875-1875",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-de-16-de-mayo-de-1827-sobre-instruccion-1827",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-de-22-de-octubre-de-1850-1850",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-decreto-de-6-de-febrero-de-1891-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-11-de-junio-de-1833-1833",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-9-de-febrero-de-1826-1826",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-de-educacion-comun-1877",
+      "verdict": "OK"
+    },
+    {
+      "id": "uruguay-ley-n-1-770-1885",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "name",
+          "before": "Ley n.º 1.770",
+          "after": "Ley Nº 1.770 de 1885 (reforma de la educación común)",
+          "why": "Uruguay names write \"Ley Nº\" (nameLocal and the other Uruguay entries) and give the year and subject, as \"Ley Nº 3.425 (Ley Orgánica de la Universidad de la República de 1908)\" does."
+        }
+      ]
+    },
+    {
+      "id": "uruguay-ley-n-1-825-1885",
+      "verdict": "FIXED",
+      "fixes": [
+        {
+          "field": "name",
+          "before": "Ley n.º 1.825 de 1885",
+          "after": "Ley Nº 1.825 (Ley Orgánica de la Universidad de la República de 1885)",
+          "why": "Same Uruguay citation form as Ley Nº 3.425 and Ley Nº 9.292, the later organic laws of the same university."
+        }
+      ]
+    },
+    {
+      "id": "venezuela-acta-de-la-junta-superior-gubernativa-de-merida-1810",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-codigo-de-instruccion-publica-1843",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-codigo-de-instruccion-publica-1897",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-de-creacion-de-la-direccion-general-de-1838",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-de-creacion-de-la-universidad-de-1892",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-de-creacion-de-la-universidad-del-zulia-1891",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-organico-de-la-instruccion-superior-y-1883",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-decreto-que-crea-dos-escuelas-normales-de-1876",
+      "verdict": "OK"
+    },
+    {
+      "id": "venezuela-ministerio-de-instruccion-publica-1881",
+      "verdict": "OK"
+    }
+  ]
+}
