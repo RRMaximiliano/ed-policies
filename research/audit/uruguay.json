@@ -66,6 +66,31 @@
       "title": "José Pedro Varela, Memoria de la Dirección de la Instrucción Pública",
       "url": "https://anaforas.fic.edu.uy/jspui/handle/123456789/113419",
       "covers": "1876-1877"
+    },
+    {
+      "title": "Ministerio de Educación y Cultura, A 140 años de la educación del pueblo",
+      "url": "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2020-01/A%20140%20a%C3%B1os%20de%20educacion%20del%20pueblo.pdf",
+      "covers": "1870s-2014 (CONAE, vocational training and ANEP at the return to democracy)"
+    },
+    {
+      "title": "INEEd, Informe sobre el estado de la educación en Uruguay 2014",
+      "url": "https://www.ineed.edu.uy/images/pdf/informe-educacion-2014.pdf",
+      "covers": "1973-2014 (system history and primary and secondary reforms after 1985)"
+    },
+    {
+      "title": "Universidad de la República, Historia institucional",
+      "url": "https://udelar.edu.uy/historia",
+      "covers": "1830s-2020s (higher education, including intervention and restoration of autonomy)"
+    },
+    {
+      "title": "Asamblea Nacional de Docentes de Secundaria, XXXIV Asamblea, tomo 2",
+      "url": "https://www.dges.edu.uy/sites/default/files/images/atd/libros/Libro%20XXXIV%20ATD%20Nacional%2C%20mayo%202014.%20Tomo%202..pdf",
+      "covers": "1947-2014 (history of statutory rules governing public teachers)"
+    },
+    {
+      "title": "Inter-American Development Bank, IDB Projects Dataset",
+      "url": "https://data.iadb.org/dataset/idb-projects-dataset",
+      "covers": "1960 onward (screened 1970-1989 education-sector loan approvals against project pages and completion documents)"
     }
   ],
   "items": [
@@ -282,56 +307,66 @@
       "year": 1971,
       "kind": "law",
       "verdict": "present",
-      "id": "uruguay-ley-13-971-1971"
+      "id": "uruguay-ley-13-971-1971",
+      "period": "1970-1989"
     },
     {
       "name": "Ley Nº 14.101 (Ley de Enseñanza Pública)",
       "year": 1973,
       "kind": "law",
       "verdict": "present",
-      "id": "uruguay-ley-de-ensenanza-publica-normal-secundaria-e-1973"
+      "id": "uruguay-ley-de-ensenanza-publica-normal-secundaria-e-1973",
+      "period": "1970-1989"
     },
     {
       "name": "Proyecto de Capacitación Profesional y Desarrollo Tecnológico (P008122)",
       "year": 1978,
       "kind": "loan",
-      "verdict": "present",
-      "id": "uruguay-proyecto-de-capacitacion-profesional-y-1978"
+      "verdict": "present-wrong",
+      "id": "uruguay-proyecto-de-capacitacion-profesional-y-1978",
+      "period": "1970-1989",
+      "reason": "The project reaches the period audit as an existing entry. Its completion report separates the COCAP vocational-training component from the larger LATU laboratory component. The former was below the catalogue’s half-of-project education threshold in both appraised and actual costs.",
+      "url": "https://documents1.worldbank.org/curated/en/788211468318304672/pdf/multi-page.pdf"
     },
     {
       "name": "Decreto-Ley 14.869",
       "year": 1979,
       "kind": "law",
       "verdict": "present",
-      "id": "uruguay-decreto-ley-14-869-1979"
+      "id": "uruguay-decreto-ley-14-869-1979",
+      "period": "1970-1989"
     },
     {
       "name": "Decreto-Ley Nº 15.661 (Títulos de universidades privadas)",
       "year": 1984,
       "kind": "law",
       "verdict": "present",
-      "id": "uruguay-decreto-ley-sobre-titulos-profesionales-de-1984"
+      "id": "uruguay-decreto-ley-sobre-titulos-profesionales-de-1984",
+      "period": "1970-1989"
     },
     {
       "name": "Ley Nº 15.739 (Ley de Emergencia y creación de ANEP)",
       "year": 1985,
       "kind": "law",
       "verdict": "present",
-      "id": "uruguay-ley-de-emergencia-para-la-ensenanza-1985"
+      "id": "uruguay-ley-de-emergencia-para-la-ensenanza-1985",
+      "period": "1970-1989"
     },
     {
       "name": "Becas de Educación Media Pública (Becas Butiá)",
       "year": 1986,
       "kind": "program",
       "verdict": "present",
-      "id": "uruguay-becas-butia-de-educacion-media-publica-1986"
+      "id": "uruguay-becas-butia-de-educacion-media-publica-1986",
+      "period": "1970-1989"
     },
     {
       "name": "Plan CAIF",
       "year": 1988,
       "kind": "program",
       "verdict": "present",
-      "id": "uruguay-plan-caif-centros-de-atencion-a-la-infancia-y-la-1988"
+      "id": "uruguay-plan-caif-centros-de-atencion-a-la-infancia-y-la-1988",
+      "period": "1970-1989"
     },
     {
       "name": "Escuelas de Tiempo Completo",
@@ -878,6 +913,127 @@
       "verdict": "held",
       "reason": "Oroño dates this law and identifies it as the replacement for Law 1.770. The full operative text and the endpoint of its provisions remain unverified.",
       "sourceUrl": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/42667/1/Las_representaciones_sociolinguisticas_en_textos_escolares_de_la_educacion%20primaria%20uruguaya_Mariela_Orono.pdf"
+    },
+    {
+      "name": "Decreto Nº 921/973",
+      "year": 1973,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-decreto-n-921-973-1973"
+    },
+    {
+      "name": "Estatuto del Funcionario Docente (Ordenanza Nº 28)",
+      "year": 1976,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-estatuto-del-funcionario-docente-ordenanza-n-28-1976"
+    },
+    {
+      "name": "Decreto Nº 359/979 (reglamentación de COCAP)",
+      "year": 1979,
+      "period": "1970-1989",
+      "kind": "decree",
+      "verdict": "out-of-scope",
+      "reason": "Governs the operation and composition of the council created earlier that year by Decree-Law 14.869, already cataloged."
+    },
+    {
+      "name": "Centro de Capacitación y Producción de Montevideo (CECAP)",
+      "year": 1981,
+      "period": "1970-1989",
+      "kind": "institution",
+      "verdict": "out-of-scope",
+      "reason": "Founded a single center. The later national Programa Nacional de Educación y Trabajo is already cataloged separately."
+    },
+    {
+      "name": "Decreto Nº 343/984",
+      "year": 1984,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-decreto-n-343-984-1984"
+    },
+    {
+      "name": "Ciclo Básico Único de la Educación Media (Plan 1986)",
+      "year": 1986,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-ciclo-basico-unico-de-la-educacion-media-plan-1986"
+    },
+    {
+      "name": "Estatuto del Funcionario Docente de 1986",
+      "year": 1986,
+      "kind": "decree",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-estatuto-del-funcionario-docente-de-1986-1986"
+    },
+    {
+      "name": "Extensión de la Educación Media al Área Rural 1986-1990",
+      "year": 1986,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "ANEP’s retrospective and the education institute document the additional rural lower-secondary provision. They do not establish when this program closed or whether a later instrument replaced it."
+    },
+    {
+      "name": "Ley Nº 15.809 de 1986 (Impuesto de Enseñanza Primaria)",
+      "year": 1986,
+      "period": "1970-1989",
+      "kind": "law",
+      "verdict": "out-of-scope",
+      "reason": "The enactment is a general budget law establishing an earmarked tax. The school meal program it helped finance was already operating and has its own entry."
+    },
+    {
+      "name": "Programa de Desarrollo de las Ciencias Básicas",
+      "year": 1986,
+      "kind": "program",
+      "period": "1970-1989",
+      "verdict": "added",
+      "id": "uruguay-programa-de-desarrollo-de-las-ciencias-basicas-1986"
+    },
+    {
+      "name": "Programa de Educación Primaria para Escuelas Urbanas",
+      "year": 1986,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "out-of-scope",
+      "reason": "Curriculum for urban primary schools. Its adoption did not create a new education level or service."
+    },
+    {
+      "name": "Extensión del horario escolar 1987-1989",
+      "year": 1987,
+      "period": "1970-1989",
+      "kind": "program",
+      "verdict": "held",
+      "reason": "ANEP describes the initiative in its reports on the period. Whether the dates delimit the program or only the retrospective, and whether a later act superseded it, remain unresolved."
+    },
+    {
+      "name": "Resolución Nº 89, Acta Nº 60 de 1989 (Reglamento de las Asambleas de Docentes)",
+      "year": 1989,
+      "period": "1970-1989",
+      "kind": "other",
+      "verdict": "out-of-scope",
+      "reason": "Organized the proceedings of assemblies already created by article 19 of Law 15.739. It did not create an independent consultative body."
+    },
+    {
+      "name": "Expansión y Mejoramiento de la Enseñanza Técnica (BID UR0015)",
+      "year": 1970,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "held",
+      "reason": "The IDB confirms approval of loan 265/SF-UR and closed status. The World Bank reports nine years of execution without identifying the actual closing year.",
+      "url": "https://www.iadb.org/en/project/UR0015"
+    },
+    {
+      "name": "Proyecto de Mejoramiento de la Universidad de la República",
+      "year": 1980,
+      "period": "1970-1989",
+      "kind": "loan",
+      "verdict": "added",
+      "id": "uruguay-proyecto-de-mejoramiento-de-la-universidad-de-la-1980"
     }
   ]
 }

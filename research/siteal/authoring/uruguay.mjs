@@ -39,6 +39,10 @@ function label(url) {
   const u = new URL(url);
   const h = u.hostname;
   const p = u.pathname;
+  if (h === 'ojs.fhce.edu.uy') return 'Contemporánea (Universidad de la República)';
+  if (h === 'www.pedeciba.edu.uy') return 'PEDECIBA';
+  if (h === 'archivosdocumentales.udelar.edu.uy') return 'Archivo General de la Universidad de la República';
+  if (h === 'www.dges.edu.uy') return 'Dirección General de Educación Secundaria';
   if (h === 'revista.fder.edu.uy' && p === '/index.php/rfd/article/download/197/219/') return 'Revista de la Facultad de Derecho (Universidad de la República)';
   if (h === 'anaforas.fic.edu.uy' && p.includes('/42667/')) return 'Anáforas (Universidad de la República)';
   if (h === 'www.memoria.fahce.unlp.edu.ar') return 'Universidad Nacional de La Plata';
@@ -545,6 +549,36 @@ const G = [
     statusExpect: ["Ley 3.147 de 12 de marzo", "crea en sustitución del anterior"],
     note: "The education ministry’s institutional history identifies Law 3.147 of 1907 as the replacement.",
   },
+
+  // Round 14: education landmarks and founding instruments.
+  { name: "Intervention in the University of the Republic", nameLocal: "Decreto Nº 921/973", instrument: { type: "decree", reference: "Decreto Nº 921/973, de 28 de octubre de 1973"}, yearStart: 1973, yearEnd: 1984, active: false, types: ["governance"], pops: ["tertiary"], summary: "Transferred provisional administration of the University of the Republic to the education ministry and suspended teaching and administrative activity.", urls: ["https://udelar.edu.uy/historia"],
+    yearUrl: "https://www.impo.com.uy/bases/decretos/921-1973", yearExpect: ["921/973", "28/10/1973", "intervención provisoria"],
+    statusUrl: "https://www.impo.com.uy/bases/decretos/342-1984/1", statusExpect: ["22/08/1984", "Cese la intervención"],
+    note: "IMPO records repeal by Decree 342/984. The formal intervention ended in 1984, and the restoration of university governance continued into 1985." },
+  { name: "Teaching Personnel Statute of 1976", nameLocal: "Estatuto del Funcionario Docente (Ordenanza Nº 28)", instrument: { type: "decree", reference: "Ordenanza Nº 28 del Consejo Nacional de Educación"}, yearStart: 1976, yearEnd: 1986, active: false, types: ["teacher-reform", "governance"], pops: ["teachers"], summary: "Set duties and restrictions for public teachers under the National Education Council and replaced the earlier secondary teachers’ statute.", urls: [],
+    yearUrl: "https://www.dges.edu.uy/sites/default/files/images/atd/libros/Libro%20XXXIV%20ATD%20Nacional%2C%20mayo%202014.%20Tomo%202..pdf", yearExpect: ["nuevo texto en 1976", "Estatuto del Funcionario Docente"],
+    statusUrl: "https://www.dges.edu.uy/sites/default/files/images/atd/libros/Libro%20XXXIV%20ATD%20Nacional%2C%20mayo%202014.%20Tomo%202..pdf", statusExpect: ["Un tercer Estatuto fue aprobado en marzo de 1986"],
+    note: "The official secondary teachers’ assembly dates approval to 1976 and identifies the March 1986 successor. The CONAE printing cited by the Udelar archival study dates to 1978." },
+  { name: "First Private University Authorization", nameLocal: "Decreto Nº 343/984", instrument: { type: "decree", reference: "Decreto Nº 343/984, de 22 de agosto de 1984"}, yearStart: 1984, active: true, types: ["governance", "higher-ed-access"], pops: ["tertiary"], summary: "Authorized the Catholic University of Uruguay to operate and recognized its initial degree programs.", urls: [],
+    yearUrl: "https://www.impo.com.uy/bases/decretos/343-1984", yearExpect: ["343/984", "22/08/1984", "Autorízase el funcionamiento"],
+    statusUrl: "https://www.gub.uy/ministerio-educacion-cultura/sites/ministerio-educacion-cultura/files/2024-04/Autorizaci%C3%B3n%20Instituciones%20Terciarias%20MEC-%20abril%202024.pdf", statusExpect: ["Universidad Católica del Uruguay", "22/08/1984"],
+    note: "This was the first individual state authorization of a private university in Uruguay. The MEC still recognizes the institution under the authorization dated 22 August 1984." },
+  { name: "Unified Lower Secondary Cycle (Plan 1986)", nameLocal: "Ciclo Básico Único de la Educación Media (Plan 1986)", instrument: { type: "decree", reference: "Resolución Nº 1, Acta Extraordinaria Nº 1/86 del CODICEN, de 8 de enero de 1986"}, yearStart: 1986, acronym: "CBU", yearEnd: 2006, active: false, types: ["governance", "access"], pops: ["secondary"], summary: "Unified the first three years of general and technical secondary education under a common cycle before students chose an upper secondary or vocational track.", urls: ["https://www.ineed.edu.uy/wp-content/uploads/2016/10/TRef-Llamado-Curriculum.pdf"],
+    yearUrl: "https://www.ineed.edu.uy/images/pdf/informe-educacion-2014.pdf", yearExpect: ["ciclo básico único", "CBU Plan 86", "1986"],
+    statusUrl: "https://www.anep.edu.uy/sites/default/files/images/Archivos/presupuestos-rendicion-balances/Rendici%C3%B3n%20de%20Cuentas%20Per%C3%ADodo%202005%20-%202008.pdf", statusExpect: ["Plan Reformulación 2006", "aceptada por todos"],
+    note: "Resolution 1 of CODICEN’s extraordinary session of 8 January 1986 created a common cycle across two subsectors. Plan 1996 began to replace it, and both operated in general secondary education until Reformulación 2006." },
+  { name: "Teaching Personnel Statute of 1986", nameLocal: "Estatuto del Funcionario Docente de 1986", instrument: { type: "decree", reference: "Resolución Nº 1, Acta Extraordinaria Nº 19 del CODICEN, de 7 de marzo de 1986"}, yearStart: 1986, yearEnd: 1994, active: false, types: ["teacher-reform", "governance"], pops: ["teachers"], summary: "Adopted a national personnel statute for public teachers under the National Administration of Public Education.", urls: [],
+    yearUrl: "https://www.anep.edu.uy/sites/default/files/images/Archivos/normativa/estatutos/Estatuto%20del%20Funcionario%20DOCENTE%202025.pdf", yearExpect: ["Estatuto del Funcionario Docente", "7 de marzo de 1986", "Acta Ext. Nº19"],
+    statusUrl: "https://www.anep.edu.uy/sites/default/files/images/Archivos/normativa/estatutos/Estatuto%20del%20Funcionario%20DOCENTE%202025.pdf", statusExpect: ["Derógase el Estatuto del Funcionario Docente", "Este Estatuto entrará en vigencia el 1º de marzo de 1994"],
+    note: "Article 96 of the successor statute expressly repealed the 1986 statute. The successor was approved in December 1993 and entered into force on 1 March 1994." },
+  { name: "Basic Sciences Development Program", nameLocal: "Programa de Desarrollo de las Ciencias Básicas", instrument: { type: "program", reference: "Convenio MEC–Universidad de la República, octubre de 1986"}, yearStart: 1986, acronym: "PEDECIBA", active: true, types: ["higher-ed-access", "access"], pops: ["tertiary"], summary: "Supports postgraduate training and research in the basic sciences through a joint program of the education ministry and the University of the Republic.", urls: ["https://www.pedeciba.edu.uy/es/institucional/"],
+    yearUrl: "https://archivosdocumentales.udelar.edu.uy/index.php/pedeciba-2", yearExpect: ["Programa de Desarrollo de las Ciencias Básicas", "octubre de 1986"],
+    statusUrl: "https://udelar.edu.uy/noticias/40-anos-del-pedeciba", statusExpect: ["PEDECIBA", "programa permanente"],
+    note: "The 1986 agreement established the program with UNDP participation. The national budget for 1995 made it permanent and the University of the Republic documents ongoing work in 2026." },
+  { name: "University of the Republic Development Project", nameLocal: "Proyecto de Mejoramiento de la Universidad de la República", instrument: { type: "program", reference: "Préstamo BID 382/OC-UR (UR0058)"}, yearStart: 1980, yearEnd: 1984, active: false, types: ["higher-ed-access", "infrastructure"], pops: ["tertiary"], summary: "Supported academic planning and proposed faculty development, facilities and equipment upgrades before Uruguay relinquished the undisbursed funds.", urls: ["https://ojs.fhce.edu.uy/index.php/cont/article/download/1995/2553/7530"],
+    yearUrl: "https://data.iadb.org/api/3/action/datastore_search?resource_id=814b7b54-477a-4c25-b3bf-6be05412069d&filters=%7B%22oper_num%22%3A%22UR0058%22%7D", yearExpect: ["UR0058", "1980-09-11"],
+    statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZSHARE-1028574637-32804", statusExpect: ["19 de enero de 1984", "canceló la operación"],
+    note: "The IDB execution report’s cancellation section gives January 1984, corroborated by the Udelar archival study and contemporary press. The report’s summary gives 1985, which conflicts with both." },
 ];
 
 await author({ country: 'uruguay', label, dup: DUP, drop: DROP, kept: K, gaps: G });
