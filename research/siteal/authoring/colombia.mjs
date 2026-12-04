@@ -1383,7 +1383,7 @@ const G = [
     active: false,
     types: ["governance", "tvet"],
     pops: ["tertiary"],
-    summary: "Created a national military college and a polytechnic school, which Law 66 of 1867 repealed when it moved their funds to the new National University.",
+    summary: "Created a national military college and a polytechnic school; Law 66 of 1867 repealed the decree and moved the funds voted for them to the new National University.",
     yearUrl: "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",
     yearExpect: ["Decreto de 24 de agosto de 1861", "creando un colegio militar y una escuela politécnica"],
     statusUrl: "https://www.bogotajuridica.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=148317",

@@ -377,7 +377,7 @@ const G = [
     active: true,
     types: ["governance"],
     pops: ["tertiary"],
-    summary: "Creates the National University of the Center of Buenos Aires Province, seated in Tandil, Olavarría and Azul, and authorizes the transfer of the private University of Tandil and the Olavarría university institute.",
+    summary: "Creates the National University of the Center of Buenos Aires Province, in Tandil, Olavarría and Azul, and allows agreements to take over assets and units of the private University of Tandil and the Olavarría institute.",
     yearUrl: "https://www.argentina.gob.ar/normativa/nacional/ley-20753-231341/texto",
     yearExpect: ["Ley 20753","1974","Universidad Nacional del Centro de la Provincia de Buenos Aires"],
     statusUrl: "https://www.argentina.gob.ar/sites/default/files/2024_m12_-_instituciones_universitarias_1.pdf",
