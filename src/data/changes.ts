@@ -19,7 +19,7 @@ export interface ChangeGroup {
 
 export const CHANGES: ChangeGroup[] = [
   {
-    date: '2026-12-04',
+    date: '2026-12-03',
     pr: 31,
     items: [
       {
