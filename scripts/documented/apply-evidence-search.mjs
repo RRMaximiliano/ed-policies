@@ -8,7 +8,8 @@
 // evidenceQuality to "none" and evidenceSearch to { searchedAt, searches, log }:
 // searchedAt is the file's checkedAt, searches the number of queries in the result's
 // `searched`, log the file's repository path. Entries that are documented by now (an
-// upgrade) are left alone.
+// upgrade) are left alone, and so is an entry whose record holds a later search than
+// this file's, so replaying an older log never replaces a newer record.
 //
 // A RELATED_DOCUMENTED result sets relatedDocumented on a listed entry that is still
 // not-reviewed; its evidence stays not-reviewed.
@@ -39,11 +40,14 @@ function unmark(p) {
 }
 
 function mark(next, i, r, file, log, report) {
+  const searchedAt = file.checkedAt.slice(0, 10);
+  const recorded = next[i].evidenceSearch;
   if (next[i].entryType !== 'listed') report.skipped.push(`${r.id}: documented now`);
   else if (next[i].relatedDocumented) report.skipped.push(`${r.id}: linked to ${next[i].relatedDocumented}`);
   else if (!Array.isArray(r.searched) || r.searched.length === 0) report.skipped.push(`${r.id}: no searches recorded`);
+  else if (recorded && recorded.searchedAt > searchedAt) report.skipped.push(`${r.id}: newer search on record (${recorded.log}, ${recorded.searchedAt})`);
   else {
-    next[i] = { ...next[i], evidenceQuality: 'none', evidenceSearch: { searchedAt: file.checkedAt.slice(0, 10), searches: r.searched.length, log } };
+    next[i] = { ...next[i], evidenceQuality: 'none', evidenceSearch: { searchedAt, searches: r.searched.length, log } };
     report.marked += 1;
   }
 }
