@@ -24,6 +24,7 @@ const PAPDEF2_STATUS = 'https://www.ibe.unesco.org/sites/default/files/medias/fi
 
 function label(url) {
   const host = new URL(url).hostname;
+  if (host === 'andyreiter.com') return 'Chronological Index of Haitian Legislation';
   if (host === 'periodicos.ufsm.br') return 'Educação (Universidade Federal de Santa Maria)';
   if (host === 'paris8-omekas.s3.nl-ams.scw.cloud') return 'Sylvie Croisy (Université Paris 8)';
   if (host === 'www.haiti-reference.info') return 'Haiti-Référence (constitutional text)';
@@ -828,6 +829,75 @@ export const G = [
     statusUrl: "https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=EZIDB0000303-2000487415-29",
     statusExpect: ["being effectively carried out in December 2020"],
     note: "The completion report distinguishes the actual closure from the original 2019 schedule.",
+  },
+  // National education instruments, 1970 to 1989.
+  {
+    name: "Centre for Applied Linguistics founding decree",
+    nameLocal: "Décret du 7 mars 1978 créant le Centre de Linguistique Appliquée",
+    instrument: {"type": "decree", "reference": "Le Moniteur no 24, 6 April 1978; decree of 7 March 1978"},
+    yearStart: 1978,
+    acronym: "CLA",
+    yearEnd: 1984,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Created a Centre for Applied Linguistics within the State University of Haiti.",
+    yearUrl: "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+    yearExpect: ["un Centre de Linguistique Appliqué", "7 mars 1978"],
+    statusUrl: "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+    statusExpect: ["Décret fusionnant la Faculté des Sciences 9 décembre 1983", "du 23 janvier 1984"],
+    note: "The December 1983 decree ordered a merger into a single faculty. The gazette index dates publication to January 1984, used here for the end year because no separate effective date was verified.",
+  },
+  {
+    name: "Institute for African Studies and Research founding decree",
+    nameLocal: "Décret du 7 mars 1980 créant l’Institut d’Études et de Recherches Africaines d’Haïti",
+    instrument: {"type": "decree", "reference": "Le Moniteur no 22, 17 March 1980; decree of 7 March 1980"},
+    yearStart: 1980,
+    acronym: "IERAH",
+    yearEnd: 1984,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Created the Institute for African Studies and Research within the State University of Haiti.",
+    yearUrl: "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+    yearExpect: ["Recherches Africaines d’Haïti", "7 mars 1980", "IERAH"],
+    statusUrl: "https://andyreiter.com/wp-content/uploads/military-justice/ht/Government%20Documents/Haiti%20-%202001%20-%20Chronological%20Index%20of%20Haitian%20Legislation%20%281804-2000%29%20%5BFrench%5D.pdf",
+    statusExpect: ["Décret fusionnant la Faculté des Sciences 9 décembre 1983", "du 23 janvier 1984"],
+    note: "The December 1983 decree ordered a merger into a single faculty. The gazette index dates publication to January 1984, used here for the end year because no separate effective date was verified.",
+  },
+  {
+    name: "National Office for Participation in Popular Education",
+    nameLocal: "Office National pour la Participation à l’Éducation Populaire",
+    instrument: {"type": "program", "reference": "Ministry of National Education reorganization of adult literacy, 20 May 1986"},
+    yearStart: 1986,
+    acronym: "ONPEP",
+    yearEnd: 1988,
+    active: false,
+    types: ["governance", "adult-ed"],
+    pops: ["all"],
+    summary: "Replaced the national adult literacy office and took over responsibility for popular education and literacy.",
+    yearUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
+    yearExpect: ["20 mai 1986", "Participation à l’Education Populaire"],
+    statusUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
+    statusExpect: ["1988, le gouvernement militaire", "ferme l’ONPEP pour le"],
+    note: "Haiti’s national CONFINTEA report identifies the creation and replacement dates. The original creating instrument could not be located.",
+  },
+  {
+    name: "National Office for Community Education and Literacy",
+    nameLocal: "Office National d’Éducation Communautaire et d’Alphabétisation",
+    instrument: {"type": "program", "reference": "Government reorganization of adult literacy, August 1988"},
+    yearStart: 1988,
+    acronym: "ONECA",
+    yearEnd: 1991,
+    active: false,
+    types: ["governance", "adult-ed"],
+    pops: ["all"],
+    summary: "Replaced the popular education office and assumed responsibility for community education and adult literacy.",
+    yearUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
+    yearExpect: ["1988, le gouvernement militaire", "remplacer par l’Office National d’Education Communautaire et d’Alphabétisation"],
+    statusUrl: "https://uil.unesco.org/fileadmin/multimedia/uil/confintea/pdf/National_Reports/Latin%20America%20-%20Caribbean/Haiti.pdf",
+    statusExpect: ["En mars 1991, par arrêté présidentiel", "crée le Bureau National d’Alphabétisation"],
+    note: "The national CONFINTEA report dates the handover from ONPEP and creation of the successor BNA. The original creating instrument could not be located.",
   },
 ];
 

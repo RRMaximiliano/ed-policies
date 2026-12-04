@@ -26,6 +26,10 @@ const sourceLabels = {
 };
 
 function label(url) {
+  if (url.endsWith("/Educational_Planning_1976.pdf")) return "Ministry of Education and Culture (University of Florida copy)";
+  if (url.endsWith("/e822df_f464053edf804d579355c94c95eda12b.pdf")) return "Ministry of Education and Technical and Vocational Training";
+  if (url.includes("/313eebaa-2a61-44ef-8b4e-6bcb2e3781b9/")) return "Bahamas Ministry of Education (national conference report)";
+  if (url.endsWith("/bab686ec3b9344f9e8d5053afb2d3b373d809bfb.pdf") && url.startsWith("https://media.unesco.org/")) return "Statute Law of The Bahamas (UNESCO copy)";
   const hostname = new URL(url).hostname;
   return Object.entries(sourceLabels).find(([domain]) =>
     hostname === domain || hostname.endsWith(`.${domain}`))?.[1] ?? hostname;
@@ -756,6 +760,57 @@ const G = [
     statusUrl: "https://znsbahamas.com/wp-content/uploads/2026/06/BUDGET-FINAL-MOEST-CONTRIBUTION-16.6.26-FINAL.pdf",
     statusExpect: ["The BEST Project will assist the Ministry in its continued efforts to transform the education sector"],
     note: "The Caribbean Development Bank reports the loan under its 2022 approvals. The Government launched the project in May 2024 and reported implementation in June 2026.",
+  },
+  // National education instruments, 1970 to 1989.
+  {
+    name: "Education Amendment Act (1970)",
+    nameLocal: "Education (Amendment) Act 1970",
+    instrument: {"type": "law", "reference": "Act 15 of 1970"},
+    yearStart: 1970,
+    yearEnd: 2026,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Gave the education minister powers to require improvements at further-education institutions and to revoke consent if proprietors failed to comply.",
+    yearUrl: "https://media.unesco.org/sites/default/files/webform/r2e002/bab686ec3b9344f9e8d5053afb2d3b373d809bfb.pdf",
+    yearExpect: ["15 of 1970, s. 4.", "Where a proprietor of an institution for the"],
+    statusUrl: "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2026/2026-0010/2026-0010.pdf",
+    statusExpect: ["Education Act (Ch. 46)", "are hereby revoked"],
+    note: "The revised Act attributes provisions on notices and revocation of consent at further-education institutions to Act 15 of 1970. The 2026 Education Act repeals the amended law.",
+  },
+  {
+    name: "Education for National Progress, 1976–1981",
+    nameLocal: "Education for National Progress",
+    instrument: {"type": "plan", "reference": "Ministry of Education and Culture, Education for National Progress, June 1976"},
+    yearStart: 1976,
+    yearEnd: 1981,
+    active: false,
+    types: ["governance"],
+    pops: ["all"],
+    summary: "Set out education priorities through 1981, including functional literacy and numeracy, practical and vocational schooling, and continuing education.",
+    yearUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/00/76/02/00001/Educational_Planning_1976.pdf",
+    yearExpect: ["EDUCATION FOR NATIONAL PROGRESS", "JUNE 1976"],
+    statusUrl: "https://ufdcimages.uflib.ufl.edu/AA/00/00/76/02/00001/Educational_Planning_1976.pdf",
+    statusExpect: ["FOR THE PERIOD 1976-1981"],
+    note: "The ministry publication gives the 1976–1981 term in its title. The guide states that the ministry would prepare a final implementation plan from its proposals.",
+    urls: ["https://documents1.worldbank.org/curated/en/534721468010220722/pdf/multi-page.pdf"],
+  },
+  {
+    name: "Grade Level Assessment Test for grades 3 and 6",
+    nameLocal: "Grade Level Assessment Test",
+    instrument: {"type": "program", "reference": "Ministry of Education primary-level national assessment, grades 3 and 6"},
+    yearStart: 1986,
+    acronym: "GLAT",
+    active: true,
+    types: ["assessment"],
+    pops: ["primary"],
+    summary: "Measures achievement against national standards through assessments in grades three and six.",
+    yearUrl: "https://uwispace.sta.uwi.edu/server/api/core/bitstreams/313eebaa-2a61-44ef-8b4e-6bcb2e3781b9/content",
+    yearExpect: ["National Assessment was introduced", "6 (1986)"],
+    statusUrl: "https://76e8ca5c-b0d6-41c1-a80e-fa1785909945.filesusr.com/ugd/e822df_f464053edf804d579355c94c95eda12b.pdf",
+    statusExpect: ["GRADE LEVEL ASSESSMENT TEST", "THIRD GRADE EXAMINATION TESTING PERIOD ENDS ON THURSDAY MAY 14TH, 2026"],
+    urls: ["https://www.bahamasb2b.com/download/educational-reform-bahamas-keva-bethel.pdf"],
+    note: "The national conference report dates the grade 3 and 6 assessment to 1986. Bethel dates a broader standardized assessment initiative to 1985 and documents results for the named primary-level GLAT from 1986.",
   },
 ];
 

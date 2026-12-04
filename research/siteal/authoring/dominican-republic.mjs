@@ -60,6 +60,7 @@ function label(url) {
   if (h === 'memoriahistorica.senadord.gob.do') return 'Gaceta Oficial (Memoria Histórica del Senado)';
   if (h === 'drive.usercontent.google.com') return 'Archivo General de la Nación (Vida y obra de Ercilia Pepín)';
   if (h.endsWith('consultoria.gov.do')) return 'Consultoría Jurídica del Poder Ejecutivo (legislative collection)';
+  if (h === 'infotep.gob.do') return 'INFOTEP';
   if (h === 'oei.int') return 'Organization of Ibero-American States';
   if (h === 'do.vlex.com') return 'Dominican Official Gazette (vLex copy)';
   if (h === 'bibliotecaunapec.blob.core.windows.net') return 'Universidad APEC library';
@@ -837,6 +838,55 @@ const G = [
     statusUrl: "https://www.ministeriodeeducacion.gob.do/docs/oficina-nacional-de-planificacion-y-desarrollo-educativo/gNRA-memorias-2016-del-ministerio-de-educacionpdf.pdf",
     statusExpect: ["Esta modifica la Ordenanza 7-2004", "11 de agosto del 2016"],
     note: "The ministry’s annual report names Ordinance 1-2016 as the successor. Its title says it modifies 7-2004 and it has no express repeal clause, but its preamble calls it a new legal framework that updates and integrates the whole national testing system, and it restates every level: primary completion tests become diagnostic assessments and secondary and adult testing rules are reset.",
+  },
+  // National education instruments, 1970 to 1989.
+  {
+    name: "Technical and vocational training regulation (Decree 1894)",
+    nameLocal: "Reglamento núm. 1894",
+    instrument: {"type": "decree", "reference": "Reglamento núm. 1894, 11 de agosto de 1980"},
+    yearStart: 1980,
+    active: true,
+    types: ["tvet", "governance"],
+    pops: ["secondary", "tertiary"],
+    summary: "Regulates technical and vocational training through INFOTEP, including training provision, accreditation of institutions and the organization of apprenticeships.",
+    yearUrl: "https://do.vlex.com/vid/reglamento-n-1894-aplicacion-1112439928",
+    yearExpect: ["Reglamento Nº 1894", "11 Agosto 1980"],
+    statusUrl: "https://infotep.gob.do/wp-content/uploads/2024/01/POA-Plan-Operativo-y-Presupuesto-2025.pdf",
+    statusExpect: ["artículo 22 del Reglamento No. 1894", "fiscalización de entidades de formación técnico-profesional"],
+    note: "INFOTEP’s 2025 operating plan applies Article 22 to oversight of vocational training providers. The regulation also governs apprenticeship training and the institute’s organization.",
+  },
+  {
+    name: "Decree expanding the higher education council’s regulatory powers",
+    nameLocal: "Decreto núm. 3466 de 1985",
+    instrument: {"type": "decree", "reference": "Decreto núm. 3466, 15 de noviembre de 1985"},
+    yearStart: 1985,
+    yearEnd: 1996,
+    active: false,
+    types: ["governance"],
+    pops: ["tertiary"],
+    summary: "Authorized the National Council for Higher Education to take academic and administrative measures concerning higher education institutions.",
+    yearUrl: "https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/f026ca4d-00e9-48d1-b315-b1961408627f/content",
+    yearExpect: ["3466, del 15 de noviembre de 1985", "Faculta al Consejo de Educación Superior"],
+    statusUrl: "https://transparencia.uasd.edu.do/wp-content/uploads/2025/01/02_decreto_no._517-96_que_regula_el_funcionamiento_de_la_educacion_superior_en_la_republica_dominicana.pdf",
+    statusExpect: ["3466", "Decreto 259 de fecha 15 de julio de 1996", "contraria"],
+    urls: ["https://do.vlex.com/vid/decreto-n-259-96-1112588664"],
+    note: "The Senate identifies the 1985 decree’s separate grant of authority. Decree 517-96 cites the 1985 decree and sets a new framework for higher education, with a general repeal clause.",
+  },
+  {
+    name: "Medical insurance agency for teachers (SEMMA)",
+    nameLocal: "Decreto núm. 2745 de 1985",
+    instrument: {"type": "decree", "reference": "Decreto núm. 2745, 12 de febrero de 1985"},
+    yearStart: 1985,
+    acronym: "SEMMA",
+    active: true,
+    types: ["governance"],
+    pops: ["teachers"],
+    summary: "Creates a public medical insurance agency under the education ministry for public teachers and their families.",
+    yearUrl: "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/638632966451193526-Resolucion-SEMMA-2024.pdf",
+    yearExpect: ["Decreto No. 2745", "del 12 de febrero de 1985", "Seguro Médico para Maestros"],
+    statusUrl: "https://www.sismap.gob.do/GestionPublica/uploads/evidencias/638632966451193526-Resolucion-SEMMA-2024.pdf",
+    statusExpect: ["Decreto No. 2745", "Resolución Núm. 02-24"],
+    note: "The official legal history records creation in 1985 and incorporation of the founding decree into the amended Education Law in 2008. The 2024 staffing resolution applies the institutional framework.",
   },
 ];
 
