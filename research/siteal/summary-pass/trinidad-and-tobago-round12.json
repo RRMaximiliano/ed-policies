@@ -1,0 +1,68 @@
+{
+  "commit": "798db85e",
+  "model": "claude-opus-5-5",
+  "checkedAt": "2026-12-03",
+  "results": [
+    {
+      "id": "trinidad-and-tobago-industrial-training-ordinance-1922-1922",
+      "verdict": "OK",
+      "current": "Governs apprenticeships in designated trades, including agreements, training oversight and the powers of the Board of Industrial Training.",
+      "note": "Assent 13 November 1922 in the original ordinance; section 21 repeals the 1911 ordinance. The current revision (Chap. 39:54, Act 22 of 1922, updated to 31 December 2016) keeps the Board, apprenticeship contracts and inspectors. Layer framework confirmed."
+    },
+    {
+      "id": "trinidad-and-tobago-teachers-pensions-ordinance-1952-1952",
+      "verdict": "OK",
+      "current": "Sets pension and gratuity rules for eligible teachers in government and assisted elementary schools.",
+      "note": "Assent 16 May 1952. The current revision (Chap. 39:02, amended to 2015) is in force. Layer framework, as for the 1963 assisted secondary teachers pensions act."
+    },
+    {
+      "id": "trinidad-and-tobago-mausica-teachers-college-1963",
+      "verdict": "OK",
+      "current": "Opened a residential college to train teachers before they entered the teaching service.",
+      "note": "Senate record (24 March 1998) gives the pre-service scheme and the 1963 first intake; the UWI study dates the formal opening to September 1963 and records the closure decision without a date. No yearEnd, as the successor rule requires."
+    },
+    {
+      "id": "trinidad-and-tobago-john-s-donaldson-technical-institute-1962",
+      "verdict": "UNDERSTATES",
+      "current": "Opened a technical institute to prepare students for employment through technician-level studies.",
+      "proposedSummary": "Opened a government technical institute in Port of Spain for technician and later craft courses, until it was amalgamated into the national community college, COSTAATT, in 2000.",
+      "evidenceUrl": "https://costaatt.edu.tt/about-us/about-costaatt/#:~:text=were%20transferred%20from%20COSTAATT%20to%20the%20UTT",
+      "evidenceQuote": "established on October 27, 2000, by an Act of Parliament (Act No. 77 of 2000) ... through the amalgamation of seven tertiary institutions: John S. Donaldson Technical Institute",
+      "recordProblems": [
+        {
+          "field": "yearEnd",
+          "current": null,
+          "correct": 2000,
+          "evidenceUrl": "https://costaatt.edu.tt/about-us/about-costaatt/#:~:text=were%20transferred%20from%20COSTAATT%20to%20the%20UTT",
+          "note": "COSTAATT names its Act No. 77 of 2000 and the amalgamation of this institute; that is a named, sourced successor. The successor act is in the catalog (trinidad-and-tobago-college-of-science-technology-and-2000)."
+        }
+      ],
+      "note": "UTT history: first course December 1962, craft training added in August 1965."
+    },
+    {
+      "id": "trinidad-and-tobago-draft-plan-for-educational-development-1967",
+      "verdict": "OK",
+      "current": "Set out the phased expansion of secondary schooling through junior secondary and senior secondary schools and planned training for their teachers.",
+      "note": "World Bank appraisal: government approved the 15-year plan in March 1967, phases 1968-72, 1973-77, 1978-83, first phase focused on junior and comprehensive secondary schooling and teacher training. Titled term ended 1983. Layer plan confirmed."
+    },
+    {
+      "id": "trinidad-and-tobago-education-scholarships-ordinance-1903-1903",
+      "verdict": "OVERSTATES",
+      "current": "Provided three annual university exhibitions for Royal College students who passed the examination set by the College Council.",
+      "proposedSummary": "Replaced the scholarship section of the 1870 education ordinance with three annual university exhibitions for Royal College students who passed the College Council examination.",
+      "evidenceUrl": "https://laws.gov.tt/ttdll-web/revision/download/68041?type=amendment",
+      "evidenceQuote": "Section 29 of the Ordinance No.6 of 1870 is hereby repealed, and in lieu thereof shall be read the following",
+      "note": "The ordinance amends an existing scholarship provision (and repeals Nos. 7 of 1886 and 24 of 1894); the old summary read as if it created the awards. Repeal by No. 13 of 1909 confirmed on the Law Revision Commission list."
+    },
+    {
+      "id": "trinidad-and-tobago-industrial-training-ordinance-1911-1911",
+      "verdict": "OK",
+      "current": "Required registration of apprentices in designated trades under the supervision of the Board of Industrial Training.",
+      "note": "Year and number from the express repeal in section 21 of the 1922 ordinance; the 1922 text also refers to apprentices engaged before 24 July 1911. Ended 1922."
+    }
+  ],
+  "spotChecks": [
+    "trinidad-and-tobago-education-ordinance-1918-1918 and trinidad-and-tobago-compulsory-education-ordinance-1921-1921: name, number, year and summary match the items (sources not refetched)",
+    "trinidad-and-tobago-first-education-project-1968 is Loan 564-TR of 16 October 1968, completed 1976 per the World Bank appraisal read for the 1967 plan"
+  ]
+}
